@@ -766,6 +766,14 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
  .fb-x{margin-left:0;flex:1 1 100%}.fb-x .fb-p{flex:1 1 auto;justify-content:center}
 }
 /* === fin menús de filtros desplegables === */
+
+/* Juegos a pantalla completa */
+.jgstage{padding-bottom:30px}.jgstage .jg-hub{padding:18px 0 10px}.jgstage .jg-hub h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.jgstage .jg-hub p{font-size:13px;max-width:900px;color:var(--soft)}.jgstage .jg-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin:14px 0 10px}.jgstage .jg-hd{padding-top:18px}
+/* Árboles (índice) y Militar a pantalla completa, como mapa y línea (Adrià 2026-12-14) */
+.arbi.tlstage{padding:18px 0 24px}.arbi.tlstage .k{font-size:12px;letter-spacing:.18em}.arbi.tlstage h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.arbi.tlstage>p{font-size:13px;max-width:900px;margin:0 0 14px;color:var(--soft)}
+.arbi.tlstage .arbgrid{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}.arbi.tlstage .arbc .mini{height:clamp(200px,34vh,380px)}.arbi.tlstage .arbmore{font-size:13px;color:var(--mute);margin:12px 0 0}
+.mlstage .mlhd{padding:18px 0 10px}.mlstage .mlhd .k{font-size:12px}.mlstage .mlhd h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.mlstage .mlhd p{font-size:13px;max-width:900px;margin:0;color:var(--soft)}
+.mlstage .mlg{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.mlstage .mlg:has(>:nth-child(4)){grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.mlstage{padding-bottom:30px}
 </style>
 </head>
 <body>
@@ -990,9 +998,10 @@ const ARB=[
 function arbIndex(){
   const mini=T=>{const P=T.P,xs=P.map(p=>p[4]),gs=P.map(p=>p[5]),x0=Math.min(...xs),x1=Math.max(...xs)+0.85,g1=Math.max(...gs)+0.55;
     return `<svg viewBox="${x0-0.2} -0.2 ${x1-x0+0.4} ${g1+0.4}" preserveAspectRatio="xMidYMid meet">${P.map(p=>`<rect x="${p[4]}" y="${p[5]}" width="0.85" height="0.5" rx="0.08" class="${p[7]==="r"?"r":""}"/>`).join("")}</svg>`};
-  app.innerHTML=`<section class="arbi"><div class="k">Árboles genealógicos</div><h1>Elige una familia</h1><p>Dinastías y familias reales con quién era hijo de quién, quién se casó con quién y quién gobernó. Pulsa una para abrir su árbol a pantalla completa.</p>
+  app.innerHTML=`<section class="arbi tlstage"><div class="k">Árboles genealógicos</div><h1>Elige una familia</h1><p>Dinastías y familias reales con quién era hijo de quién, quién se casó con quién y quién gobernó. Pulsa una para abrir su árbol a pantalla completa.</p>
   <div class="arbgrid">${ARB.map(T=>{const nr=T.P.filter(p=>p[7]==="r").length;return `<a class="arbc" href="#arboles/${T.id}"><div class="mini">${T.esc?`<img class="esc" src="img/escudos/arbol-${T.id}.webp" alt="${esc(T.esc[0])}" title="${esc(T.esc[0])} · ${esc(T.esc[1])}">`:`<div class="mt">${mini(T)}</div>`}</div>${T.esc?`<div class="escap">${esc(T.esc[0])}<small>${esc(T.esc[1])}</small></div>`:""}<div class="bd"><h3>${esc(T.n)}</h3><div class="s">${esc(T.s)}</div><p>${esc(T.x.split(". ")[0])}.</p><div class="n"><b>${T.P.length}</b> personas · <b>${nr}</b> gobernantes</div><span class="go">Ver el árbol →</span></div></a>`}).join("")}</div>
   <p class="arbmore">Irán apareciendo más familias a medida que se publiquen los documentos.</p></section>`;
+  document.body.classList.add("nofoot");
 }
 /* Árboles genealógicos (Adrià 2026-12-14): página #arboles con árboles de dinastías que se arrastran y amplían */
 function arboles(sel){
@@ -1376,9 +1385,10 @@ async function militar(tipo){
   const L=MIL.L,st=MIL.st||(MIL.st={e:-1,c:"",q:""});
   const civs=[...new Set(L.filter(x=>x.pub&&!x.cat).flatMap(x=>x.civ))].filter(id=>byId[id]).sort((a,b)=>(byId[a].y?byId[a].y[0]:0)-(byId[b].y?byId[b].y[0]:0));
   const eps=[...new Set(L.map(x=>x.e))].filter(e=>e!=null).sort((a,b)=>a-b);
-  app.innerHTML=`<section class="mlhd"><div class="k">Enciclopedia militar</div><h1>La guerra a través de la historia</h1><p>Ejércitos, unidades, guerreros, armas, carros, barcos, tácticas, batallas y generales de todas las épocas. Cada ficha te lleva al punto exacto del documento donde se explica, y crece sola con cada documento nuevo.</p></section>
+  app.innerHTML=`<div class="tlstage mlstage"><section class="mlhd"><div class="k">Enciclopedia militar</div><h1>La guerra a través de la historia</h1><p>Ejércitos, unidades, guerreros, armas, carros, barcos, tácticas, batallas y generales de todas las épocas. Cada ficha te lleva al punto exacto del documento donde se explica, y crece sola con cada documento nuevo.</p></section>
   <div class="mlbar"><div class="mgrp mgrow"><span class="mlab">Tipo</span><div class="fb-ps" id="mltipos"></div></div><label class="mgrp"><span class="mlab">Época</span><select id="mle"><option value="-1">Todas las épocas</option>${eps.map(e=>`<option value="${e}">${esc(D.epochs[e].n)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Civilización</span><select id="mlc"><option value="">Todas</option>${civs.map(id=>`<option value="${id}">${esc(byId[id].t)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Buscar</span><input id="mlq" type="search" placeholder="Qadesh, carro, arqueros…" autocomplete="off"></label></div>
-  <div id="mlout"></div><p class="mlnota">Las fichas con texto salen de los documentos ya publicados; las de «En preparación» vienen del índice general y se completarán cuando se publique su documento.</p>`;
+  <div id="mlout"></div><p class="mlnota">Las fichas con texto salen de los documentos ya publicados; las de «En preparación» vienen del índice general y se completarán cuando se publique su documento.</p></div>`;
+  document.body.classList.add("nofoot");
   const se=document.getElementById("mle"),sc=document.getElementById("mlc"),sq=document.getElementById("mlq");se.value=st.e;sc.value=st.c;sq.value=st.q;
   const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
   const card=x=>{const T=MT[x.k],civ=byId[x.d]?byId[x.d].t:"";
@@ -1444,13 +1454,14 @@ async function juegos(k){
   if(!JG){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">Cargando los juegos…</p>';
     try{await jgLoad()}catch(_){app.innerHTML='<p style="padding:80px 0">No se pudieron cargar los juegos.</p>';return}}
   if(!location.hash.startsWith("#juegos"))return;
-  if(!k){const R=jgRec();
-    app.innerHTML=`<section class="jg-hub"><div class="jg-k">Juegos</div><h1>Aprende jugando</h1><p>Siete juegos para repasar lo que vas leyendo. Las preguntas salen de los documentos publicados y del índice general, así que cada documento nuevo añade preguntas, fotos y pistas sin hacer nada más.</p></section>
+  if(!k){const R=jgRec();document.body.classList.add("nofoot");
+    app.innerHTML=`<div class="tlstage jgstage"><section class="jg-hub"><div class="jg-k">Juegos</div><h1>Aprende jugando</h1><p>Siete juegos para repasar lo que vas leyendo. Las preguntas salen de los documentos publicados y del índice general, así que cada documento nuevo añade preguntas, fotos y pistas sin hacer nada más.</p></section>
     <div class="jg-grid">${JGS.map(([id])=>{const G=JGM[id],r=Object.entries(R).filter(([kk])=>kk.split(":")[0]===id),best=r.length?r.map(([kk,v])=>v.best).reduce((a,b)=>G.u==="seg"?Math.min(a,b):Math.max(a,b)):null,pl=r.reduce((a,[,v])=>a+v.p,0);
-      return `<a class="jg-card" href="#juegos/${id}" style="--t:${G.c}"><span class="ic">${jic(id,26)}</span><span class="go">Jugar →</span><h2>${esc(G.n)}</h2><p>${esc(G.d)}</p><div class="jg-rc"><span>Récord <b>${jgFmt(id,best)}</b></span><span>Partidas <b>${pl}</b></span></div></a>`}).join("")}</div>`;
+      return `<a class="jg-card" href="#juegos/${id}" style="--t:${G.c}"><span class="ic">${jic(id,26)}</span><span class="go">Jugar →</span><h2>${esc(G.n)}</h2><p>${esc(G.d)}</p><div class="jg-rc"><span>Récord <b>${jgFmt(id,best)}</b></span><span>Partidas <b>${pl}</b></span></div></a>`}).join("")}</div></div>`;
     return}
   const G=JGM[k];
-  app.innerHTML=`<section class="jg-hd" style="--t:${G.c}"><a class="jg-back" href="#juegos">← Todos los juegos</a><div class="jg-ttl"><span class="ic">${jic(k,28)}</span><div><h1>${esc(G.n)}</h1><p>${esc(G.d)}</p></div></div><div class="jg-sc" id="jgsc"></div></section><div class="jg-body" id="jgb" style="--t:${G.c}"></div>`;
+  document.body.classList.add("nofoot");
+  app.innerHTML=`<div class="tlstage jgstage"><section class="jg-hd" style="--t:${G.c}"><a class="jg-back" href="#juegos">← Todos los juegos</a><div class="jg-ttl"><span class="ic">${jic(k,28)}</span><div><h1>${esc(G.n)}</h1><p>${esc(G.d)}</p></div></div><div class="jg-sc" id="jgsc"></div></section><div class="jg-body" id="jgb" style="--t:${G.c}"></div></div>`;
   ({donde:jgDonde,ordena:jgOrdena,quien:jgQuien,test:jgTest,imagen:jgImagen,cartas:jgCartas,parejas:jgParejas})[k](G,document.getElementById("jgb"));
 }
 /* marcador superior: [[etiqueta,valor,clase]] */
