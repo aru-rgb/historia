@@ -133,7 +133,7 @@ h2.sec{font-size:clamp(28px,3.4vw,38px);margin:48px 0 18px}
 .chip{width:44px;height:44px;display:grid;place-items:center;flex:none}
 .cat h3{font-size:19px;line-height:1.15;white-space:nowrap;letter-spacing:-.01em}.cat .sub{font-size:13px;line-height:1.4;color:var(--mute)}.cat.hc .sub{min-height:calc(3 * 1.4em)}
 .cat .cnt{display:flex;flex-direction:column;gap:2px;margin-top:auto;padding-top:6px;border-top:1px solid rgba(255,255,255,.07)}.cat .cnt b{font-family:Outfit,sans-serif;font-size:30px;line-height:1.1}.cat .cnt span{font-size:13px;color:var(--mute)}
-@media(min-width:1100px){.grid4{grid-template-columns:repeat(5,1fr)}}
+@media(min-width:1100px){.grid4{grid-template-columns:repeat(6,1fr)}}
 .cat ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .cat li a{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;line-height:1.35;padding:9px 0;border-top:1px solid rgba(255,255,255,.07);color:var(--ink);text-decoration:none;font-size:15px}
 .cat li a:hover{color:var(--gold)}
@@ -161,7 +161,7 @@ a.ezban:hover>.zth img{transform:scale(1.04)}.ezban>.zth img{transition:transfor
 .ecards{display:block}.ecardg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
 @media(min-width:1500px){#app.wide .ecardg{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
 .zback{margin-left:auto;color:var(--gold);font-size:14px;text-decoration:none;align-self:center}
-.etabs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:6px 0 18px}
+.etabs{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:6px 0 18px}
 .etab{display:flex;align-items:center;gap:12px;text-align:left;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-bottom:3px solid transparent;color:var(--ink);font:inherit;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
 .etab:hover{transform:translateY(-2px);border-color:var(--c)}
 .etab[aria-selected="true"]{border-color:var(--c);border-bottom-color:var(--c);background:linear-gradient(180deg,color-mix(in srgb,var(--c) 22%,transparent),var(--panel))}
@@ -440,7 +440,7 @@ body.eshome footer{margin-top:0}
 .lt{--lbl:150px}
 .lt .lt-hd{padding:18px 0 10px}.lt .lt-hd .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.lt .lt-hd h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.lt .lt-hd p{font-size:13px;max-width:900px;color:var(--soft);margin:0}
 .lt-bar{display:flex;gap:12px;align-items:center;padding:10px 12px;margin:0 0 10px;border:1px solid rgba(245,196,81,.35);border-radius:12px;background:rgba(10,16,28,.78)}
-.lt-cats{flex:1;display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.lt-cats{flex:1;display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
 .lt-cats button{justify-content:center;white-space:nowrap;min-width:0;font:500 13px Inter,sans-serif;padding:9px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--ink);cursor:pointer;display:flex;gap:7px;align-items:center}
 .lt-cats button i{width:9px;height:9px;border-radius:50%;background:var(--c)}
 .lt-cats button.off{background:transparent;border-color:rgba(255,255,255,.14);color:var(--mute)}.lt-cats button svg{color:var(--c);flex:none}.lt-cats button.off svg{color:var(--mute)}.lt-cats button.off i{background:transparent;box-shadow:inset 0 0 0 1.5px var(--mute)}
@@ -780,7 +780,8 @@ const CATS={civ:{n:"Civilizaciones",s:"Culturas, imperios y reinos",c:"#3B7BF0",
 ciu:{n:"Ciudades-estado",s:"Ciudades independientes y repúblicas urbanas",c:"#1FB6D1",l:"#8EE3F2",d:"#0E7C8C",i:'<path d="M3 21h18M5 21V9l3-2 3 2v12M13 21V5l3-2 3 2v16M7 12h2M7 16h2M15 9h2M15 13h2M15 17h2"/>'},
 per:{n:"Personajes",s:"Gobernantes, generales y figuras",c:"#A35BE0",l:"#D5A8FF",d:"#8A3FC9",i:'<path d="M4 8l4 4 4-7 4 7 4-4-2 11H6z"/><path d="M6 21h12"/>'},
 acc:{n:"Acontecimientos",s:"Guerras, batallas y revoluciones",c:"#F0613E",l:"#FFB199",d:"#C9401F",i:'<path d="M5 19L19 5M15 5h4v4M19 19L5 5M5 9V5h4M3 21l3-3M21 21l-3-3"/>'},
-din:{n:"Dinastías y órdenes",s:"Familias, órdenes, ligas y organizaciones",c:"#22B37A",l:"#8FE8BF",d:"#157A51",i:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 7v10M8 11h8"/>'}};
+din:{n:"Dinastías y órdenes",s:"Familias, órdenes, ligas y organizaciones",c:"#22B37A",l:"#8FE8BF",d:"#157A51",i:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 7v10M8 11h8"/>'},
+rel:{n:"Religión y mitología",s:"Religiones, dioses, mitos, textos sagrados y santuarios",c:"#E5579A",l:"#FFB3D4",d:"#B8306F",i:'<path d="M12 3c2.2 3 5.5 5.2 5.5 9.3a5.5 5.5 0 0 1-11 0C6.5 8.2 9.8 6 12 3z"/><path d="M12 12.5c1 1.2 2.2 2.1 2.2 3.6a2.2 2.2 0 0 1-4.4 0c0-1.5 1.2-2.4 2.2-3.6z"/>'}};
 const ROM=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV"];
 const ST=["Pendiente","En curso","Publicado"],STC=["","go","ok"];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -1109,10 +1110,10 @@ function biblioteca(){
 }
 function mapa(zz,ze){
   document.body.classList.add("nofoot");
-  const ALL=D.items.filter(x=>x.g);const SHOW=x=>MF[x.c]||(MEP>=0&&!Object.values(MF).some(Boolean));let MF={civ:0,ciu:0,per:0,acc:0,din:0},MPEND=1,MEP=-1;const LV=[2048,4096,8192,16384,32768,65536],KMAX=64,AV={4:new Set("0_1 0_2 0_3 0_4 0_5 10_1 10_2 10_3 10_4 10_5 10_6 11_1 11_2 11_3 11_4 11_5 11_6 12_1 12_2 12_3 12_4 12_6 13_1 13_2 13_3 13_4 13_5 13_6 14_1 14_2 14_3 14_4 14_5 14_6 15_1 15_3 15_4 15_5 15_6 1_1 1_3 1_4 1_5 2_1 2_2 2_3 2_5 3_1 3_2 3_3 3_4 3_5 4_1 4_2 4_3 4_4 4_5 4_6 5_1 5_2 5_3 5_4 5_5 5_6 6_1 6_2 6_3 6_4 6_5 6_6 7_1 7_2 7_3 7_4 7_5 8_1 8_2 8_3 8_4 8_5 8_6 9_1 9_2 9_3 9_4 9_5 9_6".split(" ")),5:new Set("10_10 10_6 10_7 10_8 10_9 11_1 11_10 11_3 13_0 14_2 14_5 14_6 14_7 15_2 15_3 15_4 15_5 15_6 15_7 16_2 16_3 16_4 16_5 16_6 16_7 17_2 17_3 17_4 17_5 17_6 17_7 18_2 18_3 18_4 18_5 18_6 18_7 19_2 19_3 19_4 19_5 19_6 19_7 19_8 1_2 20_2 20_3 20_4 20_5 20_6 20_7 21_2 21_3 21_4 21_5 21_6 22_2 22_3 22_4 22_5 22_6 22_7 23_2 23_3 23_4 23_5 23_6 23_7 24_2 24_3 24_4 24_5 24_6 24_7 25_2 25_3 25_4 25_5 25_6 25_7 26_3 26_4 26_5 26_6 26_7 27_2 27_3 27_4 27_5 27_6 28_3 28_4 28_5 28_6 28_8 30_9 5_3 6_4 6_5 6_6 6_7 7_4 7_5 7_6 7_7 7_8 8_10 8_3 8_4 8_5 8_6 8_7 8_8 9_10 9_2 9_4 9_5 9_6 9_7 9_8 9_9".split(" "))};
+  const ALL=D.items.filter(x=>x.g);const SHOW=x=>MF[x.c]||(MEP>=0&&!Object.values(MF).some(Boolean));let MF={civ:0,ciu:0,per:0,acc:0,din:0,rel:0},MPEND=1,MEP=-1;const LV=[2048,4096,8192,16384,32768,65536],KMAX=64,AV={4:new Set("0_1 0_2 0_3 0_4 0_5 10_1 10_2 10_3 10_4 10_5 10_6 11_1 11_2 11_3 11_4 11_5 11_6 12_1 12_2 12_3 12_4 12_6 13_1 13_2 13_3 13_4 13_5 13_6 14_1 14_2 14_3 14_4 14_5 14_6 15_1 15_3 15_4 15_5 15_6 1_1 1_3 1_4 1_5 2_1 2_2 2_3 2_5 3_1 3_2 3_3 3_4 3_5 4_1 4_2 4_3 4_4 4_5 4_6 5_1 5_2 5_3 5_4 5_5 5_6 6_1 6_2 6_3 6_4 6_5 6_6 7_1 7_2 7_3 7_4 7_5 8_1 8_2 8_3 8_4 8_5 8_6 9_1 9_2 9_3 9_4 9_5 9_6".split(" ")),5:new Set("10_10 10_6 10_7 10_8 10_9 11_1 11_10 11_3 13_0 14_2 14_5 14_6 14_7 15_2 15_3 15_4 15_5 15_6 15_7 16_2 16_3 16_4 16_5 16_6 16_7 17_2 17_3 17_4 17_5 17_6 17_7 18_2 18_3 18_4 18_5 18_6 18_7 19_2 19_3 19_4 19_5 19_6 19_7 19_8 1_2 20_2 20_3 20_4 20_5 20_6 20_7 21_2 21_3 21_4 21_5 21_6 22_2 22_3 22_4 22_5 22_6 22_7 23_2 23_3 23_4 23_5 23_6 23_7 24_2 24_3 24_4 24_5 24_6 24_7 25_2 25_3 25_4 25_5 25_6 25_7 26_3 26_4 26_5 26_6 26_7 27_2 27_3 27_4 27_5 27_6 28_3 28_4 28_5 28_6 28_8 30_9 5_3 6_4 6_5 6_6 6_7 7_4 7_5 7_6 7_7 7_8 8_10 8_3 8_4 8_5 8_6 8_7 8_8 9_10 9_2 9_4 9_5 9_6 9_7 9_8 9_9".split(" "))};
   const V={mundo:[-180,180,85,-60],oriente:[18,72,44,18]};const ZZ=ZONAS[zz]&&ZONAS[zz].v?zz:null;if(ZZ)V["z"+ZZ]=ZONAS[ZZ].v;const ZE=ZZ&&D.epochs[ze]?ze:null;
   const ZOPT=Object.entries(ZONAS).filter(([z,Z])=>Z.v).map(([z,Z])=>`<option value="z${z}">${esc(Z.n)}</option>`).join("");V.oriente=V.oriente;Object.entries(ZONAS).forEach(([z,Z])=>{if(Z.v)V["z"+z]=Z.v});
-  app.innerHTML=`<div class="mstage"><div class="mhd"><div class="k">Mapa</div><h1>Dónde ocurrió</h1><p>Elige una zona, una época y los apartados que quieras ver. Pasa el ratón por un punto para ver su nombre y acércate para ver más detalle.</p>${ZE!==null?`<a class="zback" href="#epoca-${ZE+1}">← Volver a ${esc(D.epochs[ZE].n)}</a>`:""}</div><div class="mbar"><label class="mgrp"><span class="mlab">Zona</span><select id="mzona" aria-label="Zona"><option value="mundo">Mundo entero</option><option value="oriente">Oriente Próximo y Mediterráneo</option>${ZOPT}</select></label><label class="mgrp"><span class="mlab">Época</span><select id="mep" aria-label="Época"><option value="-1">Todas las épocas</option>${D.epochs.map((e,i)=>ALL.some(x=>x.e===i)?`<option value="${i}">${esc(e.n)}</option>`:"").join("")}</select></label><div class="mgrp mdd" id="mdd"><span class="mlab">Apartados</span><button type="button" class="mddb" id="mddb" aria-haspopup="true" aria-expanded="false"><span id="mddt">Elige apartados</span></button><div class="mddp" id="mddp"><button type="button" data-mall="1"><i></i>Todos</button>${["civ","ciu","per","acc","din"].map(c=>`<button type="button" data-mc="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div></div><div class="mwrap"><div class="mapw" id="mapw"><div class="mapi" id="mapi"><img class="nb" src="tiles/base.jpg" alt="Mapamundi"></div><div class="mtl" id="mtl"></div><div class="mpts" id="mpts"></div><canvas class="mcv" id="mcv"></canvas><div class="mtip" id="mtip"></div></div><span class="mcount" id="mcount"></span></div></div><div id="mrel"></div><p style="font-size:12px;color:#9A9384;margin:0 0 60px">Mapa base: Natural Earth (dominio público). Ubicaciones aproximadas del centro de cada civilización.</p>`;
+  app.innerHTML=`<div class="mstage"><div class="mhd"><div class="k">Mapa</div><h1>Dónde ocurrió</h1><p>Elige una zona, una época y los apartados que quieras ver. Pasa el ratón por un punto para ver su nombre y acércate para ver más detalle.</p>${ZE!==null?`<a class="zback" href="#epoca-${ZE+1}">← Volver a ${esc(D.epochs[ZE].n)}</a>`:""}</div><div class="mbar"><label class="mgrp"><span class="mlab">Zona</span><select id="mzona" aria-label="Zona"><option value="mundo">Mundo entero</option><option value="oriente">Oriente Próximo y Mediterráneo</option>${ZOPT}</select></label><label class="mgrp"><span class="mlab">Época</span><select id="mep" aria-label="Época"><option value="-1">Todas las épocas</option>${D.epochs.map((e,i)=>ALL.some(x=>x.e===i)?`<option value="${i}">${esc(e.n)}</option>`:"").join("")}</select></label><div class="mgrp mdd" id="mdd"><span class="mlab">Apartados</span><button type="button" class="mddb" id="mddb" aria-haspopup="true" aria-expanded="false"><span id="mddt">Elige apartados</span></button><div class="mddp" id="mddp"><button type="button" data-mall="1"><i></i>Todos</button>${["civ","ciu","per","acc","din","rel"].map(c=>`<button type="button" data-mc="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div></div><div class="mwrap"><div class="mapw" id="mapw"><div class="mapi" id="mapi"><img class="nb" src="tiles/base.jpg" alt="Mapamundi"></div><div class="mtl" id="mtl"></div><div class="mpts" id="mpts"></div><canvas class="mcv" id="mcv"></canvas><div class="mtip" id="mtip"></div></div><span class="mcount" id="mcount"></span></div></div><div id="mrel"></div><p style="font-size:12px;color:#9A9384;margin:0 0 60px">Mapa base: Natural Earth (dominio público). Ubicaciones aproximadas del centro de cada civilización.</p>`;
   {const dd=document.getElementById("mdd"),bt=document.getElementById("mddb");bt.onclick=e=>{e.stopPropagation();const o=dd.classList.toggle("open");bt.setAttribute("aria-expanded",o)};document.getElementById("mddp").addEventListener("click",e=>e.stopPropagation());document.addEventListener("click",()=>{dd.classList.remove("open");bt.setAttribute("aria-expanded","false")});document.getElementById("mzona").onchange=e=>set(e.target.value)}
   const mw=document.getElementById("mapw"),mi=document.getElementById("mapi");let k=1,tx=0,ty=0,drag=null,moved=0;
   mw.insertAdjacentHTML("beforeend",`<div class="mzb"><button data-z="1" aria-label="Acercar">+</button><button data-z="-1" aria-label="Alejar">−</button><button data-z="0" aria-label="Ver todo">⟲</button></div>`);
@@ -1167,7 +1168,7 @@ function mapa(zz,ze){
   mw.addEventListener("click",e=>{const c=e.target.closest(".mcl");if(c){e.preventDefault();if(moved){moved=0;return}const W=mw.clientWidth,H=mw.clientHeight;zoomAt(2.4,(+c.dataset.u)*W*k+tx,(+c.dataset.v)*H*k+ty,true);return}if(moved){moved=0;return}const r=mw.getBoundingClientRect(),P=pick(e.clientX-r.left,e.clientY-r.top);if(!P)return;e.preventDefault();mrel(P.id)},true);
   const sel=document.getElementById("mep");if(ZE!==null&&sel.querySelector(`option[value="${ZE}"]`)){MEP=ZE;sel.value=ZE}
   sel.onchange=()=>{MEP=+sel.value;draw()};
-  const syncF=()=>{document.querySelectorAll("[data-mc]").forEach(b=>b.classList.toggle("on",!!MF[b.dataset.mc]));document.querySelector("[data-mall]").classList.toggle("on",Object.values(MF).every(Boolean));const on=Object.keys(MF).filter(c=>MF[c]),t=document.getElementById("mddt");if(t)t.textContent=!on.length?"Elige apartados":on.length===5?"Todos los apartados":on.length>2?`${on.length} apartados`:on.map(c=>CATS[c].n).join(" y ")};
+  const syncF=()=>{document.querySelectorAll("[data-mc]").forEach(b=>b.classList.toggle("on",!!MF[b.dataset.mc]));document.querySelector("[data-mall]").classList.toggle("on",Object.values(MF).every(Boolean));const on=Object.keys(MF).filter(c=>MF[c]),t=document.getElementById("mddt");if(t)t.textContent=!on.length?"Elige apartados":on.length===Object.keys(MF).length?"Todos los apartados":on.length>2?`${on.length} apartados`:on.map(c=>CATS[c].n).join(" y ")};
   document.querySelectorAll("[data-mc]").forEach(b=>b.onclick=()=>{MF[b.dataset.mc]=MF[b.dataset.mc]?0:1;syncF();draw()});
   document.querySelector("[data-mall]").onclick=()=>{const all=Object.values(MF).every(Boolean);Object.keys(MF).forEach(c=>MF[c]=all?0:1);syncF();draw()};
   syncF();
@@ -1178,13 +1179,13 @@ function mapa(zz,ze){
 }
 function zlist(z,e){
   const box=document.getElementById("mrel");if(!box)return;const L=D.items.filter(x=>x.e===e&&x.z===z);
-  const ORD=["civ","ciu","per","acc","din"],G=ORD.map(c=>[c,L.filter(x=>x.c===c)]).filter(g=>g[1].length);
+  const ORD=["civ","ciu","per","acc","din","rel"],G=ORD.map(c=>[c,L.filter(x=>x.c===c)]).filter(g=>g[1].length);
   box.innerHTML=`<div class="mrb" style="--c:var(--gold)"><div class="mrh"><div style="flex:1;min-width:220px"><div class="k" style="color:var(--gold)">${esc(D.epochs[e].n)}</div><h2>${esc(ZONAS[z].n)}</h2><p>${L.length} documentos de esta zona en esta época. Para ver sus puntos en el mapa, elige arriba los apartados que quieras.</p></div></div>${G.map(([c,X])=>`<div class="mrg"><h3 style="--c:${CATS[c].c}"><span class="dot" style="background:${CATS[c].c}"></span>${esc(CATS[c].n)} <small>${X.length}</small></h3><div class="mrl">${X.map(x=>`<a href="#doc-${x.id}" class="${x.s===2?"pub":""}" style="--c:${CATS[c].c}">${esc(x.t)}${x.s===2?"":"<i>en preparación</i>"}</a>`).join("")}</div></div>`).join("")}</div>`;
 }
 function mrel(id){
   const it=byId[id],box=document.getElementById("mrel");if(!it||!box)return;
   const C=CATS[it.c],R=(it.r||[]).map(r=>byId[r]).filter(Boolean);
-  const ORD=["civ","ciu","per","acc","din"],G=ORD.map(c=>[c,R.filter(x=>x.c===c)]).filter(g=>g[1].length);
+  const ORD=["civ","ciu","per","acc","din","rel"],G=ORD.map(c=>[c,R.filter(x=>x.c===c)]).filter(g=>g[1].length);
   const pub=R.filter(x=>x.s===2).length;
   box.innerHTML=`<div class="mrb" style="--c:${C.c}"><div class="mrh"><div class="chip" style="background:${C.c};width:54px;height:54px;flex:none">${icon(it.c,28)}</div><div style="flex:1;min-width:220px"><div class="k" style="color:${C.l}">${esc(C.n)} · ${esc(it.lu||"")}</div><h2>${esc(it.t)}</h2><p>${esc(it.x||"")} <span style="opacity:.7">${esc(it.f||"")}</span></p></div>${it.s===2?`<a class="btn" href="#doc-${it.id}">Leer el documento →</a>`:`<span class="btn mprep">En preparación</span>`}</div>
   ${it.s!==2&&!G.length?`<p class="mre">Este documento todavía está en preparación${it.lu?". Lugar: "+esc(it.lu):""}${it.f?" · "+esc(it.f):""}.</p>`:G.length?G.map(([c,L])=>`<div class="mrg"><h3 style="--c:${CATS[c].c}"><span class="dot" style="background:${CATS[c].c}"></span>${esc(CATS[c].n)} <small>${L.length}</small></h3><div class="mrl">${L.map(x=>`<a href="#doc-${x.id}" class="${x.s===2?"pub":""}" style="--c:${CATS[c].c}">${esc(x.t)}${x.s===2?"":"<i>en preparación</i>"}</a>`).join("")}</div></div>`).join(""):`<p class="mre">Todavía no hay personajes, ciudades ni acontecimientos de ${esc(it.t)} en el catálogo. Irán apareciendo aquí cuando se añadan.</p>`}
@@ -1193,7 +1194,7 @@ function mrel(id){
   window._mapSel=id;if(window._mapPaint)window._mapPaint();
 }
 function linea(arg){
-  const ORDZ=["E","O","F","C","I","A","S","P","N","M","U","G","X"],ORDC=["civ","din","per","acc","ciu"];
+  const ORDZ=["E","O","F","C","I","A","S","P","N","M","U","G","X"],ORDC=["civ","din","per","acc","ciu","rel"];
   const EP=D.epochs,A0=EP[0].y0,B0=EP[EP.length-1].y1;
   const S=window._lt||(window._lt={cats:new Set(ORDC),pub:false,k:null,left:null,year:null,open:new Set(),fav:false});
   const jump=arg!==undefined&&arg!==""&&!isNaN(parseInt(arg,10))?parseInt(arg,10):null;S.year=null;
@@ -1216,7 +1217,7 @@ function linea(arg){
     const eps=EP.map((e,i)=>{const w=X(e.y1)-X(e.y0);return `<div class="lt-ep" data-e="${i}" style="left:${X(e.y0)+1}px;width:${w-2}px" title="${esc(e.n)} · ${esc(e.d)}">${w>e.n.length*7+16?esc(e.n):w>34?esc(e.n.split(" ").pop()):""}</div>`}).join("");
     const byZ={};items.forEach(x=>{(byZ[x.z]=byZ[x.z]||[]).push(x)});
     const lanes=ORDZ.filter(z=>byZ[z]).map(z=>{
-      const Lz=byZ[z],PR={civ:0,din:1,acc:2,per:3,ciu:4},open=S.open.has(z),cap=open?1e9:4,rows=[];let shown=0;
+      const Lz=byZ[z],PR={civ:0,din:1,acc:2,per:3,ciu:4,rel:5},open=S.open.has(z),cap=open?1e9:4,rows=[];let shown=0;
       const ord=Lz.slice().sort((a,b)=>(b.s===2)-(a.s===2)||PR[a.c]-PR[b.c]||(b.y[1]-b.y[0])-(a.y[1]-a.y[0])||a.y[0]-b.y[0]);
       const its=ord.map(x=>{const x0=X(x.y[0]),x1=X(x.y[1]),pt=x1-x0<10,lw=x.t.length*6.3+(pt?20:16),end=Math.max(x1,x0+lw);
         let r=rows.findIndex(R=>R.every(([a,b])=>end+6<a||x0-6>b));if(r<0){if(rows.length>=cap)return "";r=rows.length;rows.push([])}rows[r].push([x0,end]);shown++;
@@ -1277,7 +1278,7 @@ function favSet(S){try{localStorage.setItem(FAVK,JSON.stringify([...S]))}catch(_
 function favToggle(id){const S=favGet();S.has(id)?S.delete(id):S.add(id);favSet(S);return S.has(id)}
 document.addEventListener("click",e=>{const b=e.target.closest("[data-docfav]");if(!b)return;e.preventDefault();const on=favToggle(b.dataset.docfav);b.classList.toggle("on",on);b.innerHTML=STAR+(on?"En favoritos":"Añadir a favoritos");if(location.hash==="#favoritos")favoritos()});
 function favoritos(){
-  const F=favGet(),L=[...F].map(id=>byId[id]).filter(Boolean),ORD=["civ","ciu","per","acc","din"],G=ORD.map(c=>[c,L.filter(x=>x.c===c).sort((a,b)=>a.e-b.e||(a.y?a.y[0]:0)-(b.y?b.y[0]:0))]).filter(g=>g[1].length);
+  const F=favGet(),L=[...F].map(id=>byId[id]).filter(Boolean),ORD=["civ","ciu","per","acc","din","rel"],G=ORD.map(c=>[c,L.filter(x=>x.c===c).sort((a,b)=>a.e-b.e||(a.y?a.y[0]:0)-(b.y?b.y[0]:0))]).filter(g=>g[1].length);
   app.innerHTML=`<section class="bsq fav"><h1 class="sec">Favoritos</h1><p class="bsub">${L.length?`${L.length} ${L.length>1?"entradas guardadas":"entrada guardada"} en este navegador.`:"Todavía no has guardado nada."}</p>
   ${L.length?G.map(([c,X])=>`<h2 class="favh" style="--c:${CATS[c].c}"><span class="dot" style="background:${CATS[c].c}"></span>${esc(CATS[c].n)} <small>${X.length}</small></h2><div class="bres">${X.map(x=>`<div class="favrow"><a class="bitem${x.s===2?" pub":""}" href="#doc-${x.id}" style="--c:${CATS[c].c}"><span class="ct">${esc(CATS[c].n)}</span><b>${esc(x.t)}</b><small>${esc(D.epochs[x.e].n)}${x.f?" · "+esc(x.f):""}</small><span class="bst">${x.s===2?"Leer →":"Ver ficha →"}</span></a><button class="favx on" data-docfav="${x.id}" title="Quitar de favoritos">${STAR}</button></div>`).join("")}</div>`).join(""):`<div class="favempty"><p>Para guardar algo, pulsa la estrella <b>Añadir a favoritos</b> en un documento o en la ficha de una barra de la <a href="#linea">línea del tiempo</a>.</p><p>Los favoritos se guardan en este navegador: no hace falta cuenta.</p></div>`}</section>`;
 }
@@ -1397,7 +1398,7 @@ const jic=(k,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="n
 const jgRec=()=>{try{return JSON.parse(localStorage.getItem(JGK)||"{}")}catch(_){return{}}};
 const jgSave=(k,score,low)=>{const R=jgRec(),r=R[k]||{p:0};r.p++;r.last=score;const nw=r.best==null||(low?score<r.best:score>r.best);if(nw)r.best=score;R[k]=r;try{localStorage.setItem(JGK,JSON.stringify(R))}catch(_){}return nw};
 const jgFmt=(k,v)=>{const u=JGM[k.split(":")[0]].u;return v==null?"—":u==="seg"?`${v} s`:u==="racha"?`${v} aciertos`:u==="ac"?`${v} aciertos`:`${v.toLocaleString("es-ES")} pts`};
-const JSING={civ:"Civilización",ciu:"Ciudad-estado",acc:"Acontecimiento",per:"Personaje",din:"Dinastía u orden"};
+const JSING={civ:"Civilización",ciu:"Ciudad-estado",acc:"Acontecimiento",per:"Personaje",din:"Dinastía u orden",rel:"Religión y mitología"};
 const jsh=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 const jpick=a=>a[Math.floor(Math.random()*a.length)];
 const jnorm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/\s*\(.*?\)/g,"").replace(/[^a-z0-9ñ ]+/g," ").replace(/\s+/g," ").trim();
