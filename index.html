@@ -131,18 +131,15 @@ h2.sec{font-size:clamp(28px,3.4vw,38px);margin:48px 0 18px}
 .cat header{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
 .cat header>div:last-child{display:flex;flex-direction:column;gap:6px;width:100%}
 .chip{width:44px;height:44px;display:grid;place-items:center;flex:none}
-.cat h3{font-size:19px;line-height:1.15;white-space:nowrap;letter-spacing:-.01em}.cat .sub{font-size:13px;line-height:1.4;color:var(--mute)}.cat.hc .sub{min-height:calc(3 * 1.4em)}
+.cat h3{font-size:19px;line-height:1.15;letter-spacing:-.01em;overflow-wrap:break-word;hyphens:auto}.cat .sub{font-size:13px;line-height:1.4;color:var(--mute)}.cat.hc .sub{min-height:calc(3 * 1.4em)}
 .cat .cnt{display:flex;flex-direction:column;gap:2px;margin-top:auto;padding-top:6px;border-top:1px solid rgba(255,255,255,.07)}.cat .cnt b{font-family:Outfit,sans-serif;font-size:30px;line-height:1.1}.cat .cnt span{font-size:13px;color:var(--mute)}
-@media(min-width:1100px){.grid4{grid-template-columns:repeat(6,1fr)}}
+@media(min-width:900px){.grid4{grid-template-columns:repeat(3,1fr)}}
+.grid4 .cat.hc .sub{min-height:calc(2 * 1.4em)}.grid4 .cat.hc header{flex-direction:row;align-items:center;gap:14px}.grid4 .cat.hc .cnt{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:8px}.grid4 .cat.hc .cnt span:last-child{flex-basis:100%}
 .cat ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
 .cat li a{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;line-height:1.35;padding:9px 0;border-top:1px solid rgba(255,255,255,.07);color:var(--ink);text-decoration:none;font-size:15px}
 .cat li a:hover{color:var(--gold)}
 .st{flex:none;width:9px;height:9px;border-radius:50%;margin-top:7px;border:1.5px solid rgba(255,255,255,.28)}.st.ok{background:var(--din);border-color:var(--din);box-shadow:0 0 8px var(--din)}.st.go{background:var(--gold);border-color:var(--gold)}
 #app.wide{max-width:none;padding:0 max(3vw,16px)}
-.ezchips{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:10px;margin:4px 0 8px}@media(max-width:1350px){.ezchips{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}}
-.ezchips button{position:relative;display:flex;font:inherit;text-align:left;padding:0;border-radius:12px;border:1px solid color-mix(in srgb,var(--z) 45%,transparent);border-top:3px solid var(--z);background:linear-gradient(160deg,color-mix(in srgb,var(--z) 22%,transparent),rgba(10,16,26,.9) 75%);color:var(--ink);cursor:pointer;transition:transform .2s,box-shadow .2s,border-color .2s}
-.ezchips button:hover{transform:translateY(-3px);border-color:var(--z);box-shadow:0 10px 26px -10px var(--z)}
-.ezchips .zr{display:flex;flex-direction:column-reverse;align-items:flex-start;justify-content:flex-end;gap:2px;padding:10px 12px 12px;width:100%}.ezchips .zn{font-size:13.5px;line-height:1.2;font-weight:500}.ezchips b{font-family:Outfit,sans-serif;font-size:24px;line-height:1.1;color:var(--z)}
 .zth{position:relative;display:block;overflow:hidden;background:#0a1220}.zth img{position:absolute;max-width:none;filter:saturate(1.25) brightness(1.25) contrast(1.05)}
 .zth i{position:absolute;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:var(--z);box-shadow:0 0 0 2px rgba(0,0,0,.5),0 0 10px var(--z)}
 .ezone{margin-top:40px;position:relative}
@@ -161,20 +158,12 @@ a.ezban:hover>.zth img{transform:scale(1.04)}.ezban>.zth img{transition:transfor
 .ecards{display:block}.ecardg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
 @media(min-width:1500px){#app.wide .ecardg{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
 .zback{margin-left:auto;color:var(--gold);font-size:14px;text-decoration:none;align-self:center}
-.etabs{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin:6px 0 18px}
-.etab{display:flex;align-items:center;gap:12px;text-align:left;padding:14px 16px;background:var(--panel);border:1px solid var(--line);border-bottom:3px solid transparent;color:var(--ink);font:inherit;cursor:pointer;transition:background .2s,border-color .2s,transform .2s}
-.etab:hover{transform:translateY(-2px);border-color:var(--c)}
-.etab[aria-selected="true"]{border-color:var(--c);border-bottom-color:var(--c);background:linear-gradient(180deg,color-mix(in srgb,var(--c) 22%,transparent),var(--panel))}
-.etab .chip{flex:none;width:38px;height:38px}
-.etab .tx{display:flex;flex-direction:column;gap:3px;min-width:0}.etab b{font-family:Outfit,sans-serif;font-size:16px;line-height:1.15}.etab small{font-size:12.5px;color:var(--mute)}
 .etbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px}.etbar .legend{margin:0}.etsub{font-size:14px;color:var(--soft)}
 .ecard{position:relative;display:flex;flex-direction:column;gap:4px;padding:14px 30px 14px 16px;background:var(--panel);border:1px solid rgba(255,255,255,.08);border-left:3px solid color-mix(in srgb,var(--c) 45%,transparent);color:var(--ink);text-decoration:none;font-size:15px;line-height:1.3;transition:border-color .2s,transform .2s}
 .ecard:hover{transform:translateY(-2px);border-color:var(--c);color:var(--gold)}
 .ecard.pub{border-left-color:var(--c);background:linear-gradient(90deg,color-mix(in srgb,var(--c) 14%,transparent),var(--panel) 60%)}
 .ecard small{font-size:12px;color:var(--mute)}.ecard .st{position:absolute;top:10px;right:12px}
 .ecards .empty{color:var(--mute)}
-@media(max-width:900px){.etabs{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
-@media(max-width:560px){.etabs{display:flex;overflow-x:auto;scrollbar-width:none}.etab{flex:none}}
 .legend{display:flex;gap:18px;font-size:13px;color:var(--mute);margin:-6px 0 16px}.legend span{display:inline-flex;align-items:center;gap:7px}.legend .st{margin:0}
 .ephead{padding:56px 0 28px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end}
 .ephead .k{color:var(--gold);font-size:14px;font-weight:500}.ephead h1{font-size:clamp(38px,5vw,56px);font-weight:800;margin:8px 0 10px}.ephead p{color:var(--soft);max-width:680px;margin:0;font-size:17px}
@@ -284,14 +273,13 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:7
 .bsq{max-width:980px;margin:40px auto 80px}.bsub{color:#B9B2A3;margin:6px 0 26px}
 .bfield{display:flex;align-items:center;gap:14px;padding:0 24px;height:66px;border:1px solid rgba(245,196,81,.55);border-radius:999px;background:#0E1823;color:var(--gold)}
 .bfield input{flex:1;height:100%;background:none;border:0;outline:0;color:var(--ink);font-size:20px}
-.bfilt{margin:22px 0 10px;align-items:center}.bfilt button{border-radius:999px}.bpub{margin-left:auto;font-size:14px;color:#B9B2A3;display:flex;gap:8px;align-items:center}
 .bcount{color:#9A9384;font-size:14px;margin:14px 0}
 .bres{display:grid;gap:10px}
 .bitem{display:grid;grid-template-columns:150px 1fr auto;grid-template-rows:auto auto;column-gap:18px;align-items:center;padding:14px 20px;border:1px solid var(--line);border-left:4px solid var(--c);border-radius:10px;background:rgba(255,255,255,.03);color:var(--ink);text-decoration:none;transition:background .2s}
 .bitem:hover{background:rgba(255,255,255,.07)}.bitem .ct{grid-row:1/3;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--c)}
 .bitem b{font:600 18px Outfit,sans-serif}.bitem small{grid-column:2;color:#9A9384;font-size:13px}
 .bitem .bst{grid-row:1/3;grid-column:3;font-size:13px;color:#7F796C;white-space:nowrap}.bitem.pub .bst{color:var(--gold);font-weight:600}
-@media(max-width:700px){.bitem{grid-template-columns:1fr auto}.bitem .ct{grid-row:auto}.bitem small{grid-column:1}}
+@media(max-width:700px){.bitem{grid-template-columns:1fr auto;padding:12px 14px;row-gap:2px}.bitem .ct{grid-row:1;grid-column:1;font-size:11px}.bitem b{grid-row:2;grid-column:1;font-size:16px}.bitem small{grid-row:3;grid-column:1}.bitem .bst{grid-row:1/4;grid-column:2}}
 .search input{height:48px;border-radius:999px;padding:0 22px}
 nav.fade{will-change:opacity,transform;transition:opacity .18s linear,transform .18s linear}
 @media(max-width:820px){.nav .links{grid-column:1/-1;grid-row:2;justify-content:flex-start}.nav .sbtn{grid-column:2;grid-row:1}.links a{padding:9px 13px;font-size:14.5px}.links a span{display:inline}.nav .logo{font-size:20px}}
@@ -329,7 +317,6 @@ nav.fade{will-change:opacity,transform;transition:opacity .18s linear,transform 
 .mddp button.on i{background:var(--c,#F5C451)}.mddp button.on i::after{content:"";width:4px;height:8px;border:solid #0B121B;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
 .mddp button.on{color:var(--ink)}.mddp [data-mall]{border-bottom:1px solid var(--line);border-radius:7px 7px 0 0;margin-bottom:2px}
 .mwrap .mcount{position:absolute;left:14px;bottom:12px;z-index:6;margin:0;padding:6px 12px;border-radius:999px;background:rgba(8,12,20,.8);border:1px solid var(--line);font-size:12.5px;color:#cfc6b2;pointer-events:none}
-@media (max-width:760px){.mbar{grid-template-columns:1fr}}
 
 /* Menú en una sola fila (Adrià 2026-12-13): logo, botones repartidos a lo largo y lupa, todo a la misma altura */
 @media (min-width:1100px){
@@ -440,10 +427,6 @@ body.eshome footer{margin-top:0}
 .lt{--lbl:150px}
 .lt .lt-hd{padding:18px 0 10px}.lt .lt-hd .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.lt .lt-hd h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.lt .lt-hd p{font-size:13px;max-width:900px;color:var(--soft);margin:0}
 .lt-bar{display:flex;gap:12px;align-items:center;padding:10px 12px;margin:0 0 10px;border:1px solid rgba(245,196,81,.35);border-radius:12px;background:rgba(10,16,28,.78)}
-.lt-cats{flex:1;display:grid;grid-template-columns:repeat(8,1fr);gap:8px}
-.lt-cats button{justify-content:center;white-space:nowrap;min-width:0;font:500 13px Inter,sans-serif;padding:9px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--ink);cursor:pointer;display:flex;gap:7px;align-items:center}
-.lt-cats button i{width:9px;height:9px;border-radius:50%;background:var(--c)}
-.lt-cats button.off{background:transparent;border-color:rgba(255,255,255,.14);color:var(--mute)}.lt-cats button svg{color:var(--c);flex:none}.lt-cats button.off svg{color:var(--mute)}.lt-cats button.off i{background:transparent;box-shadow:inset 0 0 0 1.5px var(--mute)}
 .lt-pub{font-size:12.5px;color:var(--soft);display:flex;gap:6px;align-items:center;cursor:pointer}
 .lt-zoom{flex:none;display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .lt-zoom button{background:rgba(11,18,27,.8);color:var(--ink);border:0;min-width:40px;padding:9px 12px;font:600 13px Outfit,sans-serif;cursor:pointer}.lt-zoom button+button{border-left:1px solid var(--line)}.lt-zoom button:hover{background:rgba(245,196,81,.14)}
@@ -503,8 +486,7 @@ body.eshome footer{margin-top:0}
 .lt-fav svg{flex:none}.lt-fav.on{background:rgba(245,196,81,.16)}
 .lt-card .acts{display:flex;flex-wrap:wrap;gap:8px}.lt-card .btn{min-height:36px;padding:0 14px;border-radius:8px;font-size:13px}
 .lt-card .prep{font-size:12px;color:var(--mute);align-self:center}
-@media(max-width:1280px){.lt-bar{flex-wrap:wrap}.lt-cats{grid-template-columns:repeat(4,1fr);flex-basis:100%}}
-@media(max-width:700px){.lt-cats{grid-template-columns:repeat(2,1fr)}.lt{--lbl:92px}.lt-lab{font-size:11.5px;padding:8px 6px 8px 10px}.lt-zoom{margin-left:0}.lt-card{bottom:8px;left:8px;right:8px;width:auto}}
+@media(max-width:700px){.lt{--lbl:92px}.lt-lab{font-size:11.5px;padding:8px 6px 8px 10px}.lt-card{bottom:8px;left:8px;right:8px;width:auto}}
 body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .lt-dur{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}.lt-dur div:first-child{grid-column:1/-1}.lt-dur div{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:9px;padding:7px 10px}.lt-dur span{display:block;font:600 10px Outfit,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}.lt-dur b{font:600 13px Inter,sans-serif;color:#fff}
 .favh{display:flex;align-items:center;gap:8px;font:600 20px Outfit,sans-serif;margin:28px 0 12px}.favh small{color:var(--mute);font:400 14px Inter,sans-serif}
@@ -517,21 +499,11 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .mlhd .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
 .mlhd h1{font-size:clamp(34px,4.4vw,54px);margin:8px 0 10px}
 .mlhd p{color:#cfc6b2;max-width:760px;margin:0}
-.mltipos{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:10px;margin:26px 0 14px}
-.mlt{display:flex;align-items:center;gap:10px;padding:11px 12px;border:1px solid rgba(255,255,255,.09);border-radius:12px;background:rgba(11,18,27,.72);color:var(--ink);text-decoration:none;font:500 14px Inter,sans-serif;transition:border-color .2s,background .2s,transform .2s}
-.mlt:hover{border-color:var(--t);color:var(--ink);transform:translateY(-2px)}
-.mlt .ic{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:9px;background:color-mix(in srgb,var(--t) 18%,transparent);color:var(--t)}
-.mlt span{flex:1;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mlt b{font:600 13px Outfit,sans-serif;color:var(--mute)}
-.mlt.on{border-color:var(--t);background:color-mix(in srgb,var(--t) 14%,rgba(11,18,27,.9))}
-.mlt.on b{color:var(--t)}
-.mlt.cero{opacity:.45}
 .mlbar{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:12px 18px;padding:12px 16px;margin-bottom:26px;border:1px solid rgba(245,196,81,.35);border-radius:12px;background:rgba(10,16,28,.78)}
 .mlbar select,.mlbar input{flex:1;min-width:0;border:1px solid var(--line);background:rgba(11,18,27,.85);color:var(--ink);padding:9px 14px;border-radius:10px;font-size:14px}
 .mlbar select{padding-right:34px;cursor:pointer;appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23F5C451' stroke-width='1.8'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 13px center}
 .mlbar select option{background:#0E1726}
 .mlbar input::placeholder{color:var(--mute)}
-@media (max-width:760px){.mlbar{grid-template-columns:1fr}}
 .mlsec{margin:0 0 44px}
 .mlsh{display:flex;align-items:center;gap:12px;margin:0 0 16px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.08)}
 .mlsh .ic{color:var(--t)}
@@ -582,7 +554,6 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .mlnota{font-size:12.5px;color:#9A9384;margin:30px 0 60px}
 .doc .flash{animation:mlflash 2.4s ease}
 @keyframes mlflash{0%,35%{background:rgba(245,196,81,.35);box-shadow:0 0 0 8px rgba(245,196,81,.35)}100%{background:transparent;box-shadow:0 0 0 8px transparent}}
-@media (max-width:560px){.mltipos{grid-template-columns:1fr 1fr;gap:8px}.mlt{padding:8px;gap:8px;font-size:13px}.mlt .ic{width:28px;height:28px}}
 /* Juegos (#juegos) */
 .jg-hub{padding:46px 0 14px}
 .jg-k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
@@ -630,12 +601,6 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .jg-exp{margin-top:16px;padding:14px 16px;border-left:3px solid var(--t);border-radius:0 12px 12px 0;background:rgba(255,255,255,.04);font-size:14.5px;line-height:1.55;color:#ddd5c4}
 .jg-exp b.ok{color:#4fd29b}.jg-exp b.ko{color:#ff8a6a}
 .jg-exp a{color:var(--t);font-weight:600;text-decoration:none;white-space:nowrap}
-.jg-sel{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
-.jg-chip{padding:9px 15px;border:1px solid rgba(255,255,255,.12);border-radius:999px;background:rgba(11,18,27,.75);color:var(--ink);font:500 14px Inter,sans-serif;cursor:pointer}
-.jg-chip:hover{border-color:var(--t)}
-.jg-chip.on{background:var(--t);border-color:var(--t);color:#0B121B}
-.jg-chip:disabled{opacity:.35;cursor:default}
-.jg-chip small{opacity:.7;margin-left:4px}
 .jg-end{text-align:center;padding:46px 22px}
 .jg-end .big{font:700 clamp(48px,7vw,76px)/1 Outfit,sans-serif;color:var(--t)}
 .jg-end .big small{font-size:.4em;color:var(--mute);font-weight:500}
@@ -747,6 +712,49 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .nav .nddp a.on{background:rgba(245,196,81,.16);border-color:transparent;color:var(--gold)}.nav .nddp a.on svg{color:var(--gold)}
 @media (min-width:1100px) and (max-width:1320px){.nav .nddb svg:not(.chev){display:none}}
 /* === fin menú por grupos === */
+
+/* === barra de filtros única (Adrià 2026-12-14): todos los menús menos el principal ===
+   Recuadro oscuro con borde fino dorado, etiquetas pequeñas en dorado, apartados como botones redondeados
+   con su punto de color y las opciones extra a la derecha. Clases: .fbar (y .mbar .lt-bar .mlbar .jg-sel),
+   .mgrp + .mlab (grupo con etiqueta), .fb-ps (fila de botones), .fb-p (botón; .on activo), .fb-x (extras). */
+.fbar,.mbar,.lt-bar,.mlbar,.jg-sel{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding:10px 14px;margin:0 0 16px;border:1px solid rgba(245,196,81,.35);border-radius:12px;background:rgba(10,16,28,.78);box-sizing:border-box}
+.mbar .mgrp:has(select),.mlbar .mgrp:has(select),.mlbar .mgrp:has(input){flex:1 1 230px}
+.mgrow{flex:1 1 420px;min-width:0}
+.fb-ps{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.fb-p{flex:none;display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:transparent;color:var(--soft);font:500 13px/1.2 Inter,sans-serif;cursor:pointer;white-space:nowrap;text-decoration:none;user-select:none;transition:background .15s,border-color .15s,color .15s}
+.fb-p i{width:9px;height:9px;border-radius:50%;background:var(--c,#F5C451);flex:none}
+.fb-p b{font:600 12px Outfit,sans-serif;color:var(--mute);margin-left:1px}
+.fb-p svg{flex:none;color:var(--c,#F5C451)}
+.fb-p:hover{border-color:color-mix(in srgb,var(--c,#F5C451) 65%,transparent);color:var(--ink)}
+.fb-p.on{background:color-mix(in srgb,var(--c,#F5C451) 18%,transparent);border-color:color-mix(in srgb,var(--c,#F5C451) 60%,transparent);color:var(--ink)}
+.fb-p.on b{color:var(--c,#F5C451)}
+.fb-p.cero,.fb-p:disabled{opacity:.4}.fb-p:disabled{cursor:default}
+.fb-x{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-left:auto}
+.fb-x .fb-p{padding:6px 11px;font-size:12.5px;--c:#F5C451}
+.fb-x .fb-p:not(.on) i{background:transparent;box-shadow:inset 0 0 0 1.5px var(--mute)}
+.fb-x .fb-p:not(.on) svg{color:var(--mute)}
+.bpub input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.bpub:has(input:checked){background:color-mix(in srgb,#F5C451 18%,transparent);border-color:color-mix(in srgb,#F5C451 60%,transparent);color:var(--ink)}
+.bpub:has(input:checked) i{background:#F5C451;box-shadow:none}
+.bpub:has(input:focus-visible),.fb-p:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.lt-cats{display:contents}
+.lt-zoom button{padding:7px 12px}
+.ebar{margin:6px 0 14px}
+.ezg:empty{display:none}
+.jg-sel{margin:0 0 18px}
+.jg-chip{--c:var(--t)}
+.jg-panel .jg-sel{border:0;background:none;padding:0;margin:14px 0 0}
+.favf{margin:22px 0 4px}
+@media (max-width:760px){
+ .fbar,.mbar,.lt-bar,.mlbar,.jg-sel{gap:10px;padding:10px 12px}
+ .mgrp.mgrow{flex:1 1 100%;flex-direction:column;align-items:stretch;gap:6px}
+ .mgrow .fb-ps{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px;margin-right:-12px;padding-right:12px}
+ .mgrow .fb-ps::-webkit-scrollbar{display:none}
+ .mbar .mgrp:has(select),.mlbar .mgrp:has(select),.mlbar .mgrp:has(input){flex:1 1 100%}
+ .mlab{min-width:76px}
+ .fb-x{margin-left:0;flex:1 1 100%}
+}
+/* === fin barra de filtros única === */
 </style>
 </head>
 <body>
@@ -828,7 +836,7 @@ function home(mode){
     const yrs=[a,...E.map(e=>e.y1)],ticks=yrs.map((y,j)=>{const p=(y-a)/T*100;return `<span style="left:${p.toFixed(2)}%" class="${j===0?"t0":j===yrs.length-1?"t1":""}">${fy(y)}</span>`}).join("");
     return `<span class="ruler${one?" one":""}"><span class="rbar">${segs}<i class="ph"></i></span><span class="ticks">${ticks}</span></span>`};
   const eps=AG.map((g,i)=>`<div class="ep" role="button" tabindex="0" data-i="${i}" data-go="${g.ep.length===1?"#epoca-"+(g.ep[0]+1):""}" aria-label="${esc(g.n)}, ${esc(g.d)}"><span class="dot"></span><span class="lbl"><span class="r">Edad ${ROM[i]}</span><span class="n">${esc(g.n)}</span><span class="d">${esc(g.d)}</span>${ruler(g)}</span></div>`).join("");
-  const cats=Object.keys(CATS).map(k=>{const p=prog(D.items.filter(x=>x.c===k));const C=CATS[k];return `<div class="cat hc" style="border-top:4px solid ${C.c}"><header><div class="chip" style="background:${C.c}">${icon(k)}</div><div><h3>${C.n}</h3><div class="sub">${C.s}</div></div></header><div class="cnt"><b style="color:${C.l}">${p.tot.toLocaleString("es-ES")}</b><span>documentos previstos</span><span><b style="font-size:15px;color:${C.l}">${p.done}</b> publicados</span></div><div class="bar"><i style="width:${p.pct}%;background:${C.c}"></i></div></div>`}).join("");
+  const cats=Object.keys(CATS).map(k=>{const p=prog(D.items.filter(x=>x.c===k));const C=CATS[k];return `<div class="cat hc" style="border-top:4px solid ${C.c}"><header><div class="chip" style="background:${C.c}">${icon(k)}</div><div><h3>${C.n}</h3><div class="sub">${C.s}</div></div></header><div class="cnt"><b style="color:${C.l}">${p.tot.toLocaleString("es-ES")}</b><span>${pl(p.tot,"documento previsto","documentos previstos")}</span><span><b style="font-size:15px;color:${C.l}">${p.done}</b> ${pl(p.done,"publicado","publicados")}</span></div><div class="bar"><i style="width:${p.pct}%;background:${C.c}"></i></div></div>`}).join("");
   const HERO=`<section class="portada" id="sec-inicio"><div class="pimg" aria-hidden="true"></div><div class="pimg" aria-hidden="true"></div><div class="pin"><div class="k">Biblioteca de historia universal</div><h1>Toda la historia de la humanidad, <span class="grad">época a época</span></h1><p>Civilizaciones, personajes, batallas y dinastías desde las primeras ciudades sumerias hasta hoy, explicadas desde cero y conectadas entre sí.</p></div><div class="pcred">Ilustraciones de la portada creadas con IA</div></section>`;
   const STATS=`<div class="stats"><div><b>${(D.ages||[]).length}</b>edades</div><div><b>${D.epochs.length}</b>épocas</div><div><b>${all.tot}</b>documentos previstos</div><div><b>${all.done}</b>publicados</div></div>`;
   document.body.classList.toggle("eshome",mode!=="epocas"&&mode!=="progreso");
@@ -1024,18 +1032,19 @@ function epoch(i){
   const e=D.epochs[i];if(!e)return home();
   const keys=Object.keys(CATS),by={};keys.forEach(k=>by[k]=D.items.filter(x=>x.e===i&&x.c===k));
   if(!by[EPTAB]||!by[EPTAB].length)EPTAB=keys.find(k=>by[k].length)||keys[0];
-  const tabs=keys.map(k=>{const C=CATS[k],n=by[k].length,ok=by[k].filter(x=>x.s===2).length;return `<button class="etab" role="tab" data-k="${k}" style="--c:${C.c};--l:${C.l}" aria-selected="${k===EPTAB}"><span class="chip" style="background:${C.c}">${icon(k)}</span><span class="tx"><b>${C.n}</b><small>${n} documentos${ok?` · ${ok} publicados`:""}</small></span></button>`}).join("");
+  const tabs=keys.map(k=>{const C=CATS[k],n=by[k].length,ok=by[k].filter(x=>x.s===2).length;return `<button class="etab fb-p${k===EPTAB?" on":""}${n?"":" cero"}" role="tab" data-k="${k}" style="--c:${C.c}" aria-selected="${k===EPTAB}" title="${n} ${pl(n,"documento","documentos")}${ok?` · ${ok} ${pl(ok,"publicado","publicados")}`:""}"><i></i>${C.n}<b>${n}</b></button>`}).join("");
   const prev=i>0?`<a href="#epoca-${i}" aria-label="Época anterior">←</a>`:"",next=i<D.epochs.length-1?`<a href="#epoca-${i+2}" aria-label="Época siguiente">→</a>`:"";
-  app.innerHTML=`<section class="ephead"><div><div class="k">${esc(((D.ages||[]).find(g=>g.ep.includes(i))||{n:""}).n)} · Época ${ROM[i]} · ${esc(e.d)}</div><h1>${esc(e.n)}</h1><p>${esc(e.x)}</p></div><div class="pn">${prev}${next}</div></section><div class="etabs" role="tablist">${tabs}</div><div class="etbar"><div class="etsub" id="etsub"></div><div class="legend"><span><span class="st ok"></span>Publicado</span><span><span class="st"></span>Pendiente</span></div></div><div class="ecards" id="ecards" role="tabpanel"></div>`;
+  app.innerHTML=`<section class="ephead"><div><div class="k">${esc(((D.ages||[]).find(g=>g.ep.includes(i))||{n:""}).n)} · Época ${ROM[i]} · ${esc(e.d)}</div><h1>${esc(e.n)}</h1><p>${esc(e.x)}</p></div><div class="pn">${prev}${next}</div></section><div class="fbar ebar"><div class="mgrp mgrow"><span class="mlab">Apartado</span><div class="etabs fb-ps" role="tablist">${tabs}</div></div><div class="mgrp mgrow ezg" id="ezg"></div></div><div class="etbar"><div class="etsub" id="etsub"></div><div class="legend"><span><span class="st ok"></span>Publicado</span><span><span class="st"></span>Pendiente</span></div></div><div class="ecards" id="ecards" role="tabpanel"></div>`;
   const draw=()=>{const C=CATS[EPTAB],its=by[EPTAB];
-    app.querySelectorAll(".etab").forEach(b=>b.setAttribute("aria-selected",b.dataset.k===EPTAB));
+    app.querySelectorAll(".etab").forEach(b=>{b.setAttribute("aria-selected",b.dataset.k===EPTAB);b.classList.toggle("on",b.dataset.k===EPTAB)});
     document.getElementById("etsub").innerHTML=`<b style="color:${C.c}">${C.n}</b> · ${esc(C.s)}`;
     const box=document.getElementById("ecards");box.style.setProperty("--c",C.c);
     const card=it=>`<a class="ecard${it.s===2?" pub":""}" href="#doc-${it.id}"><span class="nm">${esc(it.t)}</span>${it.f?`<small>${esc(it.f)}</small>`:""}${st(it)}</a>`;
     const G=ZORD.map(z=>[z,its.filter(x=>(x.z||"X")===z)]).filter(g=>g[1].length);
-    box.innerHTML=its.length?`<div class="ezchips" style="--n:${G.length}">${G.map(([z,L])=>`<button data-z="${z}" style="--z:${ZCOL[z]}"><span class="zr"><span class="zn">${esc(ZONAS[z].n)}</span><b>${L.length}</b></span></button>`).join("")}</div>`+G.map(([z,L])=>{const Z=ZONAS[z],np=L.filter(x=>x.s===2).length,tag=Z.v?"a":"div";return `<section class="ezone" id="z-${z}" style="--z:${ZCOL[z]}"><button class="ezup" type="button" title="Volver a todas las zonas">↑ Todas las zonas</button><${tag} class="ezban"${Z.v?` href="#mapa/${z}/${i}" title="Ver ${esc(Z.n)} en el mapa"`:""}><div class="ezinfo"><span class="ezk">${GLOBE} Zona del mundo</span><h3>${esc(Z.n)}</h3><span class="ezc"><b>${L.length}</b> documentos${np?` · <b>${np}</b> publicados`:""}</span>${Z.v?`<span class="ezmap">Ver en el mapa →</span>`:""}</div>${zthumb(z,L,2.6)}</${tag}><div class="ecardg">${L.map(card).join("")}</div></section>`}).join(""):`<p class="empty">Todavía no hay documentos en este apartado.</p>`;
-    box.querySelectorAll(".ezup").forEach(b=>b.onclick=()=>{const t=box.querySelector(".ezchips");if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-90,behavior:"smooth"})});
-    box.querySelectorAll(".ezchips button").forEach(b=>b.onclick=()=>{const t=document.getElementById("z-"+b.dataset.z);if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-20,behavior:"smooth"})})};
+    document.getElementById("ezg").innerHTML=G.length?`<span class="mlab">Zona</span><div class="fb-ps ezchips">${G.map(([z,L])=>`<button class="fb-p" data-z="${z}" style="--c:${ZCOL[z]}"><i></i>${esc(ZONAS[z].n)}<b>${L.length}</b></button>`).join("")}</div>`:"";
+    box.innerHTML=its.length?G.map(([z,L])=>{const Z=ZONAS[z],np=L.filter(x=>x.s===2).length,tag=Z.v?"a":"div";return `<section class="ezone" id="z-${z}" style="--z:${ZCOL[z]}"><button class="ezup" type="button" title="Volver a todas las zonas">↑ Todas las zonas</button><${tag} class="ezban"${Z.v?` href="#mapa/${z}/${i}" title="Ver ${esc(Z.n)} en el mapa"`:""}><div class="ezinfo"><span class="ezk">${GLOBE} Zona del mundo</span><h3>${esc(Z.n)}</h3><span class="ezc"><b>${L.length}</b> ${pl(L.length,"documento","documentos")}${np?` · <b>${np}</b> ${pl(np,"publicado","publicados")}`:""}</span>${Z.v?`<span class="ezmap">Ver en el mapa →</span>`:""}</div>${zthumb(z,L,2.6)}</${tag}><div class="ecardg">${L.map(card).join("")}</div></section>`}).join(""):`<p class="empty">Todavía no hay documentos en este apartado.</p>`;
+    box.querySelectorAll(".ezup").forEach(b=>b.onclick=()=>{const t=document.querySelector(".ebar");if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-20,behavior:"smooth"})});
+    document.querySelectorAll(".ezchips button").forEach(b=>b.onclick=()=>{const t=document.getElementById("z-"+b.dataset.z);if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-20,behavior:"smooth"})})};
   app.querySelector(".etabs").addEventListener("click",ev=>{const b=ev.target.closest(".etab");if(b){EPTAB=b.dataset.k;draw();b.scrollIntoView({inline:"nearest",block:"nearest",behavior:"smooth"})}});
   draw();
 }
@@ -1113,8 +1122,8 @@ function mapa(zz,ze){
   const ALL=D.items.filter(x=>x.g);const SHOW=x=>MF[x.c]||(MEP>=0&&!Object.values(MF).some(Boolean));let MF={civ:0,ciu:0,per:0,acc:0,din:0,rel:0},MPEND=1,MEP=-1;const LV=[2048,4096,8192,16384,32768,65536],KMAX=64,AV={4:new Set("0_1 0_2 0_3 0_4 0_5 10_1 10_2 10_3 10_4 10_5 10_6 11_1 11_2 11_3 11_4 11_5 11_6 12_1 12_2 12_3 12_4 12_6 13_1 13_2 13_3 13_4 13_5 13_6 14_1 14_2 14_3 14_4 14_5 14_6 15_1 15_3 15_4 15_5 15_6 1_1 1_3 1_4 1_5 2_1 2_2 2_3 2_5 3_1 3_2 3_3 3_4 3_5 4_1 4_2 4_3 4_4 4_5 4_6 5_1 5_2 5_3 5_4 5_5 5_6 6_1 6_2 6_3 6_4 6_5 6_6 7_1 7_2 7_3 7_4 7_5 8_1 8_2 8_3 8_4 8_5 8_6 9_1 9_2 9_3 9_4 9_5 9_6".split(" ")),5:new Set("10_10 10_6 10_7 10_8 10_9 11_1 11_10 11_3 13_0 14_2 14_5 14_6 14_7 15_2 15_3 15_4 15_5 15_6 15_7 16_2 16_3 16_4 16_5 16_6 16_7 17_2 17_3 17_4 17_5 17_6 17_7 18_2 18_3 18_4 18_5 18_6 18_7 19_2 19_3 19_4 19_5 19_6 19_7 19_8 1_2 20_2 20_3 20_4 20_5 20_6 20_7 21_2 21_3 21_4 21_5 21_6 22_2 22_3 22_4 22_5 22_6 22_7 23_2 23_3 23_4 23_5 23_6 23_7 24_2 24_3 24_4 24_5 24_6 24_7 25_2 25_3 25_4 25_5 25_6 25_7 26_3 26_4 26_5 26_6 26_7 27_2 27_3 27_4 27_5 27_6 28_3 28_4 28_5 28_6 28_8 30_9 5_3 6_4 6_5 6_6 6_7 7_4 7_5 7_6 7_7 7_8 8_10 8_3 8_4 8_5 8_6 8_7 8_8 9_10 9_2 9_4 9_5 9_6 9_7 9_8 9_9".split(" "))};
   const V={mundo:[-180,180,85,-60],oriente:[18,72,44,18]};const ZZ=ZONAS[zz]&&ZONAS[zz].v?zz:null;if(ZZ)V["z"+ZZ]=ZONAS[ZZ].v;const ZE=ZZ&&D.epochs[ze]?ze:null;
   const ZOPT=Object.entries(ZONAS).filter(([z,Z])=>Z.v).map(([z,Z])=>`<option value="z${z}">${esc(Z.n)}</option>`).join("");V.oriente=V.oriente;Object.entries(ZONAS).forEach(([z,Z])=>{if(Z.v)V["z"+z]=Z.v});
-  app.innerHTML=`<div class="mstage"><div class="mhd"><div class="k">Mapa</div><h1>Dónde ocurrió</h1><p>Elige una zona, una época y los apartados que quieras ver. Pasa el ratón por un punto para ver su nombre y acércate para ver más detalle.</p>${ZE!==null?`<a class="zback" href="#epoca-${ZE+1}">← Volver a ${esc(D.epochs[ZE].n)}</a>`:""}</div><div class="mbar"><label class="mgrp"><span class="mlab">Zona</span><select id="mzona" aria-label="Zona"><option value="mundo">Mundo entero</option><option value="oriente">Oriente Próximo y Mediterráneo</option>${ZOPT}</select></label><label class="mgrp"><span class="mlab">Época</span><select id="mep" aria-label="Época"><option value="-1">Todas las épocas</option>${D.epochs.map((e,i)=>ALL.some(x=>x.e===i)?`<option value="${i}">${esc(e.n)}</option>`:"").join("")}</select></label><div class="mgrp mdd" id="mdd"><span class="mlab">Apartados</span><button type="button" class="mddb" id="mddb" aria-haspopup="true" aria-expanded="false"><span id="mddt">Elige apartados</span></button><div class="mddp" id="mddp"><button type="button" data-mall="1"><i></i>Todos</button>${["civ","ciu","per","acc","din","rel"].map(c=>`<button type="button" data-mc="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div></div><div class="mwrap"><div class="mapw" id="mapw"><div class="mapi" id="mapi"><img class="nb" src="tiles/base.jpg" alt="Mapamundi"></div><div class="mtl" id="mtl"></div><div class="mpts" id="mpts"></div><canvas class="mcv" id="mcv"></canvas><div class="mtip" id="mtip"></div></div><span class="mcount" id="mcount"></span></div></div><div id="mrel"></div><p style="font-size:12px;color:#9A9384;margin:0 0 60px">Mapa base: Natural Earth (dominio público). Ubicaciones aproximadas del centro de cada civilización.</p>`;
-  {const dd=document.getElementById("mdd"),bt=document.getElementById("mddb");bt.onclick=e=>{e.stopPropagation();const o=dd.classList.toggle("open");bt.setAttribute("aria-expanded",o)};document.getElementById("mddp").addEventListener("click",e=>e.stopPropagation());document.addEventListener("click",()=>{dd.classList.remove("open");bt.setAttribute("aria-expanded","false")});document.getElementById("mzona").onchange=e=>set(e.target.value)}
+  app.innerHTML=`<div class="mstage"><div class="mhd"><div class="k">Mapa</div><h1>Dónde ocurrió</h1><p>Elige una zona, una época y los apartados que quieras ver. Pasa el ratón por un punto para ver su nombre y acércate para ver más detalle.</p>${ZE!==null?`<a class="zback" href="#epoca-${ZE+1}">← Volver a ${esc(D.epochs[ZE].n)}</a>`:""}</div><div class="mbar"><label class="mgrp"><span class="mlab">Zona</span><select id="mzona" aria-label="Zona"><option value="mundo">Mundo entero</option><option value="oriente">Oriente Próximo y Mediterráneo</option>${ZOPT}</select></label><label class="mgrp"><span class="mlab">Época</span><select id="mep" aria-label="Época"><option value="-1">Todas las épocas</option>${D.epochs.map((e,i)=>ALL.some(x=>x.e===i)?`<option value="${i}">${esc(e.n)}</option>`:"").join("")}</select></label><div class="mgrp mgrow" id="mdd"><span class="mlab">Apartados</span><div class="fb-ps" id="mddp"><button type="button" class="fb-p" data-mall="1" style="--c:#F5C451"><i></i>Todos</button>${["civ","ciu","per","acc","din","rel"].map(c=>`<button type="button" class="fb-p" data-mc="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div></div><div class="mwrap"><div class="mapw" id="mapw"><div class="mapi" id="mapi"><img class="nb" src="tiles/base.jpg" alt="Mapamundi"></div><div class="mtl" id="mtl"></div><div class="mpts" id="mpts"></div><canvas class="mcv" id="mcv"></canvas><div class="mtip" id="mtip"></div></div><span class="mcount" id="mcount"></span></div></div><div id="mrel"></div><p style="font-size:12px;color:#9A9384;margin:0 0 60px">Mapa base: Natural Earth (dominio público). Ubicaciones aproximadas del centro de cada civilización.</p>`;
+  {document.getElementById("mzona").onchange=e=>set(e.target.value)}
   const mw=document.getElementById("mapw"),mi=document.getElementById("mapi");let k=1,tx=0,ty=0,drag=null,moved=0;
   mw.insertAdjacentHTML("beforeend",`<div class="mzb"><button data-z="1" aria-label="Acercar">+</button><button data-z="-1" aria-label="Alejar">−</button><button data-z="0" aria-label="Ver todo">⟲</button></div>`);
   const clamp=()=>{const W=mw.clientWidth,H=mw.clientHeight;k=Math.max(1,Math.min(KMAX,k));tx=Math.min(0,Math.max(W-W*k,tx));ty=Math.min(0,Math.max(H-H*k,ty))};
@@ -1200,7 +1209,7 @@ function linea(arg){
   const jump=arg!==undefined&&arg!==""&&!isNaN(parseInt(arg,10))?parseInt(arg,10):null;S.year=null;
   const yr=y=>y<0?`${-y} a. C.`:`${y} d. C.`,rng=x=>x.f||(x.y[0]===x.y[1]?yr(x.y[0]):`${yr(x.y[0])} – ${yr(x.y[1])}`);
   app.innerHTML=`<div class="tlstage lt"><section class="lt-hd"><div class="k">Línea del tiempo</div><h1>Qué pasaba a la vez en el mundo</h1><p>Cada fila es una región del mundo. Pulsa una barra para ver qué es, cuánto tiempo existió y abrir su ficha. Arrastra para moverte y usa Ctrl + rueda o los botones para acercar. Zona rayada: épocas aún sin fechas.</p></section>
-  <div class="lt-bar"><div class="lt-cats">${ORDC.map(c=>`<button data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}<button data-t="fav" class="lt-tg" style="--c:#F5C451">${STAR}Favoritos</button><button data-t="pub" class="lt-tg" style="--c:#F5C451"><i></i>Solo publicados</button></div><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
+  <div class="lt-bar"><div class="lt-cats"><div class="mgrp mgrow"><span class="mlab">Apartados</span><div class="fb-ps">${ORDC.map(c=>`<button class="fb-p" data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div><div class="fb-x"><button data-t="fav" class="fb-p lt-tg">${STAR}Favoritos</button><button data-t="pub" class="fb-p lt-tg"><i></i>Solo publicados</button></div></div><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
   <div class="lt-sb"><div class="lt-box" id="ltbox"></div><div class="lt-card" id="ltcard" hidden></div></div></div>`;
   document.body.classList.add("nofoot");
   {const sb=app.querySelector(".lt-sb"),fit=()=>{if(!document.body.contains(sb))return removeEventListener("resize",fit);sb.style.height=Math.max(380,innerHeight-(sb.getBoundingClientRect().top+scrollY)-14)+"px"};fit();addEventListener("resize",fit)}
@@ -1264,7 +1273,7 @@ function linea(arg){
   box.addEventListener("scroll",()=>{S.left=yAt(box.scrollLeft)},{passive:true});
   box.addEventListener("wheel",e=>{if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();const ax=evX(e)-box.scrollLeft;zoom(k*Math.exp(-e.deltaY*.0025),yAt(box.scrollLeft+ax),ax)},{passive:false});
   app.querySelector(".lt-zoom").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const z=b.dataset.z;if(z==="fit")zoom(kMin(),A0,0);else{const ax=S.year!==null&&(S.year-A0)*k>box.scrollLeft&&(S.year-A0)*k<box.scrollLeft+viewW()?(S.year-A0)*k-box.scrollLeft:viewW()/2;zoom(k*(z==="+"?1.6:1/1.6),yAt(box.scrollLeft+ax),ax)}});
-  const cats=app.querySelector(".lt-cats"),paintC=()=>cats.querySelectorAll("button").forEach(b=>b.classList.toggle("off",b.dataset.t?!S[b.dataset.t]:!S.cats.has(b.dataset.c)));
+  const cats=app.querySelector(".lt-cats"),paintC=()=>cats.querySelectorAll("button").forEach(b=>{const o=b.dataset.t?!S[b.dataset.t]:!S.cats.has(b.dataset.c);b.classList.toggle("off",o);b.classList.toggle("on",!o)});
   cats.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.t){S[b.dataset.t]=!S[b.dataset.t];paintC();const l=box.scrollLeft;draw();box.scrollLeft=l;panel();return}const c=b.dataset.c;if(S.cats.has(c)){if(S.cats.size>1)S.cats.delete(c)}else S.cats.add(c);paintC();const l=box.scrollLeft;draw();box.scrollLeft=l;panel()});
   paintC();
   // vista inicial: la Edad del Bronce, o la que había antes
@@ -1280,13 +1289,15 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-docfav]");
 function favoritos(){
   const F=favGet(),L=[...F].map(id=>byId[id]).filter(Boolean),ORD=["civ","ciu","per","acc","din","rel"],G=ORD.map(c=>[c,L.filter(x=>x.c===c).sort((a,b)=>a.e-b.e||(a.y?a.y[0]:0)-(b.y?b.y[0]:0))]).filter(g=>g[1].length);
   app.innerHTML=`<section class="bsq fav"><h1 class="sec">Favoritos</h1><p class="bsub">${L.length?`${L.length} ${L.length>1?"entradas guardadas":"entrada guardada"} en este navegador.`:"Todavía no has guardado nada."}</p>
-  ${L.length?G.map(([c,X])=>`<h2 class="favh" style="--c:${CATS[c].c}"><span class="dot" style="background:${CATS[c].c}"></span>${esc(CATS[c].n)} <small>${X.length}</small></h2><div class="bres">${X.map(x=>`<div class="favrow"><a class="bitem${x.s===2?" pub":""}" href="#doc-${x.id}" style="--c:${CATS[c].c}"><span class="ct">${esc(CATS[c].n)}</span><b>${esc(x.t)}</b><small>${esc(D.epochs[x.e].n)}${x.f?" · "+esc(x.f):""}</small><span class="bst">${x.s===2?"Leer →":"Ver ficha →"}</span></a><button class="favx on" data-docfav="${x.id}" title="Quitar de favoritos">${STAR}</button></div>`).join("")}</div>`).join(""):`<div class="favempty"><p>Para guardar algo, pulsa la estrella <b>Añadir a favoritos</b> en un documento o en la ficha de una barra de la <a href="#linea">línea del tiempo</a>.</p><p>Los favoritos se guardan en este navegador: no hace falta cuenta.</p></div>`}</section>`;
+  ${G.length>1?`<div class="fbar favf"><div class="mgrp mgrow"><span class="mlab">Apartado</span><div class="fb-ps"><button class="fb-p on" data-ff="" style="--c:#F5C451"><i></i>Todo<b>${L.length}</b></button>${G.map(([c,X])=>`<button class="fb-p" data-ff="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}<b>${X.length}</b></button>`).join("")}</div></div></div>`:""}
+  ${L.length?G.map(([c,X])=>`<div class="favg" data-c="${c}"><h2 class="favh" style="--c:${CATS[c].c}"><span class="dot" style="background:${CATS[c].c}"></span>${esc(CATS[c].n)} <small>${X.length}</small></h2><div class="bres">${X.map(x=>`<div class="favrow"><a class="bitem${x.s===2?" pub":""}" href="#doc-${x.id}" style="--c:${CATS[c].c}"><span class="ct">${esc(CATS[c].n)}</span><b>${esc(x.t)}</b><small>${esc(D.epochs[x.e].n)}${x.f?" · "+esc(x.f):""}</small><span class="bst">${x.s===2?"Leer →":"Ver ficha →"}</span></a><button class="favx on" data-docfav="${x.id}" title="Quitar de favoritos">${STAR}</button></div>`).join("")}</div></div>`).join(""):`<div class="favempty"><p>Para guardar algo, pulsa la estrella <b>Añadir a favoritos</b> en un documento o en la ficha de una barra de la <a href="#linea">línea del tiempo</a>.</p><p>Los favoritos se guardan en este navegador: no hace falta cuenta.</p></div>`}</section>`;
+  const ff=app.querySelector(".favf");if(ff)ff.addEventListener("click",e=>{const b=e.target.closest("[data-ff]");if(!b)return;const c=b.dataset.ff;ff.querySelectorAll("[data-ff]").forEach(x=>x.classList.toggle("on",x===b));app.querySelectorAll(".favg").forEach(g=>g.hidden=!!c&&g.dataset.c!==c)});
 }
 function buscar(ini){
   let f="all";
   app.innerHTML=`<section class="bsq"><h1 class="sec">Buscar en la biblioteca</h1><p class="bsub">${D.items.length.toLocaleString("es-ES")} civilizaciones, ciudades, personajes, acontecimientos y dinastías.</p>
   <div class="bfield"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="bq" type="search" autocomplete="off" placeholder="Escribe un nombre: Belisario, templarios, Lepanto…" aria-label="Buscar"></div>
-  <div class="filt bfilt"><button data-f="all">Todo</button>${Object.keys(CATS).map(k=>`<button data-f="${k}" style="--c:${CATS[k].c}">${CATS[k].n}</button>`).join("")}<label class="bpub"><input type="checkbox" id="bpub"> Solo publicados</label></div>
+  <div class="fbar bfilt"><div class="mgrp mgrow"><span class="mlab">Apartado</span><div class="fb-ps"><button class="fb-p" data-f="all" style="--c:#F5C451"><i></i>Todo</button>${Object.keys(CATS).map(k=>`<button class="fb-p" data-f="${k}" style="--c:${CATS[k].c}"><i></i>${CATS[k].n}</button>`).join("")}</div></div><div class="fb-x"><label class="fb-p bpub"><input type="checkbox" id="bpub"><i></i>Solo publicados</label></div></div>
   <div class="bcount" id="bcount"></div><div class="bres" id="bres"></div></section>`;
   const bq=document.getElementById("bq"),out=document.getElementById("bres"),cnt=document.getElementById("bcount"),pub=document.getElementById("bpub");
   bq.value=ini||"";
@@ -1316,6 +1327,7 @@ const MTIP=[
  ["batallas","Batallas y guerras","#F0613E",'<path d="M4 4l11 11M20 4L9 15"/><path d="M6 17l1 1M18 17l-1 1"/><path d="M3 21l3.5-3.5M21 21l-3.5-3.5"/>'],
  ["generales","Generales","#D5A8FF",'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.8 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>']];
 const MT=Object.fromEntries(MTIP.map(t=>[t[0],{n:t[1],c:t[2],i:t[3]}]));
+const pl=(n,a,b)=>n===1?a:b;
 const mic=(k,s=18)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${k==="todo"?'<rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/>':MT[k].i}</svg>`;
 const myr=y=>y==null?"":y<0?`${(-y).toLocaleString("es-ES")} a. C.`:`${y}`;
 function milData(){
@@ -1347,15 +1359,14 @@ function milData(){
 async function militar(tipo){
   if(tipo&&!MT[tipo])tipo=null;
   if(!MIL){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">Cargando la enciclopedia militar…</p>';
-    try{const r=await fetch("militar.json");if(!r.ok)throw 0;MIL=await r.json()}catch(_){app.innerHTML='<p style="padding:80px 0">No se pudo cargar la enciclopedia militar.</p>';return}
+    try{const r=await fetch("militar.json",{cache:"no-cache"});if(!r.ok)throw 0;MIL=await r.json()}catch(_){app.innerHTML='<p style="padding:80px 0">No se pudo cargar la enciclopedia militar.</p>';return}
     MIL.L=milData()}
   if(!location.hash.startsWith("#militar"))return;
   const L=MIL.L,st=MIL.st||(MIL.st={e:-1,c:"",q:""});
   const civs=[...new Set(L.filter(x=>x.pub&&!x.cat).flatMap(x=>x.civ))].filter(id=>byId[id]).sort((a,b)=>(byId[a].y?byId[a].y[0]:0)-(byId[b].y?byId[b].y[0]:0));
   const eps=[...new Set(L.map(x=>x.e))].filter(e=>e!=null).sort((a,b)=>a-b);
   app.innerHTML=`<section class="mlhd"><div class="k">Enciclopedia militar</div><h1>La guerra a través de la historia</h1><p>Ejércitos, unidades, guerreros, armas, carros, barcos, tácticas, batallas y generales de todas las épocas. Cada ficha te lleva al punto exacto del documento donde se explica, y crece sola con cada documento nuevo.</p></section>
-  <nav class="mltipos" id="mltipos"></nav>
-  <div class="mlbar"><label class="mgrp"><span class="mlab">Época</span><select id="mle"><option value="-1">Todas las épocas</option>${eps.map(e=>`<option value="${e}">${esc(D.epochs[e].n)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Civilización</span><select id="mlc"><option value="">Todas</option>${civs.map(id=>`<option value="${id}">${esc(byId[id].t)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Buscar</span><input id="mlq" type="search" placeholder="Qadesh, carro, arqueros…" autocomplete="off"></label></div>
+  <div class="mlbar"><div class="mgrp mgrow" style="flex-basis:100%"><span class="mlab">Tipo</span><div class="fb-ps" id="mltipos"></div></div><label class="mgrp"><span class="mlab">Época</span><select id="mle"><option value="-1">Todas las épocas</option>${eps.map(e=>`<option value="${e}">${esc(D.epochs[e].n)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Civilización</span><select id="mlc"><option value="">Todas</option>${civs.map(id=>`<option value="${id}">${esc(byId[id].t)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Buscar</span><input id="mlq" type="search" placeholder="Qadesh, carro, arqueros…" autocomplete="off"></label></div>
   <div id="mlout"></div><p class="mlnota">Las fichas con texto salen de los documentos ya publicados; las de «En preparación» vienen del índice general y se completarán cuando se publique su documento.</p>`;
   const se=document.getElementById("mle"),sc=document.getElementById("mlc"),sq=document.getElementById("mlq");se.value=st.e;sc.value=st.c;sq.value=st.q;
   const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
@@ -1368,7 +1379,7 @@ async function militar(tipo){
   const draw=()=>{st.e=+se.value;st.c=sc.value;st.q=sq.value.trim();const q=norm(st.q);
     const F=L.filter(x=>(st.e<0||x.e===st.e)&&(!st.c||x.civ.includes(st.c))&&(!q||norm(x.t+" "+(x.x||"")+" "+(x.p||"")+" "+(x.f?Object.values(x.f).join(" "):"")).includes(q)));
     const cnt=k=>F.filter(x=>x.k===k).length;
-    document.getElementById("mltipos").innerHTML=`<a class="mlt${!tipo?" on":""}" href="#militar" style="--t:var(--gold)"><span class="ic">${mic("todo")}</span><span>Todo</span><b>${F.length}</b></a>`+MTIP.map(([k])=>{const n=cnt(k);return `<a class="mlt${tipo===k?" on":""}${n?"":" cero"}" href="#militar/${k}" style="--t:${MT[k].c}"><span class="ic">${mic(k)}</span><span>${esc(MT[k].n)}</span><b>${n}</b></a>`}).join("");
+    document.getElementById("mltipos").innerHTML=`<a class="fb-p${!tipo?" on":""}" href="#militar" style="--c:var(--gold)"><i></i>Todo<b>${F.length}</b></a>`+MTIP.map(([k])=>{const n=cnt(k);return `<a class="fb-p${tipo===k?" on":""}${n?"":" cero"}" href="#militar/${k}" style="--c:${MT[k].c}"><i></i>${esc(MT[k].n)}<b>${n}</b></a>`}).join("");
     const out=document.getElementById("mlout");
     const block=(k,lim)=>{const X=F.filter(x=>x.k===k).sort(ord),T=MT[k],R=X.filter(x=>!x.cat),C=X.filter(x=>x.cat);if(!X.length)return"";
       const body=k==="generales"?`<div class="mlgen">${(lim?R.slice(0,lim):R).map(gen).join("")}</div>`:R.length?`<div class="mlg">${(lim?R.slice(0,lim):R).map(card).join("")}</div>`:"";
@@ -1407,7 +1418,7 @@ const jdoc=(d,a)=>`#doc-${d}${a?"@"+a:""}`;
 const jlink=(d,a,t="Leer en el documento →")=>byId[d]&&byId[d].s===2?` <a href="${jdoc(d,a)}" target="_blank" rel="noopener">${t}</a>`:"";
 async function jgLoad(){
   if(JG)return JG;
-  const [j,m]=await Promise.all([fetch("juegos.json").then(r=>{if(!r.ok)throw 0;return r.json()}),MIL?Promise.resolve(MIL):fetch("militar.json").then(r=>r.json()).catch(()=>({b:[],e:[]}))]);
+  const [j,m]=await Promise.all([fetch("juegos.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}),MIL?Promise.resolve(MIL):fetch("militar.json",{cache:"no-cache"}).then(r=>r.json()).catch(()=>({b:[],e:[]}))]);
   JG=Object.assign({},j,{mil:m});
   const civOf={};D.items.forEach(c=>{if(c.s===2&&c.r)c.r.forEach(r=>(civOf[r]=civOf[r]||[]).push(c.id))});
   JG.civOf=civOf;JG.pub=PUB();
@@ -1510,7 +1521,7 @@ function jgOrdena(G,B,lvl){
   const pool=[...JG.crono.map(c=>({t:c.x,f:c.f,y:c.y,d:c.d,a:c.a,src:byId[c.d]?byId[c.d].t:""})),...D.items.filter(x=>x.c==="acc"&&x.y).map(x=>({t:x.t,f:x.f,y:x.y[0],d:x.id,id:x.id,src:"Índice general"}))];
   const K=pool.filter(p=>p.d&&JG.known.has(p.d)),N=5;let r=0,pts=0;const key="ordena:"+lvl;
   const sc=()=>jgSc([["Ronda",`${Math.max(1,r)}/${N}`],["Puntos",`${pts}`,"pt"],["Récord",jgFmt(key,jgBest(key))]]);
-  B.innerHTML=`<div class="jg-sel" id="jol">${L.map(([k,n])=>`<button class="jg-chip${k===lvl?" on":""}" data-k="${k}">${n}</button>`).join("")}</div><div class="jg-panel"><h2 class="jg-q">Ordena de <em>más antiguo</em> a <em>más reciente</em></h2><p class="jg-sub">Arrastra las tarjetas o usa las flechas. Cuando lo tengas, pulsa «Comprobar».</p><div class="jg-ax"><span>↑ Más antiguo</span></div><ol class="jg-ord" id="joo"></ol><div class="jg-ax" style="margin-top:8px"><span>↓ Más reciente</span></div><div class="jg-row"><button class="jg-btn" id="jook">Comprobar</button><button class="jg-btn" id="jonx" hidden>Siguiente →</button><span class="jg-pv" id="jor"></span></div></div>`;
+  B.innerHTML=`<div class="jg-sel" id="jol"><div class="mgrp mgrow"><span class="mlab">Nivel</span><div class="fb-ps">${L.map(([k,n])=>`<button class="jg-chip fb-p${k===lvl?" on":""}" data-k="${k}"><i></i>${n}</button>`).join("")}</div></div></div><div class="jg-panel"><h2 class="jg-q">Ordena de <em>más antiguo</em> a <em>más reciente</em></h2><p class="jg-sub">Arrastra las tarjetas o usa las flechas. Cuando lo tengas, pulsa «Comprobar».</p><div class="jg-ax"><span>↑ Más antiguo</span></div><ol class="jg-ord" id="joo"></ol><div class="jg-ax" style="margin-top:8px"><span>↓ Más reciente</span></div><div class="jg-row"><button class="jg-btn" id="jook">Comprobar</button><button class="jg-btn" id="jonx" hidden>Siguiente →</button><span class="jg-pv" id="jor"></span></div></div>`;
   B.querySelectorAll("#jol .jg-chip").forEach(b=>b.onclick=()=>jgOrdena(G,B,b.dataset.k));
   const ol=document.getElementById("joo"),ok=document.getElementById("jook"),nx=document.getElementById("jonx");let cur=[];
   const num=()=>[...ol.children].forEach((li,i)=>li.querySelector(".n").textContent=i+1);
@@ -1595,7 +1606,7 @@ function jgPreguntas(e){
 }
 function jgTest(G,B,e){
   if(e==null){const R=[];D.epochs.forEach((ep,i)=>{const n=jgPreguntas(i).length;R.push([i,ep.n,n])});
-    B.innerHTML=`<div class="jg-panel"><h2 class="jg-q">Elige una época</h2><p class="jg-sub">Las épocas sin documentos publicados aún no tienen preguntas; se irán activando solas.</p><div class="jg-sel"><button class="jg-chip" data-e="-1">Todas las épocas <small>${jgPreguntas(-1).length}</small></button>${R.map(([i,n,c])=>`<button class="jg-chip" data-e="${i}"${c<5?" disabled":""}>${esc(n)} <small>${c}</small></button>`).join("")}</div></div>`;
+    B.innerHTML=`<div class="jg-panel"><h2 class="jg-q">Elige una época</h2><p class="jg-sub">Las épocas sin documentos publicados aún no tienen preguntas; se irán activando solas.</p><div class="jg-sel"><div class="fb-ps"><button class="jg-chip fb-p" data-e="-1"><i></i>Todas las épocas<b>${jgPreguntas(-1).length}</b></button>${R.map(([i,n,c])=>`<button class="jg-chip fb-p" data-e="${i}"${c<5?" disabled":""}><i></i>${esc(n)}<b>${c}</b></button>`).join("")}</div></div></div>`;
     jgSc([["Récord",jgFmt("test",Math.max(...Object.entries(jgRec()).filter(([k])=>k.startsWith("test")).map(([,v])=>v.best),0)||null)]]);
     B.querySelectorAll(".jg-chip").forEach(b=>b.onclick=()=>jgTest(G,B,+b.dataset.e));return}
   const all=jgPreguntas(e),key="test:"+e,N=Math.min(10,all.length);
@@ -1662,7 +1673,7 @@ function jgParejas(G,B,mode){
   const S=[];jsh(M[2]()).forEach(p=>{if(S.length<6&&S.every(s=>s.r!==p.r&&s.l!==p.l&&(p.y==null||Math.abs(s.y-p.y)>=30)&&(!p.cs||(!p.cs.includes(s.d)&&!s.cs.includes(p.d)))))S.push(p)});
   const L=jsh(S.map((p,i)=>({t:p.l,i}))),R=jsh(S.map((p,i)=>({t:p.r,i})));
   let sel=null,errs=0,done=0,t0=null,tm=null;
-  B.innerHTML=`<div class="jg-sel">${avail.map(([k,n])=>`<button class="jg-chip${k===mode?" on":""}" data-k="${k}">${esc(n)}</button>`).join("")}</div><div class="jg-panel"><h2 class="jg-q">Une cada elemento de la izquierda con su pareja</h2><p class="jg-sub">El reloj empieza con tu primer clic. Cada fallo suma 5 segundos.</p><div class="jg-pairs"><div class="col">${L.map(x=>`<button class="jg-pc l" data-s="l" data-i="${x.i}">${esc(x.t)}</button>`).join("")}</div><div class="col">${R.map(x=>`<button class="jg-pc" data-s="r" data-i="${x.i}">${esc(x.t)}</button>`).join("")}</div></div><div class="jg-exp" id="jpx" hidden></div></div>`;
+  B.innerHTML=`<div class="jg-sel"><div class="mgrp mgrow"><span class="mlab">Parejas</span><div class="fb-ps">${avail.map(([k,n])=>`<button class="jg-chip fb-p${k===mode?" on":""}" data-k="${k}"><i></i>${esc(n)}</button>`).join("")}</div></div></div><div class="jg-panel"><h2 class="jg-q">Une cada elemento de la izquierda con su pareja</h2><p class="jg-sub">El reloj empieza con tu primer clic. Cada fallo suma 5 segundos.</p><div class="jg-pairs"><div class="col">${L.map(x=>`<button class="jg-pc l" data-s="l" data-i="${x.i}">${esc(x.t)}</button>`).join("")}</div><div class="col">${R.map(x=>`<button class="jg-pc" data-s="r" data-i="${x.i}">${esc(x.t)}</button>`).join("")}</div></div><div class="jg-exp" id="jpx" hidden></div></div>`;
   B.querySelectorAll(".jg-chip").forEach(b=>b.onclick=()=>{clearInterval(tm);jgParejas(G,B,b.dataset.k)});
   const secs=()=>t0?Math.round((performance.now()-t0)/1000)+errs*5:0;
   const sc=()=>jgSc([["Tiempo",`${secs()} s`,"pt"],["Fallos",errs],["Parejas",`${done}/${S.length}`],["Récord",jgFmt(key,jgBest(key))]]);sc();
@@ -1687,7 +1698,7 @@ function route(){
   window.scrollTo(0,0);setOn(h);
 }
 window.addEventListener("hashchange",route);
-fetch("catalog.json").then(r=>r.json()).then(j=>{D=j;D.items.forEach(x=>byId[x.id]=x);route()}).catch(()=>{app.innerHTML='<p style="padding:80px 0">No se pudo cargar el catálogo.</p>'});
+fetch("catalog.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{D=j;D.items.forEach(x=>byId[x.id]=x);route()}).catch(()=>{app.innerHTML='<p style="padding:80px 0">No se pudo cargar el catálogo.</p>'});
 }
 </script>
 </body>
