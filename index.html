@@ -479,12 +479,12 @@ body.eshome footer{margin-top:0}
 .lt-cur,.lt-fix{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed rgba(255,255,255,.5);pointer-events:none;z-index:4;display:none}
 .lt-fix{border-left:2px solid #F5C451;box-shadow:0 0 12px rgba(245,196,81,.55)}
 .lt-help{font-size:12px;color:var(--mute);margin:8px 2px 0}
-#ltnow{position:absolute;top:0;right:0;bottom:0;width:min(400px,92%);overflow:auto;display:none;border-radius:14px;overscroll-behavior:contain}.lt-sb.open #ltnow{display:block}.lt-sb.open .lt-box{right:calc(min(400px,92%) + 10px)}
-.lt-now{border:1px solid rgba(245,196,81,.35);border-radius:14px;background:#0C1420;padding:16px 16px;min-height:100%;box-sizing:border-box}
-.lt-nowh{display:flex;gap:16px;align-items:flex-start}.lt-nowh>div{flex:1}.lt-nowh .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.lt-nowh h2{font:700 24px Outfit,sans-serif;margin:2px 0 4px;color:#fff}.lt-nowh p{font-size:13px;color:var(--soft);margin:0}
+#ltnow{scroll-margin-top:12px}
+.lt-now{margin:16px 0 30px;border:1px solid rgba(245,196,81,.35);border-radius:14px;background:#0C1420;padding:18px 20px}
+.lt-nowh{display:flex;gap:16px;align-items:flex-start}.lt-nowh>div{flex:1}.lt-nowh .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.lt-nowh h2{font:700 28px Outfit,sans-serif;margin:2px 0 4px;color:#fff}.lt-nowh p{font-size:13px;color:var(--soft);margin:0}
 .lt-nowh button{background:none;border:1px solid var(--line);color:var(--soft);border-radius:8px;padding:6px 10px;cursor:pointer;font:500 12px Inter,sans-serif}
 .lt-step{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.lt-step button{white-space:nowrap;background:rgba(245,196,81,.1);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:5px 10px;cursor:pointer;font:500 12px Inter,sans-serif}.lt-step button:hover{background:rgba(245,196,81,.22)}
-.lt-nowg{display:grid;grid-template-columns:1fr;gap:10px;margin-top:14px}
+.lt-nowg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:16px}
 .lt-z{border-radius:12px;border:1px solid color-mix(in srgb,var(--z) 35%,transparent);border-top:3px solid var(--z);background:linear-gradient(160deg,color-mix(in srgb,var(--z) 13%,transparent),rgba(10,16,26,.6) 70%);padding:10px 12px}
 .lt-z h4{font:600 14.5px Outfit,sans-serif;margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline;color:#fff}.lt-z h4 small{font:400 12px Inter,sans-serif;color:var(--mute)}
 .lt-z .li{display:flex;gap:7px;align-items:baseline;width:100%;text-align:left;background:none;border:0;color:var(--ink);font:13px/1.35 Inter,sans-serif;padding:3px 0;cursor:pointer}
@@ -502,7 +502,7 @@ body.eshome footer{margin-top:0}
 .lt-card .f{font-size:12.5px;color:var(--soft);margin:0 0 8px}.lt-card p{font-size:13.5px;margin:0 0 12px;color:var(--ink)}
 .lt-card .acts{display:flex;flex-wrap:wrap;gap:8px}.lt-card .btn{min-height:36px;padding:0 14px;border-radius:8px;font-size:13px}
 .lt-card .prep{font-size:12px;color:var(--mute);align-self:center}
-@media(max-width:700px){.lt{--lbl:92px}.lt-lab{font-size:11.5px;padding:8px 6px 8px 10px}.lt-zoom{margin-left:0}.lt-card{bottom:8px;left:8px;right:8px;width:auto}.lt-sb.open .lt-box{right:0}.lt-sb.open #ltnow{top:auto;height:62%;width:100%;box-shadow:0 -10px 30px rgba(0,0,0,.6)}}
+@media(max-width:700px){.lt{--lbl:92px}.lt-lab{font-size:11.5px;padding:8px 6px 8px 10px}.lt-zoom{margin-left:0}.lt-card{bottom:8px;left:8px;right:8px;width:auto}}
 body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 /* === fin línea temporal === */
 /* Enciclopedia militar (#militar) */
@@ -1025,7 +1025,7 @@ function linea(arg){
   const yr=y=>y<0?`${-y} a. C.`:`${y} d. C.`,rng=x=>x.f||(x.y[0]===x.y[1]?yr(x.y[0]):`${yr(x.y[0])} – ${yr(x.y[1])}`);
   app.innerHTML=`<div class="tlstage lt"><section class="lt-hd"><div class="k">Línea del tiempo</div><h1>Qué pasaba a la vez en el mundo</h1><p>Cada fila es una región. Pulsa en la línea para ver qué pasaba ese año en todo el mundo, o en una barra para abrir su ficha. Arrastra para moverte y usa Ctrl + rueda o los botones para acercar. Borde dorado: documento publicado. Zona rayada: épocas aún sin fechas.</p></section>
   <div class="lt-bar"><div class="lt-cats">${ORDC.map(c=>`<button data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div><label class="lt-pub"><input type="checkbox" id="ltpub"> Solo publicados</label><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
-  <div class="lt-sb"><div class="lt-box" id="ltbox"></div><div id="ltnow"></div><div class="lt-card" id="ltcard" hidden></div></div></div>`;
+  <div class="lt-sb"><div class="lt-box" id="ltbox"></div><div class="lt-card" id="ltcard" hidden></div></div><div id="ltnow"></div></div>`;
   document.body.classList.add("nofoot");
   {const sb=app.querySelector(".lt-sb"),fit=()=>{if(!document.body.contains(sb))return removeEventListener("resize",fit);sb.style.height=Math.max(380,innerHeight-(sb.getBoundingClientRect().top+scrollY)-14)+"px"};fit();addEventListener("resize",fit)}
   const box=document.getElementById("ltbox"),now=document.getElementById("ltnow"),card=document.getElementById("ltcard"),pubEl=document.getElementById("ltpub");
@@ -1060,7 +1060,7 @@ function linea(arg){
   function zoom(nk,yc,ax){nk=Math.max(kMin(),Math.min(kMax,nk));if(yc===undefined){ax=viewW()/2;yc=yAt(box.scrollLeft+ax)}k=S.k=nk;draw();box.scrollLeft=(yc-A0)*k-ax;S.left=yAt(box.scrollLeft)}
   function showFix(){if(S.year===null||!fixEl){if(fixEl){fixEl.style.display="none";fixTag.style.display="none"}return}const px=(S.year-A0)*k;fixEl.style.left=lblW()+px+"px";fixEl.style.display="block";fixTag.style.left=px+"px";fixTag.textContent=yr(S.year);fixTag.style.display="block"}
   function setYear(y,scroll){S.year=Math.max(A0,Math.min(B0,y));history.replaceState(null,"","#linea/"+S.year);showFix();panel();if(scroll){const px=(S.year-A0)*k;if(px<box.scrollLeft+40||px>box.scrollLeft+viewW()-40)box.scrollTo({left:px-viewW()/2,behavior:"smooth"})}}
-  const syncNow=()=>box.parentNode.classList.toggle("open",S.year!==null);
+  const syncNow=()=>{};
   function panel(){
     syncNow();if(S.year===null){now.innerHTML="";return}
     const Y=S.year,win=Math.max(5,Math.round(30/k/5)*5),ep=EP.findIndex(e=>Y>=e.y0&&Y<e.y1),e=EP[ep<0?EP.length-1:ep];
@@ -1068,17 +1068,17 @@ function linea(arg){
     const G=ORDZ.map(z=>[z,act.filter(x=>x.z===z).sort((a,b)=>ORDC.indexOf(a.c)-ORDC.indexOf(b.c)||(b.s===2)-(a.s===2)||a.y[0]-b.y[0])]).filter(g=>g[1].length);
     const li=x=>`<button class="li${x.s===2?" pub":""}" data-id="${x.id}" style="--c:${CATS[x.c].c}"><i></i><span><b>${esc(x.t)}</b><small>${esc(rng(x))}</small></span></button>`;
     const s1=step(),s2=s1>=10?s1/10:1;
-    now.innerHTML=`<section class="lt-now" style="margin:0"><div class="lt-nowh"><div><div class="k">Al mismo tiempo</div><h2>Año ${yr(Y)}</h2><p>${esc(e.n)} · ${act.length?`${act.length} entradas en ${G.length} ${G.length>1?"regiones":"región"}`:"nada registrado todavía en este año"}. Los acontecimientos de fecha única se incluyen con un margen de ±${win} años.</p><div class="lt-step">${[-s1,-s2,s2,s1].map(d=>`<button data-d="${d}">${d<0?"← ":""}${Math.abs(d)} ${Math.abs(d)===1?"año":"años"}${d>0?" →":""}</button>`).join("")}</div></div><button id="ltclose">Cerrar</button></div>
+    now.innerHTML=`<section class="lt-now"><div class="lt-nowh"><div><div class="k">Al mismo tiempo</div><h2>Año ${yr(Y)}</h2><p>${esc(e.n)} · ${act.length?`${act.length} entradas en ${G.length} ${G.length>1?"regiones":"región"}`:"nada registrado todavía en este año"}. Los acontecimientos de fecha única se incluyen con un margen de ±${win} años.</p><div class="lt-step">${[-s1,-s2,s2,s1].map(d=>`<button data-d="${d}">${d<0?"← ":""}${Math.abs(d)} ${Math.abs(d)===1?"año":"años"}${d>0?" →":""}</button>`).join("")}</div></div><button id="ltclose">Cerrar</button></div>
     ${G.length?`<div class="lt-nowg">${G.map(([z,X2])=>`<div class="lt-z" style="--z:${ZCOL[z]}"><h4>${esc(ZONAS[z].n)}<small>${X2.length}</small></h4>${X2.slice(0,8).map(li).join("")}${X2.length>8?`<div class="lt-rest" hidden>${X2.slice(8).map(li).join("")}</div><button class="more">Ver ${X2.length-8} más</button>`:""}</div>`).join("")}</div>`:`<p class="lt-empty">${dated_any(e)?"Prueba con otro año o activa más apartados arriba.":"Esta época todavía no tiene fechas en el catálogo. Mientras tanto puedes verla en su página: "}<a href="#epoca-${EP.indexOf(e)+1}" style="color:var(--gold)">${esc(e.n)} →</a></p>`}</section>`;
   }
   const dated_any=e=>D.items.some(x=>x.y&&x.e===EP.indexOf(e));
-  function openCard(id){
-    const x=byId[id];if(!x)return;const C=CATS[x.c];box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"));const n=box.querySelector(`.lt-it[data-id="${id}"]`);if(n)n.classList.add("sel");
+  function openCard(id,go){
+    const x=byId[id];if(!x)return;const C=CATS[x.c];box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"));const n=box.querySelector(`.lt-it[data-id="${id}"]`);if(n){n.classList.add("sel");if(go){const l=n.offsetLeft;if(l<box.scrollLeft||l>box.scrollLeft+viewW()-60)box.scrollTo({left:l-60,behavior:"smooth"});const t=n.offsetTop+n.offsetParent.offsetTop;box.scrollTo({top:Math.max(0,t-120),behavior:"smooth"})}}
     card.style.setProperty("--c",C.c);card.hidden=false;
     card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:${C.l}">${esc(C.n)} · ${esc((ZONAS[x.z]||{n:""}).n)}</div><h3>${esc(x.t)}</h3><div class="f">${esc(rng(x))}${x.lu?" · "+esc(x.lu):""}</div>${x.x?`<p>${esc(x.x)}</p>`:""}<div class="acts">${x.s===2?`<a class="btn" href="#doc-${x.id}">Leer el documento →</a>`:`<a class="btn ghost" href="#doc-${x.id}">Ver ficha</a><span class="prep">Documento en preparación</span>`}${x.y?`<button class="btn ghost" data-y="${x.y[0]===x.y[1]?x.y[0]:Math.round((Math.max(x.y[0],A0)+x.y[1])/2)}">Qué pasaba entonces</button>`:""}</div>`;
   }
-  card.addEventListener("click",e=>{if(e.target.closest(".x")){card.hidden=true;box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"))}const b=e.target.closest("[data-y]");if(b){setYear(+b.dataset.y,true);now.scrollTop=0}});
-  now.addEventListener("click",e=>{const b=e.target.closest(".li");if(b){openCard(b.dataset.id);return}const m=e.target.closest(".more");if(m){m.previousElementSibling.hidden=false;m.remove();return}const d=e.target.closest("[data-d]");if(d){setYear(S.year+ +d.dataset.d,true);return}if(e.target.closest("#ltclose")){S.year=null;history.replaceState(null,"","#linea");showFix();panel()}});
+  card.addEventListener("click",e=>{if(e.target.closest(".x")){card.hidden=true;box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"))}const b=e.target.closest("[data-y]");if(b){card.hidden=true;setYear(+b.dataset.y,true);now.scrollIntoView({behavior:"smooth",block:"start"})}});
+  now.addEventListener("click",e=>{const b=e.target.closest(".li");if(b){openCard(b.dataset.id,true);box.parentNode.scrollIntoView({behavior:"smooth",block:"end"});return}const m=e.target.closest(".more");if(m){m.previousElementSibling.hidden=false;m.remove();return}const d=e.target.closest("[data-d]");if(d){setYear(S.year+ +d.dataset.d,true);return}if(e.target.closest("#ltclose")){S.year=null;history.replaceState(null,"","#linea");showFix();panel()}});
   // arrastrar, pulsar y cursor
   let drag=null;
   box.addEventListener("pointerdown",e=>{if(e.button!==0||e.target.closest(".lt-gap a"))return;drag={x:e.clientX,y:e.clientY,l:box.scrollLeft,t:box.scrollTop,m:false,id:e.pointerId}});
@@ -1092,7 +1092,7 @@ function linea(arg){
     const it=e.target.closest(".lt-it");if(it){openCard(it.dataset.id);return}
     const ep=e.target.closest(".lt-ep");if(ep){const E=EP[+ep.dataset.e],m=(E.y1-E.y0)*.04;zoom(viewW()/((E.y1-E.y0)+2*m),E.y0-m,0);return}
     if(e.target.closest(".lt-gap a,.lt-lab"))return;
-    const px=evX(e);if(px>=0)setYear(round(yAt(px)))});
+    const px=evX(e);if(px>=0){setYear(round(yAt(px)));now.scrollIntoView({behavior:"smooth",block:"start"})}});
   box.addEventListener("click",e=>{if(e.target.closest(".lt-it"))e.preventDefault()});
   box.addEventListener("scroll",()=>{S.left=yAt(box.scrollLeft)},{passive:true});
   box.addEventListener("wheel",e=>{if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();const ax=evX(e)-box.scrollLeft;zoom(k*Math.exp(-e.deltaY*.0025),yAt(box.scrollLeft+ax),ax)},{passive:false});
