@@ -438,8 +438,8 @@ body.eshome footer{margin-top:0}
 @media(max-width:700px){.portada{align-items:flex-end;padding-bottom:70px}.portada .pimg{background-position:60% 40%}.portada::before{background:linear-gradient(0deg,rgba(7,12,21,.95) 10%,rgba(7,12,21,.5) 60%,rgba(7,12,21,.2) 100%)}}
 /* === Línea temporal interactiva (lt-) === */
 .lt{--lbl:150px}
-.lt .lt-hd{padding:30px 0 14px}.lt .lt-hd .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.lt .lt-hd h1{font:700 30px Outfit,sans-serif;margin:4px 0 6px}.lt .lt-hd p{font-size:13.5px;max-width:640px;color:var(--soft);margin:0}
-.lt-bar{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 12px}
+.lt .lt-hd{padding:18px 0 10px}.lt .lt-hd .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.lt .lt-hd h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.lt .lt-hd p{font-size:13px;max-width:900px;color:var(--soft);margin:0}
+.lt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 10px}
 .lt-cats{display:flex;flex-wrap:wrap;gap:6px}
 .lt-cats button{font:500 12.5px Inter,sans-serif;padding:6px 12px 6px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--ink);cursor:pointer;display:flex;gap:7px;align-items:center}
 .lt-cats button i{width:9px;height:9px;border-radius:50%;background:var(--c)}
@@ -447,7 +447,7 @@ body.eshome footer{margin-top:0}
 .lt-pub{font-size:12.5px;color:var(--soft);display:flex;gap:6px;align-items:center;cursor:pointer}
 .lt-zoom{margin-left:auto;display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .lt-zoom button{background:rgba(11,18,27,.8);color:var(--ink);border:0;min-width:38px;padding:7px 12px;font:600 13px Outfit,sans-serif;cursor:pointer}.lt-zoom button+button{border-left:1px solid var(--line)}.lt-zoom button:hover{background:rgba(245,196,81,.14)}
-.lt-box{position:relative;overflow:auto;max-height:min(68vh,760px);border:1px solid rgba(245,196,81,.3);border-radius:14px;background:rgba(9,14,22,.85);overscroll-behavior-x:contain;cursor:crosshair;user-select:none;-webkit-user-select:none}
+.lt-sb{position:relative;height:70vh}.lt-box{position:absolute;inset:0;overflow:auto;transition:right .2s;border:1px solid rgba(245,196,81,.3);border-radius:14px;background:rgba(9,14,22,.85);overscroll-behavior-x:contain;cursor:crosshair;user-select:none;-webkit-user-select:none}
 .lt-box.drag{cursor:grabbing}
 .lt-in{position:relative}
 .lt-top{position:sticky;top:0;z-index:6;background:#0C1420;border-bottom:1px solid rgba(245,196,81,.25)}
@@ -479,11 +479,12 @@ body.eshome footer{margin-top:0}
 .lt-cur,.lt-fix{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed rgba(255,255,255,.5);pointer-events:none;z-index:4;display:none}
 .lt-fix{border-left:2px solid #F5C451;box-shadow:0 0 12px rgba(245,196,81,.55)}
 .lt-help{font-size:12px;color:var(--mute);margin:8px 2px 0}
-.lt-now{margin:18px 0 60px;border:1px solid rgba(245,196,81,.3);border-radius:14px;background:rgba(11,18,27,.85);padding:18px 20px}
-.lt-nowh{display:flex;gap:16px;align-items:flex-start}.lt-nowh>div{flex:1}.lt-nowh .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.lt-nowh h2{font:700 28px Outfit,sans-serif;margin:2px 0 4px;color:#fff}.lt-nowh p{font-size:13px;color:var(--soft);margin:0}
+#ltnow{position:absolute;top:0;right:0;bottom:0;width:min(400px,92%);overflow:auto;display:none;border-radius:14px;overscroll-behavior:contain}.lt-sb.open #ltnow{display:block}.lt-sb.open .lt-box{right:calc(min(400px,92%) + 10px)}
+.lt-now{border:1px solid rgba(245,196,81,.35);border-radius:14px;background:#0C1420;padding:16px 16px;min-height:100%;box-sizing:border-box}
+.lt-nowh{display:flex;gap:16px;align-items:flex-start}.lt-nowh>div{flex:1}.lt-nowh .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.lt-nowh h2{font:700 24px Outfit,sans-serif;margin:2px 0 4px;color:#fff}.lt-nowh p{font-size:13px;color:var(--soft);margin:0}
 .lt-nowh button{background:none;border:1px solid var(--line);color:var(--soft);border-radius:8px;padding:6px 10px;cursor:pointer;font:500 12px Inter,sans-serif}
-.lt-step{display:flex;gap:6px;margin-top:10px}.lt-step button{background:rgba(245,196,81,.1);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:5px 10px;cursor:pointer;font:500 12px Inter,sans-serif}.lt-step button:hover{background:rgba(245,196,81,.22)}
-.lt-nowg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:16px}
+.lt-step{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.lt-step button{white-space:nowrap;background:rgba(245,196,81,.1);border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:5px 10px;cursor:pointer;font:500 12px Inter,sans-serif}.lt-step button:hover{background:rgba(245,196,81,.22)}
+.lt-nowg{display:grid;grid-template-columns:1fr;gap:10px;margin-top:14px}
 .lt-z{border-radius:12px;border:1px solid color-mix(in srgb,var(--z) 35%,transparent);border-top:3px solid var(--z);background:linear-gradient(160deg,color-mix(in srgb,var(--z) 13%,transparent),rgba(10,16,26,.6) 70%);padding:10px 12px}
 .lt-z h4{font:600 14.5px Outfit,sans-serif;margin:0 0 6px;display:flex;justify-content:space-between;align-items:baseline;color:#fff}.lt-z h4 small{font:400 12px Inter,sans-serif;color:var(--mute)}
 .lt-z .li{display:flex;gap:7px;align-items:baseline;width:100%;text-align:left;background:none;border:0;color:var(--ink);font:13px/1.35 Inter,sans-serif;padding:3px 0;cursor:pointer}
@@ -493,7 +494,7 @@ body.eshome footer{margin-top:0}
 .lt-z .li.pub b{color:#F5C451;font-weight:600}
 .lt-z .more{background:none;border:0;color:var(--gold);font:500 12px Inter,sans-serif;padding:4px 0 0;cursor:pointer}
 .lt-empty{color:var(--soft);font-size:13.5px;margin:14px 0 0}
-.lt-card{position:fixed;right:20px;bottom:20px;z-index:60;width:min(380px,calc(100vw - 32px));box-sizing:border-box;background:#0F1824;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);border-top:4px solid var(--c);border-radius:14px;padding:16px 18px;box-shadow:0 20px 50px rgba(0,0,0,.6);animation:ltin .18s ease-out}
+.lt-card{position:absolute;left:calc(var(--lbl) + 14px);bottom:14px;z-index:60;width:min(380px,calc(100vw - 32px));box-sizing:border-box;background:#0F1824;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);border-top:4px solid var(--c);border-radius:14px;padding:16px 18px;box-shadow:0 20px 50px rgba(0,0,0,.6);animation:ltin .18s ease-out}
 @keyframes ltin{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .lt-card .x{position:absolute;right:8px;top:6px;background:none;border:0;color:var(--soft);font-size:22px;cursor:pointer;line-height:1;padding:4px 8px}
 .lt-card .k{font:600 11px Outfit,sans-serif;letter-spacing:.14em;text-transform:uppercase}
@@ -501,7 +502,9 @@ body.eshome footer{margin-top:0}
 .lt-card .f{font-size:12.5px;color:var(--soft);margin:0 0 8px}.lt-card p{font-size:13.5px;margin:0 0 12px;color:var(--ink)}
 .lt-card .acts{display:flex;flex-wrap:wrap;gap:8px}.lt-card .btn{min-height:36px;padding:0 14px;border-radius:8px;font-size:13px}
 .lt-card .prep{font-size:12px;color:var(--mute);align-self:center}
-@media(max-width:700px){.lt{--lbl:92px}.lt-lab{font-size:11.5px;padding:8px 6px 8px 10px}.lt-zoom{margin-left:0}.lt-card{right:12px;bottom:12px;left:12px;width:auto}}
+@media(max-width:700px){.lt{--lbl:92px}.lt-lab{font-size:11.5px;padding:8px 6px 8px 10px}.lt-zoom{margin-left:0}.lt-card{bottom:8px;left:8px;right:8px;width:auto}.lt-sb.open .lt-box{right:0}.lt-sb.open #ltnow{top:auto;height:62%;width:100%;box-shadow:0 -10px 30px rgba(0,0,0,.6)}}
+body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
+/* === fin línea temporal === */
 /* Enciclopedia militar (#militar) */
 .mlhd{padding:46px 0 14px}
 .mlhd .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
@@ -930,6 +933,7 @@ function biblioteca(){
   document.querySelectorAll(".filt button").forEach(b=>b.onclick=()=>{f=b.dataset.f;draw()});draw();
 }
 function mapa(zz,ze){
+  document.body.classList.add("nofoot");
   const ALL=D.items.filter(x=>x.g);const SHOW=x=>MF[x.c]||(MEP>=0&&!Object.values(MF).some(Boolean));let MF={civ:0,ciu:0,per:0,acc:0,din:0},MPEND=1,MEP=-1;const LV=[2048,4096,8192,16384,32768,65536],KMAX=64,AV={4:new Set("0_1 0_2 0_3 0_4 0_5 10_1 10_2 10_3 10_4 10_5 10_6 11_1 11_2 11_3 11_4 11_5 11_6 12_1 12_2 12_3 12_4 12_6 13_1 13_2 13_3 13_4 13_5 13_6 14_1 14_2 14_3 14_4 14_5 14_6 15_1 15_3 15_4 15_5 15_6 1_1 1_3 1_4 1_5 2_1 2_2 2_3 2_5 3_1 3_2 3_3 3_4 3_5 4_1 4_2 4_3 4_4 4_5 4_6 5_1 5_2 5_3 5_4 5_5 5_6 6_1 6_2 6_3 6_4 6_5 6_6 7_1 7_2 7_3 7_4 7_5 8_1 8_2 8_3 8_4 8_5 8_6 9_1 9_2 9_3 9_4 9_5 9_6".split(" ")),5:new Set("10_10 10_6 10_7 10_8 10_9 11_1 11_10 11_3 13_0 14_2 14_5 14_6 14_7 15_2 15_3 15_4 15_5 15_6 15_7 16_2 16_3 16_4 16_5 16_6 16_7 17_2 17_3 17_4 17_5 17_6 17_7 18_2 18_3 18_4 18_5 18_6 18_7 19_2 19_3 19_4 19_5 19_6 19_7 19_8 1_2 20_2 20_3 20_4 20_5 20_6 20_7 21_2 21_3 21_4 21_5 21_6 22_2 22_3 22_4 22_5 22_6 22_7 23_2 23_3 23_4 23_5 23_6 23_7 24_2 24_3 24_4 24_5 24_6 24_7 25_2 25_3 25_4 25_5 25_6 25_7 26_3 26_4 26_5 26_6 26_7 27_2 27_3 27_4 27_5 27_6 28_3 28_4 28_5 28_6 28_8 30_9 5_3 6_4 6_5 6_6 6_7 7_4 7_5 7_6 7_7 7_8 8_10 8_3 8_4 8_5 8_6 8_7 8_8 9_10 9_2 9_4 9_5 9_6 9_7 9_8 9_9".split(" "))};
   const V={mundo:[-180,180,85,-60],oriente:[18,72,44,18]};const ZZ=ZONAS[zz]&&ZONAS[zz].v?zz:null;if(ZZ)V["z"+ZZ]=ZONAS[ZZ].v;const ZE=ZZ&&D.epochs[ze]?ze:null;
   const ZOPT=Object.entries(ZONAS).filter(([z,Z])=>Z.v).map(([z,Z])=>`<option value="z${z}">${esc(Z.n)}</option>`).join("");V.oriente=V.oriente;Object.entries(ZONAS).forEach(([z,Z])=>{if(Z.v)V["z"+z]=Z.v});
@@ -1019,10 +1023,11 @@ function linea(arg){
   const S=window._lt||(window._lt={cats:new Set(ORDC),pub:false,k:null,left:null,year:null,open:new Set()});
   if(arg!==undefined&&arg!==""&&!isNaN(parseInt(arg,10)))S.year=parseInt(arg,10);
   const yr=y=>y<0?`${-y} a. C.`:`${y} d. C.`,rng=x=>x.f||(x.y[0]===x.y[1]?yr(x.y[0]):`${yr(x.y[0])} – ${yr(x.y[1])}`);
-  app.innerHTML=`<div class="tlstage lt"><section class="lt-hd"><div class="k">Línea del tiempo</div><h1>Qué pasaba a la vez en el mundo</h1><p>Cada fila es una región del mundo. Pulsa en cualquier punto de la línea para ver qué ocurría en ese año en todas partes, o pulsa una barra para abrir su ficha. Arriba, pulsa una época para acercarte a ella.</p></section>
+  app.innerHTML=`<div class="tlstage lt"><section class="lt-hd"><div class="k">Línea del tiempo</div><h1>Qué pasaba a la vez en el mundo</h1><p>Cada fila es una región. Pulsa en la línea para ver qué pasaba ese año en todo el mundo, o en una barra para abrir su ficha. Arrastra para moverte y usa Ctrl + rueda o los botones para acercar. Borde dorado: documento publicado. Zona rayada: épocas aún sin fechas.</p></section>
   <div class="lt-bar"><div class="lt-cats">${ORDC.map(c=>`<button data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div><label class="lt-pub"><input type="checkbox" id="ltpub"> Solo publicados</label><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
-  <div class="lt-box" id="ltbox"></div><p class="lt-help">Arrastra para moverte · Ctrl + rueda (o los botones) para acercar y alejar · Las barras con borde dorado ya tienen documento publicado · La zona rayada son épocas cuyos documentos aún no tienen fechas.</p>
-  <div id="ltnow"></div><div class="lt-card" id="ltcard" hidden></div></div>`;
+  <div class="lt-sb"><div class="lt-box" id="ltbox"></div><div id="ltnow"></div><div class="lt-card" id="ltcard" hidden></div></div></div>`;
+  document.body.classList.add("nofoot");
+  {const sb=app.querySelector(".lt-sb"),fit=()=>{if(!document.body.contains(sb))return removeEventListener("resize",fit);sb.style.height=Math.max(380,innerHeight-(sb.getBoundingClientRect().top+scrollY)-14)+"px"};fit();addEventListener("resize",fit)}
   const box=document.getElementById("ltbox"),now=document.getElementById("ltnow"),card=document.getElementById("ltcard"),pubEl=document.getElementById("ltpub");
   pubEl.checked=S.pub;
   const lblW=()=>parseFloat(getComputedStyle(box.parentNode).getPropertyValue("--lbl"))||150,viewW=()=>box.clientWidth-lblW();
@@ -1055,14 +1060,15 @@ function linea(arg){
   function zoom(nk,yc,ax){nk=Math.max(kMin(),Math.min(kMax,nk));if(yc===undefined){ax=viewW()/2;yc=yAt(box.scrollLeft+ax)}k=S.k=nk;draw();box.scrollLeft=(yc-A0)*k-ax;S.left=yAt(box.scrollLeft)}
   function showFix(){if(S.year===null||!fixEl){if(fixEl){fixEl.style.display="none";fixTag.style.display="none"}return}const px=(S.year-A0)*k;fixEl.style.left=lblW()+px+"px";fixEl.style.display="block";fixTag.style.left=px+"px";fixTag.textContent=yr(S.year);fixTag.style.display="block"}
   function setYear(y,scroll){S.year=Math.max(A0,Math.min(B0,y));history.replaceState(null,"","#linea/"+S.year);showFix();panel();if(scroll){const px=(S.year-A0)*k;if(px<box.scrollLeft+40||px>box.scrollLeft+viewW()-40)box.scrollTo({left:px-viewW()/2,behavior:"smooth"})}}
+  const syncNow=()=>box.parentNode.classList.toggle("open",S.year!==null);
   function panel(){
-    if(S.year===null){now.innerHTML="";return}
+    syncNow();if(S.year===null){now.innerHTML="";return}
     const Y=S.year,win=Math.max(5,Math.round(30/k/5)*5),ep=EP.findIndex(e=>Y>=e.y0&&Y<e.y1),e=EP[ep<0?EP.length-1:ep];
     const act=items.filter(x=>x.y[0]===x.y[1]?Math.abs(x.y[0]-Y)<=win:x.y[0]<=Y&&x.y[1]>=Y);
     const G=ORDZ.map(z=>[z,act.filter(x=>x.z===z).sort((a,b)=>ORDC.indexOf(a.c)-ORDC.indexOf(b.c)||(b.s===2)-(a.s===2)||a.y[0]-b.y[0])]).filter(g=>g[1].length);
     const li=x=>`<button class="li${x.s===2?" pub":""}" data-id="${x.id}" style="--c:${CATS[x.c].c}"><i></i><span><b>${esc(x.t)}</b><small>${esc(rng(x))}</small></span></button>`;
     const s1=step(),s2=s1>=10?s1/10:1;
-    now.innerHTML=`<section class="lt-now"><div class="lt-nowh"><div><div class="k">Al mismo tiempo</div><h2>Año ${yr(Y)}</h2><p>${esc(e.n)} · ${act.length?`${act.length} entradas en ${G.length} ${G.length>1?"regiones":"región"}`:"nada registrado todavía en este año"}. Los acontecimientos de fecha única se incluyen con un margen de ±${win} años.</p><div class="lt-step">${[-s1,-s2,s2,s1].map(d=>`<button data-d="${d}">${d<0?"← ":""}${Math.abs(d)} ${Math.abs(d)===1?"año":"años"}${d>0?" →":""}</button>`).join("")}</div></div><button id="ltclose">Cerrar</button></div>
+    now.innerHTML=`<section class="lt-now" style="margin:0"><div class="lt-nowh"><div><div class="k">Al mismo tiempo</div><h2>Año ${yr(Y)}</h2><p>${esc(e.n)} · ${act.length?`${act.length} entradas en ${G.length} ${G.length>1?"regiones":"región"}`:"nada registrado todavía en este año"}. Los acontecimientos de fecha única se incluyen con un margen de ±${win} años.</p><div class="lt-step">${[-s1,-s2,s2,s1].map(d=>`<button data-d="${d}">${d<0?"← ":""}${Math.abs(d)} ${Math.abs(d)===1?"año":"años"}${d>0?" →":""}</button>`).join("")}</div></div><button id="ltclose">Cerrar</button></div>
     ${G.length?`<div class="lt-nowg">${G.map(([z,X2])=>`<div class="lt-z" style="--z:${ZCOL[z]}"><h4>${esc(ZONAS[z].n)}<small>${X2.length}</small></h4>${X2.slice(0,8).map(li).join("")}${X2.length>8?`<div class="lt-rest" hidden>${X2.slice(8).map(li).join("")}</div><button class="more">Ver ${X2.length-8} más</button>`:""}</div>`).join("")}</div>`:`<p class="lt-empty">${dated_any(e)?"Prueba con otro año o activa más apartados arriba.":"Esta época todavía no tiene fechas en el catálogo. Mientras tanto puedes verla en su página: "}<a href="#epoca-${EP.indexOf(e)+1}" style="color:var(--gold)">${esc(e.n)} →</a></p>`}</section>`;
   }
   const dated_any=e=>D.items.some(x=>x.y&&x.e===EP.indexOf(e));
@@ -1071,7 +1077,7 @@ function linea(arg){
     card.style.setProperty("--c",C.c);card.hidden=false;
     card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:${C.l}">${esc(C.n)} · ${esc((ZONAS[x.z]||{n:""}).n)}</div><h3>${esc(x.t)}</h3><div class="f">${esc(rng(x))}${x.lu?" · "+esc(x.lu):""}</div>${x.x?`<p>${esc(x.x)}</p>`:""}<div class="acts">${x.s===2?`<a class="btn" href="#doc-${x.id}">Leer el documento →</a>`:`<a class="btn ghost" href="#doc-${x.id}">Ver ficha</a><span class="prep">Documento en preparación</span>`}${x.y?`<button class="btn ghost" data-y="${x.y[0]===x.y[1]?x.y[0]:Math.round((Math.max(x.y[0],A0)+x.y[1])/2)}">Qué pasaba entonces</button>`:""}</div>`;
   }
-  card.addEventListener("click",e=>{if(e.target.closest(".x")){card.hidden=true;box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"))}const b=e.target.closest("[data-y]");if(b){setYear(+b.dataset.y,true);now.scrollIntoView({behavior:"smooth",block:"start"})}});
+  card.addEventListener("click",e=>{if(e.target.closest(".x")){card.hidden=true;box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"))}const b=e.target.closest("[data-y]");if(b){setYear(+b.dataset.y,true);now.scrollTop=0}});
   now.addEventListener("click",e=>{const b=e.target.closest(".li");if(b){openCard(b.dataset.id);return}const m=e.target.closest(".more");if(m){m.previousElementSibling.hidden=false;m.remove();return}const d=e.target.closest("[data-d]");if(d){setYear(S.year+ +d.dataset.d,true);return}if(e.target.closest("#ltclose")){S.year=null;history.replaceState(null,"","#linea");showFix();panel()}});
   // arrastrar, pulsar y cursor
   let drag=null;
@@ -1199,7 +1205,7 @@ async function militar(tipo){
   se.onchange=sc.onchange=draw;let tm;sq.oninput=()=>{clearTimeout(tm);tm=setTimeout(draw,160)};draw();
 }
 function route(){
-  if(!D)return;const h=location.hash.slice(1);document.body.classList.remove("eshome","epmode","fullpg");
+  if(!D)return;const h=location.hash.slice(1);document.body.classList.remove("eshome","epmode","fullpg","nofoot");
   app.classList.toggle("wide",h.startsWith("epoca-"));
   if(h.startsWith("epoca-"))epoch(parseInt(h.slice(6),10)-1);
   else if(h.startsWith("doc-"))doc(h.slice(4));
