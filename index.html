@@ -439,14 +439,14 @@ body.eshome footer{margin-top:0}
 /* === Línea temporal interactiva (lt-) === */
 .lt{--lbl:150px}
 .lt .lt-hd{padding:18px 0 10px}.lt .lt-hd .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}.lt .lt-hd h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.lt .lt-hd p{font-size:13px;max-width:900px;color:var(--soft);margin:0}
-.lt-bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 10px}
-.lt-cats{display:flex;flex-wrap:wrap;gap:6px}
-.lt-cats button{font:500 12.5px Inter,sans-serif;padding:6px 12px 6px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--ink);cursor:pointer;display:flex;gap:7px;align-items:center}
+.lt-bar{display:flex;gap:12px;align-items:center;padding:10px 12px;margin:0 0 10px;border:1px solid rgba(245,196,81,.35);border-radius:12px;background:rgba(10,16,28,.78)}
+.lt-cats{flex:1;display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.lt-cats button{justify-content:center;white-space:nowrap;min-width:0;font:500 13px Inter,sans-serif;padding:9px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:color-mix(in srgb,var(--c) 18%,transparent);color:var(--ink);cursor:pointer;display:flex;gap:7px;align-items:center}
 .lt-cats button i{width:9px;height:9px;border-radius:50%;background:var(--c)}
-.lt-cats button.off{background:transparent;border-color:rgba(255,255,255,.14);color:var(--mute)}.lt-cats button.off i{background:transparent;box-shadow:inset 0 0 0 1.5px var(--mute)}
+.lt-cats button.off{background:transparent;border-color:rgba(255,255,255,.14);color:var(--mute)}.lt-cats button svg{color:var(--c);flex:none}.lt-cats button.off svg{color:var(--mute)}.lt-cats button.off i{background:transparent;box-shadow:inset 0 0 0 1.5px var(--mute)}
 .lt-pub{font-size:12.5px;color:var(--soft);display:flex;gap:6px;align-items:center;cursor:pointer}
-.lt-zoom{margin-left:auto;display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.lt-zoom button{background:rgba(11,18,27,.8);color:var(--ink);border:0;min-width:38px;padding:7px 12px;font:600 13px Outfit,sans-serif;cursor:pointer}.lt-zoom button+button{border-left:1px solid var(--line)}.lt-zoom button:hover{background:rgba(245,196,81,.14)}
+.lt-zoom{flex:none;display:flex;align-items:center;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.lt-zoom button{background:rgba(11,18,27,.8);color:var(--ink);border:0;min-width:40px;padding:9px 12px;font:600 13px Outfit,sans-serif;cursor:pointer}.lt-zoom button+button{border-left:1px solid var(--line)}.lt-zoom button:hover{background:rgba(245,196,81,.14)}
 .lt-sb{position:relative;height:70vh}.lt-box{position:absolute;inset:0;overflow:auto;transition:right .2s;border:1px solid rgba(245,196,81,.3);border-radius:14px;background:rgba(9,14,22,.85);overscroll-behavior-x:contain;cursor:crosshair;user-select:none;-webkit-user-select:none}
 .lt-box.drag{cursor:grabbing}
 .lt-in{position:relative}
@@ -468,8 +468,8 @@ body.eshome footer{margin-top:0}
 .lt-lanes .lt-trk{background-image:linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px)}
 .lt-it{position:absolute;height:18px;box-sizing:border-box;border-radius:9px;display:flex;align-items:center;text-decoration:none;color:var(--ink);font:500 11.5px Inter,sans-serif;white-space:nowrap;background:color-mix(in srgb,var(--c) 30%,transparent);border:1px solid color-mix(in srgb,var(--c) 75%,transparent);cursor:pointer;z-index:1}
 .lt-it span{position:sticky;left:calc(var(--lbl) + 2px);padding:0 7px;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.7)}
-.lt-it.pub{background:var(--c);border-color:#F5C451;box-shadow:0 0 0 1px rgba(245,196,81,.45),0 3px 10px rgba(0,0,0,.45);color:#fff;font-weight:600}
-.lt-it.pt{background:none;border:0;box-shadow:none}.lt-it.pt i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px #0C1420;flex:none}.lt-it.pt span{padding-left:5px}.lt-it.pt.pub i{box-shadow:0 0 0 2px #F5C451}
+
+.lt-it.pt{background:none;border:0;box-shadow:none}.lt-it.pt i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 2px #0C1420;flex:none}.lt-it.pt span{padding-left:5px}
 .lt-it.cut{border-top-left-radius:0;border-bottom-left-radius:0;border-left:2px dashed color-mix(in srgb,var(--c) 75%,transparent)}
 .lt-it:hover,.lt-it.sel{z-index:3;filter:brightness(1.2);outline:2px solid #fff;outline-offset:1px}
 .lt-it.pt:hover,.lt-it.pt.sel{outline:0}.lt-it.pt:hover i,.lt-it.pt.sel i{box-shadow:0 0 0 2px #fff}.lt-it.pt:hover span,.lt-it.pt.sel span{color:#fff;text-decoration:underline}
@@ -491,7 +491,7 @@ body.eshome footer{margin-top:0}
 .lt-z .li:hover b{text-decoration:underline}.lt-z .li b{font-weight:500}
 .lt-z .li i{width:8px;height:8px;border-radius:50%;background:var(--c);flex:none;transform:translateY(-1px)}.lt-z .li{padding:4px 0}
 .lt-z .li span{min-width:0}.lt-z .li small{display:block;color:var(--mute);font-size:11px;margin-top:1px}
-.lt-z .li.pub b{color:#F5C451;font-weight:600}
+
 .lt-z .more{background:none;border:0;color:var(--gold);font:500 12px Inter,sans-serif;padding:4px 0 0;cursor:pointer}
 .lt-empty{color:var(--soft);font-size:13.5px;margin:14px 0 0}
 .lt-card{position:absolute;left:calc(var(--lbl) + 14px);bottom:14px;z-index:60;width:min(380px,calc(100vw - 32px));box-sizing:border-box;background:#0F1824;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);border-top:4px solid var(--c);border-radius:14px;padding:16px 18px;box-shadow:0 20px 50px rgba(0,0,0,.6);animation:ltin .18s ease-out}
@@ -500,9 +500,11 @@ body.eshome footer{margin-top:0}
 .lt-card .k{font:600 11px Outfit,sans-serif;letter-spacing:.14em;text-transform:uppercase}
 .lt-card h3{font:700 21px Outfit,sans-serif;margin:4px 26px 4px 0;color:#fff}
 .lt-card .f{font-size:12.5px;color:var(--soft);margin:0 0 8px}.lt-card p{font-size:13.5px;margin:0 0 12px;color:var(--ink)}
+.lt-fav svg{flex:none}.lt-fav.on{background:rgba(245,196,81,.16)}
 .lt-card .acts{display:flex;flex-wrap:wrap;gap:8px}.lt-card .btn{min-height:36px;padding:0 14px;border-radius:8px;font-size:13px}
 .lt-card .prep{font-size:12px;color:var(--mute);align-self:center}
-@media(max-width:700px){.lt{--lbl:92px}.lt-lab{font-size:11.5px;padding:8px 6px 8px 10px}.lt-zoom{margin-left:0}.lt-card{bottom:8px;left:8px;right:8px;width:auto}}
+@media(max-width:1100px){.lt-bar{flex-wrap:wrap}.lt-cats{grid-template-columns:repeat(4,1fr);flex-basis:100%}}
+@media(max-width:700px){.lt-cats{grid-template-columns:repeat(2,1fr)}.lt{--lbl:92px}.lt-lab{font-size:11.5px;padding:8px 6px 8px 10px}.lt-zoom{margin-left:0}.lt-card{bottom:8px;left:8px;right:8px;width:auto}}
 body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 /* === fin línea temporal === */
 /* Enciclopedia militar (#militar) */
@@ -1020,19 +1022,20 @@ function mrel(id){
 function linea(arg){
   const ORDZ=["E","O","F","C","I","A","S","P","N","M","U","G","X"],ORDC=["civ","din","per","acc","ciu"];
   const EP=D.epochs,A0=EP[0].y0,B0=EP[EP.length-1].y1;
-  const S=window._lt||(window._lt={cats:new Set(ORDC),pub:false,k:null,left:null,year:null,open:new Set()});
+  const S=window._lt||(window._lt={cats:new Set(ORDC),pub:false,k:null,left:null,year:null,open:new Set(),fav:false});
   if(arg!==undefined&&arg!==""&&!isNaN(parseInt(arg,10)))S.year=parseInt(arg,10);
   const yr=y=>y<0?`${-y} a. C.`:`${y} d. C.`,rng=x=>x.f||(x.y[0]===x.y[1]?yr(x.y[0]):`${yr(x.y[0])} – ${yr(x.y[1])}`);
-  app.innerHTML=`<div class="tlstage lt"><section class="lt-hd"><div class="k">Línea del tiempo</div><h1>Qué pasaba a la vez en el mundo</h1><p>Cada fila es una región. Pulsa en la línea para ver qué pasaba ese año en todo el mundo, o en una barra para abrir su ficha. Arrastra para moverte y usa Ctrl + rueda o los botones para acercar. Borde dorado: documento publicado. Zona rayada: épocas aún sin fechas.</p></section>
-  <div class="lt-bar"><div class="lt-cats">${ORDC.map(c=>`<button data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div><label class="lt-pub"><input type="checkbox" id="ltpub"> Solo publicados</label><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
+  app.innerHTML=`<div class="tlstage lt"><section class="lt-hd"><div class="k">Línea del tiempo</div><h1>Qué pasaba a la vez en el mundo</h1><p>Cada fila es una región. Pulsa en la línea para ver qué pasaba ese año en todo el mundo, o en una barra para abrir su ficha. Arrastra para moverte y usa Ctrl + rueda o los botones para acercar. Zona rayada: épocas aún sin fechas.</p></section>
+  <div class="lt-bar"><div class="lt-cats">${ORDC.map(c=>`<button data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}<button data-t="fav" class="lt-tg" style="--c:#F5C451"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg>Favoritos</button><button data-t="pub" class="lt-tg" style="--c:#F5C451"><i></i>Solo publicados</button></div><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
   <div class="lt-sb"><div class="lt-box" id="ltbox"></div><div class="lt-card" id="ltcard" hidden></div></div><div id="ltnow"></div></div>`;
   document.body.classList.add("nofoot");
   {const sb=app.querySelector(".lt-sb"),fit=()=>{if(!document.body.contains(sb))return removeEventListener("resize",fit);sb.style.height=Math.max(380,innerHeight-(sb.getBoundingClientRect().top+scrollY)-14)+"px"};fit();addEventListener("resize",fit)}
-  const box=document.getElementById("ltbox"),now=document.getElementById("ltnow"),card=document.getElementById("ltcard"),pubEl=document.getElementById("ltpub");
-  pubEl.checked=S.pub;
+  const box=document.getElementById("ltbox"),now=document.getElementById("ltnow"),card=document.getElementById("ltcard");
+  const FK="historia-favoritos",favs=()=>{try{return new Set(JSON.parse(localStorage.getItem(FK)||"[]"))}catch(_){return new Set()}},F=favs();
+  const saveF=()=>{try{localStorage.setItem(FK,JSON.stringify([...F]))}catch(_){}};
   const lblW=()=>parseFloat(getComputedStyle(box.parentNode).getPropertyValue("--lbl"))||150,viewW=()=>box.clientWidth-lblW();
   const kMin=()=>viewW()/(B0-A0),kMax=30;
-  const L=()=>D.items.filter(x=>x.y&&S.cats.has(x.c)&&(!S.pub||x.s===2)&&x.y[1]>=A0);
+  const L=()=>D.items.filter(x=>x.y&&S.cats.has(x.c)&&(!S.pub||x.s===2)&&(!S.fav||F.has(x.id))&&x.y[1]>=A0);
   let k,X,items,cut,curEl,fixEl,tagEl,fixTag;
   const step=()=>{const t=90/k,c=[1,2,5,10,20,25,50,100,200,250,500,1000];return c.find(s=>s>=t)||1000};
   function draw(){
@@ -1045,13 +1048,13 @@ function linea(arg){
       const ord=Lz.slice().sort((a,b)=>(b.s===2)-(a.s===2)||PR[a.c]-PR[b.c]||(b.y[1]-b.y[0])-(a.y[1]-a.y[0])||a.y[0]-b.y[0]);
       const its=ord.map(x=>{const x0=X(x.y[0]),x1=X(x.y[1]),pt=x1-x0<10,lw=x.t.length*6.3+(pt?20:16),end=Math.max(x1,x0+lw);
         let r=rows.findIndex(R=>R.every(([a,b])=>end+6<a||x0-6>b));if(r<0){if(rows.length>=cap)return "";r=rows.length;rows.push([])}rows[r].push([x0,end]);shown++;
-        return `<a class="lt-it${pt?" pt":""}${x.s===2?" pub":""}${x.y[0]<A0?" cut":""}" data-id="${x.id}" href="#doc-${x.id}" style="--c:${CATS[x.c].c};left:${pt?x0-5:x0}px;top:${8+r*23}px${pt?"":`;width:${Math.max(x1-x0,4)}px`}" title="${esc(x.t)} · ${esc(rng(x))}">${pt?"<i></i>":""}<span>${esc(x.t)}</span></a>`}).join("");
+        return `<a class="lt-it${pt?" pt":""}${x.s===2?" pub":""}${x.y[0]<A0?" cut":""}" data-id="${x.id}" href="#doc-${x.id}" style="--c:${CATS[x.c].c};left:${pt?x0-5:x0}px;top:${8+r*23}px${pt?"":`;width:${Math.max(x1-x0,4)}px`}" title="${esc(x.t)} · ${esc(rng(x))}">${pt?"<i></i>":""}<span>${F.has(x.id)?"★ ":""}${esc(x.t)}</span></a>`}).join("");
       const h=16+rows.length*23,np=Lz.filter(x=>x.s===2).length;
       return `<div class="lt-row" style="--z:${ZCOL[z]}"><div class="lt-lab">${esc(ZONAS[z].n)}<small>${Lz.length}${np?` · ${np} publ.`:""}</small>${open||shown<Lz.length?`<button class="lt-more" data-z="${z}">${open?"Resumir ▴":`+${Lz.length-shown} más ▾`}</button>`:""}</div><div class="lt-trk" style="width:${W}px;height:${Math.max(h,44)}px;background-size:${st*k}px 100%;background-position:${X(Math.ceil(A0/st)*st)}px 0">${its}</div></div>`}).join("");
     const dated=new Array(EP.length).fill(0),tot=new Array(EP.length).fill(0);D.items.forEach(x=>{tot[x.e]++;if(x.y)dated[x.e]++});
     const lastD=dated.reduce((m,v,i)=>v?i:m,-1);const gaps=EP.map((e,i)=>i>lastD&&tot[i]?`<div class="lt-gap" style="left:${LB+X(e.y0)}px;width:${X(e.y1)-X(e.y0)}px">${X(e.y1)-X(e.y0)>150?`<a href="#epoca-${i+1}"><b>${esc(e.n)}</b><br>${tot[i].toLocaleString("es-ES")} documentos, aún sin fechas.<br>Ver la época →</a>`:""}</div>`:"").join("");
     box.innerHTML=`<div class="lt-in" style="width:${LB+W}px"><div class="lt-top"><div class="lt-row lt-eps"><div class="lt-lab" style="font-size:11px;color:var(--gold)">ÉPOCAS</div><div class="lt-trk" style="width:${W}px">${eps}</div></div><div class="lt-row lt-ax"><div class="lt-lab"></div><div class="lt-trk" style="width:${W}px">${ticks.join("")}<b class="lt-tag" id="lttag"></b><b class="lt-tag fx" id="ltfixtag"></b></div></div></div>
-      <div class="lt-lanes">${gaps}${lanes||`<p class="lt-empty" style="padding:20px">No hay nada con estos filtros.</p>`}</div><div class="lt-cur" id="ltcur"></div><div class="lt-fix" id="ltfix"></div></div>`;
+      <div class="lt-lanes">${gaps}${lanes||`<p class="lt-empty" style="padding:20px">${S.fav&&!F.size?"Todavía no tienes favoritos. Pulsa una barra y, en su ficha, la estrella «Añadir a favoritos».":"No hay nada con estos filtros."}</p>`}</div><div class="lt-cur" id="ltcur"></div><div class="lt-fix" id="ltfix"></div></div>`;
     curEl=document.getElementById("ltcur");fixEl=document.getElementById("ltfix");tagEl=document.getElementById("lttag");fixTag=document.getElementById("ltfixtag");
     showFix();
   }
@@ -1075,9 +1078,9 @@ function linea(arg){
   function openCard(id,go){
     const x=byId[id];if(!x)return;const C=CATS[x.c];box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"));const n=box.querySelector(`.lt-it[data-id="${id}"]`);if(n){n.classList.add("sel");if(go){const l=n.offsetLeft;if(l<box.scrollLeft||l>box.scrollLeft+viewW()-60)box.scrollTo({left:l-60,behavior:"smooth"});const t=n.offsetTop+n.offsetParent.offsetTop;box.scrollTo({top:Math.max(0,t-120),behavior:"smooth"})}}
     card.style.setProperty("--c",C.c);card.hidden=false;
-    card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:${C.l}">${esc(C.n)} · ${esc((ZONAS[x.z]||{n:""}).n)}</div><h3>${esc(x.t)}</h3><div class="f">${esc(rng(x))}${x.lu?" · "+esc(x.lu):""}</div>${x.x?`<p>${esc(x.x)}</p>`:""}<div class="acts">${x.s===2?`<a class="btn" href="#doc-${x.id}">Leer el documento →</a>`:`<a class="btn ghost" href="#doc-${x.id}">Ver ficha</a><span class="prep">Documento en preparación</span>`}${x.y?`<button class="btn ghost" data-y="${x.y[0]===x.y[1]?x.y[0]:Math.round((Math.max(x.y[0],A0)+x.y[1])/2)}">Qué pasaba entonces</button>`:""}</div>`;
+    card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:${C.l}">${esc(C.n)} · ${esc((ZONAS[x.z]||{n:""}).n)}</div><h3>${esc(x.t)}</h3><div class="f">${esc(rng(x))}${x.lu?" · "+esc(x.lu):""}</div>${x.x?`<p>${esc(x.x)}</p>`:""}<div class="acts"><button class="btn ghost lt-fav${F.has(x.id)?" on":""}" data-fav="${x.id}"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg>${F.has(x.id)?"En favoritos":"Añadir a favoritos"}</button>${x.s===2?`<a class="btn" href="#doc-${x.id}">Leer el documento →</a>`:`<a class="btn ghost" href="#doc-${x.id}">Ver ficha</a><span class="prep">Documento en preparación</span>`}${x.y?`<button class="btn ghost" data-y="${x.y[0]===x.y[1]?x.y[0]:Math.round((Math.max(x.y[0],A0)+x.y[1])/2)}">Qué pasaba entonces</button>`:""}</div>`;
   }
-  card.addEventListener("click",e=>{if(e.target.closest(".x")){card.hidden=true;box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"))}const b=e.target.closest("[data-y]");if(b){card.hidden=true;setYear(+b.dataset.y,true);now.scrollIntoView({behavior:"smooth",block:"start"})}});
+  card.addEventListener("click",e=>{const fv=e.target.closest("[data-fav]");if(fv){const id=fv.dataset.fav;F.has(id)?F.delete(id):F.add(id);saveF();const l=box.scrollLeft,t=box.scrollTop;draw();box.scrollLeft=l;box.scrollTop=t;panel();openCard(id);return}if(e.target.closest(".x")){card.hidden=true;box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"))}const b=e.target.closest("[data-y]");if(b){card.hidden=true;setYear(+b.dataset.y,true);now.scrollIntoView({behavior:"smooth",block:"start"})}});
   now.addEventListener("click",e=>{const b=e.target.closest(".li");if(b){openCard(b.dataset.id,true);box.parentNode.scrollIntoView({behavior:"smooth",block:"end"});return}const m=e.target.closest(".more");if(m){m.previousElementSibling.hidden=false;m.remove();return}const d=e.target.closest("[data-d]");if(d){setYear(S.year+ +d.dataset.d,true);return}if(e.target.closest("#ltclose")){S.year=null;history.replaceState(null,"","#linea");showFix();panel()}});
   // arrastrar, pulsar y cursor
   let drag=null;
@@ -1097,9 +1100,8 @@ function linea(arg){
   box.addEventListener("scroll",()=>{S.left=yAt(box.scrollLeft)},{passive:true});
   box.addEventListener("wheel",e=>{if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();const ax=evX(e)-box.scrollLeft;zoom(k*Math.exp(-e.deltaY*.0025),yAt(box.scrollLeft+ax),ax)},{passive:false});
   app.querySelector(".lt-zoom").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const z=b.dataset.z;if(z==="fit")zoom(kMin(),A0,0);else{const ax=S.year!==null&&(S.year-A0)*k>box.scrollLeft&&(S.year-A0)*k<box.scrollLeft+viewW()?(S.year-A0)*k-box.scrollLeft:viewW()/2;zoom(k*(z==="+"?1.6:1/1.6),yAt(box.scrollLeft+ax),ax)}});
-  const cats=app.querySelector(".lt-cats"),paintC=()=>cats.querySelectorAll("button").forEach(b=>b.classList.toggle("off",!S.cats.has(b.dataset.c)));
-  cats.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const c=b.dataset.c;if(S.cats.has(c)){if(S.cats.size>1)S.cats.delete(c)}else S.cats.add(c);paintC();const l=box.scrollLeft;draw();box.scrollLeft=l;panel()});
-  pubEl.addEventListener("change",()=>{S.pub=pubEl.checked;const l=box.scrollLeft;draw();box.scrollLeft=l;panel()});
+  const cats=app.querySelector(".lt-cats"),paintC=()=>cats.querySelectorAll("button").forEach(b=>b.classList.toggle("off",b.dataset.t?!S[b.dataset.t]:!S.cats.has(b.dataset.c)));
+  cats.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.t){S[b.dataset.t]=!S[b.dataset.t];paintC();const l=box.scrollLeft;draw();box.scrollLeft=l;panel();return}const c=b.dataset.c;if(S.cats.has(c)){if(S.cats.size>1)S.cats.delete(c)}else S.cats.add(c);paintC();const l=box.scrollLeft;draw();box.scrollLeft=l;panel()});
   paintC();
   // vista inicial: la Edad del Bronce, o la que había antes
   const b=EP[1];k=S.k||Math.max(kMin(),viewW()/((b.y1-b.y0)*1.12));k=Math.max(kMin(),Math.min(kMax,k));S.k=k;draw();
