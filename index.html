@@ -713,48 +713,59 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 @media (min-width:1100px) and (max-width:1320px){.nav .nddb svg:not(.chev){display:none}}
 /* === fin menú por grupos === */
 
-/* === barra de filtros única (Adrià 2026-12-14): todos los menús menos el principal ===
-   Recuadro oscuro con borde fino dorado, etiquetas pequeñas en dorado, apartados como botones redondeados
-   con su punto de color y las opciones extra a la derecha. Clases: .fbar (y .mbar .lt-bar .mlbar .jg-sel),
-   .mgrp + .mlab (grupo con etiqueta), .fb-ps (fila de botones), .fb-p (botón; .on activo), .fb-x (extras). */
-.fbar,.mbar,.lt-bar,.mlbar,.jg-sel{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding:10px 14px;margin:0 0 16px;border:1px solid rgba(245,196,81,.35);border-radius:12px;background:rgba(10,16,28,.78);box-sizing:border-box}
-.mbar .mgrp:has(select),.mlbar .mgrp:has(select),.mlbar .mgrp:has(input){flex:1 1 230px}
-.mgrow{flex:1 1 420px;min-width:0}
-.fb-ps{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
-.fb-p{flex:none;display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:transparent;color:var(--soft);font:500 13px/1.2 Inter,sans-serif;cursor:pointer;white-space:nowrap;text-decoration:none;user-select:none;transition:background .15s,border-color .15s,color .15s}
-.fb-p i{width:9px;height:9px;border-radius:50%;background:var(--c,#F5C451);flex:none}
-.fb-p b{font:600 12px Outfit,sans-serif;color:var(--mute);margin-left:1px}
-.fb-p svg{flex:none;color:var(--c,#F5C451)}
-.fb-p:hover{border-color:color-mix(in srgb,var(--c,#F5C451) 65%,transparent);color:var(--ink)}
-.fb-p.on{background:color-mix(in srgb,var(--c,#F5C451) 18%,transparent);border-color:color-mix(in srgb,var(--c,#F5C451) 60%,transparent);color:var(--ink)}
-.fb-p.on b{color:var(--c,#F5C451)}
-.fb-p.cero,.fb-p:disabled{opacity:.4}.fb-p:disabled{cursor:default}
-.fb-x{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-left:auto}
-.fb-x .fb-p{padding:6px 11px;font-size:12.5px;--c:#F5C451}
-.fb-x .fb-p:not(.on) i{background:transparent;box-shadow:inset 0 0 0 1.5px var(--mute)}
-.fb-x .fb-p:not(.on) svg{color:var(--mute)}
+/* === menús de filtros desplegables (Adrià 2026-12-14): mismo estilo que «Explorar» del menú principal ===
+   Cada .mgrp con .fb-ps o <select> se convierte solo (fddInit) en un botón .fddb que abre un panel .fddp.
+   .mgrp[data-multi] = varias selecciones; data-ph = texto cuando no hay nada elegido. Extras (.fb-x) a la derecha. */
+.fbar,.mbar,.lt-bar,.mlbar,.jg-sel{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;padding:8px;margin:0 0 16px;border:1px solid rgba(245,196,81,.3);border-radius:16px;background:rgba(10,16,28,.78);box-sizing:border-box;position:relative;z-index:20}
+.mgrp{position:relative}
+.fdd{flex:none;display:block}
+.fdd>.mlab,.fdd>select{display:none!important}
+.fddb{display:inline-flex;align-items:center;gap:9px;max-width:100%;box-sizing:border-box;white-space:nowrap;padding:10px 16px;font:500 14.5px Inter,sans-serif;border:1px solid rgba(245,196,81,.16);border-radius:999px;background:rgba(255,255,255,.035);color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s}
+.fddb .fdl{font:600 10.5px Outfit,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.fddb .fdc{width:9px;height:9px;border-radius:50%;background:var(--c,#F5C451);flex:none}.fddb .fdc[hidden]{display:none}
+.fddb .fdv{font-weight:600;color:#fff;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.fddb .chev{color:var(--gold);flex:none;transition:transform .2s}
+.fddb:hover,.fdd.open .fddb{background:rgba(245,196,81,.12);border-color:rgba(245,196,81,.55)}
+.fdd.open .fddb .chev{transform:rotate(180deg)}
+.fddp{position:absolute;top:calc(100% + 8px);left:0;width:max-content;min-width:240px;max-width:min(380px,calc(100vw - 24px));max-height:min(62vh,520px);overflow:auto;display:none!important;flex-direction:column;flex-wrap:nowrap!important;gap:4px;padding:8px;background:#0E1726;border:1px solid rgba(245,196,81,.35);border-radius:14px;box-shadow:0 18px 40px rgba(0,0,0,.55);z-index:60;box-sizing:border-box}
+.fdd.open .fddp{display:flex!important}
+.fdd.r .fddp{left:auto;right:0}
+.fddp .fb-p{display:flex;align-items:center;gap:11px;width:100%;box-sizing:border-box;text-align:left;border:0;background:none;border-radius:10px;padding:10px 14px;color:var(--ink);font:600 15px/1.25 Inter,sans-serif;cursor:pointer;text-decoration:none;white-space:normal}
+.fddp .fb-p i{width:10px;height:10px;border-radius:50%;background:var(--c,#F5C451);flex:none}
+.fddp .fb-p b{margin-left:auto;padding-left:10px;font:500 12.5px Inter,sans-serif;color:var(--mute)}
+.fddp .fb-p:hover{background:rgba(245,196,81,.12)}
+.fddp .fb-p.on{background:rgba(245,196,81,.16);color:var(--gold)}.fddp .fb-p.on b{color:var(--gold)}
+.fddp .fb-p.cero,.fddp .fb-p:disabled{opacity:.4}.fddp .fb-p:disabled{cursor:default}
+.fdd[data-multi] .fddp .fb-p i{width:15px;height:15px;border-radius:4px;background:transparent;box-shadow:inset 0 0 0 1.6px var(--c,#F5C451);display:grid;place-items:center}
+.fdd[data-multi] .fddp .fb-p.on i{background:var(--c,#F5C451)}
+.fdd[data-multi] .fddp .fb-p.on i::after{content:"";width:4px;height:8px;border:solid #0B121B;border-width:0 2px 2px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.fdd[data-multi] .fddp [data-all]{border-bottom:1px solid var(--line);border-radius:10px 10px 0 0;margin-bottom:2px}
+.fb-x{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-left:auto}
+.fb-x .fb-p{display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border-radius:999px;border:1px solid rgba(245,196,81,.16);background:rgba(255,255,255,.035);color:var(--soft);font:500 14px Inter,sans-serif;cursor:pointer;white-space:nowrap;user-select:none}
+.fb-x .fb-p i{width:9px;height:9px;border-radius:50%;background:transparent;box-shadow:inset 0 0 0 1.5px var(--mute);flex:none}
+.fb-x .fb-p svg{color:var(--mute);flex:none}
+.fb-x .fb-p:hover{background:rgba(245,196,81,.12);border-color:rgba(245,196,81,.55);color:#fff}
+.fb-x .fb-p.on,.bpub:has(input:checked){background:rgba(245,196,81,.16);border-color:rgba(245,196,81,.55);color:var(--gold)}
+.fb-x .fb-p.on i,.bpub:has(input:checked) i{background:var(--gold);box-shadow:none}.fb-x .fb-p.on svg{color:var(--gold)}
 .bpub input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
-.bpub:has(input:checked){background:color-mix(in srgb,#F5C451 18%,transparent);border-color:color-mix(in srgb,#F5C451 60%,transparent);color:var(--ink)}
-.bpub:has(input:checked) i{background:#F5C451;box-shadow:none}
-.bpub:has(input:focus-visible),.fb-p:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.fddb:focus-visible,.fb-p:focus-visible,.bpub:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
+.mlbar .mgrp:has(input){flex:1 1 260px;display:flex;align-items:center;gap:10px;padding-left:6px}
+.mlbar input{flex:1;min-width:0;border:1px solid rgba(245,196,81,.16);background:rgba(255,255,255,.035);color:var(--ink);padding:10px 16px;border-radius:999px;font:500 14.5px Inter,sans-serif}
 .lt-cats{display:contents}
-.lt-zoom button{padding:7px 12px}
+.lt-zoom{border-radius:999px}.lt-zoom button{padding:9px 13px}
 .ebar{margin:6px 0 14px}
-.ezg:empty{display:none}
-.jg-sel{margin:0 0 18px}
-.jg-chip{--c:var(--t)}
 .jg-panel .jg-sel{border:0;background:none;padding:0;margin:14px 0 0}
 .favf{margin:22px 0 4px}
 @media (max-width:760px){
- .fbar,.mbar,.lt-bar,.mlbar,.jg-sel{gap:10px;padding:10px 12px}
- .mgrp.mgrow{flex:1 1 100%;flex-direction:column;align-items:stretch;gap:6px}
- .mgrow .fb-ps{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px;margin-right:-12px;padding-right:12px}
- .mgrow .fb-ps::-webkit-scrollbar{display:none}
- .mbar .mgrp:has(select),.mlbar .mgrp:has(select),.mlbar .mgrp:has(input){flex:1 1 100%}
- .mlab{min-width:76px}
- .fb-x{margin-left:0;flex:1 1 100%}
+ .fbar,.mbar,.lt-bar,.mlbar,.jg-sel{padding:8px;gap:8px}
+ .fdd{flex:1 1 100%;min-width:0;position:static}
+ .fddb{width:100%;justify-content:flex-start}.fddb .chev{margin-left:auto}
+ .fddp{left:8px!important;right:8px!important;top:auto;margin-top:8px;max-width:none;min-width:0;width:auto}
+ .fbar,.mbar,.lt-bar,.mlbar,.jg-sel{position:relative}
+ .mlbar .mgrp:has(input){flex:1 1 100%;padding-left:0}
+ .fb-x{margin-left:0;flex:1 1 100%}.fb-x .fb-p{flex:1 1 auto;justify-content:center}
 }
-/* === fin barra de filtros única === */
+/* === fin menús de filtros desplegables === */
 </style>
 </head>
 <body>
@@ -1034,7 +1045,7 @@ function epoch(i){
   if(!by[EPTAB]||!by[EPTAB].length)EPTAB=keys.find(k=>by[k].length)||keys[0];
   const tabs=keys.map(k=>{const C=CATS[k],n=by[k].length,ok=by[k].filter(x=>x.s===2).length;return `<button class="etab fb-p${k===EPTAB?" on":""}${n?"":" cero"}" role="tab" data-k="${k}" style="--c:${C.c}" aria-selected="${k===EPTAB}" title="${n} ${pl(n,"documento","documentos")}${ok?` · ${ok} ${pl(ok,"publicado","publicados")}`:""}"><i></i>${C.n}<b>${n}</b></button>`}).join("");
   const prev=i>0?`<a href="#epoca-${i}" aria-label="Época anterior">←</a>`:"",next=i<D.epochs.length-1?`<a href="#epoca-${i+2}" aria-label="Época siguiente">→</a>`:"";
-  app.innerHTML=`<section class="ephead"><div><div class="k">${esc(((D.ages||[]).find(g=>g.ep.includes(i))||{n:""}).n)} · Época ${ROM[i]} · ${esc(e.d)}</div><h1>${esc(e.n)}</h1><p>${esc(e.x)}</p></div><div class="pn">${prev}${next}</div></section><div class="fbar ebar"><div class="mgrp mgrow"><span class="mlab">Apartado</span><div class="etabs fb-ps" role="tablist">${tabs}</div></div><div class="mgrp mgrow ezg" id="ezg"></div></div><div class="etbar"><div class="etsub" id="etsub"></div><div class="legend"><span><span class="st ok"></span>Publicado</span><span><span class="st"></span>Pendiente</span></div></div><div class="ecards" id="ecards" role="tabpanel"></div>`;
+  app.innerHTML=`<section class="ephead"><div><div class="k">${esc(((D.ages||[]).find(g=>g.ep.includes(i))||{n:""}).n)} · Época ${ROM[i]} · ${esc(e.d)}</div><h1>${esc(e.n)}</h1><p>${esc(e.x)}</p></div><div class="pn">${prev}${next}</div></section><div class="fbar ebar"><div class="mgrp mgrow"><span class="mlab">Apartado</span><div class="etabs fb-ps" role="tablist">${tabs}</div></div><div class="mgrp mgrow ezg" id="ezg" data-ph="Ir a una zona"></div></div><div class="etbar"><div class="etsub" id="etsub"></div><div class="legend"><span><span class="st ok"></span>Publicado</span><span><span class="st"></span>Pendiente</span></div></div><div class="ecards" id="ecards" role="tabpanel"></div>`;
   const draw=()=>{const C=CATS[EPTAB],its=by[EPTAB];
     app.querySelectorAll(".etab").forEach(b=>{b.setAttribute("aria-selected",b.dataset.k===EPTAB);b.classList.toggle("on",b.dataset.k===EPTAB)});
     document.getElementById("etsub").innerHTML=`<b style="color:${C.c}">${C.n}</b> · ${esc(C.s)}`;
@@ -1122,7 +1133,7 @@ function mapa(zz,ze){
   const ALL=D.items.filter(x=>x.g);const SHOW=x=>MF[x.c]||(MEP>=0&&!Object.values(MF).some(Boolean));let MF={civ:0,ciu:0,per:0,acc:0,din:0,rel:0},MPEND=1,MEP=-1;const LV=[2048,4096,8192,16384,32768,65536],KMAX=64,AV={4:new Set("0_1 0_2 0_3 0_4 0_5 10_1 10_2 10_3 10_4 10_5 10_6 11_1 11_2 11_3 11_4 11_5 11_6 12_1 12_2 12_3 12_4 12_6 13_1 13_2 13_3 13_4 13_5 13_6 14_1 14_2 14_3 14_4 14_5 14_6 15_1 15_3 15_4 15_5 15_6 1_1 1_3 1_4 1_5 2_1 2_2 2_3 2_5 3_1 3_2 3_3 3_4 3_5 4_1 4_2 4_3 4_4 4_5 4_6 5_1 5_2 5_3 5_4 5_5 5_6 6_1 6_2 6_3 6_4 6_5 6_6 7_1 7_2 7_3 7_4 7_5 8_1 8_2 8_3 8_4 8_5 8_6 9_1 9_2 9_3 9_4 9_5 9_6".split(" ")),5:new Set("10_10 10_6 10_7 10_8 10_9 11_1 11_10 11_3 13_0 14_2 14_5 14_6 14_7 15_2 15_3 15_4 15_5 15_6 15_7 16_2 16_3 16_4 16_5 16_6 16_7 17_2 17_3 17_4 17_5 17_6 17_7 18_2 18_3 18_4 18_5 18_6 18_7 19_2 19_3 19_4 19_5 19_6 19_7 19_8 1_2 20_2 20_3 20_4 20_5 20_6 20_7 21_2 21_3 21_4 21_5 21_6 22_2 22_3 22_4 22_5 22_6 22_7 23_2 23_3 23_4 23_5 23_6 23_7 24_2 24_3 24_4 24_5 24_6 24_7 25_2 25_3 25_4 25_5 25_6 25_7 26_3 26_4 26_5 26_6 26_7 27_2 27_3 27_4 27_5 27_6 28_3 28_4 28_5 28_6 28_8 30_9 5_3 6_4 6_5 6_6 6_7 7_4 7_5 7_6 7_7 7_8 8_10 8_3 8_4 8_5 8_6 8_7 8_8 9_10 9_2 9_4 9_5 9_6 9_7 9_8 9_9".split(" "))};
   const V={mundo:[-180,180,85,-60],oriente:[18,72,44,18]};const ZZ=ZONAS[zz]&&ZONAS[zz].v?zz:null;if(ZZ)V["z"+ZZ]=ZONAS[ZZ].v;const ZE=ZZ&&D.epochs[ze]?ze:null;
   const ZOPT=Object.entries(ZONAS).filter(([z,Z])=>Z.v).map(([z,Z])=>`<option value="z${z}">${esc(Z.n)}</option>`).join("");V.oriente=V.oriente;Object.entries(ZONAS).forEach(([z,Z])=>{if(Z.v)V["z"+z]=Z.v});
-  app.innerHTML=`<div class="mstage"><div class="mhd"><div class="k">Mapa</div><h1>Dónde ocurrió</h1><p>Elige una zona, una época y los apartados que quieras ver. Pasa el ratón por un punto para ver su nombre y acércate para ver más detalle.</p>${ZE!==null?`<a class="zback" href="#epoca-${ZE+1}">← Volver a ${esc(D.epochs[ZE].n)}</a>`:""}</div><div class="mbar"><label class="mgrp"><span class="mlab">Zona</span><select id="mzona" aria-label="Zona"><option value="mundo">Mundo entero</option><option value="oriente">Oriente Próximo y Mediterráneo</option>${ZOPT}</select></label><label class="mgrp"><span class="mlab">Época</span><select id="mep" aria-label="Época"><option value="-1">Todas las épocas</option>${D.epochs.map((e,i)=>ALL.some(x=>x.e===i)?`<option value="${i}">${esc(e.n)}</option>`:"").join("")}</select></label><div class="mgrp mgrow" id="mdd"><span class="mlab">Apartados</span><div class="fb-ps" id="mddp"><button type="button" class="fb-p" data-mall="1" style="--c:#F5C451"><i></i>Todos</button>${["civ","ciu","per","acc","din","rel"].map(c=>`<button type="button" class="fb-p" data-mc="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div></div><div class="mwrap"><div class="mapw" id="mapw"><div class="mapi" id="mapi"><img class="nb" src="tiles/base.jpg" alt="Mapamundi"></div><div class="mtl" id="mtl"></div><div class="mpts" id="mpts"></div><canvas class="mcv" id="mcv"></canvas><div class="mtip" id="mtip"></div></div><span class="mcount" id="mcount"></span></div></div><div id="mrel"></div><p style="font-size:12px;color:#9A9384;margin:0 0 60px">Mapa base: Natural Earth (dominio público). Ubicaciones aproximadas del centro de cada civilización.</p>`;
+  app.innerHTML=`<div class="mstage"><div class="mhd"><div class="k">Mapa</div><h1>Dónde ocurrió</h1><p>Elige una zona, una época y los apartados que quieras ver. Pasa el ratón por un punto para ver su nombre y acércate para ver más detalle.</p>${ZE!==null?`<a class="zback" href="#epoca-${ZE+1}">← Volver a ${esc(D.epochs[ZE].n)}</a>`:""}</div><div class="mbar"><label class="mgrp"><span class="mlab">Zona</span><select id="mzona" aria-label="Zona"><option value="mundo">Mundo entero</option><option value="oriente">Oriente Próximo y Mediterráneo</option>${ZOPT}</select></label><label class="mgrp"><span class="mlab">Época</span><select id="mep" aria-label="Época"><option value="-1">Todas las épocas</option>${D.epochs.map((e,i)=>ALL.some(x=>x.e===i)?`<option value="${i}">${esc(e.n)}</option>`:"").join("")}</select></label><div class="mgrp mgrow" id="mdd" data-multi data-ph="Elige apartados"><span class="mlab">Apartados</span><div class="fb-ps" id="mddp"><button type="button" class="fb-p" data-all data-mall="1" style="--c:#F5C451"><i></i>Todos</button>${["civ","ciu","per","acc","din","rel"].map(c=>`<button type="button" class="fb-p" data-mc="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div></div><div class="mwrap"><div class="mapw" id="mapw"><div class="mapi" id="mapi"><img class="nb" src="tiles/base.jpg" alt="Mapamundi"></div><div class="mtl" id="mtl"></div><div class="mpts" id="mpts"></div><canvas class="mcv" id="mcv"></canvas><div class="mtip" id="mtip"></div></div><span class="mcount" id="mcount"></span></div></div><div id="mrel"></div><p style="font-size:12px;color:#9A9384;margin:0 0 60px">Mapa base: Natural Earth (dominio público). Ubicaciones aproximadas del centro de cada civilización.</p>`;
   {document.getElementById("mzona").onchange=e=>set(e.target.value)}
   const mw=document.getElementById("mapw"),mi=document.getElementById("mapi");let k=1,tx=0,ty=0,drag=null,moved=0;
   mw.insertAdjacentHTML("beforeend",`<div class="mzb"><button data-z="1" aria-label="Acercar">+</button><button data-z="-1" aria-label="Alejar">−</button><button data-z="0" aria-label="Ver todo">⟲</button></div>`);
@@ -1209,7 +1220,7 @@ function linea(arg){
   const jump=arg!==undefined&&arg!==""&&!isNaN(parseInt(arg,10))?parseInt(arg,10):null;S.year=null;
   const yr=y=>y<0?`${-y} a. C.`:`${y} d. C.`,rng=x=>x.f||(x.y[0]===x.y[1]?yr(x.y[0]):`${yr(x.y[0])} – ${yr(x.y[1])}`);
   app.innerHTML=`<div class="tlstage lt"><section class="lt-hd"><div class="k">Línea del tiempo</div><h1>Qué pasaba a la vez en el mundo</h1><p>Cada fila es una región del mundo. Pulsa una barra para ver qué es, cuánto tiempo existió y abrir su ficha. Arrastra para moverte y usa Ctrl + rueda o los botones para acercar. Zona rayada: épocas aún sin fechas.</p></section>
-  <div class="lt-bar"><div class="lt-cats"><div class="mgrp mgrow"><span class="mlab">Apartados</span><div class="fb-ps">${ORDC.map(c=>`<button class="fb-p" data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div><div class="fb-x"><button data-t="fav" class="fb-p lt-tg">${STAR}Favoritos</button><button data-t="pub" class="fb-p lt-tg"><i></i>Solo publicados</button></div></div><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
+  <div class="lt-bar"><div class="lt-cats"><div class="mgrp mgrow" data-multi><span class="mlab">Apartados</span><div class="fb-ps">${ORDC.map(c=>`<button class="fb-p" data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div><div class="fb-x"><button data-t="fav" class="fb-p lt-tg">${STAR}Favoritos</button><button data-t="pub" class="fb-p lt-tg"><i></i>Solo publicados</button></div></div><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
   <div class="lt-sb"><div class="lt-box" id="ltbox"></div><div class="lt-card" id="ltcard" hidden></div></div></div>`;
   document.body.classList.add("nofoot");
   {const sb=app.querySelector(".lt-sb"),fit=()=>{if(!document.body.contains(sb))return removeEventListener("resize",fit);sb.style.height=Math.max(380,innerHeight-(sb.getBoundingClientRect().top+scrollY)-14)+"px"};fit();addEventListener("resize",fit)}
@@ -1366,7 +1377,7 @@ async function militar(tipo){
   const civs=[...new Set(L.filter(x=>x.pub&&!x.cat).flatMap(x=>x.civ))].filter(id=>byId[id]).sort((a,b)=>(byId[a].y?byId[a].y[0]:0)-(byId[b].y?byId[b].y[0]:0));
   const eps=[...new Set(L.map(x=>x.e))].filter(e=>e!=null).sort((a,b)=>a-b);
   app.innerHTML=`<section class="mlhd"><div class="k">Enciclopedia militar</div><h1>La guerra a través de la historia</h1><p>Ejércitos, unidades, guerreros, armas, carros, barcos, tácticas, batallas y generales de todas las épocas. Cada ficha te lleva al punto exacto del documento donde se explica, y crece sola con cada documento nuevo.</p></section>
-  <div class="mlbar"><div class="mgrp mgrow" style="flex-basis:100%"><span class="mlab">Tipo</span><div class="fb-ps" id="mltipos"></div></div><label class="mgrp"><span class="mlab">Época</span><select id="mle"><option value="-1">Todas las épocas</option>${eps.map(e=>`<option value="${e}">${esc(D.epochs[e].n)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Civilización</span><select id="mlc"><option value="">Todas</option>${civs.map(id=>`<option value="${id}">${esc(byId[id].t)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Buscar</span><input id="mlq" type="search" placeholder="Qadesh, carro, arqueros…" autocomplete="off"></label></div>
+  <div class="mlbar"><div class="mgrp mgrow"><span class="mlab">Tipo</span><div class="fb-ps" id="mltipos"></div></div><label class="mgrp"><span class="mlab">Época</span><select id="mle"><option value="-1">Todas las épocas</option>${eps.map(e=>`<option value="${e}">${esc(D.epochs[e].n)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Civilización</span><select id="mlc"><option value="">Todas</option>${civs.map(id=>`<option value="${id}">${esc(byId[id].t)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Buscar</span><input id="mlq" type="search" placeholder="Qadesh, carro, arqueros…" autocomplete="off"></label></div>
   <div id="mlout"></div><p class="mlnota">Las fichas con texto salen de los documentos ya publicados; las de «En preparación» vienen del índice general y se completarán cuando se publique su documento.</p>`;
   const se=document.getElementById("mle"),sc=document.getElementById("mlc"),sq=document.getElementById("mlq");se.value=st.e;sc.value=st.c;sq.value=st.q;
   const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
@@ -1606,7 +1617,7 @@ function jgPreguntas(e){
 }
 function jgTest(G,B,e){
   if(e==null){const R=[];D.epochs.forEach((ep,i)=>{const n=jgPreguntas(i).length;R.push([i,ep.n,n])});
-    B.innerHTML=`<div class="jg-panel"><h2 class="jg-q">Elige una época</h2><p class="jg-sub">Las épocas sin documentos publicados aún no tienen preguntas; se irán activando solas.</p><div class="jg-sel"><div class="fb-ps"><button class="jg-chip fb-p" data-e="-1"><i></i>Todas las épocas<b>${jgPreguntas(-1).length}</b></button>${R.map(([i,n,c])=>`<button class="jg-chip fb-p" data-e="${i}"${c<5?" disabled":""}><i></i>${esc(n)}<b>${c}</b></button>`).join("")}</div></div></div>`;
+    B.innerHTML=`<div class="jg-panel"><h2 class="jg-q">Elige una época</h2><p class="jg-sub">Las épocas sin documentos publicados aún no tienen preguntas; se irán activando solas.</p><div class="jg-sel"><div class="mgrp" data-ph="Elige una época"><span class="mlab">Época</span><div class="fb-ps"><button class="jg-chip fb-p" data-e="-1"><i></i>Todas las épocas<b>${jgPreguntas(-1).length}</b></button>${R.map(([i,n,c])=>`<button class="jg-chip fb-p" data-e="${i}"${c<5?" disabled":""}><i></i>${esc(n)}<b>${c}</b></button>`).join("")}</div></div></div></div>`;
     jgSc([["Récord",jgFmt("test",Math.max(...Object.entries(jgRec()).filter(([k])=>k.startsWith("test")).map(([,v])=>v.best),0)||null)]]);
     B.querySelectorAll(".jg-chip").forEach(b=>b.onclick=()=>jgTest(G,B,+b.dataset.e));return}
   const all=jgPreguntas(e),key="test:"+e,N=Math.min(10,all.length);
@@ -1687,6 +1698,34 @@ function jgParejas(G,B,mode){
     sc()});
 }
 /* fin juegos js */
+/* Menús de filtros desplegables: convierte cada .mgrp (botones .fb-ps o <select>) en botón + panel, estilo «Explorar». */
+const FDDCHEV='<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
+const fddTx=el=>{const c=el.cloneNode(true);c.querySelectorAll("b,svg,input").forEach(x=>x.remove());return c.textContent.trim()};
+function fddClose(ex){document.querySelectorAll(".fdd.open").forEach(g=>{if(g!==ex){g.classList.remove("open");const b=g.querySelector(":scope>.fddb");if(b)b.setAttribute("aria-expanded","false")}})}
+function fddSum(g){const b=g.querySelector(":scope>.fddb"),ps=g.querySelector(":scope>.fddp");if(!b||!ps)return;const sel=g.querySelector(":scope>select");
+  if(sel)ps.querySelectorAll("[data-v]").forEach(x=>x.classList.toggle("on",x.dataset.v===sel.value));
+  const its=[...ps.querySelectorAll(".fb-p")].filter(x=>!x.hasAttribute("data-all")),on=its.filter(x=>x.classList.contains("on")),dot=b.querySelector(".fdc");
+  let t;if(g.hasAttribute("data-multi")){t=!on.length?(g.dataset.ph||"Ninguno"):on.length===its.length?"Todos":on.length<=2?on.map(fddTx).join(" y "):`${on.length} de ${its.length}`;
+    const all=ps.querySelector("[data-all]");if(all)all.classList.toggle("on",on.length===its.length)}
+  else t=on.length?fddTx(on[0]):(g.dataset.ph||"Elegir");
+  b.querySelector(".fdv").textContent=t;
+  if(on.length===1&&on[0].style.getPropertyValue("--c")){dot.hidden=false;dot.style.setProperty("--c",on[0].style.getPropertyValue("--c"))}else dot.hidden=true}
+function fddMake(g){const lab=g.querySelector(":scope>.mlab"),sel=g.querySelector(":scope>select");let ps=g.querySelector(":scope>.fb-ps");
+  if(sel){ps=document.createElement("div");ps.className="fb-ps";ps.innerHTML=[...sel.options].map(o=>`<button type="button" class="fb-p" data-v="${esc(o.value)}">${esc(o.textContent)}</button>`).join("");g.appendChild(ps);
+    const d=Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype,"value");Object.defineProperty(sel,"value",{configurable:true,get(){return d.get.call(sel)},set(v){d.set.call(sel,v);fddSum(g)}});
+    ps.addEventListener("click",e=>{const it=e.target.closest("[data-v]");if(!it)return;e.preventDefault();sel.value=it.dataset.v;sel.dispatchEvent(new Event("change",{bubbles:true}))})}
+  if(!ps)return;g.classList.add("fdd");ps.classList.add("fddp");ps.setAttribute("role","listbox");
+  const b=document.createElement("button");b.type="button";b.className="fddb";b.setAttribute("aria-haspopup","listbox");b.setAttribute("aria-expanded","false");
+  b.innerHTML=`${lab?`<span class="fdl">${esc(lab.textContent)}</span>`:""}<i class="fdc" hidden></i><b class="fdv"></b>${FDDCHEV}`;g.insertBefore(b,ps);
+  b.addEventListener("click",e=>{e.preventDefault();e.stopPropagation();const o=!g.classList.contains("open");fddClose(g);g.classList.toggle("open",o);b.setAttribute("aria-expanded",o);
+    if(o){const r=g.getBoundingClientRect();g.classList.toggle("r",r.left+260>innerWidth);const a=ps.querySelector(".on");if(a)a.scrollIntoView({block:"nearest"})}});
+  ps.addEventListener("click",e=>{const it=e.target.closest(".fb-p");if(!it||it.disabled)return;setTimeout(()=>{fddSum(g);if(!g.hasAttribute("data-multi"))fddClose()},0)});
+  new MutationObserver(()=>fddSum(g)).observe(ps,{subtree:true,attributes:true,attributeFilter:["class"]});
+  fddSum(g)}
+function fddInit(root){(root||document).querySelectorAll(".mgrp").forEach(g=>{if(g.querySelector(":scope>.fddb"))return;if(g.querySelector(":scope>.fb-ps,:scope>select"))fddMake(g)})}
+document.addEventListener("click",e=>{if(!e.target.closest(".fdd.open"))fddClose()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")fddClose()});
+{let q=0;new MutationObserver(()=>{if(q)return;q=1;queueMicrotask(()=>{q=0;fddInit()})}).observe(document.getElementById("app")||document.body,{childList:true,subtree:true})}
 function route(){
   if(!D)return;const h=location.hash.slice(1);document.body.classList.remove("eshome","epmode","fullpg","nofoot");
   app.classList.toggle("wide",h.startsWith("epoca-"));
