@@ -406,7 +406,7 @@ body.fullpg footer{display:none}body.fullpg{overflow:hidden;overscroll-behavior:
 
 /* Portada (Adrià 2026-12-13): solo el título sobre una foto real de soldados de los tercios, a pantalla completa; Épocas y Progreso en páginas propias */
 .portada{position:relative;width:100vw;margin-left:calc(50% - 50vw);min-height:calc(100vh - 78px);display:flex;align-items:center;overflow:hidden;box-sizing:border-box;padding:80px max(5vw,20px)}
-/* Portada rotativa (Adrià 2026-12-14): 29 ilustraciones en orden aleatorio, fundido + zoom lento tipo documental; mismo velo oscuro */
+/* Portada rotativa (Adrià 2026-12-14): 62 ilustraciones en orden aleatorio, fundido + zoom lento tipo documental; mismo velo oscuro */
 .portada{background:#070c15}
 .portada .pimg{position:absolute;inset:0;background:center 40%/cover no-repeat;opacity:0;transition:opacity 2.4s ease;will-change:opacity,transform}
 .portada .pimg.vis{opacity:1}
@@ -1174,7 +1174,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <footer><p class="motto">«Esta web está destinada a recordar que formamos parte de algo inmenso, y nació de mirar al cielo y preguntarnos qué hemos hecho en esta pequeña Tierra.»</p><div style="margin:10px 0 6px;letter-spacing:.18em;font:600 12px Outfit,sans-serif;color:var(--gold)">HISTORIA</div><span style="font-size:12px">Tierra: NASA Visible Earth (dominio público). Portada: ilustraciones creadas con IA.</span></footer>
 <script>
 /* Pase de la portada (orden aleatorio, Adrià 2026-12-14): cambia cada 8 s con fundido y zoom lento; precarga la siguiente */
-(function(){const N=29,T=8000,ORD=(a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a})([...Array(N).keys()]),src=i=>`img/portada/p${String(ORD[i%N]+1).padStart(2,"0")}.webp`,OR=["50% 40%","30% 35%","70% 35%","40% 60%","60% 55%"];
+(function(){const N=62,T=8000,ORD=(a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a})([...Array(N).keys()]),src=i=>`img/portada/p${String(ORD[i%N]+1).padStart(2,"0")}.webp`,OR=["50% 40%","30% 35%","70% 35%","40% 60%","60% 55%"];
 let idx=-1,timer=null,top=0;
 function show(i){const sec=document.querySelector(".portada");if(!sec)return;const L=sec.querySelectorAll(".pimg");if(L.length<2)return;
   const url=src(i),im=new Image();im.onload=()=>{const nx=L[1-top],cur=L[top];
