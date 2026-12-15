@@ -16,7 +16,8 @@ const PARAMS=[ // clave, etiqueta, mín, máx, neutro, ayuda
  ["ocres","Ocres y dorados",0,1,0,"Realza solo los tonos tierra, piedra y oro"],
  ["luces","Luces",-1,1,0,"Negativo = suaviza las luces intensas"],
  ["sombras","Sombras",-1,1,0,"Positivo = abre las sombras"],
- ["vineta","Viñeta",0,1,0,"Oscurece suavemente los bordes"]];
+ ["vineta","Viñeta",0,1,0,"Oscurece suavemente los bordes"],
+ ["nitidez","Nitidez",0,1.5,0,"Realza los detalles finos (con moderación)"]];
 const KEYS=PARAMS.map(p=>p[0]),NEUTRO=Object.fromEntries(PARAMS.map(p=>[p[0],p[4]])),RANGO=Object.fromEntries(PARAMS.map(p=>[p[0],[p[2],p[3]]]));
 const LS="historia-viajes-color",LSA="historia-editar";
 let CFG=null,cfgP=null;
@@ -41,10 +42,11 @@ precision highp float;
 #else
 precision mediump float;
 #endif
-varying vec2 u;uniform sampler2D T;uniform vec2 R;uniform float uB,uC,uS,uTe,uTi,uSe,uO,uH,uSh,uV,uSp;
+varying vec2 u;uniform sampler2D T;uniform vec2 R,X;uniform float uN,uB,uC,uS,uTe,uTi,uSe,uO,uH,uSh,uV,uSp;
 float lum(vec3 c){return dot(c,vec3(.2126,.7152,.0722));}
 void main(){
  vec3 o=texture2D(T,u).rgb;
+ if(uN>0.&&u.x>=uSp){vec3 bl=(texture2D(T,u+vec2(X.x,0.)).rgb+texture2D(T,u-vec2(X.x,0.)).rgb+texture2D(T,u+vec2(0.,X.y)).rgb+texture2D(T,u-vec2(0.,X.y)).rgb)*.25;vec3 dd=o-bl;o=clamp(o+uN*.8*clamp(dd,-.12,.12),0.,1.);}
  if(u.x<uSp){gl_FragColor=vec4(o,1.);return;}
  vec3 c=o;
  c*=vec3(1.+.11*uTe+.025*uTi,1.+.012*uTe-.05*uTi,1.-.13*uTe+.025*uTi);
@@ -67,7 +69,7 @@ void main(){
  c+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453)-.5)/255.;
  gl_FragColor=vec4(clamp(c,0.,1.),1.);
 }`;
-const UN={brillo:"uB",contraste:"uC",saturacion:"uS",temperatura:"uTe",tinte:"uTi",sepia:"uSe",ocres:"uO",luces:"uH",sombras:"uSh",vineta:"uV"};
+const UN={brillo:"uB",contraste:"uC",saturacion:"uS",temperatura:"uTe",tinte:"uTi",sepia:"uSe",ocres:"uO",luces:"uH",sombras:"uSh",vineta:"uV",nitidez:"uN"};
 function Gradador(cv,video){
   const gl=cv.getContext("webgl",{alpha:false,antialias:false,premultipliedAlpha:false,preserveDrawingBuffer:false})||cv.getContext("experimental-webgl");
   if(!gl)return null;
@@ -78,16 +80,16 @@ function Gradador(cv,video){
   const ap=gl.getAttribLocation(pr,"p");gl.enableVertexAttribArray(ap);gl.vertexAttribPointer(ap,2,gl.FLOAT,false,0,0);
   const tx=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tx);
   [[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE],[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR]].forEach(([a,v])=>gl.texParameteri(gl.TEXTURE_2D,a,v));
-  const U={};Object.values(UN).concat(["R","uSp"]).forEach(n=>U[n]=gl.getUniformLocation(pr,n));
+  const U={};Object.values(UN).concat(["R","X","uSp"]).forEach(n=>U[n]=gl.getUniformLocation(pr,n));
   let hay=false;
   return{
     pintar(c,split){
       if(video.readyState<2||!video.videoWidth)return false;
-      if(cv.width!==video.videoWidth||cv.height!==video.videoHeight){cv.width=video.videoWidth;cv.height=video.videoHeight}
+      const r=cv.getBoundingClientRect(),ar=video.videoWidth/video.videoHeight,dpr=Math.min(devicePixelRatio||1,2),dw=Math.max(r.width,r.height*ar)*dpr,tw=Math.round(Math.max(video.videoWidth,Math.min(2560,dw))),th=Math.round(tw/ar);if(cv.width!==tw||cv.height!==th){cv.width=tw;cv.height=th}
       gl.viewport(0,0,cv.width,cv.height);
       try{gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,video);hay=true}catch(e){if(!hay)return false}
       for(const k in UN)gl.uniform1f(U[UN[k]],c[k]);
-      gl.uniform2f(U.R,cv.width,cv.height);gl.uniform1f(U.uSp,split);
+      gl.uniform2f(U.R,cv.width,cv.height);gl.uniform2f(U.X,1/video.videoWidth,1/video.videoHeight);gl.uniform1f(U.uSp,split);
       gl.drawArrays(gl.TRIANGLE_STRIP,0,4);return true}};
 }
 
@@ -105,6 +107,8 @@ const CSS=`
 .vjstage.moved .vjhd{opacity:.0}.vjstage.moved .vjhd:hover{opacity:1}
 .vjhint{position:absolute;left:50%;bottom:58px;transform:translateX(-50%);color:#fff;font:500 14px Inter,sans-serif;opacity:.85;text-shadow:0 1px 8px rgba(0,0,0,.7);z-index:3;transition:opacity .6s;text-align:center;white-space:nowrap}
 .vjstage.moved .vjhint{opacity:0}
+.vjpre{position:absolute;left:max(4vw,16px);bottom:16px;z-index:4;color:#fff;font:500 12px Inter,sans-serif;opacity:.75;text-shadow:0 1px 6px rgba(0,0,0,.8);transition:opacity .6s;pointer-events:none}
+@media (max-width:700px){.vjpre{bottom:64px}}
 .vjbar{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.15);z-index:4}.vjbar i{display:block;height:100%;width:0;background:var(--gold,#F5C451)}
 .vjctl{position:absolute;right:max(3vw,16px);bottom:20px;display:flex;gap:8px;z-index:5;align-items:center}
 .vjctl button,.vjctl a{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:19px;border:1px solid rgba(255,255,255,.25);background:rgba(10,14,20,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font:500 13.5px Inter,sans-serif;cursor:pointer;text-decoration:none}
@@ -166,14 +170,14 @@ function viaje(id,ctx){
   app.innerHTML=`<section class="vjsec"><div class="vjstage" id="vjst">
    <video class="vjmedia" id="vjv" src="${V.video}" poster="${V.poster||""}" muted playsinline preload="auto" crossorigin="anonymous"></video>
    <canvas class="vjmedia" id="vjc"></canvas><div class="vjsh"></div>
-   <div class="vjload" id="vjld">Cargando el viaje…</div>
+   <div class="vjload" id="vjld">Cargando el viaje…</div><div class="vjpre" id="vjpre"></div>
    <div class="vjhd"><div class="k"><span>Viaje inmersivo</span> · <span>${esc(ep?ep.n:"")}</span></div><h1>${esc(V.t)}</h1><p>${esc(V.d||"")}</p></div>
    <div class="vjhint">Baja con la rueda del ratón para avanzar ↓</div>
    <div class="vjsplit" id="vjsp"><span class="l">Original</span><span class="r">Corregido</span><b>⇆</b></div>
    <div class="vjctl"><button type="button" class="ic" id="vjpl" title="Reproducir" aria-label="Reproducir">▶</button><button type="button" class="ic" id="vjsn" title="Activar sonido" aria-label="Activar sonido">🔇</button>${doc?`<a href="#doc-${doc}"><span class="txt">Leer el documento</span> →</a>`:""}${adm?`<button type="button" id="vjadm">🎨 <span class="txt">Ajustes visuales</span></button>`:""}<a href="#viajes" class="ic" title="Todos los viajes" aria-label="Todos los viajes">✕</a></div>
    ${adm?`<div class="vjpan" id="vjpan"></div>`:""}<div class="vjtoast" id="vjto"></div>
    <div class="vjbar"><i id="vjbar"></i></div></div></section>`;
-  const sec=app.querySelector(".vjsec"),st=document.getElementById("vjst"),v=document.getElementById("vjv"),cv=document.getElementById("vjc"),bar=document.getElementById("vjbar"),ld=document.getElementById("vjld"),sp=document.getElementById("vjsp"),pl=document.getElementById("vjpl"),sn=document.getElementById("vjsn"),to=document.getElementById("vjto");
+  const sec=app.querySelector(".vjsec"),st=document.getElementById("vjst"),v=document.getElementById("vjv"),cv=document.getElementById("vjc"),bar=document.getElementById("vjbar"),ld=document.getElementById("vjld"),sp=document.getElementById("vjsp"),pl=document.getElementById("vjpl"),sn=document.getElementById("vjsn"),to=document.getElementById("vjto"),pre=document.getElementById("vjpre");
   const live=()=>document.body.contains(sec);
   const layout=()=>{const nv=document.querySelector("nav");sec.style.height=(innerHeight-(nv?nv.offsetHeight:0))+"px"};
   layout();scrollTo(0,0);
@@ -186,6 +190,12 @@ function viaje(id,ctx){
   let dur=0,tt=0,ts=0,jugando=false,frame=true;
   const durOk=()=>{if(!dur&&isFinite(v.duration)&&v.duration>0)dur=v.duration;return dur};v.addEventListener("loadedmetadata",durOk);v.addEventListener("durationchange",durOk);
   v.addEventListener("loadeddata",()=>{ld.style.opacity=0;frame=true});
+  /* precarga: descarga el vídeo entero y lo sirve desde memoria (búsquedas instantáneas al mover la rueda) */
+  (async()=>{try{const r=await fetch(V.video);if(!r.ok||!r.body)return;const n=+r.headers.get("content-length")||0,rd=r.body.getReader(),parts=[];let got=0;
+    for(;;){const{done,value}=await rd.read();if(done)break;if(!live()){rd.cancel();return}parts.push(value);got+=value.length;if(n)pre.textContent="Preparando el vídeo para avanzar con fluidez · "+Math.round(got/n*100)+"%"}
+    if(!live())return;const url=URL.createObjectURL(new Blob(parts,{type:"video/mp4"})),t=v.currentTime,mu=v.muted,pl2=jugando;
+    v.addEventListener("loadedmetadata",function f(){v.removeEventListener("loadedmetadata",f);try{v.currentTime=t}catch(e){}v.muted=mu;if(pl2)v.play().catch(()=>{})});
+    v.src=url;v.load();sec._blob=url;pre.style.opacity=0}catch(e){pre.style.opacity=0}})();
   v.addEventListener("seeked",()=>{frame=true});
   if(v.requestVideoFrameCallback){const rf=()=>{if(!live())return;frame=true;v.requestVideoFrameCallback(rf)};v.requestVideoFrameCallback(rf)}
   v.addEventListener("ended",()=>{jugando=false;pl.textContent="▶"});
@@ -213,7 +223,7 @@ function viaje(id,ctx){
   sp.addEventListener("pointerup",()=>{arr=false});
   const toast=t=>{to.textContent=t;to.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>to.classList.remove("on"),1800)};
   /* bucle */
-  const loop=()=>{if(!live()){v.pause();v.removeAttribute("src");v.load();return}requestAnimationFrame(loop);durOk();
+  const loop=()=>{if(!live()){v.pause();v.removeAttribute("src");v.load();if(sec._blob)URL.revokeObjectURL(sec._blob);return}requestAnimationFrame(loop);durOk();
     if(dur&&!jugando){ts+=(tt-ts)*0.2;if(Math.abs(tt-ts)<0.002)ts=tt;if(!v.seeking&&Math.abs(v.currentTime-ts)>1/48){try{v.currentTime=ts}catch(e){}}}
     if(dur)bar.style.width=((jugando?v.currentTime:ts)/dur*100).toFixed(2)+"%";
     let cambia=false;KEYS.forEach(k=>{const d=objetivo[k]-cur[k];if(Math.abs(d)>1e-4){cur[k]+=d*0.15;cambia=true}else cur[k]=objetivo[k]});

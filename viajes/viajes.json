@@ -1,5 +1,5 @@
 {
-  "_nota": "Corrección de color de los viajes inmersivos. 'color_general' se aplica a TODOS los viajes; el 'ajuste' de cada viaje se SUMA a esos valores (pequeños retoques). Neutro = brillo 0, contraste 1, saturacion 1, el resto 0.",
+  "_nota": "Corrección de color de los viajes inmersivos. 'color_general' se aplica a TODOS los viajes; el 'ajuste' de cada viaje se SUMA a esos valores (pequeños retoques). Neutro = brillo 0, contraste 1, saturacion 1, el resto 0. Los vídeos se publican en una copia para web (keyframe cada 6 fotogramas) para que avanzar con la rueda sea fluido; el original no se modifica.",
   "color_general": {
     "brillo": 0.0,
     "contraste": 1.1,
@@ -10,7 +10,8 @@
     "ocres": 0.35,
     "luces": -0.4,
     "sombras": 0.0,
-    "vineta": 0.3
+    "vineta": 0.3,
+    "nitidez": 0.45
   },
   "viajes": [
     {
@@ -18,7 +19,7 @@
       "t": "Un día en una ciudad de Sumer",
       "e": 3,
       "d": "Desciende desde el cielo de Mesopotamia hasta las calles, los patios y las casas de adobe de una ciudad sumeria.",
-      "video": "viajes/sumer.mp4",
+      "video": "viajes/sumer-web.mp4",
       "poster": "viajes/sumer.jpg",
       "doc": "sumer",
       "ajuste": {}
