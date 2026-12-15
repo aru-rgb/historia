@@ -634,6 +634,21 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .arbi.tlstage .arbgrid{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}.arbi.tlstage .arbc .mini{height:clamp(200px,34vh,380px)}.arbi.tlstage .arbmore{font-size:13px;color:var(--mute);margin:12px 0 0}
 .mlstage .mlhd{padding:18px 0 10px}.mlstage .mlhd .k{font-size:12px}.mlstage .mlhd h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.mlstage .mlhd p{font-size:13px;max-width:900px;margin:0;color:var(--soft)}
 .mlstage .mlg{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.mlstage .mlg:has(>:nth-child(4)){grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.mlstage{padding-bottom:30px}
+/* === selector de idioma (Adrià 2026-12-14) === */
+.nav .ntools{display:flex;align-items:center;gap:10px;grid-column:2;grid-row:2}
+.nav .ntools .sbtn{grid-column:auto;grid-row:auto}
+.nav .ndd.lang{flex:none}
+.nav .lang .nddb{flex:none;height:48px;padding:0 14px;gap:7px;font:600 14px Inter,sans-serif;letter-spacing:.06em}
+.nav .lang .nddb .lc{min-width:20px;text-align:center}
+.nav .lang .nddp{min-width:190px}
+.nav .lang .nddp a{display:flex;align-items:center;gap:12px;cursor:pointer;color:var(--ink)}
+.nav .lang .nddp a b{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--gold);min-width:22px;opacity:.85}
+.nav .lang .nddp a.cur{background:rgba(245,196,81,.16);color:var(--gold)}
+@media(max-width:820px){.nav .ntools{grid-column:2;grid-row:1}.nav .lang .nddb{height:42px;padding:0 11px}}
+@media(min-width:1100px){.nav{grid-template-columns:auto 1fr auto}.nav .ntools{grid-column:3;grid-row:1}}
+@media (min-width:1100px) and (max-width:1320px){.nav .lang .nddb .lgi{display:none}}
+@media(max-width:420px){.nav .lang .lgi{display:none}.nav .lang .nddb{padding:0 9px}}
+/* === fin selector de idioma === */
 /* Juegos: ¿Quién es? (#juegos) */
 .qe-hd{padding:46px 0 10px;--t:#F5C451}
 .qe-k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
@@ -719,25 +734,13 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .qe-hist li{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;padding:10px 14px;border-radius:10px;background:rgba(255,255,255,.035);border-left:3px solid #22B37A;font-size:14.5px}
 .qe-hist li.ko{border-left-color:#F0613E}.qe-hist span{color:var(--mute);font-size:13px}.qe-hist small{color:#ff8a6a;flex-basis:100%;font-size:12.5px}
 @media(max-width:980px){.qe-play{grid-template-columns:1fr}.qe-mapw canvas{height:56vh}}
+/* a todo el ancho y sin pie, como mapa y línea */
+.qestage{padding-bottom:30px}.qestage .qe-hd{padding:18px 0 6px}.qestage .qe-hd h1{font:700 30px Outfit,sans-serif;margin:2px 0 6px}.qestage .qe-hd p{font-size:14px}.qestage .qe-cfg{margin-top:16px}.qestage .qe-gh{padding:16px 0 12px}.qestage .qe-play{margin-bottom:0;grid-template-columns:minmax(0,1fr) 360px}.qestage .qe-mapw canvas{height:calc(100vh - 230px);min-height:420px}.qestage .qe-src{margin-bottom:10px}
+@media(max-width:980px){.qestage .qe-play{grid-template-columns:1fr}.qestage .qe-mapw canvas{height:56vh;min-height:300px}}
 /* menú: con «Juegos» hay un botón más; se compacta antes */
 @media (min-width:1100px) and (max-width:1580px){.nav{gap:0 18px;padding:14px 18px}.nav .logo{font-size:21px;letter-spacing:.22em}.nav .logo svg{width:34px;height:34px}.nav .links{gap:6px}.nav .links a{font-size:14px;padding:11px 8px;gap:6px}}
 @media (min-width:1100px) and (max-width:1320px){.nav .links a svg{display:none}.nav .links a{padding:10px 7px}}
 /* fin juegos */
-/* === selector de idioma (Adrià 2026-12-14) === */
-.nav .ntools{display:flex;align-items:center;gap:10px;grid-column:2;grid-row:2}
-.nav .ntools .sbtn{grid-column:auto;grid-row:auto}
-.nav .ndd.lang{flex:none}
-.nav .lang .nddb{flex:none;height:48px;padding:0 14px;gap:7px;font:600 14px Inter,sans-serif;letter-spacing:.06em}
-.nav .lang .nddb .lc{min-width:20px;text-align:center}
-.nav .lang .nddp{min-width:190px}
-.nav .lang .nddp a{display:flex;align-items:center;gap:12px;cursor:pointer;color:var(--ink)}
-.nav .lang .nddp a b{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--gold);min-width:22px;opacity:.85}
-.nav .lang .nddp a.cur{background:rgba(245,196,81,.16);color:var(--gold)}
-@media(max-width:820px){.nav .ntools{grid-column:2;grid-row:1}.nav .lang .nddb{height:42px;padding:0 11px}}
-@media(min-width:1100px){.nav{grid-template-columns:auto 1fr auto}.nav .ntools{grid-column:3;grid-row:1}}
-@media (min-width:1100px) and (max-width:1320px){.nav .lang .nddb .lgi{display:none}}
-@media(max-width:420px){.nav .lang .lgi{display:none}.nav .lang .nddb{padding:0 9px}}
-/* === fin selector de idioma === */
 </style>
 <script src="viajes/viajes.js"></script>
 </head>
@@ -1855,7 +1858,7 @@ async function juegos(){
   if(!location.hash.startsWith("#juegos"))return;qconfig()}
 function qconfig(){
   const c=qcfg(),R=qrec();
-  app.innerHTML=`<section class="qe-hd"><div class="qe-k">Juego</div><h1>¿Quién es?</h1><p>Se resalta en el mapa el territorio de un reino, imperio, estado o civilización en un año concreto, sin nombres. Fíjate en sus fronteras y en dónde está, y adivina quién es.</p><div class="qe-st"><span>Puntos acumulados <b>${(R.tot||0).toLocaleString("es-ES")}</b></span><span>Partidas <b>${R.p||0}</b></span></div></section>
+  document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-hd"><div class="qe-k">Juego</div><h1>¿Quién es?</h1><p>Se resalta en el mapa el territorio de un reino, imperio, estado o civilización en un año concreto, sin nombres. Fíjate en sus fronteras y en dónde está, y adivina quién es.</p><div class="qe-st"><span>Puntos acumulados <b>${(R.tot||0).toLocaleString("es-ES")}</b></span><span>Partidas <b>${R.p||0}</b></span></div></section>
   <div class="qe-cfg"><h2>Configura tu partida</h2>
   <div class="qe-blk"><h3>Modo de juego</h3><div class="qe-modes">${QMOD.map(([k,n,d,i])=>`<button class="qe-mode${c.m===k?" on":""}" data-m="${k}"><span class="ic">${qic(i,22)}</span><b>${n}</b><small>${d}</small>${R["b_"+k]&&k!=="entreno"?`<i>Récord ${R["b_"+k].toLocaleString("es-ES")}</i>`:""}</button>`).join("")}</div></div>
   <div class="qe-blk"><h3>Dificultad</h3><div class="qe-chips" id="qdif">${QDIF.map(([k,n,d])=>`<button class="qe-chip${c.d===k?" on":""}" data-d="${k}" title="${d}">${n}</button>`).join("")}</div><p class="qe-note" id="qdn"></p></div>
@@ -1863,7 +1866,7 @@ function qconfig(){
   <div class="qe-blk"><h3>Zona geográfica <small>puedes elegir varias</small></h3><div class="qe-chips" id="qzo"><button class="qe-chip${c.zo.length?"":" on"}" data-zo="">Todo el mundo</button>${QZON.map(([k,n])=>`<button class="qe-chip${c.zo.includes(k)?" on":""}" data-zo="${k}">${n}</button>`).join("")}</div></div>
   <div class="qe-blk"><h3>Cómo responder</h3><div class="qe-chips" id="qresp"><button class="qe-chip${c.r==="opc"?" on":""}" data-r="opc">Elegir entre opciones</button><button class="qe-chip${c.r==="esc"?" on":""}" data-r="esc">Escribir el nombre</button></div></div>
   <div class="qe-sum"><div><small>Configuración seleccionada</small><b id="qsum"></b><span id="qcnt"></span></div><div class="qe-go"><button class="qe-btn sec" id="qazar">Al azar en general</button><button class="qe-btn" id="qplay">Jugar →</button></div></div></div>
-  <p class="qe-src">Fronteras: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> (A. Ourednik y colaboradores, GPL-3.0), simplificadas. Son aproximadas, sobre todo en la Antigüedad.</p>`;
+  <p class="qe-src">Fronteras: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> (A. Ourednik y colaboradores, GPL-3.0), simplificadas. Son aproximadas, sobre todo en la Antigüedad.</p></div>`;
   const paint=()=>{app.querySelectorAll(".qe-mode").forEach(b=>b.classList.toggle("on",b.dataset.m===c.m));
     app.querySelectorAll("#qdif .qe-chip").forEach(b=>b.classList.toggle("on",+b.dataset.d===c.d));
     app.querySelectorAll("#qep .qe-chip").forEach(b=>b.classList.toggle("on",b.dataset.ep?c.ep.includes(b.dataset.ep):!c.ep.length));
@@ -1925,9 +1928,9 @@ async function qplay(c){
   const{P}=qpool(c);if(!P.length)return qconfig();
   const M=c.m,write=M==="experto"||c.r==="esc",N=M==="clasico"||M==="experto"?10:1e9;
   let r=0,pts=0,ok=0,lives=3,t0=0,tEnd=M==="crono"?0:null,hist=[],busy=false,cur=null,timer=null;const used=[];
-  app.innerHTML=`<section class="qe-gh"><a class="qe-back" href="#juegos" id="qback">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div><div class="qe-sc" id="qsc"></div></section>
+  document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-gh"><a class="qe-back" href="#juegos" id="qback">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div><div class="qe-sc" id="qsc"></div></section>
   <div class="qe-play"><div class="qe-mapw"><canvas id="qcv"></canvas><div class="qe-zm"><button id="qzi" title="Acercar">+</button><button id="qzo2" title="Alejar">−</button></div><div class="qe-yr" id="qyr"></div><div class="qe-load" id="qld">Cargando mapa…</div></div>
-  <div class="qe-side"><h2 class="qe-q">¿Quién es el territorio <em>resaltado</em>?</h2><p class="qe-sub" id="qsub"></p><div id="qans"></div><div class="qe-exp" id="qx" hidden></div><div class="qe-row" id="qnr" hidden><button class="qe-btn" id="qnx">Siguiente →</button>${M==="entreno"?'<button class="qe-btn sec" id="qfin">Terminar</button>':""}</div></div></div>`;
+  <div class="qe-side"><h2 class="qe-q">¿Quién es el territorio <em>resaltado</em>?</h2><p class="qe-sub" id="qsub"></p><div id="qans"></div><div class="qe-exp" id="qx" hidden></div><div class="qe-row" id="qnr" hidden><button class="qe-btn" id="qnx">Siguiente →</button>${M==="entreno"?'<button class="qe-btn sec" id="qfin">Terminar</button>':""}</div></div></div></div>`;
   window.scrollTo(0,0);
   const map=qMap(document.getElementById("qcv"));document.getElementById("qzi").onclick=()=>map.zoomAt(1.6);document.getElementById("qzo2").onclick=()=>map.zoomAt(1/1.6);
   const ans=document.getElementById("qans"),ex=document.getElementById("qx"),nr=document.getElementById("qnr");
@@ -1935,8 +1938,8 @@ async function qplay(c){
     if(M==="crono")L.push(["Tiempo",`${Math.max(0,Math.ceil((tEnd-performance.now())/1000))} s`]);L.push(["Aciertos",`${ok}${M==="entreno"?"/"+r:""}`]);if(M!=="entreno")L.push(["Puntos",pts.toLocaleString("es-ES"),"pt"]);
     document.getElementById("qsc").innerHTML=L.map(([l,v,k])=>`<span class="${k||""}">${l} <b>${v}</b></span>`).join("")};
   const finish=()=>{clearInterval(timer);if(M==="entreno")return qconfig();const nw=qsaveRec(M,pts),R=qrec();
-    app.innerHTML=`<section class="qe-gh"><a class="qe-back" href="#juegos">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div></section><div class="qe-end"><div class="big">${pts.toLocaleString("es-ES")}<small> puntos</small></div>${nw?'<div class="nr">¡Nuevo récord!</div>':""}<h2>${ok} acierto${ok===1?"":"s"} de ${hist.length}</h2><p>Récord en ${esc(QMOD.find(m=>m[0]===M)[1])}: <b>${(R["b_"+M]||0).toLocaleString("es-ES")}</b> · Puntos acumulados: <b>${(R.tot||0).toLocaleString("es-ES")}</b></p><div class="qe-row" style="justify-content:center"><button class="qe-btn" id="qag">Jugar otra vez</button><button class="qe-btn sec" id="qcf">Cambiar configuración</button></div>
-    <ol class="qe-hist">${hist.map(h=>`<li class="${h.ok?"ok":"ko"}"><b>${esc(h.n)}</b><span>mapa del año ${esc(qyr(h.y))}</span>${h.ok?"":h.g?`<small>Respondiste: ${esc(h.g)}</small>`:"<small>Sin respuesta</small>"}</li>`).join("")}</ol></div>`;
+    document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-gh"><a class="qe-back" href="#juegos">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div></section><div class="qe-end"><div class="big">${pts.toLocaleString("es-ES")}<small> puntos</small></div>${nw?'<div class="nr">¡Nuevo récord!</div>':""}<h2>${ok} acierto${ok===1?"":"s"} de ${hist.length}</h2><p>Récord en ${esc(QMOD.find(m=>m[0]===M)[1])}: <b>${(R["b_"+M]||0).toLocaleString("es-ES")}</b> · Puntos acumulados: <b>${(R.tot||0).toLocaleString("es-ES")}</b></p><div class="qe-row" style="justify-content:center"><button class="qe-btn" id="qag">Jugar otra vez</button><button class="qe-btn sec" id="qcf">Cambiar configuración</button></div>
+    <ol class="qe-hist">${hist.map(h=>`<li class="${h.ok?"ok":"ko"}"><b>${esc(h.n)}</b><span>mapa del año ${esc(qyr(h.y))}</span>${h.ok?"":h.g?`<small>Respondiste: ${esc(h.g)}</small>`:"<small>Sin respuesta</small>"}</li>`).join("")}</ol></div></div>`;
     document.getElementById("qag").onclick=()=>qplay(c);document.getElementById("qcf").onclick=qconfig;window.scrollTo({top:0,behavior:"smooth"})};
   const pick=()=>{let x,t=0;do{x=P[Math.floor(Math.random()*P.length)];t++}while(used.includes(x.e.i)&&t<80);used.push(x.e.i);if(used.length>Math.min(40,P.length-1))used.shift();return{e:x.e,s:x.s[Math.floor(Math.random()*x.s.length)]}};
   const next=async()=>{if(busy)return;if(M==="crono"&&tEnd&&performance.now()>=tEnd)return finish();if(r>=N||(M==="superv"&&lives<=0))return finish();
