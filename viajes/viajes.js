@@ -153,7 +153,7 @@ let estilo=false;const css=()=>{if(estilo)return;estilo=true;const s=document.cr
 /* ---------- Lista #viajes ---------- */
 function lista(ctx){
   const{app,esc,D}=ctx;
-  app.innerHTML=`<section class="vjlist"><div class="k" style="font:600 12px Outfit,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)">Explorar</div><h1>Viajes inmersivos</h1><p>Recorridos en vídeo por el mundo antiguo: baja con la rueda del ratón (o desliza el dedo) para avanzar a tu ritmo.</p><div class="vjgrid">${CFG.viajes.map(v=>{const ep=D.epochs[v.e];return `<a class="vjcard" href="#viaje/${v.id}"><img src="${v.poster}" alt="" loading="lazy" style="filter:${cssFiltro(final(v.id))}"><div><small>${esc(ep?ep.n:"")}</small><b>${esc(v.t)}</b><span>${esc(v.d||"")}</span></div></a>`}).join("")}</div></section>`;
+  app.innerHTML=`<section class="vjlist"><div class="k" style="font:600 12px Outfit,sans-serif;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)">Viajes inmersivos</div><h1>Inmersiones</h1><p>Recorridos en vídeo por el mundo antiguo: baja con la rueda del ratón (o desliza el dedo) para avanzar a tu ritmo.</p><div class="vjgrid">${CFG.viajes.map(v=>{const ep=D.epochs[v.e];return `<a class="vjcard" href="#viaje/${v.id}"><img src="${v.poster}" alt="" loading="lazy" style="filter:${cssFiltro(final(v.id))}"><div><small>${esc(ep?ep.n:"")}</small><b>${esc(v.t)}</b><span>${esc(v.d||"")}</span></div></a>`}).join("")}</div></section>`;
 }
 
 /* ---------- Página de un viaje ---------- */
@@ -162,6 +162,7 @@ function viaje(id,ctx){
   if(!V){location.replace("#viajes");return}
   const ep=D.epochs[V.e],doc=V.doc&&byId[V.doc]&&byId[V.doc].s===2?V.doc:null,adm=esAdmin();
   document.body.classList.add("epmode");
+  const ml=document.querySelector('.links a[href="#viajes"]');if(ml)ml.classList.add("on");
   app.innerHTML=`<section class="vjsec"><div class="vjstage" id="vjst">
    <video class="vjmedia" id="vjv" src="${V.video}" poster="${V.poster||""}" muted playsinline preload="auto" crossorigin="anonymous"></video>
    <canvas class="vjmedia" id="vjc"></canvas><div class="vjsh"></div>
