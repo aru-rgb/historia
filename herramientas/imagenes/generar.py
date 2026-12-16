@@ -102,6 +102,9 @@ def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
         faltan = [i for i in ids if i not in sujetos]
         if faltan:
             fallo(f"No hay descripción en {cfg['carpeta_sujetos']}/ para: " + ", ".join(faltan))
+        titulos = {i["id"]: i["t"] for i in cat.get("items", [])}
+        for i in ids:
+            sujetos[i]["t"] = titulos.get(i, sujetos[i]["t"])
         return [sujetos[i] for i in ids]
     items = cat["items"]
     por_id = {i["id"]: i for i in items}

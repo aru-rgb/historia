@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       perfil:
-        description: "Tipo de imagen: fichas (escenas 16:9) o guerreros (figura 2:3 sobre pergamino)"
+        description: "Tipo de imagen: fichas (escenas 16:9), guerreros (figura 2:3 sobre pergamino) o gobernantes (medio cuerpo 2:3 con fondo contextual)"
         type: choice
-        options: [fichas, guerreros]
+        options: [fichas, guerreros, gobernantes]
         default: fichas
       ids:
         description: "Ids separados por comas: fichas de catalog.json (p. ej. sumer) o, en guerreros, archivos de herramientas/imagenes/guerreros (p. ej. guerrero-sumerio)"

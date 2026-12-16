@@ -40,3 +40,11 @@ Figura única de cuerpo entero, centrada, vertical 2:3 (1024×1536), sobre fondo
 - Lanza el flujo con `perfil = guerreros` e `ids = <id>`. Calidad por defecto: `high`.
 - Tras generar se mide el color del borde y se corrige suavemente (máximo ±8 % por canal) para acercarlo a #E9C8A1.
 - Las aprobadas se publican en `img/guerreros/`, con su índice en `img/guerreros/guerreros.json`.
+
+## Perfil «gobernantes» (reyes, faraones, emperadores…)
+Retrato de medio cuerpo, vertical 2:3 (1024×1536), realista y enciclopédico, con el gobernante destacado en primer plano y un **fondo contextual** de su civilización y rango (templos o palacios egipcios, adobe y relieves mesopotámicos, mármol romano, salas del trono medievales, interiores japoneses…), algo desenfocado para no quitarle protagonismo. Nunca fondo beige uniforme. Sin referencia fija ni corrección de color.
+- Prompt maestro: `perfiles.gobernantes.prompt_maestro` en `config.json`.
+- Cada gobernante se describe en `gobernantes/<id>.txt` (usa el id de `catalog.json`): rostro según retratos y estatuas, peinado, vestimenta, joyas, insignias, gesto y el fondo concreto.
+- Lanza el flujo con `perfil = gobernantes` e `ids = <id>`. Calidad por defecto: `high`.
+- Las aprobadas se publican en `img/gobernantes/`, con su índice en `img/gobernantes/gobernantes.json`.
+- Prueba inicial: `gudea-de-lagash`. Sin generación masiva hasta aprobarla.
