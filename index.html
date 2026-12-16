@@ -344,7 +344,7 @@ body.epmode footer{display:none}body.epmode{overflow:hidden;overscroll-behavior:
 .etl{position:absolute;left:0;top:0;transform-origin:left center;background:none;border:0;padding:4px 0;text-align:left;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;gap:1px;white-space:nowrap;font-family:Inter,sans-serif;will-change:transform,opacity}
 .etl small{font:600 10.5px Outfit,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);opacity:.85}
 .etl b{font:700 19px Outfit,sans-serif;color:#E9E4DA}.etl span{font-size:12.5px;color:var(--soft)}
-.etl.on b{color:#fff;text-shadow:0 0 18px rgba(245,196,81,.35)}.etl:hover b{color:var(--gold)}
+.etl.on b{color:#fff;text-shadow:0 0 18px rgba(245,196,81,.35)}.etl{cursor:default}.etl.ctr{cursor:pointer}.etl.ctr:hover b{color:var(--gold)}
 .epcard{position:absolute;z-index:6;right:max(5vw,28px);top:50%;width:min(460px,34vw);transform:translateY(-50%);background:rgba(11,18,27,.72);backdrop-filter:blur(10px);border:1px solid rgba(245,196,81,.25);border-radius:18px;padding:30px 32px;box-shadow:0 20px 60px rgba(0,0,0,.45)}
 .epcard.in{animation:epin .5s ease}@keyframes epin{from{opacity:0;transform:translateY(calc(-50% + 18px))}to{opacity:1;transform:translateY(-50%)}}
 .epcard .ck{font:600 11.5px Outfit,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
@@ -634,6 +634,62 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .arbi.tlstage .arbgrid{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}.arbi.tlstage .arbc .mini{height:clamp(200px,34vh,380px)}.arbi.tlstage .arbmore{font-size:13px;color:var(--mute);margin:12px 0 0}
 .mlstage .mlhd{padding:18px 0 10px}.mlstage .mlhd .k{font-size:12px}.mlstage .mlhd h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.mlstage .mlhd p{font-size:13px;max-width:900px;margin:0;color:var(--soft)}
 .mlstage .mlg{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.mlstage .mlg:has(>:nth-child(4)){grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.mlstage{padding-bottom:30px}
+/* árboles: ficha y leyenda compactas (Adrià 2026-12-16) */
+.arbhd{max-width:min(400px,40vw);padding:10px 14px;top:16px;border-radius:12px}
+.arbhd .k{font-size:10px;letter-spacing:.24em}.arbhd h1{font-size:clamp(19px,1.8vw,25px);margin:3px 0 1px}.arbs{font-size:12.5px}
+.arbback{font-size:12px;margin-bottom:5px}.arbib{margin-top:7px;padding:4px 10px;font-size:12px}.arbx{font-size:13px;line-height:1.5;margin-top:8px}
+.arbleg{left:max(3vw,18px);top:50%;bottom:auto;transform:translateY(-50%);flex-direction:column;flex-wrap:nowrap;gap:7px;font-size:11px;padding:10px 12px;max-width:170px;border:1px solid rgba(245,196,81,.18)}
+.arbleg span{gap:7px;white-space:normal;line-height:1.25}.arbleg .lg{flex:none;width:18px}.arbleg .lg.r{width:12px;height:9px}
+/* === música de ambiente (Adrià 2026-12-16) === */
+.nav .mus{position:relative;flex:none}
+.nav .mus .musb{width:48px;height:48px;border-radius:50%;border:1px solid rgba(245,196,81,.55);background:rgba(245,196,81,.08);color:var(--gold);display:grid;place-items:center;cursor:pointer;transition:background .2s}
+.nav .mus .musb:hover,.nav .mus.open .musb{background:rgba(245,196,81,.2)}
+.nav .mus.play .musb{background:var(--gold);color:#0B121B}
+.nav .mus .musb .eq{display:none;gap:2px;align-items:flex-end;height:16px}
+.nav .mus.play .musb .eq{display:flex}.nav .mus.play .musb .ic{display:none}
+.nav .mus .eq i{width:3px;background:currentColor;border-radius:2px;animation:museq 1s ease-in-out infinite}
+.nav .mus .eq i:nth-child(2){animation-delay:-.4s}.nav .mus .eq i:nth-child(3){animation-delay:-.7s}
+@keyframes museq{0%,100%{height:4px}50%{height:16px}}
+.nav .mus .musp{display:none;position:absolute;right:0;top:calc(100% + 10px);width:290px;padding:14px 16px;border-radius:16px;background:rgba(11,18,27,.97);border:1px solid rgba(245,196,81,.3);box-shadow:0 18px 40px rgba(0,0,0,.45);z-index:60;color:var(--ink);font:400 13px Inter,sans-serif}
+.nav .mus.open .musp{display:block}
+.musp .mt{font:600 15px Outfit,sans-serif;color:#fff;margin:0 0 2px}
+.musp .mc{font-size:11.5px;color:var(--mute,#9aa);margin:0 0 12px;line-height:1.4}
+.musp .mc a{color:var(--gold)}
+.musp .mrow{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.musp .mrow button{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid rgba(245,196,81,.4);background:rgba(245,196,81,.08);color:var(--gold);cursor:pointer;display:grid;place-items:center}
+.musp .mrow button.big{width:46px;height:46px;background:var(--gold);color:#0B121B}
+.musp input[type=range]{flex:1;accent-color:#F5C451}
+.musp .ml{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);opacity:.8;margin:6px 0 6px}
+.musp .mlist{max-height:180px;overflow:auto;margin:0 -6px}
+.musp .mlist a{display:block;padding:6px 8px;border-radius:8px;cursor:pointer;color:var(--ink)}
+.musp .mlist a:hover{background:rgba(255,255,255,.06)}
+.musp .mlist a.cur{color:var(--gold);background:rgba(245,196,81,.12)}
+@media(max-width:480px){.nav .ntools{gap:6px}.nav .mus .musb{width:38px;height:38px}.nav .logo{font-size:17px;letter-spacing:.12em}}
+@media(max-width:820px){.nav .mus .musb{width:42px;height:42px}.nav .mus .musp{position:fixed;left:12px;right:12px;width:auto;top:70px}}
+/* === fin música de ambiente === */
+.bsim{grid-column:1/-1;margin:14px 0 2px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(245,196,81,.85)}
+/* === aviso de favoritos (pestaña dorada desde la derecha) === */
+#favav{position:fixed;right:0;top:84px;z-index:9999;display:flex;align-items:center;gap:14px;max-width:min(460px,calc(100vw - 24px));padding:14px 16px 14px 18px;background:linear-gradient(135deg,#FFE08A 0%,#F5C451 45%,#D9A12E 100%);color:#1C1B19;border:0;border-radius:18px 0 0 18px;box-shadow:0 14px 40px rgba(0,0,0,.5),0 0 0 1px rgba(255,236,170,.6) inset,0 0 28px rgba(245,196,81,.45);font:14px/1.3 Inter,system-ui,sans-serif;transform:translateX(110%);transition:transform .5s cubic-bezier(.2,1,.3,1.15);pointer-events:none}
+#favav.in{transform:translateX(0);pointer-events:auto}
+#favav .fi{display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:50%;background:#1C1B19;color:#F5C451;box-shadow:0 0 0 3px rgba(255,255,255,.35)}
+#favav .fi svg{width:26px;height:26px}
+#favav.in .fi svg{animation:favpop .6s .25s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes favpop{0%{transform:scale(.3) rotate(-40deg)}100%{transform:scale(1) rotate(0)}}
+#favav .ft{display:flex;flex-direction:column;min-width:0}#favav .ft b{font-family:Outfit,Inter,sans-serif;font-weight:700;font-size:16px}
+#favav .ft small{color:rgba(28,27,25,.72);font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#favav a{flex:none;color:#F5C451;background:#1C1B19;font-weight:600;font-size:13px;text-decoration:none;padding:8px 12px;border-radius:10px}#favav a:hover{background:#2c2a26}
+#favav .fx{flex:none;background:none;border:0;color:rgba(28,27,25,.6);font-size:22px;line-height:1;cursor:pointer;padding:2px 4px}#favav .fx:hover{color:#1C1B19}
+#favav.off{background:rgba(14,22,33,.96);color:#fff;box-shadow:0 12px 34px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.15) inset}
+#favav.off .fi{background:rgba(255,255,255,.08);color:#8a94a3;box-shadow:none}#favav.off .ft small{color:rgba(255,255,255,.6)}#favav.off .fx{color:rgba(255,255,255,.55)}
+/* === fin aviso de favoritos === */
+/* === frases históricas del pie (Adrià 2026-12-16) === */
+footer .frase{margin:0 auto;max-width:780px;min-height:118px;display:flex;flex-direction:column;justify-content:center;cursor:pointer;transition:opacity .9s ease,transform .9s ease}
+footer .frase.out{opacity:0;transform:translateY(6px)}
+footer .frase .fq{font:italic 500 clamp(17px,2vw,22px)/1.5 Outfit,sans-serif;color:#F3ECDD;text-shadow:0 2px 12px rgba(0,0,0,.8);margin:0}
+footer .frase .fa{margin-top:10px;font:600 14px Outfit,sans-serif;color:var(--gold);letter-spacing:.02em}
+footer .frase .fc{display:block;margin-top:3px;font:400 12.5px Inter,sans-serif;color:var(--mute)}
+footer .frase .fat{font-style:italic;opacity:.85}
+/* === fin frases históricas del pie === */
 /* Juegos: ¿Quién es? (#juegos) */
 .qe-hd{padding:46px 0 10px;--t:#F5C451}
 .qe-k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
@@ -725,57 +781,30 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 /* menú: con «Juegos» hay un botón más; se compacta antes */
 @media (min-width:1100px) and (max-width:1580px){.nav{gap:0 18px;padding:14px 18px}.nav .logo{font-size:21px;letter-spacing:.22em}.nav .logo svg{width:34px;height:34px}.nav .links{gap:6px}.nav .links a{font-size:14px;padding:11px 8px;gap:6px}}
 @media (min-width:1100px) and (max-width:1320px){.nav .links a svg{display:none}.nav .links a{padding:10px 7px}}
+/* portada de Juegos: viñeta-recuadro (Adrià 2026-12-16) */
+.jgh .qe-hd{padding:22px 0 8px}
+.jgh-grid{display:grid;grid-template-columns:minmax(0,1080px);justify-content:center;margin:18px 0 10px}
+.jgcard{position:relative;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0;border-radius:20px;overflow:hidden;text-decoration:none;color:var(--ink);background:linear-gradient(135deg,#101a2a,#0a1120 60%,#121a24);border:1px solid rgba(245,196,81,.55);box-shadow:0 0 0 6px rgba(10,16,28,.9),0 0 0 7px rgba(245,196,81,.28),0 24px 60px rgba(0,0,0,.55);transition:transform .25s,box-shadow .25s}
+.jgcard:hover{transform:translateY(-4px);box-shadow:0 0 0 6px rgba(10,16,28,.9),0 0 0 7px rgba(245,196,81,.6),0 30px 70px rgba(0,0,0,.6),0 0 60px rgba(245,196,81,.16)}
+.jgc-c{position:absolute;z-index:3;width:26px;height:26px;border:2px solid var(--gold);pointer-events:none}
+.jgc-c.tl{left:10px;top:10px;border-right:0;border-bottom:0;border-top-left-radius:8px}.jgc-c.tr{right:10px;top:10px;border-left:0;border-bottom:0;border-top-right-radius:8px}
+.jgc-c.bl{left:10px;bottom:10px;border-right:0;border-top:0;border-bottom-left-radius:8px}.jgc-c.br{right:10px;bottom:10px;border-left:0;border-top:0;border-bottom-right-radius:8px}
+.jgc-map{position:relative;min-height:380px;background:#0a1420;transition:opacity .35s}.jgc-map.fade{opacity:.25}
+.jgc-map canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.jgc-map::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,17,32,0) 70%,#0c1424);pointer-events:none}
+.jgc-q{position:absolute;left:24px;top:24px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font:800 34px Outfit,sans-serif;color:#0B121B;background:radial-gradient(circle at 35% 30%,#FFE08A,#F5C451 60%,#C9962E);box-shadow:0 6px 20px rgba(0,0,0,.45),0 0 0 4px rgba(245,196,81,.25);z-index:2}
+.jgc-yr{position:absolute;left:24px;bottom:22px;z-index:2;padding:6px 12px;border-radius:999px;background:rgba(6,10,16,.8);font-size:12.5px;color:#d9d2c3}.jgc-yr b{color:var(--gold)}
+.jgc-bd{position:relative;z-index:2;padding:38px 40px 36px 30px;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.jgc-k{font:600 11.5px Outfit,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.jgc-bd h2{font:800 clamp(32px,3.4vw,46px) Outfit,sans-serif;margin:0;line-height:1.05}
+.jgc-bd p{margin:0;color:#cfc6b2;font-size:15px;line-height:1.55}
+.jgc-modes{display:flex;flex-wrap:wrap;gap:6px}.jgc-modes span{display:inline-flex;align-items:center;gap:6px;padding:5px 10px;border-radius:999px;border:1px solid rgba(245,196,81,.25);font-size:12.5px;color:#e2dccf;background:rgba(255,255,255,.03)}.jgc-modes svg{color:var(--gold)}
+.jgc-st{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mute)}.jgc-st b{font:600 15px Outfit,sans-serif;color:var(--ink);margin-left:4px}
+.jgc-go{align-self:flex-start;margin-top:4px;padding:12px 22px;border-radius:999px;background:var(--gold);color:#0B121B;font:700 15px Outfit,sans-serif;transition:transform .2s}.jgcard:hover .jgc-go{transform:translateX(4px)}
+.jgh-more{text-align:center;color:var(--mute);font-size:13px;margin:22px 0 0}
+.qe-hd .qe-back{display:inline-block;margin-bottom:8px}
+@media(max-width:860px){.jgcard{grid-template-columns:1fr}.jgc-map{min-height:260px}.jgc-map::after{background:linear-gradient(180deg,rgba(10,17,32,0) 70%,#0c1424)}.jgc-bd{padding:22px 24px 30px}}
 /* fin juegos */
-/* === música de ambiente (Adrià 2026-12-16) === */
-.nav .mus{position:relative;flex:none}
-.nav .mus .musb{width:48px;height:48px;border-radius:50%;border:1px solid rgba(245,196,81,.55);background:rgba(245,196,81,.08);color:var(--gold);display:grid;place-items:center;cursor:pointer;transition:background .2s}
-.nav .mus .musb:hover,.nav .mus.open .musb{background:rgba(245,196,81,.2)}
-.nav .mus.play .musb{background:var(--gold);color:#0B121B}
-.nav .mus .musb .eq{display:none;gap:2px;align-items:flex-end;height:16px}
-.nav .mus.play .musb .eq{display:flex}.nav .mus.play .musb .ic{display:none}
-.nav .mus .eq i{width:3px;background:currentColor;border-radius:2px;animation:museq 1s ease-in-out infinite}
-.nav .mus .eq i:nth-child(2){animation-delay:-.4s}.nav .mus .eq i:nth-child(3){animation-delay:-.7s}
-@keyframes museq{0%,100%{height:4px}50%{height:16px}}
-.nav .mus .musp{display:none;position:absolute;right:0;top:calc(100% + 10px);width:290px;padding:14px 16px;border-radius:16px;background:rgba(11,18,27,.97);border:1px solid rgba(245,196,81,.3);box-shadow:0 18px 40px rgba(0,0,0,.45);z-index:60;color:var(--ink);font:400 13px Inter,sans-serif}
-.nav .mus.open .musp{display:block}
-.musp .mt{font:600 15px Outfit,sans-serif;color:#fff;margin:0 0 2px}
-.musp .mc{font-size:11.5px;color:var(--mute,#9aa);margin:0 0 12px;line-height:1.4}
-.musp .mc a{color:var(--gold)}
-.musp .mrow{display:flex;align-items:center;gap:10px;margin:0 0 10px}
-.musp .mrow button{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid rgba(245,196,81,.4);background:rgba(245,196,81,.08);color:var(--gold);cursor:pointer;display:grid;place-items:center}
-.musp .mrow button.big{width:46px;height:46px;background:var(--gold);color:#0B121B}
-.musp input[type=range]{flex:1;accent-color:#F5C451}
-.musp .ml{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);opacity:.8;margin:6px 0 6px}
-.musp .mlist{max-height:180px;overflow:auto;margin:0 -6px}
-.musp .mlist a{display:block;padding:6px 8px;border-radius:8px;cursor:pointer;color:var(--ink)}
-.musp .mlist a:hover{background:rgba(255,255,255,.06)}
-.musp .mlist a.cur{color:var(--gold);background:rgba(245,196,81,.12)}
-@media(max-width:480px){.nav .ntools{gap:6px}.nav .mus .musb{width:38px;height:38px}.nav .logo{font-size:17px;letter-spacing:.12em}}
-@media(max-width:820px){.nav .mus .musb{width:42px;height:42px}.nav .mus .musp{position:fixed;left:12px;right:12px;width:auto;top:70px}}
-/* === fin música de ambiente === */
-.bsim{grid-column:1/-1;margin:14px 0 2px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(245,196,81,.85)}
-/* === aviso de favoritos (pestaña dorada desde la derecha) === */
-#favav{position:fixed;right:0;top:84px;z-index:9999;display:flex;align-items:center;gap:14px;max-width:min(460px,calc(100vw - 24px));padding:14px 16px 14px 18px;background:linear-gradient(135deg,#FFE08A 0%,#F5C451 45%,#D9A12E 100%);color:#1C1B19;border:0;border-radius:18px 0 0 18px;box-shadow:0 14px 40px rgba(0,0,0,.5),0 0 0 1px rgba(255,236,170,.6) inset,0 0 28px rgba(245,196,81,.45);font:14px/1.3 Inter,system-ui,sans-serif;transform:translateX(110%);transition:transform .5s cubic-bezier(.2,1,.3,1.15);pointer-events:none}
-#favav.in{transform:translateX(0);pointer-events:auto}
-#favav .fi{display:grid;place-items:center;width:46px;height:46px;flex:none;border-radius:50%;background:#1C1B19;color:#F5C451;box-shadow:0 0 0 3px rgba(255,255,255,.35)}
-#favav .fi svg{width:26px;height:26px}
-#favav.in .fi svg{animation:favpop .6s .25s cubic-bezier(.3,1.6,.5,1) both}
-@keyframes favpop{0%{transform:scale(.3) rotate(-40deg)}100%{transform:scale(1) rotate(0)}}
-#favav .ft{display:flex;flex-direction:column;min-width:0}#favav .ft b{font-family:Outfit,Inter,sans-serif;font-weight:700;font-size:16px}
-#favav .ft small{color:rgba(28,27,25,.72);font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#favav a{flex:none;color:#F5C451;background:#1C1B19;font-weight:600;font-size:13px;text-decoration:none;padding:8px 12px;border-radius:10px}#favav a:hover{background:#2c2a26}
-#favav .fx{flex:none;background:none;border:0;color:rgba(28,27,25,.6);font-size:22px;line-height:1;cursor:pointer;padding:2px 4px}#favav .fx:hover{color:#1C1B19}
-#favav.off{background:rgba(14,22,33,.96);color:#fff;box-shadow:0 12px 34px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.15) inset}
-#favav.off .fi{background:rgba(255,255,255,.08);color:#8a94a3;box-shadow:none}#favav.off .ft small{color:rgba(255,255,255,.6)}#favav.off .fx{color:rgba(255,255,255,.55)}
-/* === fin aviso de favoritos === */
-/* === frases históricas del pie (Adrià 2026-12-16) === */
-footer .frase{margin:0 auto;max-width:780px;min-height:118px;display:flex;flex-direction:column;justify-content:center;cursor:pointer;transition:opacity .9s ease,transform .9s ease}
-footer .frase.out{opacity:0;transform:translateY(6px)}
-footer .frase .fq{font:italic 500 clamp(17px,2vw,22px)/1.5 Outfit,sans-serif;color:#F3ECDD;text-shadow:0 2px 12px rgba(0,0,0,.8);margin:0}
-footer .frase .fa{margin-top:10px;font:600 14px Outfit,sans-serif;color:var(--gold);letter-spacing:.02em}
-footer .frase .fc{display:block;margin-top:3px;font:400 12.5px Inter,sans-serif;color:var(--mute)}
-footer .frase .fat{font-style:italic;opacity:.85}
-/* === fin frases históricas del pie === */
 /* === selector de idioma (Adrià 2026-12-14) === */
 .nav .ntools{display:flex;align-items:center;gap:10px;grid-column:2;grid-row:2}
 .nav .ntools .sbtn{grid-column:auto;grid-row:auto}
@@ -1130,6 +1159,16 @@ const I18N_T={
 "Cargando el viaje…":["Loading the journey…","Carregant el viatge…","Chargement du voyage…"],
 "Un día en una ciudad de Sumer":["A day in a Sumerian city","Un dia en una ciutat de Sumer","Une journée dans une cité de Sumer"],
 "Desciende desde el cielo de Mesopotamia hasta las calles, los patios y las casas de adobe de una ciudad sumeria.":["Descend from the skies of Mesopotamia into the streets, courtyards and mud-brick houses of a Sumerian city.","Descendeix des del cel de Mesopotàmia fins als carrers, els patis i les cases de tova d’una ciutat sumèria.","Descendez du ciel de Mésopotamie jusqu’aux rues, aux cours et aux maisons de brique crue d’une cité sumérienne."],
+/* Juegos (portada), línea (época) y épocas (Adrià 2026-12-16) */
+"Elige un juego":["Choose a game","Tria un joc","Choisissez un jeu"],
+"Juegos para repasar la historia jugando. Pulsa la viñeta para entrar.":["Games to review history while playing. Click the panel to enter.","Jocs per repassar la història jugant. Prem la vinyeta per entrar-hi.","Des jeux pour réviser l’histoire en jouant. Cliquez sur la vignette pour entrer."],
+"Juego de mapas":["Map game","Joc de mapes","Jeu de cartes"],
+"En el mapa se ilumina el territorio de un reino, imperio o civilización en un año concreto, sin nombres. Fíjate en sus fronteras y adivina quién es.":["The map lights up the territory of a kingdom, empire or civilisation in a given year, with no names. Look at its borders and guess who it is.","Al mapa s’il·lumina el territori d’un regne, imperi o civilització en un any concret, sense noms. Fixa’t en les fronteres i endevina qui és.","La carte illumine le territoire d’un royaume, d’un empire ou d’une civilisation à une année donnée, sans noms. Observez ses frontières et devinez qui c’est."],
+"Mejor récord":["Best record","Millor rècord","Meilleur record"],
+"Entrar en el juego →":["Enter the game →","Entra al joc →","Entrer dans le jeu →"],
+"Irán llegando más juegos.":["More games are on the way.","Aniran arribant més jocs.","D’autres jeux arrivent."],
+"Toda la historia":["All of history","Tota la història","Toute l’histoire"],
+"Cargando el mapa…":["Loading the map…","Carregant el mapa…","Chargement de la carte…"],
 };
 /* === Motor de idiomas (Adrià 2026-12-14) ===
    La web se escribe en español. Si el idioma elegido es otro, se traduce el texto de la
@@ -1355,7 +1394,7 @@ function epTour(AG){
   const sec=app.querySelector(".eptour"),stk=sec.querySelector(".epstk"),cv=document.getElementById("epearth"),L=[...sec.querySelectorAll(".etl")],DT=[...sec.querySelectorAll(".epdots button")],card=document.getElementById("epcard"),bar=document.getElementById("epbar"),rg=[...sec.querySelectorAll(".eprng")],glow=sec.querySelector(".epglow");
   let p=0,tp=0,cur=-1,W=0,H=0,R=0,img=null,T=null,NL=null,TW=2048,TH=1024,S=0,ctx,out,U,V,Lm,M,NX,NY,NZ,lastOff=-1,lastNf=-1,nfs=0;
   const md=x=>((x%N)+N)%N,goK=k=>{let d=md(k-Math.round(tp));if(d>N/2)d-=N;tp=Math.round(tp)+d};document.body.classList.add("epmode");scrollTo(0,0);
-  L.forEach(b=>b.onclick=()=>{const k=+b.dataset.k;if(k===cur)location.hash="#epoca-"+(k+1);else goK(k)});DT.forEach(b=>b.onclick=()=>goK(+b.dataset.k));
+  L.forEach(b=>b.onclick=()=>{const k=+b.dataset.k;if(k===cur&&Math.abs(tp-p)<0.25)location.hash="#epoca-"+(k+1)});DT.forEach(b=>b.onclick=()=>goK(+b.dataset.k));
   const showCard=k=>{const e=E[k],pr=prog(D.items.filter(x=>x.e===k)),a=ageOf(k);
     card.classList.remove("in");void card.offsetWidth;
     card.innerHTML=`<div class="ck">Edad ${ROM[a]} · época ${k+1} de ${N}</div><h2>${esc(e.n)}</h2><div class="cd">${esc(e.d)}</div><p>${esc(e.x)}</p><dl><dt>Empieza</dt><dd>${esc(e.a)}</dd><dt>Termina</dt><dd>${esc(e.b)}</dd></dl><div class="cn"><b>${pr.tot.toLocaleString("es-ES")}</b> documentos previstos · <b>${pr.done}</b> publicados</div><a class="go" href="#epoca-${k+1}">Entrar en esta época →</a>`;
@@ -1377,7 +1416,7 @@ function epTour(AG){
     ctx.putImageData(out,0,0)};
   const place=()=>{const mob=stk.classList.contains("mob"),cx=parseFloat(stk.style.getPropertyValue("--cx")),cy=parseFloat(stk.style.getPropertyValue("--cy")),rr=R+(mob?30:100),stp=mob?0.2:Math.min(0.26,130/(R+100));
     L.forEach((l,k)=>{let d=md(k-p);if(d>N/2)d-=N;const a=d*stp,ad=Math.abs(d),x=cx+rr*Math.cos(a),y=cy+rr*Math.sin(a),f=Math.max(0,1-ad/3.2),sc=1+0.35*Math.max(0,1-ad);
-      l.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translateY(-50%) scale(${sc.toFixed(3)})`;l.style.opacity=(mob&&ad>0.5?0:Math.pow(f,1.4)).toFixed(3);l.style.pointerEvents=f>0.3?"auto":"none"});
+      l.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translateY(-50%) scale(${sc.toFixed(3)})`;l.style.opacity=(mob&&ad>0.5?0:Math.pow(f,1.4)).toFixed(3);l.style.pointerEvents=ad<0.35?"auto":"none";l.classList.toggle("ctr",ad<0.35)});
     rg.forEach((r,j)=>r.style.transform=`translate(-50%,-50%) rotate(${(p*(j?-14:22)).toFixed(1)}deg)`);
     bar.style.height=(md(p)/(N-1)*100).toFixed(2)+"%"};
   let snapT=0,ty=null;const live=()=>document.body.contains(sec),snap=()=>{clearTimeout(snapT);snapT=setTimeout(()=>{tp=Math.round(tp)},160)},mv=d=>{tp+=d;sec.classList.add("moved");snap()};
@@ -1468,7 +1507,7 @@ function arboles(sel){
   {const ib=document.getElementById("arbib"),ax=document.getElementById("arbx");ib.onclick=e=>{e.stopPropagation();ax.hidden=!ax.hidden;ib.setAttribute("aria-expanded",!ax.hidden)}}
   const W=document.getElementById("arbw"),G=document.getElementById("arbg"),card=document.getElementById("arbcard");let s=1,tx=0,ty=0,drag=null,mv=0;
   const ap=()=>G.setAttribute("transform",`translate(${tx},${ty}) scale(${s})`);
-  const fit=all=>{const w=W.clientWidth,h=W.clientHeight,bw=bx1-bx0,bh=by1-by0;s=all?Math.max(.25,Math.min(1,w/bw,(h-30)/bh)):Math.max(.5,Math.min(1,w/bw));tx=(w-bw*s)/2-bx0*s;ty=(bh*s<=h-270?Math.max(250,(h-bh*s)/2):250)-by0*s;ap()};
+  const fit=all=>{const lg=W.querySelector(".arbleg"),LG=lg&&lg.offsetWidth?lg.offsetLeft+lg.offsetWidth:0,w=W.clientWidth-LG,h=W.clientHeight,bw=bx1-bx0,bh=by1-by0;s=all?Math.max(.25,Math.min(1,w/bw,(h-30)/bh)):Math.max(.5,Math.min(1,w/bw));tx=LG+(w-bw*s)/2-bx0*s;ty=(bh*s<=h-220?Math.max(200,(h-bh*s)/2):200)-by0*s;ap()};
   const zm=(f,cx,cy)=>{const ns=Math.max(.25,Math.min(2.5,s*f));tx=cx-(cx-tx)*ns/s;ty=cy-(cy-ty)*ns/s;s=ns;ap()};
   W.addEventListener("wheel",e=>{e.preventDefault();const r=W.getBoundingClientRect();zm(Math.exp(-e.deltaY*0.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
   W.addEventListener("pointerdown",e=>{if(e.target.closest(".arbz,.arbcard,.arbhd,.arbtabs,.arbleg"))return;drag={x:e.clientX,y:e.clientY,tx,ty};mv=0;W.classList.add("drag")});
@@ -1668,7 +1707,7 @@ function linea(arg){
   const jump=arg!==undefined&&arg!==""&&!isNaN(parseInt(arg,10))?parseInt(arg,10):null;S.year=null;
   const yr=y=>y<0?`${-y} a. C.`:`${y} d. C.`,rng=x=>x.f||(x.y[0]===x.y[1]?yr(x.y[0]):`${yr(x.y[0])} – ${yr(x.y[1])}`);
   app.innerHTML=`<div class="tlstage lt"><section class="lt-hd"><h1>Qué pasaba a la vez en el mundo</h1></section>
-  <div class="lt-bar"><div class="lt-cats"><div class="mgrp mgrow" data-multi><span class="mlab">Apartados</span><div class="fb-ps">${ORDC.map(c=>`<button class="fb-p" data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div><div class="fb-x"><button data-t="fav" class="fb-p lt-tg">${STAR}Favoritos</button><button data-t="pub" class="fb-p lt-tg"><i></i>Solo publicados</button></div></div><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
+  <div class="lt-bar"><div class="lt-cats"><div class="mgrp mgrow" data-multi><span class="mlab">Apartados</span><div class="fb-ps">${ORDC.map(c=>`<button class="fb-p" data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div><div class="fb-x"><button data-t="fav" class="fb-p lt-tg">${STAR}Favoritos</button><button data-t="pub" class="fb-p lt-tg"><i></i>Solo publicados</button></div></div><label class="mgrp lt-epsel"><span class="mlab">Época</span><select id="ltep"><option value="">Toda la historia</option>${EP.map((e,i)=>`<option value="${i}">${esc(e.n)}</option>`).join("")}</select></label><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
   <div class="lt-sb"><div class="lt-box" id="ltbox"></div><div class="lt-card" id="ltcard" hidden></div></div></div>`;
   document.body.classList.add("nofoot");
   {const sb=app.querySelector(".lt-sb"),fit=()=>{if(!document.body.contains(sb))return removeEventListener("resize",fit);sb.style.height=Math.max(380,innerHeight-(sb.getBoundingClientRect().top+scrollY)-14)+"px"};fit();addEventListener("resize",fit)}
@@ -1702,6 +1741,8 @@ function linea(arg){
   const yAt=px=>A0+(px)/k,round=y=>{const s=k<.3?50:k<1.2?10:k<5?5:1;return Math.round(y/s)*s};
   const evX=e=>{const r=box.getBoundingClientRect();return e.clientX-r.left+box.scrollLeft-lblW()};
   function zoom(nk,yc,ax){nk=Math.max(kMin(),Math.min(kMax,nk));if(yc===undefined){ax=viewW()/2;yc=yAt(box.scrollLeft+ax)}k=S.k=nk;draw();box.scrollLeft=(yc-A0)*k-ax;S.left=yAt(box.scrollLeft)}
+  /* elegir época en el menú (Adrià 2026-12-16): encuadra la época elegida */
+  function goEp(i){const es=document.getElementById("ltep");if(i===""||i===null||isNaN(i)){if(es)es.value="";zoom(kMin(),A0,0);return}const E=EP[i],m=(E.y1-E.y0)*.04;if(es)es.value=String(i);zoom(viewW()/((E.y1-E.y0)+2*m),E.y0-m,0)}
   function showFix(){if(S.year===null||!fixEl){if(fixEl){fixEl.style.display="none";fixTag.style.display="none"}return}const px=(S.year-A0)*k;fixEl.style.left=lblW()+px+"px";fixEl.style.display="block";fixTag.style.left=px+"px";fixTag.textContent=yr(S.year);fixTag.style.display="block"}
   function setYear(y,scroll){S.year=Math.max(A0,Math.min(B0,y));history.replaceState(null,"","#linea/"+S.year);showFix();panel();if(scroll){const px=(S.year-A0)*k;if(px<box.scrollLeft+40||px>box.scrollLeft+viewW()-40)box.scrollTo({left:px-viewW()/2,behavior:"smooth"})}}
   const syncNow=()=>{};
@@ -1725,16 +1766,17 @@ function linea(arg){
   box.addEventListener("pointerup",e=>{const d=drag;drag=null;box.classList.remove("drag");if(!d||d.m)return;
     const mo=e.target.closest(".lt-more");if(mo){const z=mo.dataset.z;S.open.has(z)?S.open.delete(z):S.open.add(z);const l=box.scrollLeft,t=box.scrollTop;draw();box.scrollLeft=l;box.scrollTop=t;return}
     const it=e.target.closest(".lt-it");if(it){openCard(it.dataset.id);return}
-    const ep=e.target.closest(".lt-ep");if(ep){const E=EP[+ep.dataset.e],m=(E.y1-E.y0)*.04;zoom(viewW()/((E.y1-E.y0)+2*m),E.y0-m,0);return}
+    const ep=e.target.closest(".lt-ep");if(ep){goEp(+ep.dataset.e);return}
     if(e.target.closest(".lt-gap a,.lt-lab"))return;
     card.hidden=true;box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"))});
   box.addEventListener("click",e=>{if(e.target.closest(".lt-it"))e.preventDefault()});
   box.addEventListener("scroll",()=>{S.left=yAt(box.scrollLeft)},{passive:true});
   box.addEventListener("wheel",e=>{if(!(e.ctrlKey||e.metaKey))return;e.preventDefault();const ax=evX(e)-box.scrollLeft;zoom(k*Math.exp(-e.deltaY*.0025),yAt(box.scrollLeft+ax),ax)},{passive:false});
-  app.querySelector(".lt-zoom").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const z=b.dataset.z;if(z==="fit")zoom(kMin(),A0,0);else{const ax=S.year!==null&&(S.year-A0)*k>box.scrollLeft&&(S.year-A0)*k<box.scrollLeft+viewW()?(S.year-A0)*k-box.scrollLeft:viewW()/2;zoom(k*(z==="+"?1.6:1/1.6),yAt(box.scrollLeft+ax),ax)}});
+  app.querySelector(".lt-zoom").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const z=b.dataset.z;if(z==="fit")goEp("");else{const ax=S.year!==null&&(S.year-A0)*k>box.scrollLeft&&(S.year-A0)*k<box.scrollLeft+viewW()?(S.year-A0)*k-box.scrollLeft:viewW()/2;zoom(k*(z==="+"?1.6:1/1.6),yAt(box.scrollLeft+ax),ax)}});
   const cats=app.querySelector(".lt-cats"),paintC=()=>cats.querySelectorAll("button").forEach(b=>{const o=b.dataset.t?!S[b.dataset.t]:!S.cats.has(b.dataset.c);b.classList.toggle("off",o);b.classList.toggle("on",!o)});
   cats.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.t){S[b.dataset.t]=!S[b.dataset.t];paintC();const l=box.scrollLeft;draw();box.scrollLeft=l;panel();return}const c=b.dataset.c;if(S.cats.has(c)){if(S.cats.size>1)S.cats.delete(c)}else S.cats.add(c);paintC();const l=box.scrollLeft;draw();box.scrollLeft=l;panel()});
   paintC();
+  document.getElementById("ltep").addEventListener("change",e=>{const v=e.target.value;goEp(v===""?"":+v)});
   // vista inicial: la Edad del Bronce, o la que había antes
   const b=EP[1];k=S.k||Math.max(kMin(),viewW()/((b.y1-b.y0)*1.12));k=Math.max(kMin(),Math.min(kMax,k));S.k=k;draw();
   const y0=jump!==null?jump-(viewW()/2)/k:S.left!==null?S.left:b.y0-(b.y1-b.y0)*.06;box.scrollLeft=(y0-A0)*k;S.left=yAt(box.scrollLeft);
@@ -1963,12 +2005,32 @@ function qpool(c){const eps=c.ep.length?c.ep:QAGES.map(a=>a[0]),zos=c.zo.length?
   P=base.filter(x=>Math.abs(x.e.t-c.d)<=1);if(P.length>=6)return{P,w:"Hay pocos territorios con esa dificultad en esta selección: se añaden los de la dificultad vecina."};
   return{P:base,w:base.length?"Hay pocos territorios en esta selección: se juega con todas las dificultades.":""}}
 const qdesc=c=>[QMOD.find(m=>m[0]===c.m)[1],c.d?QDIF.find(d=>d[0]===c.d)[1]:"Todas las dificultades",c.ep.length&&c.ep.length<QAGES.length?c.ep.map(e=>QAGES.find(a=>a[0]===e)[1]).join(", "):"Todas las épocas",c.zo.length&&c.zo.length<QZON.length?c.zo.map(z=>QZON.find(a=>a[0]===z)[1]).join(", "):"Todo el mundo",c.m==="experto"||c.r==="esc"?"Escribiendo el nombre":"Con opciones"].join(" · ");
-async function juegos(){
+/* Portada de Juegos (Adrià 2026-12-16): antes de entrar, una viñeta-recuadro por juego; «¿Quién es?» vive en #juegos/quienes */
+function jgHome(){
+  const R=qrec(),best=Math.max(0,...QMOD.map(m=>R["b_"+m[0]]||0));
+  document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage jgh"><section class="qe-hd"><div class="qe-k">Juegos</div><h1>Elige un juego</h1><p>Juegos para repasar la historia jugando. Pulsa la viñeta para entrar.</p></section>
+  <div class="jgh-grid"><a class="jgcard" href="#juegos/quienes"><span class="jgc-c tl"></span><span class="jgc-c tr"></span><span class="jgc-c bl"></span><span class="jgc-c br"></span>
+    <div class="jgc-map"><canvas id="jgcv"></canvas><div class="jgc-q">?</div><div class="jgc-yr" id="jgyr">Cargando el mapa…</div></div>
+    <div class="jgc-bd"><div class="jgc-k">Juego de mapas</div><h2>¿Quién es?</h2><p>En el mapa se ilumina el territorio de un reino, imperio o civilización en un año concreto, sin nombres. Fíjate en sus fronteras y adivina quién es.</p>
+      <div class="jgc-modes">${QMOD.map(([k,n,d,i])=>`<span title="${esc(d)}">${qic(i,15)}${n}</span>`).join("")}</div>
+      <div class="jgc-st"><span>Puntos <b>${(R.tot||0).toLocaleString("es-ES")}</b></span><span>Partidas <b>${R.p||0}</b></span>${best?`<span>Mejor récord <b>${best.toLocaleString("es-ES")}</b></span>`:""}</div>
+      <span class="jgc-go">Entrar en el juego →</span></div></a></div>
+  <p class="jgh-more">Irán llegando más juegos.</p></div>`;
+  const cv=document.getElementById("jgcv"),yrEl=document.getElementById("jgyr"),mapEl=cv.parentNode;let m=null,tm=null;
+  const live=()=>document.body.contains(cv);
+  const one=async()=>{if(!live()){clearTimeout(tm);return}try{await qload()}catch(_){yrEl.textContent="";return}if(!live())return;
+    const E=QE.e.filter(e=>e.t===1&&e.s.length),e=E[Math.floor(Math.random()*E.length)],sn=e.s[Math.floor(Math.random()*e.s.length)];
+    let snap;try{snap=await qsnap(sn)}catch(_){tm=setTimeout(one,1500);return}if(!live())return;const f=snap.f.find(x=>x.e===e.i);if(!f){tm=setTimeout(one,200);return}
+    mapEl.classList.add("fade");await new Promise(r=>setTimeout(r,m?350:0));if(!live())return;if(!m)m=qMap(cv);m.show(snap,f,2.4);
+    yrEl.innerHTML=`Mapa del año <b>${esc(qyr(snap.y))}</b>`;mapEl.classList.remove("fade");tm=setTimeout(one,5200)};
+  one()}
+async function juegos(sub){
+  if(!sub)return jgHome();
   if(!QE){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">Cargando los mapas…</p>';try{await qload()}catch(_){app.innerHTML='<p style="padding:80px 0">No se pudieron cargar los mapas del juego.</p>';return}}
   if(!location.hash.startsWith("#juegos"))return;qconfig()}
 function qconfig(){
   const c=qcfg(),R=qrec();
-  document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-hd"><div class="qe-k">Juego</div><h1>¿Quién es?</h1><p>Se resalta en el mapa el territorio de un reino, imperio, estado o civilización en un año concreto, sin nombres. Fíjate en sus fronteras y en dónde está, y adivina quién es.</p><div class="qe-st"><span>Puntos acumulados <b>${(R.tot||0).toLocaleString("es-ES")}</b></span><span>Partidas <b>${R.p||0}</b></span></div></section>
+  document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-hd"><a class="qe-back" href="#juegos">← Todos los juegos</a><div class="qe-k">Juego</div><h1>¿Quién es?</h1><p>Se resalta en el mapa el territorio de un reino, imperio, estado o civilización en un año concreto, sin nombres. Fíjate en sus fronteras y en dónde está, y adivina quién es.</p><div class="qe-st"><span>Puntos acumulados <b>${(R.tot||0).toLocaleString("es-ES")}</b></span><span>Partidas <b>${R.p||0}</b></span></div></section>
   <div class="qe-cfg"><h2>Configura tu partida</h2>
   <div class="qe-blk"><h3>Modo de juego</h3><div class="qe-modes">${QMOD.map(([k,n,d,i])=>`<button class="qe-mode${c.m===k?" on":""}" data-m="${k}"><span class="ic">${qic(i,22)}</span><b>${n}</b><small>${d}</small>${R["b_"+k]&&k!=="entreno"?`<i>Récord ${R["b_"+k].toLocaleString("es-ES")}</i>`:""}</button>`).join("")}</div></div>
   <div class="qe-blk"><h3>Dificultad</h3><div class="qe-chips" id="qdif">${QDIF.map(([k,n,d])=>`<button class="qe-chip${c.d===k?" on":""}" data-d="${k}" title="${d}">${n}</button>`).join("")}</div><p class="qe-note" id="qdn"></p></div>
@@ -2038,7 +2100,7 @@ async function qplay(c){
   const{P}=qpool(c);if(!P.length)return qconfig();
   const M=c.m,write=M==="experto"||c.r==="esc",N=M==="clasico"||M==="experto"?10:1e9;
   let r=0,pts=0,ok=0,lives=3,t0=0,tEnd=M==="crono"?0:null,hist=[],busy=false,cur=null,timer=null;const used=[];
-  document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-gh"><a class="qe-back" href="#juegos" id="qback">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div><div class="qe-sc" id="qsc"></div></section>
+  document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-gh"><a class="qe-back" href="#juegos/quienes" id="qback">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div><div class="qe-sc" id="qsc"></div></section>
   <div class="qe-play"><div class="qe-mapw"><canvas id="qcv"></canvas><div class="qe-zm"><button id="qzi" title="Acercar">+</button><button id="qzo2" title="Alejar">−</button></div><div class="qe-yr" id="qyr"></div><div class="qe-load" id="qld">Cargando mapa…</div></div>
   <div class="qe-side"><h2 class="qe-q">¿Quién es el territorio <em>resaltado</em>?</h2><p class="qe-sub" id="qsub"></p><div id="qans"></div><div class="qe-exp" id="qx" hidden></div><div class="qe-row" id="qnr" hidden><button class="qe-btn" id="qnx">Siguiente →</button>${M==="entreno"?'<button class="qe-btn sec" id="qfin">Terminar</button>':""}</div></div></div></div>`;
   window.scrollTo(0,0);
@@ -2048,9 +2110,9 @@ async function qplay(c){
     if(M==="crono")L.push(["Tiempo",`${Math.max(0,Math.ceil((tEnd-performance.now())/1000))} s`]);L.push(["Aciertos",`${ok}${M==="entreno"?"/"+r:""}`]);if(M!=="entreno")L.push(["Puntos",pts.toLocaleString("es-ES"),"pt"]);
     document.getElementById("qsc").innerHTML=L.map(([l,v,k])=>`<span class="${k||""}">${l} <b>${v}</b></span>`).join("")};
   const finish=()=>{clearInterval(timer);if(M==="entreno")return qconfig();const nw=qsaveRec(M,pts),R=qrec();
-    document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-gh"><a class="qe-back" href="#juegos">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div></section><div class="qe-end"><div class="big">${pts.toLocaleString("es-ES")}<small> puntos</small></div>${nw?'<div class="nr">¡Nuevo récord!</div>':""}<h2>${ok} acierto${ok===1?"":"s"} de ${hist.length}</h2><p>Récord en ${esc(QMOD.find(m=>m[0]===M)[1])}: <b>${(R["b_"+M]||0).toLocaleString("es-ES")}</b> · Puntos acumulados: <b>${(R.tot||0).toLocaleString("es-ES")}</b></p><div class="qe-row" style="justify-content:center"><button class="qe-btn" id="qag">Jugar otra vez</button><button class="qe-btn sec" id="qcf">Cambiar configuración</button></div>
+    document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-gh"><a class="qe-back" href="#juegos/quienes" id="qback2">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div></section><div class="qe-end"><div class="big">${pts.toLocaleString("es-ES")}<small> puntos</small></div>${nw?'<div class="nr">¡Nuevo récord!</div>':""}<h2>${ok} acierto${ok===1?"":"s"} de ${hist.length}</h2><p>Récord en ${esc(QMOD.find(m=>m[0]===M)[1])}: <b>${(R["b_"+M]||0).toLocaleString("es-ES")}</b> · Puntos acumulados: <b>${(R.tot||0).toLocaleString("es-ES")}</b></p><div class="qe-row" style="justify-content:center"><button class="qe-btn" id="qag">Jugar otra vez</button><button class="qe-btn sec" id="qcf">Cambiar configuración</button></div>
     <ol class="qe-hist">${hist.map(h=>`<li class="${h.ok?"ok":"ko"}"><b>${esc(h.n)}</b><span>mapa del año ${esc(qyr(h.y))}</span>${h.ok?"":h.g?`<small>Respondiste: ${esc(h.g)}</small>`:"<small>Sin respuesta</small>"}</li>`).join("")}</ol></div></div>`;
-    document.getElementById("qag").onclick=()=>qplay(c);document.getElementById("qcf").onclick=qconfig;window.scrollTo({top:0,behavior:"smooth"})};
+    document.getElementById("qag").onclick=()=>qplay(c);document.getElementById("qback2").onclick=e=>{e.preventDefault();qconfig()};document.getElementById("qcf").onclick=qconfig;window.scrollTo({top:0,behavior:"smooth"})};
   const pick=()=>{let x,t=0;do{x=P[Math.floor(Math.random()*P.length)];t++}while(used.includes(x.e.i)&&t<80);used.push(x.e.i);if(used.length>Math.min(40,P.length-1))used.shift();return{e:x.e,s:x.s[Math.floor(Math.random()*x.s.length)]}};
   const next=async()=>{if(busy)return;if(M==="crono"&&tEnd&&performance.now()>=tEnd)return finish();if(r>=N||(M==="superv"&&lives<=0))return finish();
     busy=true;r++;ex.hidden=true;nr.hidden=true;ans.innerHTML="";document.getElementById("qld").hidden=false;
