@@ -753,6 +753,7 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 @media(max-width:480px){.nav .ntools{gap:6px}.nav .mus .musb{width:38px;height:38px}.nav .logo{font-size:17px;letter-spacing:.12em}}
 @media(max-width:820px){.nav .mus .musb{width:42px;height:42px}.nav .mus .musp{position:fixed;left:12px;right:12px;width:auto;top:70px}}
 /* === fin música de ambiente === */
+.bsim{grid-column:1/-1;margin:14px 0 2px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(245,196,81,.85)}
 /* === selector de idioma (Adrià 2026-12-14) === */
 .nav .ntools{display:flex;align-items:center;gap:10px;grid-column:2;grid-row:2}
 .nav .ntools .sbtn{grid-column:auto;grid-row:auto}
@@ -934,6 +935,8 @@ const I18N_T={
 "Todo":["All","Tot","Tout"],"Todos":["All","Tots","Tous"],"Todas":["All","Totes","Toutes"],
 "Solo publicados":["Published only","Només publicats","Publiés uniquement"],
 "Escribe al menos dos letras.":["Type at least two letters.","Escriu almenys dues lletres.","Tapez au moins deux lettres."],
+"También parecidos":["Similar matches","També semblants","Résultats proches"],
+"Por palabras clave":["By keywords","Per paraules clau","Par mots-clés"],
 "Escribe un nombre: Belisario, templarios, Lepanto…":["Type a name: Belisarius, Templars, Lepanto…","Escriu un nom: Belisari, templers, Lepant…","Tapez un nom : Bélisaire, Templiers, Lépante…"],
 "resultados":["results","resultats","résultats"],"resultado":["result","resultat","résultat"],
 "Leer →":["Read →","Llegeix →","Lire →"],
@@ -1724,6 +1727,40 @@ function favoritos(){
   ${L.length?G.map(([c,X])=>`<div class="favg" data-c="${c}"><h2 class="favh" style="--c:${CATS[c].c}"><span class="dot" style="background:${CATS[c].c}"></span>${esc(CATS[c].n)} <small>${X.length}</small></h2><div class="bres">${X.map(x=>`<div class="favrow"><a class="bitem${x.s===2?" pub":""}" href="#doc-${x.id}" style="--c:${CATS[c].c}"><span class="ct">${esc(CATS[c].n)}</span><b>${esc(x.t)}</b><small>${esc(D.epochs[x.e].n)}${x.f?" · "+esc(x.f):""}</small><span class="bst">${x.s===2?"Leer →":"Ver ficha →"}</span></a><button class="favx on" data-docfav="${x.id}" title="Quitar de favoritos">${STAR}</button></div>`).join("")}</div></div>`).join(""):`<div class="favempty"><p>Para guardar algo, pulsa la estrella <b>Añadir a favoritos</b> en un documento o en la ficha de una barra de la <a href="#linea">línea del tiempo</a>.</p><p>Los favoritos se guardan en este navegador: no hace falta cuenta.</p></div>`}</section>`;
   const ff=app.querySelector(".favf");if(ff)ff.addEventListener("click",e=>{const b=e.target.closest("[data-ff]");if(!b)return;const c=b.dataset.ff;ff.querySelectorAll("[data-ff]").forEach(x=>x.classList.toggle("on",x===b));app.querySelectorAll(".favg").forEach(g=>g.hidden=!!c&&g.dataset.c!==c)});
 }
+/* Buscador tolerante a errores: ignora acentos, mayúsculas y signos; iguala letras que suenan igual
+   (b/v, c/z/s, k/q/c, y/i, h muda, dobles letras…) y admite (palabras de 5+ letras) 1-2 letras de más, de menos, cambiadas o
+   intercambiadas por palabra. Orden: coincidencia exacta → misma pronunciación → parecido. */
+const bsqKey=w=>w.replace(/ph/g,"f").replace(/th/g,"t").replace(/qu/g,"k").replace(/c([ei])/g,"s$1").replace(/g([ei])/g,"j$1").replace(/[cq]/g,"k").replace(/z/g,"s").replace(/v/g,"b").replace(/w/g,"u").replace(/y/g,"i").replace(/h/g,"").replace(/(.)\1+/g,"$1");
+const bsqWords=s=>norm(String(s||"")).replace(/[^a-z0-9]+/g," ").trim();
+function bsqDist(a,b,max){const m=a.length,n=b.length;if(Math.abs(m-n)>max)return max+1;let p2=null,p=Array.from({length:n+1},(_,j)=>j);
+  for(let i=1;i<=m;i++){const c=[i];let lo=i;for(let j=1;j<=n;j++){let d=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));
+    if(p2&&i>1&&j>1&&a[i-1]===b[j-2]&&a[i-2]===b[j-1])d=Math.min(d,p2[j-2]+1);c[j]=d;if(d<lo)lo=d}
+    if(lo>max)return max+1;p2=p;p=c}return p[n]}
+let BSQ=null;
+const BSQSTOP=new Set("de del la las el los y e en a al o u con por para the of and".split(" "));
+function bsqIndex(){if(BSQ&&BSQ.n===D.items.length&&BSQ.t0===D.items[0])return BSQ.L;
+  const L=D.items.map(x=>{const ts=[x.t];if(x.tes&&x.tes!==x.t)ts.push(x.tes);const n=ts.map(bsqWords),ws=new Set(),kw=new Set();
+    n.forEach(s=>s.split(" ").forEach(w=>{if(w&&!BSQSTOP.has(w))ws.add(bsqKey(w))}));
+    /* palabras clave: lugar, época, apartado, descripción y fechas */
+    bsqWords([x.lu,D.epochs[x.e]&&D.epochs[x.e].n,CATS[x.c]&&CATS[x.c].n,CATS[x.c]&&CATS[x.c].s,x.x,x.f].filter(Boolean).join(" ")).split(" ").forEach(w=>{if(w&&!BSQSTOP.has(w))kw.add(bsqKey(w))});
+    return{x,n,k:n.map(s=>s.split(" ").map(bsqKey).join("")),ws:[...ws],kw:[...kw]}});
+  BSQ={n:D.items.length,t0:D.items[0],L};return L}
+function bsqBest(w,list,mx){let best=mx+1;for(const t of list){if(t.startsWith(w)){return 0}
+  if(mx===0)continue;const d=Math.min(bsqDist(w,t,mx),t.length>w.length&&w.length>=6?bsqDist(w,t.slice(0,w.length),mx):mx+1);if(d<best)best=d}return best}
+function bsqMatch(q,ok){const qn=bsqWords(q);if(qn.length<2)return[];const qk=qn.split(" ").map(bsqKey).join("");
+  let qw=qn.split(" ").filter(w=>w&&!BSQSTOP.has(w)).map(bsqKey);if(!qw.length)qw=qn.split(" ").filter(Boolean).map(bsqKey);
+  const tol=w=>w.length<5?0:w.length<8?1:2,R=[];
+  for(const e of bsqIndex()){if(!ok(e.x))continue;let sc=-1,st=false;
+    if(e.n.some(s=>s.includes(qn))){sc=0;st=e.n.some(s=>s.startsWith(qn))}
+    else if(qk.length>=3&&e.k.some(s=>s.includes(qk))){sc=1;st=e.k.some(s=>s.startsWith(qk))}
+    else{let tot=0,inKw=false;
+      for(const w of qw){if(w.length<2){tot=-1;break}const mx=tol(w);let d=bsqBest(w,e.ws,mx);
+        if(d>mx){d=bsqBest(w,e.kw,mx);if(d>mx){tot=-1;break}inKw=true}tot+=d}
+      if(tot>=0)sc=(inKw?10:2)+tot}
+    if(sc>=0)R.push({x:e.x,sc,st})}
+  const g=v=>v<2?0:v<10?1:2;
+  R.sort((a,b)=>g(a.sc)-g(b.sc)||Math.min(a.sc,2)-Math.min(b.sc,2)||(b.x.s===2)-(a.x.s===2)||a.sc-b.sc||(b.st-a.st)||a.x.e-b.x.e);
+  return R}
 function buscar(ini){
   let f="all";
   app.innerHTML=`<section class="bsq"><h1 class="sec">Buscar en la biblioteca</h1><p class="bsub">${D.items.length.toLocaleString("es-ES")} civilizaciones, ciudades, personajes, acontecimientos y dinastías.</p>
@@ -1732,14 +1769,15 @@ function buscar(ini){
   <div class="bcount" id="bcount"></div><div class="bres" id="bres"></div></section>`;
   const bq=document.getElementById("bq"),out=document.getElementById("bres"),cnt=document.getElementById("bcount"),pub=document.getElementById("bpub");
   bq.value=ini||"";
-  const draw=()=>{const v=norm(bq.value.trim());document.querySelectorAll(".bfilt button").forEach(b=>b.classList.toggle("on",b.dataset.f===f));
+  const draw=()=>{const raw=bq.value.trim(),v=norm(raw);document.querySelectorAll(".bfilt button").forEach(b=>b.classList.toggle("on",b.dataset.f===f));
     if(v.length<2){cnt.textContent="Escribe al menos dos letras.";out.innerHTML="";return}
-    let L=D.items.filter(x=>(norm(x.t).includes(v)||(x.tes&&norm(x.tes).includes(v)))&&(f==="all"||x.c===f)&&(!pub.checked||x.s===2));
-    L.sort((a,b)=>(b.s===2)-(a.s===2)||(norm(a.t).startsWith(v)?0:1)-(norm(b.t).startsWith(v)?0:1)||a.e-b.e);
-    cnt.textContent=L.length?`${L.length.toLocaleString("es-ES")} resultado${L.length>1?"s":""}`:`Nada con «${bq.value}» todavía.`;
-    out.innerHTML=L.slice(0,200).map(x=>{const C=CATS[x.c];return `<a class="bitem${x.s===2?" pub":""}" href="#doc-${x.id}" style="--c:${C.c}"><span class="ct">${C.n}</span><b>${esc(x.t)}</b><small>${esc(D.epochs[x.e].n)}${x.f?" · "+esc(x.f):""}</small><span class="bst">${x.s===2?"Leer →":"En preparación"}</span></a>`}).join("");
+    const R=bsqMatch(raw,x=>(f==="all"||x.c===f)&&(!pub.checked||x.s===2));
+    const nE=R.filter(r=>r.sc<2).length,nP=R.filter(r=>r.sc<10).length;
+    cnt.textContent=R.length?`${R.length.toLocaleString("es-ES")} resultado${R.length>1?"s":""}`:`Nada con «${bq.value}» todavía.`;
+    const card=x=>{const C=CATS[x.c];return `<a class="bitem${x.s===2?" pub":""}" href="#doc-${x.id}" style="--c:${C.c}"><span class="ct">${C.n}</span><b>${esc(x.t)}</b><small>${esc(D.epochs[x.e].n)}${x.f?" · "+esc(x.f):""}</small><span class="bst">${x.s===2?"Leer →":"En preparación"}</span></a>`};
+    out.innerHTML=R.slice(0,200).map((r,i)=>(i===nE&&i>0&&i<nP?`<p class="bsim">También parecidos</p>`:"")+(i===nP&&i>0?`<p class="bsim">Por palabras clave</p>`:"")+card(r.x)).join("");
     history.replaceState(null,"","#buscar"+(bq.value?"/"+encodeURIComponent(bq.value):""))};
-  bq.addEventListener("input",draw);pub.addEventListener("change",draw);
+  let bt=0;bq.addEventListener("input",()=>{clearTimeout(bt);bt=setTimeout(draw,90)});pub.addEventListener("change",draw);
   document.querySelector(".bfilt").addEventListener("click",e=>{const b=e.target.closest("button");if(b){f=b.dataset.f;draw()}});
   draw();setTimeout(()=>bq.focus(),50);
 }
