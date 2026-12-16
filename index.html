@@ -634,21 +634,6 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .arbi.tlstage .arbgrid{grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}.arbi.tlstage .arbc .mini{height:clamp(200px,34vh,380px)}.arbi.tlstage .arbmore{font-size:13px;color:var(--mute);margin:12px 0 0}
 .mlstage .mlhd{padding:18px 0 10px}.mlstage .mlhd .k{font-size:12px}.mlstage .mlhd h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.mlstage .mlhd p{font-size:13px;max-width:900px;margin:0;color:var(--soft)}
 .mlstage .mlg{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.mlstage .mlg:has(>:nth-child(4)){grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}.mlstage{padding-bottom:30px}
-/* === selector de idioma (Adrià 2026-12-14) === */
-.nav .ntools{display:flex;align-items:center;gap:10px;grid-column:2;grid-row:2}
-.nav .ntools .sbtn{grid-column:auto;grid-row:auto}
-.nav .ndd.lang{flex:none}
-.nav .lang .nddb{flex:none;height:48px;padding:0 14px;gap:7px;font:600 14px Inter,sans-serif;letter-spacing:.06em}
-.nav .lang .nddb .lc{min-width:20px;text-align:center}
-.nav .lang .nddp{min-width:190px}
-.nav .lang .nddp a{display:flex;align-items:center;gap:12px;cursor:pointer;color:var(--ink)}
-.nav .lang .nddp a b{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--gold);min-width:22px;opacity:.85}
-.nav .lang .nddp a.cur{background:rgba(245,196,81,.16);color:var(--gold)}
-@media(max-width:820px){.nav .ntools{grid-column:2;grid-row:1}.nav .lang .nddb{height:42px;padding:0 11px}}
-@media(min-width:1100px){.nav{grid-template-columns:auto 1fr auto}.nav .ntools{grid-column:3;grid-row:1}}
-@media (min-width:1100px) and (max-width:1320px){.nav .lang .nddb .lgi{display:none}}
-@media(max-width:420px){.nav .lang .lgi{display:none}.nav .lang .nddb{padding:0 9px}}
-/* === fin selector de idioma === */
 /* Juegos: ¿Quién es? (#juegos) */
 .qe-hd{padding:46px 0 10px;--t:#F5C451}
 .qe-k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
@@ -741,6 +726,48 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 @media (min-width:1100px) and (max-width:1580px){.nav{gap:0 18px;padding:14px 18px}.nav .logo{font-size:21px;letter-spacing:.22em}.nav .logo svg{width:34px;height:34px}.nav .links{gap:6px}.nav .links a{font-size:14px;padding:11px 8px;gap:6px}}
 @media (min-width:1100px) and (max-width:1320px){.nav .links a svg{display:none}.nav .links a{padding:10px 7px}}
 /* fin juegos */
+/* === música de ambiente (Adrià 2026-12-16) === */
+.nav .mus{position:relative;flex:none}
+.nav .mus .musb{width:48px;height:48px;border-radius:50%;border:1px solid rgba(245,196,81,.55);background:rgba(245,196,81,.08);color:var(--gold);display:grid;place-items:center;cursor:pointer;transition:background .2s}
+.nav .mus .musb:hover,.nav .mus.open .musb{background:rgba(245,196,81,.2)}
+.nav .mus.play .musb{background:var(--gold);color:#0B121B}
+.nav .mus .musb .eq{display:none;gap:2px;align-items:flex-end;height:16px}
+.nav .mus.play .musb .eq{display:flex}.nav .mus.play .musb .ic{display:none}
+.nav .mus .eq i{width:3px;background:currentColor;border-radius:2px;animation:museq 1s ease-in-out infinite}
+.nav .mus .eq i:nth-child(2){animation-delay:-.4s}.nav .mus .eq i:nth-child(3){animation-delay:-.7s}
+@keyframes museq{0%,100%{height:4px}50%{height:16px}}
+.nav .mus .musp{display:none;position:absolute;right:0;top:calc(100% + 10px);width:290px;padding:14px 16px;border-radius:16px;background:rgba(11,18,27,.97);border:1px solid rgba(245,196,81,.3);box-shadow:0 18px 40px rgba(0,0,0,.45);z-index:60;color:var(--ink);font:400 13px Inter,sans-serif}
+.nav .mus.open .musp{display:block}
+.musp .mt{font:600 15px Outfit,sans-serif;color:#fff;margin:0 0 2px}
+.musp .mc{font-size:11.5px;color:var(--mute,#9aa);margin:0 0 12px;line-height:1.4}
+.musp .mc a{color:var(--gold)}
+.musp .mrow{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.musp .mrow button{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid rgba(245,196,81,.4);background:rgba(245,196,81,.08);color:var(--gold);cursor:pointer;display:grid;place-items:center}
+.musp .mrow button.big{width:46px;height:46px;background:var(--gold);color:#0B121B}
+.musp input[type=range]{flex:1;accent-color:#F5C451}
+.musp .ml{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);opacity:.8;margin:6px 0 6px}
+.musp .mlist{max-height:180px;overflow:auto;margin:0 -6px}
+.musp .mlist a{display:block;padding:6px 8px;border-radius:8px;cursor:pointer;color:var(--ink)}
+.musp .mlist a:hover{background:rgba(255,255,255,.06)}
+.musp .mlist a.cur{color:var(--gold);background:rgba(245,196,81,.12)}
+@media(max-width:480px){.nav .ntools{gap:6px}.nav .mus .musb{width:38px;height:38px}.nav .logo{font-size:17px;letter-spacing:.12em}}
+@media(max-width:820px){.nav .mus .musb{width:42px;height:42px}.nav .mus .musp{position:fixed;left:12px;right:12px;width:auto;top:70px}}
+/* === fin música de ambiente === */
+/* === selector de idioma (Adrià 2026-12-14) === */
+.nav .ntools{display:flex;align-items:center;gap:10px;grid-column:2;grid-row:2}
+.nav .ntools .sbtn{grid-column:auto;grid-row:auto}
+.nav .ndd.lang{flex:none}
+.nav .lang .nddb{flex:none;height:48px;padding:0 14px;gap:7px;font:600 14px Inter,sans-serif;letter-spacing:.06em}
+.nav .lang .nddb .lc{min-width:20px;text-align:center}
+.nav .lang .nddp{min-width:190px}
+.nav .lang .nddp a{display:flex;align-items:center;gap:12px;cursor:pointer;color:var(--ink)}
+.nav .lang .nddp a b{font:700 12px Inter,sans-serif;letter-spacing:.08em;color:var(--gold);min-width:22px;opacity:.85}
+.nav .lang .nddp a.cur{background:rgba(245,196,81,.16);color:var(--gold)}
+@media(max-width:820px){.nav .ntools{grid-column:2;grid-row:1}.nav .lang .nddb{height:42px;padding:0 11px}}
+@media(min-width:1100px){.nav{grid-template-columns:auto 1fr auto}.nav .ntools{grid-column:3;grid-row:1}}
+@media (min-width:1100px) and (max-width:1320px){.nav .lang .nddb .lgi{display:none}}
+@media(max-width:420px){.nav .lang .lgi{display:none}.nav .lang .nddb{padding:0 9px}}
+/* === fin selector de idioma === */
 </style>
 <script src="viajes/viajes.js"></script>
 </head>
@@ -769,6 +796,13 @@ const I18N_T={
 "Progreso":["Progress","Progrés","Progression"],
 "Buscar":["Search","Cerca","Rechercher"],
 "Idioma":["Language","Idioma","Langue"],
+"Música":["Music","Música","Musique"],
+"Música de ambiente":["Ambient music","Música d'ambient","Musique d'ambiance"],
+"Pistas":["Tracks","Pistes","Pistes"],
+"Anterior":["Previous","Anterior","Précédent"],
+"Siguiente":["Next","Següent","Suivant"],
+"Reproducir o pausar":["Play or pause","Reprodueix o pausa","Lecture ou pause"],
+"Volumen":["Volume","Volum","Volume"],
 "«Esta web está destinada a recordar que formamos parte de algo inmenso, y nació de mirar al cielo y preguntarnos qué hemos hecho en esta pequeña Tierra.»":["“This website is meant to remind us that we are part of something immense. It was born from looking up at the sky and asking ourselves what we have done on this small Earth.”","«Aquesta web vol recordar que formem part d’una cosa immensa, i va néixer de mirar el cel i preguntar-nos què hem fet en aquesta petita Terra.»","« Ce site veut rappeler que nous faisons partie de quelque chose d’immense ; il est né en regardant le ciel et en nous demandant ce que nous avons fait sur cette petite Terre. »"],
 "Tierra: NASA Visible Earth (dominio público). Portada: ilustraciones creadas con IA.":["Earth: NASA Visible Earth (public domain). Cover: AI-generated illustrations.","Terra: NASA Visible Earth (domini públic). Portada: il·lustracions creades amb IA.","Terre : NASA Visible Earth (domaine public). Couverture : illustrations créées par IA."],
 /* Portada */
@@ -1990,6 +2024,46 @@ function route(){
 window.addEventListener("hashchange",route);
 fetch("catalog.json",{cache:"no-cache"}).then(r=>r.json()).then(i18nCat).then(j=>{D=j;D.items.forEach(x=>byId[x.id]=x);route()}).catch(()=>{app.innerHTML='<p style="padding:80px 0">No se pudo cargar el catálogo.</p>'});
 }
+</script>
+<script id="musica">
+/* Música de ambiente: botón en el menú, lista aleatoria con fundido, volumen y estado en localStorage «historia-musica». Pistas en musica/musica.json */
+(function(){
+const K="historia-musica";let S={on:false,vol:.35,i:0};try{Object.assign(S,JSON.parse(localStorage.getItem(K)||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
+let L=[],A=null,fadeT=null,box=null,started=false;
+const NOTE='<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg><span class="eq"><i></i><i></i><i></i></span>';
+const PLAY='<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>',PAUSE='<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>',NEXT='<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6l8.5 6L6 18zM16 6h2v12h-2z"/></svg>',PREV='<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18 6l-8.5 6L18 18zM6 6h2v12H6z"/></svg>';
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function fade(to,ms,done){clearInterval(fadeT);if(!A)return;const from=A.volume,t0=Date.now();fadeT=setInterval(()=>{const k=Math.min(1,(Date.now()-t0)/ms);A.volume=Math.max(0,Math.min(1,from+(to-from)*k));if(k>=1){clearInterval(fadeT);done&&done()}},40)}
+function load(i,play){if(!L.length)return;S.i=(i+L.length)%L.length;save();const t=L[S.i];
+  const go=()=>{if(A){A.pause();A.src=""}A=new Audio(t.f);A.preload="auto";A.volume=0;A.addEventListener("ended",()=>load(S.i+1,true));A.addEventListener("error",()=>setTimeout(()=>load(S.i+1,S.on),800));if(play){A.play().then(()=>{started=true;fade(S.vol,2500)}).catch(()=>{})}ui()};
+  if(A&&!A.paused)fade(0,900,go);else go()}
+function play(){S.on=true;save();if(!A)load(S.i,true);else{A.play().then(()=>{started=true;fade(S.vol,1500)}).catch(()=>{})}ui()}
+function pause(){S.on=false;save();if(A)fade(0,700,()=>A.pause());ui()}
+function ui(){if(!box)return;box.classList.toggle("play",S.on);const t=L[S.i]||{};const p=box.querySelector(".musp");if(!p)return;
+  p.querySelector(".mt").textContent=t.t||"Música de ambiente";
+  p.querySelector(".mc").innerHTML=t.a?esc(t.a)+(t.l?' · <a href="'+esc(t.u||"#")+'" target="_blank" rel="noopener">'+esc(t.l)+'</a>':""):"";
+  p.querySelector(".pp").innerHTML=S.on?PAUSE:PLAY;
+  p.querySelectorAll(".mlist a").forEach((a,j)=>a.classList.toggle("cur",j===S.i))}
+function build(){const tools=document.querySelector(".nav .ntools");if(!tools||tools.querySelector(".mus"))return;
+  box=document.createElement("div");box.className="mus";
+  box.innerHTML='<button type="button" class="musb" aria-label="Música" title="Música">'+NOTE+'</button><div class="musp"><div class="ml">Música de ambiente</div><div class="mt"></div><div class="mc"></div><div class="mrow"><button type="button" class="pv" aria-label="Anterior">'+PREV+'</button><button type="button" class="pp big" aria-label="Reproducir o pausar"></button><button type="button" class="nx" aria-label="Siguiente">'+NEXT+'</button></div><div class="mrow"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--gold)"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 010 7"/></svg><input type="range" min="0" max="100" aria-label="Volumen"></div><div class="ml">Pistas</div><div class="mlist"></div></div>';
+  tools.insertBefore(box,tools.firstChild);
+  const b=box.querySelector(".musb"),p=box.querySelector(".musp"),r=p.querySelector("input");r.value=Math.round(S.vol*100);
+  b.onclick=e=>{e.stopPropagation();const o=!box.classList.contains("open");box.classList.toggle("open",o);if(o&&!S.on&&!started)play()};
+  p.onclick=e=>e.stopPropagation();
+  p.querySelector(".pp").onclick=()=>S.on?pause():play();
+  p.querySelector(".nx").onclick=()=>{S.on=true;load(S.i+1,true)};p.querySelector(".pv").onclick=()=>{S.on=true;load(S.i-1,true)};
+  r.oninput=()=>{S.vol=r.value/100;save();clearInterval(fadeT);if(A)A.volume=S.vol};
+  p.querySelector(".mlist").innerHTML=L.map((t,j)=>'<a data-j="'+j+'">'+esc(t.t)+'</a>').join("");
+  p.querySelectorAll(".mlist a").forEach(a=>a.onclick=()=>{S.on=true;load(+a.dataset.j,true)});
+  document.addEventListener("click",()=>box.classList.remove("open"));ui()}
+fetch("musica/musica.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{L=j;if(S.i>=L.length)S.i=0;
+  const tryB=()=>{build();if(!box)setTimeout(tryB,300)};tryB();
+  if(S.on){const kick=()=>{if(!started&&S.on)load(S.i,true);removeEventListener("pointerdown",kick,true);removeEventListener("keydown",kick,true)};addEventListener("pointerdown",kick,true);addEventListener("keydown",kick,true);load(S.i,true)}
+}).catch(()=>{});
+document.addEventListener("visibilitychange",()=>{if(!A||!S.on)return;if(document.hidden)fade(0,400,()=>A.pause());else A.play().then(()=>fade(S.vol,1200)).catch(()=>{})});
+})();
 </script>
 </body>
 </html>
