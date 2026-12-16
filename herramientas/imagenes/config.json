@@ -52,6 +52,32 @@
   "_referencias_nota": "Imágenes existentes que se pueden pasar como referencia de ESTILO (no de contenido). Se usan solo si se piden al lanzar el flujo.",
   "texto_referencias": "The attached image(s) are style references only: match their painterly cinematic rendering, lighting, colour palette and level of detail, but do NOT copy their subject, buildings, clothing, flags or composition.",
 
+  "_perfiles_nota": "Cada perfil sustituye las claves de arriba que defina. 'fichas' usa los valores generales; 'guerreros' tiene su propio prompt maestro, formato 2:3 y referencia fija.",
+  "perfiles": {
+    "fichas": {},
+    "guerreros": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/guerreros",
+      "carpeta_publicadas": "img/guerreros",
+      "tamano_api": "1024x1536",
+      "salida": {
+        "ancho": 1024,
+        "alto": 1536,
+        "calidad_webp": 84,
+        "mini_ancho": 400,
+        "mini_alto": 600,
+        "calidad_webp_mini": 76
+      },
+      "calidad_por_defecto": "high",
+      "referencias_fijas": ["herramientas/imagenes/referencias/guerrero-referencia.webp"],
+      "color_fondo": "#E9C8A1",
+      "ajuste_color_max": 0.08,
+      "prompt_maestro": "Encyclopedic historical illustration, hyper-realistic, in the exact style of the attached reference image: a single full-body figure standing alone, centred, seen from head to bare or shod feet with a little margin above the head and below the feet, vertical 2:3 portrait. Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture. The ground is only hinted at: a thin patch of earth and a few small stones under the feet, softly fading into the background. Soft, natural, even light from the upper left with gentle shadows; no dramatic or coloured lighting. Maximum detail in anatomy, skin, hair, textiles, leather, metal and wood; every garment, weapon and piece of equipment must be historically accurate for the exact culture and date described below, based on archaeological evidence. Calm, natural, dignified pose, as in a museum reconstruction plate.",
+      "texto_referencias": "The attached image is the fixed style reference for this whole series: copy its rendering technique, parchment background colour and texture, soft lighting, full-body centred composition, framing and the way the ground fades into the background. Do NOT copy the person, face, body, hair, fur clothing, stone tool or pose from the reference: the figure must be the one described in this prompt.",
+      "prohibido": "Only one person. No text, letters, numbers, captions, labels, logos, watermarks, signatures, borders, frames, vignettes, ornaments or decorative elements. No scenery, buildings, sky or other figures in the background. No modern objects, no anachronisms and no fantasy armour or weapons."
+    }
+  },
+
   "rama_revision": "imagenes-revision",
   "carpeta_publicadas": "img/fichas",
   "archivo_pausa": "herramientas/imagenes/PAUSA"

@@ -32,3 +32,11 @@ Una ficha con imagen pendiente, aprobada o publicada se salta. Para sustituirla 
 
 ## Generación masiva
 Desactivada: `generacion_masiva_activada: false` en `config.json` limita cada ejecución a 1 imagen. Al activarla, el máximo es `max_imagenes_por_ejecucion`.
+
+## Perfil «guerreros» (guerreros, soldados y cazadores)
+Figura única de cuerpo entero, centrada, vertical 2:3 (1024×1536), sobre fondo pergamino #E9C8A1, con la imagen `referencias/guerrero-referencia.webp` como referencia fija de estilo, composición y color en todas las ejecuciones.
+- Prompt maestro: `perfiles.guerreros.prompt_maestro` en `config.json`.
+- Cada personaje se describe en `guerreros/<id>.txt` (cultura, fecha, aspecto, equipo según la arqueología). Para crear otro, añade un archivo nuevo.
+- Lanza el flujo con `perfil = guerreros` e `ids = <id>`. Calidad por defecto: `high`.
+- Tras generar se mide el color del borde y se corrige suavemente (máximo ±8 % por canal) para acercarlo a #E9C8A1.
+- Las aprobadas se publican en `img/guerreros/`, con su índice en `img/guerreros/guerreros.json`.

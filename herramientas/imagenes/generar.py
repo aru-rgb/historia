@@ -86,7 +86,23 @@ def lista(s: str | None) -> list[str]:
     return [x.strip() for x in (s or "").split(",") if x.strip()]
 
 
-def seleccionar(cat: dict, args) -> list[dict]:
+def sujetos_carpeta(cfg: dict) -> list[dict]:
+    carpeta = RAIZ / cfg["carpeta_sujetos"]
+    return [{"id": f.stem, "t": f.stem.replace("-", " ").capitalize(), "c": "sujeto", "e": None,
+             "texto": f.read_text(encoding="utf-8").strip()} for f in sorted(carpeta.glob("*.txt"))]
+
+
+def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
+    if cfg.get("fuente") == "carpeta":
+        sujetos = {i["id"]: i for i in sujetos_carpeta(cfg)}
+        ids = lista(args.ids)
+        if not ids:
+            fallo(f"En el perfil «{args.perfil}» indica en «ids» qué sujetos generar "
+                  f"(archivos de {cfg['carpeta_sujetos']}/): " + ", ".join(sujetos))
+        faltan = [i for i in ids if i not in sujetos]
+        if faltan:
+            fallo(f"No hay descripción en {cfg['carpeta_sujetos']}/ para: " + ", ".join(faltan))
+        return [sujetos[i] for i in ids]
     items = cat["items"]
     por_id = {i["id"]: i for i in items}
     ids = lista(args.ids)
@@ -133,6 +149,12 @@ def seleccionar(cat: dict, args) -> list[dict]:
 
 
 def construir_prompt(cfg: dict, item: dict, con_referencias: bool) -> str:
+    if cfg.get("prompt_maestro"):
+        partes = [cfg["prompt_maestro"], item["texto"]]
+        if con_referencias:
+            partes.append(cfg["texto_referencias"])
+        partes.append(cfg["prohibido"])
+        return "\n\n".join(partes)
     plantilla = cfg["plantillas_categoria"].get(item["c"], cfg["plantillas_categoria"]["acc"])
     campos = {"t": item["t"], "f": item.get("f", ""), "lu": item.get("lu", ""), "x": item.get("x", "")}
     partes = [plantilla.format(**campos).replace(" ()", "").strip()]
@@ -241,15 +263,40 @@ def llamar_api(cfg: dict, prompt: str, calidad: str, refs: list[str]) -> tuple[b
     raise RuntimeError("OpenAI no respondió tras 3 intentos.")
 
 
+def ajustar_fondo(cfg: dict, im):
+    """Acerca el fondo al color fijado (p. ej. #E9C8A1) con una corrección suave
+    por canal, medida en los bordes de la imagen y limitada a ±ajuste_color_max."""
+    objetivo = cfg.get("color_fondo")
+    if not objetivo:
+        return im, None
+    obj = [int(objetivo[i:i + 2], 16) for i in (1, 3, 5)]
+    w, h = im.size
+    pequeno = im.resize((max(1, w // 8), max(1, h // 8)))
+    pw, ph = pequeno.size
+    borde = [pequeno.getpixel((x, y)) for x in range(pw) for y in (1, 2)] + \
+            [pequeno.getpixel((x, y)) for y in range(ph // 2) for x in (1, pw - 2)]
+    medido = [sum(c[i] for c in borde) / len(borde) for i in range(3)]
+    lim = cfg.get("ajuste_color_max", 0.08)
+    gan = [min(1 + lim, max(1 - lim, obj[i] / max(1, medido[i]))) for i in range(3)]
+    canales = [c.point(lambda v, g=g: min(255, round(v * g))) for c, g in zip(im.split(), gan)]
+    from PIL import Image
+    im2 = Image.merge("RGB", canales)
+    final = [round(medido[i] * gan[i]) for i in range(3)]
+    return im2, {"medido": "#%02X%02X%02X" % tuple(round(v) for v in medido),
+                 "final": "#%02X%02X%02X" % tuple(min(255, v) for v in final)}
+
+
 def a_webp(cfg: dict, png: bytes, destino: Path, mini: Path):
     from PIL import Image, ImageOps
     s = cfg["salida"]
     im = Image.open(io.BytesIO(png)).convert("RGB")
+    im, fondo = ajustar_fondo(cfg, im)
     grande = ImageOps.fit(im, (s["ancho"], s["alto"]), Image.LANCZOS, centering=(0.5, 0.45))
     destino.parent.mkdir(parents=True, exist_ok=True)
     grande.save(destino, "WEBP", quality=s["calidad_webp"], method=6)
     ImageOps.fit(im, (s["mini_ancho"], s["mini_alto"]), Image.LANCZOS, centering=(0.5, 0.45)).save(
         mini, "WEBP", quality=s["calidad_webp_mini"], method=6)
+    return fondo
 
 
 # --------------------------------------------------------------------------
@@ -271,6 +318,7 @@ def guardar_en_rama(rev: Path, mensaje: str, empujar: bool):
 # --------------------------------------------------------------------------
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--perfil", default="fichas")
     ap.add_argument("--ids", default="")
     ap.add_argument("--civilizacion", default="")
     ap.add_argument("--epoca", default="")
@@ -278,7 +326,7 @@ def main():
     ap.add_argument("--texto", default="")
     ap.add_argument("--max", type=int, default=1)
     ap.add_argument("--presupuesto", type=float, default=None)
-    ap.add_argument("--calidad", default="medium", choices=["low", "medium", "high"])
+    ap.add_argument("--calidad", choices=["defecto", "low", "medium", "high"], default="defecto")
     ap.add_argument("--referencias", default="")
     ap.add_argument("--reemplazar", default="")
     ap.add_argument("--simulacion", action="store_true")
@@ -287,13 +335,19 @@ def main():
     args = ap.parse_args()
 
     cfg = json.loads((DIR / "config.json").read_text(encoding="utf-8"))
+    if args.perfil not in cfg["perfiles"]:
+        fallo(f"Perfil desconocido «{args.perfil}». Disponibles: " + ", ".join(cfg["perfiles"]))
+    cfg.update(cfg["perfiles"][args.perfil])
+    if args.calidad == "defecto":
+        args.calidad = cfg.get("calidad_por_defecto", "medium")
+    carpeta = cfg["carpeta_publicadas"]
     cat = json.loads((RAIZ / "catalog.json").read_text(encoding="utf-8"))
     rev = Path(args.revision)
-    manif_p = rev / "revision" / "fichas.json"
+    manif_p = rev / "revision" / f"{args.perfil}.json"
     gasto_p = rev / "revision" / "gasto.json"
     manif = cargar_json(manif_p, {})
     gasto = cargar_json(gasto_p, {"meses": {}, "historial": []})
-    publicadas = cargar_json(RAIZ / cfg["carpeta_publicadas"] / "fichas.json", {})
+    publicadas = cargar_json(RAIZ / carpeta / f"{args.perfil}.json", {})
 
     # ---- límites de cantidad
     limite = cfg["max_imagenes_por_ejecucion"] if cfg["generacion_masiva_activada"] else cfg["max_imagenes_sin_masiva"]
@@ -310,12 +364,13 @@ def main():
     if autoriza and not ids_explicitos:
         fallo("El reemplazo solo se permite indicando las fichas concretas en «ids».")
 
-    refs = lista(args.referencias)
-    candidatas = seleccionar(cat, args)
+    refs = list(cfg.get("referencias_fijas", [])) + [r for r in lista(args.referencias)
+                                                      if r not in cfg.get("referencias_fijas", [])]
+    candidatas = seleccionar(cat, args, cfg)
     elegidas, saltadas = [], []
     for it in candidatas:
         iid = it["id"]
-        existe_pub = iid in publicadas or (RAIZ / cfg["carpeta_publicadas"] / f"{iid}.webp").exists()
+        existe_pub = iid in publicadas or any((RAIZ / carpeta).glob(f"{iid}.*"))
         estado = manif.get(iid, {}).get("estado")
         if existe_pub or estado in ("pendiente", "aprobada"):
             if not (autoriza and iid in ids_explicitos):
@@ -334,7 +389,7 @@ def main():
     presupuesto_ejec = args.presupuesto if args.presupuesto is not None else cfg["presupuesto_por_ejecucion_usd_por_defecto"]
     est_unidad = coste_estimado(cfg, args.calidad, len(refs))
 
-    resumen(f"## Generación de imágenes {'(SIMULACIÓN, sin gasto)' if args.simulacion else ''}\n")
+    resumen(f"## Generación de imágenes · perfil `{args.perfil}` {'(SIMULACIÓN, sin gasto)' if args.simulacion else ''}\n")
     resumen(f"- Modelo: `{cfg['modelo']}` · calidad `{args.calidad}` · tamaño `{cfg['tamano_api']}`"
             f"{' · referencias: ' + ', '.join(refs) if refs else ''}")
     resumen(f"- Gasto registrado este mes ({mes}): **{gastado_mes:.3f} USD** de {cfg['presupuesto_mensual_usd']:.2f} USD")
@@ -391,16 +446,16 @@ def main():
         coste_txt = f"{coste:.4f} USD" if coste is not None else "desconocido (se apunta la estimación)"
         coste = coste if coste is not None else est_unidad
 
-        ruta = rev / "revision" / "img" / "fichas" / f"{iid}.webp"
-        mini = rev / "revision" / "img" / "fichas" / f"{iid}-mini.webp"
-        a_webp(cfg, png, ruta, mini)
-        (rev / "revision" / "prompts").mkdir(parents=True, exist_ok=True)
-        (rev / "revision" / "prompts" / f"{iid}.txt").write_text(prompt + "\n", encoding="utf-8")
+        ruta = rev / "revision" / carpeta / f"{iid}.webp"
+        mini = rev / "revision" / carpeta / f"{iid}-mini.webp"
+        fondo = a_webp(cfg, png, ruta, mini)
+        (rev / "revision" / "prompts" / args.perfil).mkdir(parents=True, exist_ok=True)
+        (rev / "revision" / "prompts" / args.perfil / f"{iid}.txt").write_text(prompt + "\n", encoding="utf-8")
 
         ahora = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).replace(microsecond=0).isoformat() + "Z"
         manif[iid] = {
             "estado": "pendiente", "titulo": it["t"], "categoria": it["c"], "epoca": it["e"],
-            "archivo": f"img/fichas/{iid}.webp", "mini": f"img/fichas/{iid}-mini.webp",
+            "archivo": f"{carpeta}/{iid}.webp", "mini": f"{carpeta}/{iid}-mini.webp", "fondo": fondo,
             "modelo": cfg["modelo"], "calidad": args.calidad, "referencias": refs,
             "prompt_sha": sha, "coste_usd": round(coste, 4), "fecha": ahora,
             "kb": round(ruta.stat().st_size / 1024, 1),
@@ -408,7 +463,7 @@ def main():
         m = gasto["meses"].setdefault(mes, {"usd": 0.0, "imagenes": 0})
         m["usd"] = round(m["usd"] + coste, 4)
         m["imagenes"] += 1
-        gasto["historial"].append({"fecha": ahora, "id": iid, "usd": round(coste, 4), "usage": usage})
+        gasto["historial"].append({"fecha": ahora, "perfil": args.perfil, "id": iid, "usd": round(coste, 4), "usage": usage})
         guardar_json(manif_p, manif)
         guardar_json(gasto_p, gasto)
         # Se guarda tras CADA imagen: si se cancela la ejecución, no se pierde lo hecho.
@@ -417,8 +472,8 @@ def main():
         gastado_ejec += coste
         gastado_mes += coste
         hechas += 1
-        log(f"OK {iid}: {manif[iid]['kb']} KB · coste {coste_txt}")
-        url = f"{servidor}/{repo}/blob/{rama_rev}/revision/img/fichas/{iid}.webp"
+        log(f"OK {iid}: {manif[iid]['kb']} KB · coste {coste_txt}" + (f" · fondo {fondo['medido']} → {fondo['final']}" if fondo else ""))
+        url = f"{servidor}/{repo}/blob/{rama_rev}/revision/{carpeta}/{iid}.webp"
         resumen(f"- ✅ **{it['t']}** (`{iid}`) · {manif[iid]['kb']} KB · {coste_txt} · [ver imagen]({url})")
 
     resumen(f"\n**Total:** {hechas} imagen(es) · {gastado_ejec:.4f} USD en esta ejecución · "
