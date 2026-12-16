@@ -768,6 +768,14 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 #favav.off{background:rgba(14,22,33,.96);color:#fff;box-shadow:0 12px 34px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.15) inset}
 #favav.off .fi{background:rgba(255,255,255,.08);color:#8a94a3;box-shadow:none}#favav.off .ft small{color:rgba(255,255,255,.6)}#favav.off .fx{color:rgba(255,255,255,.55)}
 /* === fin aviso de favoritos === */
+/* === frases históricas del pie (Adrià 2026-12-16) === */
+footer .frase{margin:0 auto;max-width:780px;min-height:118px;display:flex;flex-direction:column;justify-content:center;cursor:pointer;transition:opacity .9s ease,transform .9s ease}
+footer .frase.out{opacity:0;transform:translateY(6px)}
+footer .frase .fq{font:italic 500 clamp(17px,2vw,22px)/1.5 Outfit,sans-serif;color:#F3ECDD;text-shadow:0 2px 12px rgba(0,0,0,.8);margin:0}
+footer .frase .fa{margin-top:10px;font:600 14px Outfit,sans-serif;color:var(--gold);letter-spacing:.02em}
+footer .frase .fc{display:block;margin-top:3px;font:400 12.5px Inter,sans-serif;color:var(--mute)}
+footer .frase .fat{font-style:italic;opacity:.85}
+/* === fin frases históricas del pie === */
 /* === selector de idioma (Adrià 2026-12-14) === */
 .nav .ntools{display:flex;align-items:center;gap:10px;grid-column:2;grid-row:2}
 .nav .ntools .sbtn{grid-column:auto;grid-row:auto}
@@ -2132,6 +2140,61 @@ fetch("musica/musica.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{L=j;if
 }).catch(()=>{});
 document.addEventListener("visibilitychange",()=>{if(!A||!S.on)return;if(document.hidden)fade(0,400,()=>A.pause());else A.play().then(()=>fade(S.vol,1200)).catch(()=>{})});
 })();
+</script>
+<script id="frases">
+const FRASES_DATA=[
+["La suerte está echada.","Julio César","49 a. C., al cruzar el Rubicón"],
+["Llegué, vi, vencí.","Julio César","47 a. C., tras la batalla de Zela"],
+["Una vida sin examen no merece ser vivida.","Sócrates","399 a. C., según Platón"],
+["Nadie se baña dos veces en el mismo río.","Heráclito","c. 500 a. C."],
+["Escribo mi obra como una posesión para siempre.","Tucídides","c. 400 a. C."],
+["Cartago debe ser destruida.","Catón el Viejo","c. 150 a. C., en el Senado"],
+["Otra victoria como esta y estaré perdido.","Pirro de Epiro","279 a. C., según Plutarco"],
+["Ven a tomarlas.","Leónidas","480 a. C., en las Termópilas"],
+["Apártate, que me quitas el sol.","Diógenes de Sinope","a Alejandro Magno, según Plutarco"],
+["Dadme un punto de apoyo y moveré el mundo.","Arquímedes","siglo III a. C. (atribuida)"],
+["Encontré una Roma de ladrillo y la dejo de mármol.","Augusto","según Suetonio"],
+["Apresúrate despacio.","Augusto","según Suetonio"],
+["La historia es maestra de la vida.","Cicerón","55 a. C., Sobre el orador"],
+["No tenemos poco tiempo: perdemos mucho.","Séneca","c. 49, Sobre la brevedad de la vida"],
+["Muy poco se necesita para vivir feliz.","Marco Aurelio","c. 175, Meditaciones"],
+["Quien repasa lo antiguo y aprende lo nuevo puede enseñar.","Confucio","Analectas"],
+["Encontraremos un camino o lo abriremos.","Aníbal","siglo III a. C. (atribuida)"],
+["Si no fuera Alejandro, querría ser Diógenes.","Alejandro Magno","según Plutarco"],
+["El arte supremo de la guerra es vencer sin luchar.","Sun Tzu","El arte de la guerra"],
+["París bien vale una misa.","Enrique IV de Francia","1593 (atribuida)"],
+["Y sin embargo, se mueve.","Galileo Galilei","1633 (atribuida)"],
+["Si he visto más lejos es por estar a hombros de gigantes.","Isaac Newton","1675, carta a Hooke"],
+["No he contado ni la mitad de lo que vi.","Marco Polo","1324 (atribuida)"],
+["Tengo el corazón y el estómago de un rey.","Isabel I de Inglaterra","1588, en Tilbury"],
+["La historia es testigo de lo pasado y aviso de lo presente.","Miguel de Cervantes","1605, Don Quijote"],
+["De lo sublime a lo ridículo no hay más que un paso.","Napoleón Bonaparte","1812, tras la retirada de Rusia"],
+["El Estado soy yo.","Luis XIV de Francia","(atribuida)"],
+["Pienso, luego existo.","René Descartes","1637, Discurso del método"],
+["Un gobierno del pueblo, por el pueblo y para el pueblo.","Abraham Lincoln","1863, en Gettysburg"],
+["Conté mis días de felicidad verdadera: fueron catorce.","Abderramán III","961, según las crónicas"],
+["Atrévete a saber.","Immanuel Kant","1784, ¿Qué es la Ilustración?"],
+["El hombre ha nacido libre y en todas partes está encadenado.","Jean-Jacques Rousseau","1762, El contrato social"],
+];
+/* === Frases históricas rotativas del pie (Adrià 2026-12-16) ===
+   Sustituye el lema del pie por frases de personajes históricos que cambian solas
+   (cada 12 s, con fundido; un clic pasa a la siguiente). Datos: gen/frases/datos*.js
+   ([frase, autor, contexto]). Se para mientras la pestaña está oculta. */
+(()=>{
+const F=FRASES_DATA;
+const m=document.querySelector("footer .motto");if(!m||!F.length)return;
+const box=document.createElement("figure");box.className="frase";box.setAttribute("data-noi18n","");box.title="Siguiente frase";
+m.replaceWith(box);
+const ord=F.map((_,i)=>i).sort(()=>Math.random()-.5);let k=0,tm=null;
+const e=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pon=()=>{const [q,a,c]=F[ord[k%ord.length]];
+  box.innerHTML=`<blockquote class="fq">«${e(q)}»</blockquote><figcaption class="fa">${e(a)}<span class="fc">${e(c)}</span></figcaption>`};
+const sig=()=>{box.classList.add("out");setTimeout(()=>{k++;pon();box.classList.remove("out")},900)};
+const arr=()=>{clearInterval(tm);tm=setInterval(()=>{if(!document.hidden)sig()},12000)};
+box.addEventListener("click",()=>{sig();arr()});
+pon();arr();
+})();
+/* === fin frases rotativas === */
 </script>
 </body>
 </html>
