@@ -754,6 +754,19 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 @media(max-width:820px){.nav .mus .musb{width:42px;height:42px}.nav .mus .musp{position:fixed;left:12px;right:12px;width:auto;top:70px}}
 /* === fin música de ambiente === */
 .bsim{grid-column:1/-1;margin:14px 0 2px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:rgba(245,196,81,.85)}
+/* === aviso de favoritos (pestaña desde la derecha) === */
+#favav{position:fixed;right:0;top:84px;z-index:9999;display:flex;align-items:center;gap:12px;max-width:min(420px,calc(100vw - 24px));padding:12px 14px 12px 16px;background:rgba(14,22,33,.96);backdrop-filter:blur(12px);color:#fff;border:1px solid rgba(245,196,81,.45);border-right:0;border-radius:14px 0 0 14px;box-shadow:0 12px 34px rgba(0,0,0,.45);font:14px/1.3 Inter,system-ui,sans-serif;transform:translateX(105%);transition:transform .42s cubic-bezier(.2,.9,.25,1.1);pointer-events:none}
+#favav.in{transform:translateX(0);pointer-events:auto}
+#favav::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:4px;border-radius:0 4px 4px 0;background:#F5C451}
+#favav.off::before{background:#8a94a3}#favav.off{border-color:rgba(255,255,255,.18)}
+#favav .fi{display:grid;place-items:center;width:34px;height:34px;flex:none;border-radius:50%;background:rgba(245,196,81,.16);color:#F5C451}
+#favav.off .fi{background:rgba(255,255,255,.08);color:#8a94a3}
+#favav .fi svg{width:18px;height:18px}
+#favav .ft{display:flex;flex-direction:column;min-width:0}#favav .ft b{font-weight:600}
+#favav .ft small{color:rgba(255,255,255,.65);font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#favav a{flex:none;color:#F5C451;font-weight:600;font-size:13px;text-decoration:none;padding:6px 10px;border-radius:8px;border:1px solid rgba(245,196,81,.4)}#favav a:hover{background:rgba(245,196,81,.14)}
+#favav .fx{flex:none;background:none;border:0;color:rgba(255,255,255,.55);font-size:20px;line-height:1;cursor:pointer;padding:2px 4px}#favav .fx:hover{color:#fff}
+/* === fin aviso de favoritos === */
 /* === selector de idioma (Adrià 2026-12-14) === */
 .nav .ntools{display:flex;align-items:center;gap:10px;grid-column:2;grid-row:2}
 .nav .ntools .sbtn{grid-column:auto;grid-row:auto}
@@ -974,6 +987,9 @@ const I18N_T={
 "Ver ficha →":["See page →","Veure la fitxa →","Voir la fiche →"],
 "Añadir a favoritos":["Add to favourites","Afegeix als preferits","Ajouter aux favoris"],
 "Quitar de favoritos":["Remove from favourites","Treu dels preferits","Retirer des favoris"],
+"Guardado en favoritos":["Saved to favourites","Desat als preferits","Ajouté aux favoris"],
+"Quitado de favoritos":["Removed from favourites","Tret dels preferits","Retiré des favoris"],
+"Ver favoritos":["See favourites","Veure els preferits","Voir les favoris"],
 "En favoritos":["In favourites","Als preferits","Dans les favoris"],
 /* Árboles */
 "Árboles genealógicos":["Family trees","Arbres genealògics","Arbres généalogiques"],
@@ -1475,8 +1491,8 @@ function epoch(i){
     const card=it=>`<a class="ecard${it.s===2?" pub":""}" href="#doc-${it.id}"><span class="nm">${esc(it.t)}</span>${it.f?`<small>${esc(it.f)}</small>`:""}${st(it)}</a>`;
     const G=ZORD.map(z=>[z,its.filter(x=>(x.z||"X")===z)]).filter(g=>g[1].length);
     document.getElementById("ezg").innerHTML=G.length?`<span class="mlab">Zona</span><div class="fb-ps ezchips">${G.map(([z,L])=>`<button class="fb-p" data-z="${z}" style="--c:${ZCOL[z]}"><i></i>${esc(ZONAS[z].n)}<b>${L.length}</b></button>`).join("")}</div>`:"";
-    box.innerHTML=its.length?G.map(([z,L])=>{const Z=ZONAS[z],np=L.filter(x=>x.s===2).length,tag=Z.v?"a":"div";return `<section class="ezone" id="z-${z}" style="--z:${ZCOL[z]}"><button class="ezup" type="button" title="Volver a todas las zonas">↑ Todas las zonas</button><${tag} class="ezban"${Z.v?` href="#mapa/${z}/${i}" title="Ver ${esc(Z.n)} en el mapa"`:""}><div class="ezinfo"><span class="ezk">${GLOBE} Zona del mundo</span><h3>${esc(Z.n)}</h3><span class="ezc"><b>${L.length}</b> ${pl(L.length,"documento","documentos")}${np?` · <b>${np}</b> ${pl(np,"publicado","publicados")}`:""}</span>${Z.v?`<span class="ezmap">Ver en el mapa →</span>`:""}</div>${zthumb(z,L,2.6)}</${tag}><div class="ecardg">${L.map(card).join("")}</div></section>`}).join(""):`<p class="empty">Todavía no hay documentos en este apartado.</p>`;
-    box.querySelectorAll(".ezup").forEach(b=>b.onclick=()=>{const t=document.querySelector(".ebar");if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-20,behavior:"smooth"})});
+    box.innerHTML=its.length?G.map(([z,L])=>{const Z=ZONAS[z],np=L.filter(x=>x.s===2).length,tag=Z.v?"a":"div";return `<section class="ezone" id="z-${z}" style="--z:${ZCOL[z]}"><button class="ezup" type="button" title="Subir arriba del todo">↑ Todas las zonas</button><${tag} class="ezban"${Z.v?` href="#mapa/${z}/${i}" title="Ver ${esc(Z.n)} en el mapa"`:""}><div class="ezinfo"><span class="ezk">${GLOBE} Zona del mundo</span><h3>${esc(Z.n)}</h3><span class="ezc"><b>${L.length}</b> ${pl(L.length,"documento","documentos")}${np?` · <b>${np}</b> ${pl(np,"publicado","publicados")}`:""}</span>${Z.v?`<span class="ezmap">Ver en el mapa →</span>`:""}</div>${zthumb(z,L,2.6)}</${tag}><div class="ecardg">${L.map(card).join("")}</div></section>`}).join(""):`<p class="empty">Todavía no hay documentos en este apartado.</p>`;
+    box.querySelectorAll(".ezup").forEach(b=>b.onclick=()=>window.scrollTo({top:0,behavior:"smooth"}));
     document.querySelectorAll(".ezchips button").forEach(b=>b.onclick=()=>{const t=document.getElementById("z-"+b.dataset.z);if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-20,behavior:"smooth"})})};
   app.querySelector(".etabs").addEventListener("click",ev=>{const b=ev.target.closest(".etab");if(b){EPTAB=b.dataset.k;draw();b.scrollIntoView({inline:"nearest",block:"nearest",behavior:"smooth"})}});
   draw();
@@ -1688,7 +1704,7 @@ function linea(arg){
     const span=x.y[1]-x.y[0],ap=/^c\./.test(x.f||"")?"unos ":"",dur=span>0?`${ap}${span.toLocaleString("es-ES")} años`:"",fv=F.has(x.id);
     card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:${C.l}">${esc(C.n)} · ${esc((ZONAS[x.z]||{n:""}).n)}</div><h3>${esc(x.t)}</h3>${x.x?`<p>${esc(x.x)}</p>`:""}<div class="lt-dur"><div><span>Existió</span><b>${esc(rng(x))}</b></div>${dur?`<div><span>Duración</span><b>${dur}</b></div>`:""}${x.lu?`<div><span>Lugar</span><b>${esc(x.lu)}</b></div>`:""}</div><div class="acts"><a class="btn" href="#doc-${x.id}">Ver ficha →</a><button class="btn ghost lt-fav${fv?" on":""}" data-fav="${x.id}" title="${fv?"Quitar de favoritos":"Añadir a favoritos"}">${STAR}${fv?"En favoritos":"Favorito"}</button></div>`;
   }
-  card.addEventListener("click",e=>{const fv=e.target.closest("[data-fav]");if(fv){const id=fv.dataset.fav;F.has(id)?F.delete(id):F.add(id);saveF();const l=box.scrollLeft,t=box.scrollTop;draw();box.scrollLeft=l;box.scrollTop=t;panel();openCard(id);return}if(e.target.closest(".x")){card.hidden=true;box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"))}});
+  card.addEventListener("click",e=>{const fv=e.target.closest("[data-fav]");if(fv){const id=fv.dataset.fav;F.has(id)?F.delete(id):F.add(id);saveF();favAviso(id,F.has(id));const l=box.scrollLeft,t=box.scrollTop;draw();box.scrollLeft=l;box.scrollTop=t;panel();openCard(id);return}if(e.target.closest(".x")){card.hidden=true;box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"))}});
   // arrastrar, pulsar y cursor
   let drag=null;
   box.addEventListener("pointerdown",e=>{if(e.button!==0||e.target.closest(".lt-gap a"))return;drag={x:e.clientX,y:e.clientY,l:box.scrollLeft,t:box.scrollTop,m:false,id:e.pointerId}});
@@ -1719,7 +1735,20 @@ const FAVK="historia-favoritos",STAR='<svg width="14" height="14" viewBox="0 0 2
 function favGet(){try{return new Set(JSON.parse(localStorage.getItem(FAVK)||"[]"))}catch(_){return new Set()}}
 function favSet(S){try{localStorage.setItem(FAVK,JSON.stringify([...S]))}catch(_){}}
 function favToggle(id){const S=favGet();S.has(id)?S.delete(id):S.add(id);favSet(S);return S.has(id)}
-document.addEventListener("click",e=>{const b=e.target.closest("[data-docfav]");if(!b)return;e.preventDefault();const on=favToggle(b.dataset.docfav);b.classList.toggle("on",on);b.innerHTML=STAR+(on?"En favoritos":"Añadir a favoritos");if(location.hash==="#favoritos")favoritos()});
+/* Aviso de favoritos: pestaña que entra desde el borde derecho, arriba a la derecha (debajo del menú) */
+let favAvT=0;
+function favAviso(id,on){
+  let a=document.getElementById("favav");
+  if(!a){a=document.createElement("div");a.id="favav";a.setAttribute("role","status");a.setAttribute("aria-live","polite");document.body.appendChild(a);
+    a.addEventListener("click",e=>{if(e.target.closest(".fx")){a.classList.remove("in");return}if(e.target.closest("a"))a.classList.remove("in")})}
+  const it=byId[id],nv=document.querySelector("nav"),nb=nv&&!nv.classList.contains("hide")?nv.getBoundingClientRect().bottom:0;
+  a.style.top=Math.max(14,nb+14)+"px";
+  a.className=on?"on":"off";
+  a.innerHTML=`<span class="fi">${STAR}</span><span class="ft"><b>${on?"Guardado en favoritos":"Quitado de favoritos"}</b>${it?`<small>${esc(it.t)}</small>`:""}</span>${on&&location.hash!=="#favoritos"?`<a href="#favoritos">Ver favoritos</a>`:""}<button class="fx" aria-label="Cerrar">×</button>`;
+  void a.offsetWidth;a.classList.add("in");
+  clearTimeout(favAvT);favAvT=setTimeout(()=>a.classList.remove("in"),3200);
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-docfav]");if(!b)return;e.preventDefault();const on=favToggle(b.dataset.docfav);b.classList.toggle("on",on);b.innerHTML=STAR+(on?"En favoritos":"Añadir a favoritos");favAviso(b.dataset.docfav,on);if(location.hash==="#favoritos")favoritos()});
 function favoritos(){
   const F=favGet(),L=[...F].map(id=>byId[id]).filter(Boolean),ORD=["civ","ciu","per","acc","din","rel"],G=ORD.map(c=>[c,L.filter(x=>x.c===c).sort((a,b)=>a.e-b.e||(a.y?a.y[0]:0)-(b.y?b.y[0]:0))]).filter(g=>g[1].length);
   app.innerHTML=`<section class="bsq fav"><h1 class="sec">Favoritos</h1><p class="bsub">${L.length?`${L.length} ${L.length>1?"entradas guardadas":"entrada guardada"} en este navegador.`:"Todavía no has guardado nada."}</p>
