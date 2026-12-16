@@ -1,0 +1,434 @@
+#!/usr/bin/env python3
+"""Generador de imágenes de HISTORIA con la API de imágenes de OpenAI (/v1/images).
+
+- Lee las fichas de catalog.json y elige cuáles ilustrar según los filtros.
+- Construye el prompt con el estilo común, la plantilla de la categoría y,
+  si existe, herramientas/imagenes/indicaciones/<id>.txt.
+- Llama a /v1/images/generations (o /v1/images/edits si se pasan referencias).
+- Convierte el resultado a WebP optimizado (+ miniatura).
+- Lo deja en la rama de revisión, NUNCA en la web publicada.
+- Lleva la cuenta del gasto y se detiene antes de superar los límites.
+
+La clave se lee solo de la variable de entorno OPENAI_API_KEY y nunca se imprime.
+"""
+from __future__ import annotations
+
+import argparse
+import base64
+import datetime as dt
+import hashlib
+import io
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parents[2]
+DIR = Path(__file__).resolve().parent
+API = "https://api.openai.com/v1/images"
+
+# --------------------------------------------------------------------------
+# Utilidades de seguridad: nada que se parezca a una clave llega al registro.
+# --------------------------------------------------------------------------
+_PATRON_CLAVE = re.compile(r"(sk-[A-Za-z0-9_\-]{4,}|Bearer\s+\S+)")
+
+
+def limpiar(texto: str) -> str:
+    texto = str(texto)
+    clave = os.environ.get("OPENAI_API_KEY") or ""
+    if len(clave) >= 8:
+        texto = texto.replace(clave, "***")
+    return _PATRON_CLAVE.sub("***", texto)
+
+
+def log(*a):
+    print(limpiar(" ".join(str(x) for x in a)), flush=True)
+
+
+def resumen(md: str):
+    """Escribe en el resumen visible de la ejecución de GitHub Actions."""
+    p = os.environ.get("GITHUB_STEP_SUMMARY")
+    if p:
+        with open(p, "a", encoding="utf-8") as f:
+            f.write(limpiar(md) + "\n")
+
+
+def fallo(msg: str, codigo: int = 1):
+    log("ERROR:", msg)
+    resumen(f"**Error:** {msg}")
+    sys.exit(codigo)
+
+
+# --------------------------------------------------------------------------
+# Datos
+# --------------------------------------------------------------------------
+def cargar_json(p: Path, defecto):
+    if p.exists():
+        return json.loads(p.read_text(encoding="utf-8"))
+    return defecto
+
+
+def guardar_json(p: Path, datos):
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps(datos, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def normalizar(s: str) -> str:
+    import unicodedata
+    s = unicodedata.normalize("NFD", s.lower())
+    return "".join(c for c in s if unicodedata.category(c) != "Mn")
+
+
+def lista(s: str | None) -> list[str]:
+    return [x.strip() for x in (s or "").split(",") if x.strip()]
+
+
+def seleccionar(cat: dict, args) -> list[dict]:
+    items = cat["items"]
+    por_id = {i["id"]: i for i in items}
+    ids = lista(args.ids)
+    if ids:
+        faltan = [i for i in ids if i not in por_id]
+        if faltan:
+            fallo("Estas fichas no existen en catalog.json: " + ", ".join(faltan))
+        return [por_id[i] for i in ids]
+
+    sel = items
+    if args.civilizacion:
+        claves = lista(args.civilizacion)
+        grupo: set[str] = set()
+        for c in claves:
+            raiz = por_id.get(c) or next(
+                (i for i in items if i["c"] == "civ" and normalizar(c) in normalizar(i["t"])), None)
+            if not raiz:
+                fallo(f"No encuentro la civilización «{c}».")
+            grupo.add(raiz["id"])
+            grupo.update(raiz.get("r", []))
+        sel = [i for i in sel if i["id"] in grupo]
+    if args.epoca:
+        nombres = [normalizar(e["n"]) for e in cat["epochs"]]
+        eps = set()
+        for e in lista(args.epoca):
+            if e.isdigit():
+                eps.add(int(e))
+            else:
+                m = [k for k, n in enumerate(nombres) if normalizar(e) in n]
+                if not m:
+                    fallo(f"No encuentro la época «{e}».")
+                eps.update(m)
+        sel = [i for i in sel if i["e"] in eps]
+    if args.categoria:
+        cats = set(lista(args.categoria))
+        sel = [i for i in sel if i["c"] in cats]
+    if args.texto:
+        t = normalizar(args.texto)
+        sel = [i for i in sel if t in normalizar(i["t"]) or t in normalizar(i.get("lu", ""))]
+    if not (args.civilizacion or args.epoca or args.categoria or args.texto):
+        fallo("Indica fichas concretas (ids) o al menos un filtro: civilización, época, categoría o texto.")
+    # Primero las más importantes y, a igualdad, las más antiguas.
+    return sorted(sel, key=lambda i: (-i.get("s", 0), (i.get("y") or [0])[0]))
+
+
+def construir_prompt(cfg: dict, item: dict, con_referencias: bool) -> str:
+    plantilla = cfg["plantillas_categoria"].get(item["c"], cfg["plantillas_categoria"]["acc"])
+    campos = {"t": item["t"], "f": item.get("f", ""), "lu": item.get("lu", ""), "x": item.get("x", "")}
+    partes = [plantilla.format(**campos).replace(" ()", "").strip()]
+    extra = DIR / "indicaciones" / f"{item['id']}.txt"
+    if extra.exists():
+        partes.append(extra.read_text(encoding="utf-8").strip())
+    partes.append("Style: " + cfg["estilo"])
+    if con_referencias:
+        partes.append(cfg["texto_referencias"])
+    partes.append(cfg["prohibido"])
+    return "\n\n".join(partes)
+
+
+# --------------------------------------------------------------------------
+# Gasto
+# --------------------------------------------------------------------------
+def coste_real(cfg: dict, usage: dict | None) -> float | None:
+    if not usage:
+        return None
+    p = cfg["precios_por_millon_tokens"]
+    det = usage.get("input_tokens_details") or {}
+    txt = det.get("text_tokens")
+    img = det.get("image_tokens", 0)
+    if txt is None:
+        txt = max(0, usage.get("input_tokens", 0) - img)
+    out = usage.get("output_tokens", 0)
+    return round((txt * p["texto_entrada"] + img * p["imagen_entrada"] + out * p["imagen_salida"]) / 1e6, 6)
+
+
+def coste_estimado(cfg: dict, calidad: str, n_refs: int) -> float:
+    base = cfg["precio_estimado_por_imagen"].get(calidad, cfg["precio_estimado_por_imagen"]["high"])
+    return round(base * cfg["margen_estimacion"] + n_refs * cfg["coste_estimado_por_referencia"], 4)
+
+
+# --------------------------------------------------------------------------
+# Control: pausa
+# --------------------------------------------------------------------------
+def pausa_pedida(cfg: dict) -> bool:
+    """Mira en GitHub (rama principal, en vivo) si existe el archivo de pausa."""
+    repo, token = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("GITHUB_TOKEN")
+    if repo and token:
+        import requests
+        rama = os.environ.get("RAMA_PRINCIPAL", "main")
+        try:
+            r = requests.get(
+                f"https://api.github.com/repos/{repo}/contents/{cfg['archivo_pausa']}",
+                params={"ref": rama}, timeout=20,
+                headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
+            return r.status_code == 200
+        except Exception as e:  # si GitHub no responde, mejor parar que gastar a ciegas
+            log("Aviso: no pude comprobar la pausa (", type(e).__name__, "); me detengo por precaución.")
+            return True
+    return (RAIZ / cfg["archivo_pausa"]).exists()
+
+
+# --------------------------------------------------------------------------
+# OpenAI
+# --------------------------------------------------------------------------
+def preparar_referencia(ruta: str) -> tuple[str, bytes, str]:
+    from PIL import Image
+    p = (RAIZ / ruta).resolve()
+    if RAIZ not in p.parents or not p.is_file():
+        fallo(f"La referencia «{ruta}» no es una imagen del repositorio.")
+    im = Image.open(p).convert("RGB")
+    im.thumbnail((1536, 1536))
+    b = io.BytesIO()
+    im.save(b, "PNG")
+    return (p.stem + ".png", b.getvalue(), "image/png")
+
+
+def llamar_api(cfg: dict, prompt: str, calidad: str, refs: list[str]) -> tuple[bytes, dict | None]:
+    import requests
+    clave = os.environ.get("OPENAI_API_KEY")
+    if not clave:
+        fallo("Falta el secreto OPENAI_API_KEY.")
+    cab = {"Authorization": f"Bearer {clave}"}
+    campos = {
+        "model": cfg["modelo"], "prompt": prompt, "n": "1", "size": cfg["tamano_api"],
+        "quality": calidad, "output_format": cfg["formato_api"],
+    }
+    for intento in range(1, 4):
+        try:
+            if refs:
+                archivos = [("image[]", preparar_referencia(r)) for r in refs]
+                r = requests.post(f"{API}/edits", headers=cab, data=campos, files=archivos, timeout=360)
+            else:
+                cuerpo = dict(campos, n=1, moderation=cfg["moderacion"])
+                r = requests.post(f"{API}/generations", headers=dict(cab, **{"Content-Type": "application/json"}),
+                                  json=cuerpo, timeout=360)
+        except requests.RequestException as e:
+            log(f"Intento {intento}: error de red ({type(e).__name__}).")
+            time.sleep(10 * intento)
+            continue
+        if r.status_code == 200:
+            datos = r.json()
+            return base64.b64decode(datos["data"][0]["b64_json"]), datos.get("usage")
+        try:
+            msg = r.json().get("error", {}).get("message", "")
+        except Exception:
+            msg = r.text[:300]
+        log(f"Intento {intento}: OpenAI respondió {r.status_code}: {msg}")
+        if r.status_code in (429, 500, 502, 503, 504) and "quota" not in msg.lower():
+            time.sleep(15 * intento)
+            continue
+        raise RuntimeError(f"OpenAI {r.status_code}: {msg}")
+    raise RuntimeError("OpenAI no respondió tras 3 intentos.")
+
+
+def a_webp(cfg: dict, png: bytes, destino: Path, mini: Path):
+    from PIL import Image, ImageOps
+    s = cfg["salida"]
+    im = Image.open(io.BytesIO(png)).convert("RGB")
+    grande = ImageOps.fit(im, (s["ancho"], s["alto"]), Image.LANCZOS, centering=(0.5, 0.45))
+    destino.parent.mkdir(parents=True, exist_ok=True)
+    grande.save(destino, "WEBP", quality=s["calidad_webp"], method=6)
+    ImageOps.fit(im, (s["mini_ancho"], s["mini_alto"]), Image.LANCZOS, centering=(0.5, 0.45)).save(
+        mini, "WEBP", quality=s["calidad_webp_mini"], method=6)
+
+
+# --------------------------------------------------------------------------
+# Git (rama de revisión)
+# --------------------------------------------------------------------------
+def git(rev: Path, *a):
+    subprocess.run(["git", "-C", str(rev), *a], check=True, stdout=subprocess.DEVNULL)
+
+
+def guardar_en_rama(rev: Path, mensaje: str, empujar: bool):
+    git(rev, "add", "-A", "revision")
+    if subprocess.run(["git", "-C", str(rev), "diff", "--cached", "--quiet"]).returncode == 0:
+        return
+    git(rev, "commit", "-q", "-m", mensaje)
+    if empujar:
+        git(rev, "push", "-q", "origin", "HEAD:" + os.environ.get("RAMA_REVISION", "imagenes-revision"))
+
+
+# --------------------------------------------------------------------------
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--ids", default="")
+    ap.add_argument("--civilizacion", default="")
+    ap.add_argument("--epoca", default="")
+    ap.add_argument("--categoria", default="")
+    ap.add_argument("--texto", default="")
+    ap.add_argument("--max", type=int, default=1)
+    ap.add_argument("--presupuesto", type=float, default=None)
+    ap.add_argument("--calidad", default="medium", choices=["low", "medium", "high"])
+    ap.add_argument("--referencias", default="")
+    ap.add_argument("--reemplazar", default="")
+    ap.add_argument("--simulacion", action="store_true")
+    ap.add_argument("--revision", default=str(RAIZ.parent / "revision"))
+    ap.add_argument("--no-push", action="store_true")
+    args = ap.parse_args()
+
+    cfg = json.loads((DIR / "config.json").read_text(encoding="utf-8"))
+    cat = json.loads((RAIZ / "catalog.json").read_text(encoding="utf-8"))
+    rev = Path(args.revision)
+    manif_p = rev / "revision" / "fichas.json"
+    gasto_p = rev / "revision" / "gasto.json"
+    manif = cargar_json(manif_p, {})
+    gasto = cargar_json(gasto_p, {"meses": {}, "historial": []})
+    publicadas = cargar_json(RAIZ / cfg["carpeta_publicadas"] / "fichas.json", {})
+
+    # ---- límites de cantidad
+    limite = cfg["max_imagenes_por_ejecucion"] if cfg["generacion_masiva_activada"] else cfg["max_imagenes_sin_masiva"]
+    maximo = max(1, min(args.max, limite))
+    if args.max > limite:
+        log(f"Pediste {args.max} imágenes; el límite actual es {limite}"
+            + (" (generación masiva desactivada en config.json)." if not cfg["generacion_masiva_activada"] else "."))
+
+    # ---- reemplazo: solo con autorización explícita y fichas nombradas
+    ids_explicitos = set(lista(args.ids))
+    autoriza = args.reemplazar.strip() == "REEMPLAZAR"
+    if args.reemplazar and not autoriza:
+        fallo("Para reemplazar escribe exactamente REEMPLAZAR en el campo de reemplazo.")
+    if autoriza and not ids_explicitos:
+        fallo("El reemplazo solo se permite indicando las fichas concretas en «ids».")
+
+    refs = lista(args.referencias)
+    candidatas = seleccionar(cat, args)
+    elegidas, saltadas = [], []
+    for it in candidatas:
+        iid = it["id"]
+        existe_pub = iid in publicadas or (RAIZ / cfg["carpeta_publicadas"] / f"{iid}.webp").exists()
+        estado = manif.get(iid, {}).get("estado")
+        if existe_pub or estado in ("pendiente", "aprobada"):
+            if not (autoriza and iid in ids_explicitos):
+                saltadas.append(f"{iid} ({'publicada' if existe_pub else estado})")
+                continue
+        if estado == "rechazada" and iid not in ids_explicitos:
+            saltadas.append(f"{iid} (rechazada; nómbrala en ids para repetirla)")
+            continue
+        elegidas.append(it)
+        if len(elegidas) >= maximo:
+            break
+
+    # ---- presupuesto
+    mes = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m")
+    gastado_mes = gasto["meses"].get(mes, {}).get("usd", 0.0)
+    presupuesto_ejec = args.presupuesto if args.presupuesto is not None else cfg["presupuesto_por_ejecucion_usd_por_defecto"]
+    est_unidad = coste_estimado(cfg, args.calidad, len(refs))
+
+    resumen(f"## Generación de imágenes {'(SIMULACIÓN, sin gasto)' if args.simulacion else ''}\n")
+    resumen(f"- Modelo: `{cfg['modelo']}` · calidad `{args.calidad}` · tamaño `{cfg['tamano_api']}`"
+            f"{' · referencias: ' + ', '.join(refs) if refs else ''}")
+    resumen(f"- Gasto registrado este mes ({mes}): **{gastado_mes:.3f} USD** de {cfg['presupuesto_mensual_usd']:.2f} USD")
+    resumen(f"- Tope de esta ejecución: {presupuesto_ejec:.2f} USD · estimación por imagen (con margen): {est_unidad:.3f} USD")
+    resumen(f"- Seleccionadas: {len(elegidas)} · saltadas: {len(saltadas)}\n")
+    if saltadas:
+        resumen("Saltadas (ya existen o rechazadas): " + ", ".join(saltadas[:30]) + ("…" if len(saltadas) > 30 else ""))
+    if not elegidas:
+        log("No hay fichas nuevas que generar.")
+        resumen("\nNada que generar.")
+        return
+
+    hechas, gastado_ejec = 0, 0.0
+    servidor = os.environ.get("GITHUB_SERVER_URL", "https://github.com")
+    repo = os.environ.get("GITHUB_REPOSITORY", "")
+    rama_rev = os.environ.get("RAMA_REVISION", cfg["rama_revision"])
+
+    for it in elegidas:
+        iid = it["id"]
+        prompt = construir_prompt(cfg, it, bool(refs))
+        sha = hashlib.sha256((cfg["modelo"] + args.calidad + prompt + ",".join(refs)).encode()).hexdigest()[:16]
+
+        if args.simulacion:
+            log(f"[simulación] {iid} · «{it['t']}» · coste estimado {est_unidad:.3f} USD")
+            log("---- prompt ----\n" + prompt + "\n----------------")
+            resumen(f"### {it['t']} (`{iid}`)\n\n```text\n{prompt}\n```\n")
+            hechas += 1
+            continue
+
+        if pausa_pedida(cfg):
+            log("Pausa solicitada: existe", cfg["archivo_pausa"], "en la rama principal. Me detengo.")
+            resumen("\n**Detenido por pausa.** Borra el archivo de pausa y vuelve a lanzar para reanudar.")
+            break
+        if gastado_ejec + est_unidad > presupuesto_ejec:
+            log("Me detengo: la siguiente imagen superaría el tope de esta ejecución.")
+            resumen("\n**Detenido:** se alcanzó el tope de gasto de esta ejecución.")
+            break
+        if gastado_mes + est_unidad > cfg["presupuesto_mensual_usd"]:
+            log("Me detengo: la siguiente imagen superaría el presupuesto mensual.")
+            resumen("\n**Detenido:** se alcanzó el presupuesto mensual de config.json.")
+            break
+        duplicado = next((k for k, v in manif.items() if v.get("prompt_sha") == sha and k != iid), None)
+        if duplicado:
+            log(f"Salto {iid}: el mismo prompt ya generó la imagen de {duplicado}.")
+            continue
+
+        log(f"Generando {iid} · «{it['t']}»…")
+        try:
+            png, usage = llamar_api(cfg, prompt, args.calidad, refs)
+        except RuntimeError as e:
+            resumen(f"\n**Fallo en `{iid}`:** {e}")
+            fallo(str(e))
+        coste = coste_real(cfg, usage)
+        coste_txt = f"{coste:.4f} USD" if coste is not None else "desconocido (se apunta la estimación)"
+        coste = coste if coste is not None else est_unidad
+
+        ruta = rev / "revision" / "img" / "fichas" / f"{iid}.webp"
+        mini = rev / "revision" / "img" / "fichas" / f"{iid}-mini.webp"
+        a_webp(cfg, png, ruta, mini)
+        (rev / "revision" / "prompts").mkdir(parents=True, exist_ok=True)
+        (rev / "revision" / "prompts" / f"{iid}.txt").write_text(prompt + "\n", encoding="utf-8")
+
+        ahora = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).replace(microsecond=0).isoformat() + "Z"
+        manif[iid] = {
+            "estado": "pendiente", "titulo": it["t"], "categoria": it["c"], "epoca": it["e"],
+            "archivo": f"img/fichas/{iid}.webp", "mini": f"img/fichas/{iid}-mini.webp",
+            "modelo": cfg["modelo"], "calidad": args.calidad, "referencias": refs,
+            "prompt_sha": sha, "coste_usd": round(coste, 4), "fecha": ahora,
+            "kb": round(ruta.stat().st_size / 1024, 1),
+        }
+        m = gasto["meses"].setdefault(mes, {"usd": 0.0, "imagenes": 0})
+        m["usd"] = round(m["usd"] + coste, 4)
+        m["imagenes"] += 1
+        gasto["historial"].append({"fecha": ahora, "id": iid, "usd": round(coste, 4), "usage": usage})
+        guardar_json(manif_p, manif)
+        guardar_json(gasto_p, gasto)
+        # Se guarda tras CADA imagen: si se cancela la ejecución, no se pierde lo hecho.
+        guardar_en_rama(rev, f"Imagen para revisar: {iid}", empujar=not args.no_push)
+
+        gastado_ejec += coste
+        gastado_mes += coste
+        hechas += 1
+        log(f"OK {iid}: {manif[iid]['kb']} KB · coste {coste_txt}")
+        url = f"{servidor}/{repo}/blob/{rama_rev}/revision/img/fichas/{iid}.webp"
+        resumen(f"- ✅ **{it['t']}** (`{iid}`) · {manif[iid]['kb']} KB · {coste_txt} · [ver imagen]({url})")
+
+    resumen(f"\n**Total:** {hechas} imagen(es) · {gastado_ejec:.4f} USD en esta ejecución · "
+            f"{gastado_mes:.4f} USD este mes.")
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except SystemExit:
+        raise
+    except Exception as e:  # cualquier error inesperado, sin volcar variables ni cabeceras
+        fallo(f"{type(e).__name__}: {e}")

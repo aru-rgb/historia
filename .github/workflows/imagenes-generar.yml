@@ -1,0 +1,118 @@
+name: Imágenes · generar (para revisar)
+
+# Solo se lanza a mano desde la pestaña Actions. No hay disparadores automáticos
+# (ni push, ni pull_request, ni horarios), así que nadie ajeno al repositorio
+# puede gastar créditos ni ver la clave.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Fichas concretas (ids de catalog.json, separados por comas). Prueba: sumer"
+        default: "sumer"
+        required: false
+      civilizacion:
+        description: "O bien: civilización (id o nombre, p. ej. sumer, antiguo-egipto). Incluye sus fichas relacionadas"
+        required: false
+      epoca:
+        description: "Época (número 0-16 o nombre, p. ej. 'Edad del Bronce')"
+        required: false
+      categoria:
+        description: "Categoría: civ, ciu, per, acc, din, rel (varias con comas)"
+        required: false
+      max_imagenes:
+        description: "Máximo de imágenes en esta ejecución (limitado por config.json)"
+        default: "1"
+        required: true
+      presupuesto_usd:
+        description: "Tope de gasto de esta ejecución en USD"
+        default: "0.50"
+        required: true
+      calidad:
+        description: "Calidad"
+        type: choice
+        options: [medium, low, high]
+        default: medium
+      referencias:
+        description: "Opcional: imágenes del repo como referencia de estilo (p. ej. img/portada/p02.webp)"
+        required: false
+      reemplazar:
+        description: "Para sustituir una imagen existente escribe REEMPLAZAR (solo con ids)"
+        required: false
+      simulacion:
+        description: "Simulación: muestra prompt y coste sin llamar a OpenAI"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write   # para guardar en la rama de revisión; nada más
+
+concurrency:
+  group: imagenes-generar
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      RAMA_REVISION: imagenes-revision
+      RAMA_PRINCIPAL: ${{ github.event.repository.default_branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -q -r herramientas/imagenes/requirements.txt
+
+      - name: Preparar rama de revisión
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin "$RAMA_REVISION" >/dev/null; then
+            git fetch -q --depth=1 origin "$RAMA_REVISION"
+            git worktree add -q "$RUNNER_TEMP/revision" FETCH_HEAD
+            git -C "$RUNNER_TEMP/revision" switch -q -c "$RAMA_REVISION"
+          else
+            git worktree add -q --orphan -b "$RAMA_REVISION" "$RUNNER_TEMP/revision"
+            mkdir -p "$RUNNER_TEMP/revision"/revision
+            printf '# Imágenes pendientes de revisión\n\nNada de esta rama se publica en la web hasta aprobarlo con el flujo «Imágenes · revisar y publicar».\n' > "$RUNNER_TEMP/revision"/revision/LEEME.md
+          fi
+
+      - name: Generar
+        env:
+          # La clave solo existe dentro de este paso. GitHub la oculta en los
+          # registros y el script nunca la imprime.
+          OPENAI_API_KEY: ${{ !inputs.simulacion && secrets.OPENAI_API_KEY || '' }}
+          GITHUB_TOKEN: ${{ github.token }}
+          IN_IDS: ${{ inputs.ids }}
+          IN_CIV: ${{ inputs.civilizacion }}
+          IN_EPOCA: ${{ inputs.epoca }}
+          IN_CAT: ${{ inputs.categoria }}
+          IN_MAX: ${{ inputs.max_imagenes }}
+          IN_PRESU: ${{ inputs.presupuesto_usd }}
+          IN_CALIDAD: ${{ inputs.calidad }}
+          IN_REFS: ${{ inputs.referencias }}
+          IN_REEMPLAZAR: ${{ inputs.reemplazar }}
+          IN_SIM: ${{ inputs.simulacion }}
+        run: |
+          extra=()
+          if [ "$IN_SIM" = "true" ]; then extra+=(--simulacion); fi
+          python herramientas/imagenes/generar.py \
+            --ids "$IN_IDS" --civilizacion "$IN_CIV" --epoca "$IN_EPOCA" --categoria "$IN_CAT" \
+            --max "$IN_MAX" --presupuesto "$IN_PRESU" --calidad "$IN_CALIDAD" \
+            --referencias "$IN_REFS" --reemplazar "$IN_REEMPLAZAR" \
+            --revision "$RUNNER_TEMP/revision" "${extra[@]}"
+
+      - name: Copia descargable de las imágenes nuevas
+        if: ${{ !inputs.simulacion && always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: imagenes-para-revisar
+          path: ${{ runner.temp }}/revision/revision/img/fichas/
+          if-no-files-found: ignore
+          retention-days: 14

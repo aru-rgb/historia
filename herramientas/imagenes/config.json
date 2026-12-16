@@ -1,0 +1,58 @@
+{
+  "_nota": "Configuración del generador de imágenes de HISTORIA. La clave de OpenAI NO va aquí: se lee del secreto OPENAI_API_KEY de GitHub.",
+
+  "modelo": "gpt-image-2",
+  "tamano_api": "1536x864",
+  "formato_api": "png",
+  "moderacion": "auto",
+
+  "salida": {
+    "ancho": 1536,
+    "alto": 864,
+    "calidad_webp": 82,
+    "mini_ancho": 640,
+    "mini_alto": 360,
+    "calidad_webp_mini": 75
+  },
+
+  "generacion_masiva_activada": false,
+  "max_imagenes_sin_masiva": 1,
+  "max_imagenes_por_ejecucion": 25,
+
+  "presupuesto_mensual_usd": 20.0,
+  "presupuesto_por_ejecucion_usd_por_defecto": 0.5,
+
+  "_precios_nota": "USD. Tarifas por token publicadas por OpenAI para gpt-image-2 (diciembre de 2026). El coste real se calcula con el campo 'usage' de cada respuesta; la tabla por imagen solo sirve para estimar ANTES de llamar, con margen de seguridad.",
+  "precios_por_millon_tokens": {
+    "texto_entrada": 5.0,
+    "imagen_entrada": 8.0,
+    "imagen_salida": 30.0
+  },
+  "precio_estimado_por_imagen": {
+    "low": 0.006,
+    "medium": 0.053,
+    "high": 0.211
+  },
+  "margen_estimacion": 1.5,
+  "coste_estimado_por_referencia": 0.02,
+
+  "estilo": "Cinematic, hyper-detailed historical digital painting with photorealistic rendering, like a still from a high-budget historical epic film. Warm golden-hour sunlight, dramatic sky with volumetric clouds, rich saturated earth tones with gold, crimson and deep blue accents. Strong depth: detailed figures in the foreground, believable crowds and monumental architecture or landscape in the background. People wear historically accurate clothing, hairstyles, jewellery and weapons for the exact place and period; expressive, natural faces of the region's population. Wide 16:9 composition with the main subject slightly off-centre and some calm space at the top.",
+
+  "prohibido": "No text, letters, numbers, captions, labels, logos, watermarks, signatures, borders or frames anywhere in the image. No modern objects and no anachronisms. No elements from other civilizations or later periods. No gore.",
+
+  "plantillas_categoria": {
+    "civ": "A panoramic scene that sums up the civilization \"{t}\" ({f}, {lu}) at its height: its typical city, monuments, landscape and daily life, with a few prominent people in the foreground. {x}",
+    "ciu": "A view of the ancient city of \"{t}\" ({lu}, {f}) at its most important moment: streets, buildings, temples and inhabitants going about their lives. {x}",
+    "per": "A dignified portrait-style scene of {t} ({f}, {lu}) in a meaningful moment of their life, surrounded by the setting, objects and people that defined them. {x}",
+    "acc": "A dramatic depiction of the historical event \"{t}\" ({f}, {lu}), showing the key moment and the people involved. {x}",
+    "din": "A court scene of the dynasty \"{t}\" ({f}, {lu}): the ruler with officials, symbols of power and the palace or temple of the period. {x}",
+    "rel": "A scene of religious life: \"{t}\" ({f}, {lu}), with priests, worshippers, rituals, offerings and sacred buildings of the period. {x}"
+  },
+
+  "_referencias_nota": "Imágenes existentes que se pueden pasar como referencia de ESTILO (no de contenido). Se usan solo si se piden al lanzar el flujo.",
+  "texto_referencias": "The attached image(s) are style references only: match their painterly cinematic rendering, lighting, colour palette and level of detail, but do NOT copy their subject, buildings, clothing, flags or composition.",
+
+  "rama_revision": "imagenes-revision",
+  "carpeta_publicadas": "img/fichas",
+  "archivo_pausa": "herramientas/imagenes/PAUSA"
+}
