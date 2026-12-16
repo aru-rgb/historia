@@ -57,3 +57,23 @@ Lámina comparativa de **seis personajes de cuerpo entero** de una misma civiliz
 - En la rama de revisión se guarda también `<id>-sin-rotulos.webp`, para revisar la imagen limpia o rotularla en otro idioma.
 - Lanza el flujo con `perfil = poblacion` e `ids = <id>`. Calidad por defecto: `high`.
 - Prueba inicial: `sumer` (c. 2500 a. C.). Sin generación masiva hasta aprobarla.
+
+## Armas y equipamiento
+
+### Diseño A · perfil «armas» (armas y objetos individuales)
+Un objeto completo, aislado y centrado, sobre el pergamino #E9C8A1 de los guerreros (misma referencia de estilo y misma corrección de color). Hiperrealista, con el objeto **tal como era en uso**: sin corrosión, pátina ni roturas.
+- Prompt maestro: `perfiles.armas.prompt_maestro` en `config.json`.
+- Cada objeto se describe en `armas/<id>.txt` (cultura, fecha, forma, materiales, acabado, vista). Una línea `FORMATO:` elige las proporciones y no se envía a la IA:
+  - `vertical` 2:3 (1024×1536): objetos altos (armadura completa, estandarte…)
+  - `horizontal` 3:2 (1536×1024): hachas con mango, arcos cortos…
+  - `alargado` 16:9 (1536×864): espadas, lanzas, arcos largos, tendidos en horizontal
+  - `cuadrado` 1:1 (1024×1024): cascos, escudos, puñales, piezas sueltas
+- Lanza el flujo con `perfil = armas` e `ids = <id>`. Se publican en `img/armas/`.
+- Prueba inicial: `casco-sumerio-de-cobre`.
+
+### Diseño C · equipamiento sobre el guerrero (sin gasto)
+Reutiliza la imagen ya aprobada del perfil «guerreros» y le añade, **por código**, líneas finas y rótulos que identifican cada arma, prenda y protección. No llama a OpenAI.
+- Anotaciones en `equipamiento/<id>.json`: para cada elemento, su nombre, el punto exacto que señala (x, y en proporción 0–1), el lado (`izq`/`der`) y la altura del rótulo. El mismo archivo sirve para grabar los rótulos en la imagen o para pintarlos en la web con HTML/SVG (traducibles).
+- Grabar: `python herramientas/imagenes/anotar.py guerrero-sumerio` → `img/equipamiento/guerrero-sumerio.webp`. Mientras el guerrero siga en revisión: `--imagen <ruta de la imagen>`.
+- Para que sobre sitio a los lados, el guerrero debe quedar centrado (como ya pide el perfil «guerreros»).
+- Prueba inicial: `guerrero-sumerio` (9 elementos).

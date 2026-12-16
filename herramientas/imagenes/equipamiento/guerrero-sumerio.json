@@ -1,0 +1,16 @@
+{
+  "_nota": "Diseño C. punto: lugar exacto del elemento en la imagen (x, y en proporción 0–1). lado: izq o der. y: altura del rótulo (0–1). Sirve igual para grabar los rótulos con anotar.py o para pintarlos en la web.",
+  "titulo": "Guerrero sumerio",
+  "imagen": "img/guerreros/guerrero-sumerio.webp",
+  "elementos": [
+    {"id": "punta-lanza", "nombre": "Punta de lanza de cobre", "lado": "izq", "y": 0.085, "punto": [0.257, 0.110]},
+    {"id": "cinturon", "nombre": "Cinturón", "lado": "izq", "y": 0.405, "punto": [0.455, 0.440]},
+    {"id": "punal", "nombre": "Puñal de cobre", "lado": "izq", "y": 0.520, "punto": [0.405, 0.505]},
+    {"id": "asta", "nombre": "Asta de madera", "lado": "izq", "y": 0.700, "punto": [0.301, 0.700]},
+    {"id": "casco", "nombre": "Casco de cobre sobre gorro acolchado", "lado": "der", "y": 0.110, "punto": [0.545, 0.118]},
+    {"id": "barboquejo", "nombre": "Barboquejo de cuero", "lado": "der", "y": 0.215, "punto": [0.515, 0.238]},
+    {"id": "capa", "nombre": "Capa de fieltro con discos de cobre", "lado": "der", "y": 0.400, "punto": [0.700, 0.420]},
+    {"id": "falda", "nombre": "Falda «kaunakes» de lana", "lado": "der", "y": 0.770, "punto": [0.640, 0.765]},
+    {"id": "pies", "nombre": "Descalzo", "lado": "der", "y": 0.905, "punto": [0.640, 0.925]}
+  ]
+}

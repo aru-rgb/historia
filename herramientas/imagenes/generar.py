@@ -92,14 +92,16 @@ def sujetos_carpeta(cfg: dict) -> list[dict]:
     carpeta = RAIZ / cfg["carpeta_sujetos"]
     sujetos = []
     for f in sorted(carpeta.glob("*.txt")):
-        lineas, etiquetas = [], []
+        lineas, etiquetas, formato = [], [], None
         for linea in f.read_text(encoding="utf-8").strip().splitlines():
             if linea.upper().startswith("ETIQUETAS:"):
                 etiquetas = [e.strip() for e in linea.split(":", 1)[1].split("|") if e.strip()]
+            elif linea.upper().startswith("FORMATO:"):
+                formato = linea.split(":", 1)[1].strip().lower()
             else:
                 lineas.append(linea)
         sujetos.append({"id": f.stem, "t": f.stem.replace("-", " ").capitalize(), "c": "sujeto", "e": None,
-                        "texto": "\n".join(lineas).strip(), "etiquetas": etiquetas})
+                        "texto": "\n".join(lineas).strip(), "etiquetas": etiquetas, "formato": formato})
     return sujetos
 
 
@@ -123,6 +125,12 @@ def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
             if mal:
                 fallo(f"Cada descripción del perfil «{args.perfil}» necesita una línea "
                       f"«ETIQUETAS:» con {n} rótulos separados por «|»: " + ", ".join(mal))
+        formatos = cfg.get("formatos")
+        if formatos:
+            mal = [f"{i} («{sujetos[i]['formato']}»)" for i in ids if sujetos[i]["formato"] not in formatos]
+            if mal:
+                fallo("Cada objeto necesita una línea «FORMATO:» con uno de: " + ", ".join(formatos)
+                      + ". Revisa: " + ", ".join(mal))
         return [sujetos[i] for i in ids]
     items = cat["items"]
     por_id = {i["id"]: i for i in items}
@@ -171,7 +179,7 @@ def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
 
 def construir_prompt(cfg: dict, item: dict, con_referencias: bool) -> str:
     if cfg.get("prompt_maestro"):
-        partes = [cfg["prompt_maestro"], item["texto"]]
+        partes = [cfg["prompt_maestro"].replace("{formato}", cfg.get("texto_formato", "")), item["texto"]]
         if con_referencias:
             partes.append(cfg["texto_referencias"])
         partes.append(cfg["prohibido"])
@@ -464,11 +472,14 @@ def main():
 
     for it in elegidas:
         iid = it["id"]
-        prompt = construir_prompt(cfg, it, bool(refs))
+        cfg_it = dict(cfg)
+        if it.get("formato") and cfg.get("formatos"):
+            cfg_it.update(cfg["formatos"][it["formato"]])
+        prompt = construir_prompt(cfg_it, it, bool(refs))
         sha = hashlib.sha256((cfg["modelo"] + args.calidad + prompt + ",".join(refs)).encode()).hexdigest()[:16]
 
         if args.simulacion:
-            log(f"[simulación] {iid} · «{it['t']}» · coste estimado {est_unidad:.3f} USD")
+            log(f"[simulación] {iid} · «{it['t']}» · tamaño {cfg_it['tamano_api']} · coste estimado {est_unidad:.3f} USD")
             log("---- prompt ----\n" + prompt + "\n----------------")
             resumen(f"### {it['t']} (`{iid}`)\n\n```text\n{prompt}\n```\n")
             hechas += 1
@@ -493,7 +504,7 @@ def main():
 
         log(f"Generando {iid} · «{it['t']}»…")
         try:
-            png, usage = llamar_api(cfg, prompt, args.calidad, refs)
+            png, usage = llamar_api(cfg_it, prompt, args.calidad, refs)
         except RuntimeError as e:
             resumen(f"\n**Fallo en `{iid}`:** {e}")
             fallo(str(e))
@@ -503,7 +514,7 @@ def main():
 
         ruta = rev / "revision" / carpeta / f"{iid}.webp"
         mini = rev / "revision" / carpeta / f"{iid}-mini.webp"
-        fondo = a_webp(cfg, png, ruta, mini, it.get("etiquetas"))
+        fondo = a_webp(cfg_it, png, ruta, mini, it.get("etiquetas"))
         (rev / "revision" / "prompts" / args.perfil).mkdir(parents=True, exist_ok=True)
         (rev / "revision" / "prompts" / args.perfil / f"{iid}.txt").write_text(prompt + "\n", encoding="utf-8")
 
