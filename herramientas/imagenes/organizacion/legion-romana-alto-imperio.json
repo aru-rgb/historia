@@ -1,0 +1,46 @@
+{
+  "_nota": "Diseño C (unidades militares). Solo datos con respaldo en fuentes; lo dudoso lleva \"seguro\": false y se rotula en color secundario (escribe «c.» o «unos» en la cifra). grafico: grupos de figuras en miniatura (escala = hombres por figura). figura: opcional, ruta de una imagen aprobada de guerreros/unidades para recortar la miniatura; sin ella se usa una silueta neutra.",
+  "titulo": "Legión romana",
+  "subtitulo": "Alto Imperio · siglos I–II d. C.",
+  "figura": null,
+  "niveles": [
+    {
+      "nombre": "Legión",
+      "efectivos": "c. 5.000–5.500",
+      "seguro": false,
+      "mando": "Legado de legión",
+      "composicion": "10 cohortes",
+      "extras": ["+ unos 120 jinetes (Flavio Josefo)"],
+      "grafico": {"grupos": 10, "por_grupo": 48, "columnas_grupos": 5, "escala": 10}
+    },
+    {
+      "nombre": "Cohorte",
+      "efectivos": "480",
+      "seguro": true,
+      "mando": "Sin mando fijo conocido",
+      "composicion": "6 centurias",
+      "extras": ["La 1.ª cohorte pudo tener 5 centurias dobles, unos 800 hombres (Pseudo-Higino; debatido)"],
+      "grafico": {"grupos": 6, "por_grupo": 80, "columnas_grupos": 3, "escala": 1}
+    },
+    {
+      "nombre": "Centuria",
+      "efectivos": "80",
+      "seguro": true,
+      "mando": "Centurión, con óptio, signífero y tesserario",
+      "composicion": "10 contubernios",
+      "extras": [],
+      "grafico": {"grupos": 10, "por_grupo": 8, "columnas_grupos": 5, "escala": 1}
+    },
+    {
+      "nombre": "Contubernio",
+      "efectivos": "8",
+      "seguro": true,
+      "mando": "Decano (citado por Vegecio, fuente tardía)",
+      "composicion": "Compartían tienda, mula y cocina",
+      "extras": [],
+      "grafico": {"grupos": 1, "por_grupo": 8, "columnas_grupos": 1, "escala": 1}
+    }
+  ],
+  "notas": "Cifras teóricas: en campaña las unidades solían estar por debajo de su plantilla.",
+  "fuentes": "Flavio Josefo, Guerra de los judíos III; Pseudo-Higino, De munitionibus castrorum; Vegecio, Epitoma rei militaris II (fuente tardía)."
+}

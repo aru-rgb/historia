@@ -146,6 +146,64 @@
       "prompt_maestro": "Encyclopedic museum-catalogue illustration, hyper-realistic, of a single historical object: {formato} The complete object is shown whole, isolated and centred, with even margins of empty background on all sides, nothing cut off by the edges, in a clear, informative viewing angle that shows its full shape and construction. Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture, with only a soft, natural contact shadow under the object. Soft, natural, even light from the upper left with gentle shadows; no dramatic or coloured lighting, no reflections of a studio. Maximum detail in materials, textures, shapes, joints, fastenings and finishes (metal, wood, leather, textile, horn, bone, stone). The object is shown as it looked when it was in use: complete, in good condition, with its original colours, polish, bindings, straps and organic parts, without corrosion, patina, cracks, missing parts or archaeological deterioration. Every detail must be historically accurate for the exact culture, date and type described below, based on surviving examples and archaeological evidence.",
       "texto_referencias": "The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body, hand or ground scene from the reference: this image shows only the object described in this prompt.",
       "prohibido": "Only the object: no person, no hands, no mannequin, no stand, no display case, no pedestal, no table, no scenery. No text, letters, numbers, captions, labels, scales, rulers, logos, watermarks or signatures. No borders, frames, vignettes, ornaments or decorative elements. No modern materials, no anachronisms, no fantasy shapes and no elements from other civilizations or later periods."
+    },
+    "unidades": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/unidades",
+      "carpeta_publicadas": "img/unidades",
+      "_nota": "Unidades militares · diseño A (comparación). El número de soldados (2–6) lo da la línea ETIQUETAS; el formato horizontal se adapta a ese número.",
+      "tamano_api": "1536x864",
+      "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 86, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 76},
+      "tamanos_por_numero": {
+        "2": {"tamano_api": "1536x1024", "salida": {"ancho": 1536, "alto": 1024, "calidad_webp": 86, "mini_ancho": 600, "mini_alto": 400, "calidad_webp_mini": 76}},
+        "3": {"tamano_api": "1536x1024", "salida": {"ancho": 1536, "alto": 1024, "calidad_webp": 86, "mini_ancho": 600, "mini_alto": 400, "calidad_webp_mini": 76}},
+        "4": {"tamano_api": "1536x864", "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 86, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 76}},
+        "5": {"tamano_api": "1536x864", "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 86, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 76}},
+        "6": {"tamano_api": "1536x864", "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 86, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 76}}
+      },
+      "calidad_por_defecto": "high",
+      "referencias_fijas": ["herramientas/imagenes/referencias/guerrero-referencia.webp"],
+      "color_fondo": "#E9C8A1",
+      "ajuste_color_max": 0.08,
+      "rejilla": {"columnas": "auto", "filas": 1, "min": 2, "max": 6},
+      "etiquetas": {
+        "fuente": "herramientas/imagenes/fuentes/Outfit.ttf",
+        "peso": "Medium",
+        "tamano": 0.0135,
+        "espaciado": 0.14,
+        "mayusculas": true,
+        "color": "#5B4330",
+        "y_filas": [0.935]
+      },
+      "prompt_maestro": "Encyclopedic historical illustration, hyper-realistic, in the exact rendering style of the attached reference image: a comparative plate of the different types of soldiers of one army, showing {n} soldiers standing side by side in a single horizontal row, each one alone, full body from head to feet, in a wide horizontal format. Strict, clean and orderly layout: the {n} soldiers are evenly spaced, each one centred in its own equal-width column, with clear empty parchment between them, no soldier overlapping or touching another. All of them are drawn at exactly the same scale, from the same eye-level point of view and in the same frontal or slight three-quarter perspective, so that height, equipment and silhouettes can be compared directly; their heads start near the top edge and their feet all rest on the same imaginary ground line at about 88% of the image height. Below that ground line keep a horizontal strip of empty parchment (about 10% of the image height) with nothing in it. Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture; under each soldier only a thin, soft patch of earth fading into the background. No scenery, buildings, sky or other figures. Soft, natural, even light from the upper left with gentle shadows, identical for all soldiers. Calm, natural, dignified standing poses with weapons held at rest. Maximum historical accuracy in clothing, armament, shields, helmets and body protection for each type of soldier, for the exact civilization, period and units described below, based on archaeological finds, reliefs and texts; the differences between the units must be immediately visible.",
+      "texto_referencias": "The attached image is the fixed style reference for this whole series: copy its rendering technique, parchment background colour and texture, soft lighting and the way the ground fades into the background. Do NOT copy the person, face, body, clothing, weapon or pose from the reference, and do NOT copy its single-figure composition: this image must show the soldiers described in this prompt, side by side in one row.",
+      "prohibido": "Exactly the number of soldiers described, no more and no fewer; no horses or vehicles unless described. No text of any kind: no letters, words, names, captions, labels, numbers, inscriptions, logos, watermarks or signatures. No borders, frames, dividing lines, panels, boxes, vignettes, ornaments or decorative elements. No cartoon, caricature, fantasy armour or stylised look. No modern objects, no anachronisms and no elements from other civilizations or later periods."
+    },
+    "formacion": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/formacion",
+      "carpeta_publicadas": "img/formacion",
+      "_nota": "Unidades militares · diseño B (unidad en formación). Escena 16:9 con fondo histórico, sin referencia fija.",
+      "tamano_api": "1536x864",
+      "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 84, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 75},
+      "calidad_por_defecto": "high",
+      "referencias_fijas": [],
+      "prompt_maestro": "Realistic, cinematic historical reconstruction of one military unit in formation, like a still from a carefully researched historical film or a museum reconstruction: wide horizontal 16:9 format. Many soldiers of the SAME unit, all with the same historically accurate equipment, deployed in the formation described below, seen from a raised three-quarter viewpoint (as from a low hill or a wall) so that the arrangement of ranks and files, the spacing between soldiers, the position of officers, standards and musicians, and the depth of the formation are clearly readable. The nearest soldiers in the foreground are detailed enough to show clothing, weapons, shields and armour; the formation recedes in believable perspective. Historical background matching the civilization, period and geographical setting described below: authentic landscape, vegetation, terrain and, if described, distant buildings or walls of that place and time; the background stays secondary and slightly hazy. Natural daylight, soft and believable, with gentle shadows and soft, natural colours; no exaggerated contrast, no dramatic coloured lighting. The formation, its size, its equipment and its organisation must follow only what is known from archaeological evidence, reliefs and ancient texts for this exact unit and period.",
+      "prohibido": "No text, letters, numbers, captions, labels, logos, watermarks, signatures, borders, frames, vignettes or decorative elements. No soldiers of other units or armies unless described, no battle chaos, no gore. No formations, banners, uniforms or weapons without historical basis; no modern objects, no anachronisms and no elements from other civilizations or later periods. No cartoon, fantasy or stylised look."
+    },
+    "organizacion": {
+      "_nota": "Unidades militares · diseño C (esquema de organización). No lo genera OpenAI: lo dibuja diagrama.py a partir de organizacion/<id>.json, sobre pergamino #E9C8A1, con figuras de soldados en miniatura recortadas de imágenes aprobadas de los perfiles guerreros o unidades.",
+      "solo_codigo": true,
+      "carpeta_publicadas": "img/organizacion",
+      "estilo": {
+        "ancho": 1024,
+        "alto": 1536,
+        "fondo": "#E9C8A1",
+        "fuente": "herramientas/imagenes/fuentes/Outfit.ttf",
+        "color_texto": "#3E2C1E",
+        "color_secundario": "#6B5038",
+        "color_linea": "#7A5C40"
+      }
     }
   },
 

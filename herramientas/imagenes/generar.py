@@ -92,15 +92,17 @@ def sujetos_carpeta(cfg: dict) -> list[dict]:
     carpeta = RAIZ / cfg["carpeta_sujetos"]
     sujetos = []
     for f in sorted(carpeta.glob("*.txt")):
-        lineas, etiquetas, formato = [], [], None
+        lineas, etiquetas, formato, titulo = [], [], None, None
         for linea in f.read_text(encoding="utf-8").strip().splitlines():
             if linea.upper().startswith("ETIQUETAS:"):
                 etiquetas = [e.strip() for e in linea.split(":", 1)[1].split("|") if e.strip()]
             elif linea.upper().startswith("FORMATO:"):
                 formato = linea.split(":", 1)[1].strip().lower()
+            elif linea.upper().startswith("TITULO:"):
+                titulo = linea.split(":", 1)[1].strip()
             else:
                 lineas.append(linea)
-        sujetos.append({"id": f.stem, "t": f.stem.replace("-", " ").capitalize(), "c": "sujeto", "e": None,
+        sujetos.append({"id": f.stem, "t": titulo or f.stem.replace("-", " ").capitalize(), "c": "sujeto", "e": None,
                         "texto": "\n".join(lineas).strip(), "etiquetas": etiquetas, "formato": formato})
     return sujetos
 
@@ -119,7 +121,13 @@ def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
         for i in ids:
             sujetos[i]["t"] = titulos.get(i, sujetos[i]["t"])
         rej = cfg.get("rejilla")
-        if rej:
+        if rej and rej["columnas"] == "auto":
+            # una sola fila; el número de personajes lo da la línea ETIQUETAS
+            mal = [i for i in ids if not rej["min"] <= len(sujetos[i]["etiquetas"]) <= rej["max"]]
+            if mal:
+                fallo(f"Cada descripción del perfil «{args.perfil}» necesita una línea «ETIQUETAS:» con "
+                      f"{rej['min']}–{rej['max']} rótulos separados por «|»: " + ", ".join(mal))
+        elif rej:
             n = rej["columnas"] * rej["filas"]
             mal = [i for i in ids if len(sujetos[i]["etiquetas"]) != n]
             if mal:
@@ -179,7 +187,11 @@ def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
 
 def construir_prompt(cfg: dict, item: dict, con_referencias: bool) -> str:
     if cfg.get("prompt_maestro"):
-        partes = [cfg["prompt_maestro"].replace("{formato}", cfg.get("texto_formato", "")), item["texto"]]
+        numeros = {2: "TWO", 3: "THREE", 4: "FOUR", 5: "FIVE", 6: "SIX"}
+        maestro = cfg["prompt_maestro"].replace("{formato}", cfg.get("texto_formato", ""))
+        if cfg.get("_n"):
+            maestro = maestro.replace("{n}", numeros.get(cfg["_n"], str(cfg["_n"])))
+        partes = [maestro, item["texto"]]
         if con_referencias:
             partes.append(cfg["texto_referencias"])
         partes.append(cfg["prohibido"])
@@ -401,6 +413,8 @@ def main():
     if args.perfil not in cfg["perfiles"]:
         fallo(f"Perfil desconocido «{args.perfil}». Disponibles: " + ", ".join(cfg["perfiles"]))
     cfg.update(cfg["perfiles"][args.perfil])
+    if cfg.get("solo_codigo"):
+        fallo(f"El perfil «{args.perfil}» no usa OpenAI: se dibuja con herramientas/imagenes/diagrama.py.")
     if args.calidad == "defecto":
         args.calidad = cfg.get("calidad_por_defecto", "medium")
     carpeta = cfg["carpeta_publicadas"]
@@ -475,6 +489,11 @@ def main():
         cfg_it = dict(cfg)
         if it.get("formato") and cfg.get("formatos"):
             cfg_it.update(cfg["formatos"][it["formato"]])
+        if cfg.get("rejilla", {}).get("columnas") == "auto":
+            n = len(it["etiquetas"])
+            cfg_it["rejilla"] = {"columnas": n, "filas": 1}
+            cfg_it.update(cfg["tamanos_por_numero"][str(n)])
+            cfg_it["_n"] = n
         prompt = construir_prompt(cfg_it, it, bool(refs))
         sha = hashlib.sha256((cfg["modelo"] + args.calidad + prompt + ",".join(refs)).encode()).hexdigest()[:16]
 

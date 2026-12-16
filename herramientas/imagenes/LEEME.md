@@ -63,7 +63,7 @@ Lámina comparativa de **seis personajes de cuerpo entero** de una misma civiliz
 ### Diseño A · perfil «armas» (armas y objetos individuales)
 Un objeto completo, aislado y centrado, sobre el pergamino #E9C8A1 de los guerreros (misma referencia de estilo y misma corrección de color). Hiperrealista, con el objeto **tal como era en uso**: sin corrosión, pátina ni roturas.
 - Prompt maestro: `perfiles.armas.prompt_maestro` en `config.json`.
-- Cada objeto se describe en `armas/<id>.txt` (cultura, fecha, forma, materiales, acabado, vista). Una línea `FORMATO:` elige las proporciones y no se envía a la IA:
+- Cada objeto se describe en `armas/<id>.txt` (cultura, fecha, forma, materiales, acabado, vista). Una línea `FORMATO:` (y otra opcional `TITULO:`, válida en todos los perfiles) elige las proporciones y no se envía a la IA:
   - `vertical` 2:3 (1024×1536): objetos altos (armadura completa, estandarte…)
   - `horizontal` 3:2 (1536×1024): hachas con mango, arcos cortos…
   - `alargado` 16:9 (1536×864): espadas, lanzas, arcos largos, tendidos en horizontal
@@ -77,3 +77,24 @@ Reutiliza la imagen ya aprobada del perfil «guerreros» y le añade, **por cód
 - Grabar: `python herramientas/imagenes/anotar.py guerrero-sumerio` → `img/equipamiento/guerrero-sumerio.webp`. Mientras el guerrero siga en revisión: `--imagen <ruta de la imagen>`.
 - Para que sobre sitio a los lados, el guerrero debe quedar centrado (como ya pide el perfil «guerreros»).
 - Prueba inicial: `guerrero-sumerio` (9 elementos).
+
+## Unidades militares
+Tres diseños independientes. Regla común: **no se inventan** unidades, jerarquías, formaciones ni cifras; si no hay pruebas suficientes para una civilización o una etapa, ese diseño no se hace. Cada archivo describe una civilización **y una etapa concreta** (p. ej. `ejercito-sumerio`, `legion-romana-alto-imperio`, `legion-romana-republica`).
+
+### Diseño A · perfil «unidades» (comparación de unidades)
+De 2 a 6 soldados de cuerpo entero en una sola fila, a la misma escala y con la misma perspectiva, sobre el pergamino #E9C8A1 de los guerreros (misma referencia de estilo). El formato horizontal se adapta al número de soldados (2–3: 3:2; 4–6: 16:9).
+- Cada ejército se describe en `unidades/<id>.txt`, soldado por soldado de izquierda a derecha.
+- La línea `ETIQUETAS: … | …` fija cuántos soldados hay y su rótulo, que el script escribe debajo de cada uno (como en «poblacion»). No se envía a la IA.
+- Ejemplo preparado (sin generar): `ejercito-sumerio`, con los cuatro tipos que muestran el Estandarte de Ur y la Estela de los Buitres.
+
+### Diseño B · perfil «formacion» (unidad en formación)
+Escena realista y cinematográfica 16:9 de una sola unidad en su formación, vista desde un punto elevado para que se entiendan filas, profundidad y mandos, con fondo histórico de su civilización, época y geografía. Sin textos ni marcos. Sin referencia fija.
+- Cada unidad se describe en `formacion/<id>.txt`: la formación solo hasta donde la documentan las fuentes, y el escenario.
+- Ejemplo preparado (sin generar): `falange-de-lagash` (Estela de los Buitres).
+
+### Diseño C · esquema de organización (sin OpenAI)
+Diagrama enciclopédico de la estructura del ejército sobre pergamino, dibujado **por completo por código** (`diagrama.py`): niveles de mayor a menor, efectivos, mando, composición, notas y fuentes, con figuras de soldados en miniatura. Así textos y cifras son exactos y traducibles.
+- Datos en `organizacion/<id>.json`. Una cifra dudosa lleva `"seguro": false` (se pinta en color secundario) y se escribe con «c.» o «unos»; Outfit no tiene el signo «≈».
+- Miniaturas: el campo `figura` acepta una imagen aprobada de «guerreros» o «unidades»; el script recorta la figura del pergamino. Sin ella usa una silueta neutra provisional.
+- Dibujar: `python herramientas/imagenes/diagrama.py legion-romana-alto-imperio` → `img/organizacion/legion-romana-alto-imperio.webp`.
+- Ejemplo: `legion-romana-alto-imperio` (no se hace el de Sumer: no hay datos fiables de su organización).
