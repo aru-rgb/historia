@@ -48,3 +48,12 @@ Retrato de medio cuerpo, vertical 2:3 (1024×1536), realista y enciclopédico, c
 - Lanza el flujo con `perfil = gobernantes` e `ids = <id>`. Calidad por defecto: `high`.
 - Las aprobadas se publican en `img/gobernantes/`, con su índice en `img/gobernantes/gobernantes.json`.
 - Prueba inicial: `gudea-de-lagash`. Sin generación masiva hasta aprobarla.
+
+## Perfil «poblacion» (población civil)
+Lámina comparativa de **seis personajes de cuerpo entero** de una misma civilización, cada uno de una clase social o tipo humano, en una rejilla ordenada de 3 columnas × 2 filas, vertical 2:3 (1024×1536), sobre el mismo pergamino #E9C8A1 de los guerreros y con su misma imagen de referencia de estilo.
+- Prompt maestro: `perfiles.poblacion.prompt_maestro` en `config.json`.
+- Cada civilización se describe en `poblacion/<id>.txt`: época y lugar, y los seis personajes en orden (fila de arriba de izquierda a derecha, luego la de abajo).
+- La última línea, `ETIQUETAS: Rey | Sacerdote | … `, da los seis rótulos en ese mismo orden. **No se envía a la IA**: la imagen se genera sin texto y el script escribe después los rótulos con la tipografía Outfit de la web (`fuentes/`, licencia OFL), así salen siempre bien escritos. Tamaño, color y altura se ajustan en `perfiles.poblacion.etiquetas`.
+- En la rama de revisión se guarda también `<id>-sin-rotulos.webp`, para revisar la imagen limpia o rotularla en otro idioma.
+- Lanza el flujo con `perfil = poblacion` e `ids = <id>`. Calidad por defecto: `high`.
+- Prueba inicial: `sumer` (c. 2500 a. C.). Sin generación masiva hasta aprobarla.

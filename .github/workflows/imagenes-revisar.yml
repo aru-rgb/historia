@@ -8,7 +8,7 @@ on:
       perfil:
         description: "Tipo de imagen"
         type: choice
-        options: [fichas, guerreros, gobernantes]
+        options: [fichas, guerreros, gobernantes, poblacion]
         default: fichas
       aprobar:
         description: "Ids a publicar en la web (separados por comas)"

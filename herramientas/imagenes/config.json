@@ -52,7 +52,7 @@
   "_referencias_nota": "Imágenes existentes que se pueden pasar como referencia de ESTILO (no de contenido). Se usan solo si se piden al lanzar el flujo.",
   "texto_referencias": "The attached image(s) are style references only: match their painterly cinematic rendering, lighting, colour palette and level of detail, but do NOT copy their subject, buildings, clothing, flags or composition.",
 
-  "_perfiles_nota": "Cada perfil sustituye las claves de arriba que defina. 'fichas' usa los valores generales; 'guerreros' tiene su propio prompt maestro, formato 2:3 y referencia fija; 'gobernantes', prompt maestro de medio cuerpo 2:3 con fondo contextual y sin referencia fija.",
+  "_perfiles_nota": "Cada perfil sustituye las claves de arriba que defina. 'fichas' usa los valores generales; 'guerreros' tiene su propio prompt maestro, formato 2:3 y referencia fija; 'gobernantes', prompt maestro de medio cuerpo 2:3 con fondo contextual y sin referencia fija; 'poblacion', lámina comparativa de 6 clases sociales en rejilla 3×2 sobre pergamino, rotulada por el script.",
   "perfiles": {
     "fichas": {},
     "guerreros": {
@@ -93,6 +93,38 @@
       "referencias_fijas": [],
       "prompt_maestro": "Realistic encyclopedic historical portrait of a ruler, like a museum reconstruction painted with photographic realism: half-length composition (from the top of the head to the waist or upper thighs), vertical 2:3 format, the ruler alone, clearly dominant in the foreground, sharply focused and occupying most of the frame, in a calm, dignified pose that conveys authority. Maximum historical accuracy in the face, physical type, hairstyle and beard, clothing, textiles, jewellery, insignia and attributes of power, all based on the surviving portraits, statues, reliefs and archaeological finds for the exact person, culture and date described below. Behind the ruler, a contextual background that places them in their civilization and rank: authentic architecture, interiors, materials and decoration of that exact place and period, rendered with shallow depth of field and slightly softer and less saturated than the figure, so that it situates the ruler historically without competing for attention. The background must never be a plain or uniform colour, nor a parchment or beige studio backdrop. Soft natural light or restrained cinematic light falling on the face and upper body, with gentle modelling shadows. Rich but natural colours, true-to-life skin, fabric, metal and stone textures.",
       "prohibido": "Only one main figure; no other people, or at most distant blurred attendants that do not draw attention. No text, letters, readable inscriptions, numbers, captions, labels, logos, watermarks, signatures, borders, frames or vignettes. No cartoon, caricature, anime, comic, fantasy or stylised look. No modern objects, no anachronisms and no elements from other civilizations or later periods."
+    },
+    "poblacion": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/poblacion",
+      "carpeta_publicadas": "img/poblacion",
+      "tamano_api": "1024x1536",
+      "salida": {
+        "ancho": 1024,
+        "alto": 1536,
+        "calidad_webp": 86,
+        "mini_ancho": 400,
+        "mini_alto": 600,
+        "calidad_webp_mini": 76
+      },
+      "calidad_por_defecto": "high",
+      "referencias_fijas": ["herramientas/imagenes/referencias/guerrero-referencia.webp"],
+      "color_fondo": "#E9C8A1",
+      "ajuste_color_max": 0.08,
+      "rejilla": {"columnas": 3, "filas": 2},
+      "_etiquetas_nota": "Rótulos que escribe el script (no la IA) bajo cada personaje. tamano: fracción del ancho; y_filas: altura relativa del rótulo de cada fila.",
+      "etiquetas": {
+        "fuente": "herramientas/imagenes/fuentes/Outfit.ttf",
+        "peso": "Medium",
+        "tamano": 0.021,
+        "espaciado": 0.14,
+        "mayusculas": true,
+        "color": "#5B4330",
+        "y_filas": [0.458, 0.938]
+      },
+      "prompt_maestro": "Encyclopedic historical illustration, hyper-realistic, in the exact rendering style of the attached reference image: a comparative plate of the social classes of one civilization, showing SIX different people, each standing alone, full body from head to feet, in a vertical 2:3 format. Strict, clean and orderly layout in a grid of 3 columns and 2 rows: three people in the top row and three in the bottom row, each one centred in its own cell, all facing the viewer or in a slight three-quarter view, in calm, natural, dignified standing poses, no person overlapping or touching another. All six figures are drawn at the same scale and roughly the same height, so that they can be compared; in the top row the heads start near the top edge and the feet rest at about 43% of the image height; in the bottom row the heads start at about 52% and the feet rest at about 91% of the image height. Directly below the feet of each row keep a horizontal strip of empty parchment (about 5% of the image height) with nothing in it. Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture; under each figure only a thin, soft patch of earth and a few small stones fading into the background. No scenery, buildings, sky or furniture. Soft, natural, even light from the upper left with gentle shadows, identical for all six figures. Maximum detail in faces, skin, hair, textiles, leather, metal, jewellery and the objects each person holds. Every garment, hairstyle, ornament and object must be historically accurate for the exact civilization, date and social class described below, based on archaeological evidence, statues, reliefs and texts, and must make the differences of wealth, rank and occupation between the six people immediately visible.",
+      "texto_referencias": "The attached image is the fixed style reference for this whole series: copy its rendering technique, parchment background colour and texture, soft lighting and the way the ground fades into the background. Do NOT copy the person, face, body, hair, clothing, tool or pose from the reference, and do NOT copy its single-figure composition: this image must show the six people described in this prompt, in the 3-by-2 grid.",
+      "prohibido": "Exactly six people, no more and no fewer, no children unless described. No text of any kind: no letters, words, names, captions, labels, numbers, inscriptions, logos, watermarks or signatures anywhere in the image. No borders, frames, dividing lines, panels, boxes, vignettes, ornaments or decorative elements. No cartoon, caricature or stylised look. No modern objects, no anachronisms and no elements from other civilizations or later periods."
     }
   },
 

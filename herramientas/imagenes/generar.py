@@ -87,9 +87,20 @@ def lista(s: str | None) -> list[str]:
 
 
 def sujetos_carpeta(cfg: dict) -> list[dict]:
+    """Lee las descripciones de la carpeta del perfil. Una línea «ETIQUETAS: a | b | c»
+    no va al prompt: son los rótulos que el script escribe después sobre la imagen."""
     carpeta = RAIZ / cfg["carpeta_sujetos"]
-    return [{"id": f.stem, "t": f.stem.replace("-", " ").capitalize(), "c": "sujeto", "e": None,
-             "texto": f.read_text(encoding="utf-8").strip()} for f in sorted(carpeta.glob("*.txt"))]
+    sujetos = []
+    for f in sorted(carpeta.glob("*.txt")):
+        lineas, etiquetas = [], []
+        for linea in f.read_text(encoding="utf-8").strip().splitlines():
+            if linea.upper().startswith("ETIQUETAS:"):
+                etiquetas = [e.strip() for e in linea.split(":", 1)[1].split("|") if e.strip()]
+            else:
+                lineas.append(linea)
+        sujetos.append({"id": f.stem, "t": f.stem.replace("-", " ").capitalize(), "c": "sujeto", "e": None,
+                        "texto": "\n".join(lineas).strip(), "etiquetas": etiquetas})
+    return sujetos
 
 
 def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
@@ -105,6 +116,13 @@ def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
         titulos = {i["id"]: i["t"] for i in cat.get("items", [])}
         for i in ids:
             sujetos[i]["t"] = titulos.get(i, sujetos[i]["t"])
+        rej = cfg.get("rejilla")
+        if rej:
+            n = rej["columnas"] * rej["filas"]
+            mal = [i for i in ids if len(sujetos[i]["etiquetas"]) != n]
+            if mal:
+                fallo(f"Cada descripción del perfil «{args.perfil}» necesita una línea "
+                      f"«ETIQUETAS:» con {n} rótulos separados por «|»: " + ", ".join(mal))
         return [sujetos[i] for i in ids]
     items = cat["items"]
     por_id = {i["id"]: i for i in items}
@@ -289,13 +307,47 @@ def ajustar_fondo(cfg: dict, im):
                  "final": "#%02X%02X%02X" % tuple(min(255, v) for v in final)}
 
 
-def a_webp(cfg: dict, png: bytes, destino: Path, mini: Path):
+def rotular(cfg: dict, im, etiquetas: list[str]):
+    """Escribe un rótulo breve y discreto bajo cada personaje de la rejilla
+    (de izquierda a derecha y de arriba abajo). Lo hace el script, no la IA,
+    para que el texto salga siempre bien escrito y se pueda traducir."""
+    from PIL import ImageDraw, ImageFont
+    rej, e = cfg["rejilla"], cfg["etiquetas"]
+    w, h = im.size
+    fuente = ImageFont.truetype(str(RAIZ / e["fuente"]), max(10, round(w * e["tamano"])))
+    try:
+        fuente.set_variation_by_name(e.get("peso", "Medium"))
+    except Exception:
+        pass
+    color = tuple(int(e["color"][i:i + 2], 16) for i in (1, 3, 5))
+    d = ImageDraw.Draw(im)
+    esp = round(w * e["tamano"] * e.get("espaciado", 0.12))
+    for k, texto in enumerate(etiquetas):
+        fila, col = divmod(k, rej["columnas"])
+        x = (col + 0.5) * w / rej["columnas"]
+        y = e["y_filas"][fila] * h
+        texto = texto.upper() if e.get("mayusculas", True) else texto
+        anchos = [d.textlength(c, font=fuente) for c in texto]
+        total = sum(anchos) + esp * (len(texto) - 1)
+        cx = x - total / 2
+        for c, a in zip(texto, anchos):
+            d.text((cx, y), c, font=fuente, fill=color, anchor="lm")
+            cx += a + esp
+    return im
+
+
+def a_webp(cfg: dict, png: bytes, destino: Path, mini: Path, etiquetas: list[str] | None = None):
     from PIL import Image, ImageOps
     s = cfg["salida"]
     im = Image.open(io.BytesIO(png)).convert("RGB")
     im, fondo = ajustar_fondo(cfg, im)
     grande = ImageOps.fit(im, (s["ancho"], s["alto"]), Image.LANCZOS, centering=(0.5, 0.45))
     destino.parent.mkdir(parents=True, exist_ok=True)
+    if etiquetas and cfg.get("rejilla"):
+        # Copia sin rótulos (para revisar la imagen limpia o rotularla en otro idioma).
+        grande.save(destino.with_name(destino.stem + "-sin-rotulos.webp"), "WEBP",
+                    quality=s["calidad_webp"], method=6)
+        grande = rotular(cfg, grande.copy(), etiquetas)
     grande.save(destino, "WEBP", quality=s["calidad_webp"], method=6)
     ImageOps.fit(im, (s["mini_ancho"], s["mini_alto"]), Image.LANCZOS, centering=(0.5, 0.45)).save(
         mini, "WEBP", quality=s["calidad_webp_mini"], method=6)
@@ -451,7 +503,7 @@ def main():
 
         ruta = rev / "revision" / carpeta / f"{iid}.webp"
         mini = rev / "revision" / carpeta / f"{iid}-mini.webp"
-        fondo = a_webp(cfg, png, ruta, mini)
+        fondo = a_webp(cfg, png, ruta, mini, it.get("etiquetas"))
         (rev / "revision" / "prompts" / args.perfil).mkdir(parents=True, exist_ok=True)
         (rev / "revision" / "prompts" / args.perfil / f"{iid}.txt").write_text(prompt + "\n", encoding="utf-8")
 
@@ -459,6 +511,7 @@ def main():
         manif[iid] = {
             "estado": "pendiente", "titulo": it["t"], "categoria": it["c"], "epoca": it["e"],
             "archivo": f"{carpeta}/{iid}.webp", "mini": f"{carpeta}/{iid}-mini.webp", "fondo": fondo,
+            **({"rotulos": it["etiquetas"]} if it.get("etiquetas") else {}),
             "modelo": cfg["modelo"], "calidad": args.calidad, "referencias": refs,
             "prompt_sha": sha, "coste_usd": round(coste, 4), "fecha": ahora,
             "kb": round(ruta.stat().st_size / 1024, 1),
