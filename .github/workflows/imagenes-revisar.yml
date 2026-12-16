@@ -1,0 +1,64 @@
+name: Imágenes · revisar y publicar
+
+# Paso manual y separado: solo aquí una imagen pasa de la rama de revisión
+# a la web. No usa la clave de OpenAI.
+on:
+  workflow_dispatch:
+    inputs:
+      aprobar:
+        description: "Ids a publicar en la web (separados por comas)"
+        required: false
+      rechazar:
+        description: "Ids a rechazar (se podrán regenerar nombrándolos)"
+        required: false
+      confirmar:
+        description: "Escribe PUBLICAR para confirmar la publicación"
+        required: false
+      reemplazar:
+        description: "Escribe REEMPLAZAR si alguna ya estaba publicada"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: imagenes-generar   # nunca a la vez que una generación
+  cancel-in-progress: false
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      RAMA_REVISION: imagenes-revision
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Aplicar decisión
+        env:
+          IN_APROBAR: ${{ inputs.aprobar }}
+          IN_RECHAZAR: ${{ inputs.rechazar }}
+          IN_CONFIRMAR: ${{ inputs.confirmar }}
+          IN_REEMPLAZAR: ${{ inputs.reemplazar }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q --depth=1 origin "$RAMA_REVISION"
+          git worktree add -q "$RUNNER_TEMP/revision" FETCH_HEAD
+          python herramientas/imagenes/revisar.py --revision "$RUNNER_TEMP/revision" \
+            --aprobar "$IN_APROBAR" --rechazar "$IN_RECHAZAR" \
+            --confirmar "$IN_CONFIRMAR" --reemplazar "$IN_REEMPLAZAR"
+          git -C "$RUNNER_TEMP/revision" add -A revision
+          git -C "$RUNNER_TEMP/revision" diff --cached --quiet || {
+            git -C "$RUNNER_TEMP/revision" commit -q -m "Revisión de imágenes"
+            git -C "$RUNNER_TEMP/revision" push -q origin "HEAD:$RAMA_REVISION"
+          }
+          git add -A img/fichas
+          git diff --cached --quiet || {
+            git commit -q -m "Publicar imágenes de fichas: $IN_APROBAR"
+            git push -q origin "HEAD:${{ github.event.repository.default_branch }}"
+          }
