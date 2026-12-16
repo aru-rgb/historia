@@ -95,6 +95,7 @@ Escena realista y cinematográfica 16:9 de una sola unidad en su formación, vis
 ### Diseño C · esquema de organización (sin OpenAI)
 Diagrama enciclopédico de la estructura del ejército sobre pergamino, dibujado **por completo por código** (`diagrama.py`): niveles de mayor a menor, efectivos, mando, composición, notas y fuentes, con figuras de soldados en miniatura. Así textos y cifras son exactos y traducibles.
 - Datos en `organizacion/<id>.json`. Una cifra dudosa lleva `"seguro": false` (se pinta en color secundario) y se escribe con «c.» o «unos»; Outfit no tiene el signo «≈».
-- Miniaturas: el campo `figura` acepta una imagen aprobada de «guerreros» o «unidades»; el script recorta la figura del pergamino. Sin ella usa una silueta neutra provisional.
+- Figuras: siluetas planas y sencillas, dibujadas por código. Todas parten de la misma silueta de soldado y **cuanto más alto el rango, más atributos** (cresta, capa, penacho, fajín, grebas, insignias). Siluetas disponibles: `soldado`, `decano`, `tesserario`, `optio`, `signifero`, `centurion`, `aquilifero`, `tribuno`, `prefecto`, `legado` (tabla `RANGOS` en `diagrama.py`; para otras civilizaciones se añaden sus rangos ahí).
+- Cada nivel lleva sus `mandos` (siluetas con su cargo debajo) y su composición: `subunidades` (fichas compactas, p. ej. 10 × cohorte) o, en el nivel más bajo, `soldados` (siluetas sueltas).
 - Dibujar: `python herramientas/imagenes/diagrama.py legion-romana-alto-imperio` → `img/organizacion/legion-romana-alto-imperio.webp`.
 - Ejemplo: `legion-romana-alto-imperio` (no se hace el de Sumer: no hay datos fiables de su organización).
