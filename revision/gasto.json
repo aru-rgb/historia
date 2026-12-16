@@ -1,0 +1,29 @@
+{
+ "meses": {
+  "2026-12": {
+   "usd": 0.18,
+   "imagenes": 1
+  }
+ },
+ "historial": [
+  {
+   "fecha": "2026-12-16T18:27:42Z",
+   "perfil": "guerreros",
+   "id": "guerrero-sumerio",
+   "usd": 0.18,
+   "usage": {
+    "input_tokens": 2142,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 606
+    },
+    "output_tokens": 5488,
+    "output_tokens_details": {
+     "image_tokens": 5488,
+     "text_tokens": 0
+    },
+    "total_tokens": 7630
+   }
+  }
+ ]
+}

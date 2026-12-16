@@ -1,0 +1,23 @@
+{
+ "guerrero-sumerio": {
+  "estado": "pendiente",
+  "titulo": "Guerrero sumerio",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/guerreros/guerrero-sumerio.webp",
+  "mini": "img/guerreros/guerrero-sumerio-mini.webp",
+  "fondo": {
+   "medido": "#DFC094",
+   "final": "#E9C8A0"
+  },
+  "modelo": "gpt-image-2",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerrero-referencia.webp"
+  ],
+  "prompt_sha": "62527ab87a694a72",
+  "coste_usd": 0.18,
+  "fecha": "2026-12-16T18:27:42Z",
+  "kb": 161.0
+ }
+}
