@@ -5,6 +5,11 @@ name: Imágenes · revisar y publicar
 on:
   workflow_dispatch:
     inputs:
+      perfil:
+        description: "Tipo de imagen"
+        type: choice
+        options: [fichas, guerreros]
+        default: fichas
       aprobar:
         description: "Ids a publicar en la web (separados por comas)"
         required: false
@@ -40,6 +45,7 @@ jobs:
           python-version: "3.12"
       - name: Aplicar decisión
         env:
+          IN_PERFIL: ${{ inputs.perfil }}
           IN_APROBAR: ${{ inputs.aprobar }}
           IN_RECHAZAR: ${{ inputs.rechazar }}
           IN_CONFIRMAR: ${{ inputs.confirmar }}
@@ -49,7 +55,7 @@ jobs:
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch -q --depth=1 origin "$RAMA_REVISION"
           git worktree add -q "$RUNNER_TEMP/revision" FETCH_HEAD
-          python herramientas/imagenes/revisar.py --revision "$RUNNER_TEMP/revision" \
+          python herramientas/imagenes/revisar.py --revision "$RUNNER_TEMP/revision" --perfil "$IN_PERFIL" \
             --aprobar "$IN_APROBAR" --rechazar "$IN_RECHAZAR" \
             --confirmar "$IN_CONFIRMAR" --reemplazar "$IN_REEMPLAZAR"
           git -C "$RUNNER_TEMP/revision" add -A revision
@@ -57,7 +63,7 @@ jobs:
             git -C "$RUNNER_TEMP/revision" commit -q -m "Revisión de imágenes"
             git -C "$RUNNER_TEMP/revision" push -q origin "HEAD:$RAMA_REVISION"
           }
-          git add -A img/fichas
+          git add -A img
           git diff --cached --quiet || {
             git commit -q -m "Publicar imágenes de fichas: $IN_APROBAR"
             git push -q origin "HEAD:${{ github.event.repository.default_branch }}"
