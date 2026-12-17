@@ -33,9 +33,9 @@ on:
         default: "0.50"
         required: true
       calidad:
-        description: "Calidad. «defecto» = high (alta) en todos los perfiles; low o medium solo para pruebas baratas"
+        description: "Calidad. «defecto» = high (alta) en todos los perfiles; low o medium solo para pruebas baratas; xhigh, más detalle (coste estimado provisional)"
         type: choice
-        options: [defecto, low, medium, high]
+        options: [defecto, low, medium, high, xhigh]
         default: defecto
       referencias:
         description: "Opcional: imágenes del repo que se suman a las referencias fijas del perfil (p. ej. img/portada/p02.webp). Para mantener la coherencia con una imagen aprobada del mismo lugar, usa la línea COHERENCIA: en la ficha"

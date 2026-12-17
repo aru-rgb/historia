@@ -502,7 +502,7 @@ def main():
     ap.add_argument("--texto", default="")
     ap.add_argument("--max", type=int, default=1)
     ap.add_argument("--presupuesto", type=float, default=None)
-    ap.add_argument("--calidad", choices=["defecto", "low", "medium", "high"], default="defecto")
+    ap.add_argument("--calidad", choices=["defecto", "low", "medium", "high", "xhigh"], default="defecto")
     ap.add_argument("--referencias", default="")
     ap.add_argument("--reemplazar", default="")
     ap.add_argument("--simulacion", action="store_true")

@@ -35,8 +35,8 @@
     "imagen_entrada": 8.0,
     "imagen_salida": 30.0
   },
-  "_estimacion_nota": "Tarifas oficiales de gpt-image-2.6-sunburst (precios por millón de tokens, diciembre de 2026): texto 5 USD, imagen de entrada 8 USD, imagen de salida 30 USD. OpenAI no publica tokens por imagen fuera de su calculadora; según ella, 1024x1024 consume unos 824 (low), 1.433 (medium) y 1.756 (high) tokens de salida. Aquí se escalan por megapíxel (estimación prudente: las imágenes apaisadas consumen algo menos) y cada referencia se cuenta como unos 1.600 tokens de entrada. El coste real se calcula después con los tokens que devuelve OpenAI.",
-  "tokens_salida_por_megapixel": {"low": 786, "medium": 1367, "high": 1675},
+  "_estimacion_nota": "Tarifas oficiales de gpt-image-2.6-sunburst (precios por millón de tokens, diciembre de 2026): texto 5 USD, imagen de entrada 8 USD, imagen de salida 30 USD. OpenAI no publica tokens por imagen fuera de su calculadora; según ella, 1024x1024 consume unos 824 (low), 1.433 (medium) y 1.756 (high) tokens de salida. Para xhigh no hay cifra pública: se supone provisionalmente el doble que high, hasta conocer el consumo real. Aquí se escalan por megapíxel (estimación prudente: las imágenes apaisadas consumen algo menos) y cada referencia se cuenta como unos 1.600 tokens de entrada. El coste real se calcula después con los tokens que devuelve OpenAI.",
+  "tokens_salida_por_megapixel": {"low": 786, "medium": 1367, "high": 1675, "xhigh": 3350},
   "tokens_por_referencia": 1600,
   "margen_estimacion": 1.5,
 
