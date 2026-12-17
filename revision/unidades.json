@@ -7,7 +7,7 @@
   "archivo": "img/unidades/ejercito-sumerio.webp",
   "mini": "img/unidades/ejercito-sumerio-mini.webp",
   "fondo": {
-   "medido": "#EAC297",
+   "medido": "#EAC498",
    "final": "#E9C8A1"
   },
   "rotulos": [
@@ -17,15 +17,15 @@
    "Rey en campaña"
   ],
   "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
+  "calidad": "xhigh",
   "complejidad": "high",
   "tamano": "2048x1152",
   "referencias": [
    "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
   ],
-  "prompt_sha": "b76bf0032b04fa08",
-  "coste_usd": 0.0596,
-  "fecha": "2026-12-17T05:16:39Z",
-  "kb": 422.2
+  "prompt_sha": "2eb14eb5b75d4bb7",
+  "coste_usd": 0.0935,
+  "fecha": "2026-12-17T07:21:52Z",
+  "kb": 432.7
  }
 }
