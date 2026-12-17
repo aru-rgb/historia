@@ -480,7 +480,7 @@ def main():
     if cfg.get("solo_codigo"):
         fallo(f"El perfil «{args.perfil}» no usa OpenAI: se dibuja con herramientas/imagenes/diagrama.py.")
     if args.calidad == "defecto":
-        args.calidad = cfg.get("calidad_por_defecto", "medium")
+        args.calidad = cfg.get("calidad_por_defecto", "high")
     carpeta = cfg["carpeta_publicadas"]
     cat = json.loads((RAIZ / "catalog.json").read_text(encoding="utf-8"))
     rev = Path(args.revision)

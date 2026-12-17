@@ -7,25 +7,25 @@ on:
   workflow_dispatch:
     inputs:
       perfil:
-        description: "Tipo de imagen: fichas (escenas 16:9), guerreros (figura 2:3 sobre pergamino), gobernantes (medio cuerpo 2:3, fondo contextual), poblacion (6 clases sociales rotuladas), armas (objeto aislado), unidades (soldados en fila, rotulados), formacion (unidad en formación, 16:9), vehiculos (vehículo aislado), vehiculos_uso (vehículo en uso, 16:9), despiece (despiece técnico sin texto), arquitectura (arq_ciudad, arq_edificio, arq_seccion, arq_interior, arq_calle), paisajes (pais_natural, pais_aereo, pais_habitado), escenas (esc_*), batallas (bat_*), vida cotidiana (vida_*), religión (rel_*) e inventos (inv_*)"
+        description: "Perfil (diseño) del manual de identidad visual; qué es cada uno en herramientas/imagenes/LEEME.md. Todos generan en calidad alta. «fichas» es el perfil anterior al manual"
         type: choice
         options: [fichas, guerreros, gobernantes, poblacion, armas, unidades, formacion, vehiculos, vehiculos_uso, despiece, arq_ciudad, arq_edificio, arq_seccion, arq_interior, arq_calle, pais_natural, pais_aereo, pais_habitado, esc_acontecimiento, esc_politica, esc_transformacion, esc_crisis, bat_panoramica, bat_primera_linea, bat_comandantes, bat_terreno, vida_familiar, vida_oficios, vida_comercio, vida_alimentacion, vida_ocio, vida_agricultura, rel_dioses, rel_panteon, rel_rituales, rel_sacerdotes, rel_mitos, rel_objetos, rel_funerarias, inv_individual, inv_uso, inv_despiece, inv_evolucion, inv_fabricacion, inv_ciencia, inv_escritura]
-        default: fichas
+        default: guerreros
       ids:
-        description: "Ids separados por comas: fichas de catalog.json (p. ej. sumer) o, en guerreros, archivos de herramientas/imagenes/guerreros (p. ej. guerrero-sumerio)"
-        default: "sumer"
+        description: "Obligatorio en modo muestras (máximo 3, separados por comas): nombre de la ficha sin .txt en la carpeta del perfil (p. ej. guerrero-sumerio, zigurat-de-ur). En «fichas», ids de catalog.json"
+        default: ""
         required: false
       civilizacion:
-        description: "O bien: civilización (id o nombre, p. ej. sumer, antiguo-egipto). Incluye sus fichas relacionadas"
+        description: "Solo perfil «fichas» y fuera del modo muestras: civilización (id o nombre). Los perfiles del manual se eligen por ids"
         required: false
       epoca:
-        description: "Época (número 0-16 o nombre, p. ej. 'Edad del Bronce')"
+        description: "Solo perfil «fichas»: época (número 0-16 o nombre)"
         required: false
       categoria:
-        description: "Categoría: civ, ciu, per, acc, din, rel (varias con comas)"
+        description: "Solo perfil «fichas»: categoría del catálogo (civ, ciu, per, acc, din, rel)"
         required: false
       max_imagenes:
-        description: "Máximo de imágenes en esta ejecución (limitado por config.json)"
+        description: "Máximo de imágenes en esta ejecución. Mientras la generación masiva esté desactivada, config.json lo limita a 1"
         default: "1"
         required: true
       presupuesto_usd:
@@ -33,18 +33,18 @@ on:
         default: "0.50"
         required: true
       calidad:
-        description: "Calidad (defecto: medium en fichas, high en guerreros)"
+        description: "Calidad. «defecto» = high (alta) en todos los perfiles; low o medium solo para pruebas baratas"
         type: choice
         options: [defecto, low, medium, high]
         default: defecto
       referencias:
-        description: "Opcional: imágenes del repo como referencia de estilo (p. ej. img/portada/p02.webp)"
+        description: "Opcional: imágenes del repo que se suman a las referencias fijas del perfil (p. ej. img/portada/p02.webp). Para mantener la coherencia con una imagen aprobada del mismo lugar, usa la línea COHERENCIA: en la ficha"
         required: false
       reemplazar:
-        description: "Para sustituir una imagen existente escribe REEMPLAZAR (solo con ids)"
+        description: "Para volver a generar una imagen que ya existe (en revisión o publicada) escribe REEMPLAZAR; solo con ids"
         required: false
       simulacion:
-        description: "Simulación: muestra prompt y coste sin llamar a OpenAI"
+        description: "Simulación: muestra el prompt completo, el tamaño y el coste estimado sin llamar a OpenAI (no gasta créditos)"
         type: boolean
         default: true
 

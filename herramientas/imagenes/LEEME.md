@@ -4,6 +4,10 @@
 >
 > **Prompts listos para OpenAI:** `python herramientas/imagenes/exportar_prompts.py` escribe en `prompts/<categoría>/<diseño>/<id>.txt` el prompt final de cada ficha preparada, exactamente como se enviaría, con su perfil, tamaño y referencias. No genera nada.
 >
+> **Calidad:** todos los perfiles generan en calidad alta (`high`) por defecto, también el perfil anterior «fichas». `low` o `medium` solo se eligen a mano en el flujo, para pruebas baratas.
+>
+> **Comprobación del manual:** `python herramientas/imagenes/comprobar_manual.py` revisa los 48 diseños contra lo aprobado (formato, fondo, referencia, sin texto, rótulos por código, márgenes, documentación, composiciones, rasgos propios), simula la ficha de ejemplo de cada perfil y confirma que el sistema sigue en modo muestras sin generación masiva. No gasta nada. Conviene ejecutarlo tras cualquier cambio en `config.json`.
+>
 > Para pasar a la generación definitiva hay que cambiar a mano `"modo": "definitivo"` en `config.json`, **solo con permiso expreso**. Entonces aprobar publica en `img/`, y «promover» publica una imagen de prueba que siga en la rama de revisión, sin regenerarla, siempre con aprobación expresa.
 
 Todo se maneja desde la pestaña **Actions** del repositorio. La clave vive solo en el secreto `OPENAI_API_KEY`; no aparece en el código ni en los registros (el script además tapa cualquier texto que se parezca a una clave).
