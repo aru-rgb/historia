@@ -1,5 +1,5 @@
 # Batalla de Qadesh: el ataque de los carros hititas
-# perfil: bat_panoramica · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# perfil: bat_panoramica · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mixto
 # composición: oblicua

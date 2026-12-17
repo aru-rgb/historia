@@ -1,5 +1,5 @@
 # Ejército sumerio (Dinástico Arcaico III)
-# perfil: unidades · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# perfil: unidades · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 2048x1152
 # referencias: herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp
 # rótulos que añade el código (no van en el prompt): Lancero con capa | Infante de falange | Soldado de carro | Rey en campaña
 

@@ -169,6 +169,8 @@ def comprobar(spec):
             for k, val in actual.items():
                 if par.get(k) != val:
                     fallos.append(f"validado con {k}={par.get(k)}, ahora {val}")
+            if par.get("rotulos_y_filas") and p.get("etiquetas", {}).get("y_filas") != par["rotulos_y_filas"]:
+                fallos.append("ha cambiado la posición de los rótulos validada")
             if par.get("tamano") not in tamanos(p):
                 fallos.append(f"validado a {par.get('tamano')}, que ya no es un tamaño del perfil")
             if v.get("referencia_definitiva") and v["referencia_definitiva"] not in p.get("referencias_fijas", []):

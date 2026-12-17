@@ -408,6 +408,50 @@
         "total": 5323
       },
       "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "poblacion": {
+      "categoria": "03 Población civil",
+      "diseno": "Clases sociales (rejilla 3×2)",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario como referencia de la categoría Población civil.",
+      "imagen_validada": {
+        "id": "sumer",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/03-poblacion-civil/sumer.webp",
+        "mini": "validadas/03-poblacion-civil/sumer-mini.webp",
+        "sin_rotulos": "validadas/03-poblacion-civil/sumer-sin-rotulos.webp",
+        "copia_como_referencia": "herramientas/imagenes/referencias/poblacion-validada-sumer-sin-rotulos.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/03-poblacion-civil/sumer.prompt.txt",
+      "prompt_sha": "1e165413091bc92e",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "1280x1920",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ],
+        "rotulos_y_filas": [
+          0.478,
+          0.968
+        ]
+      },
+      "rotulos": "Recolocados después de generar, sin regenerar, a y = 0,478 y 0,968 (en el hueco bajo los pies). Esa posición queda fijada en el perfil.",
+      "coste_real_usd": 0.1103,
+      "tokens": {
+        "texto_entrada": 1209,
+        "imagen_entrada": 1536,
+        "imagen_salida": 3067,
+        "total": 5812
+      },
+      "referencia_definitiva": "herramientas/imagenes/referencias/poblacion-validada-sumer-sin-rotulos.webp",
+      "aviso_rigor": "La vestimenta se aleja algo de las fuentes históricas, sobre todo por la cobertura del torso: en el arte sumerio muchos hombres aparecen con el torso descubierto y la dama noble con el hombro derecho descubierto. Se describió así para pasar el filtro de seguridad de OpenAI. Revisable en futuras mejoras.",
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
     }
   }
 }
