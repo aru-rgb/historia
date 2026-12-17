@@ -7,20 +7,20 @@
   "archivo": "img/inv-escritura/arco-de-tito.webp",
   "mini": "img/inv-escritura/arco-de-tito-mini.webp",
   "fondo": {
-   "medido": "#E6BE8F",
-   "final": "#E9C89A"
+   "medido": "#E9C191",
+   "final": "#E9C89D"
   },
   "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
+  "calidad": "xhigh",
   "complejidad": "high",
   "tamano": "1920x1280",
   "referencias": [
    "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
   ],
   "documentacion": "documentado",
-  "prompt_sha": "9842adf74ab3ffc4",
-  "coste_usd": 0.067,
-  "fecha": "2026-12-17T17:47:55Z",
-  "kb": 402.6
+  "prompt_sha": "038db8beff215b84",
+  "coste_usd": 0.1079,
+  "fecha": "2026-12-17T18:17:52Z",
+  "kb": 346.6
  }
 }
