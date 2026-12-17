@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 1.716,
-   "imagenes": 22
+   "usd": 1.8263,
+   "imagenes": 23
   }
  },
  "historial": [
@@ -422,6 +422,25 @@
      "text_tokens": 0
     },
     "total_tokens": 5323
+   }
+  },
+  {
+   "fecha": "2026-12-17T07:53:56Z",
+   "perfil": "poblacion",
+   "id": "sumer",
+   "usd": 0.1103,
+   "usage": {
+    "input_tokens": 2745,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 1209
+    },
+    "output_tokens": 3067,
+    "output_tokens_details": {
+     "image_tokens": 3067,
+     "text_tokens": 0
+    },
+    "total_tokens": 5812
    }
   }
  ]

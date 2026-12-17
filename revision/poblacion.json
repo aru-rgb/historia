@@ -1,0 +1,33 @@
+{
+ "sumer": {
+  "estado": "pendiente",
+  "titulo": "Civilización sumeria",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/poblacion/sumer.webp",
+  "mini": "img/poblacion/sumer-mini.webp",
+  "fondo": {
+   "medido": "#E5BF95",
+   "final": "#E9C8A1"
+  },
+  "rotulos": [
+   "Rey",
+   "Sacerdote",
+   "Dama noble",
+   "Escriba",
+   "Campesino",
+   "Mujer del pueblo"
+  ],
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "1280x1920",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "1e165413091bc92e",
+  "coste_usd": 0.1103,
+  "fecha": "2026-12-17T07:53:56Z",
+  "kb": 435.1
+ }
+}
