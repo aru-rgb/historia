@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.4385,
-   "imagenes": 35
+   "usd": 2.484,
+   "imagenes": 36
   }
  },
  "historial": [
@@ -669,6 +669,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2004
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:21:59Z",
+   "perfil": "bat_primera_linea",
+   "id": "maraton",
+   "usd": 0.0455,
+   "usage": {
+    "input_tokens": 615,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 615
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2028
    }
   }
  ]
