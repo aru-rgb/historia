@@ -216,8 +216,8 @@ def main():
     texto(d, (M, yp), "Fuentes: " + datos.get("fuentes", ""), f_pq, c_sec, W - 2 * M)
 
     final = lienzo.resize((W, H), Image.LANCZOS).convert("RGB")
-    if cfg.get("modo", "muestras") == "muestras":   # pruebas: nunca a img/
-        defecto = RAIZ / "muestras" / cfg["rutas_muestras"]["organizacion"] / f"{a.id}.webp"
+    if cfg.get("modo", "muestras") == "muestras":   # pruebas: vista previa local, no se sube
+        defecto = RAIZ / "vista-previa" / cfg["rutas_muestras"]["organizacion"] / f"{a.id}.webp"
     else:
         defecto = RAIZ / cfg["perfiles"]["organizacion"]["carpeta_publicadas"] / f"{a.id}.webp"
     salida = Path(a.salida) if a.salida else defecto

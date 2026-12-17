@@ -163,10 +163,10 @@ def main():
         sys.exit(f"No encuentro la imagen {origen}. Si aún está en revisión, pásala con --imagen.")
     cfg = json.loads((DIR / "config.json").read_text(encoding="utf-8"))
     if cfg.get("modo", "muestras") == "muestras":
-        # pruebas de identidad visual: nunca a img/ (se guardan en la rama de revisión, muestras/)
+        # pruebas de identidad visual: vista previa local, nunca se sube ni va a img/
         perfil = {"despiece": "despiece", "arq_seccion": "arq_seccion"}.get(a.datos, "equipamiento")
         sufijo = "" if perfil == "equipamiento" else "-rotulado"
-        base = RAIZ / "muestras" / cfg["rutas_muestras"][perfil]
+        base = RAIZ / "vista-previa" / cfg["rutas_muestras"][perfil]
         salida = Path(a.salida) if a.salida else base / f"{a.id}{sufijo}.webp"
     else:
         carpeta_salida = {"equipamiento": "equipamiento", "despiece": "despiece-rotulado",

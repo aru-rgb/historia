@@ -2,15 +2,15 @@
 """Revisa las imágenes de la rama de revisión según el modo de config.json.
 
 Modo «muestras» (el actual, mientras se define la identidad visual):
-  · Aprobar NO publica. Copia la imagen (y su miniatura y su versión sin rótulos)
-    a muestras/<categoría>/<diseño>/ de la rama de revisión y la apunta en
-    muestras/indice.json como muestra de referencia aprobada.
+  · Aprobar NO publica y NO guarda ninguna imagen. Guarda solo el prompt aprobado
+    en prompts-aprobados/<categoría>/<diseño>/<id>.txt de la rama de revisión y lo
+    apunta en prompts-aprobados/indice.json, para usarlo después con OpenAI.
   · Nada se copia a img/ ni a la rama principal.
 
 Modo «definitivo» (solo cuando se autorice expresamente, cambiando config.json):
   · Aprobar publica en img/ de la rama principal, como antes.
-  · Promover publica una muestra ya aprobada sin volver a generarla (ahorra
-    créditos). Exige escribir PUBLICAR.
+  · Promover publica una imagen de prueba que siga en la rama de revisión sin
+    volver a generarla (ahorra créditos). Exige escribir PUBLICAR y aprobación expresa.
 
 Rechazar solo marca la imagen como rechazada. Nunca sobrescribe una imagen ya
 publicada salvo que se escriba REEMPLAZAR.
@@ -73,7 +73,7 @@ def main():
     rev = rev_raiz / "revision"
     manif_p = rev / f"{a.perfil}.json"
     manif = leer(manif_p, {})
-    indice_p = rev_raiz / "muestras" / "indice.json"
+    indice_p = rev_raiz / "prompts-aprobados" / "indice.json"
     indice = leer(indice_p, {})
     pub_p = RAIZ / cfg["carpeta_publicadas"] / f"{a.perfil}.json"
     pub = leer(pub_p, {})
@@ -95,41 +95,28 @@ def main():
     for iid in aprobar:
         m = manif[iid]
         if modo == "muestras":
-            destino = Path("muestras") / ruta_muestra
-            (rev_raiz / destino).mkdir(parents=True, exist_ok=True)
-            copiados = []
-            for clave in ("archivo", "mini"):
-                origen = rev / m[clave]
-                copiados.append(destino / origen.name)
-                shutil.copyfile(origen, rev_raiz / copiados[-1])
-            sin_rot = (rev / m["archivo"]).with_name(Path(m["archivo"]).stem + "-sin-rotulos.webp")
-            if sin_rot.exists():
-                shutil.copyfile(sin_rot, rev_raiz / destino / sin_rot.name)
+            destino = Path("prompts-aprobados") / ruta_muestra / f"{iid}.txt"
+            (rev_raiz / destino).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(rev / "prompts" / a.perfil / f"{iid}.txt", rev_raiz / destino)
             indice[f"{a.perfil}/{iid}"] = {
                 "perfil": a.perfil, "id": iid, "titulo": m.get("titulo", iid), "categoria": ruta_muestra,
-                "img": str(copiados[0]), "mini": str(copiados[1]), "origen": "openai",
-                "prompt": f"revision/prompts/{a.perfil}/{iid}.txt", "prompt_sha": m.get("prompt_sha"),
-                "modelo": m.get("modelo"), "calidad": m.get("calidad"), "coste_usd": m.get("coste_usd"),
-                "estado": "muestra aprobada", "reutilizable": "solo con aprobación expresa",
-                "fecha": ahora, "nota": a.nota}
-            m.update(estado="muestra", fecha_revision=ahora)
-            print(f"Guardada como muestra (no publicada): {iid} → {destino}")
+                "prompt": str(destino), "prompt_sha": m.get("prompt_sha"), "modelo": m.get("modelo"),
+                "calidad": m.get("calidad"), "referencias": m.get("referencias", []),
+                "estado": "prompt aprobado", "fecha": ahora, "nota": a.nota}
+            m.update(estado="prompt aprobado", fecha_revision=ahora)
+            print(f"Prompt aprobado y guardado (sin imagen, sin publicar): {iid} → {destino}")
         else:
             publicar(rev, m["archivo"], cfg, a.perfil, iid, pub, ahora, a.reemplazar.strip(), m["mini"])
             m.update(estado="aprobada", fecha_revision=ahora)
 
     for iid in promover:
-        clave = f"{a.perfil}/{iid}"
-        if clave not in indice or indice[clave]["estado"] != "muestra aprobada":
-            sys.exit(f"{clave} no es una muestra aprobada.")
-        publicar(rev_raiz, indice[clave]["img"], cfg, a.perfil, iid, pub, ahora, a.reemplazar.strip(),
-                 indice[clave].get("mini"))
-        indice[clave].update(estado="promovida a definitiva", fecha_promocion=ahora)
+        if iid not in manif or not (rev / manif[iid]["archivo"]).exists():
+            sys.exit(f"{iid}: no queda su imagen de prueba en la rama de revisión; hay que generarla.")
+        publicar(rev, manif[iid]["archivo"], cfg, a.perfil, iid, pub, ahora, a.reemplazar.strip(), manif[iid]["mini"])
+        manif[iid].update(estado="aprobada", fecha_revision=ahora)
 
     escribir(manif_p, manif)
     if modo == "muestras" and aprobar:
-        escribir(indice_p, dict(sorted(indice.items())))
-    if promover:
         escribir(indice_p, dict(sorted(indice.items())))
     if modo == "definitivo" and (aprobar or promover):
         escribir(pub_p, dict(sorted(pub.items())))

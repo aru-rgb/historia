@@ -1,0 +1,19 @@
+# Guerrero sumerio
+# perfil: guerreros · modelo: gpt-image-2 · calidad: high · tamaño: 1024x1536
+# referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
+
+Encyclopedic historical illustration, hyper-realistic, in the exact style of the attached reference image: a single full-body figure standing alone, centred, seen from head to bare or shod feet with a little margin above the head and below the feet, vertical 2:3 portrait. Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture. The ground is only hinted at: a thin patch of earth and a few small stones under the feet, softly fading into the background. Soft, natural, even light from the upper left with gentle shadows; no dramatic or coloured lighting. Maximum detail in anatomy, skin, hair, textiles, leather, metal and wood; every garment, weapon and piece of equipment must be historically accurate for the exact culture and date described below, based on archaeological evidence. Calm, natural, dignified pose, as in a museum reconstruction plate.
+
+Subject: a Sumerian infantry spearman of the city-state of Lagash or Ur, Early Dynastic III period, around 2500–2450 BC (the age of the Standard of Ur and the Stele of the Vultures), southern Mesopotamia.
+Appearance: man of about 30, olive-brown skin, dark eyes, strong but lean build, clean-shaven face and shaved head under the helmet.
+Equipment, as shown on the Standard of Ur and in the Royal Cemetery of Ur:
+- a close-fitting cast copper cap helmet, rounded, covering the ears and the back of the neck, tied under the chin with a leather strap, worn over a padded leather cap;
+- a heavy knee-length cloak of thick felt or leather fastened at the chest, sewn with rows of small round copper discs (a studded protective cape);
+- under it a "kaunakes" skirt of tufted sheep's wool reaching mid-calf, held by a plain belt;
+- in the right hand a long thrusting spear, taller than the man, with a leaf-shaped copper head and a wooden shaft; a short copper dagger with a crescent pommel in the belt;
+- barefoot.
+No shield, no chariot, no horse, no iron, no bronze-age Greek or Assyrian features.
+
+The attached image is the fixed style reference for this whole series: copy its rendering technique, parchment background colour and texture, soft lighting, full-body centred composition, framing and the way the ground fades into the background. Do NOT copy the person, face, body, hair, fur clothing, stone tool or pose from the reference: the figure must be the one described in this prompt.
+
+Only one person. No text, letters, numbers, captions, labels, logos, watermarks, signatures, borders, frames, vignettes, ornaments or decorative elements. No scenery, buildings, sky or other figures in the background. No modern objects, no anachronisms and no fantasy armour or weapons.

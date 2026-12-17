@@ -1,0 +1,28 @@
+# Sección del zigurat de Ur
+# perfil: arq_seccion · modelo: gpt-image-2 · calidad: high · tamaño: 1536x1024
+# referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
+
+Technical architectural encyclopedic illustration, hyper-realistic, of one historical building shown as a cut-away section: horizontal 3:2 format. A clean vertical transverse section (or a sectioned three-quarter perspective) through the building reveals its interior layout, rooms, courtyards, floors and stairs, wall thickness, foundations, materials and structural and construction systems (brick or stone courses, timber beams, roofing, drains), with the cut surfaces shown flat and slightly lighter so the section line is clear; furniture and historical objects in the rooms only where described. Composition ordered and readable, the building centred in the middle 60% of the width, leaving the left and right fifths of the image as EMPTY parchment (labels will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, flat and empty except for an extremely subtle paper texture; soft, even light from the upper left. Show ONLY the spaces and structures listed below; parts marked as hypothetical are drawn plainly, with the same technique and no extra invented detail; do not add rooms, floors, openings or structures that are not listed.
+
+Shared description of this place and period, common to every image of it in this series (follow it exactly, so that all the images are consistent):
+Building: the ziggurat of Nanna at Ur, built by Ur-Nammu and completed by Shulgi, around 2100 BC, as excavated by Leonard Woolley.
+Plan and size: a solid stepped tower on a rectangular plan of about 62 by 43 metres at the base, its corners oriented to the cardinal points; the first stage about 11 metres high.
+Construction: a solid core of sun-dried mud brick (no rooms inside), encased in a thick skin of baked brick laid in bitumen mortar, about 2.5 metres thick; the outer walls slope slightly inwards and are articulated by shallow buttresses; rows of narrow vertical slots (weeper holes) pierce the casing to drain the core.
+Stairs: three stairways of about one hundred steps each on the north-east face: a central stairway perpendicular to the facade and two side stairways running along the facade, all three meeting at a gateway at the top of the first stage.
+Upper stages: a second, smaller stage is partly preserved; the third stage and the shrine on top are not preserved and are hypothetical reconstructions.
+Colours: the brown and buff of baked brick and bitumen; no glazed bricks, no paint, no stone.
+
+Section: a vertical cut along the axis of the central stairway, seen in a slight three-quarter perspective from the north-east, showing:
+1. The solid mud-brick core, with its regular brick courses, filling the whole interior (no rooms).
+2. The thick outer casing of baked brick laid in bitumen, clearly distinct from the core in colour and texture, on the cut face.
+3. The weeper holes running through the casing.
+4. The slight inward slope of the outer walls and their shallow buttresses.
+5. The central stairway rising perpendicular to the facade, and one of the two side stairways along the facade, up to the gateway on top of the first stage.
+6. The second stage, partly preserved.
+7. The third stage and the small shrine on top, drawn plainly, as a hypothetical reconstruction.
+8. The foundation on the earlier mound and the surrounding terrace pavement.
+Nothing else: no interior rooms, tunnels, chambers or tombs inside the ziggurat.
+
+The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the building described in this prompt.
+
+No people. No text, letters, numbers, captions, labels, arrows, leader lines, dimension lines, callouts, scales, logos, watermarks or signatures: all annotation is added later by code. No borders, frames, grids or decorative elements. No invented spaces or structures, no anachronisms and no elements from other civilizations or later periods.

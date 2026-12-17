@@ -11,16 +11,16 @@ on:
         options: [fichas, guerreros, gobernantes, poblacion, armas, unidades, formacion, vehiculos, vehiculos_uso, despiece, arq_ciudad, arq_edificio, arq_seccion, arq_interior, arq_calle]
         default: fichas
       aprobar:
-        description: "Ids aprobados. En modo muestras se guardan como muestra (NO se publican); en modo definitivo se publican"
+        description: "Ids aprobados. En modo muestras solo se guarda su prompt (ni imagen ni publicación); en modo definitivo se publican"
         required: false
       rechazar:
         description: "Ids a rechazar (se podrán regenerar nombrándolos)"
         required: false
       promover:
-        description: "Solo modo definitivo: ids de muestras ya aprobadas que se publican sin regenerarlas"
+        description: "Solo modo definitivo y con aprobación expresa: ids de imágenes de prueba que se publican sin regenerarlas"
         required: false
       nota:
-        description: "Comentario de la revisión (se guarda con la muestra)"
+        description: "Comentario de la revisión (se guarda con el prompt aprobado)"
         required: false
       confirmar:
         description: "Solo modo definitivo: escribe PUBLICAR para confirmar la publicación"
@@ -66,7 +66,7 @@ jobs:
           python herramientas/imagenes/revisar.py --revision "$RUNNER_TEMP/revision" --perfil "$IN_PERFIL" \
             --aprobar "$IN_APROBAR" --rechazar "$IN_RECHAZAR" --promover "$IN_PROMOVER" --nota "$IN_NOTA" \
             --confirmar "$IN_CONFIRMAR" --reemplazar "$IN_REEMPLAZAR"
-          git -C "$RUNNER_TEMP/revision" add -A revision muestras 2>/dev/null || git -C "$RUNNER_TEMP/revision" add -A revision
+          git -C "$RUNNER_TEMP/revision" add -A revision prompts-aprobados 2>/dev/null || git -C "$RUNNER_TEMP/revision" add -A revision
           git -C "$RUNNER_TEMP/revision" diff --cached --quiet || {
             git -C "$RUNNER_TEMP/revision" commit -q -m "Revisión de imágenes"
             git -C "$RUNNER_TEMP/revision" push -q origin "HEAD:$RAMA_REVISION"

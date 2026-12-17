@@ -1,9 +1,10 @@
 # Imágenes de fichas con OpenAI
 
-> **Modo actual: «muestras».** Todo lo que se genera son pruebas para definir la identidad visual de HISTORIA. Aprobar una imagen **no la publica**: la guarda como muestra de referencia en la rama `imagenes-revision`, en `muestras/<categoría>/<diseño>/`, con su ficha en `muestras/indice.json`. Nada se copia a `img/` ni a la rama principal. El generador exige ids concretos (como máximo 3 por ejecución) y no admite la generación masiva. `anotar.py` y `diagrama.py` también guardan sus resultados en `muestras/`.
+> **Modo actual: «muestras».** Todo lo que se genera son pruebas para definir la identidad visual de HISTORIA. **No se guarda ninguna imagen como muestra ni se publica nada**: aprobar una prueba guarda solo su **prompt** en la rama `imagenes-revision`, en `prompts-aprobados/<categoría>/<diseño>/<id>.txt`, con su ficha en `prompts-aprobados/indice.json`. Nada se copia a `img/` ni a la rama principal. El generador exige ids concretos (máximo 3 por ejecución) y no admite la generación masiva. `anotar.py` y `diagrama.py` dejan sus resultados en `vista-previa/`, que no se sube.
 >
-> Para pasar a la generación definitiva hay que cambiar a mano `"modo": "definitivo"` en `config.json`, **solo con permiso expreso**. Entonces aprobar publica en `img/`, y el campo «promover» del flujo de revisión publica una muestra ya aprobada sin volver a generarla, para no gastar créditos.
-
+> **Prompts listos para OpenAI:** `python herramientas/imagenes/exportar_prompts.py` escribe en `prompts/<categoría>/<diseño>/<id>.txt` el prompt final de cada ficha preparada, exactamente como se enviaría, con su perfil, tamaño y referencias. No genera nada.
+>
+> Para pasar a la generación definitiva hay que cambiar a mano `"modo": "definitivo"` en `config.json`, **solo con permiso expreso**. Entonces aprobar publica en `img/`, y «promover» publica una imagen de prueba que siga en la rama de revisión, sin regenerarla, siempre con aprobación expresa.
 
 Todo se maneja desde la pestaña **Actions** del repositorio. La clave vive solo en el secreto `OPENAI_API_KEY`; no aparece en el código ni en los registros (el script además tapa cualquier texto que se parezca a una clave).
 
