@@ -1,0 +1,17 @@
+TITULO: Despiece del barco vikingo de Gokstad
+FORMATO: horizontal
+Vehicle: the Gokstad ship, a Viking ship built of oak around AD 890 and found in a burial mound at Gokstad (Vestfold, Norway) in 1880, now in the Viking Ship Museum, Oslo: about 23 m long and 5 m wide, clinker-built, in an exploded three-quarter view from the bow, port side, slightly above.
+Components to show, separated along their assembly axes and nothing else:
+1. Keel: the single long oak keel timber, shown at the bottom.
+2. Stem and stern posts: the two curved, carved posts that rise at each end, moved slightly outwards from the keel.
+3. Strakes: the overlapping planks of the hull (sixteen on each side), shown as a shell lifted slightly above the keel, with the rows of iron rivets that join them clearly visible along the overlaps.
+4. Frames: a row of curved oak ribs, moved upwards out of the hull.
+5. Crossbeams and floor: the transverse beams and loose floor planks, lifted above the frames.
+6. Mast step (kerling): the massive oak block that sits on the keel and holds the foot of the mast, shown above its place.
+7. Mast partner (mastfisk): the long block at deck level that supports the mast, lifted higher.
+8. Mast: the pine mast, partly preserved, standing above the partner.
+9. Steering oar: the large side rudder with its tiller, moved outwards from the starboard (right) side of the stern.
+10. Oars: a few of the long pine oars, laid beside the hull, and the round oar ports with their shutters in the top strake.
+11. Shields: a few of the round wooden shields painted yellow and black, moved outwards from the shield rack along the gunwale.
+The sail, yard and rigging are not preserved: show only a plain square sail of coarse wool cloth, drawn soberly and lightly, as a reconstruction.
+Do not show dragon heads, decks over the whole hull, cabins, anchors, nails or fittings that are not listed.

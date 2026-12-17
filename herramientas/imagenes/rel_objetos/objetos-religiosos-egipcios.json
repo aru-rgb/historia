@@ -1,0 +1,68 @@
+{
+  "_nota": "Nombres de la lámina de objetos religiosos (diseño F). punto = lugar exacto; punto null = sin marcar.",
+  "titulo": "Objetos religiosos del antiguo Egipto",
+  "imagen": "img/rel-objetos/objetos-religiosos-egipcios.webp",
+  "estilo": {
+    "columna_izq": [
+      0.02,
+      0.15
+    ],
+    "columna_der": [
+      0.85,
+      0.98
+    ],
+    "tamano": 0.0125
+  },
+  "elementos": [
+    {
+      "id": "ankh",
+      "nombre": "Anj, signo de la vida",
+      "lado": "izq",
+      "y": 0.2,
+      "punto": null
+    },
+    {
+      "id": "sistro",
+      "nombre": "Sistro de Hathor",
+      "lado": "izq",
+      "y": 0.4,
+      "punto": null
+    },
+    {
+      "id": "escarabeo",
+      "nombre": "Escarabeo del corazón",
+      "lado": "izq",
+      "y": 0.6,
+      "punto": null
+    },
+    {
+      "id": "udyat",
+      "nombre": "Ojo de Horus (udyat)",
+      "lado": "izq",
+      "y": 0.8,
+      "punto": null
+    },
+    {
+      "id": "canope",
+      "nombre": "Vaso canopo con cabeza de chacal (Duamutef)",
+      "lado": "der",
+      "y": 0.22,
+      "punto": null
+    },
+    {
+      "id": "ushebti",
+      "nombre": "Ushebti de fayenza",
+      "lado": "der",
+      "y": 0.47,
+      "punto": null
+    },
+    {
+      "id": "incensario",
+      "nombre": "Incensario en forma de brazo",
+      "lado": "der",
+      "y": 0.72,
+      "punto": null
+    }
+  ],
+  "medidas": []
+}

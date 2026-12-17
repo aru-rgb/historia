@@ -29,7 +29,8 @@ import anotar
 
 DIR = Path(__file__).resolve().parent
 RAIZ = DIR.parent.parent
-FUENTES = {"cuneiforme": DIR / "fuentes" / "NotoSansCuneiform-Regular.ttf"}
+FUENTES = {"cuneiforme": DIR / "fuentes" / "NotoSansCuneiform-Regular.ttf",
+           "latina": DIR / "fuentes" / "Cinzel-Medium.woff"}       # capitales romanas (OFL)
 
 
 def coeficientes(destino, origen):
@@ -113,7 +114,7 @@ def panel(im, datos, estilo):
         for l in anotar.partir(t, fnt, (x1 - x0) * w, d):
             d.text((x0 * w, y), l, font=fnt, fill=col, anchor="la")
             y += fnt.size * 1.3
-    escribir("TRANSLITERACIÓN Y TRADUCCIÓN", f_t, sec)
+    escribir(datos.get("titulo_panel", "TRANSLITERACIÓN Y TRADUCCIÓN"), f_t, sec)
     y += h * 0.01
     for i, t in enumerate(datos["transcripcion"], 1):
         escribir(f"{i}. {t['translit']}", f_i, color)

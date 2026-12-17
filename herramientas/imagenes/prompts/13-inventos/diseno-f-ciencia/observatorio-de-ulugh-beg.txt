@@ -1,0 +1,16 @@
+# El observatorio de Ulugh Beg en Samarcanda (c. 1430)
+# perfil: inv_ciencia · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# referencias: ninguna
+# documentación: mixto
+# composición: amplia
+
+Hyper-realistic, cinematic and immersive historical reconstruction of people practising a science or field of knowledge (astronomy, mathematics, medicine, engineering, navigation or another discipline) with the instruments, documents and knowledge available in their own time, in a horizontal 16:9 format: their workspace, instruments, documents and actions as described below, in the historical setting of the civilization. Composition: a wider view showing the whole space or setting and several people engaged in different related tasks. Light coherent with the place and its light sources, soft natural colours, realistic depth. Show only knowledge and instruments that existed then. Any writing on tablets, papyri or documents is small, seen from a distance and indistinct (close-up writing is never drawn by the AI: authentic texts are added only in the writing design). Every material, component, mechanism and technique must be historically accurate for the exact culture and date described below, based on surviving objects, archaeology, images and texts; do not add any part, mechanism or capability that is not described, and do not attribute the invention to the wrong people or period. 
+
+Science: astronomers at work in the observatory built by the Timurid ruler and astronomer Ulugh Beg in Samarkand (today Uzbekistan) around 1424–1429, where the star catalogue of the Zij-i Sultani was compiled, measuring the positions of about a thousand stars.
+Documented (follow it): the great meridian arc (the Fakhri sextant), a huge curved stone track about 40 m in radius, sunk deep into a trench cut in the rock along the north–south line, lined with polished marble and with two parallel rails and fine marks of the degrees along it (only lines, no numerals); astronomers in long robes and turbans moving along the curved steps beside the arc, one sighting through a small sighting device, another taking notes on paper, a third holding a small brass astrolabe.
+Reconstructed (keep generic): the round building of glazed brick around the arc (only its lower walls are preserved), the opening in the roof along the meridian through which the sky and the light enter; Ulugh Beg himself, in a rich robe and tall turban, watching; brass instruments, books and a low table; a dawn or night sky glimpsed above.
+No telescopes, no European dress, no readable writing, no modern instruments.
+
+The activity is documented, but many visual details are reconstructions: keep them plausible, sober and generic, based on archaeology and reasonable ethnographic comparison, and add nothing specific that is not described.
+
+No text, letters, numbers, captions, labels, logos, watermarks, signatures, borders or frames. No readable writing on documents, no instruments or knowledge from later periods. No modern materials (plastic, rubber, steel, glass, paint where it did not exist), no anachronisms, no fantasy, no cartoon or stylised look. 

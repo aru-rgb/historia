@@ -1,0 +1,61 @@
+{
+  "_nota": "Diseño G (escritura). Las letras se graban por código desde «superficies» con capitales romanas (fuente Cinzel, OFL), que imitan la capital cuadrada pero no reproducen exactamente las letras del arco. esquinas = cuatro esquinas del campo epigráfico en la imagen ya generada (sup. izq., sup. der., inf. der., inf. izq.).",
+  "titulo": "La inscripción del arco de Tito",
+  "imagen": "img/inv-escritura/arco-de-tito.webp",
+  "verificado": true,
+  "titulo_panel": "TEXTO LATINO Y TRADUCCIÓN",
+  "edicion": "CIL VI 945. Arco de Tito, cara oriental del ático, Roma (81-82 d. C.).",
+  "estilo": {
+    "panel_x": [
+      0.8,
+      0.975
+    ],
+    "panel_y": 0.1,
+    "columna_izq": [
+      0.02,
+      0.16
+    ],
+    "columna_der": [
+      0.8,
+      0.975
+    ],
+    "tamano": 0.0115
+  },
+  "superficies": [
+    {
+      "id": "campo",
+      "fuente": "latina",
+      "esquinas": null,
+      "lineas": [
+        "SENATVS",
+        "POPVLVSQVE·ROMANVS",
+        "DIVO·TITO·DIVI·VESPASIANI·F",
+        "VESPASIANO·AVGVSTO"
+      ],
+      "alineacion": "centro",
+      "renglones": false,
+      "profundidad": 0.75,
+      "margen": 0.06,
+      "tamano": 0.62
+    }
+  ],
+  "transcripcion": [
+    {
+      "translit": "Senatus",
+      "traduccion": "El Senado"
+    },
+    {
+      "translit": "populusque Romanus",
+      "traduccion": "y el pueblo romano"
+    },
+    {
+      "translit": "divo Tito divi Vespasiani f(ilio)",
+      "traduccion": "al divino Tito, hijo del divino Vespasiano,"
+    },
+    {
+      "translit": "Vespasiano Augusto",
+      "traduccion": "Vespasiano Augusto."
+    }
+  ],
+  "elementos": []
+}

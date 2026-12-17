@@ -1,0 +1,21 @@
+# De la sombra al cronómetro: cómo se ha medido el tiempo
+# perfil: inv_evolucion · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# referencias: herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp
+# documentación: mixto
+# rótulos que añade el código (no van en el prompt): Reloj de sombra · Egipto, c. 1450 a. C. | Clepsidra · Egipto, c. 1380 a. C. | Reloj de arena · Europa, s. XIV | Reloj de péndulo · Huygens, 1657 | Cronómetro marino · Harrison, 1759
+
+Encyclopedic historical illustration, hyper-realistic, in the rendering style of the attached reference image: a comparative plate of FIVE successive versions of one tool, invention or technology, arranged in a single horizontal row in chronological order from left to right, each version complete and centred in its own equal-width column with clear empty parchment between them, all shown at the SAME scale, from the SAME viewpoint and in the SAME orientation so that the changes in materials, form and technology are immediately visible; the objects stand or lie on the same imaginary baseline at about 80% of the image height, with an empty strip of parchment below them (names and dates will be added there by code), in a wide horizontal format. Plain warm parchment-beige background, colour #E9C8A1, empty except for a subtle paper texture; soft, even light from the upper left. Every material, component, mechanism and technique must be historically accurate for the exact culture and date described below, based on surviving objects, archaeology, images and texts; do not add any part, mechanism or capability that is not described, and do not attribute the invention to the wrong people or period. 
+
+Versions: five instruments for measuring time from different civilizations and periods, shown in chronological order. They are successive solutions to the same problem, not a single line of descent; each one is based on surviving examples.
+Version 1, left — Egyptian shadow clock (around 1450 BC, reign of Thutmose III): an L-shaped instrument of green stone, a long flat bar with a raised crosspiece at one end that casts its shadow along the bar.
+Version 2 — Egyptian water clock (around 1380 BC, the Karnak clepsydra of Amenhotep III): a large flowerpot-shaped vessel of white calcite (alabaster), wider at the top, with a small outlet hole near the base; its surface plain.
+Version 3 — sandglass (Europe, 14th century): two blown-glass bulbs joined at the neck, with sand running from the upper to the lower bulb, held in a wooden frame of turned posts.
+Version 4 — pendulum clock (the Netherlands, 1657, after Christiaan Huygens): a small wall clock in an ebony case with a brass dial and a single hand, with a visible swinging pendulum below.
+Version 5, right — marine chronometer (England, 1759, John Harrison's H4): a large silver watch about 13 cm wide, with a white enamel dial, hands and a crown.
+All five standing upright at the same scale, as far as possible. The dials show only plain hour marks: no numerals, letters or inscriptions.
+
+The activity is documented, but many visual details are reconstructions: keep them plausible, sober and generic, based on archaeology and reasonable ethnographic comparison, and add nothing specific that is not described.
+
+The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only what this prompt describes.
+
+Exactly the number of versions described; no people, no hands. No arrows or lines linking the versions (their relation is explained in the web, not implied by the image). No text, letters, numbers, captions, labels, arrows, leader lines, logos, watermarks, signatures, borders or frames. No modern materials (plastic, rubber, steel, glass, paint where it did not exist), no anachronisms, no fantasy, no cartoon or stylised look. 

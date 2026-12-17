@@ -1,0 +1,16 @@
+# El taller de un ceramista en Atenas (c. 500 a. C.)
+# perfil: vida_oficios · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# referencias: ninguna
+# documentación: mixto
+# composición: desplazada
+
+Realistic, didactic historical reconstruction of people at work in a documented trade or profession, in a horizontal 16:9 format: the workers, their tools, raw materials, half-finished and finished products and their workplace as described below, shown clearly enough to understand how the work was done, step by step. Composition: the main activity slightly off-centre, on one third of the image, with the space opening towards the other side. Natural light coherent with the place and its light sources, soft natural colours, realistic depth. Everything (clothing, hairstyles, architecture, furniture, tools, vessels, food, animals, plants, techniques) must be coherent with the exact place, period and social group described below, based on archaeological, historical and reasonable ethnographic evidence. 
+
+Activity: the workshop of a potter and vase painter in the Kerameikos, the potters' quarter of Athens, around 500 BC, when red-figure painting was new, as shown on Attic vases with workshop scenes (the Leningrad hydria, the Caputi hydria) and on the Corinthian clay plaques (pinakes) from Penteskouphia, and from excavated kilns.
+Documented (follow it): a potter seated at a low wooden wheel throwing a vase, while a young apprentice crouches and turns the wheel by hand for him; a painter sitting on a stool holding a cup on his knee and painting the figures with a fine brush in black gloss slip, leaving the figures in the orange of the clay; finished and unfinished vases (amphorae, kraters, cups) on shelves and on the floor, drying; a domed kiln of clay and brick with a stoking channel, with smoke; lumps of clay.
+Reconstructed (keep generic): the simple courtyard and room of mud brick with a tiled roof, the faces, short tunics (exomis) and work clothes.
+No electric wheels, no modern glazes, no Roman pottery, no readable inscriptions on the vases.
+
+The activity is documented, but many visual details are reconstructions: keep them plausible, sober and generic, based on archaeology and reasonable ethnographic comparison, and add nothing specific that is not described.
+
+No text, letters, readable inscriptions, numbers, captions, labels, logos, watermarks, signatures, borders, frames or vignettes. No people posing or looking at the camera, no theatrical staging, no idealised beauty or modern faces, make-up or hairstyles. No anachronisms (coins, iron, glass, paper, potatoes, tomatoes, maize, chickens or other species where they did not exist); no fantasy; no cartoon or stylised look.

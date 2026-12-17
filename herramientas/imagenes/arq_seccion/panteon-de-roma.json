@@ -1,0 +1,96 @@
+{
+  "_nota": "Anotaciones de la sección (diseño C de arquitectura). punto = lugar exacto (x, y en proporción 0–1); hipotetico: true → línea discontinua. punto null = sin marcar.",
+  "titulo": "Sección del Panteón de Roma (c. 125 d. C.)",
+  "imagen": "img/arq-seccion/panteon-de-roma.webp",
+  "estilo": {
+    "columna_izq": [
+      0.02,
+      0.19
+    ],
+    "columna_der": [
+      0.81,
+      0.98
+    ],
+    "tamano": 0.0125
+  },
+  "elementos": [
+    {
+      "id": "porticus",
+      "nombre": "Pórtico de 16 columnas de granito",
+      "lado": "izq",
+      "y": 0.62,
+      "punto": null
+    },
+    {
+      "id": "puertas",
+      "nombre": "Puertas de bronce",
+      "lado": "izq",
+      "y": 0.8,
+      "punto": null
+    },
+    {
+      "id": "bloque",
+      "nombre": "Cuerpo intermedio",
+      "lado": "izq",
+      "y": 0.4,
+      "punto": null
+    },
+    {
+      "id": "muro",
+      "nombre": "Muro del tambor (c. 6 m) con arcos de descarga",
+      "lado": "der",
+      "y": 0.68,
+      "punto": null
+    },
+    {
+      "id": "nichos",
+      "nombre": "Nichos",
+      "lado": "der",
+      "y": 0.82,
+      "punto": null
+    },
+    {
+      "id": "cupula",
+      "nombre": "Cúpula de hormigón (43,3 m de diámetro)",
+      "lado": "izq",
+      "y": 0.18,
+      "punto": null
+    },
+    {
+      "id": "casetones",
+      "nombre": "Cinco anillos de 28 casetones",
+      "lado": "der",
+      "y": 0.3,
+      "punto": null
+    },
+    {
+      "id": "oculo",
+      "nombre": "Óculo (c. 9 m)",
+      "lado": "der",
+      "y": 0.08,
+      "punto": null
+    },
+    {
+      "id": "aligerado",
+      "nombre": "Hormigón aligerado con piedra pómez arriba",
+      "lado": "der",
+      "y": 0.18,
+      "punto": null
+    },
+    {
+      "id": "anillos",
+      "nombre": "Anillos escalonados exteriores",
+      "lado": "der",
+      "y": 0.44,
+      "punto": null
+    },
+    {
+      "id": "suelo",
+      "nombre": "Pavimento de mármol",
+      "lado": "izq",
+      "y": 0.9,
+      "punto": null
+    }
+  ],
+  "medidas": []
+}

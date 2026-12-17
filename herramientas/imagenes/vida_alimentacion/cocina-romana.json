@@ -1,0 +1,89 @@
+{
+  "_nota": "Nombres de la lámina de alimentación (diseño D de vida cotidiana). punto = lugar exacto; punto null = sin marcar.",
+  "titulo": "Alimentos y utensilios de la Roma imperial (siglo I d. C.)",
+  "imagen": "img/vida-alimentacion/cocina-romana.webp",
+  "estilo": {
+    "columna_izq": [
+      0.02,
+      0.15
+    ],
+    "columna_der": [
+      0.85,
+      0.98
+    ],
+    "tamano": 0.0125
+  },
+  "elementos": [
+    {
+      "id": "pan",
+      "nombre": "Pan de ocho porciones (como los de Pompeya)",
+      "lado": "izq",
+      "y": 0.15,
+      "punto": null
+    },
+    {
+      "id": "garum",
+      "nombre": "Garum, salsa de pescado, en su urceus",
+      "lado": "izq",
+      "y": 0.3,
+      "punto": null
+    },
+    {
+      "id": "aceitunas",
+      "nombre": "Aceitunas y aceite de oliva",
+      "lado": "izq",
+      "y": 0.45,
+      "punto": null
+    },
+    {
+      "id": "vino",
+      "nombre": "Vino en jarra de terra sigillata y vaso de vidrio",
+      "lado": "izq",
+      "y": 0.6,
+      "punto": null
+    },
+    {
+      "id": "puls",
+      "nombre": "Puls, gachas de trigo",
+      "lado": "izq",
+      "y": 0.78,
+      "punto": null
+    },
+    {
+      "id": "frutas",
+      "nombre": "Higos, uvas y granada",
+      "lado": "der",
+      "y": 0.15,
+      "punto": null
+    },
+    {
+      "id": "huevos",
+      "nombre": "Huevos y queso fresco",
+      "lado": "der",
+      "y": 0.32,
+      "punto": null
+    },
+    {
+      "id": "mortarium",
+      "nombre": "Mortero (mortarium) con hierbas",
+      "lado": "der",
+      "y": 0.5,
+      "punto": null
+    },
+    {
+      "id": "patella",
+      "nombre": "Sartén de bronce (patella)",
+      "lado": "der",
+      "y": 0.68,
+      "punto": null
+    },
+    {
+      "id": "sal",
+      "nombre": "Sal y pimienta (importada de la India)",
+      "lado": "der",
+      "y": 0.85,
+      "punto": null
+    }
+  ],
+  "medidas": []
+}

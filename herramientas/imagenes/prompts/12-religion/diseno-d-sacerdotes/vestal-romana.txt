@@ -1,0 +1,17 @@
+# Una vestal de Roma (siglo II d. C.)
+# perfil: rel_sacerdotes · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 1280x1920
+# referencias: herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp
+# documentación: mixto
+
+Encyclopedic historical illustration, realistic, in the exact rendering style of the attached reference image: a single priest, priestess or other religious figure, full-body from head to feet, standing (or in the pose described), centred, in a vertical 2:3 format, with maximum historical accuracy in clothing, hairstyle, headdress, ritual objects and insignia as described below. Plain warm parchment-beige background, colour #E9C8A1, empty except for a subtle paper texture and a soft ground shadow; soft, natural light from the upper left. All iconography (attributes, symbols, headdress, clothing, hairstyle, associated animals, gestures) must follow how this exact culture and period represented them in its own art and texts, as described below; no modern reinterpretations, no fantasy art conventions and no elements borrowed from other cultures. Do not invent attributes that are not described. 
+
+Figure: a Vestal Virgin, one of the six priestesses of Vesta in Rome who kept the sacred fire of the city, in the 2nd century AD, as shown by the portrait statues of chief Vestals found in the House of the Vestals in the Roman Forum and described by ancient authors.
+Documented: a long white woollen stola falling to the feet over a long tunic; a white palla (mantle) wrapped around the body; on her head the infula, a band of white and red wool wound around the head, with woollen ribbons (vittae) falling on the shoulders; her hair arranged in the "six locks" (seni crines) style, hidden under the band; over it the suffibulum, a short white rectangular veil fastened under the chin with a brooch (fibula); a calm, dignified pose.
+Reconstructed (keep generic): her face, a woman in her thirties; she holds a small bronze ladle (simpulum) used for libations; sandals.
+No crown, no jewellery of later times, no Christian nun's clothes, no colourful dress.
+
+The activity is documented, but many visual details are reconstructions: keep them plausible, sober and generic, based on archaeology and reasonable ethnographic comparison, and add nothing specific that is not described.
+
+The attached image is the fixed style reference for this whole series: copy its rendering technique, parchment background colour and texture and soft lighting. Do NOT copy the person, face, clothing, weapon or pose from the reference: this image shows the religious figure described in this prompt.
+
+Only the figure; no scenery. No text, letters, readable inscriptions, numbers, captions, labels, logos, watermarks, signatures, borders, frames or vignettes. No fantasy glow, magic effects, halos, light rays (unless described as part of the iconography), no cartoon, anime, comic or stylised look, no modern faces or make-up, no elements of other religions or cultures. 

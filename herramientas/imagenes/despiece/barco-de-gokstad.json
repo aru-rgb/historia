@@ -1,0 +1,104 @@
+{
+  "_nota": "Anotaciones del despiece (diseño C de vehículos). Se rellenan sobre la imagen ya generada: punto = lugar exacto de la pieza (x, y en proporción 0–1); lado = izq o der; y = altura del rótulo. hipotetico: true → línea discontinua. punto null = sin marcar (no se dibuja). medidas: solo con fuente fiable.",
+  "titulo": "Despiece del barco de Gokstad (c. 890)",
+  "imagen": "img/despiece/barco-de-gokstad.webp",
+  "estilo": {
+    "columna_izq": [
+      0.02,
+      0.19
+    ],
+    "columna_der": [
+      0.81,
+      0.98
+    ],
+    "tamano": 0.0125
+  },
+  "elementos": [
+    {
+      "id": "quilla",
+      "nombre": "Quilla de una sola pieza de roble",
+      "lado": "izq",
+      "y": 0.86,
+      "punto": null
+    },
+    {
+      "id": "rodas",
+      "nombre": "Roda y codaste tallados",
+      "lado": "izq",
+      "y": 0.2,
+      "punto": null
+    },
+    {
+      "id": "tracas",
+      "nombre": "Tracas solapadas (tingladillo) con remaches de hierro",
+      "lado": "izq",
+      "y": 0.62,
+      "punto": null
+    },
+    {
+      "id": "cuadernas",
+      "nombre": "Cuadernas de roble",
+      "lado": "izq",
+      "y": 0.42,
+      "punto": null
+    },
+    {
+      "id": "baos",
+      "nombre": "Baos y tablas del suelo",
+      "lado": "der",
+      "y": 0.4,
+      "punto": null
+    },
+    {
+      "id": "kerling",
+      "nombre": "Carlinga (kerling)",
+      "lado": "der",
+      "y": 0.62,
+      "punto": null
+    },
+    {
+      "id": "mastfisk",
+      "nombre": "Fogonadura (mastfisk)",
+      "lado": "der",
+      "y": 0.52,
+      "punto": null
+    },
+    {
+      "id": "mastil",
+      "nombre": "Mástil de pino",
+      "lado": "der",
+      "y": 0.22,
+      "punto": null
+    },
+    {
+      "id": "vela",
+      "nombre": "Vela cuadrada (reconstrucción)",
+      "lado": "der",
+      "y": 0.1,
+      "punto": null,
+      "hipotetico": true
+    },
+    {
+      "id": "timon",
+      "nombre": "Remo de gobierno a estribor",
+      "lado": "der",
+      "y": 0.8,
+      "punto": null
+    },
+    {
+      "id": "remos",
+      "nombre": "Remos y portas con tapas",
+      "lado": "izq",
+      "y": 0.75,
+      "punto": null
+    },
+    {
+      "id": "escudos",
+      "nombre": "Escudos amarillos y negros (se hallaron 64)",
+      "lado": "der",
+      "y": 0.9,
+      "punto": null
+    }
+  ],
+  "medidas": []
+}
