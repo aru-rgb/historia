@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 3.2262,
-   "imagenes": 50
+   "usd": 3.2715,
+   "imagenes": 51
   }
  },
  "historial": [
@@ -954,6 +954,25 @@
      "text_tokens": 0
     },
     "total_tokens": 3858
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:42:41Z",
+   "perfil": "inv_uso",
+   "id": "imprenta-de-gutenberg",
+   "usd": 0.0454,
+   "usage": {
+    "input_tokens": 592,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 592
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2005
    }
   }
  ]
