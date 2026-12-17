@@ -1,5 +1,5 @@
 {
-  "_nota": "Diseño C (unidades militares). Solo datos con respaldo en fuentes; lo dudoso lleva \"seguro\": false (color secundario) y se escribe con «c.» o «unos». mandos: cargos del nivel con su silueta (cuanto más alto el rango, más atributos). subunidades: de qué se compone el nivel, dibujado como fichas. soldados: para el nivel más bajo, siluetas sueltas. Siluetas disponibles: soldado, decano, tesserario, optio, signifero, centurion, aquilifero, tribuno, prefecto, legado.",
+  "_nota": "Diseño C (unidades militares). Solo datos con respaldo en fuentes; lo dudoso lleva \"seguro\": false (se pinta en color secundario) y se escribe con «c.» o «unos». grafico: grupos de figuras (escala = hombres por figura; filas × columnas de cada grupo). El primer grupo de cada nivel se resalta y se amplía en el nivel siguiente. rotulos_grupos: opcional, un rótulo bajo cada grupo.",
   "titulo": "Legión romana",
   "subtitulo": "Alto Imperio · siglos I–II d. C.",
   "niveles": [
@@ -8,46 +8,37 @@
       "efectivos": "c. 5.000–5.500",
       "seguro": false,
       "composicion": "10 cohortes",
-      "extras": ["+ unos 120 jinetes (Flavio Josefo)", "Mandos: un legado, seis tribunos y, desde Augusto, un prefecto del campamento"],
-      "mandos": [
-        {"nombre": "Legado", "figura": "legado"},
-        {"nombre": "Tribuno", "figura": "tribuno"},
-        {"nombre": "Prefecto del campamento", "figura": "prefecto"},
-        {"nombre": "Aquilífero", "figura": "aquilifero"}
-      ],
-      "subunidades": {"n": 10, "nombre": "Cohorte"}
+      "mando": "Legado de legión",
+      "extras": ["+ unos 120 jinetes (Flavio Josefo)"],
+      "grafico": {"grupos": 10, "columnas_grupos": 5, "filas": 6, "columnas": 8, "escala": 10},
+      "rotulos_grupos": ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
     },
     {
       "nombre": "Cohorte",
       "efectivos": "480",
       "seguro": true,
       "composicion": "6 centurias",
-      "extras": ["Sin mando propio fijo conocido", "La 1.ª cohorte pudo tener 5 centurias dobles, unos 800 hombres (Pseudo-Higino; debatido)"],
-      "mandos": [],
-      "subunidades": {"n": 6, "nombre": "Centuria"}
+      "mando": "Sin mando propio fijo conocido",
+      "extras": ["La 1.ª cohorte pudo tener 5 centurias dobles, unos 800 hombres (Pseudo-Higino; debatido)"],
+      "grafico": {"grupos": 6, "columnas_grupos": 3, "filas": 8, "columnas": 10, "escala": 1}
     },
     {
       "nombre": "Centuria",
       "efectivos": "80",
       "seguro": true,
       "composicion": "10 contubernios",
+      "mando": "Centurión, con óptio, signífero y tesserario",
       "extras": [],
-      "mandos": [
-        {"nombre": "Centurión", "figura": "centurion"},
-        {"nombre": "Óptio", "figura": "optio"},
-        {"nombre": "Signífero", "figura": "signifero"},
-        {"nombre": "Tesserario", "figura": "tesserario"}
-      ],
-      "subunidades": {"n": 10, "nombre": "Contubernio"}
+      "grafico": {"grupos": 10, "columnas_grupos": 5, "filas": 2, "columnas": 4, "escala": 1}
     },
     {
       "nombre": "Contubernio",
       "efectivos": "8",
       "seguro": true,
       "composicion": "Compartían tienda, mula y cocina",
-      "extras": ["Al frente, un decano (citado por Vegecio, fuente tardía)"],
-      "mandos": [],
-      "soldados": {"n": 8, "figura": "soldado", "primero": "decano"}
+      "mando": "Decano (citado por Vegecio, fuente tardía)",
+      "extras": [],
+      "grafico": {"grupos": 1, "columnas_grupos": 1, "filas": 1, "columnas": 8, "escala": 1}
     }
   ],
   "notas": "Cifras teóricas: en campaña las unidades solían estar por debajo de su plantilla.",
