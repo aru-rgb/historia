@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.8312,
-   "imagenes": 43
+   "usd": 2.8896,
+   "imagenes": 44
   }
  },
  "historial": [
@@ -821,6 +821,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2015
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:32:48Z",
+   "perfil": "rel_panteon",
+   "id": "dioses-de-egipto",
+   "usd": 0.0584,
+   "usage": {
+    "input_tokens": 2278,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 742
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 3691
    }
   }
  ]
