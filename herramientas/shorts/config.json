@@ -1,0 +1,35 @@
+{
+  "_nota": "Generador de imágenes del canal de Shorts HISTORIA. Vive solo en la rama shorts-imagenes: no toca la web. La clave se lee del secreto OPENAI_API_KEY del repositorio y nunca se imprime.",
+
+  "modelo": "gpt-image-2",
+  "calidad_por_defecto": "medium",
+  "moderacion": "auto",
+
+  "tamanos": {
+    "personaje": "1536x1024",
+    "piezas": "1536x1024",
+    "fondo": "1024x1536",
+    "escena": "1024x1536"
+  },
+
+  "presupuesto_mensual_usd": 10.0,
+  "max_imagenes_por_pedido": 20,
+
+  "precio_estimado_por_imagen": { "low": 0.006, "medium": 0.053, "high": 0.211 },
+  "coste_estimado_por_referencia": 0.02,
+  "margen_estimacion": 1.5,
+  "precios_por_millon_tokens": { "texto_entrada": 5.0, "imagen_entrada": 8.0, "imagen_salida": 30.0 },
+
+  "estilo": "ESTILO ARTÍSTICO: Caricatura histórica 2D dibujada a mano, destinada a un público adulto. Apariencia de ilustración artesanal realizada con tinta negra y lápices de colores sobre papel blanco. Contornos negros gruesos, ligeramente irregulares e imperfectos, con variaciones naturales en el trazo. Coloreado manual con pequeñas marcas visibles de lápiz. Sombras sencillas realizadas mediante trazos y rayados. Estética de cómic histórico humorístico y animación educativa. Diseño sencillo, expresivo y reconocible. Evitar completamente la apariencia vectorial, el renderizado 3D, los degradados digitales y el realismo.",
+
+  "proporciones": "PROPORCIONES: Cabeza grande y redondeada, aproximadamente un tercio de la altura total. Torso pequeño y sencillo. Brazos y piernas muy finos, ligeramente exagerados. Codos y rodillas definidos con una línea, sin bolas ni articulaciones de muñeco. Manos pequeñas, redondeadas y simplificadas, que agarran de verdad los objetos. Proporciones caricaturescas. ROSTRO: ojos grandes y expresivos, cejas negras gruesas, nariz sencilla de pocos trazos, boca pequeña y expresiva, rasgos simplificados con personalidad y expresiones exageradas de caricatura.",
+
+  "logica": "LÓGICA DEL DIBUJO: Históricamente fiel a la época, sin anacronismos; simplificar los detalles sin perder lo que identifica la época, con pocos adornos. Cada objeto se lleva donde se llevaba de verdad (arma en una mano, escudo en la otra, carga a la espalda). Ningún objeto atraviesa a otro ni flota sin sentido. Brazos y piernas bien formados que salen correctamente de la ropa. Sin texto, sin letras y sin marcos.",
+
+  "plantillas": {
+    "personaje": "Crea una HOJA DE PERSONAJE. Muestra al MISMO personaje, idéntico en cara, colores y equipo, en 4 poses a la misma escala: 1) de frente, quieto; 2) de lado, caminando; 3) y 4) las acciones indicadas. Fondo blanco liso, sin escenario.",
+    "piezas": "Dibuja EXACTAMENTE el mismo personaje de la imagen de referencia, en el mismo estilo, separado en piezas para animarlo como un muñeco recortable: cabeza de frente, torso con ropa y cinturón, brazo derecho completo (hombro, codo y puño cerrado), brazo izquierdo completo, pierna derecha con calzado, pierna izquierda con calzado, cada objeto suelto y 3 caras de recambio (neutra, cansada o preocupada, gritando o sorprendida). Cada pieza completa (incluida la parte que quedaría tapada), separada de las demás sin tocarse, todas a la misma escala, sobre fondo transparente.",
+    "fondo": "Crea un FONDO vertical en este estilo, con colores sobrios propios de la época. SIN personajes. Zona central de abajo despejada para el personaje. Franja de arriba (15 %) tranquila, sin elementos importantes, para el título. Pocos elementos.",
+    "escena": "Crea una ESCENA vertical en este estilo, con colores sobrios propios de la época, que ilustre exactamente lo que se describe. Franja de arriba (15 %) tranquila para el título y franja de abajo (20 %) sin elementos importantes para los subtítulos."
+  }
+}

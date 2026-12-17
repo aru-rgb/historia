@@ -1,0 +1,9 @@
+{
+ "id": "0000-prueba-simulacion",
+ "simulacion": true,
+ "imagenes": [
+  {"nombre": "hoja", "tipo": "personaje", "prompt": "Legionario romano del siglo I d. C. Acciones 3 y 4: levantando el escudo y lanzando el pilum. Equipo: casco galea, lorica segmentata, túnica roja, scutum rojo con umbo, pilum, gladius y caligae."},
+  {"nombre": "piezas", "tipo": "piezas", "prompt": "El legionario de la hoja.", "transparente": true, "referencias": ["imagenes/0000-prueba-simulacion/hoja.png"]},
+  {"nombre": "fondo-campamento", "tipo": "fondo", "prompt": "Campamento romano al atardecer con empalizada, torre de vigilancia y tiendas de cuero."}
+ ]
+}

@@ -1,0 +1,53 @@
+name: Shorts · generar imágenes
+
+# Vive SOLO en la rama shorts-imagenes. Se lanza cuando alguien con permiso de
+# escritura sube un pedido a pedidos/ en esta rama (el equipo del canal), o a
+# mano desde Actions. Las imágenes se guardan en esta misma rama; la web
+# (main) no se toca nunca.
+on:
+  push:
+    branches: [shorts-imagenes]
+    paths: ["pedidos/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts-imagenes
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: shorts-imagenes
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -q requests==2.32.3 pillow==11.0.0
+
+      - name: Generar
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python herramientas/shorts/generar_shorts.py
+
+      - name: Guardar en la rama
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add imagenes resultados gasto.json 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Nada que guardar"; exit 0; fi
+          git commit -q -m "Imágenes de Shorts generadas"
+          for i in 1 2 3; do
+            git pull -q --rebase origin shorts-imagenes && git push -q origin HEAD:shorts-imagenes && exit 0
+            sleep 5
+          done
+          exit 1
