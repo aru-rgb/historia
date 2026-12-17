@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.3932,
-   "imagenes": 34
+   "usd": 2.4385,
+   "imagenes": 35
   }
  },
  "historial": [
@@ -650,6 +650,25 @@
      "text_tokens": 0
     },
     "total_tokens": 1981
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:20:33Z",
+   "perfil": "esc_crisis",
+   "id": "erupcion-del-vesubio-79",
+   "usd": 0.0453,
+   "usage": {
+    "input_tokens": 591,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 591
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2004
    }
   }
  ]
