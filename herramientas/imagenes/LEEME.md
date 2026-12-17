@@ -59,7 +59,7 @@ Una ficha con imagen pendiente, aprobada o publicada se salta. Para sustituirla 
 Desactivada: `generacion_masiva_activada: false` en `config.json` limita cada ejecución a 1 imagen. Al activarla, el máximo es `max_imagenes_por_ejecucion`.
 
 ## Perfil «guerreros» (guerreros, soldados y cazadores)
-Figura única de cuerpo entero, centrada, vertical 2:3 (1280×1920), sobre fondo pergamino #E9C8A1. **Diseño validado visualmente** (17-12-2026): su referencia fija de estilo, composición y color es la imagen aprobada `referencias/guerreros-validada-guerrero-sumerio.webp`. Los demás perfiles sobre pergamino siguen usando `referencias/guerrero-referencia.webp`.
+Figura única de cuerpo entero, centrada, vertical 2:3 (1280×1920), sobre fondo pergamino #E9C8A1. **Diseño validado visualmente** (17-12-2026): su referencia fija de estilo, composición y color es la imagen aprobada `referencias/guerreros-validada-guerrero-sumerio.webp`. Desde el 17-12-2026 es también la referencia de color, realismo y calidad de los otros 17 perfiles sobre pergamino, que solo copian de ella el estilo y conservan su propia composición.
 - Prompt maestro: `perfiles.guerreros.prompt_maestro` en `config.json`.
 - Cada personaje se describe en `guerreros/<id>.txt` (cultura, fecha, aspecto, equipo según la arqueología). Para crear otro, añade un archivo nuevo.
 - Lanza el flujo con `perfil = guerreros` e `ids = <id>`. Calidad por defecto: `high`.

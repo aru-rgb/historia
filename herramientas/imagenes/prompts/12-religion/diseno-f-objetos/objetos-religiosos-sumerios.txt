@@ -1,6 +1,6 @@
 # Objetos religiosos de Sumer
 # perfil: rel_objetos · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 1920x1280
-# referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
+# referencias: herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp
 # documentación: documentado
 
 Encyclopedic museum illustration, hyper-realistic, of religious objects of an ancient civilization (amulets, idols, figurines, portable altars, ritual vessels, sacred symbols), in a horizontal 3:2 format: the objects described below, each one complete, as it looked when in use (not broken or corroded, unless described), clearly separated and arranged in a clean, orderly, balanced composition, occupying the middle 70% of the width and leaving the left and right edges as EMPTY parchment (names will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, empty except for a subtle paper texture, with soft contact shadows; soft, even light from the upper left. Maximum detail in materials, carving, inlay, engraving and forms; engraved inscriptions only as illegible, faithful patterns of signs, never readable modern letters. All iconography (attributes, symbols, headdress, clothing, hairstyle, associated animals, gestures) must follow how this exact culture and period represented them in its own art and texts, as described below; no modern reinterpretations, no fantasy art conventions and no elements borrowed from other cultures. Do not invent attributes that are not described. 

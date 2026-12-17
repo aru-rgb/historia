@@ -139,7 +139,7 @@ def comprobar(spec):
             tiene = "#E9C8A1" in p.get("prompt_maestro", "")
             if tiene != spec["perg"]:
                 fallos.append("fondo de pergamino" + (" ausente" if spec["perg"] else " no aprobado"))
-        ref_esperada = REF_GUERREROS if n == "guerreros" else REF
+        ref_esperada = REF_GUERREROS     # todos los perfiles sobre pergamino usan el guerrero validado
         if spec.get("ref") and ref_esperada not in p.get("referencias_fijas", []):
             fallos.append("falta la referencia fija del guerrero")
         if spec.get("ref") is False and (REF in p.get("referencias_fijas", []) or REF_GUERREROS in p.get("referencias_fijas", [])):

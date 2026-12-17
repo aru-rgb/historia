@@ -1,6 +1,6 @@
 # De la hoz de sílex a la de hierro en Mesopotamia
 # perfil: inv_evolucion · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
-# referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
+# referencias: herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp
 # documentación: mixto
 # rótulos que añade el código (no van en el prompt): Hoz de láminas de sílex · Neolítico, c. 7000 a. C. | Hoz de arcilla cocida · El Obeid, c. 5000 a. C. | Hoz de cobre · III milenio a. C. | Hoz de hierro · Época neoasiria, c. 800 a. C.
 

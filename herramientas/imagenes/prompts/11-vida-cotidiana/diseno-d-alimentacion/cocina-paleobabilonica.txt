@@ -1,6 +1,6 @@
 # Alimentos y utensilios de Mesopotamia (periodo paleobabilónico)
 # perfil: vida_alimentacion · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 1920x1280
-# referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
+# referencias: herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp
 # documentación: mixto
 
 Encyclopedic museum illustration, hyper-realistic, of the characteristic foods, drinks, cooking and eating vessels and utensils of a civilization, in a horizontal 3:2 format: the items described below, each one complete and clearly separated from the others, arranged in a clean, orderly, balanced composition (as if laid out on a museum table seen from slightly above), occupying the middle 70% of the width and leaving the left and right edges as EMPTY parchment (names will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture, with only soft natural contact shadows under each item; no table, cloth or scenery. Soft, natural, even light from the upper left. Maximum detail in the textures of the foods (crumb, grain, skin, fibres, liquids) and of the vessels and their materials (pottery, basketry, metal, wood, stone). Only foods, plants, animals and vessels that existed in this exact place and period, as known from texts, archaeobotany, zooarchaeology and finds.

@@ -1,6 +1,6 @@
 # Enki (Ea), dios de las aguas dulces y la sabiduría
 # perfil: rel_dioses · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 1280x1920
-# referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
+# referencias: herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp
 
 Encyclopedic historical illustration, hyper-realistic, in the exact rendering style of the attached reference image: a single deity of an ancient religion, shown full-body from head to feet as the culture's own images represent it, standing (or seated or in the pose described), centred, in a vertical 2:3 format, rendered as a realistic figure with real materials and textures while keeping exactly the traditional iconography. Plain warm parchment-beige background, colour #E9C8A1, empty except for a subtle paper texture and a soft ground shadow; soft, natural light from the upper left. All iconography (attributes, symbols, headdress, clothing, hairstyle, associated animals, gestures) must follow how this exact culture and period represented them in its own art and texts, as described below; no modern reinterpretations, no fantasy art conventions and no elements borrowed from other cultures. Do not invent attributes that are not described. 
 
