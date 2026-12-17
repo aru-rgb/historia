@@ -1,0 +1,25 @@
+{
+ "partenon": {
+  "estado": "pendiente",
+  "titulo": "El Partenón de Atenas (c. 432 a. C.)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/arq-edificio/partenon.webp",
+  "mini": "img/arq-edificio/partenon-mini.webp",
+  "fondo": {
+   "medido": "#E7BF91",
+   "final": "#E9C89D"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "5c983250a1b84801",
+  "coste_usd": 0.0675,
+  "fecha": "2026-12-17T17:10:17Z",
+  "kb": 467.2
+ }
+}
