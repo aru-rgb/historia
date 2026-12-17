@@ -1,6 +1,6 @@
 {
  "ejercito-sumerio": {
-  "estado": "pendiente",
+  "estado": "validada",
   "titulo": "Ejército sumerio (Dinástico Arcaico III)",
   "categoria": "sujeto",
   "epoca": null,
@@ -26,6 +26,7 @@
   "prompt_sha": "046039e1001d85c1",
   "coste_usd": 0.094,
   "fecha": "2026-12-17T07:47:14Z",
-  "kb": 409.3
+  "kb": 409.3,
+  "fecha_revision": "2026-12-17T07:49:45Z"
  }
 }

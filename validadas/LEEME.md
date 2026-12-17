@@ -13,3 +13,4 @@ Imágenes de prueba que el usuario ha aprobado de forma expresa (calidad, compos
 - `13-inventos/diseno-c-despiece/torno-de-alfarero.webp` — Despiece del torno de alfarero mesopotámico
 - `09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.webp` — Victoria de Eannatum de Lagash sobre Umma
 - `10-batallas/diseno-a-panoramica/qadesh.webp` — Batalla de Qadesh: el ataque de los carros hititas
+- `05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.webp` — Ejército sumerio (Dinástico Arcaico III)

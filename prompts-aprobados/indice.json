@@ -305,6 +305,41 @@
   },
   "destino": "Archivo de Sumeria (pendiente de incorporar)"
  },
+ "unidades/ejercito-sumerio": {
+  "perfil": "unidades",
+  "id": "ejercito-sumerio",
+  "titulo": "Ejército sumerio (Dinástico Arcaico III)",
+  "categoria": "05-unidades-militares/diseno-a-comparacion",
+  "prompt": "prompts-aprobados/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.txt",
+  "prompt_sha": "046039e1001d85c1",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:49:45Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (cuarta versión, xhigh).",
+  "imagen": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.webp",
+  "mini": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.094,
+  "usage": {
+   "input_tokens": 2812,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 1276
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 5323
+  },
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
  "vehiculos/carro-de-guerra-sumerio": {
   "perfil": "vehiculos",
   "id": "carro-de-guerra-sumerio",
