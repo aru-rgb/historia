@@ -1,5 +1,5 @@
 # Alimentos y utensilios de Mesopotamia (periodo paleobabilónico)
-# perfil: vida_alimentacion · modelo: gpt-image-2 · calidad: high · tamaño: 1536x1024
+# perfil: vida_alimentacion · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 1920x1280
 # referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
 # documentación: mixto
 

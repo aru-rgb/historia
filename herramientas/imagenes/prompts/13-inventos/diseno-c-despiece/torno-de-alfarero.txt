@@ -1,5 +1,5 @@
 # Despiece del torno de alfarero mesopotámico
-# perfil: inv_despiece · modelo: gpt-image-2 · calidad: high · tamaño: 1024x1024
+# perfil: inv_despiece · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 1536x1536
 # referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
 # documentación: hipotetico
 

@@ -1,5 +1,5 @@
 # Una calle de Ur (periodo paleobabilónico)
-# perfil: arq_calle · modelo: gpt-image-2 · calidad: high · tamaño: 1536x864
+# perfil: arq_calle · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 
 Hyper-realistic, cinematic historical reconstruction seen from a human, street-level viewpoint, as a visitor standing in the street with the camera at about 1.70 m above the ground, looking along the street with a natural field of view and realistic depth, in a horizontal 16:9 format. Show the street surface, the facades and doorways, shops, workshops or stalls, and inhabitants going about their daily activities (walking, carrying, trading, working, talking), with animals and goods where appropriate, all at true scale and correctly dressed, giving the feeling of really walking through that place at that time. Natural daylight with soft, natural colours and gentle shadows, light dust or haze in the distance. Every building, material, construction technique, street and detail must follow archaeological excavations, plans, surviving remains and reliable historical sources for this exact place and period; where the description marks something as hypothetical, show it plainly and soberly, without inventing extra detail.

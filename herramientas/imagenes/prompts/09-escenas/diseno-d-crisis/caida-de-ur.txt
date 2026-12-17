@@ -1,5 +1,5 @@
 # La caída de Ur, 2004 a. C.
-# perfil: esc_crisis · modelo: gpt-image-2 · calidad: high · tamaño: 1536x864
+# perfil: esc_crisis · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mixto
 # composición: elevada

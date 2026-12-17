@@ -1,5 +1,5 @@
 # La fundación de Habuba Kabira, colonia de Uruk
-# perfil: esc_transformacion · modelo: gpt-image-2 · calidad: high · tamaño: 1536x864
+# perfil: esc_transformacion · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mixto
 # composición: elevada

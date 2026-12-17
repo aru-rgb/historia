@@ -45,8 +45,8 @@ def main():
             prompt = g.construir_prompt(cfg_it, it, bool(cfg.get("referencias_fijas")))
             cabecera = [
                 f"# {it['t']}",
-                f"# perfil: {perfil} · modelo: {base['modelo']} · calidad: {cfg.get('calidad_por_defecto', 'medium')}"
-                f" · tamaño: {cfg_it['tamano_api']}",
+                f"# perfil: {perfil} · modelo: {base['modelo']} · calidad: {cfg.get('calidad_por_defecto', base.get('calidad_por_defecto', 'high'))}"
+                f" · complejidad: {base.get('complejidad', '—')} · tamaño: {cfg_it['tamano_api']}",
                 f"# referencias: {', '.join(refs) if refs else 'ninguna'}",
             ]
             if it.get("documentacion"):

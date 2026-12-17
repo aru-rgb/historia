@@ -1,5 +1,5 @@
 # Sumer
-# perfil: poblacion · modelo: gpt-image-2 · calidad: high · tamaño: 1024x1536
+# perfil: poblacion · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 1280x1920
 # referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
 # rótulos que añade el código (no van en el prompt): Rey | Sacerdote | Dama noble | Escriba | Campesino | Mujer del pueblo
 

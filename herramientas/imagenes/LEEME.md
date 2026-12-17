@@ -4,7 +4,14 @@
 >
 > **Prompts listos para OpenAI:** `python herramientas/imagenes/exportar_prompts.py` escribe en `prompts/<categoría>/<diseño>/<id>.txt` el prompt final de cada ficha preparada, exactamente como se enviaría, con su perfil, tamaño y referencias. No genera nada.
 >
-> **Calidad:** todos los perfiles generan en calidad alta (`high`) por defecto, también el perfil anterior «fichas». `low` o `medium` solo se eligen a mano en el flujo, para pruebas baratas.
+> **Modelo y parámetros:** `gpt-image-2.6-sunburst`, `quality: high` y `complexity: high` (la complejidad no tiene coste aparte), comprobados en la guía oficial de OpenAI (diciembre de 2026). `low` o `medium` solo se eligen a mano en el flujo, para pruebas baratas; el modelo admite además `xhigh` y `max`, que no están activados porque OpenAI no publica su consumo de tokens.
+>
+> **Resolución por formato** (≈ 2,4 megapíxeles; el script comprueba las reglas del modelo: lados múltiplos de 16, proporción entre 1:3 y 3:1, lado máximo 3840 px, entre 655.360 y 8.294.400 píxeles):
+> 16:9 → 2048×1152 · 3:2 → 1920×1280 · 2:3 → 1280×1920 · 1:1 → 1536×1536.
+>
+> **Archivos:** OpenAI entrega PNG sin pérdida; el script corrige el fondo de pergamino, escribe los rótulos y guarda WebP a calidad 90 (método 6), y la miniatura a calidad 80.
+>
+> **Coste:** tarifas oficiales por millón de tokens (texto 5 USD, imagen de entrada 8 USD, imagen de salida 30 USD). La estimación previa calcula los tokens de salida por megapíxel según la calidad (calibrados con la calculadora de OpenAI: ≈ 1.756 tokens para 1024×1024 en `high`), suma el prompt y unos 1.600 tokens por imagen de referencia, y aplica un margen del 50 %: unos 0,18–0,21 USD por imagen. Después se apunta el coste real con los tokens que devuelve OpenAI.
 >
 > **Comprobación del manual:** `python herramientas/imagenes/comprobar_manual.py` revisa los 48 diseños contra lo aprobado (formato, fondo, referencia, sin texto, rótulos por código, márgenes, documentación, composiciones, rasgos propios), simula la ficha de ejemplo de cada perfil y confirma que el sistema sigue en modo muestras sin generación masiva. No gasta nada. Conviene ejecutarlo tras cualquier cambio en `config.json`.
 >
@@ -44,7 +51,7 @@ Una ficha con imagen pendiente, aprobada o publicada se salta. Para sustituirla 
 Desactivada: `generacion_masiva_activada: false` en `config.json` limita cada ejecución a 1 imagen. Al activarla, el máximo es `max_imagenes_por_ejecucion`.
 
 ## Perfil «guerreros» (guerreros, soldados y cazadores)
-Figura única de cuerpo entero, centrada, vertical 2:3 (1024×1536), sobre fondo pergamino #E9C8A1, con la imagen `referencias/guerrero-referencia.webp` como referencia fija de estilo, composición y color en todas las ejecuciones.
+Figura única de cuerpo entero, centrada, vertical 2:3 (1280×1920), sobre fondo pergamino #E9C8A1, con la imagen `referencias/guerrero-referencia.webp` como referencia fija de estilo, composición y color en todas las ejecuciones.
 - Prompt maestro: `perfiles.guerreros.prompt_maestro` en `config.json`.
 - Cada personaje se describe en `guerreros/<id>.txt` (cultura, fecha, aspecto, equipo según la arqueología). Para crear otro, añade un archivo nuevo.
 - Lanza el flujo con `perfil = guerreros` e `ids = <id>`. Calidad por defecto: `high`.
@@ -52,7 +59,7 @@ Figura única de cuerpo entero, centrada, vertical 2:3 (1024×1536), sobre fondo
 - Las aprobadas se publican en `img/guerreros/`, con su índice en `img/guerreros/guerreros.json`.
 
 ## Perfil «gobernantes» (reyes, faraones, emperadores…)
-Retrato de medio cuerpo, vertical 2:3 (1024×1536), realista y enciclopédico, con el gobernante destacado en primer plano y un **fondo contextual** de su civilización y rango (templos o palacios egipcios, adobe y relieves mesopotámicos, mármol romano, salas del trono medievales, interiores japoneses…), algo desenfocado para no quitarle protagonismo. Nunca fondo beige uniforme. Sin referencia fija ni corrección de color.
+Retrato de medio cuerpo, vertical 2:3 (1280×1920), realista y enciclopédico, con el gobernante destacado en primer plano y un **fondo contextual** de su civilización y rango (templos o palacios egipcios, adobe y relieves mesopotámicos, mármol romano, salas del trono medievales, interiores japoneses…), algo desenfocado para no quitarle protagonismo. Nunca fondo beige uniforme. Sin referencia fija ni corrección de color.
 - Prompt maestro: `perfiles.gobernantes.prompt_maestro` en `config.json`.
 - Cada gobernante se describe en `gobernantes/<id>.txt` (usa el id de `catalog.json`): rostro según retratos y estatuas, peinado, vestimenta, joyas, insignias, gesto y el fondo concreto.
 - Lanza el flujo con `perfil = gobernantes` e `ids = <id>`. Calidad por defecto: `high`.
@@ -60,7 +67,7 @@ Retrato de medio cuerpo, vertical 2:3 (1024×1536), realista y enciclopédico, c
 - Prueba inicial: `gudea-de-lagash`. Sin generación masiva hasta aprobarla.
 
 ## Perfil «poblacion» (población civil)
-Lámina comparativa de **seis personajes de cuerpo entero** de una misma civilización, cada uno de una clase social o tipo humano, en una rejilla ordenada de 3 columnas × 2 filas, vertical 2:3 (1024×1536), sobre el mismo pergamino #E9C8A1 de los guerreros y con su misma imagen de referencia de estilo.
+Lámina comparativa de **seis personajes de cuerpo entero** de una misma civilización, cada uno de una clase social o tipo humano, en una rejilla ordenada de 3 columnas × 2 filas, vertical 2:3 (1280×1920), sobre el mismo pergamino #E9C8A1 de los guerreros y con su misma imagen de referencia de estilo.
 - Prompt maestro: `perfiles.poblacion.prompt_maestro` en `config.json`.
 - Cada civilización se describe en `poblacion/<id>.txt`: época y lugar, y los seis personajes en orden (fila de arriba de izquierda a derecha, luego la de abajo).
 - La última línea, `ETIQUETAS: Rey | Sacerdote | … `, da los seis rótulos en ese mismo orden. **No se envía a la IA**: la imagen se genera sin texto y el script escribe después los rótulos con la tipografía Outfit de la web (`fuentes/`, licencia OFL), así salen siempre bien escritos. Tamaño, color y altura se ajustan en `perfiles.poblacion.etiquetas`.
@@ -74,10 +81,10 @@ Lámina comparativa de **seis personajes de cuerpo entero** de una misma civiliz
 Un objeto completo, aislado y centrado, sobre el pergamino #E9C8A1 de los guerreros (misma referencia de estilo y misma corrección de color). Hiperrealista, con el objeto **tal como era en uso**: sin corrosión, pátina ni roturas.
 - Prompt maestro: `perfiles.armas.prompt_maestro` en `config.json`.
 - Cada objeto se describe en `armas/<id>.txt` (cultura, fecha, forma, materiales, acabado, vista). Una línea `FORMATO:` (y otra opcional `TITULO:`, válida en todos los perfiles) elige las proporciones y no se envía a la IA:
-  - `vertical` 2:3 (1024×1536): objetos altos (armadura completa, estandarte…)
-  - `horizontal` 3:2 (1536×1024): hachas con mango, arcos cortos…
-  - `alargado` 16:9 (1536×864): espadas, lanzas, arcos largos, tendidos en horizontal
-  - `cuadrado` 1:1 (1024×1024): cascos, escudos, puñales, piezas sueltas
+  - `vertical` 2:3 (1280×1920): objetos altos (armadura completa, estandarte…)
+  - `horizontal` 3:2 (1920×1280): hachas con mango, arcos cortos…
+  - `alargado` 16:9 (2048×1152): espadas, lanzas, arcos largos, tendidos en horizontal
+  - `cuadrado` 1:1 (1536×1536): cascos, escudos, puñales, piezas sueltas
 - Lanza el flujo con `perfil = armas` e `ids = <id>`. Se publican en `img/armas/`.
 - Prueba inicial: `casco-sumerio-de-cobre`.
 

@@ -1,5 +1,5 @@
 # Dioses de Mesopotamia en la época acadia
-# perfil: rel_panteon · modelo: gpt-image-2 · calidad: high · tamaño: 1536x864
+# perfil: rel_panteon · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
 # referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
 # rótulos que añade el código (no van en el prompt): Enki · aguas dulces y sabiduría | Utu · sol y justicia | Inanna · amor y guerra | Nanna · luna
 

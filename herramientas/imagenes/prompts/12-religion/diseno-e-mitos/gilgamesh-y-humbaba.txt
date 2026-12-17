@@ -1,5 +1,5 @@
 # Gilgamesh y Enkidu contra Humbaba
-# perfil: rel_mitos · modelo: gpt-image-2 · calidad: high · tamaño: 1536x864
+# perfil: rel_mitos · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mito
 # composición: amplia

@@ -1,5 +1,5 @@
 # Terreno de la batalla de Qadesh
-# perfil: bat_terreno · modelo: gpt-image-2 · calidad: high · tamaño: 1536x1024
+# perfil: bat_terreno · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 1920x1280
 # referencias: ninguna
 
 Top-down base map of a battlefield, as in a historical atlas or a military encyclopedia: an orthographic view from directly above, north at the top, in a horizontal 3:2 format, showing only the natural terrain and the fixed features described below: relief rendered with soft shaded relief, rivers, streams, fords, marshes, woods, fields, roads or paths, and the settlements or fortifications as small, simple plan shapes. Muted, natural atlas colours on a warm parchment-beige tone (#E9C8A1), with fine, clean detail and clear readability; nothing in the centre should be cluttered, because troops, arrows and names will be drawn on top later by code. The geography must follow the description and the topography of the real place in that period.

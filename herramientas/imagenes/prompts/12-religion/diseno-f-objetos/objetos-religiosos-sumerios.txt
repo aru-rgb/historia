@@ -1,5 +1,5 @@
 # Objetos religiosos de Sumer
-# perfil: rel_objetos · modelo: gpt-image-2 · calidad: high · tamaño: 1536x1024
+# perfil: rel_objetos · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 1920x1280
 # referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
 # documentación: documentado
 

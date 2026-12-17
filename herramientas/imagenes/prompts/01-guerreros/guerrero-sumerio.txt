@@ -1,5 +1,5 @@
 # Guerrero sumerio
-# perfil: guerreros · modelo: gpt-image-2 · calidad: high · tamaño: 1024x1536
+# perfil: guerreros · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 1280x1920
 # referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
 
 Encyclopedic historical illustration, hyper-realistic, in the exact style of the attached reference image: a single full-body figure standing alone, centred, seen from head to bare or shod feet with a little margin above the head and below the feet, vertical 2:3 portrait. Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture. The ground is only hinted at: a thin patch of earth and a few small stones under the feet, softly fading into the background. Soft, natural, even light from the upper left with gentle shadows; no dramatic or coloured lighting. Maximum detail in anatomy, skin, hair, textiles, leather, metal and wood; every garment, weapon and piece of equipment must be historically accurate for the exact culture and date described below, based on archaeological evidence. Calm, natural, dignified pose, as in a museum reconstruction plate.

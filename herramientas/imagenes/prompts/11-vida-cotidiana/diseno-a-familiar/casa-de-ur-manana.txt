@@ -1,5 +1,5 @@
 # Una mañana en una casa de Ur
-# perfil: vida_familiar · modelo: gpt-image-2 · calidad: high · tamaño: 1536x864
+# perfil: vida_familiar · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mixto
 # composición: amplia

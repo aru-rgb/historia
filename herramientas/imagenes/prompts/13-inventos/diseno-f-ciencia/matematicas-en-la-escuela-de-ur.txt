@@ -1,5 +1,5 @@
 # Matemáticas en una escuela de escribas de Ur
-# perfil: inv_ciencia · modelo: gpt-image-2 · calidad: high · tamaño: 1536x864
+# perfil: inv_ciencia · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mixto
 # composición: natural

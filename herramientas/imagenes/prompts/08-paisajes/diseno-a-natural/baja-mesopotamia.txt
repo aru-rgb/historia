@@ -1,5 +1,5 @@
 # Marismas de la Baja Mesopotamia
-# perfil: pais_natural · modelo: gpt-image-2 · calidad: high · tamaño: 1536x864
+# perfil: pais_natural · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 
 Hyper-realistic, cinematic landscape photograph-like reconstruction of the natural environment of a civilization, in a horizontal 16:9 format: the land itself is the subject, showing its relief, waters (rivers, lakes, marshes, coast), vegetation, sky and climate as described below, with a natural, eye-level or slightly raised viewpoint and deep, realistic perspective. Human presence is absent or minimal and never the subject: at most a faint, distant trace, never a building or a person in the foreground. Wild animals only if described, small and natural. Natural light of the described time of day and season, soft natural colours, gentle atmospheric haze. Geography, relief, climate, season, light, vegetation and fauna must be faithful to this exact place in this exact period, as known from geology, palaeoclimate, pollen and archaeological evidence (including ancient river courses, coastlines and marshes where they differed from today); no plant species, animals or landforms foreign to the place or period.

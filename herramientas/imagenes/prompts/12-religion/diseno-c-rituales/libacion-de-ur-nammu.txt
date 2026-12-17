@@ -1,5 +1,5 @@
 # Libación de Ur-Nammu ante Nanna
-# perfil: rel_rituales · modelo: gpt-image-2 · calidad: high · tamaño: 1536x864
+# perfil: rel_rituales · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mixto
 # composición: desplazada

@@ -11,15 +11,18 @@ import subprocess
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from generar import validar_tamano  # noqa: E402
+
 DIR = Path(__file__).resolve().parent
 RAIZ = DIR.parent.parent
 CFG = json.loads((DIR / "config.json").read_text(encoding="utf-8"))
 P = CFG["perfiles"]
 REF = "herramientas/imagenes/referencias/guerrero-referencia.webp"
 
-H169 = {"1536x864"}
-V23 = {"1024x1536"}
-HORIZ = {"1536x1024", "1536x864"}
+H169 = {"2048x1152"}
+V23 = {"1280x1920"}
+HORIZ = {"1920x1280", "2048x1152"}
 
 # Lo aprobado para cada diseño. Claves:
 #   perfil / codigo (script y datos) · tam: tamaños permitidos · perg: fondo pergamino #E9C8A1 (True/False)
@@ -30,21 +33,21 @@ DISENOS = [
     ("02 Gobernantes", "Medio cuerpo", dict(perfil="gobernantes", tam=V23, perg=False, ref=False,
                                             claves=["half-length", "never be a plain or uniform colour"])),
     ("03 Población civil", "Clases sociales", dict(perfil="poblacion", tam=V23, perg=True, ref=True, rot=True, claves=["SIX", "full body"])),
-    ("04 Armas", "A · Objeto", dict(perfil="armas", tam={"1024x1024", "1024x1536", "1536x1024", "1536x864"}, perg=True, ref=True,
+    ("04 Armas", "A · Objeto", dict(perfil="armas", tam={"1536x1536", "1280x1920", "1920x1280", "2048x1152"}, perg=True, ref=True,
                                     claves=["without corrosion"])),
     ("04 Armas", "C · Sobre el guerrero", dict(codigo=["anotar.py", "equipamiento/guerrero-sumerio.json"])),
     ("05 Unidades", "A · Comparación", dict(perfil="unidades", tam=HORIZ, perg=True, ref=True, rot=True, claves=["same scale"])),
     ("05 Unidades", "B · Formación", dict(perfil="formacion", tam=H169, perg=False, claves=["formation"])),
     ("05 Unidades", "C · Organización", dict(codigo=["diagrama.py", "organizacion/legion-romana-alto-imperio.json"], fondo_codigo=True)),
-    ("06 Vehículos", "A · Vehículo", dict(perfil="vehiculos", tam={"1536x1024", "1536x864", "1024x1024"}, perg=True, ref=True,
+    ("06 Vehículos", "A · Vehículo", dict(perfil="vehiculos", tam={"1920x1280", "2048x1152", "1536x1536"}, perg=True, ref=True,
                                           claves=["three-quarter", "original state of use"])),
     ("06 Vehículos", "B · En uso", dict(perfil="vehiculos_uso", tam=H169, perg=False)),
     ("06 Vehículos", "C · Despiece", dict(perfil="despiece", tam=HORIZ, perg=True, ref=True, marg=True,
                                           codigo=["anotar.py", "despiece/carro-de-guerra-sumerio.json"])),
     ("07 Arquitectura", "A · Ciudad", dict(perfil="arq_ciudad", tam=H169, perg=False, claves=["bird's-eye"])),
-    ("07 Arquitectura", "B · Edificio", dict(perfil="arq_edificio", tam={"1536x1024", "1024x1024", "1024x1536"}, perg=True, ref=True,
+    ("07 Arquitectura", "B · Edificio", dict(perfil="arq_edificio", tam={"1920x1280", "1536x1536", "1280x1920"}, perg=True, ref=True,
                                              claves=["not as a ruin", "three-quarter"])),
-    ("07 Arquitectura", "C · Sección", dict(perfil="arq_seccion", tam={"1536x1024", "1536x864", "1024x1024"}, perg=True, ref=True, marg=True,
+    ("07 Arquitectura", "C · Sección", dict(perfil="arq_seccion", tam={"1920x1280", "2048x1152", "1536x1536"}, perg=True, ref=True, marg=True,
                                             codigo=["anotar.py", "arq_seccion/zigurat-de-ur.json"])),
     ("07 Arquitectura", "D · Interior", dict(perfil="arq_interior", tam=H169, perg=False, claves=["light sources"])),
     ("07 Arquitectura", "E · A pie de calle", dict(perfil="arq_calle", tam=H169, perg=False, claves=["1.70"])),
@@ -57,14 +60,14 @@ DISENOS = [
     ("09 Escenas", "D · Crisis", dict(perfil="esc_crisis", tam=H169, perg=False, doc=True, comp=True, claves=["No gore"])),
     ("10 Batallas", "A · Panorámica", dict(perfil="bat_panoramica", tam=H169, perg=False, doc=True, comp=True, claves=["No gore"])),
     ("10 Batallas", "B · Primera línea", dict(perfil="bat_primera_linea", tam=H169, perg=False, doc=True, comp=True, claves=["No gore"])),
-    ("10 Batallas", "C · Mapa estratégico", dict(perfil="bat_terreno", tam={"1536x1024"}, claves=["No troops"],
+    ("10 Batallas", "C · Mapa estratégico", dict(perfil="bat_terreno", tam={"1920x1280"}, claves=["No troops"],
                                                  codigo=["mapa.py", "batallas/qadesh.json"])),
     ("10 Batallas", "D · Fases", dict(codigo=["mapa.py", "batallas/qadesh.json"], fases=True)),
     ("10 Batallas", "E · Comandantes", dict(perfil="bat_comandantes", tam=H169, perg=False, doc=True, comp=True)),
     ("11 Vida cotidiana", "A · Familia", dict(perfil="vida_familiar", tam=H169, perg=False, doc=True, comp=True)),
     ("11 Vida cotidiana", "B · Oficios", dict(perfil="vida_oficios", tam=H169, perg=False, doc=True, comp=True)),
     ("11 Vida cotidiana", "C · Comercio", dict(perfil="vida_comercio", tam=H169, perg=False, doc=True, comp=True)),
-    ("11 Vida cotidiana", "D · Alimentación", dict(perfil="vida_alimentacion", tam={"1536x1024"}, perg=True, ref=True, marg=True, doc=True,
+    ("11 Vida cotidiana", "D · Alimentación", dict(perfil="vida_alimentacion", tam={"1920x1280"}, perg=True, ref=True, marg=True, doc=True,
                                                    codigo=["anotar.py", "vida_alimentacion/cocina-paleobabilonica.json"])),
     ("11 Vida cotidiana", "E · Ocio", dict(perfil="vida_ocio", tam=H169, perg=False, doc=True, comp=True)),
     ("11 Vida cotidiana", "F · Agricultura", dict(perfil="vida_agricultura", tam=H169, perg=False, doc=True, comp=True)),
@@ -73,17 +76,17 @@ DISENOS = [
     ("12 Religión", "C · Rituales", dict(perfil="rel_rituales", tam=H169, perg=False, doc=True, comp=True, claves=["cult statues"])),
     ("12 Religión", "D · Sacerdotes", dict(perfil="rel_sacerdotes", tam=V23, perg=True, ref=True, doc=True)),
     ("12 Religión", "E · Mitos", dict(perfil="rel_mitos", tam=H169, perg=False, comp=True, mito=True)),
-    ("12 Religión", "F · Objetos", dict(perfil="rel_objetos", tam={"1536x1024"}, perg=True, ref=True, marg=True, doc=True,
+    ("12 Religión", "F · Objetos", dict(perfil="rel_objetos", tam={"1920x1280"}, perg=True, ref=True, marg=True, doc=True,
                                         codigo=["anotar.py", "rel_objetos/objetos-religiosos-sumerios.json"])),
     ("12 Religión", "G · Funerarias", dict(perfil="rel_funerarias", tam=H169, perg=False, doc=True, comp=True, claves=["No horror"])),
-    ("13 Inventos", "A · Invento", dict(perfil="inv_individual", tam={"1024x1024", "1024x1536", "1536x1024", "1536x864"}, perg=True, ref=True)),
+    ("13 Inventos", "A · Invento", dict(perfil="inv_individual", tam={"1536x1536", "1280x1920", "1920x1280", "2048x1152"}, perg=True, ref=True)),
     ("13 Inventos", "B · En uso", dict(perfil="inv_uso", tam=H169, perg=False, doc=True, comp=True)),
-    ("13 Inventos", "C · Despiece", dict(perfil="inv_despiece", tam={"1536x1024", "1536x864", "1024x1024"}, perg=True, ref=True, marg=True, doc=True,
+    ("13 Inventos", "C · Despiece", dict(perfil="inv_despiece", tam={"1920x1280", "2048x1152", "1536x1536"}, perg=True, ref=True, marg=True, doc=True,
                                          codigo=["anotar.py", "inv_despiece/torno-de-alfarero.json"])),
     ("13 Inventos", "D · Evolución", dict(perfil="inv_evolucion", tam=HORIZ, perg=True, ref=True, rot=True, doc=True, claves=["chronological"])),
     ("13 Inventos", "E · Fabricación", dict(perfil="inv_fabricacion", tam=HORIZ, perg=True, ref=True, rot=True, doc=True)),
     ("13 Inventos", "F · Ciencia", dict(perfil="inv_ciencia", tam=H169, perg=False, doc=True, comp=True)),
-    ("13 Inventos", "G · Escritura", dict(perfil="inv_escritura", tam={"1536x1024"}, perg=True, ref=True, doc=True, claves=["BLANK", "No writing"],
+    ("13 Inventos", "G · Escritura", dict(perfil="inv_escritura", tam={"1920x1280"}, perg=True, ref=True, doc=True, claves=["BLANK", "No writing"],
                                           codigo=["escritura.py", "inv_escritura/ladrillo-de-ur-namma.json", "fuentes/NotoSansCuneiform-Regular.ttf"])),
 ]
 
@@ -126,6 +129,10 @@ def comprobar(spec):
             fallos.append("sin lista de referencias propia")
         if not tamanos(p) <= spec["tam"]:
             fallos.append(f"tamaños {sorted(tamanos(p))} fuera de lo aprobado")
+        for t in tamanos(p):
+            motivo = validar_tamano(t)
+            if motivo:
+                fallos.append(f"tamaño {t} no válido para el modelo: {motivo}")
         if "perg" in spec:
             tiene = "#E9C8A1" in p.get("prompt_maestro", "")
             if tiene != spec["perg"]:
@@ -165,8 +172,13 @@ def main():
     errores = 0
     print(f"Modo: {CFG.get('modo')} · generación masiva: {CFG.get('generacion_masiva_activada')} · modelo: {CFG.get('modelo')}"
           f" · calidad por defecto: {CFG.get('calidad_por_defecto')}")
+    print(f"Complejidad: {CFG.get('complejidad')} · WebP: calidad "
+          f"{sorted({p['salida']['calidad_webp'] for p in P.values() if p.get('salida')})}")
     if CFG.get("modo") != "muestras" or CFG.get("generacion_masiva_activada"):
         print("ERROR: el sistema debería seguir en modo muestras y sin generación masiva")
+        errores += 1
+    if CFG.get("modelo") != "gpt-image-2.6-sunburst" or CFG.get("complejidad") != "high" or CFG.get("calidad_por_defecto") != "high":
+        print("ERROR: modelo, complejidad o calidad distintos de lo acordado")
         errores += 1
     for cat, dis, spec in DISENOS:
         fallos = comprobar(spec)

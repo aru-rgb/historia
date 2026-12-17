@@ -277,9 +277,39 @@ def coste_real(cfg: dict, usage: dict | None) -> float | None:
     return round((txt * p["texto_entrada"] + img * p["imagen_entrada"] + out * p["imagen_salida"]) / 1e6, 6)
 
 
-def coste_estimado(cfg: dict, calidad: str, n_refs: int) -> float:
-    base = cfg["precio_estimado_por_imagen"].get(calidad, cfg["precio_estimado_por_imagen"]["high"])
-    return round(base * cfg["margen_estimacion"] + n_refs * cfg["coste_estimado_por_referencia"], 4)
+def coste_estimado(cfg: dict, calidad: str, n_refs: int, tamano: str | None = None, prompt: str = "") -> float:
+    """Estimación prudente, por tokens y con las tarifas de config.json:
+    salida = tokens por megapíxel de esa calidad × megapíxeles del tamaño;
+    entrada = texto del prompt (≈ 4 caracteres por token) + tokens por referencia.
+    Se multiplica por margen_estimacion. El coste real se calcula luego con los
+    tokens que devuelve OpenAI."""
+    p = cfg["precios_por_millon_tokens"]
+    tabla = cfg["tokens_salida_por_megapixel"]
+    if calidad not in tabla:
+        fallo(f"No hay estimación de tokens para la calidad «{calidad}» (config.json, tokens_salida_por_megapixel).")
+    w, h = (int(v) for v in (tamano or cfg["tamano_api"]).split("x"))
+    salida = tabla[calidad] * (w * h) / 1_000_000
+    texto = max(400, len(prompt) / 4)
+    refs = n_refs * cfg["tokens_por_referencia"]
+    usd = (salida * p["imagen_salida"] + refs * p["imagen_entrada"] + texto * p["texto_entrada"]) / 1e6
+    return round(usd * cfg["margen_estimacion"], 4)
+
+
+def validar_tamano(tamano: str) -> str | None:
+    """Reglas de tamaño de gpt-image-2.6 (guía oficial). Devuelve el motivo si no vale."""
+    try:
+        w, h = (int(v) for v in tamano.split("x"))
+    except ValueError:
+        return "formato distinto de ANCHOxALTO"
+    if w % 16 or h % 16:
+        return "los lados deben ser múltiplos de 16"
+    if max(w, h) > 3840:
+        return "ningún lado puede superar 3840 px"
+    if not 1 / 3 <= w / h <= 3:
+        return "la proporción debe estar entre 1:3 y 3:1"
+    if not 655_360 <= w * h <= 8_294_400:
+        return "debe tener entre 655.360 y 8.294.400 píxeles"
+    return None
 
 
 # --------------------------------------------------------------------------
@@ -324,17 +354,24 @@ def llamar_api(cfg: dict, prompt: str, calidad: str, refs: list[str]) -> tuple[b
     if not clave:
         fallo("Falta el secreto OPENAI_API_KEY.")
     cab = {"Authorization": f"Bearer {clave}"}
+    motivo = validar_tamano(cfg["tamano_api"])
+    if motivo:
+        fallo(f"Tamaño {cfg['tamano_api']} no válido para {cfg['modelo']}: {motivo}.")
     campos = {
         "model": cfg["modelo"], "prompt": prompt, "n": "1", "size": cfg["tamano_api"],
         "quality": calidad, "output_format": cfg["formato_api"],
     }
+    if cfg.get("complejidad"):
+        campos["complexity"] = cfg["complejidad"]     # gpt-image-2.5/2.6: low | medium | high
+    if cfg.get("moderacion") and cfg["moderacion"] != "auto":
+        campos["moderation"] = cfg["moderacion"]      # «auto» es el valor por defecto: no se envía
     for intento in range(1, 4):
         try:
             if refs:
                 archivos = [("image[]", preparar_referencia(r)) for r in refs]
                 r = requests.post(f"{API}/edits", headers=cab, data=campos, files=archivos, timeout=360)
             else:
-                cuerpo = dict(campos, n=1, moderation=cfg["moderacion"])
+                cuerpo = dict(campos, n=1)
                 r = requests.post(f"{API}/generations", headers=dict(cab, **{"Content-Type": "application/json"}),
                                   json=cuerpo, timeout=360)
         except requests.RequestException as e:
@@ -541,7 +578,8 @@ def main():
     est_unidad = coste_estimado(cfg, args.calidad, len(refs))
 
     resumen(f"## Generación de imágenes · perfil `{args.perfil}` {'(SIMULACIÓN, sin gasto)' if args.simulacion else ''}\n")
-    resumen(f"- Modelo: `{cfg['modelo']}` · calidad `{args.calidad}` · tamaño `{cfg['tamano_api']}`"
+    resumen(f"- Modelo: `{cfg['modelo']}` · calidad `{args.calidad}` · complejidad `{cfg.get('complejidad', '—')}`"
+            f" · tamaño `{cfg['tamano_api']}`"
             f"{' · referencias: ' + ', '.join(refs) if refs else ''}")
     resumen(f"- Gasto registrado este mes ({mes}): **{gastado_mes:.3f} USD** de {cfg['presupuesto_mensual_usd']:.2f} USD")
     resumen(f"- Tope de esta ejecución: {presupuesto_ejec:.2f} USD · estimación por imagen (con margen): {est_unidad:.3f} USD")
@@ -569,8 +607,8 @@ def main():
             cfg_it.update(cfg["tamanos_por_numero"][str(n)])
             cfg_it["_n"] = n
         refs_it = refs + [c for c in it.get("coherencia", []) if c not in refs]
-        est_it = coste_estimado(cfg, args.calidad, len(refs_it))
         prompt = construir_prompt(cfg_it, it, bool(refs))
+        est_it = coste_estimado(cfg, args.calidad, len(refs_it), cfg_it["tamano_api"], prompt)
         sha = hashlib.sha256((cfg["modelo"] + args.calidad + prompt + ",".join(refs_it)).encode()).hexdigest()[:16]
 
         if args.simulacion:
@@ -618,7 +656,8 @@ def main():
             "estado": "pendiente", "titulo": it["t"], "categoria": it["c"], "epoca": it["e"],
             "archivo": f"{carpeta}/{iid}.webp", "mini": f"{carpeta}/{iid}-mini.webp", "fondo": fondo,
             **({"rotulos": it["etiquetas"]} if it.get("etiquetas") else {}),
-            "modelo": cfg["modelo"], "calidad": args.calidad, "referencias": refs_it,
+            "modelo": cfg["modelo"], "calidad": args.calidad, "complejidad": cfg.get("complejidad"),
+            "tamano": cfg_it["tamano_api"], "referencias": refs_it,
             **({"documentacion": it["documentacion"]} if it.get("documentacion") else {}),
             **({"composicion": composicion_de(cfg, it)} if cfg.get("composiciones") else {}),
             "prompt_sha": sha, "coste_usd": round(coste, 4), "fecha": ahora,

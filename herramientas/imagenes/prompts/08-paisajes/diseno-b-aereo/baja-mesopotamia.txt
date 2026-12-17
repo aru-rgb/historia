@@ -1,5 +1,5 @@
 # El territorio de Sumer desde el aire
-# perfil: pais_aereo · modelo: gpt-image-2 · calidad: high · tamaño: 1536x864
+# perfil: pais_aereo · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 
 Realistic encyclopedic aerial view of a territory, as seen from very high above (as from a high mountain or an aircraft at several kilometres, looking obliquely towards the horizon, with the curvature of the land not visible), in a horizontal 16:9 format, so that the relationship between relief, rivers and their branches, coasts, marshes, fertile and arid zones, natural routes and, where described, settlements and cultivated areas can be read clearly and helps to understand how the land shaped the civilization. Natural colours, clear daylight with light atmospheric haze towards the horizon, crisp readable landforms; settlements and fields appear only at their true, small scale and only where described. Geography, relief, climate, season, light, vegetation and fauna must be faithful to this exact place in this exact period, as known from geology, palaeoclimate, pollen and archaeological evidence (including ancient river courses, coastlines and marshes where they differed from today); no plant species, animals or landforms foreign to the place or period.

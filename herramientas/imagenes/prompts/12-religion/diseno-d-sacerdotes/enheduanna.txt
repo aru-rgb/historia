@@ -1,5 +1,5 @@
 # Enheduanna, gran sacerdotisa de Nanna en Ur
-# perfil: rel_sacerdotes · modelo: gpt-image-2 · calidad: high · tamaño: 1024x1536
+# perfil: rel_sacerdotes · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 1280x1920
 # referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
 # documentación: mixto
 
