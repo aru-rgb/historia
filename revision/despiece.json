@@ -7,19 +7,19 @@
   "archivo": "img/despiece/barco-de-gokstad.webp",
   "mini": "img/despiece/barco-de-gokstad-mini.webp",
   "fondo": {
-   "medido": "#E8BC8D",
-   "final": "#E9C898"
+   "medido": "#EBC090",
+   "final": "#E9C89C"
   },
   "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
+  "calidad": "xhigh",
   "complejidad": "high",
   "tamano": "1920x1280",
   "referencias": [
    "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
   ],
-  "prompt_sha": "c217db4a946ca07b",
-  "coste_usd": 0.0677,
-  "fecha": "2026-12-17T17:08:51Z",
-  "kb": 328.9
+  "prompt_sha": "8ab82ce4202df3c3",
+  "coste_usd": 0.1095,
+  "fecha": "2026-12-17T18:00:05Z",
+  "kb": 323.0
  }
 }

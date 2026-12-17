@@ -1,20 +1,22 @@
 Technical encyclopedic illustration, hyper-realistic, of one historical vehicle shown as an exploded perspective view: horizontal 3:2 format. The main components are separated from each other along their assembly axes, with clear empty gaps between them, keeping their correct relative positions, so that the structure and the way the parts fit together can be understood; where the inside matters and is known, a clean cut-away section shows it. Composition ordered, symmetrical and readable, the whole exploded vehicle centred in the middle 60% of the width, leaving the left and right fifths of the image as EMPTY parchment (labels will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, flat and empty except for an extremely subtle paper texture; soft, even light from the upper left, soft shadows under each part. Maximum detail in materials, joints, pegs, lashings, studs and fittings. Show ONLY the components listed below, as they are known from archaeological remains, models and reliefs for this exact vehicle and period; do not add any part, mechanism, brake, suspension or fitting that is not listed.
 
-Vehicle: the Gokstad ship, a Viking ship built of oak around AD 890 and found in a burial mound at Gokstad (Vestfold, Norway) in 1880, now in the Viking Ship Museum, Oslo: about 23 m long and 5 m wide, clinker-built, in an exploded three-quarter view from the bow, port side, slightly above.
-Components to show, separated along their assembly axes and nothing else:
-1. Keel: the single long oak keel timber, shown at the bottom.
-2. Stem and stern posts: the two curved, carved posts that rise at each end, moved slightly outwards from the keel.
-3. Strakes: the overlapping planks of the hull (sixteen on each side), shown as a shell lifted slightly above the keel, with the rows of iron rivets that join them clearly visible along the overlaps.
-4. Frames: a row of curved oak ribs, moved upwards out of the hull.
-5. Crossbeams and floor: the transverse beams and loose floor planks, lifted above the frames.
-6. Mast step (kerling): the massive oak block that sits on the keel and holds the foot of the mast, shown above its place.
-7. Mast partner (mastfisk): the long block at deck level that supports the mast, lifted higher.
-8. Mast: the pine mast, partly preserved, standing above the partner.
-9. Steering oar: the large side rudder with its tiller, moved outwards from the starboard (right) side of the stern.
-10. Oars: a few of the long pine oars, laid beside the hull, and the round oar ports with their shutters in the top strake.
-11. Shields: a few of the round wooden shields painted yellow and black, moved outwards from the shield rack along the gunwale.
-The sail, yard and rigging are not preserved: show only a plain square sail of coarse wool cloth, drawn soberly and lightly, as a reconstruction.
-Do not show dragon heads, decks over the whole hull, cabins, anchors, nails or fittings that are not listed.
+Vehicle: the Gokstad ship, a Viking ship built of oak around AD 890 and found in a burial mound at Gokstad (Vestfold, Norway) in 1880, now in the Viking Ship Museum, Oslo: 23.2 m long, 5.2 m wide, clinker-built.
+Drawing: a precise technical exploded view, like the plates of a museum catalogue or a naval-architecture book, in a three-quarter view from the bow, port side, slightly above; every part is drawn with real wood grain, real joints and correct proportions, moved apart along its own assembly axis so that it is clear where it fits; thin dotted guide lines are NOT drawn (they will be added by code if needed).
+Components, from bottom to top, and nothing else:
+1. Keel: a single long oak timber with a T-shaped section, slightly curved (rockered), at the bottom.
+2. Stem and stern posts: the two tall curved posts carved from single oak pieces, with stepped rebates on their inner faces where the strakes end, shown at each end of the keel.
+3. Strakes: the hull shell of overlapping oak planks, 16 on each side, lifted above the keel; the overlaps clearly visible, with rows of round-headed iron rivets and square roves along every overlap; the thick fourteenth strake (meginhufr) at the waterline; along the top strakes the round oar holes with small hinged shutters.
+4. Frames: a row of 19 curved oak ribs, lifted out of the hull, each with its small cleats; the frames were tied to cleats left on the planks with lashings of spruce root, not nailed.
+5. Crossbeams and floor: the transverse beams resting on the frames with their vertical knees, and the loose pine floor planks, lifted above the frames.
+6. Mast step (kerling): the massive oak block, lying on top of the keel across several frames, with the square socket for the mast foot, lifted above its place.
+7. Mast partner (mastfisk): the long, heavy oak block shaped like a fish, lying at deck level with a slot for raising and lowering the mast, lifted higher.
+8. Mast: the pine mast, standing above the partner.
+9. Steering oar: the large side rudder with its tiller and the wooden boss on which it pivots, moved outwards from the starboard side of the stern.
+10. Oars: three long pine oars laid beside the hull.
+11. Shields: three round wooden shields painted alternately yellow and black, with iron bosses.
+The square sail of coarse wool and its yard are not preserved: draw them plainly and lightly above the mast, as a reconstruction.
+Layout: everything must fit inside the central 64% of the width; the outer 18% of the width on the left and on the right must stay completely empty, plain parchment from top to bottom (labels will be written there).
+No dragon heads, no complete decks, no cabins, no anchors, no oar benches (the Gokstad crew sat on their sea chests), no metal fittings that are not listed, no text.
 
 The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the exploded vehicle described in this prompt.
 
