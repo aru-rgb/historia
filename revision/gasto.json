@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 3.4334,
-   "imagenes": 54
+   "usd": 3.5004,
+   "imagenes": 55
   }
  },
  "historial": [
@@ -1030,6 +1030,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2018
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:47:55Z",
+   "perfil": "inv_escritura",
+   "id": "arco-de-tito",
+   "usd": 0.067,
+   "usage": {
+    "input_tokens": 2209,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 673
+    },
+    "output_tokens": 1712,
+    "output_tokens_details": {
+     "image_tokens": 1712,
+     "text_tokens": 0
+    },
+    "total_tokens": 3921
    }
   }
  ]
