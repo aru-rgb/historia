@@ -7,8 +7,8 @@
   "archivo": "img/inv-fabricacion/papel-en-china.webp",
   "mini": "img/inv-fabricacion/papel-en-china-mini.webp",
   "fondo": {
-   "medido": "#E6BB89",
-   "final": "#E9C894"
+   "medido": "#E8C093",
+   "final": "#E9C89F"
   },
   "rotulos": [
    "1 · Remojar y machacar el bambú",
@@ -18,16 +18,16 @@
    "5 · Secar en el muro caliente"
   ],
   "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
+  "calidad": "xhigh",
   "complejidad": "high",
   "tamano": "2048x1152",
   "referencias": [
    "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
   ],
   "documentacion": "documentado",
-  "prompt_sha": "c05990a8274c267b",
-  "coste_usd": 0.058,
-  "fecha": "2026-12-17T17:45:12Z",
-  "kb": 363.7
+  "prompt_sha": "9a704e3c857a33d2",
+  "coste_usd": 0.0915,
+  "fecha": "2026-12-17T18:10:30Z",
+  "kb": 351.9
  }
 }
