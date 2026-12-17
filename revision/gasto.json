@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.3027,
-   "imagenes": 32
+   "usd": 2.348,
+   "imagenes": 33
   }
  },
  "historial": [
@@ -612,6 +612,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2062
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:18:01Z",
+   "perfil": "esc_politica",
+   "id": "asamblea-en-la-pnyx",
+   "usd": 0.0453,
+   "usage": {
+    "input_tokens": 588,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 588
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2001
    }
   }
  ]
