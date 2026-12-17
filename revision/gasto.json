@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 1.8263,
-   "imagenes": 23
+   "usd": 1.8726,
+   "imagenes": 24
   }
  },
  "historial": [
@@ -441,6 +441,25 @@
      "text_tokens": 0
     },
     "total_tokens": 5812
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:05:58Z",
+   "perfil": "formacion",
+   "id": "falange-macedonia",
+   "usd": 0.0463,
+   "usage": {
+    "input_tokens": 775,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 775
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2188
    }
   }
  ]
