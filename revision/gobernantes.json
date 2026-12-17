@@ -1,0 +1,20 @@
+{
+ "gudea-de-lagash": {
+  "estado": "pendiente",
+  "titulo": "Gudea de Lagash",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/gobernantes/gudea-de-lagash.webp",
+  "mini": "img/gobernantes/gudea-de-lagash-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1280x1920",
+  "referencias": [],
+  "prompt_sha": "d3d7d5d1939e4c09",
+  "coste_usd": 0.055,
+  "fecha": "2026-12-17T05:13:18Z",
+  "kb": 522.8
+ }
+}
