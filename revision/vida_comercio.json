@@ -1,0 +1,22 @@
+{
+ "puerto-de-ur-cobre-de-dilmun": {
+  "estado": "pendiente",
+  "titulo": "El cobre de Dilmun llega al puerto de Ur",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/vida-comercio/puerto-de-ur-cobre-de-dilmun.webp",
+  "mini": "img/vida-comercio/puerto-de-ur-cobre-de-dilmun-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "natural",
+  "prompt_sha": "a6982486a61259fd",
+  "coste_usd": 0.047,
+  "fecha": "2026-12-17T05:24:11Z",
+  "kb": 735.5
+ }
+}

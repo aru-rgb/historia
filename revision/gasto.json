@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 0.6851,
-   "imagenes": 10
+   "usd": 0.7321,
+   "imagenes": 11
   }
  },
  "historial": [
@@ -194,6 +194,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2594
+   }
+  },
+  {
+   "fecha": "2026-12-17T05:24:11Z",
+   "perfil": "vida_comercio",
+   "id": "puerto-de-ur-cobre-de-dilmun",
+   "usd": 0.047,
+   "usage": {
+    "input_tokens": 914,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 914
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2327
    }
   }
  ]
