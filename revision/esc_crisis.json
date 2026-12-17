@@ -8,15 +8,15 @@
   "mini": "img/esc-crisis/erupcion-del-vesubio-79-mini.webp",
   "fondo": null,
   "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
+  "calidad": "xhigh",
   "complejidad": "high",
   "tamano": "2048x1152",
   "referencias": [],
   "documentacion": "mixto",
   "composicion": "calle",
-  "prompt_sha": "d35536e4b4f33cbe",
-  "coste_usd": 0.0453,
-  "fecha": "2026-12-17T17:20:33Z",
-  "kb": 507.6
+  "prompt_sha": "e2f0c5f3d1e103aa",
+  "coste_usd": 0.0794,
+  "fecha": "2026-12-17T18:04:35Z",
+  "kb": 700.7
  }
 }
