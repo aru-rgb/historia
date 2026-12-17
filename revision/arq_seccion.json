@@ -7,19 +7,19 @@
   "archivo": "img/arq-seccion/panteon-de-roma.webp",
   "mini": "img/arq-seccion/panteon-de-roma-mini.webp",
   "fondo": {
-   "medido": "#EBBE8C",
-   "final": "#E9C897"
+   "medido": "#EDC190",
+   "final": "#E9C89C"
   },
   "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
+  "calidad": "xhigh",
   "complejidad": "high",
   "tamano": "1920x1280",
   "referencias": [
    "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
   ],
-  "prompt_sha": "e714b10f53853636",
-  "coste_usd": 0.067,
-  "fecha": "2026-12-17T17:11:35Z",
-  "kb": 521.0
+  "prompt_sha": "8b2c1c3cb028bf39",
+  "coste_usd": 0.1084,
+  "fecha": "2026-12-17T18:01:47Z",
+  "kb": 512.0
  }
 }
