@@ -161,3 +161,21 @@ Vista aérea oblicua muy alta, realista y enciclopédica, para entender cómo el
 
 ### Diseño C · perfil «pais_habitado» (paisaje habitado)
 El paisaje sigue siendo protagonista, con caminos, campos, rebaños, poblados, barcas y trabajos a escala real y con la tecnología de la época. Ejemplo: `baja-mesopotamia` (siega de la cebada junto a un canal; sin cigoñales, que aparecen después).
+
+## Escenas históricas
+Cuatro diseños 16:9, sin referencia fija, para acontecimientos, política, grandes transformaciones y crisis.
+- **Documentación obligatoria:** cada ficha lleva `DOCUMENTACION: documentado | mixto | hipotetico`. Se añade al prompt la instrucción correspondiente (seguir la fuente al pie de la letra; detalles sobrios y genéricos; o reconstrucción contenida) y queda registrada con la imagen y en el prompt exportado. Dentro de la ficha se separa lo **documentado** de lo **reconstruido**.
+- **Composiciones variadas:** cada perfil tiene un repertorio (`composiciones` en `config.json`: centrada, desplazada, diagonal, primer plano, elevada…). `COMPOSICION:` la fija; si falta, el script reparte una distinta según la escena, siempre la misma para la misma escena.
+- Las escenas pueden usar `BASE:` para coincidir con las vistas de arquitectura y paisaje del mismo lugar y época.
+
+### Diseño A · perfil «esc_acontecimiento»
+Un hecho concreto: que se entienda qué pasa, quién, dónde y cuándo. Ejemplo: `victoria-de-eannatum` (Estela de los Buitres).
+
+### Diseño B · perfil «esc_politica»
+Reuniones, tratados, juramentos, embajadas: interacción y jerarquía visibles, composición solemne. Ejemplo: `juramento-de-umma` (el juramento en la nueva frontera, con las palomas que cita la estela).
+
+### Diseño C · perfil «esc_transformacion»
+Migraciones, fundaciones, colonizaciones, expansión: movimiento y amplitud, sin épica fantástica. Ejemplo: `fundacion-de-habuba-kabira` (colonia de Uruk en el Éufrates sirio; sus motivos, debatidos, no se interpretan).
+
+### Diseño D · perfil «esc_crisis»
+Crisis, abandono, destrucción o colapso, con sobriedad: sin sensacionalismo, sin gore, sin cielos apocalípticos. Ejemplo: `caida-de-ur` (la mañana después del saqueo elamita de 2004 a. C.).

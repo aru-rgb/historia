@@ -8,7 +8,7 @@ on:
       perfil:
         description: "Tipo de imagen"
         type: choice
-        options: [fichas, guerreros, gobernantes, poblacion, armas, unidades, formacion, vehiculos, vehiculos_uso, despiece, arq_ciudad, arq_edificio, arq_seccion, arq_interior, arq_calle, pais_natural, pais_aereo, pais_habitado]
+        options: [fichas, guerreros, gobernantes, poblacion, armas, unidades, formacion, vehiculos, vehiculos_uso, despiece, arq_ciudad, arq_edificio, arq_seccion, arq_interior, arq_calle, pais_natural, pais_aereo, pais_habitado, esc_acontecimiento, esc_politica, esc_transformacion, esc_crisis]
         default: fichas
       aprobar:
         description: "Ids aprobados. En modo muestras solo se guarda su prompt (ni imagen ni publicación); en modo definitivo se publican"

@@ -93,6 +93,7 @@ def sujetos_carpeta(cfg: dict) -> list[dict]:
     sujetos = []
     for f in sorted(carpeta.glob("*.txt")):
         lineas, etiquetas, formato, titulo, bases, coherencia = [], [], None, None, [], []
+        documentacion, composicion = None, None
         for linea in f.read_text(encoding="utf-8").strip().splitlines():
             if linea.upper().startswith("ETIQUETAS:"):
                 etiquetas = [e.strip() for e in linea.split(":", 1)[1].split("|") if e.strip()]
@@ -102,13 +103,18 @@ def sujetos_carpeta(cfg: dict) -> list[dict]:
                 titulo = linea.split(":", 1)[1].strip()
             elif linea.upper().startswith("BASE:"):
                 bases += [b.strip() for b in linea.split(":", 1)[1].split(",") if b.strip()]
+            elif linea.upper().startswith("DOCUMENTACION:"):
+                documentacion = linea.split(":", 1)[1].strip().lower()
+            elif linea.upper().startswith("COMPOSICION:"):
+                composicion = linea.split(":", 1)[1].strip().lower()
             elif linea.upper().startswith("COHERENCIA:"):
                 coherencia += [c.strip() for c in linea.split(":", 1)[1].split(",") if c.strip()]
             else:
                 lineas.append(linea)
         sujetos.append({"id": f.stem, "t": titulo or f.stem.replace("-", " ").capitalize(), "c": "sujeto", "e": None,
                         "texto": "\n".join(lineas).strip(), "etiquetas": etiquetas, "formato": formato,
-                        "bases": bases, "coherencia": coherencia})
+                        "bases": bases, "coherencia": coherencia,
+                        "documentacion": documentacion, "composicion": composicion})
     return sujetos
 
 
@@ -145,6 +151,16 @@ def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
             for c in sujetos[i]["coherencia"]:
                 if not (RAIZ / c).exists():
                     fallo(f"{i}: no existe la imagen de coherencia {c} (debe estar ya aprobada y publicada)")
+        if cfg.get("exige_documentacion"):
+            validos = cfg["niveles_documentacion"]
+            mal = [i for i in ids if sujetos[i]["documentacion"] not in validos]
+            if mal:
+                fallo("Cada escena necesita una línea «DOCUMENTACION:» con uno de: " + ", ".join(validos)
+                      + ". Revisa: " + ", ".join(mal))
+        if cfg.get("composiciones"):
+            mal = [i for i in ids if sujetos[i]["composicion"] and sujetos[i]["composicion"] not in cfg["composiciones"]]
+            if mal:
+                fallo("«COMPOSICION:» debe ser uno de: " + ", ".join(cfg["composiciones"]) + ". Revisa: " + ", ".join(mal))
         formatos = cfg.get("formatos")
         if formatos:
             mal = [f"{i} («{sujetos[i]['formato']}»)" for i in ids if sujetos[i]["formato"] not in formatos]
@@ -197,18 +213,31 @@ def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
     return sorted(sel, key=lambda i: (-i.get("s", 0), (i.get("y") or [0])[0]))
 
 
+def composicion_de(cfg: dict, item: dict) -> str:
+    """Composición de la escena: la que fija la ficha o, si no, una del repertorio
+    del perfil elegida de forma estable según el id, para variar entre escenas."""
+    if item.get("composicion"):
+        return item["composicion"]
+    claves = list(cfg["composiciones"])
+    return claves[int(hashlib.sha256(item["id"].encode()).hexdigest(), 16) % len(claves)]
+
+
 def construir_prompt(cfg: dict, item: dict, con_referencias: bool) -> str:
     if cfg.get("prompt_maestro"):
         numeros = {2: "TWO", 3: "THREE", 4: "FOUR", 5: "FIVE", 6: "SIX"}
         maestro = cfg["prompt_maestro"].replace("{formato}", cfg.get("texto_formato", ""))
         if cfg.get("_n"):
             maestro = maestro.replace("{n}", numeros.get(cfg["_n"], str(cfg["_n"])))
+        if cfg.get("composiciones"):
+            maestro = maestro.replace("{composicion}", cfg["composiciones"][composicion_de(cfg, item)])
         partes = [maestro]
         for b in item.get("bases", []):
             partes.append("Shared description of this place and period, common to every image of it in this series "
                           "(follow it exactly, so that all the images are consistent):\n"
                           + (DIR / "bases" / f"{b}.txt").read_text(encoding="utf-8").strip())
         partes.append(item["texto"])
+        if item.get("documentacion") and cfg.get("textos_documentacion"):
+            partes.append(cfg["textos_documentacion"][item["documentacion"]])
         if con_referencias and cfg.get("texto_referencias"):
             partes.append(cfg["texto_referencias"])
         if item.get("coherencia"):
@@ -576,6 +605,8 @@ def main():
             "archivo": f"{carpeta}/{iid}.webp", "mini": f"{carpeta}/{iid}-mini.webp", "fondo": fondo,
             **({"rotulos": it["etiquetas"]} if it.get("etiquetas") else {}),
             "modelo": cfg["modelo"], "calidad": args.calidad, "referencias": refs_it,
+            **({"documentacion": it["documentacion"]} if it.get("documentacion") else {}),
+            **({"composicion": composicion_de(cfg, it)} if cfg.get("composiciones") else {}),
             "prompt_sha": sha, "coste_usd": round(coste, 4), "fecha": ahora,
             "kb": round(ruta.stat().st_size / 1024, 1),
         }

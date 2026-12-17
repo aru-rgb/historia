@@ -49,6 +49,10 @@ def main():
                 f" · tamaño: {cfg_it['tamano_api']}",
                 f"# referencias: {', '.join(refs) if refs else 'ninguna'}",
             ]
+            if it.get("documentacion"):
+                cabecera.append(f"# documentación: {it['documentacion']}")
+            if cfg.get("composiciones"):
+                cabecera.append(f"# composición: {g.composicion_de(cfg, it)}")
             if it.get("etiquetas"):
                 cabecera.append(f"# rótulos que añade el código (no van en el prompt): {' | '.join(it['etiquetas'])}")
             destino = SALIDA / ruta / f"{it['id']}.txt"
