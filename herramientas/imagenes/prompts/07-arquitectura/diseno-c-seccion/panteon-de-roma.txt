@@ -4,18 +4,21 @@
 
 Technical architectural encyclopedic illustration, hyper-realistic, of one historical building shown as a cut-away section: horizontal 3:2 format. A clean vertical transverse section (or a sectioned three-quarter perspective) through the building reveals its interior layout, rooms, courtyards, floors and stairs, wall thickness, foundations, materials and structural and construction systems (brick or stone courses, timber beams, roofing, drains), with the cut surfaces shown flat and slightly lighter so the section line is clear; furniture and historical objects in the rooms only where described. Composition ordered and readable, the building centred in the middle 60% of the width, leaving the left and right fifths of the image as EMPTY parchment (labels will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, flat and empty except for an extremely subtle paper texture; soft, even light from the upper left. Show ONLY the spaces and structures listed below; parts marked as hypothetical are drawn plainly, with the same technique and no extra invented detail; do not add rooms, floors, openings or structures that are not listed.
 
-Building: the Pantheon in Rome, rebuilt under Hadrian around AD 118–125, as known from the standing building.
-Section: a vertical cut along the main axis, from the portico through the centre of the rotunda, seen in a slight three-quarter perspective, showing:
-1. The portico with its monolithic granite columns and the triangular pediment, and the large bronze doors.
-2. The intermediate block between portico and rotunda.
-3. The cylindrical drum of the rotunda, with walls about 6 m thick, cut so that the brick-faced concrete, the internal relieving arches and the large niches cut into the wall are visible.
-4. The hemispherical concrete dome, 43.3 m in internal diameter; the height of the interior equals its diameter, so a sphere fits inside exactly.
-5. The five rings of 28 recessed coffers on the inside of the dome.
-6. The oculus, the round opening about 9 m wide at the top, with a shaft of sunlight falling into the interior.
-7. The step-rings on the outside of the lower dome.
-8. The decreasing thickness of the dome towards the top and the change of aggregate in the concrete from heavy stone below to light volcanic stone (pumice) above, shown by subtly different textures in the cut.
-9. The marble floor with its slight slope for drainage, and the foundation ring.
-Nothing else: no rooms, stairs or passages that are not listed.
+Building: the Pantheon in Rome, rebuilt under Hadrian around AD 118–125, as known from the standing building and its surveys.
+Drawing: a precise architectural section in perspective, like a plate of an architectural history book: a clean vertical cut along the main north–south axis, the cut faces shown flat, in a slightly lighter tone with the material visible (brick facing, concrete with its aggregate), seen in a slight three-quarter view from the west; correct proportions measured from the real building.
+Show:
+1. The portico: 16 monolithic grey and pink granite columns with white marble Corinthian capitals, 8 across the front and two more rows of 4 behind, dividing it into three aisles; the triangular pediment; the roof with its timber trusses.
+2. The tall intermediate block between portico and rotunda, with its second, higher pediment.
+3. The large bronze doors.
+4. The cylindrical drum, walls about 6 m thick, with the brick relieving arches visible in the cut, and the large niches and aediculae inside.
+5. The dome: an exact hemisphere, 43.3 m in internal diameter; the height of the interior equals its diameter, so that a sphere would fit exactly inside (the dome starts at half the height of the interior).
+6. Five rings of 28 recessed coffers each, regularly diminishing upwards.
+7. The oculus, about 9 m wide, open to the sky, with a shaft of sunlight falling into the interior.
+8. The step-rings on the outside of the lower part of the dome.
+9. In the cut of the dome: the shell thinning towards the top, and the aggregate changing from heavy stone below to light pumice above.
+10. The marble floor of coloured squares and circles, and the concrete foundation ring.
+Layout: everything must fit inside the central 64% of the width; the outer 18% of the width on the left and on the right must stay completely empty, plain parchment from top to bottom (labels will be written there).
+No rooms, stairs, pipes or passages that are not listed, no people inside the cut walls.
 
 The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the building described in this prompt.
 
