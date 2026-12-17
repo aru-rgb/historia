@@ -1,0 +1,38 @@
+{
+ "guerreros/guerrero-sumerio": {
+  "perfil": "guerreros",
+  "id": "guerrero-sumerio",
+  "titulo": "Guerrero sumerio",
+  "categoria": "01-guerreros",
+  "prompt": "prompts-aprobados/01-guerreros/guerrero-sumerio.txt",
+  "prompt_sha": "6f48a2ea93251ba4",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerrero-referencia.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T05:07:53Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026: calidad artística, composición, realismo y estilo. Referencia definitiva de Guerreros; se incorporará a Sumeria.",
+  "imagen": "validadas/01-guerreros/guerrero-sumerio.webp",
+  "mini": "validadas/01-guerreros/guerrero-sumerio-mini.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.0667,
+  "usage": {
+   "input_tokens": 2152,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 616
+   },
+   "output_tokens": 1712,
+   "output_tokens_details": {
+    "image_tokens": 1712,
+    "text_tokens": 0
+   },
+   "total_tokens": 3864
+  },
+  "destino": "Archivo de Sumeria (pendiente de incorporar)",
+  "referencia_definitiva_de": "guerreros"
+ }
+}

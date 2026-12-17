@@ -1,6 +1,6 @@
 {
  "guerrero-sumerio": {
-  "estado": "pendiente",
+  "estado": "validada",
   "titulo": "Guerrero sumerio",
   "categoria": "sujeto",
   "epoca": null,
@@ -20,6 +20,7 @@
   "prompt_sha": "6f48a2ea93251ba4",
   "coste_usd": 0.0667,
   "fecha": "2026-12-17T05:05:27Z",
-  "kb": 378.7
+  "kb": 378.7,
+  "fecha_revision": "2026-12-17T05:07:53Z"
  }
 }
