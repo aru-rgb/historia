@@ -1,5 +1,5 @@
 # La procesión de las Panateneas en la Acrópolis (c. 438 a. C.)
-# perfil: rel_rituales · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# perfil: rel_rituales · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mixto
 # composición: amplia

@@ -1,5 +1,5 @@
 # El taller de un ceramista en Atenas (c. 500 a. C.)
-# perfil: vida_oficios · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# perfil: vida_oficios · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mixto
 # composición: desplazada

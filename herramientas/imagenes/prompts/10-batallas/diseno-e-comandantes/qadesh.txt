@@ -1,5 +1,5 @@
 # Muwatalli II observa la batalla de Qadesh
-# perfil: bat_comandantes · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# perfil: bat_comandantes · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: hipotetico
 # composición: desde-detras

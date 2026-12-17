@@ -37,10 +37,10 @@ DISENOS = [
     ("03 Población civil", "Clases sociales", dict(perfil="poblacion", tam=V23, perg=True, ref=True, rot=True, claves=["SIX", "full body"])),
     ("04 Armas", "A · Objeto", dict(perfil="armas", tam={"1536x1536", "1280x1920", "1920x1280", "2048x1152"}, perg=True, ref=True,
                                     claves=["without corrosion"])),
-    ("04 Armas", "C · Sobre el guerrero", dict(codigo=["anotar.py", "equipamiento/guerrero-sumerio.json"])),
+    ("04 Armas", "C · Sobre el guerrero", dict(codigo=["anotar.py", "equipamiento/guerrero-sumerio.json"], clave="armas_c")),
     ("05 Unidades", "A · Comparación", dict(perfil="unidades", tam=HORIZ, perg=True, ref=True, rot=True, claves=["same scale"])),
     ("05 Unidades", "B · Formación", dict(perfil="formacion", tam=H169, perg=False, claves=["formation"])),
-    ("05 Unidades", "C · Organización", dict(codigo=["diagrama.py", "organizacion/legion-romana-alto-imperio.json"], fondo_codigo=True)),
+    ("05 Unidades", "C · Organización", dict(codigo=["diagrama.py", "organizacion/legion-romana-alto-imperio.json"], fondo_codigo=True, clave="organizacion")),
     ("06 Vehículos", "A · Vehículo", dict(perfil="vehiculos", tam={"1920x1280", "2048x1152", "1536x1536"}, perg=True, ref=True,
                                           claves=["three-quarter", "original state of use"])),
     ("06 Vehículos", "B · En uso", dict(perfil="vehiculos_uso", tam=H169, perg=False)),
@@ -64,7 +64,7 @@ DISENOS = [
     ("10 Batallas", "B · Primera línea", dict(perfil="bat_primera_linea", tam=H169, perg=False, doc=True, comp=True, claves=["No gore"])),
     ("10 Batallas", "C · Mapa estratégico", dict(perfil="bat_terreno", tam={"1920x1280"}, claves=["No troops"],
                                                  codigo=["mapa.py", "batallas/qadesh.json"])),
-    ("10 Batallas", "D · Fases", dict(codigo=["mapa.py", "batallas/qadesh.json"], fases=True)),
+    ("10 Batallas", "D · Fases", dict(codigo=["mapa.py", "batallas/qadesh.json"], fases=True, clave="bat_fases")),
     ("10 Batallas", "E · Comandantes", dict(perfil="bat_comandantes", tam=H169, perg=False, doc=True, comp=True)),
     ("11 Vida cotidiana", "A · Familia", dict(perfil="vida_familiar", tam=H169, perg=False, doc=True, comp=True)),
     ("11 Vida cotidiana", "B · Oficios", dict(perfil="vida_oficios", tam=H169, perg=False, doc=True, comp=True)),
@@ -205,11 +205,11 @@ def main():
         fallos = comprobar(spec)
         errores += bool(fallos)
         estado = "OK" if not fallos else "FALLA: " + "; ".join(fallos)
-        if not fallos and VALIDACION.get(spec.get("perfil")):
+        if not fallos and VALIDACION.get(spec.get("perfil") or spec.get("clave")):
             estado += " · VALIDADO VISUALMENTE"
         print(f"{cat:20} {dis:24} {spec.get('perfil') or '(código)':20} {estado}")
     print(f"\n{len(DISENOS)} diseños comprobados · {errores} con problemas · "
-          f"{sum(1 for _, _, sp in DISENOS if VALIDACION.get(sp.get('perfil')))} validados visualmente")
+          f"{sum(1 for _, _, sp in DISENOS if VALIDACION.get(sp.get('perfil') or sp.get('clave')))} validados visualmente")
     sys.exit(1 if errores else 0)
 
 

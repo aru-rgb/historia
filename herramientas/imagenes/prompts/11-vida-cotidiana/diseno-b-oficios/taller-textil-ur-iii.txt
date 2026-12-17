@@ -1,5 +1,5 @@
 # Un taller textil de la III dinastía de Ur
-# perfil: vida_oficios · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# perfil: vida_oficios · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mixto
 # composición: amplia

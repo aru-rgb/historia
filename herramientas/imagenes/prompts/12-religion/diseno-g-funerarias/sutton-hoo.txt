@@ -1,5 +1,5 @@
 # El entierro en barco de Sutton Hoo (c. 625)
-# perfil: rel_funerarias · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# perfil: rel_funerarias · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mixto
 # composición: amplia

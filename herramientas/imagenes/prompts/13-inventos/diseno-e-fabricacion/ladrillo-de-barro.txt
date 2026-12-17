@@ -1,5 +1,5 @@
 # Cómo se hacía un ladrillo en Mesopotamia
-# perfil: inv_fabricacion · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# perfil: inv_fabricacion · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 2048x1152
 # referencias: herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp
 # documentación: mixto
 # rótulos que añade el código (no van en el prompt): 1 · Mezclar barro y paja | 2 · Moldear | 3 · Secar al sol | 4 · Cocer en el horno | 5 · Colocar con betún

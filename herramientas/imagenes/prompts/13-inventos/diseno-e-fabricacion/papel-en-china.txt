@@ -1,5 +1,5 @@
 # Cómo se hacía el papel en China (según el Tiangong Kaiwu, 1637)
-# perfil: inv_fabricacion · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# perfil: inv_fabricacion · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 2048x1152
 # referencias: herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp
 # documentación: documentado
 # rótulos que añade el código (no van en el prompt): 1 · Remojar y machacar el bambú | 2 · Cocer con cal | 3 · Formar la hoja | 4 · Prensar | 5 · Secar en el muro caliente

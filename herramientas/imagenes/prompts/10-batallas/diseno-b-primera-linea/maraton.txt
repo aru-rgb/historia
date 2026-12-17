@@ -1,5 +1,5 @@
 # Maratón: los hoplitas atenienses chocan con los persas (490 a. C.)
-# perfil: bat_primera_linea · modelo: gpt-image-2.6-sunburst · calidad: high · complejidad: high · tamaño: 2048x1152
+# perfil: bat_primera_linea · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 2048x1152
 # referencias: ninguna
 # documentación: mixto
 # composición: lateral

@@ -452,6 +452,1166 @@
       "referencia_definitiva": "herramientas/imagenes/referencias/poblacion-validada-sumer-sin-rotulos.webp",
       "aviso_rigor": "La vestimenta se aleja algo de las fuentes históricas, sobre todo por la cobertura del torso: en el arte sumerio muchos hombres aparecen con el torso descubierto y la dama noble con el hombro derecho descubierto. Se describió así para pasar el filtro de seguridad de OpenAI. Revisable en futuras mejoras.",
       "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "formacion": {
+      "categoria": "05 Unidades militares",
+      "diseno": "B · Formación",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "falange-macedonia",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/05-unidades-militares/diseno-b-formacion/falange-macedonia.webp",
+        "mini": "validadas/05-unidades-militares/diseno-b-formacion/falange-macedonia-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/05-unidades-militares/diseno-b-formacion/falange-macedonia.prompt.txt",
+      "prompt_sha": "8fd34c5b59527afd",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0798,
+      "tokens": {
+        "texto_entrada": 886,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 3397
+      },
+      "civilizacion_de_prueba": "Macedonia",
+      "destino": "Archivo de Macedonia (pendiente de incorporar, sin regenerar)"
+    },
+    "vehiculos_uso": {
+      "categoria": "06 Vehículos",
+      "diseno": "B · En uso",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "trirreme-ateniense",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/06-vehiculos/diseno-b-en-uso/trirreme-ateniense.webp",
+        "mini": "validadas/06-vehiculos/diseno-b-en-uso/trirreme-ateniense-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/06-vehiculos/diseno-b-en-uso/trirreme-ateniense.prompt.txt",
+      "prompt_sha": "6205211532ffae8e",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0813,
+      "tokens": {
+        "texto_entrada": 1187,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 3698
+      },
+      "civilizacion_de_prueba": "Grecia (Atenas)",
+      "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+    },
+    "arq_seccion": {
+      "categoria": "07 Arquitectura",
+      "diseno": "C · Sección",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "panteon-de-roma",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/07-arquitectura/diseno-c-seccion/panteon-de-roma.webp",
+        "mini": "validadas/07-arquitectura/diseno-c-seccion/panteon-de-roma-mini.webp",
+        "con_codigo": "validadas/07-arquitectura/diseno-c-seccion/panteon-de-roma-anotado.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/07-arquitectura/diseno-c-seccion/panteon-de-roma.prompt.txt",
+      "prompt_sha": "8b2c1c3cb028bf39",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "1920x1280",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.1084,
+      "tokens": {
+        "texto_entrada": 817,
+        "imagen_entrada": 1536,
+        "imagen_salida": 3067,
+        "total": 5420
+      },
+      "civilizacion_de_prueba": "Roma",
+      "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)",
+      "capa_de_codigo": {
+        "script": "anotar.py --datos arq_seccion",
+        "datos": "herramientas/imagenes/arq_seccion/panteon-de-roma.json"
+      }
+    },
+    "arq_interior": {
+      "categoria": "07 Arquitectura",
+      "diseno": "D · Interior",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "casa-de-deir-el-medina",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/07-arquitectura/diseno-d-interior/casa-de-deir-el-medina.webp",
+        "mini": "validadas/07-arquitectura/diseno-d-interior/casa-de-deir-el-medina-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/07-arquitectura/diseno-d-interior/casa-de-deir-el-medina.prompt.txt",
+      "prompt_sha": "aa46c623b5eb309b",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0456,
+      "tokens": {
+        "texto_entrada": 633,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 2046
+      },
+      "civilizacion_de_prueba": "Egipto",
+      "destino": "Archivo de Egipto (pendiente de incorporar, sin regenerar)"
+    },
+    "arq_calle": {
+      "categoria": "07 Arquitectura",
+      "diseno": "E · A pie de calle",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "nihonbashi-edo",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/07-arquitectura/diseno-e-calle/nihonbashi-edo.webp",
+        "mini": "validadas/07-arquitectura/diseno-e-calle/nihonbashi-edo-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/07-arquitectura/diseno-e-calle/nihonbashi-edo.prompt.txt",
+      "prompt_sha": "d73ad9cd3c2630a1",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0454,
+      "tokens": {
+        "texto_entrada": 603,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 2016
+      },
+      "civilizacion_de_prueba": "Japón (época Edo)",
+      "destino": "Archivo de Japón (época Edo) (pendiente de incorporar, sin regenerar)"
+    },
+    "pais_aereo": {
+      "categoria": "08 Paisajes",
+      "diseno": "B · Aéreo",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "fiordo-noruego-epoca-vikinga",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/08-paisajes/diseno-b-aereo/fiordo-noruego-epoca-vikinga.webp",
+        "mini": "validadas/08-paisajes/diseno-b-aereo/fiordo-noruego-epoca-vikinga-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/08-paisajes/diseno-b-aereo/fiordo-noruego-epoca-vikinga.prompt.txt",
+      "prompt_sha": "5bb36c49e6241443",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0452,
+      "tokens": {
+        "texto_entrada": 570,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 1983
+      },
+      "civilizacion_de_prueba": "Vikingos",
+      "destino": "Archivo de Vikingos (pendiente de incorporar, sin regenerar)"
+    },
+    "pais_habitado": {
+      "categoria": "08 Paisajes",
+      "diseno": "C · Habitado",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "valle-sagrado-inca",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/08-paisajes/diseno-c-habitado/valle-sagrado-inca.webp",
+        "mini": "validadas/08-paisajes/diseno-c-habitado/valle-sagrado-inca-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/08-paisajes/diseno-c-habitado/valle-sagrado-inca.prompt.txt",
+      "prompt_sha": "fb0c4967e509a4bd",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0456,
+      "tokens": {
+        "texto_entrada": 649,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 2062
+      },
+      "civilizacion_de_prueba": "Incas",
+      "destino": "Archivo de Incas (pendiente de incorporar, sin regenerar)"
+    },
+    "esc_politica": {
+      "categoria": "09 Escenas",
+      "diseno": "B · Política",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "asamblea-en-la-pnyx",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/09-escenas/diseno-b-politica/asamblea-en-la-pnyx.webp",
+        "mini": "validadas/09-escenas/diseno-b-politica/asamblea-en-la-pnyx-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/09-escenas/diseno-b-politica/asamblea-en-la-pnyx.prompt.txt",
+      "prompt_sha": "dd76403e06fc3cc3",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0453,
+      "tokens": {
+        "texto_entrada": 588,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 2001
+      },
+      "civilizacion_de_prueba": "Grecia (Atenas)",
+      "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "lateral"
+    },
+    "esc_transformacion": {
+      "categoria": "09 Escenas",
+      "diseno": "C · Transformaciones",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "ferrocarril-liverpool-manchester-1830",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/09-escenas/diseno-c-transformacion/ferrocarril-liverpool-manchester-1830.webp",
+        "mini": "validadas/09-escenas/diseno-c-transformacion/ferrocarril-liverpool-manchester-1830-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/09-escenas/diseno-c-transformacion/ferrocarril-liverpool-manchester-1830.prompt.txt",
+      "prompt_sha": "61a600632a5d91f6",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0804,
+      "tokens": {
+        "texto_entrada": 1014,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 3525
+      },
+      "civilizacion_de_prueba": "Revolución industrial (Gran Bretaña)",
+      "destino": "Archivo de Revolución industrial (Gran Bretaña) (pendiente de incorporar, sin regenerar)",
+      "documentacion": "documentado",
+      "composicion": "diagonal"
+    },
+    "esc_crisis": {
+      "categoria": "09 Escenas",
+      "diseno": "D · Crisis",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "erupcion-del-vesubio-79",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/09-escenas/diseno-d-crisis/erupcion-del-vesubio-79.webp",
+        "mini": "validadas/09-escenas/diseno-d-crisis/erupcion-del-vesubio-79-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/09-escenas/diseno-d-crisis/erupcion-del-vesubio-79.prompt.txt",
+      "prompt_sha": "e3cd55b41bd81cfc",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0798,
+      "tokens": {
+        "texto_entrada": 885,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 3396
+      },
+      "civilizacion_de_prueba": "Roma",
+      "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "elevada"
+    },
+    "bat_primera_linea": {
+      "categoria": "10 Batallas",
+      "diseno": "B · Primera línea",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "maraton",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/10-batallas/diseno-b-primera-linea/maraton.webp",
+        "mini": "validadas/10-batallas/diseno-b-primera-linea/maraton-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/10-batallas/diseno-b-primera-linea/maraton.prompt.txt",
+      "prompt_sha": "e5d9407dcf8ed078",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0796,
+      "tokens": {
+        "texto_entrada": 850,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 3361
+      },
+      "civilizacion_de_prueba": "Grecia y Persia",
+      "destino": "Archivo de Grecia y Persia (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "lateral"
+    },
+    "bat_terreno": {
+      "categoria": "10 Batallas",
+      "diseno": "C · Mapa estratégico (terreno IA + mapa.py)",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "qadesh",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/10-batallas/base-terreno-c-d/qadesh.webp",
+        "mini": "validadas/10-batallas/base-terreno-c-d/qadesh-mini.webp",
+        "con_codigo": "validadas/10-batallas/base-terreno-c-d/qadesh-mapa.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/10-batallas/base-terreno-c-d/qadesh.prompt.txt",
+      "prompt_sha": "0a4bf3a0d168e79c",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "1920x1280",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0536,
+      "tokens": {
+        "texto_entrada": 440,
+        "imagen_entrada": 0,
+        "imagen_salida": 1712,
+        "total": 2152
+      },
+      "civilizacion_de_prueba": "Egipto e hititas",
+      "destino": "Archivo de Egipto e hititas (pendiente de incorporar, sin regenerar)",
+      "capa_de_codigo": {
+        "script": "mapa.py",
+        "datos": "herramientas/imagenes/batallas/qadesh.json"
+      }
+    },
+    "bat_comandantes": {
+      "categoria": "10 Batallas",
+      "diseno": "E · Comandantes",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "hastings",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/10-batallas/diseno-e-comandantes/hastings.webp",
+        "mini": "validadas/10-batallas/diseno-e-comandantes/hastings-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/10-batallas/diseno-e-comandantes/hastings.prompt.txt",
+      "prompt_sha": "aa8ad86b33b705f5",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0792,
+      "tokens": {
+        "texto_entrada": 775,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 3286
+      },
+      "civilizacion_de_prueba": "Normandos y anglosajones",
+      "destino": "Archivo de Normandos y anglosajones (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "tres-cuartos"
+    },
+    "vida_familiar": {
+      "categoria": "11 Vida cotidiana",
+      "diseno": "A · Familia",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "familia-campesina-siglo-xv",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/11-vida-cotidiana/diseno-a-familiar/familia-campesina-siglo-xv.webp",
+        "mini": "validadas/11-vida-cotidiana/diseno-a-familiar/familia-campesina-siglo-xv-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/11-vida-cotidiana/diseno-a-familiar/familia-campesina-siglo-xv.prompt.txt",
+      "prompt_sha": "8a673e387d069b11",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0452,
+      "tokens": {
+        "texto_entrada": 555,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 1968
+      },
+      "civilizacion_de_prueba": "Francia medieval",
+      "destino": "Archivo de Francia medieval (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "natural"
+    },
+    "vida_oficios": {
+      "categoria": "11 Vida cotidiana",
+      "diseno": "B · Oficios",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "taller-de-ceramista-ateniense",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/11-vida-cotidiana/diseno-b-oficios/taller-de-ceramista-ateniense.webp",
+        "mini": "validadas/11-vida-cotidiana/diseno-b-oficios/taller-de-ceramista-ateniense-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/11-vida-cotidiana/diseno-b-oficios/taller-de-ceramista-ateniense.prompt.txt",
+      "prompt_sha": "e52e78c8ce5e2542",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0787,
+      "tokens": {
+        "texto_entrada": 668,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 3179
+      },
+      "civilizacion_de_prueba": "Grecia (Atenas)",
+      "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "desplazada"
+    },
+    "vida_alimentacion": {
+      "categoria": "11 Vida cotidiana",
+      "diseno": "D · Alimentación",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "cocina-romana",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/11-vida-cotidiana/diseno-d-alimentacion/cocina-romana.webp",
+        "mini": "validadas/11-vida-cotidiana/diseno-d-alimentacion/cocina-romana-mini.webp",
+        "con_codigo": "validadas/11-vida-cotidiana/diseno-d-alimentacion/cocina-romana-anotado.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/11-vida-cotidiana/diseno-d-alimentacion/cocina-romana.prompt.txt",
+      "prompt_sha": "65bd064fe398db64",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "1920x1280",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.1081,
+      "tokens": {
+        "texto_entrada": 766,
+        "imagen_entrada": 1536,
+        "imagen_salida": 3067,
+        "total": 5369
+      },
+      "civilizacion_de_prueba": "Roma",
+      "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)",
+      "documentacion": "documentado",
+      "capa_de_codigo": {
+        "script": "anotar.py --datos vida_alimentacion",
+        "datos": "herramientas/imagenes/vida_alimentacion/cocina-romana.json"
+      }
+    },
+    "vida_ocio": {
+      "categoria": "11 Vida cotidiana",
+      "diseno": "E · Ocio",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "juego-de-pelota-maya",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/11-vida-cotidiana/diseno-e-ocio/juego-de-pelota-maya.webp",
+        "mini": "validadas/11-vida-cotidiana/diseno-e-ocio/juego-de-pelota-maya-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/11-vida-cotidiana/diseno-e-ocio/juego-de-pelota-maya.prompt.txt",
+      "prompt_sha": "8e4d4542374599a2",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0452,
+      "tokens": {
+        "texto_entrada": 566,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 1979
+      },
+      "civilizacion_de_prueba": "Mayas",
+      "destino": "Archivo de Mayas (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "amplia"
+    },
+    "vida_agricultura": {
+      "categoria": "11 Vida cotidiana",
+      "diseno": "F · Agricultura",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "chinampas-mexicas",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/11-vida-cotidiana/diseno-f-agricultura/chinampas-mexicas.webp",
+        "mini": "validadas/11-vida-cotidiana/diseno-f-agricultura/chinampas-mexicas-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/11-vida-cotidiana/diseno-f-agricultura/chinampas-mexicas.prompt.txt",
+      "prompt_sha": "7c7a2a08bc643133",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0454,
+      "tokens": {
+        "texto_entrada": 602,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 2015
+      },
+      "civilizacion_de_prueba": "Mexicas",
+      "destino": "Archivo de Mexicas (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "amplia"
+    },
+    "rel_panteon": {
+      "categoria": "12 Religión",
+      "diseno": "B · Panteón",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "dioses-de-egipto",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/12-religion/diseno-b-panteon/dioses-de-egipto.webp",
+        "mini": "validadas/12-religion/diseno-b-panteon/dioses-de-egipto-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/12-religion/diseno-b-panteon/dioses-de-egipto.prompt.txt",
+      "prompt_sha": "e0ab09b7777e1d93",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.0584,
+      "tokens": {
+        "texto_entrada": 742,
+        "imagen_entrada": 1536,
+        "imagen_salida": 1413,
+        "total": 3691
+      },
+      "civilizacion_de_prueba": "Egipto",
+      "destino": "Archivo de Egipto (pendiente de incorporar, sin regenerar)"
+    },
+    "rel_rituales": {
+      "categoria": "12 Religión",
+      "diseno": "C · Rituales",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "panateneas",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/12-religion/diseno-c-rituales/panateneas.webp",
+        "mini": "validadas/12-religion/diseno-c-rituales/panateneas-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/12-religion/diseno-c-rituales/panateneas.prompt.txt",
+      "prompt_sha": "17104058778b9fdc",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0789,
+      "tokens": {
+        "texto_entrada": 717,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 3228
+      },
+      "civilizacion_de_prueba": "Grecia (Atenas)",
+      "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "amplia"
+    },
+    "rel_sacerdotes": {
+      "categoria": "12 Religión",
+      "diseno": "D · Sacerdotes",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "vestal-romana",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/12-religion/diseno-d-sacerdotes/vestal-romana.webp",
+        "mini": "validadas/12-religion/diseno-d-sacerdotes/vestal-romana-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/12-religion/diseno-d-sacerdotes/vestal-romana.prompt.txt",
+      "prompt_sha": "aab134ad69a17975",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "1280x1920",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.0667,
+      "tokens": {
+        "texto_entrada": 614,
+        "imagen_entrada": 1536,
+        "imagen_salida": 1712,
+        "total": 3862
+      },
+      "civilizacion_de_prueba": "Roma",
+      "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto"
+    },
+    "rel_mitos": {
+      "categoria": "12 Religión",
+      "diseno": "E · Mitos",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "batido-del-oceano-de-leche",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/12-religion/diseno-e-mitos/batido-del-oceano-de-leche.webp",
+        "mini": "validadas/12-religion/diseno-e-mitos/batido-del-oceano-de-leche-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/12-religion/diseno-e-mitos/batido-del-oceano-de-leche.prompt.txt",
+      "prompt_sha": "fddf9ccb0e0a5d18",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0788,
+      "tokens": {
+        "texto_entrada": 694,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 3205
+      },
+      "civilizacion_de_prueba": "India y jemeres",
+      "destino": "Archivo de India y jemeres (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mito",
+      "composicion": "amplia"
+    },
+    "rel_objetos": {
+      "categoria": "12 Religión",
+      "diseno": "F · Objetos",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "objetos-religiosos-egipcios",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/12-religion/diseno-f-objetos/objetos-religiosos-egipcios.webp",
+        "mini": "validadas/12-religion/diseno-f-objetos/objetos-religiosos-egipcios-mini.webp",
+        "con_codigo": "validadas/12-religion/diseno-f-objetos/objetos-religiosos-egipcios-anotado.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/12-religion/diseno-f-objetos/objetos-religiosos-egipcios.prompt.txt",
+      "prompt_sha": "28c546964d558664",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "1920x1280",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.067,
+      "tokens": {
+        "texto_entrada": 662,
+        "imagen_entrada": 1536,
+        "imagen_salida": 1712,
+        "total": 3910
+      },
+      "civilizacion_de_prueba": "Egipto",
+      "destino": "Archivo de Egipto (pendiente de incorporar, sin regenerar)",
+      "documentacion": "documentado",
+      "capa_de_codigo": {
+        "script": "anotar.py --datos rel_objetos",
+        "datos": "herramientas/imagenes/rel_objetos/objetos-religiosos-egipcios.json"
+      }
+    },
+    "rel_funerarias": {
+      "categoria": "12 Religión",
+      "diseno": "G · Funerarias",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "sutton-hoo",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/12-religion/diseno-g-funerarias/sutton-hoo.webp",
+        "mini": "validadas/12-religion/diseno-g-funerarias/sutton-hoo-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/12-religion/diseno-g-funerarias/sutton-hoo.prompt.txt",
+      "prompt_sha": "c3a1072acfb7eae9",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0792,
+      "tokens": {
+        "texto_entrada": 779,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 3290
+      },
+      "civilizacion_de_prueba": "Anglosajones",
+      "destino": "Archivo de Anglosajones (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "amplia"
+    },
+    "inv_individual": {
+      "categoria": "13 Inventos",
+      "diseno": "A · Invento",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "astrolabio-andalusi",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/13-inventos/diseno-a-invento/astrolabio-andalusi.webp",
+        "mini": "validadas/13-inventos/diseno-a-invento/astrolabio-andalusi-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/13-inventos/diseno-a-invento/astrolabio-andalusi.prompt.txt",
+      "prompt_sha": "2c1e9055049f7036",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "1280x1920",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.0667,
+      "tokens": {
+        "texto_entrada": 610,
+        "imagen_entrada": 1536,
+        "imagen_salida": 1712,
+        "total": 3858
+      },
+      "civilizacion_de_prueba": "Al-Ándalus",
+      "destino": "Archivo de Al-Ándalus (pendiente de incorporar, sin regenerar)"
+    },
+    "inv_uso": {
+      "categoria": "13 Inventos",
+      "diseno": "B · En uso",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "imprenta-de-gutenberg",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/13-inventos/diseno-b-en-uso/imprenta-de-gutenberg.webp",
+        "mini": "validadas/13-inventos/diseno-b-en-uso/imprenta-de-gutenberg-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/13-inventos/diseno-b-en-uso/imprenta-de-gutenberg.prompt.txt",
+      "prompt_sha": "836b6b0333551de8",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0454,
+      "tokens": {
+        "texto_entrada": 592,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 2005
+      },
+      "civilizacion_de_prueba": "Europa del siglo XV",
+      "destino": "Archivo de Europa del siglo XV (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "natural"
+    },
+    "inv_evolucion": {
+      "categoria": "13 Inventos",
+      "diseno": "D · Evolución",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "medir-el-tiempo",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/13-inventos/diseno-d-evolucion/medir-el-tiempo.webp",
+        "mini": "validadas/13-inventos/diseno-d-evolucion/medir-el-tiempo-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/13-inventos/diseno-d-evolucion/medir-el-tiempo.prompt.txt",
+      "prompt_sha": "fdfd31d22cbd0b83",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.0585,
+      "tokens": {
+        "texto_entrada": 757,
+        "imagen_entrada": 1536,
+        "imagen_salida": 1413,
+        "total": 3706
+      },
+      "civilizacion_de_prueba": "Varias civilizaciones",
+      "destino": "Archivo de Varias civilizaciones (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto"
+    },
+    "inv_fabricacion": {
+      "categoria": "13 Inventos",
+      "diseno": "E · Fabricación",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "papel-en-china",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/13-inventos/diseno-e-fabricacion/papel-en-china.webp",
+        "mini": "validadas/13-inventos/diseno-e-fabricacion/papel-en-china-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/13-inventos/diseno-e-fabricacion/papel-en-china.prompt.txt",
+      "prompt_sha": "9a704e3c857a33d2",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.0915,
+      "tokens": {
+        "texto_entrada": 786,
+        "imagen_entrada": 1536,
+        "imagen_salida": 2511,
+        "total": 4833
+      },
+      "civilizacion_de_prueba": "China",
+      "destino": "Archivo de China (pendiente de incorporar, sin regenerar)",
+      "documentacion": "documentado"
+    },
+    "inv_ciencia": {
+      "categoria": "13 Inventos",
+      "diseno": "F · Ciencia",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "observatorio-de-ulugh-beg",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/13-inventos/diseno-f-ciencia/observatorio-de-ulugh-beg.webp",
+        "mini": "validadas/13-inventos/diseno-f-ciencia/observatorio-de-ulugh-beg-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/13-inventos/diseno-f-ciencia/observatorio-de-ulugh-beg.prompt.txt",
+      "prompt_sha": "90a706328f6deba4",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0454,
+      "tokens": {
+        "texto_entrada": 605,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 2018
+      },
+      "civilizacion_de_prueba": "Timúridas (Samarcanda)",
+      "destino": "Archivo de Timúridas (Samarcanda) (pendiente de incorporar, sin regenerar)",
+      "documentacion": "mixto",
+      "composicion": "amplia"
+    },
+    "inv_escritura": {
+      "categoria": "13 Inventos",
+      "diseno": "G · Escritura (soporte IA + escritura.py)",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "arco-de-tito",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/13-inventos/diseno-g-escritura/arco-de-tito.webp",
+        "mini": "validadas/13-inventos/diseno-g-escritura/arco-de-tito-mini.webp",
+        "con_codigo": "validadas/13-inventos/diseno-g-escritura/arco-de-tito-anotado.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/13-inventos/diseno-g-escritura/arco-de-tito.prompt.txt",
+      "prompt_sha": "038db8beff215b84",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "1920x1280",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.1079,
+      "tokens": {
+        "texto_entrada": 723,
+        "imagen_entrada": 1536,
+        "imagen_salida": 3067,
+        "total": 5326
+      },
+      "civilizacion_de_prueba": "Roma",
+      "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)",
+      "documentacion": "documentado",
+      "capa_de_codigo": {
+        "script": "escritura.py",
+        "datos": "herramientas/imagenes/inv_escritura/arco-de-tito.json"
+      }
+    },
+    "armas_c": {
+      "categoria": "04 Armas",
+      "diseno": "C · Sobre el guerrero",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "tipo": "solo código",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "guerrero-sumerio",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/04-armas-y-equipamiento/diseno-c-equipamiento-sobre-guerrero/guerrero-sumerio.webp"
+      },
+      "codigo": {
+        "script": "anotar.py",
+        "datos": "herramientas/imagenes/equipamiento/guerrero-sumerio.json"
+      },
+      "nota": "Rótulos por código sobre la imagen validada del guerrero sumerio (referencias/guerreros-validada-guerrero-sumerio.webp); puntos ajustados el 17-12-2026.",
+      "coste_real_usd": 0,
+      "civilizacion_de_prueba": "Sumeria",
+      "destino": "Archivo de Sumeria (pendiente de incorporar)"
+    },
+    "organizacion": {
+      "categoria": "05 Unidades militares",
+      "diseno": "C · Organización",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "tipo": "solo código",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "legion-romana-alto-imperio",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/05-unidades-militares/diseno-c-organizacion/legion-romana-alto-imperio.webp"
+      },
+      "codigo": {
+        "script": "diagrama.py",
+        "datos": "herramientas/imagenes/organizacion/legion-romana-alto-imperio.json"
+      },
+      "nota": "Esquema hecho solo con código.",
+      "coste_real_usd": 0,
+      "civilizacion_de_prueba": "Roma",
+      "destino": "Archivo de Roma (pendiente de incorporar)"
+    },
+    "bat_fases": {
+      "categoria": "10 Batallas",
+      "diseno": "D · Fases",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "tipo": "solo código",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "qadesh",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/10-batallas/diseno-d-fases/qadesh.webp"
+      },
+      "codigo": {
+        "script": "mapa.py --fases",
+        "datos": "herramientas/imagenes/batallas/qadesh.json"
+      },
+      "nota": "Lámina de fases por código sobre el terreno validado de bat_terreno (qadesh).",
+      "coste_real_usd": 0,
+      "civilizacion_de_prueba": "Egipto e hititas",
+      "destino": "Archivo de Egipto e hititas (pendiente de incorporar)"
     }
   }
 }
