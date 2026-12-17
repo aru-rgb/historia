@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.1665,
-   "imagenes": 29
+   "usd": 2.2119,
+   "imagenes": 30
   }
  },
  "historial": [
@@ -555,6 +555,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2046
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:14:02Z",
+   "perfil": "arq_calle",
+   "id": "nihonbashi-edo",
+   "usd": 0.0454,
+   "usage": {
+    "input_tokens": 603,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 603
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2016
    }
   }
  ]
