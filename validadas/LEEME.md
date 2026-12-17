@@ -11,3 +11,5 @@ Imágenes de prueba que el usuario ha aprobado de forma expresa (calidad, compos
 - `11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun.webp` — El cobre de Dilmun llega al puerto de Ur
 - `12-religion/diseno-a-dioses/enki.webp` — Enki (Ea), dios de las aguas dulces y la sabiduría
 - `13-inventos/diseno-c-despiece/torno-de-alfarero.webp` — Despiece del torno de alfarero mesopotámico
+- `09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.webp` — Victoria de Eannatum de Lagash sobre Umma
+- `10-batallas/diseno-a-panoramica/qadesh.webp` — Batalla de Qadesh: el ataque de los carros hititas

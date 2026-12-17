@@ -67,6 +67,72 @@
   },
   "destino": "Archivo de Sumeria (pendiente de incorporar)"
  },
+ "bat_panoramica/qadesh": {
+  "perfil": "bat_panoramica",
+  "id": "qadesh",
+  "titulo": "Batalla de Qadesh: el ataque de los carros hititas",
+  "categoria": "10-batallas/diseno-a-panoramica",
+  "prompt": "prompts-aprobados/10-batallas/diseno-a-panoramica/qadesh.txt",
+  "prompt_sha": "4801720a2b75f626",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:44:58Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (tercera versión, xhigh).",
+  "imagen": "validadas/10-batallas/diseno-a-panoramica/qadesh.webp",
+  "mini": "validadas/10-batallas/diseno-a-panoramica/qadesh-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.083,
+  "usage": {
+   "input_tokens": 1525,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1525
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 4036
+  },
+  "destino": "Archivo de la civilización egipcia o hitita (Qadesh)"
+ },
+ "esc_acontecimiento/victoria-de-eannatum": {
+  "perfil": "esc_acontecimiento",
+  "id": "victoria-de-eannatum",
+  "titulo": "Victoria de Eannatum de Lagash sobre Umma",
+  "categoria": "09-escenas/diseno-a-acontecimiento",
+  "prompt": "prompts-aprobados/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.txt",
+  "prompt_sha": "40ea0aca25d3e886",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:44:58Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (tercera versión, xhigh).",
+  "imagen": "validadas/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.webp",
+  "mini": "validadas/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0819,
+  "usage": {
+   "input_tokens": 1305,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1305
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3816
+  },
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
  "gobernantes/gudea-de-lagash": {
   "perfil": "gobernantes",
   "id": "gudea-de-lagash",
