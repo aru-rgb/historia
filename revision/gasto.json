@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.2119,
-   "imagenes": 30
+   "usd": 2.2571,
+   "imagenes": 31
   }
  },
  "historial": [
@@ -574,6 +574,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2016
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:15:16Z",
+   "perfil": "pais_aereo",
+   "id": "fiordo-noruego-epoca-vikinga",
+   "usd": 0.0452,
+   "usage": {
+    "input_tokens": 570,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 570
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 1983
    }
   }
  ]
