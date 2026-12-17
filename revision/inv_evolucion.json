@@ -1,33 +1,34 @@
 {
- "medir-el-tiempo": {
-  "estado": "pendiente",
-  "titulo": "De la sombra al cronómetro: cómo se ha medido el tiempo",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/inv-evolucion/medir-el-tiempo.webp",
-  "mini": "img/inv-evolucion/medir-el-tiempo-mini.webp",
-  "fondo": {
-   "medido": "#E6BA87",
-   "final": "#E9C892"
-  },
-  "rotulos": [
-   "Reloj de sombra · Egipto, c. 1450 a. C.",
-   "Clepsidra · Egipto, c. 1380 a. C.",
-   "Reloj de arena · Europa, s. XIV",
-   "Reloj de péndulo · Huygens, 1657",
-   "Cronómetro marino · Harrison, 1759"
-  ],
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [
-   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-  ],
-  "documentacion": "mixto",
-  "prompt_sha": "fdfd31d22cbd0b83",
-  "coste_usd": 0.0585,
-  "fecha": "2026-12-17T17:43:56Z",
-  "kb": 233.6
- }
+  "medir-el-tiempo": {
+    "estado": "validada",
+    "titulo": "De la sombra al cronómetro: cómo se ha medido el tiempo",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/inv-evolucion/medir-el-tiempo.webp",
+    "mini": "img/inv-evolucion/medir-el-tiempo-mini.webp",
+    "fondo": {
+      "medido": "#E6BA87",
+      "final": "#E9C892"
+    },
+    "rotulos": [
+      "Reloj de sombra · Egipto, c. 1450 a. C.",
+      "Clepsidra · Egipto, c. 1380 a. C.",
+      "Reloj de arena · Europa, s. XIV",
+      "Reloj de péndulo · Huygens, 1657",
+      "Cronómetro marino · Harrison, 1759"
+    ],
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "documentacion": "mixto",
+    "prompt_sha": "fdfd31d22cbd0b83",
+    "coste_usd": 0.0585,
+    "fecha": "2026-12-17T17:43:56Z",
+    "kb": 233.6,
+    "fecha_revision": "2026-12-17T18:36:51Z"
+  }
 }

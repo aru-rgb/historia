@@ -1,20 +1,21 @@
 {
- "fiordo-noruego-epoca-vikinga": {
-  "estado": "pendiente",
-  "titulo": "Un fiordo de Noruega en la época vikinga (c. 900)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/pais-aereo/fiordo-noruego-epoca-vikinga.webp",
-  "mini": "img/pais-aereo/fiordo-noruego-epoca-vikinga-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "prompt_sha": "5bb36c49e6241443",
-  "coste_usd": 0.0452,
-  "fecha": "2026-12-17T17:15:16Z",
-  "kb": 703.3
- }
+  "fiordo-noruego-epoca-vikinga": {
+    "estado": "validada",
+    "titulo": "Un fiordo de Noruega en la época vikinga (c. 900)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/pais-aereo/fiordo-noruego-epoca-vikinga.webp",
+    "mini": "img/pais-aereo/fiordo-noruego-epoca-vikinga-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "prompt_sha": "5bb36c49e6241443",
+    "coste_usd": 0.0452,
+    "fecha": "2026-12-17T17:15:16Z",
+    "kb": 703.3,
+    "fecha_revision": "2026-12-17T18:36:50Z"
+  }
 }

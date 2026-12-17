@@ -1,22 +1,23 @@
 {
- "chinampas-mexicas": {
-  "estado": "pendiente",
-  "titulo": "Las chinampas del valle de México (c. 1500)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/vida-agricultura/chinampas-mexicas.webp",
-  "mini": "img/vida-agricultura/chinampas-mexicas-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "documentacion": "mixto",
-  "composicion": "amplia",
-  "prompt_sha": "7c7a2a08bc643133",
-  "coste_usd": 0.0454,
-  "fecha": "2026-12-17T17:31:27Z",
-  "kb": 952.6
- }
+  "chinampas-mexicas": {
+    "estado": "validada",
+    "titulo": "Las chinampas del valle de México (c. 1500)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/vida-agricultura/chinampas-mexicas.webp",
+    "mini": "img/vida-agricultura/chinampas-mexicas-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "documentacion": "mixto",
+    "composicion": "amplia",
+    "prompt_sha": "7c7a2a08bc643133",
+    "coste_usd": 0.0454,
+    "fecha": "2026-12-17T17:31:27Z",
+    "kb": 952.6,
+    "fecha_revision": "2026-12-17T18:36:51Z"
+  }
 }

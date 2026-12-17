@@ -1,20 +1,21 @@
 {
- "qadesh": {
-  "estado": "pendiente",
-  "titulo": "Terreno de la batalla de Qadesh",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/bat-terreno/qadesh.webp",
-  "mini": "img/bat-terreno/qadesh-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "1920x1280",
-  "referencias": [],
-  "prompt_sha": "0a4bf3a0d168e79c",
-  "coste_usd": 0.0536,
-  "fecha": "2026-12-17T17:23:32Z",
-  "kb": 751.2
- }
+  "qadesh": {
+    "estado": "validada",
+    "titulo": "Terreno de la batalla de Qadesh",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/bat-terreno/qadesh.webp",
+    "mini": "img/bat-terreno/qadesh-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "1920x1280",
+    "referencias": [],
+    "prompt_sha": "0a4bf3a0d168e79c",
+    "coste_usd": 0.0536,
+    "fecha": "2026-12-17T17:23:32Z",
+    "kb": 751.2,
+    "fecha_revision": "2026-12-17T18:36:50Z"
+  }
 }

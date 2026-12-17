@@ -1,22 +1,23 @@
 {
- "familia-campesina-siglo-xv": {
-  "estado": "pendiente",
-  "titulo": "Una familia campesina en invierno (Francia, c. 1415)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/vida-familiar/familia-campesina-siglo-xv.webp",
-  "mini": "img/vida-familiar/familia-campesina-siglo-xv-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "documentacion": "mixto",
-  "composicion": "natural",
-  "prompt_sha": "8a673e387d069b11",
-  "coste_usd": 0.0452,
-  "fecha": "2026-12-17T17:26:07Z",
-  "kb": 656.5
- }
+  "familia-campesina-siglo-xv": {
+    "estado": "validada",
+    "titulo": "Una familia campesina en invierno (Francia, c. 1415)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/vida-familiar/familia-campesina-siglo-xv.webp",
+    "mini": "img/vida-familiar/familia-campesina-siglo-xv-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "documentacion": "mixto",
+    "composicion": "natural",
+    "prompt_sha": "8a673e387d069b11",
+    "coste_usd": 0.0452,
+    "fecha": "2026-12-17T17:26:07Z",
+    "kb": 656.5,
+    "fecha_revision": "2026-12-17T18:36:51Z"
+  }
 }

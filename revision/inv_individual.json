@@ -1,25 +1,26 @@
 {
- "astrolabio-andalusi": {
-  "estado": "pendiente",
-  "titulo": "Astrolabio de al-Ándalus (siglo XI)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/inv-individual/astrolabio-andalusi.webp",
-  "mini": "img/inv-individual/astrolabio-andalusi-mini.webp",
-  "fondo": {
-   "medido": "#E9BD8B",
-   "final": "#E9C896"
-  },
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "1280x1920",
-  "referencias": [
-   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-  ],
-  "prompt_sha": "2c1e9055049f7036",
-  "coste_usd": 0.0667,
-  "fecha": "2026-12-17T17:41:06Z",
-  "kb": 572.2
- }
+  "astrolabio-andalusi": {
+    "estado": "validada",
+    "titulo": "Astrolabio de al-Ándalus (siglo XI)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/inv-individual/astrolabio-andalusi.webp",
+    "mini": "img/inv-individual/astrolabio-andalusi-mini.webp",
+    "fondo": {
+      "medido": "#E9BD8B",
+      "final": "#E9C896"
+    },
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "1280x1920",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "prompt_sha": "2c1e9055049f7036",
+    "coste_usd": 0.0667,
+    "fecha": "2026-12-17T17:41:06Z",
+    "kb": 572.2,
+    "fecha_revision": "2026-12-17T18:36:51Z"
+  }
 }

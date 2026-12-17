@@ -1,0 +1,17 @@
+Encyclopedic museum illustration, hyper-realistic, of religious objects of an ancient civilization (amulets, idols, figurines, portable altars, ritual vessels, sacred symbols), in a horizontal 3:2 format: the objects described below, each one complete, as it looked when in use (not broken or corroded, unless described), clearly separated and arranged in a clean, orderly, balanced composition, occupying the middle 70% of the width and leaving the left and right edges as EMPTY parchment (names will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, empty except for a subtle paper texture, with soft contact shadows; soft, even light from the upper left. Maximum detail in materials, carving, inlay, engraving and forms; engraved inscriptions only as illegible, faithful patterns of signs, never readable modern letters. All iconography (attributes, symbols, headdress, clothing, hairstyle, associated animals, gestures) must follow how this exact culture and period represented them in its own art and texts, as described below; no modern reinterpretations, no fantasy art conventions and no elements borrowed from other cultures. Do not invent attributes that are not described. 
+
+Objects: religious and funerary objects of ancient Egypt, arranged in a loose row, each separated from the others, each based on real finds of the New Kingdom and Late Period:
+1. An ankh, the sign of life, in blue-green faience, as a large amulet.
+2. A bronze sistrum, the sacred rattle of the goddess Hathor: a handle topped by the face of Hathor with cow's ears, and above it a loop frame crossed by metal rods with small jingling discs.
+3. A large heart scarab of dark green stone, seen from above, with the shape of the beetle carved in detail.
+4. A wedjat eye (Eye of Horus) amulet in turquoise faience.
+5. A canopic jar of white calcite (alabaster) with its lid in the shape of the head of a jackal (Duamutef), plain, without inscription.
+6. A shabti, a small mummiform funerary figure of blue faience, holding hoes in its crossed hands, plain, without inscription.
+7. A bronze incense burner in the shape of an arm ending in a hand holding a small cup, with a falcon head at the far end.
+All surfaces are plain: no hieroglyphs or inscriptions on any object.
+
+This scene is well documented by contemporary images, texts or archaeological finds: follow the description exactly and add nothing that is not described.
+
+The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the objects described.
+
+No people, no hands, no display cases, no scenery. No text, letters, numbers, captions, labels, logos, watermarks, signatures, borders, frames or vignettes. No arrows or leader lines. No modern materials. 

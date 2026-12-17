@@ -1,20 +1,21 @@
 {
- "casa-de-deir-el-medina": {
-  "estado": "pendiente",
-  "titulo": "Casa de un artesano de Deir el-Medina (Egipto, c. 1250 a. C.)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/arq-interior/casa-de-deir-el-medina.webp",
-  "mini": "img/arq-interior/casa-de-deir-el-medina-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "prompt_sha": "aa46c623b5eb309b",
-  "coste_usd": 0.0456,
-  "fecha": "2026-12-17T17:12:43Z",
-  "kb": 486.6
- }
+  "casa-de-deir-el-medina": {
+    "estado": "validada",
+    "titulo": "Casa de un artesano de Deir el-Medina (Egipto, c. 1250 a. C.)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/arq-interior/casa-de-deir-el-medina.webp",
+    "mini": "img/arq-interior/casa-de-deir-el-medina-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "prompt_sha": "aa46c623b5eb309b",
+    "coste_usd": 0.0456,
+    "fecha": "2026-12-17T17:12:43Z",
+    "kb": 486.6,
+    "fecha_revision": "2026-12-17T18:36:50Z"
+  }
 }

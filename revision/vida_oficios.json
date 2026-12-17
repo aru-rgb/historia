@@ -1,22 +1,23 @@
 {
- "taller-de-ceramista-ateniense": {
-  "estado": "pendiente",
-  "titulo": "El taller de un ceramista en Atenas (c. 500 a. C.)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/vida-oficios/taller-de-ceramista-ateniense.webp",
-  "mini": "img/vida-oficios/taller-de-ceramista-ateniense-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "xhigh",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "documentacion": "mixto",
-  "composicion": "desplazada",
-  "prompt_sha": "e52e78c8ce5e2542",
-  "coste_usd": 0.0787,
-  "fecha": "2026-12-17T18:13:29Z",
-  "kb": 561.1
- }
+  "taller-de-ceramista-ateniense": {
+    "estado": "validada",
+    "titulo": "El taller de un ceramista en Atenas (c. 500 a. C.)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/vida-oficios/taller-de-ceramista-ateniense.webp",
+    "mini": "img/vida-oficios/taller-de-ceramista-ateniense-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "documentacion": "mixto",
+    "composicion": "desplazada",
+    "prompt_sha": "e52e78c8ce5e2542",
+    "coste_usd": 0.0787,
+    "fecha": "2026-12-17T18:13:29Z",
+    "kb": 561.1,
+    "fecha_revision": "2026-12-17T18:36:51Z"
+  }
 }

@@ -1,22 +1,23 @@
 {
- "juego-de-pelota-maya": {
-  "estado": "pendiente",
-  "titulo": "El juego de pelota en Copán (c. 750)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/vida-ocio/juego-de-pelota-maya.webp",
-  "mini": "img/vida-ocio/juego-de-pelota-maya-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "documentacion": "mixto",
-  "composicion": "amplia",
-  "prompt_sha": "8e4d4542374599a2",
-  "coste_usd": 0.0452,
-  "fecha": "2026-12-17T17:30:05Z",
-  "kb": 841.3
- }
+  "juego-de-pelota-maya": {
+    "estado": "validada",
+    "titulo": "El juego de pelota en Copán (c. 750)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/vida-ocio/juego-de-pelota-maya.webp",
+    "mini": "img/vida-ocio/juego-de-pelota-maya-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "documentacion": "mixto",
+    "composicion": "amplia",
+    "prompt_sha": "8e4d4542374599a2",
+    "coste_usd": 0.0452,
+    "fecha": "2026-12-17T17:30:05Z",
+    "kb": 841.3,
+    "fecha_revision": "2026-12-17T18:36:51Z"
+  }
 }

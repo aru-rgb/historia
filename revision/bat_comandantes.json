@@ -1,22 +1,23 @@
 {
- "hastings": {
-  "estado": "pendiente",
-  "titulo": "Hastings: Guillermo de Normandía se descubre ante sus tropas (1066)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/bat-comandantes/hastings.webp",
-  "mini": "img/bat-comandantes/hastings-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "xhigh",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "documentacion": "mixto",
-  "composicion": "tres-cuartos",
-  "prompt_sha": "aa8ad86b33b705f5",
-  "coste_usd": 0.0792,
-  "fecha": "2026-12-17T18:07:25Z",
-  "kb": 610.5
- }
+  "hastings": {
+    "estado": "validada",
+    "titulo": "Hastings: Guillermo de Normandía se descubre ante sus tropas (1066)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/bat-comandantes/hastings.webp",
+    "mini": "img/bat-comandantes/hastings-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "documentacion": "mixto",
+    "composicion": "tres-cuartos",
+    "prompt_sha": "aa8ad86b33b705f5",
+    "coste_usd": 0.0792,
+    "fecha": "2026-12-17T18:07:25Z",
+    "kb": 610.5,
+    "fecha_revision": "2026-12-17T18:36:50Z"
+  }
 }

@@ -1,20 +1,21 @@
 {
- "falange-macedonia": {
-  "estado": "pendiente",
-  "titulo": "Falange macedonia en formación (época de Alejandro Magno)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/formacion/falange-macedonia.webp",
-  "mini": "img/formacion/falange-macedonia-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "xhigh",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "prompt_sha": "8fd34c5b59527afd",
-  "coste_usd": 0.0798,
-  "fecha": "2026-12-17T17:58:19Z",
-  "kb": 664.0
- }
+  "falange-macedonia": {
+    "estado": "validada",
+    "titulo": "Falange macedonia en formación (época de Alejandro Magno)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/formacion/falange-macedonia.webp",
+    "mini": "img/formacion/falange-macedonia-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "prompt_sha": "8fd34c5b59527afd",
+    "coste_usd": 0.0798,
+    "fecha": "2026-12-17T17:58:19Z",
+    "kb": 664.0,
+    "fecha_revision": "2026-12-17T18:36:50Z"
+  }
 }

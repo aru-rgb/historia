@@ -1,22 +1,23 @@
 {
- "erupcion-del-vesubio-79": {
-  "estado": "pendiente",
-  "titulo": "La erupción del Vesubio en Pompeya (79 d. C.)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/esc-crisis/erupcion-del-vesubio-79.webp",
-  "mini": "img/esc-crisis/erupcion-del-vesubio-79-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "xhigh",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "documentacion": "mixto",
-  "composicion": "elevada",
-  "prompt_sha": "e3cd55b41bd81cfc",
-  "coste_usd": 0.0798,
-  "fecha": "2026-12-17T18:26:58Z",
-  "kb": 593.3
- }
+  "erupcion-del-vesubio-79": {
+    "estado": "validada",
+    "titulo": "La erupción del Vesubio en Pompeya (79 d. C.)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/esc-crisis/erupcion-del-vesubio-79.webp",
+    "mini": "img/esc-crisis/erupcion-del-vesubio-79-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "documentacion": "mixto",
+    "composicion": "elevada",
+    "prompt_sha": "e3cd55b41bd81cfc",
+    "coste_usd": 0.0798,
+    "fecha": "2026-12-17T18:26:58Z",
+    "kb": 593.3,
+    "fecha_revision": "2026-12-17T18:36:50Z"
+  }
 }

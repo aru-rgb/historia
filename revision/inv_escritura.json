@@ -1,26 +1,27 @@
 {
- "arco-de-tito": {
-  "estado": "pendiente",
-  "titulo": "La inscripción del arco de Tito (Roma, 81-82 d. C.)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/inv-escritura/arco-de-tito.webp",
-  "mini": "img/inv-escritura/arco-de-tito-mini.webp",
-  "fondo": {
-   "medido": "#E9C191",
-   "final": "#E9C89D"
-  },
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "xhigh",
-  "complejidad": "high",
-  "tamano": "1920x1280",
-  "referencias": [
-   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-  ],
-  "documentacion": "documentado",
-  "prompt_sha": "038db8beff215b84",
-  "coste_usd": 0.1079,
-  "fecha": "2026-12-17T18:17:52Z",
-  "kb": 346.6
- }
+  "arco-de-tito": {
+    "estado": "validada",
+    "titulo": "La inscripción del arco de Tito (Roma, 81-82 d. C.)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/inv-escritura/arco-de-tito.webp",
+    "mini": "img/inv-escritura/arco-de-tito-mini.webp",
+    "fondo": {
+      "medido": "#E9C191",
+      "final": "#E9C89D"
+    },
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "complejidad": "high",
+    "tamano": "1920x1280",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "documentacion": "documentado",
+    "prompt_sha": "038db8beff215b84",
+    "coste_usd": 0.1079,
+    "fecha": "2026-12-17T18:17:52Z",
+    "kb": 346.6,
+    "fecha_revision": "2026-12-17T18:36:51Z"
+  }
 }

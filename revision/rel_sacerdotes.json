@@ -1,26 +1,27 @@
 {
- "vestal-romana": {
-  "estado": "pendiente",
-  "titulo": "Una vestal de Roma (siglo II d. C.)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/rel-sacerdotes/vestal-romana.webp",
-  "mini": "img/rel-sacerdotes/vestal-romana-mini.webp",
-  "fondo": {
-   "medido": "#EBC397",
-   "final": "#E9C8A1"
-  },
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "1280x1920",
-  "referencias": [
-   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-  ],
-  "documentacion": "mixto",
-  "prompt_sha": "aab134ad69a17975",
-  "coste_usd": 0.0667,
-  "fecha": "2026-12-17T17:35:54Z",
-  "kb": 344.1
- }
+  "vestal-romana": {
+    "estado": "validada",
+    "titulo": "Una vestal de Roma (siglo II d. C.)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/rel-sacerdotes/vestal-romana.webp",
+    "mini": "img/rel-sacerdotes/vestal-romana-mini.webp",
+    "fondo": {
+      "medido": "#EBC397",
+      "final": "#E9C8A1"
+    },
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "1280x1920",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "documentacion": "mixto",
+    "prompt_sha": "aab134ad69a17975",
+    "coste_usd": 0.0667,
+    "fecha": "2026-12-17T17:35:54Z",
+    "kb": 344.1,
+    "fecha_revision": "2026-12-17T18:36:51Z"
+  }
 }

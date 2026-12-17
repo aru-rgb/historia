@@ -1,22 +1,23 @@
 {
- "batido-del-oceano-de-leche": {
-  "estado": "pendiente",
-  "titulo": "El batido del océano de leche (mito hindú)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/rel-mitos/batido-del-oceano-de-leche.webp",
-  "mini": "img/rel-mitos/batido-del-oceano-de-leche-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "xhigh",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "documentacion": "mito",
-  "composicion": "amplia",
-  "prompt_sha": "fddf9ccb0e0a5d18",
-  "coste_usd": 0.0788,
-  "fecha": "2026-12-17T18:19:33Z",
-  "kb": 855.7
- }
+  "batido-del-oceano-de-leche": {
+    "estado": "validada",
+    "titulo": "El batido del océano de leche (mito hindú)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/rel-mitos/batido-del-oceano-de-leche.webp",
+    "mini": "img/rel-mitos/batido-del-oceano-de-leche-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "documentacion": "mito",
+    "composicion": "amplia",
+    "prompt_sha": "fddf9ccb0e0a5d18",
+    "coste_usd": 0.0788,
+    "fecha": "2026-12-17T18:19:33Z",
+    "kb": 855.7,
+    "fecha_revision": "2026-12-17T18:36:51Z"
+  }
 }

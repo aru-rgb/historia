@@ -1,22 +1,23 @@
 {
- "observatorio-de-ulugh-beg": {
-  "estado": "pendiente",
-  "titulo": "El observatorio de Ulugh Beg en Samarcanda (c. 1430)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/inv-ciencia/observatorio-de-ulugh-beg.webp",
-  "mini": "img/inv-ciencia/observatorio-de-ulugh-beg-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "documentacion": "mixto",
-  "composicion": "amplia",
-  "prompt_sha": "90a706328f6deba4",
-  "coste_usd": 0.0454,
-  "fecha": "2026-12-17T17:46:36Z",
-  "kb": 639.2
- }
+  "observatorio-de-ulugh-beg": {
+    "estado": "validada",
+    "titulo": "El observatorio de Ulugh Beg en Samarcanda (c. 1430)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/inv-ciencia/observatorio-de-ulugh-beg.webp",
+    "mini": "img/inv-ciencia/observatorio-de-ulugh-beg-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "documentacion": "mixto",
+    "composicion": "amplia",
+    "prompt_sha": "90a706328f6deba4",
+    "coste_usd": 0.0454,
+    "fecha": "2026-12-17T17:46:36Z",
+    "kb": 639.2,
+    "fecha_revision": "2026-12-17T18:36:51Z"
+  }
 }

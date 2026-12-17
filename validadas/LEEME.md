@@ -15,3 +15,5 @@ Imágenes de prueba que el usuario ha aprobado de forma expresa (calidad, compos
 - `10-batallas/diseno-a-panoramica/qadesh.webp` — Batalla de Qadesh: el ataque de los carros hititas
 - `05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.webp` — Ejército sumerio (Dinástico Arcaico III)
 - `03-poblacion-civil/sumer.webp` — Civilización sumeria: clases sociales (con su copia sin rótulos). Aviso: la vestimenta cubre más el torso que en las fuentes.
+
+- 17-12-2026 · Prueba de los 35 diseños pendientes: 33 validados (30 con IA y 3 solo con código), con civilizaciones y épocas variadas; cada uno lleva en el índice su civilización y su archivo de destino. Las versiones con rótulos, mapa o inscripción por código están junto a cada imagen (-anotado, -mapa).

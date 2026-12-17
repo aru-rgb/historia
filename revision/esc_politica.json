@@ -1,22 +1,23 @@
 {
- "asamblea-en-la-pnyx": {
-  "estado": "pendiente",
-  "titulo": "La Asamblea de Atenas en la Pnyx (c. 430 a. C.)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/esc-politica/asamblea-en-la-pnyx.webp",
-  "mini": "img/esc-politica/asamblea-en-la-pnyx-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "documentacion": "mixto",
-  "composicion": "lateral",
-  "prompt_sha": "dd76403e06fc3cc3",
-  "coste_usd": 0.0453,
-  "fecha": "2026-12-17T17:18:01Z",
-  "kb": 711.2
- }
+  "asamblea-en-la-pnyx": {
+    "estado": "validada",
+    "titulo": "La Asamblea de Atenas en la Pnyx (c. 430 a. C.)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/esc-politica/asamblea-en-la-pnyx.webp",
+    "mini": "img/esc-politica/asamblea-en-la-pnyx-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "documentacion": "mixto",
+    "composicion": "lateral",
+    "prompt_sha": "dd76403e06fc3cc3",
+    "coste_usd": 0.0453,
+    "fecha": "2026-12-17T17:18:01Z",
+    "kb": 711.2,
+    "fecha_revision": "2026-12-17T18:36:50Z"
+  }
 }

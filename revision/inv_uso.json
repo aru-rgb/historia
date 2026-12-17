@@ -1,22 +1,23 @@
 {
- "imprenta-de-gutenberg": {
-  "estado": "pendiente",
-  "titulo": "La imprenta de Gutenberg en funcionamiento (Maguncia, c. 1455)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/inv-uso/imprenta-de-gutenberg.webp",
-  "mini": "img/inv-uso/imprenta-de-gutenberg-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "documentacion": "mixto",
-  "composicion": "natural",
-  "prompt_sha": "836b6b0333551de8",
-  "coste_usd": 0.0454,
-  "fecha": "2026-12-17T17:42:41Z",
-  "kb": 581.6
- }
+  "imprenta-de-gutenberg": {
+    "estado": "validada",
+    "titulo": "La imprenta de Gutenberg en funcionamiento (Maguncia, c. 1455)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/inv-uso/imprenta-de-gutenberg.webp",
+    "mini": "img/inv-uso/imprenta-de-gutenberg-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "documentacion": "mixto",
+    "composicion": "natural",
+    "prompt_sha": "836b6b0333551de8",
+    "coste_usd": 0.0454,
+    "fecha": "2026-12-17T17:42:41Z",
+    "kb": 581.6,
+    "fecha_revision": "2026-12-17T18:36:51Z"
+  }
 }

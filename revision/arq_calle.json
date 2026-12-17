@@ -1,20 +1,21 @@
 {
- "nihonbashi-edo": {
-  "estado": "pendiente",
-  "titulo": "Calle de Nihonbashi en Edo (c. 1830)",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/arq-calle/nihonbashi-edo.webp",
-  "mini": "img/arq-calle/nihonbashi-edo-mini.webp",
-  "fondo": null,
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "2048x1152",
-  "referencias": [],
-  "prompt_sha": "d73ad9cd3c2630a1",
-  "coste_usd": 0.0454,
-  "fecha": "2026-12-17T17:14:02Z",
-  "kb": 605.7
- }
+  "nihonbashi-edo": {
+    "estado": "validada",
+    "titulo": "Calle de Nihonbashi en Edo (c. 1830)",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/arq-calle/nihonbashi-edo.webp",
+    "mini": "img/arq-calle/nihonbashi-edo-mini.webp",
+    "fondo": null,
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "2048x1152",
+    "referencias": [],
+    "prompt_sha": "d73ad9cd3c2630a1",
+    "coste_usd": 0.0454,
+    "fecha": "2026-12-17T17:14:02Z",
+    "kb": 605.7,
+    "fecha_revision": "2026-12-17T18:36:50Z"
+  }
 }
