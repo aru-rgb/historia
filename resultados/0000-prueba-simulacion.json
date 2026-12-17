@@ -1,0 +1,37 @@
+{
+ "id": "0000-prueba-simulacion",
+ "pedido": "pedidos/0000-prueba-simulacion.json",
+ "simulacion": true,
+ "calidad": "medium",
+ "fecha": "2026-12-17T18:57:47Z",
+ "imagenes": [
+  {
+   "nombre": "hoja",
+   "tipo": "personaje",
+   "tamano": "1536x1024",
+   "ruta": "imagenes/0000-prueba-simulacion/hoja.png",
+   "prompt": "Crea una HOJA DE PERSONAJE. Muestra al MISMO personaje, idéntico en cara, colores y equipo, en 4 poses a la misma escala: 1) de frente, quieto; 2) de lado, caminando; 3) y 4) las acciones indicadas. Fondo blanco liso, sin escenario.\n\nLegionario romano del siglo I d. C. Acciones 3 y 4: levantando el escudo y lanzando el pilum. Equipo: casco galea, lorica segmentata, túnica roja, scutum rojo con umbo, pilum, gladius y caligae.\n\nESTILO ARTÍSTICO: Caricatura histórica 2D dibujada a mano, destinada a un público adulto. Apariencia de ilustración artesanal realizada con tinta negra y lápices de colores sobre papel blanco. Contornos negros gruesos, ligeramente irregulares e imperfectos, con variaciones naturales en el trazo. Coloreado manual con pequeñas marcas visibles de lápiz. Sombras sencillas realizadas mediante trazos y rayados. Estética de cómic histórico humorístico y animación educativa. Diseño sencillo, expresivo y reconocible. Evitar completamente la apariencia vectorial, el renderizado 3D, los degradados digitales y el realismo.\n\nPROPORCIONES: Cabeza grande y redondeada, aproximadamente un tercio de la altura total. Torso pequeño y sencillo. Brazos y piernas muy finos, ligeramente exagerados. Codos y rodillas definidos con una línea, sin bolas ni articulaciones de muñeco. Manos pequeñas, redondeadas y simplificadas, que agarran de verdad los objetos. Proporciones caricaturescas. ROSTRO: ojos grandes y expresivos, cejas negras gruesas, nariz sencilla de pocos trazos, boca pequeña y expresiva, rasgos simplificados con personalidad y expresiones exageradas de caricatura.\n\nLÓGICA DEL DIBUJO: Históricamente fiel a la época, sin anacronismos; simplificar los detalles sin perder lo que identifica la época, con pocos adornos. Cada objeto se lleva donde se llevaba de verdad (arma en una mano, escudo en la otra, carga a la espalda). Ningún objeto atraviesa a otro ni flota sin sentido. Brazos y piernas bien formados que salen correctamente de la ropa. Sin texto, sin letras y sin marcos.",
+   "estado": "simulacion",
+   "coste_estimado_usd": 0.0795
+  },
+  {
+   "nombre": "piezas",
+   "tipo": "piezas",
+   "tamano": "1536x1024",
+   "ruta": "imagenes/0000-prueba-simulacion/piezas.png",
+   "prompt": "Dibuja EXACTAMENTE el mismo personaje de la imagen de referencia, en el mismo estilo, separado en piezas para animarlo como un muñeco recortable: cabeza de frente, torso con ropa y cinturón, brazo derecho completo (hombro, codo y puño cerrado), brazo izquierdo completo, pierna derecha con calzado, pierna izquierda con calzado, cada objeto suelto y 3 caras de recambio (neutra, cansada o preocupada, gritando o sorprendida). Cada pieza completa (incluida la parte que quedaría tapada), separada de las demás sin tocarse, todas a la misma escala, sobre fondo transparente.\n\nEl legionario de la hoja.\n\nESTILO ARTÍSTICO: Caricatura histórica 2D dibujada a mano, destinada a un público adulto. Apariencia de ilustración artesanal realizada con tinta negra y lápices de colores sobre papel blanco. Contornos negros gruesos, ligeramente irregulares e imperfectos, con variaciones naturales en el trazo. Coloreado manual con pequeñas marcas visibles de lápiz. Sombras sencillas realizadas mediante trazos y rayados. Estética de cómic histórico humorístico y animación educativa. Diseño sencillo, expresivo y reconocible. Evitar completamente la apariencia vectorial, el renderizado 3D, los degradados digitales y el realismo.\n\nPROPORCIONES: Cabeza grande y redondeada, aproximadamente un tercio de la altura total. Torso pequeño y sencillo. Brazos y piernas muy finos, ligeramente exagerados. Codos y rodillas definidos con una línea, sin bolas ni articulaciones de muñeco. Manos pequeñas, redondeadas y simplificadas, que agarran de verdad los objetos. Proporciones caricaturescas. ROSTRO: ojos grandes y expresivos, cejas negras gruesas, nariz sencilla de pocos trazos, boca pequeña y expresiva, rasgos simplificados con personalidad y expresiones exageradas de caricatura.\n\nLÓGICA DEL DIBUJO: Históricamente fiel a la época, sin anacronismos; simplificar los detalles sin perder lo que identifica la época, con pocos adornos. Cada objeto se lleva donde se llevaba de verdad (arma en una mano, escudo en la otra, carga a la espalda). Ningún objeto atraviesa a otro ni flota sin sentido. Brazos y piernas bien formados que salen correctamente de la ropa. Sin texto, sin letras y sin marcos.",
+   "estado": "simulacion",
+   "coste_estimado_usd": 0.1095
+  },
+  {
+   "nombre": "fondo-campamento",
+   "tipo": "fondo",
+   "tamano": "1024x1536",
+   "ruta": "imagenes/0000-prueba-simulacion/fondo-campamento.png",
+   "prompt": "Crea un FONDO vertical en este estilo, con colores sobrios propios de la época. SIN personajes. Zona central de abajo despejada para el personaje. Franja de arriba (15 %) tranquila, sin elementos importantes, para el título. Pocos elementos.\n\nCampamento romano al atardecer con empalizada, torre de vigilancia y tiendas de cuero.\n\nESTILO ARTÍSTICO: Caricatura histórica 2D dibujada a mano, destinada a un público adulto. Apariencia de ilustración artesanal realizada con tinta negra y lápices de colores sobre papel blanco. Contornos negros gruesos, ligeramente irregulares e imperfectos, con variaciones naturales en el trazo. Coloreado manual con pequeñas marcas visibles de lápiz. Sombras sencillas realizadas mediante trazos y rayados. Estética de cómic histórico humorístico y animación educativa. Diseño sencillo, expresivo y reconocible. Evitar completamente la apariencia vectorial, el renderizado 3D, los degradados digitales y el realismo.\n\nLÓGICA DEL DIBUJO: Históricamente fiel a la época, sin anacronismos; simplificar los detalles sin perder lo que identifica la época, con pocos adornos. Cada objeto se lleva donde se llevaba de verdad (arma en una mano, escudo en la otra, carga a la espalda). Ningún objeto atraviesa a otro ni flota sin sentido. Brazos y piernas bien formados que salen correctamente de la ropa. Sin texto, sin letras y sin marcos.",
+   "estado": "simulacion",
+   "coste_estimado_usd": 0.0795
+  }
+ ],
+ "coste_usd": 0.0
+}
