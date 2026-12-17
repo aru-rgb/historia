@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 0.7988,
-   "imagenes": 12
+   "usd": 0.8896,
+   "imagenes": 13
   }
  },
  "historial": [
@@ -232,6 +232,25 @@
      "text_tokens": 0
     },
     "total_tokens": 3863
+   }
+  },
+  {
+   "fecha": "2026-12-17T05:26:40Z",
+   "perfil": "inv_despiece",
+   "id": "torno-de-alfarero",
+   "usd": 0.0908,
+   "usage": {
+    "input_tokens": 2163,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 627
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 4674
    }
   }
  ]

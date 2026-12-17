@@ -1,0 +1,26 @@
+{
+ "torno-de-alfarero": {
+  "estado": "pendiente",
+  "titulo": "Despiece del torno de alfarero mesopotámico",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/inv-despiece/torno-de-alfarero.webp",
+  "mini": "img/inv-despiece/torno-de-alfarero-mini.webp",
+  "fondo": {
+   "medido": "#E9C08E",
+   "final": "#E9C899"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1536x1536",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "documentacion": "hipotetico",
+  "prompt_sha": "865f8ac615bf5602",
+  "coste_usd": 0.0908,
+  "fecha": "2026-12-17T05:26:40Z",
+  "kb": 252.6
+ }
+}
