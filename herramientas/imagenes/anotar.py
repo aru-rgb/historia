@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Diseño C · Equipamiento sobre el guerrero.
 
-Dibuja líneas finas y rótulos sobre una imagen de guerrero ya generada, a partir
-de herramientas/imagenes/equipamiento/<id>.json. No llama a OpenAI ni gasta nada.
+Dibuja líneas finas, rótulos y cotas sobre una imagen ya generada, a partir de un
+JSON de anotaciones. No llama a OpenAI ni gasta nada. Sirve para:
+  · armas, diseño C (equipamiento sobre el guerrero): equipamiento/<id>.json
+  · vehículos, diseño C (despiece técnico):           despiece/<id>.json  (--datos despiece)
 
 El JSON guarda las posiciones en proporciones (0–1) de la imagen, así que el mismo
 archivo sirve para grabar los rótulos en la imagen (este script) o para pintarlos
@@ -10,6 +12,7 @@ encima en la web con HTML/SVG y traducirlos.
 
 Uso:
   python herramientas/imagenes/anotar.py guerrero-sumerio [--imagen RUTA] [--salida RUTA]
+  python herramientas/imagenes/anotar.py carro-de-guerra-sumerio --datos despiece --imagen RUTA
 """
 import argparse
 import json
@@ -55,8 +58,10 @@ def partir(texto, fuente, ancho, d):
     return lineas
 
 
-def anotar(im, datos, estilo=ESTILO, escala=3):
-    """Dibuja a escala ×3 y reduce, para que líneas y puntos salgan suavizados."""
+def anotar(im, datos, estilo=None, escala=3):
+    """Dibuja a escala ×3 y reduce, para que líneas y puntos salgan suavizados.
+    El JSON puede ajustar el estilo con una clave «estilo» (p. ej. columnas, tamaño)."""
+    estilo = {**ESTILO, **datos.get("estilo", {}), **(estilo or {})}
     w, h = im.size
     W, H = w * escala, h * escala
     capa = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -71,6 +76,8 @@ def anotar(im, datos, estilo=ESTILO, escala=3):
     radio = W * estilo["radio_punto"]
     sep = W * estilo["separacion"]
     for el in datos["elementos"]:
+        if not el.get("punto"):
+            continue                           # pieza aún sin posición marcada
         izq = el["lado"] == "izq"
         x0, x1 = estilo["columna_izq"] if izq else estilo["columna_der"]
         ancho = (x1 - x0) * W
@@ -94,6 +101,22 @@ def anotar(im, datos, estilo=ESTILO, escala=3):
         d.ellipse([px - radio, py - radio, px + radio, py + radio],
                   fill=hexrgb(estilo["color_punto"]) + (255,), outline=hexrgb(estilo["color_linea"]) + (255,),
                   width=grosor)
+    # cotas: línea con topes en los extremos y la medida en el centro
+    for m in datos.get("medidas", []):
+        (ax_, ay_), (bx_, by_) = m["de"], m["a"]
+        ax_, ay_, bx_, by_ = ax_ * W, ay_ * H, bx_ * W, by_ * H
+        col = hexrgb(estilo["color_linea"]) + (235,)
+        d.line([(ax_, ay_), (bx_, by_)], fill=col, width=grosor)
+        import math
+        ang = math.atan2(by_ - ay_, bx_ - ax_) + math.pi / 2
+        t = W * 0.006
+        for px_, py_ in ((ax_, ay_), (bx_, by_)):
+            d.line([(px_ - t * math.cos(ang), py_ - t * math.sin(ang)),
+                    (px_ + t * math.cos(ang), py_ + t * math.sin(ang))], fill=col, width=grosor)
+        mx, my = (ax_ + bx_) / 2, (ay_ + by_) / 2
+        caja = d.textbbox((mx, my), m["texto"], font=fuente, anchor="mm")
+        d.rectangle([caja[0] - 6, caja[1] - 4, caja[2] + 6, caja[3] + 4], fill=hexrgb(estilo.get("color_fondo_cota", "#E9C8A1")) + (255,))
+        d.text((mx, my), m["texto"], font=fuente, fill=hexrgb(estilo["color_texto"]), anchor="mm")
     capa = capa.resize((w, h), Image.LANCZOS)
     base = im.convert("RGBA")
     base.alpha_composite(capa)
@@ -103,21 +126,25 @@ def anotar(im, datos, estilo=ESTILO, escala=3):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("id")
+    ap.add_argument("--datos", default="equipamiento", help="Carpeta del JSON: equipamiento o despiece")
     ap.add_argument("--imagen", help="Imagen del guerrero (por defecto la que indica el JSON)")
     ap.add_argument("--salida", help="Archivo de salida (por defecto img/equipamiento/<id>.webp)")
     a = ap.parse_args()
-    datos = json.loads((DIR / "equipamiento" / f"{a.id}.json").read_text(encoding="utf-8"))
+    datos = json.loads((DIR / a.datos / f"{a.id}.json").read_text(encoding="utf-8"))
     origen = Path(a.imagen) if a.imagen else RAIZ / datos["imagen"]
     if not origen.exists():
         sys.exit(f"No encuentro la imagen {origen}. Si aún está en revisión, pásala con --imagen.")
-    salida = Path(a.salida) if a.salida else RAIZ / "img" / "equipamiento" / f"{a.id}.webp"
+    carpeta_salida = {"equipamiento": "equipamiento", "despiece": "despiece-rotulado"}.get(a.datos, a.datos)
+    salida = Path(a.salida) if a.salida else RAIZ / "img" / carpeta_salida / f"{a.id}.webp"
     salida.parent.mkdir(parents=True, exist_ok=True)
     im = anotar(Image.open(origen), datos)
     if salida.suffix.lower() == ".webp":
         im.save(salida, "WEBP", quality=88, method=6)
     else:
         im.save(salida)
-    print(f"OK {salida} · {len(datos['elementos'])} elementos")
+    sin = [e["id"] for e in datos["elementos"] if not e.get("punto")]
+    print(f"OK {salida} · {len(datos['elementos']) - len(sin)} elementos"
+          + (f" · sin posición todavía: {', '.join(sin)}" if sin else ""))
 
 
 if __name__ == "__main__":

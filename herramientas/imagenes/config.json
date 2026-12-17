@@ -191,6 +191,57 @@
       "prompt_maestro": "Realistic, cinematic historical reconstruction of one military unit in formation, like a still from a carefully researched historical film or a museum reconstruction: wide horizontal 16:9 format. Many soldiers of the SAME unit, all with the same historically accurate equipment, deployed in the formation described below, seen from a raised three-quarter viewpoint (as from a low hill or a wall) so that the arrangement of ranks and files, the spacing between soldiers, the position of officers, standards and musicians, and the depth of the formation are clearly readable. The nearest soldiers in the foreground are detailed enough to show clothing, weapons, shields and armour; the formation recedes in believable perspective. Historical background matching the civilization, period and geographical setting described below: authentic landscape, vegetation, terrain and, if described, distant buildings or walls of that place and time; the background stays secondary and slightly hazy. Natural daylight, soft and believable, with gentle shadows and soft, natural colours; no exaggerated contrast, no dramatic coloured lighting. The formation, its size, its equipment and its organisation must follow only what is known from archaeological evidence, reliefs and ancient texts for this exact unit and period.",
       "prohibido": "No text, letters, numbers, captions, labels, logos, watermarks, signatures, borders, frames, vignettes or decorative elements. No soldiers of other units or armies unless described, no battle chaos, no gore. No formations, banners, uniforms or weapons without historical basis; no modern objects, no anachronisms and no elements from other civilizations or later periods. No cartoon, fantasy or stylised look."
     },
+    "vehiculos": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/vehiculos",
+      "carpeta_publicadas": "img/vehiculos",
+      "_nota": "Vehículos · diseño A (vehículo individual). Cada vehículo elige su formato con «FORMATO: horizontal | alargado | cuadrado».",
+      "tamano_api": "1536x1024",
+      "salida": {"ancho": 1536, "alto": 1024, "calidad_webp": 86, "mini_ancho": 600, "mini_alto": 400, "calidad_webp_mini": 76},
+      "formatos": {
+        "horizontal": {"tamano_api": "1536x1024", "salida": {"ancho": 1536, "alto": 1024, "calidad_webp": 86, "mini_ancho": 600, "mini_alto": 400, "calidad_webp_mini": 76}, "texto_formato": "horizontal 3:2 format, for a vehicle of medium length (chariot, wagon, cart, small siege engine)."},
+        "alargado": {"tamano_api": "1536x864", "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 86, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 76}, "texto_formato": "wide 16:9 format, for a long vehicle (ship, boat, long wagon, battering ram), laid across the whole width."},
+        "cuadrado": {"tamano_api": "1024x1024", "salida": {"ancho": 1024, "alto": 1024, "calidad_webp": 86, "mini_ancho": 480, "mini_alto": 480, "calidad_webp_mini": 76}, "texto_formato": "square 1:1 format, for a tall or compact vehicle (siege tower, catapult, litter)."}
+      },
+      "calidad_por_defecto": "high",
+      "referencias_fijas": ["herramientas/imagenes/referencias/guerrero-referencia.webp"],
+      "color_fondo": "#E9C8A1",
+      "ajuste_color_max": 0.08,
+      "prompt_maestro": "Encyclopedic museum-catalogue illustration, hyper-realistic, of a single historical vehicle: {formato} The complete vehicle is shown whole, isolated and centred, with even margins of empty background on all sides, nothing cut off by the edges, in a three-quarter view from the front and slightly above, so that its structure, construction and real proportions (length, width, height, wheels or hull) are clearly understandable. No people and no animals: the vehicle stands empty; harness, yoke and draught pole are shown in place but unattached. Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture, with only a soft, natural contact shadow under the vehicle. Soft, natural, even light from the upper left with gentle shadows. Maximum detail in materials, components, joints, lashings, fittings and finishes (wood grain, leather, rawhide, metal studs and fittings, textiles, ropes, caulking, paint). The vehicle is shown in its original state of use: complete, in good repair, with its original colours and all its organic parts, without decay, missing parts or archaeological deterioration. Every component, material and construction method must be historically accurate for the exact culture, date and type described below, based on surviving remains, models, reliefs and texts.",
+      "texto_referencias": "The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the vehicle described in this prompt.",
+      "prohibido": "Only the vehicle: no people, no animals, no display stand, no scenery. No text, letters, numbers, captions, labels, scales, rulers, logos, watermarks or signatures. No borders, frames, vignettes, ornaments or decorative elements. No modern materials, no anachronisms (no spoked wheels, iron, stirrups or rigging where they did not exist), no invented mechanisms and no elements from other civilizations or later periods."
+    },
+    "vehiculos_uso": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/vehiculos_uso",
+      "carpeta_publicadas": "img/vehiculos-uso",
+      "_nota": "Vehículos · diseño B (vehículo en funcionamiento). Escena 16:9 con tripulación y fondo histórico, sin referencia fija.",
+      "tamano_api": "1536x864",
+      "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 84, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 75},
+      "calidad_por_defecto": "high",
+      "referencias_fijas": [],
+      "prompt_maestro": "Realistic, cinematic historical reconstruction of a vehicle in use, like a still from a carefully researched historical film or a museum reconstruction: wide horizontal 16:9 format. The vehicle described below is the clear subject, large in the frame and seen from a three-quarter viewpoint, shown doing exactly what it was used for (fighting, carrying, sailing, rowing, besieging), with its crew, passengers and draught animals when they existed, all correctly placed, dressed and equipped, so that how it worked and what it was for are immediately clear: who drives or steers, how the animals are harnessed, how it moves, what it carries. Historical and geographical background matching the civilization, period and place described below: authentic landscape, water, roads, terrain, vegetation and, if described, buildings; the background stays secondary and slightly hazy. Natural daylight, soft and believable, with gentle shadows and soft, natural colours; movement suggested naturally (dust, wake, tension in the harness) without exaggerated motion blur or drama. Every element must follow archaeological evidence, models, reliefs and texts for this exact vehicle and period.",
+      "prohibido": "No text, letters, numbers, captions, labels, logos, watermarks, signatures, borders, frames, vignettes or decorative elements. No gore. No anachronisms: no spoked wheels, iron, horses, stirrups, sails, rudders or harness types where they did not exist; no modern objects; no invented mechanisms; no elements from other civilizations or later periods. No cartoon, fantasy or stylised look."
+    },
+    "despiece": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/despiece",
+      "carpeta_publicadas": "img/despiece",
+      "_nota": "Vehículos · diseño C (despiece técnico). La IA dibuja el despiece SIN texto ni líneas; nombres, líneas y medidas los añade anotar.py desde despiece/<id>.json (el mismo archivo sirve para la web).",
+      "tamano_api": "1536x1024",
+      "salida": {"ancho": 1536, "alto": 1024, "calidad_webp": 88, "mini_ancho": 600, "mini_alto": 400, "calidad_webp_mini": 76},
+      "formatos": {
+        "horizontal": {"tamano_api": "1536x1024", "salida": {"ancho": 1536, "alto": 1024, "calidad_webp": 86, "mini_ancho": 600, "mini_alto": 400, "calidad_webp_mini": 76}, "texto_formato": "horizontal 3:2 format."},
+        "alargado": {"tamano_api": "1536x864", "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 86, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 76}, "texto_formato": "wide 16:9 format, for a long vehicle (ship, long wagon)."}
+      },
+      "calidad_por_defecto": "high",
+      "referencias_fijas": ["herramientas/imagenes/referencias/guerrero-referencia.webp"],
+      "color_fondo": "#E9C8A1",
+      "ajuste_color_max": 0.08,
+      "prompt_maestro": "Technical encyclopedic illustration, hyper-realistic, of one historical vehicle shown as an exploded perspective view: {formato} The main components are separated from each other along their assembly axes, with clear empty gaps between them, keeping their correct relative positions, so that the structure and the way the parts fit together can be understood; where the inside matters and is known, a clean cut-away section shows it. Composition ordered, symmetrical and readable, the whole exploded vehicle centred in the middle 60% of the width, leaving the left and right fifths of the image as EMPTY parchment (labels will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, flat and empty except for an extremely subtle paper texture; soft, even light from the upper left, soft shadows under each part. Maximum detail in materials, joints, pegs, lashings, studs and fittings. Show ONLY the components listed below, as they are known from archaeological remains, models and reliefs for this exact vehicle and period; do not add any part, mechanism, brake, suspension or fitting that is not listed.",
+      "texto_referencias": "The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the exploded vehicle described in this prompt.",
+      "prohibido": "No people and no animals. No text, letters, numbers, captions, labels, arrows, leader lines, dimension lines, callouts, scales, logos, watermarks or signatures: all annotation is added later by code. No borders, frames, grids, panels or decorative elements. No invented components, no anachronisms and no elements from other civilizations or later periods."
+    },
     "organizacion": {
       "_nota": "Unidades militares · diseño C (esquema de organización). No lo genera OpenAI: lo dibuja diagrama.py a partir de organizacion/<id>.json, sobre pergamino #E9C8A1, con figuras de soldados en miniatura recortadas de imágenes aprobadas de los perfiles guerreros o unidades.",
       "solo_codigo": true,

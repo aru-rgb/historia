@@ -99,3 +99,20 @@ Diagrama enciclopédico de la estructura del ejército sobre pergamino, dibujado
 - En cada nivel se resalta el primer grupo (recuadro y color pleno; el resto, atenuado) y una flecha por el margen izquierdo lleva al nivel siguiente, que lo amplía. `rotulos_grupos` numera los grupos (p. ej. cohortes I–X).
 - Dibujar: `python herramientas/imagenes/diagrama.py legion-romana-alto-imperio` → `img/organizacion/legion-romana-alto-imperio.webp`.
 - Ejemplo: `legion-romana-alto-imperio` (no se hace el de Sumer: no hay datos fiables de su organización).
+
+## Vehículos históricos
+Carros de guerra y de transporte, embarcaciones, máquinas de asedio y demás vehículos documentados. Tres diseños independientes; el mismo `<id>` en las tres carpetas.
+
+### Diseño A · perfil «vehiculos» (vehículo individual)
+Vehículo completo, vacío, aislado y centrado, en vista de tres cuartos, sobre el pergamino #E9C8A1 de los guerreros, en su estado original de uso. La línea `FORMATO:` elige: `horizontal` 3:2 (carros), `alargado` 16:9 (barcos, arietes) o `cuadrado` 1:1 (torres de asedio, catapultas).
+- Fichas en `vehiculos/<id>.txt`. Ejemplo (sin generar): `carro-de-guerra-sumerio`.
+
+### Diseño B · perfil «vehiculos_uso» (vehículo en funcionamiento)
+Escena realista y cinematográfica 16:9 del vehículo haciendo aquello para lo que servía, con tripulación, pasajeros y animales de tiro, y fondo histórico y geográfico. Sin referencia fija.
+- Fichas en `vehiculos_uso/<id>.txt`. Ejemplo (sin generar): `carro-de-guerra-sumerio` (los cuatro équidos, no caballos).
+
+### Diseño C · perfil «despiece» + anotar.py (despiece técnico)
+1. La IA dibuja el despiece en perspectiva (o la sección) **sin ningún texto, flecha ni línea**, con el vehículo en el centro y los laterales vacíos. La ficha `despiece/<id>.txt` enumera **solo** las piezas documentadas; lo que no se conoce se prohíbe expresamente.
+2. Con la imagen aprobada, se marcan en `despiece/<id>.json` el punto de cada pieza (los que tienen `punto: null` no se dibujan) y, si hay una fuente fiable, las `medidas` (cotas con `de`, `a` y `texto`).
+3. `python herramientas/imagenes/anotar.py <id> --datos despiece` graba líneas, nombres y cotas → `img/despiece-rotulado/<id>.webp`. El mismo JSON sirve para pintar las anotaciones en la web, traducibles.
+- Ejemplo (sin generar): `carro-de-guerra-sumerio`, 11 piezas (ruedas de tres tablones con travesaños y clavos de cobre, pantalla frontal, carcaj, lanza de tiro, yugo, pasarriendas…). Sin medidas: no hay cifras fiables publicadas que pueda citar sin verlas.
