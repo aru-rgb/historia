@@ -1,0 +1,22 @@
+{
+ "qadesh": {
+  "estado": "pendiente",
+  "titulo": "Batalla de Qadesh: el ataque de los carros hititas",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/bat-panoramica/qadesh.webp",
+  "mini": "img/bat-panoramica/qadesh-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "elevada",
+  "prompt_sha": "6599cdb552d73224",
+  "coste_usd": 0.0483,
+  "fecha": "2026-12-17T05:22:51Z",
+  "kb": 782.9
+ }
+}

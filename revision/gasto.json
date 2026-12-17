@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 0.6368,
-   "imagenes": 9
+   "usd": 0.6851,
+   "imagenes": 10
   }
  },
  "historial": [
@@ -175,6 +175,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2324
+   }
+  },
+  {
+   "fecha": "2026-12-17T05:22:51Z",
+   "perfil": "bat_panoramica",
+   "id": "qadesh",
+   "usd": 0.0483,
+   "usage": {
+    "input_tokens": 1181,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 1181
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2594
    }
   }
  ]
