@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 3.2715,
-   "imagenes": 51
+   "usd": 3.33,
+   "imagenes": 52
   }
  },
  "historial": [
@@ -973,6 +973,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2005
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:43:56Z",
+   "perfil": "inv_evolucion",
+   "id": "medir-el-tiempo",
+   "usd": 0.0585,
+   "usage": {
+    "input_tokens": 2293,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 757
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 3706
    }
   }
  ]
