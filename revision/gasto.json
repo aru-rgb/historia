@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.935,
-   "imagenes": 45
+   "usd": 3.0017,
+   "imagenes": 46
   }
  },
  "historial": [
@@ -859,6 +859,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2016
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:35:54Z",
+   "perfil": "rel_sacerdotes",
+   "id": "vestal-romana",
+   "usd": 0.0667,
+   "usage": {
+    "input_tokens": 2150,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 614
+    },
+    "output_tokens": 1712,
+    "output_tokens_details": {
+     "image_tokens": 1712,
+     "text_tokens": 0
+    },
+    "total_tokens": 3862
    }
   }
  ]
