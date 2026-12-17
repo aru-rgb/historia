@@ -125,7 +125,7 @@ def comprobar(spec):
         texto = (p.get("prompt_maestro") or "") + " " + (p.get("prohibido") or "")
         if not p.get("prompt_maestro"):
             fallos.append("sin prompt maestro")
-        if p.get("calidad_por_defecto", CFG.get("calidad_por_defecto")) != "high":
+        if p.get("calidad_por_defecto", CFG.get("calidad_por_defecto")) not in ("high", "xhigh"):
             fallos.append("calidad no alta")
         if "referencias_fijas" not in p:
             fallos.append("sin lista de referencias propia")
@@ -164,11 +164,13 @@ def comprobar(spec):
         if v:                                       # diseño validado: sus parámetros no pueden cambiar
             par = v["parametros"]
             actual = {"modelo": CFG["modelo"], "calidad": p.get("calidad_por_defecto", CFG.get("calidad_por_defecto")),
-                      "complejidad": CFG.get("complejidad"), "tamano": p.get("tamano_api"),
+                      "complejidad": CFG.get("complejidad"),
                       "calidad_webp": p["salida"]["calidad_webp"], "calidad_webp_mini": p["salida"]["calidad_webp_mini"]}
             for k, val in actual.items():
                 if par.get(k) != val:
                     fallos.append(f"validado con {k}={par.get(k)}, ahora {val}")
+            if par.get("tamano") not in tamanos(p):
+                fallos.append(f"validado a {par.get('tamano')}, que ya no es un tamaño del perfil")
             if v.get("referencia_definitiva") and v["referencia_definitiva"] not in p.get("referencias_fijas", []):
                 fallos.append("no usa su referencia definitiva")
             for f in (v.get("referencia_definitiva"), v.get("prompt_exacto")):
@@ -194,7 +196,7 @@ def main():
     if CFG.get("modo") != "muestras" or CFG.get("generacion_masiva_activada"):
         print("ERROR: el sistema debería seguir en modo muestras y sin generación masiva")
         errores += 1
-    if CFG.get("modelo") != "gpt-image-2.6-sunburst" or CFG.get("complejidad") != "high" or CFG.get("calidad_por_defecto") != "high":
+    if CFG.get("modelo") != "gpt-image-2.6-sunburst" or CFG.get("complejidad") != "high" or CFG.get("calidad_por_defecto") not in ("high", "xhigh"):
         print("ERROR: modelo, complejidad o calidad distintos de lo acordado")
         errores += 1
     for cat, dis, spec in DISENOS:

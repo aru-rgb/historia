@@ -35,6 +35,278 @@
       },
       "referencia_definitiva": "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp",
       "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "gobernantes": {
+      "categoria": "02 Gobernantes",
+      "diseno": "Medio cuerpo",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de calidad de las categorías.",
+      "imagen_validada": {
+        "id": "gudea-de-lagash",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/02-gobernantes/gudea-de-lagash.webp",
+        "mini": "validadas/02-gobernantes/gudea-de-lagash-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/02-gobernantes/gudea-de-lagash.prompt.txt",
+      "prompt_sha": "d3d7d5d1939e4c09",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "1280x1920",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.055,
+      "tokens": {
+        "texto_entrada": 735,
+        "imagen_entrada": 0,
+        "imagen_salida": 1712,
+        "total": 2447
+      },
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "armas": {
+      "categoria": "04 Armas y equipamiento",
+      "diseno": "A · Objeto",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de calidad de las categorías.",
+      "imagen_validada": {
+        "id": "punal-de-oro-de-ur",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur.webp",
+        "mini": "validadas/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur.prompt.txt",
+      "prompt_sha": "136dd5aa448c3f53",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "1280x1920",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.067,
+      "tokens": {
+        "texto_entrada": 669,
+        "imagen_entrada": 1536,
+        "imagen_salida": 1712,
+        "total": 3917
+      },
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "vehiculos": {
+      "categoria": "06 Vehículos",
+      "diseno": "A · Vehículo",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de calidad de las categorías.",
+      "imagen_validada": {
+        "id": "carro-de-guerra-sumerio",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio.webp",
+        "mini": "validadas/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio.prompt.txt",
+      "prompt_sha": "4899087d3ac3d512",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "1920x1280",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.1092,
+      "tokens": {
+        "texto_entrada": 989,
+        "imagen_entrada": 1536,
+        "imagen_salida": 3067,
+        "total": 5592
+      },
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "arq_ciudad": {
+      "categoria": "07 Arquitectura",
+      "diseno": "A · Ciudad",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de calidad de las categorías.",
+      "imagen_validada": {
+        "id": "ur-iii",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/07-arquitectura/diseno-a-ciudad/ur-iii.webp",
+        "mini": "validadas/07-arquitectura/diseno-a-ciudad/ur-iii-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/07-arquitectura/diseno-a-ciudad/ur-iii.prompt.txt",
+      "prompt_sha": "34420ef871af9a63",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0474,
+      "tokens": {
+        "texto_entrada": 1000,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 2413
+      },
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "pais_natural": {
+      "categoria": "08 Paisajes",
+      "diseno": "A · Natural",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de calidad de las categorías.",
+      "imagen_validada": {
+        "id": "baja-mesopotamia",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/08-paisajes/diseno-a-natural/baja-mesopotamia.webp",
+        "mini": "validadas/08-paisajes/diseno-a-natural/baja-mesopotamia-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/08-paisajes/diseno-a-natural/baja-mesopotamia.prompt.txt",
+      "prompt_sha": "3d5729d55b4e62e0",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0465,
+      "tokens": {
+        "texto_entrada": 826,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 2239
+      },
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "vida_comercio": {
+      "categoria": "11 Vida cotidiana",
+      "diseno": "C · Comercio",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de calidad de las categorías.",
+      "imagen_validada": {
+        "id": "puerto-de-ur-cobre-de-dilmun",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun.webp",
+        "mini": "validadas/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun.prompt.txt",
+      "prompt_sha": "a6982486a61259fd",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.047,
+      "tokens": {
+        "texto_entrada": 914,
+        "imagen_entrada": 0,
+        "imagen_salida": 1413,
+        "total": 2327
+      },
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "rel_dioses": {
+      "categoria": "12 Religión",
+      "diseno": "A · Dioses",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de calidad de las categorías.",
+      "imagen_validada": {
+        "id": "enki",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/12-religion/diseno-a-dioses/enki.webp",
+        "mini": "validadas/12-religion/diseno-a-dioses/enki-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/12-religion/diseno-a-dioses/enki.prompt.txt",
+      "prompt_sha": "b47ed56463294be2",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "1280x1920",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.108,
+      "tokens": {
+        "texto_entrada": 746,
+        "imagen_entrada": 1536,
+        "imagen_salida": 3067,
+        "total": 5349
+      },
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "inv_despiece": {
+      "categoria": "13 Inventos",
+      "diseno": "C · Despiece",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de calidad de las categorías.",
+      "imagen_validada": {
+        "id": "torno-de-alfarero",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/13-inventos/diseno-c-despiece/torno-de-alfarero.webp",
+        "mini": "validadas/13-inventos/diseno-c-despiece/torno-de-alfarero-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/13-inventos/diseno-c-despiece/torno-de-alfarero.prompt.txt",
+      "prompt_sha": "865f8ac615bf5602",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "1536x1536",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.0908,
+      "tokens": {
+        "texto_entrada": 627,
+        "imagen_entrada": 1536,
+        "imagen_salida": 2511,
+        "total": 4674
+      },
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
     }
   }
 }
