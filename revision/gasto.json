@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 1.0923,
-   "imagenes": 15
+   "usd": 1.1733,
+   "imagenes": 16
   }
  },
  "historial": [
@@ -289,6 +289,25 @@
      "text_tokens": 0
     },
     "total_tokens": 5592
+   }
+  },
+  {
+   "fecha": "2026-12-17T07:25:11Z",
+   "perfil": "esc_acontecimiento",
+   "id": "victoria-de-eannatum",
+   "usd": 0.081,
+   "usage": {
+    "input_tokens": 1139,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 1139
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3650
    }
   }
  ]
