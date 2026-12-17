@@ -1,0 +1,22 @@
+{
+ "victoria-de-eannatum": {
+  "estado": "pendiente",
+  "titulo": "Victoria de Eannatum de Lagash sobre Umma",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/esc-acontecimiento/victoria-de-eannatum.webp",
+  "mini": "img/esc-acontecimiento/victoria-de-eannatum-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "diagonal",
+  "prompt_sha": "9a0f102e20670d5c",
+  "coste_usd": 0.0469,
+  "fecha": "2026-12-17T05:21:42Z",
+  "kb": 695.8
+ }
+}
