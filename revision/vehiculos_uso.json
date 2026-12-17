@@ -1,0 +1,20 @@
+{
+ "trirreme-ateniense": {
+  "estado": "pendiente",
+  "titulo": "Trirreme ateniense a remo",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/vehiculos-uso/trirreme-ateniense.webp",
+  "mini": "img/vehiculos-uso/trirreme-ateniense-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "prompt_sha": "24f7e1f11caaf481",
+  "coste_usd": 0.0461,
+  "fecha": "2026-12-17T17:07:22Z",
+  "kb": 555.9
+ }
+}

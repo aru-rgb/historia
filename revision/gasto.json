@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 1.8726,
-   "imagenes": 24
+   "usd": 1.9187,
+   "imagenes": 25
   }
  },
  "historial": [
@@ -460,6 +460,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2188
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:07:22Z",
+   "perfil": "vehiculos_uso",
+   "id": "trirreme-ateniense",
+   "usd": 0.0461,
+   "usage": {
+    "input_tokens": 745,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 745
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2158
    }
   }
  ]
