@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 5.0607,
-   "imagenes": 73
+   "usd": 5.169,
+   "imagenes": 74
   }
  },
  "historial": [
@@ -1391,6 +1391,25 @@
      "text_tokens": 0
     },
     "total_tokens": 3698
+   }
+  },
+  {
+   "fecha": "2026-12-17T18:34:18Z",
+   "perfil": "arq_edificio",
+   "id": "partenon",
+   "usd": 0.1083,
+   "usage": {
+    "input_tokens": 2332,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 796
+    },
+    "output_tokens": 3067,
+    "output_tokens_details": {
+     "image_tokens": 3067,
+     "text_tokens": 0
+    },
+    "total_tokens": 5399
    }
   }
  ]
