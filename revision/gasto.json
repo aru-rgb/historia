@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.5376,
-   "imagenes": 37
+   "usd": 2.583,
+   "imagenes": 38
   }
  },
  "historial": [
@@ -707,6 +707,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2152
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:24:56Z",
+   "perfil": "bat_comandantes",
+   "id": "hastings",
+   "usd": 0.0454,
+   "usage": {
+    "input_tokens": 596,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 596
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2009
    }
   }
  ]
