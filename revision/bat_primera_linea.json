@@ -8,15 +8,15 @@
   "mini": "img/bat-primera-linea/maraton-mini.webp",
   "fondo": null,
   "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
+  "calidad": "xhigh",
   "complejidad": "high",
   "tamano": "2048x1152",
   "referencias": [],
   "documentacion": "mixto",
-  "composicion": "desde-las-filas",
-  "prompt_sha": "5685e8027e3ba5eb",
-  "coste_usd": 0.0455,
-  "fecha": "2026-12-17T17:21:59Z",
-  "kb": 650.4
+  "composicion": "lateral",
+  "prompt_sha": "e5d9407dcf8ed078",
+  "coste_usd": 0.0796,
+  "fecha": "2026-12-17T18:05:57Z",
+  "kb": 631.3
  }
 }
