@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 3.1595,
-   "imagenes": 49
+   "usd": 3.2262,
+   "imagenes": 50
   }
  },
  "historial": [
@@ -935,6 +935,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2054
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:41:06Z",
+   "perfil": "inv_individual",
+   "id": "astrolabio-andalusi",
+   "usd": 0.0667,
+   "usage": {
+    "input_tokens": 2146,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 610
+    },
+    "output_tokens": 1712,
+    "output_tokens_details": {
+     "image_tokens": 1712,
+     "text_tokens": 0
+    },
+    "total_tokens": 3858
    }
   }
  ]
