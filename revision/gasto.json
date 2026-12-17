@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 3.388,
-   "imagenes": 53
+   "usd": 3.4334,
+   "imagenes": 54
   }
  },
  "historial": [
@@ -1011,6 +1011,25 @@
      "text_tokens": 0
     },
     "total_tokens": 3606
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:46:36Z",
+   "perfil": "inv_ciencia",
+   "id": "observatorio-de-ulugh-beg",
+   "usd": 0.0454,
+   "usage": {
+    "input_tokens": 605,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 605
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2018
    }
   }
  ]
