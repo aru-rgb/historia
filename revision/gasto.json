@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 3.0017,
-   "imagenes": 46
+   "usd": 3.0469,
+   "imagenes": 47
   }
  },
  "historial": [
@@ -878,6 +878,25 @@
      "text_tokens": 0
     },
     "total_tokens": 3862
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:37:19Z",
+   "perfil": "rel_mitos",
+   "id": "batido-del-oceano-de-leche",
+   "usd": 0.0452,
+   "usage": {
+    "input_tokens": 554,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 554
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 1967
    }
   }
  ]
