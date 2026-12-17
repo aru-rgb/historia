@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.0539,
-   "imagenes": 27
+   "usd": 2.1209,
+   "imagenes": 28
   }
  },
  "historial": [
@@ -517,6 +517,25 @@
      "text_tokens": 0
     },
     "total_tokens": 4014
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:11:35Z",
+   "perfil": "arq_seccion",
+   "id": "panteon-de-roma",
+   "usd": 0.067,
+   "usage": {
+    "input_tokens": 2210,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 674
+    },
+    "output_tokens": 1712,
+    "output_tokens_details": {
+     "image_tokens": 1712,
+     "text_tokens": 0
+    },
+    "total_tokens": 3922
    }
   }
  ]
