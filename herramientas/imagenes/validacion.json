@@ -307,6 +307,72 @@
         "total": 4674
       },
       "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "esc_acontecimiento": {
+      "categoria": "09 Escenas",
+      "diseno": "A · Acontecimiento",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario (tercera versión: ambos bandos combatiendo en toda la imagen).",
+      "imagen_validada": {
+        "id": "victoria-de-eannatum",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.webp",
+        "mini": "validadas/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.prompt.txt",
+      "prompt_sha": "40ea0aca25d3e886",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.0819,
+      "tokens": {
+        "texto_entrada": 1305,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 3816
+      },
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    },
+    "bat_panoramica": {
+      "categoria": "10 Batallas",
+      "diseno": "A · Panorámica",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario (tercera versión: ambos bandos combatiendo en toda la imagen).",
+      "imagen_validada": {
+        "id": "qadesh",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/10-batallas/diseno-a-panoramica/qadesh.webp",
+        "mini": "validadas/10-batallas/diseno-a-panoramica/qadesh-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/10-batallas/diseno-a-panoramica/qadesh.prompt.txt",
+      "prompt_sha": "4801720a2b75f626",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": []
+      },
+      "coste_real_usd": 0.083,
+      "tokens": {
+        "texto_entrada": 1525,
+        "imagen_entrada": 0,
+        "imagen_salida": 2511,
+        "total": 4036
+      },
+      "destino": "Archivo de la civilización que corresponda (Qadesh), sin regenerar"
     }
   }
 }
