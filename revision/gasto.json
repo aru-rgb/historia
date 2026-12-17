@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 5.169,
-   "imagenes": 74
+   "usd": 5.2787,
+   "imagenes": 75
   }
  },
  "historial": [
@@ -1410,6 +1410,25 @@
      "text_tokens": 0
     },
     "total_tokens": 5399
+   }
+  },
+  {
+   "fecha": "2026-12-17T18:35:47Z",
+   "perfil": "despiece",
+   "id": "barco-de-gokstad",
+   "usd": 0.1097,
+   "usage": {
+    "input_tokens": 2610,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 1074
+    },
+    "output_tokens": 3067,
+    "output_tokens_details": {
+     "image_tokens": 3067,
+     "text_tokens": 0
+    },
+    "total_tokens": 5677
    }
   }
  ]
