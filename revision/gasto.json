@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 4.1961,
-   "imagenes": 63
+   "usd": 4.2753,
+   "imagenes": 64
   }
  },
  "historial": [
@@ -1201,6 +1201,25 @@
      "text_tokens": 0
     },
     "total_tokens": 3286
+   }
+  },
+  {
+   "fecha": "2026-12-17T18:09:09Z",
+   "perfil": "rel_funerarias",
+   "id": "sutton-hoo",
+   "usd": 0.0792,
+   "usage": {
+    "input_tokens": 779,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 779
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3290
    }
   }
  ]
