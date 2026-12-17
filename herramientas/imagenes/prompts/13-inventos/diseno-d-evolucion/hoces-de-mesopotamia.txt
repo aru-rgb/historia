@@ -1,0 +1,20 @@
+# De la hoz de sílex a la de hierro en Mesopotamia
+# perfil: inv_evolucion · modelo: gpt-image-2 · calidad: high · tamaño: 1536x864
+# referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
+# documentación: mixto
+# rótulos que añade el código (no van en el prompt): Hoz de láminas de sílex · Neolítico, c. 7000 a. C. | Hoz de arcilla cocida · El Obeid, c. 5000 a. C. | Hoz de cobre · III milenio a. C. | Hoz de hierro · Época neoasiria, c. 800 a. C.
+
+Encyclopedic historical illustration, hyper-realistic, in the rendering style of the attached reference image: a comparative plate of FOUR successive versions of one tool, invention or technology, arranged in a single horizontal row in chronological order from left to right, each version complete and centred in its own equal-width column with clear empty parchment between them, all shown at the SAME scale, from the SAME viewpoint and in the SAME orientation so that the changes in materials, form and technology are immediately visible; the objects stand or lie on the same imaginary baseline at about 80% of the image height, with an empty strip of parchment below them (names and dates will be added there by code), in a wide horizontal format. Plain warm parchment-beige background, colour #E9C8A1, empty except for a subtle paper texture; soft, even light from the upper left. Every material, component, mechanism and technique must be historically accurate for the exact culture and date described below, based on surviving objects, archaeology, images and texts; do not add any part, mechanism or capability that is not described, and do not attribute the invention to the wrong people or period. 
+
+Versions: four kinds of sickle used to harvest cereals in Mesopotamia and its neighbours, shown in chronological order. They are successive solutions to the same task, not a single line of direct descent: each one is based on finds of its period.
+Version 1, left — Neolithic flint sickle (around 7000 BC, sites such as Jarmo and Ali Kosh): a slightly curved haft of wood (or bone) with a groove in which a row of small flint blades is set with bitumen, forming a serrated cutting edge; the flint blades show the glossy sheen of use.
+Version 2 — fired clay sickle (Ubaid period, around 5000 BC): a sickle moulded in one piece of hard-fired clay, curved, with a thick back, a sharp inner edge and a short handle end, light buff-orange in colour.
+Version 3 — copper sickle (3rd millennium BC): a thin, curved blade of cast and hammered copper, reddish, with a tang fixed into a short wooden handle bound with cord.
+Version 4, right — iron sickle (Neo-Assyrian period, around 800 BC): a curved blade of forged iron, dark grey, with a tang in a wooden handle.
+All four lying flat in the same orientation, blades curving the same way, at the same scale.
+
+The activity is documented, but many visual details are reconstructions: keep them plausible, sober and generic, based on archaeology and reasonable ethnographic comparison, and add nothing specific that is not described.
+
+The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only what this prompt describes.
+
+Exactly the number of versions described; no people, no hands. No arrows or lines linking the versions (their relation is explained in the web, not implied by the image). No text, letters, numbers, captions, labels, arrows, leader lines, logos, watermarks, signatures, borders or frames. No modern materials (plastic, rubber, steel, glass, paint where it did not exist), no anachronisms, no fantasy, no cartoon or stylised look. 

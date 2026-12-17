@@ -38,6 +38,7 @@ ESTILO = {
     "columna_der": [0.80, 0.97],
     "separacion": 0.008,       # hueco entre rótulo y comienzo de la línea
     "color_hipotetico": "#7A6048",
+    "color_movimiento": "#9A3B2C",
     "leyenda_hipotetico": "Línea discontinua: reconstrucción hipotética",
 }
 
@@ -138,6 +139,34 @@ def anotar(im, datos, estilo=None, escala=3):
         caja = d.textbbox((mx, my), m["texto"], font=fuente, anchor="mm")
         d.rectangle([caja[0] - 6, caja[1] - 4, caja[2] + 6, caja[3] + 4], fill=hexrgb(estilo.get("color_fondo_cota", "#E9C8A1")) + (255,))
         d.text((mx, my), m["texto"], font=fuente, fill=hexrgb(estilo["color_texto"]), anchor="mm")
+    # flechas de movimiento (cómo funciona): curva suave con punta y texto opcional
+    import math
+    for mv in datos.get("movimientos", []):
+        pts = [(x * W, y * H) for x, y in mv["puntos"]]
+        if len(pts) == 2:
+            (x0_, y0_), (x1_, y1_) = pts
+            pts = [(x0_ + (x1_ - x0_) * t / 12, y0_ + (y1_ - y0_) * t / 12) for t in range(13)]
+        elif len(pts) > 2:                      # Catmull-Rom
+            q = [pts[0]] + pts + [pts[-1]]
+            curva = []
+            for i in range(1, len(q) - 2):
+                p0, p1, p2, p3 = q[i - 1], q[i], q[i + 1], q[i + 2]
+                for s_ in range(12):
+                    t = s_ / 12
+                    curva.append(tuple(0.5 * (2 * p1[k] + (-p0[k] + p2[k]) * t + (2 * p0[k] - 5 * p1[k] + 4 * p2[k] - p3[k]) * t * t
+                                             + (-p0[k] + 3 * p1[k] - 3 * p2[k] + p3[k]) * t ** 3) for k in (0, 1)))
+            pts = curva + [pts[-1]]
+        col = hexrgb(estilo["color_movimiento"]) + (230,)
+        g2 = max(1, round(grosor * 2.2))
+        d.line(pts[:-3], fill=col, width=g2, joint="curve")
+        (ax_, ay_), (bx_, by_) = pts[-4], pts[-1]
+        ang = math.atan2(by_ - ay_, bx_ - ax_)
+        L_, A_ = g2 * 4, g2 * 2.4
+        d.polygon([(bx_, by_), (ax_ + math.cos(ang + math.pi / 2) * A_, ay_ + math.sin(ang + math.pi / 2) * A_),
+                   (ax_ + math.cos(ang - math.pi / 2) * A_, ay_ + math.sin(ang - math.pi / 2) * A_)], fill=col)
+        if mv.get("texto"):
+            tx, ty = mv.get("texto_en", mv["puntos"][len(mv["puntos"]) // 2])
+            d.text((tx * W, ty * H), mv["texto"], font=fuente, fill=hexrgb(estilo["color_movimiento"]), anchor="mm")
     if any(e.get("hipotetico") and e.get("punto") for e in datos["elementos"]):
         yl = H * 0.975
         discontinua(d, (W * 0.025, yl), (W * 0.055, yl), hexrgb(estilo["color_hipotetico"]) + (235,), grosor,
@@ -154,7 +183,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("id")
     ap.add_argument("--datos", default="equipamiento",
-                    help="Carpeta del JSON: equipamiento, despiece, arq_seccion, vida_alimentacion o rel_objetos")
+                    help="Carpeta del JSON: equipamiento, despiece, arq_seccion, vida_alimentacion, rel_objetos o inv_despiece")
     ap.add_argument("--imagen", help="Imagen del guerrero (por defecto la que indica el JSON)")
     ap.add_argument("--salida", help="Archivo de salida (por defecto img/equipamiento/<id>.webp)")
     a = ap.parse_args()
@@ -166,7 +195,8 @@ def main():
     if cfg.get("modo", "muestras") == "muestras":
         # pruebas de identidad visual: vista previa local, nunca se sube ni va a img/
         perfil = {"despiece": "despiece", "arq_seccion": "arq_seccion",
-                  "vida_alimentacion": "vida_alimentacion", "rel_objetos": "rel_objetos"}.get(a.datos, "equipamiento")
+                  "vida_alimentacion": "vida_alimentacion", "rel_objetos": "rel_objetos",
+                  "inv_despiece": "inv_despiece"}.get(a.datos, "equipamiento")
         sufijo = "" if perfil == "equipamiento" else "-rotulado"
         base = RAIZ / "vista-previa" / cfg["rutas_muestras"][perfil]
         salida = Path(a.salida) if a.salida else base / f"{a.id}{sufijo}.webp"
@@ -174,7 +204,8 @@ def main():
         carpeta_salida = {"equipamiento": "equipamiento", "despiece": "despiece-rotulado",
                           "arq_seccion": "arq-seccion-rotulada",
                           "vida_alimentacion": "vida-alimentacion-rotulada",
-                          "rel_objetos": "rel-objetos-rotulada"}.get(a.datos, a.datos)
+                          "rel_objetos": "rel-objetos-rotulada",
+                          "inv_despiece": "inv-despiece-rotulado"}.get(a.datos, a.datos)
         salida = Path(a.salida) if a.salida else RAIZ / "img" / carpeta_salida / f"{a.id}.webp"
     salida.parent.mkdir(parents=True, exist_ok=True)
     im = anotar(Image.open(origen), datos)

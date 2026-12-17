@@ -223,3 +223,19 @@ Siete diseños. Regla de fondo: **religión documentada y mito narrativo no se m
 - **E · «rel_mitos»** (relatos mitológicos), 16:9. Solo admite `DOCUMENTACION: mito`, que añade al prompt que es un relato, no historia, y que sigue el texto antiguo y su iconografía. Ejemplo: `gilgamesh-y-humbaba` (con el rostro de Humbaba de las máscaras paleobabilónicas).
 - **F · «rel_objetos»** (símbolos y objetos religiosos) sobre pergamino, **sin texto**; nombres con `anotar.py <id> --datos rel_objetos` desde `rel_objetos/<id>.json` (sirve para la web). Ejemplo: `objetos-religiosos-sumerios` (orante de Tell Asmar, figura de fundación de Ur-Nammu, vaso de Gudea, sello acadio, símbolo de Inanna).
 - **G · «rel_funerarias»** (prácticas funerarias), 16:9, sobrio y respetuoso, `DOCUMENTACION:` obligatoria; sin terror ni cuerpos en detalle. Ejemplo: `entierro-de-puabi` (la tumba PG 800 del Cementerio Real de Ur; la muerte del séquito, debatida, no se muestra).
+
+## Inventos y tecnología
+Siete diseños. Rigor técnico ante todo: ningún mecanismo, pieza o capacidad sin pruebas, ni inventos atribuidos a quien no toca. `DOCUMENTACION:` obligatoria en todos menos en A.
+
+- **A · «inv_individual»** (invento aislado sobre pergamino; `FORMATO:` vertical, horizontal, alargado o cuadrado). Ejemplo: `balanza-y-pesas-de-pato` (la balanza para pesar plata y las pesas en forma de pato).
+- **B · «inv_uso»** (invento en funcionamiento, 16:9). Ejemplo: `torno-de-alfarero`.
+- **C · «inv_despiece»** (despiece o sección sin texto) + `anotar.py <id> --datos inv_despiece`: nombres, medidas y ahora también **flechas de movimiento** (`movimientos` en el JSON, con texto opcional) para explicar el funcionamiento. Ejemplo: `torno-de-alfarero` (solo la piedra de apoyo está hallada; el resto, marcado como hipotético).
+- **D · «inv_evolucion»** (2–6 versiones en fila, misma escala y orientación). `ETIQUETAS: Versión · fecha | …` en dos líneas por código. El orden es **cronológico, no genealógico**: la imagen no dibuja flechas entre versiones y la ficha dice si la relación está demostrada. Ejemplo: `hoces-de-mesopotamia` (sílex, arcilla cocida, cobre, hierro).
+- **E · «inv_fabricacion»** (2–6 fases en fila). `ETIQUETAS: 1 · fase | …` por código. Solo procedimientos con pruebas; lo etnográfico se dice. Ejemplo: `ladrillo-de-barro`.
+- **F · «inv_ciencia»** (ciencia y conocimiento, 16:9), sin conocimientos ni instrumentos de otra época; la escritura de los documentos sale pequeña e ilegible. Ejemplo: `matematicas-en-la-escuela-de-ur` (sistema sexagesimal, tablillas de práctica).
+- **G · «inv_escritura»** (escritura): **la IA nunca escribe**. Dibuja los soportes con la superficie en blanco y `escritura.py <id>` graba encima el texto auténtico (Unicode, tipografía Noto Sans Cuneiform, licencia OFL, en `fuentes/`) con la perspectiva de la superficie y efecto de signo impreso, y añade transliteración, traducción y la edición de referencia. Mientras `"verificado": false` (texto sin cotejar signo a signo con la edición), la imagen lleva el aviso «Texto pendiente de verificar… no publicar». Los glifos son los de Unicode, no la paleografía exacta del original. Ejemplo: `ladrillo-de-ur-namma` (dedicatoria de Ur-Namma a Nanna).
+
+---
+
+## Estado del manual
+Con «Inventos y tecnología» queda definida la versión inicial del manual de identidad visual (13 categorías). Ningún perfil ha generado todavía imágenes definitivas: el sistema sigue en modo «muestras», sin producción masiva, y los prompts de cada ejemplo están en `prompts/` (`exportar_prompts.py`).

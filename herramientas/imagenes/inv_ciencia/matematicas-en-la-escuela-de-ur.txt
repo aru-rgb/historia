@@ -1,0 +1,5 @@
+TITULO: Matemáticas en una escuela de escribas de Ur
+DOCUMENTACION: mixto
+COMPOSICION: natural
+BASE: ur-paleobabilonica
+Scene: a lesson of mathematics in a scribal school ("tablet house") in a private house of Ur, around 1800 BC. Documented: Old Babylonian schools in houses of Ur and Nippur, with thousands of school tablets; pupils learned the sexagesimal place-value system (base 60), multiplication and reciprocal tables and problems of fields, volumes and work; teachers wrote a model on one side of a round practice tablet and the pupil copied it on the other; famous tablets of this time compute the diagonal of a square (YBC 7289) and lists of right-angled triangles (Plimpton 322). Reconstructed (keep generic): in a small mud-brick room lit from the courtyard, the teacher, a man in a fringed woollen robe, sits on a bench holding a round clay tablet; four boys sit on benches of mud brick along the wall, each with a lump of moist clay and a reed stylus, copying; a basin of wet clay for making new tablets, baskets of old tablets, a jar of water. Show nothing that did not exist: no abacus, no zero sign, no paper, no Greek geometry instruments.

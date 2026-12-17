@@ -1,0 +1,20 @@
+# Despiece del torno de alfarero mesopotámico
+# perfil: inv_despiece · modelo: gpt-image-2 · calidad: high · tamaño: 1024x1024
+# referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
+# documentación: hipotetico
+
+Technical encyclopedic illustration, hyper-realistic, of one historical invention shown as an exploded perspective view or a clean cut-away section: square 1:1 format, for a compact object (helmet, shield, axe head, piece of armour). The components are separated along their assembly axes with clear gaps (or cut open where the inside matters and is known), keeping their correct relative positions, so that the structure and the working can be understood. The object is centred in the middle 60% of the width, leaving the left and right fifths of the image as EMPTY parchment (names, measurements and motion arrows will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, empty except for a subtle paper texture; soft, even light from the upper left; soft shadows under each part. Show ONLY the components listed below; do not add mechanisms, gears, springs, bearings or fittings that are not listed. Every material, component, mechanism and technique must be historically accurate for the exact culture and date described below, based on surviving objects, archaeology, images and texts; do not add any part, mechanism or capability that is not described, and do not attribute the invention to the wrong people or period. 
+
+Object: a Mesopotamian potter's wheel of the 3rd millennium BC, in an exploded three-quarter view from slightly above. Only the stone pivot sockets are actually preserved; the upper parts are a reconstruction from them, from ethnographic wheels and from pottery throwing marks: keep them simple.
+Components, separated vertically along the axis and nothing else:
+1. The lower pivot stone: a flat block of limestone or basalt with a smooth conical hollow in its upper face (as found).
+2. The pivot: a short, rounded stone or hard-wood peg that turns in the hollow.
+3. The wheelhead: a heavy round disc of fired clay, about the width of a man's forearm and hand, with a socket underneath to receive the pivot and a slightly roughened upper surface.
+4. A lump of wet clay starting to become a small jar, lifted above the wheelhead.
+Do not add spokes, axles, flywheels, treadles, bearings or frames.
+
+This scene is a hypothetical reconstruction based on indirect evidence: keep it sober and generic, without invented specific details.
+
+The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only what this prompt describes.
+
+No people. No text, letters, numbers, captions, labels, arrows, leader lines, logos, watermarks, signatures, borders or frames. No dimension lines, callouts or diagrams: all annotation is added later by code. No modern materials (plastic, rubber, steel, glass, paint where it did not exist), no anachronisms, no fantasy, no cartoon or stylised look. 
