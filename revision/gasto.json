@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.7858,
-   "imagenes": 42
+   "usd": 2.8312,
+   "imagenes": 43
   }
  },
  "historial": [
@@ -802,6 +802,25 @@
      "text_tokens": 0
     },
     "total_tokens": 1979
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:31:27Z",
+   "perfil": "vida_agricultura",
+   "id": "chinampas-mexicas",
+   "usd": 0.0454,
+   "usage": {
+    "input_tokens": 602,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 602
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2015
    }
   }
  ]
