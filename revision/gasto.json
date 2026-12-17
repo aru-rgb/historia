@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 3.0469,
-   "imagenes": 47
+   "usd": 3.1139,
+   "imagenes": 48
   }
  },
  "historial": [
@@ -897,6 +897,25 @@
      "text_tokens": 0
     },
     "total_tokens": 1967
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:38:31Z",
+   "perfil": "rel_objetos",
+   "id": "objetos-religiosos-egipcios",
+   "usd": 0.067,
+   "usage": {
+    "input_tokens": 2198,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 662
+    },
+    "output_tokens": 1712,
+    "output_tokens_details": {
+     "image_tokens": 1712,
+     "text_tokens": 0
+    },
+    "total_tokens": 3910
    }
   }
  ]

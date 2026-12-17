@@ -1,0 +1,26 @@
+{
+ "objetos-religiosos-egipcios": {
+  "estado": "pendiente",
+  "titulo": "Objetos religiosos del antiguo Egipto",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/rel-objetos/objetos-religiosos-egipcios.webp",
+  "mini": "img/rel-objetos/objetos-religiosos-egipcios-mini.webp",
+  "fondo": {
+   "medido": "#E7BD8D",
+   "final": "#E9C898"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "documentacion": "documentado",
+  "prompt_sha": "28c546964d558664",
+  "coste_usd": 0.067,
+  "fecha": "2026-12-17T17:38:31Z",
+  "kb": 284.8
+ }
+}
