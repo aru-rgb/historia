@@ -1,0 +1,14 @@
+{
+  "_nota": "Nombres de la lámina de objetos religiosos (diseño F de religión). Se rellenan sobre la imagen ya generada: punto = lugar exacto (x, y en proporción 0–1); lado; y = altura del rótulo. punto null = aún sin marcar. hipotetico: true → línea discontinua y leyenda. Sirve también para la web.",
+  "titulo": "Objetos religiosos de Sumer",
+  "imagen": "img/rel-objetos/objetos-religiosos-sumerios.webp",
+  "estilo": {"columna_izq": [0.02, 0.15], "columna_der": [0.85, 0.98], "tamano": 0.0125},
+  "elementos": [
+    {"id": "orante", "nombre": "Estatua votiva de orante (Tell Asmar, c. 2700 a. C.)", "lado": "izq", "y": 0.30, "punto": null},
+    {"id": "fundacion", "nombre": "Figura de fundación de Ur-Nammu (c. 2100 a. C.)", "lado": "izq", "y": 0.55, "punto": null},
+    {"id": "inanna", "nombre": "Símbolo de Inanna: haz de cañas con lazo", "lado": "izq", "y": 0.80, "punto": null},
+    {"id": "vaso-gudea", "nombre": "Vaso de libaciones de Gudea, con las serpientes de Ningishzida", "lado": "der", "y": 0.35, "punto": null},
+    {"id": "sello", "nombre": "Sello cilíndrico acadio y su impresión: escena de presentación", "lado": "der", "y": 0.70, "punto": null}
+  ],
+  "medidas": []
+}

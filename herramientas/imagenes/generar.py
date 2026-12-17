@@ -398,13 +398,25 @@ def rotular(cfg: dict, im, etiquetas: list[str]):
         fila, col = divmod(k, rej["columnas"])
         x = (col + 0.5) * w / rej["columnas"]
         y = e["y_filas"][fila] * h
-        texto = texto.upper() if e.get("mayusculas", True) else texto
-        anchos = [d.textlength(c, font=fuente) for c in texto]
-        total = sum(anchos) + esp * (len(texto) - 1)
-        cx = x - total / 2
-        for c, a in zip(texto, anchos):
-            d.text((cx, y), c, font=fuente, fill=color, anchor="lm")
-            cx += a + esp
+        lineas = [texto]
+        if e.get("dos_lineas") and " · " in texto:     # «Nombre · ámbito»: nombre arriba, ámbito debajo
+            lineas = texto.split(" · ", 1)
+        for n, linea in enumerate(lineas):
+            f_l = fuente if n == 0 else fuente.font_variant(size=max(8, round(fuente.size * 0.82)))
+            if n:
+                try:
+                    f_l.set_variation_by_name("Regular")
+                except Exception:
+                    pass
+            linea = linea.upper() if (e.get("mayusculas", True) and n == 0) else linea
+            esp_l = esp if n == 0 else 0
+            anchos = [d.textlength(c, font=f_l) for c in linea]
+            total = sum(anchos) + esp_l * (len(linea) - 1)
+            cx = x - total / 2
+            yl = y + n * fuente.size * 1.25
+            for c, a in zip(linea, anchos):
+                d.text((cx, yl), c, font=f_l, fill=color, anchor="lm")
+                cx += a + esp_l
     return im
 
 

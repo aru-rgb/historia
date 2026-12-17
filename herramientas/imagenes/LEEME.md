@@ -212,3 +212,14 @@ Seis diseños basados en evidencia histórica, arqueológica o etnográfica razo
 - **D · «vida_alimentacion»** (alimentación y gastronomía): alimentos y utensilios sobre el pergamino de los guerreros, **sin texto**; los nombres los añade `anotar.py <id> --datos vida_alimentacion` desde `vida_alimentacion/<id>.json` (mismo archivo para la web). Ejemplo: `cocina-paleobabilonica` (cerveza con cañas, pan de cebada, dátiles, el guiso de las tablillas de Yale…).
 - **E · «vida_ocio»** (ocio y entretenimiento). Ejemplo: `banquete-de-ur` (la lira con cabeza de toro y el Juego Real de Ur).
 - **F · «vida_agricultura»** (agricultura y subsistencia). Ejemplo: `lecheria-de-tell-al-ubaid` (el friso del ordeño, documentado).
+
+## Religión y mitología
+Siete diseños. Regla de fondo: **religión documentada y mito narrativo no se mezclan**, y la iconografía es siempre la de la propia cultura (sin reinterpretaciones modernas ni préstamos de otras culturas, sin atributos inventados). En las escenas, los dioses aparecen solo como estatuas de culto, símbolos o imágenes, nunca como seres vivos; solo los mitos los muestran, y como los representaba esa cultura.
+
+- **A · «rel_dioses»** (divinidad individual): cuerpo entero, 2:3, pergamino de los guerreros. Ejemplo: `enki` (corona de cuernos, corrientes con peces que brotan de sus hombros, como en el sello de Adda).
+- **B · «rel_panteon»** (panteón): de 2 a 6 divinidades en fila, a la misma escala, sobre pergamino; cada una con sus atributos. Los nombres y ámbitos van en `ETIQUETAS: Nombre · ámbito | …` y los escribe el código en dos líneas (nombre en mayúsculas, ámbito debajo); la IA no escribe nada. Ejemplo: `panteon-acadio` (Enki, Utu, Inanna, Nanna, como en los sellos acadios).
+- **C · «rel_rituales»** (rituales y ceremonias), 16:9, `DOCUMENTACION:` obligatoria. Ejemplo: `libacion-de-ur-nammu` (la estela de Ur-Nammu).
+- **D · «rel_sacerdotes»** (sacerdotes y figuras religiosas), 2:3 sobre pergamino, `DOCUMENTACION:` obligatoria. Ejemplo: `enheduanna` (el disco de Enheduanna).
+- **E · «rel_mitos»** (relatos mitológicos), 16:9. Solo admite `DOCUMENTACION: mito`, que añade al prompt que es un relato, no historia, y que sigue el texto antiguo y su iconografía. Ejemplo: `gilgamesh-y-humbaba` (con el rostro de Humbaba de las máscaras paleobabilónicas).
+- **F · «rel_objetos»** (símbolos y objetos religiosos) sobre pergamino, **sin texto**; nombres con `anotar.py <id> --datos rel_objetos` desde `rel_objetos/<id>.json` (sirve para la web). Ejemplo: `objetos-religiosos-sumerios` (orante de Tell Asmar, figura de fundación de Ur-Nammu, vaso de Gudea, sello acadio, símbolo de Inanna).
+- **G · «rel_funerarias»** (prácticas funerarias), 16:9, sobrio y respetuoso, `DOCUMENTACION:` obligatoria; sin terror ni cuerpos en detalle. Ejemplo: `entierro-de-puabi` (la tumba PG 800 del Cementerio Real de Ur; la muerte del séquito, debatida, no se muestra).
