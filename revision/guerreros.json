@@ -7,17 +7,19 @@
   "archivo": "img/guerreros/guerrero-sumerio.webp",
   "mini": "img/guerreros/guerrero-sumerio-mini.webp",
   "fondo": {
-   "medido": "#DFC094",
-   "final": "#E9C8A0"
+   "medido": "#E7BF92",
+   "final": "#E9C89E"
   },
-  "modelo": "gpt-image-2",
+  "modelo": "gpt-image-2.6-sunburst",
   "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1280x1920",
   "referencias": [
    "herramientas/imagenes/referencias/guerrero-referencia.webp"
   ],
-  "prompt_sha": "62527ab87a694a72",
-  "coste_usd": 0.18,
-  "fecha": "2026-12-16T18:27:42Z",
-  "kb": 161.0
+  "prompt_sha": "6f48a2ea93251ba4",
+  "coste_usd": 0.0667,
+  "fecha": "2026-12-17T05:05:27Z",
+  "kb": 378.7
  }
 }
