@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 0.7321,
-   "imagenes": 11
+   "usd": 0.7988,
+   "imagenes": 12
   }
  },
  "historial": [
@@ -213,6 +213,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2327
+   }
+  },
+  {
+   "fecha": "2026-12-17T05:25:27Z",
+   "perfil": "rel_dioses",
+   "id": "enki",
+   "usd": 0.0667,
+   "usage": {
+    "input_tokens": 2151,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 615
+    },
+    "output_tokens": 1712,
+    "output_tokens_details": {
+     "image_tokens": 1712,
+     "text_tokens": 0
+    },
+    "total_tokens": 3863
    }
   }
  ]

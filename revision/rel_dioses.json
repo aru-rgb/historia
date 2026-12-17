@@ -1,0 +1,25 @@
+{
+ "enki": {
+  "estado": "pendiente",
+  "titulo": "Enki (Ea), dios de las aguas dulces y la sabiduría",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/rel-dioses/enki.webp",
+  "mini": "img/rel-dioses/enki-mini.webp",
+  "fondo": {
+   "medido": "#EAC193",
+   "final": "#E9C89F"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1280x1920",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "c74bff45ef9d26e4",
+  "coste_usd": 0.0667,
+  "fecha": "2026-12-17T05:25:27Z",
+  "kb": 442.2
+ }
+}
