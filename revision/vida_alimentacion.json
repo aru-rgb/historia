@@ -7,20 +7,20 @@
   "archivo": "img/vida-alimentacion/cocina-romana.webp",
   "mini": "img/vida-alimentacion/cocina-romana-mini.webp",
   "fondo": {
-   "medido": "#EAC091",
-   "final": "#E9C89D"
+   "medido": "#E8BE90",
+   "final": "#E9C89C"
   },
   "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
+  "calidad": "xhigh",
   "complejidad": "high",
   "tamano": "1920x1280",
   "referencias": [
    "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
   ],
   "documentacion": "documentado",
-  "prompt_sha": "91832c8d9b928077",
-  "coste_usd": 0.0672,
-  "fecha": "2026-12-17T17:28:51Z",
-  "kb": 421.6
+  "prompt_sha": "65bd064fe398db64",
+  "coste_usd": 0.1081,
+  "fecha": "2026-12-17T18:16:10Z",
+  "kb": 343.0
  }
 }

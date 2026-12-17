@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 4.5244,
-   "imagenes": 67
+   "usd": 4.6325,
+   "imagenes": 68
   }
  },
  "historial": [
@@ -1277,6 +1277,25 @@
      "text_tokens": 0
     },
     "total_tokens": 3228
+   }
+  },
+  {
+   "fecha": "2026-12-17T18:16:10Z",
+   "perfil": "vida_alimentacion",
+   "id": "cocina-romana",
+   "usd": 0.1081,
+   "usage": {
+    "input_tokens": 2302,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 766
+    },
+    "output_tokens": 3067,
+    "output_tokens_details": {
+     "image_tokens": 3067,
+     "text_tokens": 0
+    },
+    "total_tokens": 5369
    }
   }
  ]

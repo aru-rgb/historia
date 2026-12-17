@@ -1,6 +1,6 @@
 Encyclopedic museum illustration, hyper-realistic, of the characteristic foods, drinks, cooking and eating vessels and utensils of a civilization, in a horizontal 3:2 format: the items described below, each one complete and clearly separated from the others, arranged in a clean, orderly, balanced composition (as if laid out on a museum table seen from slightly above), occupying the middle 70% of the width and leaving the left and right edges as EMPTY parchment (names will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture, with only soft natural contact shadows under each item; no table, cloth or scenery. Soft, natural, even light from the upper left. Maximum detail in the textures of the foods (crumb, grain, skin, fibres, liquids) and of the vessels and their materials (pottery, basketry, metal, wood, stone). Only foods, plants, animals and vessels that existed in this exact place and period, as known from texts, archaeobotany, zooarchaeology and finds.
 
-Items: foods, drinks and kitchen ware of Roman Italy in the 1st century AD, based on finds from Pompeii and Herculaneum, the recipes of the Apicius collection and Pliny the Elder, each one separate:
+Items: foods, drinks and kitchen ware of Roman Italy in the 1st century AD, based on finds from Pompeii and Herculaneum, the recipes of the Apicius collection and Pliny the Elder, each one separate, all fairly small so that they fit comfortably:
 1. A round loaf of bread scored into eight segments, like the carbonised loaves from the bakery of Pompeii.
 2. A small pottery amphora (urceus) of garum, the fish sauce, with a little bowl of the sauce.
 3. Black and green olives in a terracotta bowl, and a small jug of olive oil.
@@ -9,8 +9,9 @@ Items: foods, drinks and kitchen ware of Roman Italy in the 1st century AD, base
 6. Fresh and dried figs, grapes and a pomegranate.
 7. Eggs and a round fresh cheese.
 8. A heavy pottery mortarium (grinding bowl) with grit inside and a pouring lip, with its wooden pestle and some herbs (coriander, rue, lovage).
-9. A bronze cooking pan (patella) with a flat handle.
+9. A shallow bronze pan (patella) with a flat handle.
 10. A small heap of salt and a few peppercorns.
+Layout: everything must fit inside the central 64% of the width; the outer 18% of the width on the left and on the right must stay completely empty, plain parchment from top to bottom (labels will be written there).
 No tomatoes, potatoes, maize, chilli peppers, citrus fruits or other foods from the Americas, no forks, no modern glass or labels.
 
 This scene is well documented by contemporary images, texts or archaeological finds: follow the description exactly and add nothing that is not described.
