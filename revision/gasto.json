@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 1.622,
-   "imagenes": 21
+   "usd": 1.716,
+   "imagenes": 22
   }
  },
  "historial": [
@@ -403,6 +403,25 @@
      "text_tokens": 0
     },
     "total_tokens": 4036
+   }
+  },
+  {
+   "fecha": "2026-12-17T07:47:14Z",
+   "perfil": "unidades",
+   "id": "ejercito-sumerio",
+   "usd": 0.094,
+   "usage": {
+    "input_tokens": 2812,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 1276
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 5323
    }
   }
  ]

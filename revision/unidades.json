@@ -7,7 +7,7 @@
   "archivo": "img/unidades/ejercito-sumerio.webp",
   "mini": "img/unidades/ejercito-sumerio-mini.webp",
   "fondo": {
-   "medido": "#EAC297",
+   "medido": "#EAC49A",
    "final": "#E9C8A1"
   },
   "rotulos": [
@@ -23,9 +23,9 @@
   "referencias": [
    "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
   ],
-  "prompt_sha": "14b89dce0e97aed5",
-  "coste_usd": 0.0937,
-  "fecha": "2026-12-17T07:37:52Z",
-  "kb": 424.0
+  "prompt_sha": "046039e1001d85c1",
+  "coste_usd": 0.094,
+  "fecha": "2026-12-17T07:47:14Z",
+  "kb": 409.3
  }
 }
