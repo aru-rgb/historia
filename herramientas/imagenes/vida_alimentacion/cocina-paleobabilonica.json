@@ -1,0 +1,19 @@
+{
+  "_nota": "Nombres de la lámina de alimentación (diseño D de vida cotidiana). Se rellenan sobre la imagen ya generada: punto = lugar exacto (x, y en proporción 0–1); lado = izq o der; y = altura del rótulo. punto null = aún sin marcar (no se dibuja). hipotetico: true → línea discontinua y leyenda. El mismo archivo sirve para la web.",
+  "titulo": "Alimentos y utensilios de Mesopotamia (periodo paleobabilónico)",
+  "imagen": "img/vida-alimentacion/cocina-paleobabilonica.webp",
+  "estilo": {"columna_izq": [0.02, 0.15], "columna_der": [0.85, 0.98], "tamano": 0.0125},
+  "elementos": [
+    {"id": "cerveza", "nombre": "Jarra de cerveza de cebada con cañas para beber", "lado": "izq", "y": 0.20, "punto": null},
+    {"id": "pan", "nombre": "Panes planos de cebada", "lado": "izq", "y": 0.38, "punto": null},
+    {"id": "datiles", "nombre": "Dátiles", "lado": "izq", "y": 0.55, "punto": null},
+    {"id": "verduras", "nombre": "Puerros, ajos y cebollas", "lado": "izq", "y": 0.70, "punto": null},
+    {"id": "legumbres", "nombre": "Lentejas y garbanzos", "lado": "izq", "y": 0.85, "punto": null},
+    {"id": "guiso", "nombre": "Guiso de cordero con puerros (tablillas de Yale)", "lado": "der", "y": 0.18, "punto": null},
+    {"id": "pescado", "nombre": "Pescado de río seco", "lado": "der", "y": 0.34, "punto": null},
+    {"id": "aceite", "nombre": "Aceite de sésamo y jarabe de dátil", "lado": "der", "y": 0.50, "punto": null},
+    {"id": "especias", "nombre": "Comino y cilantro", "lado": "der", "y": 0.65, "punto": null},
+    {"id": "molino", "nombre": "Molino de mano de basalto con cebada", "lado": "der", "y": 0.82, "punto": null}
+  ],
+  "medidas": []
+}

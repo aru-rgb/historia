@@ -1,0 +1,25 @@
+# Alimentos y utensilios de Mesopotamia (periodo paleobabilónico)
+# perfil: vida_alimentacion · modelo: gpt-image-2 · calidad: high · tamaño: 1536x1024
+# referencias: herramientas/imagenes/referencias/guerrero-referencia.webp
+# documentación: mixto
+
+Encyclopedic museum illustration, hyper-realistic, of the characteristic foods, drinks, cooking and eating vessels and utensils of a civilization, in a horizontal 3:2 format: the items described below, each one complete and clearly separated from the others, arranged in a clean, orderly, balanced composition (as if laid out on a museum table seen from slightly above), occupying the middle 70% of the width and leaving the left and right edges as EMPTY parchment (names will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture, with only soft natural contact shadows under each item; no table, cloth or scenery. Soft, natural, even light from the upper left. Maximum detail in the textures of the foods (crumb, grain, skin, fibres, liquids) and of the vessels and their materials (pottery, basketry, metal, wood, stone). Only foods, plants, animals and vessels that existed in this exact place and period, as known from texts, archaeobotany, zooarchaeology and finds.
+
+Items: foods and vessels of southern Mesopotamia around 1750 BC, based on texts (including the Yale culinary tablets of this period), archaeobotany and finds, arranged in two loose rows, each item separated from the others:
+1. A large, round-bodied clay beer jar with two long drinking straws of reed in its mouth (barley beer drunk through straws, as on cylinder seals).
+2. Three round, flat loaves of barley bread, one of them broken to show the crumb.
+3. A shallow basket of fresh dates and a bunch of dates still on its stalk.
+4. A bundle of leeks, a few heads of garlic and onions.
+5. A pottery bowl of brown lentils and a small bowl of chickpeas.
+6. A deep cooking pot of coarse clay with a mutton and leek stew (as in the Yale recipes), seen from slightly above.
+7. Two whole dried and split river fish.
+8. A small jar of sesame oil and a small dish of date syrup.
+9. A small dish of cumin and coriander seeds.
+10. A saddle quern of basalt with its grinding stone and a little barley grain and flour on it.
+No pomegranates, citrus, rice, olives, chickens, eggs of hens, sugar, glass, metal cutlery.
+
+The activity is documented, but many visual details are reconstructions: keep them plausible, sober and generic, based on archaeology and reasonable ethnographic comparison, and add nothing specific that is not described.
+
+The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the food and objects described in this prompt.
+
+No people, no hands, no table, cloth, shelf or scenery. No text, letters, numbers, labels, captions, arrows or leader lines: all names are added later by code. No borders or frames. No foods, plants or animals foreign to the place or period (no potatoes, tomatoes, maize, chillies, citrus, chickens, sugar, coffee, tea, rice where they did not exist); no modern tableware, glass, cutlery or plastic.

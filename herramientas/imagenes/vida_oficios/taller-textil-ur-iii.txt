@@ -1,0 +1,6 @@
+TITULO: Un taller textil de la III dinastía de Ur
+DOCUMENTACION: mixto
+COMPOSICION: amplia
+BASE: ur-iii
+Scene: a large state weaving workshop under the Third Dynasty of Ur, around 2050 BC. Documented: the administrative texts of Ur, Lagash and Guabba record thousands of women and children working in state textile workshops, receiving rations of barley, oil and wool, supervised by overseers and scribes; woollen textiles were the main manufactured product of Sumer; Mesopotamian looms were horizontal ground looms; wool was spun with hand spindles. Reconstructed (keep generic): a long mud-brick hall with an open side to a courtyard; in the foreground women seated on the ground weaving at two horizontal ground looms pegged to the floor, beating the weft with a flat wooden sword; behind them other women spinning with drop spindles and combing raw wool from baskets; finished bolts of undyed woollen cloth stacked on a reed mat; at the door an overseer and a scribe with a clay tablet recording the work; children carrying baskets of wool.
+No vertical looms, no spinning wheels, no dyed patterned fabrics, no men weaving at the looms.

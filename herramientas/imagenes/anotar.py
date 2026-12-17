@@ -153,7 +153,8 @@ def anotar(im, datos, estilo=None, escala=3):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("id")
-    ap.add_argument("--datos", default="equipamiento", help="Carpeta del JSON: equipamiento, despiece o arq_seccion")
+    ap.add_argument("--datos", default="equipamiento",
+                    help="Carpeta del JSON: equipamiento, despiece, arq_seccion o vida_alimentacion")
     ap.add_argument("--imagen", help="Imagen del guerrero (por defecto la que indica el JSON)")
     ap.add_argument("--salida", help="Archivo de salida (por defecto img/equipamiento/<id>.webp)")
     a = ap.parse_args()
@@ -164,13 +165,15 @@ def main():
     cfg = json.loads((DIR / "config.json").read_text(encoding="utf-8"))
     if cfg.get("modo", "muestras") == "muestras":
         # pruebas de identidad visual: vista previa local, nunca se sube ni va a img/
-        perfil = {"despiece": "despiece", "arq_seccion": "arq_seccion"}.get(a.datos, "equipamiento")
+        perfil = {"despiece": "despiece", "arq_seccion": "arq_seccion",
+                  "vida_alimentacion": "vida_alimentacion"}.get(a.datos, "equipamiento")
         sufijo = "" if perfil == "equipamiento" else "-rotulado"
         base = RAIZ / "vista-previa" / cfg["rutas_muestras"][perfil]
         salida = Path(a.salida) if a.salida else base / f"{a.id}{sufijo}.webp"
     else:
         carpeta_salida = {"equipamiento": "equipamiento", "despiece": "despiece-rotulado",
-                          "arq_seccion": "arq-seccion-rotulada"}.get(a.datos, a.datos)
+                          "arq_seccion": "arq-seccion-rotulada",
+                          "vida_alimentacion": "vida-alimentacion-rotulada"}.get(a.datos, a.datos)
         salida = Path(a.salida) if a.salida else RAIZ / "img" / carpeta_salida / f"{a.id}.webp"
     salida.parent.mkdir(parents=True, exist_ok=True)
     im = anotar(Image.open(origen), datos)

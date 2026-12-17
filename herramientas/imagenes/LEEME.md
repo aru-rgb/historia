@@ -202,3 +202,13 @@ Las fases del mismo JSON (despliegue, inicio, maniobra, punto decisivo, desenlac
 
 ### Diseño E · perfil «bat_comandantes»
 El mando: el líder observando, dirigiendo o reaccionando, con oficiales, mensajeros y guardia. Ejemplo: `qadesh` (Muwatalli II en la orilla este con su infantería; escena hipotética).
+
+## Vida cotidiana
+Seis diseños basados en evidencia histórica, arqueológica o etnográfica razonable. `DOCUMENTACION:` es obligatoria en todos (documentado, mixto o hipotético), y las fichas separan lo documentado de lo reconstruido. Las escenas (A, B, C, E, F) son 16:9, sin referencia fija, con un repertorio de composiciones naturales (sin poses ni teatro) y prohibición de anacronismos como monedas, hierro o especies que no existían.
+
+- **A · «vida_familiar»** (vida familiar y doméstica). Ejemplo: `casa-de-ur-manana` (el tannur, el molino, el huso y el niño que va a la «casa de las tablillas»).
+- **B · «vida_oficios»** (oficios y profesiones), para entender cómo se trabajaba. Ejemplo: `taller-textil-ur-iii` (telares horizontales de suelo y raciones anotadas por escribas).
+- **C · «vida_comercio»** (comercio y mercados), con el medio de pago de la época. Ejemplo: `puerto-de-ur-cobre-de-dilmun` (el cobre de Ea-nasir, la plata pesada con pesas en forma de pato; sin monedas).
+- **D · «vida_alimentacion»** (alimentación y gastronomía): alimentos y utensilios sobre el pergamino de los guerreros, **sin texto**; los nombres los añade `anotar.py <id> --datos vida_alimentacion` desde `vida_alimentacion/<id>.json` (mismo archivo para la web). Ejemplo: `cocina-paleobabilonica` (cerveza con cañas, pan de cebada, dátiles, el guiso de las tablillas de Yale…).
+- **E · «vida_ocio»** (ocio y entretenimiento). Ejemplo: `banquete-de-ur` (la lira con cabeza de toro y el Juego Real de Ur).
+- **F · «vida_agricultura»** (agricultura y subsistencia). Ejemplo: `lecheria-de-tell-al-ubaid` (el friso del ordeño, documentado).
