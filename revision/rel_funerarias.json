@@ -1,0 +1,22 @@
+{
+ "sutton-hoo": {
+  "estado": "pendiente",
+  "titulo": "El entierro en barco de Sutton Hoo (c. 625)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/rel-funerarias/sutton-hoo.webp",
+  "mini": "img/rel-funerarias/sutton-hoo-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "desplazada",
+  "prompt_sha": "16cede81863ab5cb",
+  "coste_usd": 0.0456,
+  "fecha": "2026-12-17T17:39:39Z",
+  "kb": 614.3
+ }
+}
