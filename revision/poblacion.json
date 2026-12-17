@@ -1,6 +1,6 @@
 {
  "sumer": {
-  "estado": "pendiente",
+  "estado": "validada",
   "titulo": "Civilización sumeria",
   "categoria": "sujeto",
   "epoca": null,
@@ -28,6 +28,7 @@
   "prompt_sha": "1e165413091bc92e",
   "coste_usd": 0.1103,
   "fecha": "2026-12-17T07:53:56Z",
-  "kb": 435.1
+  "kb": 435.1,
+  "fecha_revision": "2026-12-17T16:53:37Z"
  }
 }

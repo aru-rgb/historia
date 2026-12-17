@@ -270,6 +270,45 @@
   },
   "destino": "Archivo de Sumeria (pendiente de incorporar)"
  },
+ "poblacion/sumer": {
+  "perfil": "poblacion",
+  "id": "sumer",
+  "titulo": "Civilización sumeria",
+  "categoria": "03-poblacion-civil",
+  "prompt": "prompts-aprobados/03-poblacion-civil/sumer.txt",
+  "prompt_sha": "1e165413091bc92e",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T16:53:37Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026. Aviso de rigor: la vestimenta se aleja algo de las fuentes (cobertura del torso), por el filtro de OpenAI; revisable en el futuro.",
+  "imagen": "validadas/03-poblacion-civil/sumer.webp",
+  "mini": "validadas/03-poblacion-civil/sumer-mini.webp",
+  "sin_rotulos": "validadas/03-poblacion-civil/sumer-sin-rotulos.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.1103,
+  "usage": {
+   "input_tokens": 2745,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 1209
+   },
+   "output_tokens": 3067,
+   "output_tokens_details": {
+    "image_tokens": 3067,
+    "text_tokens": 0
+   },
+   "total_tokens": 5812
+  },
+  "rotulos": "Recolocados después de generar (y = 0,478 y 0,968) sobre la copia sin rótulos, sin regenerar.",
+  "aviso_rigor": "La vestimenta se aleja algo de las fuentes históricas, sobre todo por la cobertura del torso: en el arte sumerio muchos hombres aparecen con el torso descubierto y la dama noble con el hombro derecho descubierto. Se describió así para pasar el filtro de seguridad de OpenAI. Revisable en futuras mejoras.",
+  "referencia_definitiva_de": "poblacion",
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
  "rel_dioses/enki": {
   "perfil": "rel_dioses",
   "id": "enki",
