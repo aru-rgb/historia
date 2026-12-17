@@ -92,7 +92,7 @@ def sujetos_carpeta(cfg: dict) -> list[dict]:
     carpeta = RAIZ / cfg["carpeta_sujetos"]
     sujetos = []
     for f in sorted(carpeta.glob("*.txt")):
-        lineas, etiquetas, formato, titulo = [], [], None, None
+        lineas, etiquetas, formato, titulo, bases, coherencia = [], [], None, None, [], []
         for linea in f.read_text(encoding="utf-8").strip().splitlines():
             if linea.upper().startswith("ETIQUETAS:"):
                 etiquetas = [e.strip() for e in linea.split(":", 1)[1].split("|") if e.strip()]
@@ -100,10 +100,15 @@ def sujetos_carpeta(cfg: dict) -> list[dict]:
                 formato = linea.split(":", 1)[1].strip().lower()
             elif linea.upper().startswith("TITULO:"):
                 titulo = linea.split(":", 1)[1].strip()
+            elif linea.upper().startswith("BASE:"):
+                bases += [b.strip() for b in linea.split(":", 1)[1].split(",") if b.strip()]
+            elif linea.upper().startswith("COHERENCIA:"):
+                coherencia += [c.strip() for c in linea.split(":", 1)[1].split(",") if c.strip()]
             else:
                 lineas.append(linea)
         sujetos.append({"id": f.stem, "t": titulo or f.stem.replace("-", " ").capitalize(), "c": "sujeto", "e": None,
-                        "texto": "\n".join(lineas).strip(), "etiquetas": etiquetas, "formato": formato})
+                        "texto": "\n".join(lineas).strip(), "etiquetas": etiquetas, "formato": formato,
+                        "bases": bases, "coherencia": coherencia})
     return sujetos
 
 
@@ -133,6 +138,13 @@ def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
             if mal:
                 fallo(f"Cada descripción del perfil «{args.perfil}» necesita una línea "
                       f"«ETIQUETAS:» con {n} rótulos separados por «|»: " + ", ".join(mal))
+        for i in ids:
+            for b in sujetos[i]["bases"]:
+                if not (DIR / "bases" / f"{b}.txt").exists():
+                    fallo(f"{i}: no existe la descripción común bases/{b}.txt")
+            for c in sujetos[i]["coherencia"]:
+                if not (RAIZ / c).exists():
+                    fallo(f"{i}: no existe la imagen de coherencia {c} (debe estar ya aprobada y publicada)")
         formatos = cfg.get("formatos")
         if formatos:
             mal = [f"{i} («{sujetos[i]['formato']}»)" for i in ids if sujetos[i]["formato"] not in formatos]
@@ -191,9 +203,18 @@ def construir_prompt(cfg: dict, item: dict, con_referencias: bool) -> str:
         maestro = cfg["prompt_maestro"].replace("{formato}", cfg.get("texto_formato", ""))
         if cfg.get("_n"):
             maestro = maestro.replace("{n}", numeros.get(cfg["_n"], str(cfg["_n"])))
-        partes = [maestro, item["texto"]]
-        if con_referencias:
+        partes = [maestro]
+        for b in item.get("bases", []):
+            partes.append("Shared description of this place and period, common to every image of it in this series "
+                          "(follow it exactly, so that all the images are consistent):\n"
+                          + (DIR / "bases" / f"{b}.txt").read_text(encoding="utf-8").strip())
+        partes.append(item["texto"])
+        if con_referencias and cfg.get("texto_referencias"):
             partes.append(cfg["texto_referencias"])
+        if item.get("coherencia"):
+            partes.append("The last attached image(s) show this same place or building in an already approved image of the "
+                          "series: keep its architecture, layout, proportions, materials and colours exactly consistent "
+                          "with them, but do not copy their viewpoint, framing or style if they differ from this prompt.")
         partes.append(cfg["prohibido"])
         return "\n\n".join(partes)
     plantilla = cfg["plantillas_categoria"].get(item["c"], cfg["plantillas_categoria"]["acc"])
@@ -494,11 +515,13 @@ def main():
             cfg_it["rejilla"] = {"columnas": n, "filas": 1}
             cfg_it.update(cfg["tamanos_por_numero"][str(n)])
             cfg_it["_n"] = n
+        refs_it = refs + [c for c in it.get("coherencia", []) if c not in refs]
+        est_it = coste_estimado(cfg, args.calidad, len(refs_it))
         prompt = construir_prompt(cfg_it, it, bool(refs))
-        sha = hashlib.sha256((cfg["modelo"] + args.calidad + prompt + ",".join(refs)).encode()).hexdigest()[:16]
+        sha = hashlib.sha256((cfg["modelo"] + args.calidad + prompt + ",".join(refs_it)).encode()).hexdigest()[:16]
 
         if args.simulacion:
-            log(f"[simulación] {iid} · «{it['t']}» · tamaño {cfg_it['tamano_api']} · coste estimado {est_unidad:.3f} USD")
+            log(f"[simulación] {iid} · «{it['t']}» · tamaño {cfg_it['tamano_api']} · coste estimado {est_it:.3f} USD")
             log("---- prompt ----\n" + prompt + "\n----------------")
             resumen(f"### {it['t']} (`{iid}`)\n\n```text\n{prompt}\n```\n")
             hechas += 1
@@ -508,11 +531,11 @@ def main():
             log("Pausa solicitada: existe", cfg["archivo_pausa"], "en la rama principal. Me detengo.")
             resumen("\n**Detenido por pausa.** Borra el archivo de pausa y vuelve a lanzar para reanudar.")
             break
-        if gastado_ejec + est_unidad > presupuesto_ejec:
+        if gastado_ejec + est_it > presupuesto_ejec:
             log("Me detengo: la siguiente imagen superaría el tope de esta ejecución.")
             resumen("\n**Detenido:** se alcanzó el tope de gasto de esta ejecución.")
             break
-        if gastado_mes + est_unidad > cfg["presupuesto_mensual_usd"]:
+        if gastado_mes + est_it > cfg["presupuesto_mensual_usd"]:
             log("Me detengo: la siguiente imagen superaría el presupuesto mensual.")
             resumen("\n**Detenido:** se alcanzó el presupuesto mensual de config.json.")
             break
@@ -523,13 +546,13 @@ def main():
 
         log(f"Generando {iid} · «{it['t']}»…")
         try:
-            png, usage = llamar_api(cfg_it, prompt, args.calidad, refs)
+            png, usage = llamar_api(cfg_it, prompt, args.calidad, refs_it)
         except RuntimeError as e:
             resumen(f"\n**Fallo en `{iid}`:** {e}")
             fallo(str(e))
         coste = coste_real(cfg, usage)
         coste_txt = f"{coste:.4f} USD" if coste is not None else "desconocido (se apunta la estimación)"
-        coste = coste if coste is not None else est_unidad
+        coste = coste if coste is not None else est_it
 
         ruta = rev / "revision" / carpeta / f"{iid}.webp"
         mini = rev / "revision" / carpeta / f"{iid}-mini.webp"
@@ -542,7 +565,7 @@ def main():
             "estado": "pendiente", "titulo": it["t"], "categoria": it["c"], "epoca": it["e"],
             "archivo": f"{carpeta}/{iid}.webp", "mini": f"{carpeta}/{iid}-mini.webp", "fondo": fondo,
             **({"rotulos": it["etiquetas"]} if it.get("etiquetas") else {}),
-            "modelo": cfg["modelo"], "calidad": args.calidad, "referencias": refs,
+            "modelo": cfg["modelo"], "calidad": args.calidad, "referencias": refs_it,
             "prompt_sha": sha, "coste_usd": round(coste, 4), "fecha": ahora,
             "kb": round(ruta.stat().st_size / 1024, 1),
         }

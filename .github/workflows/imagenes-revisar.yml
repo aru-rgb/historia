@@ -8,7 +8,7 @@ on:
       perfil:
         description: "Tipo de imagen"
         type: choice
-        options: [fichas, guerreros, gobernantes, poblacion, armas, unidades, formacion, vehiculos, vehiculos_uso, despiece]
+        options: [fichas, guerreros, gobernantes, poblacion, armas, unidades, formacion, vehiculos, vehiculos_uso, despiece, arq_ciudad, arq_edificio, arq_seccion, arq_interior, arq_calle]
         default: fichas
       aprobar:
         description: "Ids a publicar en la web (separados por comas)"

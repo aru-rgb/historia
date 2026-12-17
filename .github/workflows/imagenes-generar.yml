@@ -7,9 +7,9 @@ on:
   workflow_dispatch:
     inputs:
       perfil:
-        description: "Tipo de imagen: fichas (escenas 16:9), guerreros (figura 2:3 sobre pergamino), gobernantes (medio cuerpo 2:3, fondo contextual), poblacion (6 clases sociales rotuladas), armas (objeto aislado), unidades (soldados en fila, rotulados), formacion (unidad en formación, 16:9), vehiculos (vehículo aislado), vehiculos_uso (vehículo en uso, 16:9) o despiece (despiece técnico sin texto)"
+        description: "Tipo de imagen: fichas (escenas 16:9), guerreros (figura 2:3 sobre pergamino), gobernantes (medio cuerpo 2:3, fondo contextual), poblacion (6 clases sociales rotuladas), armas (objeto aislado), unidades (soldados en fila, rotulados), formacion (unidad en formación, 16:9), vehiculos (vehículo aislado), vehiculos_uso (vehículo en uso, 16:9), despiece (despiece técnico sin texto) y arquitectura: arq_ciudad, arq_edificio, arq_seccion, arq_interior, arq_calle"
         type: choice
-        options: [fichas, guerreros, gobernantes, poblacion, armas, unidades, formacion, vehiculos, vehiculos_uso, despiece]
+        options: [fichas, guerreros, gobernantes, poblacion, armas, unidades, formacion, vehiculos, vehiculos_uso, despiece, arq_ciudad, arq_edificio, arq_seccion, arq_interior, arq_calle]
         default: fichas
       ids:
         description: "Ids separados por comas: fichas de catalog.json (p. ej. sumer) o, en guerreros, archivos de herramientas/imagenes/guerreros (p. ej. guerrero-sumerio)"

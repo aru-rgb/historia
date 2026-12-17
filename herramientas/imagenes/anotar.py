@@ -37,7 +37,23 @@ ESTILO = {
     "columna_izq": [0.03, 0.19],   # x inicial y final de los rótulos de la izquierda
     "columna_der": [0.80, 0.97],
     "separacion": 0.008,       # hueco entre rótulo y comienzo de la línea
+    "color_hipotetico": "#7A6048",
+    "leyenda_hipotetico": "Línea discontinua: reconstrucción hipotética",
 }
+
+
+def discontinua(d, a, b, color, grosor, trazo, hueco):
+    import math
+    (x0, y0), (x1, y1) = a, b
+    L = math.hypot(x1 - x0, y1 - y0)
+    if not L:
+        return
+    ux, uy = (x1 - x0) / L, (y1 - y0) / L
+    t = 0.0
+    while t < L:
+        t2 = min(L, t + trazo)
+        d.line([(x0 + ux * t, y0 + uy * t), (x0 + ux * t2, y0 + uy * t2)], fill=color, width=grosor)
+        t = t2 + hueco
 
 
 def hexrgb(h):
@@ -93,11 +109,16 @@ def anotar(im, datos, estilo=None, escala=3):
         anchos = [d.textlength(l, font=fuente) for l in lineas]
         for i, l in enumerate(lineas):
             x = x1 * W - anchos[i] if izq else x0 * W
-            d.text((x, y_ini + i * alto_linea), l, font=fuente, fill=hexrgb(estilo["color_texto"]), anchor="lm")
+            color_t = estilo["color_hipotetico"] if el.get("hipotetico") else estilo["color_texto"]
+            d.text((x, y_ini + i * alto_linea), l, font=fuente, fill=hexrgb(color_t), anchor="lm")
         # la línea sale del lado del texto que mira al guerrero, a la altura de su centro
         ax = (x1 * W + sep) if izq else (x0 * W - sep)
         px, py = el["punto"][0] * W, el["punto"][1] * H
-        d.line([(ax, yc), (px, py)], fill=hexrgb(estilo["color_linea"]) + (235,), width=grosor)
+        if el.get("hipotetico"):
+            discontinua(d, (ax, yc), (px, py), hexrgb(estilo["color_hipotetico"]) + (235,), grosor,
+                        W * 0.006, W * 0.004)
+        else:
+            d.line([(ax, yc), (px, py)], fill=hexrgb(estilo["color_linea"]) + (235,), width=grosor)
         d.ellipse([px - radio, py - radio, px + radio, py + radio],
                   fill=hexrgb(estilo["color_punto"]) + (255,), outline=hexrgb(estilo["color_linea"]) + (255,),
                   width=grosor)
@@ -117,6 +138,12 @@ def anotar(im, datos, estilo=None, escala=3):
         caja = d.textbbox((mx, my), m["texto"], font=fuente, anchor="mm")
         d.rectangle([caja[0] - 6, caja[1] - 4, caja[2] + 6, caja[3] + 4], fill=hexrgb(estilo.get("color_fondo_cota", "#E9C8A1")) + (255,))
         d.text((mx, my), m["texto"], font=fuente, fill=hexrgb(estilo["color_texto"]), anchor="mm")
+    if any(e.get("hipotetico") and e.get("punto") for e in datos["elementos"]):
+        yl = H * 0.975
+        discontinua(d, (W * 0.025, yl), (W * 0.055, yl), hexrgb(estilo["color_hipotetico"]) + (235,), grosor,
+                    W * 0.006, W * 0.004)
+        d.text((W * 0.062, yl), estilo["leyenda_hipotetico"], font=fuente, fill=hexrgb(estilo["color_hipotetico"]),
+               anchor="lm")
     capa = capa.resize((w, h), Image.LANCZOS)
     base = im.convert("RGBA")
     base.alpha_composite(capa)
@@ -126,7 +153,7 @@ def anotar(im, datos, estilo=None, escala=3):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("id")
-    ap.add_argument("--datos", default="equipamiento", help="Carpeta del JSON: equipamiento o despiece")
+    ap.add_argument("--datos", default="equipamiento", help="Carpeta del JSON: equipamiento, despiece o arq_seccion")
     ap.add_argument("--imagen", help="Imagen del guerrero (por defecto la que indica el JSON)")
     ap.add_argument("--salida", help="Archivo de salida (por defecto img/equipamiento/<id>.webp)")
     a = ap.parse_args()
@@ -134,7 +161,8 @@ def main():
     origen = Path(a.imagen) if a.imagen else RAIZ / datos["imagen"]
     if not origen.exists():
         sys.exit(f"No encuentro la imagen {origen}. Si aún está en revisión, pásala con --imagen.")
-    carpeta_salida = {"equipamiento": "equipamiento", "despiece": "despiece-rotulado"}.get(a.datos, a.datos)
+    carpeta_salida = {"equipamiento": "equipamiento", "despiece": "despiece-rotulado",
+                      "arq_seccion": "arq-seccion-rotulada"}.get(a.datos, a.datos)
     salida = Path(a.salida) if a.salida else RAIZ / "img" / carpeta_salida / f"{a.id}.webp"
     salida.parent.mkdir(parents=True, exist_ok=True)
     im = anotar(Image.open(origen), datos)

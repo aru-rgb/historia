@@ -242,6 +242,77 @@
       "texto_referencias": "The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the exploded vehicle described in this prompt.",
       "prohibido": "No people and no animals. No text, letters, numbers, captions, labels, arrows, leader lines, dimension lines, callouts, scales, logos, watermarks or signatures: all annotation is added later by code. No borders, frames, grids, panels or decorative elements. No invented components, no anachronisms and no elements from other civilizations or later periods."
     },
+    "arq_ciudad": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/arq_ciudad",
+      "carpeta_publicadas": "img/arq-ciudad",
+      "_nota": "Arquitectura · diseño A (vista panorámica de la ciudad). 16:9, sin referencia fija. Usa BASE: para compartir la descripción del lugar con las otras vistas.",
+      "tamano_api": "1536x864", "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 84, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 76},
+      "calidad_por_defecto": "high",
+      "referencias_fijas": [],
+      "prompt_maestro": "Hyper-realistic, cinematic historical reconstruction of a whole city, town or settlement, seen from an elevated bird's-eye viewpoint (as from a low-flying aircraft at a few hundred metres, looking down at about 30\u201340 degrees), in a wide horizontal 16:9 format, so that the urban layout can be read clearly: the walls and gates, the main streets and lanes, squares, the sacred and palace districts, the houses, harbours or canals, fields and gardens, and the surrounding geography (river, plain, hills, coast) as described below. Correct proportions between districts and buildings, following the documented plan; realistic vegetation, smoke from hearths, and small inhabitants, animals and boats where appropriate, at true scale. Natural daylight with soft, natural colours and light atmospheric haze in the distance; no dramatic lighting. Every building, material, construction technique, street and detail must follow archaeological excavations, plans, surviving remains and reliable historical sources for this exact place and period; where the description marks something as hypothetical, show it plainly and soberly, without inventing extra detail.",
+      "prohibido": "No text, letters, readable inscriptions, numbers, captions, labels, logos, watermarks, signatures, borders, frames or vignettes. No anachronisms, no fantasy architecture, no exaggerated monumental scale, no modern objects and no buildings, plants, animals, clothing or elements from other civilizations or later periods. No cartoon or stylised look."
+    },
+    "arq_edificio": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/arq_edificio",
+      "carpeta_publicadas": "img/arq-edificio",
+      "_nota": "Arquitectura · diseño B (edificio individual) sobre pergamino. FORMATO: horizontal | cuadrado | vertical.",
+      "tamano_api": "1536x1024", "salida": {"ancho": 1536, "alto": 1024, "calidad_webp": 86, "mini_ancho": 600, "mini_alto": 400, "calidad_webp_mini": 76},
+      "formatos": {
+        "horizontal": {"tamano_api": "1536x1024", "salida": {"ancho": 1536, "alto": 1024, "calidad_webp": 86, "mini_ancho": 600, "mini_alto": 400, "calidad_webp_mini": 76}, "texto_formato": "horizontal 3:2 format, for a building wider than it is tall."},
+        "cuadrado": {"tamano_api": "1024x1024", "salida": {"ancho": 1024, "alto": 1024, "calidad_webp": 86, "mini_ancho": 480, "mini_alto": 480, "calidad_webp_mini": 76}, "texto_formato": "square 1:1 format, for a compact building."},
+        "vertical": {"tamano_api": "1024x1536", "salida": {"ancho": 1024, "alto": 1536, "calidad_webp": 86, "mini_ancho": 400, "mini_alto": 600, "calidad_webp_mini": 76}, "texto_formato": "vertical 2:3 format, for a tower, minaret or other tall building."}
+      },
+      "calidad_por_defecto": "high",
+      "referencias_fijas": ["herramientas/imagenes/referencias/guerrero-referencia.webp"],
+      "color_fondo": "#E9C8A1",
+      "ajuste_color_max": 0.08,
+      "prompt_maestro": "Architectural encyclopedic illustration, hyper-realistic, of a single historical building: {formato} The complete building is shown whole, isolated and centred, with even margins of empty background on all sides, nothing cut off, in a three-quarter view from slightly above so that two facades, the roof or terraces and the real volumes and proportions are clearly visible. It stands on a small, clean patch of its original ground (paving, earth or platform) that fades softly into the background; no surrounding buildings, people, animals or scenery. Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture. Soft, natural, even light from the upper left with gentle, natural shadows. Maximum detail in materials and construction elements (brick bonds, mortar, bitumen, stone blocks, timber, plaster, glazes, roofing, doors, drains). The building is shown in its original, complete and finished state, as it looked when in use, not as a ruin, with its original surfaces and colours. Every building, material, construction technique, street and detail must follow archaeological excavations, plans, surviving remains and reliable historical sources for this exact place and period; where the description marks something as hypothetical, show it plainly and soberly, without inventing extra detail.",
+      "texto_referencias": "The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the building described in this prompt.",
+      "prohibido": "No people, no animals, no neighbouring buildings, no scenery. No text, letters, readable inscriptions, numbers, captions, labels, logos, watermarks, signatures, borders, frames or vignettes. No anachronisms, no fantasy architecture, no exaggerated monumental scale, no modern objects and no buildings, plants, animals, clothing or elements from other civilizations or later periods. No cartoon or stylised look."
+    },
+    "arq_seccion": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/arq_seccion",
+      "carpeta_publicadas": "img/arq-seccion",
+      "_nota": "Arquitectura · diseño C (sección). La IA dibuja la sección SIN texto; zonas, medidas y marcas de hipotético las añade anotar.py --datos arq_seccion desde arq_seccion/<id>.json (también sirve para la web).",
+      "tamano_api": "1536x1024", "salida": {"ancho": 1536, "alto": 1024, "calidad_webp": 88, "mini_ancho": 600, "mini_alto": 400, "calidad_webp_mini": 76},
+      "formatos": {
+        "horizontal": {"tamano_api": "1536x1024", "salida": {"ancho": 1536, "alto": 1024, "calidad_webp": 86, "mini_ancho": 600, "mini_alto": 400, "calidad_webp_mini": 76}, "texto_formato": "horizontal 3:2 format."},
+        "alargado": {"tamano_api": "1536x864", "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 86, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 76}, "texto_formato": "wide 16:9 format, for a long, low building."},
+        "cuadrado": {"tamano_api": "1024x1024", "salida": {"ancho": 1024, "alto": 1024, "calidad_webp": 86, "mini_ancho": 480, "mini_alto": 480, "calidad_webp_mini": 76}, "texto_formato": "square 1:1 format, for a tall or compact building."}
+      },
+      "calidad_por_defecto": "high",
+      "referencias_fijas": ["herramientas/imagenes/referencias/guerrero-referencia.webp"],
+      "color_fondo": "#E9C8A1",
+      "ajuste_color_max": 0.08,
+      "prompt_maestro": "Technical architectural encyclopedic illustration, hyper-realistic, of one historical building shown as a cut-away section: {formato} A clean vertical transverse section (or a sectioned three-quarter perspective) through the building reveals its interior layout, rooms, courtyards, floors and stairs, wall thickness, foundations, materials and structural and construction systems (brick or stone courses, timber beams, roofing, drains), with the cut surfaces shown flat and slightly lighter so the section line is clear; furniture and historical objects in the rooms only where described. Composition ordered and readable, the building centred in the middle 60% of the width, leaving the left and right fifths of the image as EMPTY parchment (labels will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, flat and empty except for an extremely subtle paper texture; soft, even light from the upper left. Show ONLY the spaces and structures listed below; parts marked as hypothetical are drawn plainly, with the same technique and no extra invented detail; do not add rooms, floors, openings or structures that are not listed.",
+      "texto_referencias": "The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the building described in this prompt.",
+      "prohibido": "No people. No text, letters, numbers, captions, labels, arrows, leader lines, dimension lines, callouts, scales, logos, watermarks or signatures: all annotation is added later by code. No borders, frames, grids or decorative elements. No invented spaces or structures, no anachronisms and no elements from other civilizations or later periods."
+    },
+    "arq_interior": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/arq_interior",
+      "carpeta_publicadas": "img/arq-interior",
+      "_nota": "Arquitectura · diseño D (vista interior). 16:9, luz solo de fuentes de la época.",
+      "tamano_api": "1536x864", "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 84, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 76},
+      "calidad_por_defecto": "high",
+      "referencias_fijas": [],
+      "prompt_maestro": "Hyper-realistic, cinematic historical reconstruction of an interior space, seen from a natural, immersive eye-level viewpoint of a person standing in the room, with a realistic wide-angle field of view, in a horizontal 16:9 format. Show the architecture of the room (walls, floor, ceiling or roof, openings, columns, benches, hearths, niches), its furniture, textiles, vessels, tools and decoration, with correct materials and textures, as described below. The light comes only from the light sources of that time and place (daylight through doors, courtyards, windows or roof openings; oil lamps, torches, braziers or hearth fire), with believable intensity, soft shadows and warm natural colours; no modern or impossible light. Include a few inhabitants doing everyday activities only where they help to understand what the space was for, dressed correctly and at true scale, never posing for the viewer. Every building, material, construction technique, street and detail must follow archaeological excavations, plans, surviving remains and reliable historical sources for this exact place and period; where the description marks something as hypothetical, show it plainly and soberly, without inventing extra detail.",
+      "prohibido": "No text, letters, readable inscriptions, numbers, captions, labels, logos, watermarks, signatures, borders, frames or vignettes. No anachronisms, no fantasy architecture, no exaggerated monumental scale, no modern objects and no buildings, plants, animals, clothing or elements from other civilizations or later periods. No cartoon or stylised look."
+    },
+    "arq_calle": {
+      "fuente": "carpeta",
+      "carpeta_sujetos": "herramientas/imagenes/arq_calle",
+      "carpeta_publicadas": "img/arq-calle",
+      "_nota": "Arquitectura · diseño E (vista a pie de calle, cámara a 1,70 m). 16:9.",
+      "tamano_api": "1536x864", "salida": {"ancho": 1536, "alto": 864, "calidad_webp": 84, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 76},
+      "calidad_por_defecto": "high",
+      "referencias_fijas": [],
+      "prompt_maestro": "Hyper-realistic, cinematic historical reconstruction seen from a human, street-level viewpoint, as a visitor standing in the street with the camera at about 1.70 m above the ground, looking along the street with a natural field of view and realistic depth, in a horizontal 16:9 format. Show the street surface, the facades and doorways, shops, workshops or stalls, and inhabitants going about their daily activities (walking, carrying, trading, working, talking), with animals and goods where appropriate, all at true scale and correctly dressed, giving the feeling of really walking through that place at that time. Natural daylight with soft, natural colours and gentle shadows, light dust or haze in the distance. Every building, material, construction technique, street and detail must follow archaeological excavations, plans, surviving remains and reliable historical sources for this exact place and period; where the description marks something as hypothetical, show it plainly and soberly, without inventing extra detail.",
+      "prohibido": "No text, letters, readable inscriptions, numbers, captions, labels, logos, watermarks, signatures, borders, frames or vignettes. No anachronisms, no fantasy architecture, no exaggerated monumental scale, no modern objects and no buildings, plants, animals, clothing or elements from other civilizations or later periods. No cartoon or stylised look."
+    },
     "organizacion": {
       "_nota": "Unidades militares · diseño C (esquema de organización). No lo genera OpenAI: lo dibuja diagrama.py a partir de organizacion/<id>.json, sobre pergamino #E9C8A1, con figuras de soldados en miniatura recortadas de imágenes aprobadas de los perfiles guerreros o unidades.",
       "solo_codigo": true,

@@ -1,0 +1,20 @@
+{
+  "_nota": "Anotaciones de la sección (diseño C de arquitectura). Se rellenan sobre la imagen ya generada: punto = lugar exacto (x, y en proporción 0–1); lado = izq o der; y = altura del rótulo. hipotetico: true → línea discontinua y leyenda «reconstrucción hipotética». punto null = aún sin marcar (no se dibuja). medidas: solo con fuente fiable.",
+  "titulo": "Sección del zigurat de Ur",
+  "imagen": "img/arq-seccion/zigurat-de-ur.webp",
+  "estilo": {"columna_izq": [0.025, 0.19], "columna_der": [0.81, 0.975], "tamano": 0.0125},
+  "elementos": [
+    {"id": "nucleo", "nombre": "Núcleo macizo de adobe", "lado": "izq", "y": 0.45, "punto": null},
+    {"id": "revestimiento", "nombre": "Revestimiento de ladrillo cocido con betún (c. 2,5 m)", "lado": "izq", "y": 0.60, "punto": null},
+    {"id": "drenajes", "nombre": "Aberturas de drenaje", "lado": "izq", "y": 0.72, "punto": null},
+    {"id": "contrafuertes", "nombre": "Muros en talud con contrafuertes", "lado": "izq", "y": 0.32, "punto": null},
+    {"id": "escalera-central", "nombre": "Escalera central (c. 100 peldaños)", "lado": "der", "y": 0.62, "punto": null},
+    {"id": "escalera-lateral", "nombre": "Escalera lateral", "lado": "der", "y": 0.74, "punto": null},
+    {"id": "puerta", "nombre": "Puerta de llegada de las tres escaleras", "lado": "der", "y": 0.44, "punto": null},
+    {"id": "segunda-terraza", "nombre": "Segunda terraza (conservada en parte)", "lado": "der", "y": 0.30, "punto": null},
+    {"id": "tercera-terraza", "nombre": "Tercera terraza", "lado": "der", "y": 0.18, "punto": null, "hipotetico": true},
+    {"id": "santuario", "nombre": "Santuario superior", "lado": "izq", "y": 0.14, "punto": null, "hipotetico": true},
+    {"id": "terraza", "nombre": "Pavimento de la terraza del témenos", "lado": "izq", "y": 0.88, "punto": null}
+  ],
+  "medidas": []
+}

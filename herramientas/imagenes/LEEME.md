@@ -116,3 +116,29 @@ Escena realista y cinematográfica 16:9 del vehículo haciendo aquello para lo q
 2. Con la imagen aprobada, se marcan en `despiece/<id>.json` el punto de cada pieza (los que tienen `punto: null` no se dibujan) y, si hay una fuente fiable, las `medidas` (cotas con `de`, `a` y `texto`).
 3. `python herramientas/imagenes/anotar.py <id> --datos despiece` graba líneas, nombres y cotas → `img/despiece-rotulado/<id>.webp`. El mismo JSON sirve para pintar las anotaciones en la web, traducibles.
 - Ejemplo (sin generar): `carro-de-guerra-sumerio`, 11 piezas (ruedas de tres tablones con travesaños y clavos de cobre, pantalla frontal, carcaj, lanza de tiro, yugo, pasarriendas…). Sin medidas: no hay cifras fiables publicadas que pueda citar sin verlas.
+
+## Arquitectura
+Ciudades, poblados, viviendas, templos, palacios, monumentos, fortalezas y demás construcciones. Cinco diseños independientes, basados en excavaciones, planos y fuentes fiables; lo hipotético se dice como tal en las fichas.
+
+### Coherencia entre imágenes del mismo lugar (válido en todos los perfiles)
+- `BASE: nombre[, otro]` en una ficha incluye en el prompt la descripción común `bases/<nombre>.txt` (ciudad, época, materiales, medidas, partes hipotéticas). Todas las vistas de un mismo edificio o ciudad en la misma época usan la misma base, así no se contradicen.
+- `COHERENCIA: img/…/<id>.webp` añade como referencia una imagen **ya aprobada** del mismo lugar, para que la nueva mantenga su arquitectura, proporciones y colores. Si la imagen no existe, el script se detiene.
+- Bases preparadas: `ur-iii` (Ur, c. 2100–2000 a. C.), `zigurat-de-ur`, `ur-paleobabilonica` (barrio residencial AH, c. 1900–1750 a. C.).
+
+### Diseño A · perfil «arq_ciudad» (vista panorámica)
+Vista aérea 16:9 que deja leer la trama urbana: murallas, calles, plazas, barrio sagrado, casas, puertos y entorno, con vegetación y población a escala. Ejemplo: `ur-iii`.
+
+### Diseño B · perfil «arq_edificio» (edificio individual)
+Edificio completo, entero y sin ruina, en vista de tres cuartos sobre el pergamino #E9C8A1 de los guerreros. `FORMATO: horizontal | cuadrado | vertical`. Ejemplo: `zigurat-de-ur` (la tercera terraza y el santuario, sobrios, como hipótesis).
+
+### Diseño C · perfil «arq_seccion» + anotar.py (sección arquitectónica)
+1. La IA dibuja la sección **sin texto ni líneas**, con el edificio en el centro y los laterales vacíos; la ficha enumera solo los espacios y estructuras documentados.
+2. En `arq_seccion/<id>.json` se marcan los puntos de cada zona; `"hipotetico": true` la dibuja con línea discontinua y color secundario, y añade la leyenda «Línea discontinua: reconstrucción hipotética». Las `medidas` (cotas), solo con fuente.
+3. `python herramientas/imagenes/anotar.py <id> --datos arq_seccion` → `img/arq-seccion-rotulada/<id>.webp`; el mismo JSON sirve para la web.
+- Ejemplo: `zigurat-de-ur` (núcleo de adobe, revestimiento de ladrillo cocido con betún, drenajes, escaleras…; tercera terraza y santuario marcados como hipotéticos).
+
+### Diseño D · perfil «arq_interior» (vista interior)
+16:9 a la altura de los ojos, con mobiliario, materiales y luz **solo de fuentes de la época** (patios, puertas, lámparas de aceite, hogares); habitantes solo si explican el uso del espacio. Ejemplo: `casa-de-ur-paleobabilonica`.
+
+### Diseño E · perfil «arq_calle» (a pie de calle)
+16:9 con la cámara a 1,70 m: calle, fachadas, tiendas y vida cotidiana, como si se paseara por allí. Ejemplo: `calle-de-ur-paleobabilonica` (misma base que el interior, para que casen).
