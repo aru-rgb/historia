@@ -15,6 +15,14 @@
 >
 > **Comprobación del manual:** `python herramientas/imagenes/comprobar_manual.py` revisa los 48 diseños contra lo aprobado (formato, fondo, referencia, sin texto, rótulos por código, márgenes, documentación, composiciones, rasgos propios), simula la ficha de ejemplo de cada perfil y confirma que el sistema sigue en modo muestras sin generación masiva. No gasta nada. Conviene ejecutarlo tras cualquier cambio en `config.json`.
 >
+> **Validación visual, diseño a diseño:** cuando el usuario aprueba una prueba como definitiva:
+> 1. Se registra en `validacion.json`, con el prompt exacto (`validados/<categoría>/<id>.prompt.txt`), los parámetros, los tokens y el coste real.
+> 2. La imagen se conserva en la rama `imagenes-revision`, en `validadas/<categoría>/`, fuera de la web, para incorporarla después a su civilización sin regenerarla.
+> 3. Puede pasar a ser la referencia fija de su perfil.
+>
+> `comprobar_manual.py` marca esos diseños como validados y da error si cambian su modelo, calidad, complejidad, tamaño o calidad WebP.
+> - **01 Guerreros**, validado el 17-12-2026 con `guerrero-sumerio`: gpt-image-2.6-sunburst, calidad y complejidad altas, 1280×1920, 0,0667 USD (1.712 tokens de salida). La imagen es ahora la referencia fija del perfil (`referencias/guerreros-validada-guerrero-sumerio.webp`).
+>
 > Para pasar a la generación definitiva hay que cambiar a mano `"modo": "definitivo"` en `config.json`, **solo con permiso expreso**. Entonces aprobar publica en `img/`, y «promover» publica una imagen de prueba que siga en la rama de revisión, sin regenerarla, siempre con aprobación expresa.
 
 Todo se maneja desde la pestaña **Actions** del repositorio. La clave vive solo en el secreto `OPENAI_API_KEY`; no aparece en el código ni en los registros (el script además tapa cualquier texto que se parezca a una clave).
@@ -51,7 +59,7 @@ Una ficha con imagen pendiente, aprobada o publicada se salta. Para sustituirla 
 Desactivada: `generacion_masiva_activada: false` en `config.json` limita cada ejecución a 1 imagen. Al activarla, el máximo es `max_imagenes_por_ejecucion`.
 
 ## Perfil «guerreros» (guerreros, soldados y cazadores)
-Figura única de cuerpo entero, centrada, vertical 2:3 (1280×1920), sobre fondo pergamino #E9C8A1, con la imagen `referencias/guerrero-referencia.webp` como referencia fija de estilo, composición y color en todas las ejecuciones.
+Figura única de cuerpo entero, centrada, vertical 2:3 (1280×1920), sobre fondo pergamino #E9C8A1. **Diseño validado visualmente** (17-12-2026): su referencia fija de estilo, composición y color es la imagen aprobada `referencias/guerreros-validada-guerrero-sumerio.webp`. Los demás perfiles sobre pergamino siguen usando `referencias/guerrero-referencia.webp`.
 - Prompt maestro: `perfiles.guerreros.prompt_maestro` en `config.json`.
 - Cada personaje se describe en `guerreros/<id>.txt` (cultura, fecha, aspecto, equipo según la arqueología). Para crear otro, añade un archivo nuevo.
 - Lanza el flujo con `perfil = guerreros` e `ids = <id>`. Calidad por defecto: `high`.

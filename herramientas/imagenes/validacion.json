@@ -1,0 +1,40 @@
+{
+  "_nota": "Diseños validados visualmente por el usuario. Sus parámetros quedan fijados: comprobar_manual.py avisa si el perfil cambia de modelo, calidad, complejidad, tamaño o calidad WebP. Las imágenes validadas se conservan en la rama imagenes-revision (validadas/), fuera de la web, con su prompt exacto en prompts-aprobados/.",
+  "disenos": {
+    "guerreros": {
+      "categoria": "01 Guerreros",
+      "diseno": "Figura única",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Calidad artística, composición, realismo y estilo visual aprobados por el usuario.",
+      "imagen_validada": {
+        "id": "guerrero-sumerio",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/01-guerreros/guerrero-sumerio.webp",
+        "mini": "validadas/01-guerreros/guerrero-sumerio-mini.webp",
+        "copia_como_referencia": "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/01-guerreros/guerrero-sumerio.prompt.txt",
+      "prompt_sha": "6f48a2ea93251ba4",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "high",
+        "complejidad": "high",
+        "tamano": "1280x1920",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencia_usada": "herramientas/imagenes/referencias/guerrero-referencia.webp"
+      },
+      "coste_real_usd": 0.0667,
+      "tokens": {
+        "texto_entrada": 616,
+        "imagen_entrada": 1536,
+        "imagen_salida": 1712,
+        "total": 3864
+      },
+      "referencia_definitiva": "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp",
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
+    }
+  }
+}

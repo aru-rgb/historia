@@ -73,11 +73,11 @@
         "calidad_webp_mini": 80
       },
       "calidad_por_defecto": "high",
-      "referencias_fijas": ["herramientas/imagenes/referencias/guerrero-referencia.webp"],
+      "referencias_fijas": ["herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"],
       "color_fondo": "#E9C8A1",
       "ajuste_color_max": 0.08,
       "prompt_maestro": "Encyclopedic historical illustration, hyper-realistic, in the exact style of the attached reference image: a single full-body figure standing alone, centred, seen from head to bare or shod feet with a little margin above the head and below the feet, vertical 2:3 portrait. Plain warm parchment-beige background, colour #E9C8A1, completely flat and empty except for an extremely subtle paper texture. The ground is only hinted at: a thin patch of earth and a few small stones under the feet, softly fading into the background. Soft, natural, even light from the upper left with gentle shadows; no dramatic or coloured lighting. Maximum detail in anatomy, skin, hair, textiles, leather, metal and wood; every garment, weapon and piece of equipment must be historically accurate for the exact culture and date described below, based on archaeological evidence. Calm, natural, dignified pose, as in a museum reconstruction plate.",
-      "texto_referencias": "The attached image is the fixed style reference for this whole series: copy its rendering technique, parchment background colour and texture, soft lighting, full-body centred composition, framing and the way the ground fades into the background. Do NOT copy the person, face, body, hair, fur clothing, stone tool or pose from the reference: the figure must be the one described in this prompt.",
+      "texto_referencias": "The attached image is the fixed, validated style reference for this whole series: copy its rendering technique, level of realism and detail, parchment background colour and texture, soft lighting, full-body centred composition, framing and the way the ground fades into the background. Do NOT copy the person, face, body, hair, clothing, helmet, weapons or pose from the reference: the figure must be the one described in this prompt.",
       "prohibido": "Only one person. No text, letters, numbers, captions, labels, logos, watermarks, signatures, borders, frames, vignettes, ornaments or decorative elements. No scenery, buildings, sky or other figures in the background. No modern objects, no anachronisms and no fantasy armour or weapons."
     },
     "gobernantes": {

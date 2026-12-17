@@ -19,6 +19,8 @@ RAIZ = DIR.parent.parent
 CFG = json.loads((DIR / "config.json").read_text(encoding="utf-8"))
 P = CFG["perfiles"]
 REF = "herramientas/imagenes/referencias/guerrero-referencia.webp"
+REF_GUERREROS = "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+VALIDACION = json.loads((DIR / "validacion.json").read_text(encoding="utf-8"))["disenos"] if (DIR / "validacion.json").exists() else {}
 
 H169 = {"2048x1152"}
 V23 = {"1280x1920"}
@@ -137,9 +139,10 @@ def comprobar(spec):
             tiene = "#E9C8A1" in p.get("prompt_maestro", "")
             if tiene != spec["perg"]:
                 fallos.append("fondo de pergamino" + (" ausente" if spec["perg"] else " no aprobado"))
-        if spec.get("ref") and REF not in p.get("referencias_fijas", []):
+        ref_esperada = REF_GUERREROS if n == "guerreros" else REF
+        if spec.get("ref") and ref_esperada not in p.get("referencias_fijas", []):
             fallos.append("falta la referencia fija del guerrero")
-        if spec.get("ref") is False and REF in p.get("referencias_fijas", []):
+        if spec.get("ref") is False and (REF in p.get("referencias_fijas", []) or REF_GUERREROS in p.get("referencias_fijas", [])):
             fallos.append("lleva la referencia del guerrero sin estar aprobada")
         prohibido = p.get("prohibido", "").lower()
         if "no text" not in prohibido and "no writing" not in prohibido:
@@ -157,6 +160,20 @@ def comprobar(spec):
         for c in spec.get("claves", []):
             if c.lower() not in texto.lower():
                 fallos.append(f"falta «{c}» en el prompt")
+        v = VALIDACION.get(n)
+        if v:                                       # diseño validado: sus parámetros no pueden cambiar
+            par = v["parametros"]
+            actual = {"modelo": CFG["modelo"], "calidad": p.get("calidad_por_defecto", CFG.get("calidad_por_defecto")),
+                      "complejidad": CFG.get("complejidad"), "tamano": p.get("tamano_api"),
+                      "calidad_webp": p["salida"]["calidad_webp"], "calidad_webp_mini": p["salida"]["calidad_webp_mini"]}
+            for k, val in actual.items():
+                if par.get(k) != val:
+                    fallos.append(f"validado con {k}={par.get(k)}, ahora {val}")
+            if v.get("referencia_definitiva") and v["referencia_definitiva"] not in p.get("referencias_fijas", []):
+                fallos.append("no usa su referencia definitiva")
+            for f in (v.get("referencia_definitiva"), v.get("prompt_exacto")):
+                if f and not (RAIZ / f).exists():
+                    fallos.append(f"falta {f}")
         ok, motivo = simula(n)
         if not ok:
             fallos.append(motivo)
@@ -184,8 +201,11 @@ def main():
         fallos = comprobar(spec)
         errores += bool(fallos)
         estado = "OK" if not fallos else "FALLA: " + "; ".join(fallos)
+        if not fallos and VALIDACION.get(spec.get("perfil")):
+            estado += " · VALIDADO VISUALMENTE"
         print(f"{cat:20} {dis:24} {spec.get('perfil') or '(código)':20} {estado}")
-    print(f"\n{len(DISENOS)} diseños comprobados · {errores} con problemas")
+    print(f"\n{len(DISENOS)} diseños comprobados · {errores} con problemas · "
+          f"{sum(1 for _, _, sp in DISENOS if VALIDACION.get(sp.get('perfil')))} validados visualmente")
     sys.exit(1 if errores else 0)
 
 
