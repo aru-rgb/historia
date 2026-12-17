@@ -21,7 +21,7 @@
 > 3. Puede pasar a ser la referencia fija de su perfil.
 >
 > `comprobar_manual.py` marca esos diseños como validados y da error si cambian su modelo, calidad, complejidad, tamaño o calidad WebP.
-> - Validados el 17-12-2026 en la prueba de calidad: 02 Gobernantes (Gudea), 04 Armas A (puñal de oro de Ur), 06 Vehículos A (carro de guerra, `xhigh`), 07 Arquitectura A (Ur III), 08 Paisajes A (marismas), 11 Vida cotidiana C (puerto de Ur), 12 Religión A (Enki, `xhigh`) y 13 Inventos C (torno de alfarero). Los perfiles validados en `xhigh` generan en `xhigh` por defecto.
+> - Validados el 17-12-2026 en la prueba de calidad: 02 Gobernantes (Gudea), 04 Armas A (puñal de oro de Ur), 06 Vehículos A (carro de guerra, `xhigh`), 07 Arquitectura A (Ur III), 08 Paisajes A (marismas), 11 Vida cotidiana C (puerto de Ur), 12 Religión A (Enki, `xhigh`) y 13 Inventos C (torno de alfarero). Después, en `xhigh`: 05 Unidades militares A (ejército sumerio), 09 Escenas A (victoria de Eannatum) y 10 Batallas A (Qadesh). Los perfiles validados en `xhigh` generan en `xhigh` por defecto.
 > - **01 Guerreros**, validado el 17-12-2026 con `guerrero-sumerio`: gpt-image-2.6-sunburst, calidad y complejidad altas, 1280×1920, 0,0667 USD (1.712 tokens de salida). La imagen es ahora la referencia fija del perfil (`referencias/guerreros-validada-guerrero-sumerio.webp`).
 >
 > Para pasar a la generación definitiva hay que cambiar a mano `"modo": "definitivo"` en `config.json`, **solo con permiso expreso**. Entonces aprobar publica en `img/`, y «promover» publica una imagen de prueba que siga en la rama de revisión, sin regenerarla, siempre con aprobación expresa.

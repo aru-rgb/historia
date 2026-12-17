@@ -373,6 +373,41 @@
         "total": 4036
       },
       "destino": "Archivo de la civilización que corresponda (Qadesh), sin regenerar"
+    },
+    "unidades": {
+      "categoria": "05 Unidades militares",
+      "diseno": "A · Comparación",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario (cuarta versión: lanzas bien hechas; soldado de carro en reposo con jabalina robusta y carcaj lleno).",
+      "imagen_validada": {
+        "id": "ejercito-sumerio",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.webp",
+        "mini": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.prompt.txt",
+      "prompt_sha": "046039e1001d85c1",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "2048x1152",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.094,
+      "tokens": {
+        "texto_entrada": 1276,
+        "imagen_entrada": 1536,
+        "imagen_salida": 2511,
+        "total": 5323
+      },
+      "destino": "Archivo de Sumeria (pendiente de incorporar, sin regenerar)"
     }
   }
 }
