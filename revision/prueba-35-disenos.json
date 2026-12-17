@@ -1,0 +1,218 @@
+{
+  "_nota": "Prueba de validación de los 35 diseños pendientes (17-12-2026). Todo pendiente de aprobación; nada publicado. Las imágenes de IA están en revision/img/; los resultados por código (rótulos, mapas, fases, inscripción, diagrama) en revision/codigo-prueba/.",
+  "presupuesto_usd": 5.0,
+  "gasto_real_usd": 1.6742,
+  "imagenes_ia": 32,
+  "disenos": [
+    {
+      "categoria": "04 Armas y equipamiento",
+      "subdiseno": "C · Sobre el guerrero",
+      "prueba": "Guerrero sumerio (imagen ya aprobada) + rótulos por código",
+      "coste_usd": 0.0
+    },
+    {
+      "categoria": "05 Unidades militares",
+      "subdiseno": "B · Formación",
+      "prueba": "Falange macedonia · Alejandro Magno, s. IV a. C.",
+      "coste_usd": 0.0463
+    },
+    {
+      "categoria": "05 Unidades militares",
+      "subdiseno": "C · Organización",
+      "prueba": "Legión romana · Alto Imperio (solo código)",
+      "coste_usd": 0.0
+    },
+    {
+      "categoria": "06 Vehículos",
+      "subdiseno": "B · En uso",
+      "prueba": "Trirreme ateniense · c. 430 a. C.",
+      "coste_usd": 0.0461
+    },
+    {
+      "categoria": "06 Vehículos",
+      "subdiseno": "C · Despiece",
+      "prueba": "Barco de Gokstad · vikingo, c. 890",
+      "coste_usd": 0.0677
+    },
+    {
+      "categoria": "07 Arquitectura",
+      "subdiseno": "B · Edificio",
+      "prueba": "Partenón · Atenas, 432 a. C.",
+      "coste_usd": 0.0675
+    },
+    {
+      "categoria": "07 Arquitectura",
+      "subdiseno": "C · Sección",
+      "prueba": "Panteón de Roma · c. 125 d. C.",
+      "coste_usd": 0.067
+    },
+    {
+      "categoria": "07 Arquitectura",
+      "subdiseno": "D · Interior",
+      "prueba": "Casa de Deir el-Medina · Egipto, c. 1250 a. C.",
+      "coste_usd": 0.0456
+    },
+    {
+      "categoria": "07 Arquitectura",
+      "subdiseno": "E · A pie de calle",
+      "prueba": "Nihonbashi · Edo (Japón), c. 1830",
+      "coste_usd": 0.0454
+    },
+    {
+      "categoria": "08 Paisajes",
+      "subdiseno": "B · Aéreo",
+      "prueba": "Fiordo noruego · época vikinga, c. 900",
+      "coste_usd": 0.0452
+    },
+    {
+      "categoria": "08 Paisajes",
+      "subdiseno": "C · Habitado",
+      "prueba": "Valle del Urubamba · incas, c. 1500",
+      "coste_usd": 0.0456
+    },
+    {
+      "categoria": "09 Escenas históricas",
+      "subdiseno": "B · Política",
+      "prueba": "Asamblea en la Pnyx · Atenas, c. 430 a. C.",
+      "coste_usd": 0.0453
+    },
+    {
+      "categoria": "09 Escenas históricas",
+      "subdiseno": "C · Transformaciones",
+      "prueba": "Ferrocarril Liverpool–Mánchester · 1830",
+      "coste_usd": 0.0452
+    },
+    {
+      "categoria": "09 Escenas históricas",
+      "subdiseno": "D · Crisis",
+      "prueba": "Erupción del Vesubio · Pompeya, 79 d. C.",
+      "coste_usd": 0.0453
+    },
+    {
+      "categoria": "10 Batallas",
+      "subdiseno": "B · Primera línea",
+      "prueba": "Maratón · 490 a. C.",
+      "coste_usd": 0.0455
+    },
+    {
+      "categoria": "10 Batallas",
+      "subdiseno": "C · Mapa estratégico",
+      "prueba": "Qadesh · 1274 a. C. (terreno IA + código)",
+      "coste_usd": 0.0536
+    },
+    {
+      "categoria": "10 Batallas",
+      "subdiseno": "D · Fases",
+      "prueba": "Qadesh · mismo terreno, 5 fases (solo código)",
+      "coste_usd": 0.0
+    },
+    {
+      "categoria": "10 Batallas",
+      "subdiseno": "E · Comandantes",
+      "prueba": "Hastings · 1066",
+      "coste_usd": 0.0454
+    },
+    {
+      "categoria": "11 Vida cotidiana",
+      "subdiseno": "A · Familia",
+      "prueba": "Familia campesina · Francia, c. 1415",
+      "coste_usd": 0.0452
+    },
+    {
+      "categoria": "11 Vida cotidiana",
+      "subdiseno": "B · Oficios",
+      "prueba": "Taller de ceramista · Atenas, c. 500 a. C.",
+      "coste_usd": 0.0452
+    },
+    {
+      "categoria": "11 Vida cotidiana",
+      "subdiseno": "D · Alimentación",
+      "prueba": "Roma imperial · s. I d. C.",
+      "coste_usd": 0.0672
+    },
+    {
+      "categoria": "11 Vida cotidiana",
+      "subdiseno": "E · Ocio",
+      "prueba": "Juego de pelota · Copán (maya), c. 750",
+      "coste_usd": 0.0452
+    },
+    {
+      "categoria": "11 Vida cotidiana",
+      "subdiseno": "F · Agricultura",
+      "prueba": "Chinampas · mexicas, c. 1500",
+      "coste_usd": 0.0454
+    },
+    {
+      "categoria": "12 Religión y mitología",
+      "subdiseno": "B · Panteón",
+      "prueba": "Dioses de Egipto · Imperio Nuevo",
+      "coste_usd": 0.0584
+    },
+    {
+      "categoria": "12 Religión y mitología",
+      "subdiseno": "C · Rituales",
+      "prueba": "Panateneas · Atenas, c. 438 a. C.",
+      "coste_usd": 0.0454
+    },
+    {
+      "categoria": "12 Religión y mitología",
+      "subdiseno": "D · Sacerdotes",
+      "prueba": "Vestal · Roma, s. II d. C.",
+      "coste_usd": 0.0667
+    },
+    {
+      "categoria": "12 Religión y mitología",
+      "subdiseno": "E · Mitos",
+      "prueba": "Batido del océano de leche · mito hindú",
+      "coste_usd": 0.0452
+    },
+    {
+      "categoria": "12 Religión y mitología",
+      "subdiseno": "F · Objetos",
+      "prueba": "Objetos religiosos · Egipto",
+      "coste_usd": 0.067
+    },
+    {
+      "categoria": "12 Religión y mitología",
+      "subdiseno": "G · Funerarias",
+      "prueba": "Sutton Hoo · anglosajones, c. 625",
+      "coste_usd": 0.0456
+    },
+    {
+      "categoria": "13 Inventos y tecnología",
+      "subdiseno": "A · Invento",
+      "prueba": "Astrolabio · al-Ándalus, s. XI",
+      "coste_usd": 0.0667
+    },
+    {
+      "categoria": "13 Inventos y tecnología",
+      "subdiseno": "B · En uso",
+      "prueba": "Imprenta de Gutenberg · Maguncia, c. 1455",
+      "coste_usd": 0.0454
+    },
+    {
+      "categoria": "13 Inventos y tecnología",
+      "subdiseno": "D · Evolución",
+      "prueba": "Medir el tiempo · 1450 a. C.–1759",
+      "coste_usd": 0.0585
+    },
+    {
+      "categoria": "13 Inventos y tecnología",
+      "subdiseno": "E · Fabricación",
+      "prueba": "Papel · China Ming (Tiangong Kaiwu)",
+      "coste_usd": 0.058
+    },
+    {
+      "categoria": "13 Inventos y tecnología",
+      "subdiseno": "F · Ciencia",
+      "prueba": "Observatorio de Ulugh Beg · Samarcanda, c. 1430",
+      "coste_usd": 0.0454
+    },
+    {
+      "categoria": "13 Inventos y tecnología",
+      "subdiseno": "G · Escritura",
+      "prueba": "Inscripción del arco de Tito · Roma, 81 d. C.",
+      "coste_usd": 0.067
+    }
+  ]
+}
