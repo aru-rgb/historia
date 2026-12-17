@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.8896,
-   "imagenes": 44
+   "usd": 2.935,
+   "imagenes": 45
   }
  },
  "historial": [
@@ -840,6 +840,25 @@
      "text_tokens": 0
     },
     "total_tokens": 3691
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:34:13Z",
+   "perfil": "rel_rituales",
+   "id": "panateneas",
+   "usd": 0.0454,
+   "usage": {
+    "input_tokens": 603,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 603
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2016
    }
   }
  ]

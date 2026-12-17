@@ -1,0 +1,22 @@
+{
+ "panateneas": {
+  "estado": "pendiente",
+  "titulo": "La procesión de las Panateneas en la Acrópolis (c. 438 a. C.)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/rel-rituales/panateneas.webp",
+  "mini": "img/rel-rituales/panateneas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "amplia",
+  "prompt_sha": "85b69ee79faf40db",
+  "coste_usd": 0.0454,
+  "fecha": "2026-12-17T17:34:13Z",
+  "kb": 715.4
+ }
+}
