@@ -8,15 +8,15 @@
   "mini": "img/bat-comandantes/hastings-mini.webp",
   "fondo": null,
   "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
+  "calidad": "xhigh",
   "complejidad": "high",
   "tamano": "2048x1152",
   "referencias": [],
   "documentacion": "mixto",
   "composicion": "tres-cuartos",
-  "prompt_sha": "6fe44c5b764bc98b",
-  "coste_usd": 0.0454,
-  "fecha": "2026-12-17T17:24:56Z",
-  "kb": 542.7
+  "prompt_sha": "aa8ad86b33b705f5",
+  "coste_usd": 0.0792,
+  "fecha": "2026-12-17T18:07:25Z",
+  "kb": 610.5
  }
 }
