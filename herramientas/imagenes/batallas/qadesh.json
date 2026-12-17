@@ -1,0 +1,763 @@
+{
+  "_nota": "Batallas, diseños C y D. Coordenadas en proporción (0–1) del mapa, norte arriba. Si hay terreno aprobado (perfil bat_terreno), las posiciones se ajustan sobre él; mientras, se dibuja «esquema». Solo movimientos y unidades citados por las fuentes; lo aproximado se dice en «notas».",
+  "titulo": "Batalla de Qadesh",
+  "subtitulo": "1274 a. C. · Ramsés II de Egipto contra Muwatalli II de Hatti · río Orontes (Siria)",
+  "documentacion": "mixto",
+  "terreno": "img/bat-terreno/qadesh.webp",
+  "bandos": {
+    "egipto": {
+      "nombre": "Egipto (Ramsés II)",
+      "color": "#2F5D8A"
+    },
+    "hatti": {
+      "nombre": "Hatti y sus aliados (Muwatalli II)",
+      "color": "#9A3B2C"
+    }
+  },
+  "unidades": {
+    "campamento": {
+      "nombre": "Campamento egipcio",
+      "corto": "Campamento",
+      "bando": "egipto",
+      "tipo": "campamento"
+    },
+    "ramses": {
+      "nombre": "Ramsés II y su guardia",
+      "corto": "Ramsés II",
+      "bando": "egipto",
+      "tipo": "rey"
+    },
+    "amon": {
+      "nombre": "División de Amón",
+      "corto": "Amón",
+      "bando": "egipto",
+      "tipo": "infanteria"
+    },
+    "re": {
+      "nombre": "División de Ra",
+      "corto": "Ra",
+      "bando": "egipto",
+      "tipo": "infanteria"
+    },
+    "ptah": {
+      "nombre": "División de Ptah",
+      "corto": "Ptah",
+      "bando": "egipto",
+      "tipo": "infanteria"
+    },
+    "nearin": {
+      "nombre": "Tropa de los Ne'arin",
+      "corto": "Ne'arin",
+      "bando": "egipto",
+      "tipo": "infanteria"
+    },
+    "carros_h": {
+      "nombre": "Carros hititas",
+      "corto": "Carros hititas",
+      "bando": "hatti",
+      "tipo": "carros"
+    },
+    "infanteria_h": {
+      "nombre": "Infantería hitita",
+      "corto": "Infantería hitita",
+      "bando": "hatti",
+      "tipo": "infanteria"
+    },
+    "muwatalli": {
+      "nombre": "Muwatalli II",
+      "corto": "Muwatalli II",
+      "bando": "hatti",
+      "tipo": "rey"
+    }
+  },
+  "esquema": {
+    "zonas": [
+      {
+        "puntos": [
+          [
+            0,
+            0
+          ],
+          [
+            0.15,
+            0
+          ],
+          [
+            0.11,
+            0.5
+          ],
+          [
+            0.15,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "color": "#C9A57A"
+      },
+      {
+        "puntos": [
+          [
+            0.88,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0.93,
+            1
+          ],
+          [
+            0.86,
+            0.5
+          ]
+        ],
+        "color": "#D2B083"
+      }
+    ],
+    "rios": [
+      {
+        "nombre": "Orontes",
+        "puntos": [
+          [
+            0.66,
+            1.0
+          ],
+          [
+            0.64,
+            0.82
+          ],
+          [
+            0.61,
+            0.66
+          ],
+          [
+            0.588,
+            0.52
+          ],
+          [
+            0.592,
+            0.4
+          ],
+          [
+            0.578,
+            0.25
+          ],
+          [
+            0.582,
+            0.0
+          ]
+        ],
+        "ancho": 0.008
+      },
+      {
+        "nombre": "Afluente",
+        "puntos": [
+          [
+            0.18,
+            0.88
+          ],
+          [
+            0.32,
+            0.73
+          ],
+          [
+            0.44,
+            0.61
+          ],
+          [
+            0.505,
+            0.48
+          ],
+          [
+            0.53,
+            0.36
+          ],
+          [
+            0.58,
+            0.3
+          ]
+        ],
+        "ancho": 0.005
+      }
+    ],
+    "ciudades": [
+      {
+        "nombre": "Qadesh",
+        "x": 0.553,
+        "y": 0.43,
+        "r": 0.026
+      }
+    ]
+  },
+  "rotulos": [
+    {
+      "texto": "QADESH",
+      "x": 0.553,
+      "y": 0.365
+    },
+    {
+      "texto": "Orontes",
+      "x": 0.69,
+      "y": 0.78,
+      "tipo": "agua"
+    },
+    {
+      "texto": "Afluente del Orontes",
+      "x": 0.3,
+      "y": 0.68,
+      "tipo": "agua"
+    },
+    {
+      "texto": "Laderas del Líbano",
+      "x": 0.075,
+      "y": 0.06,
+      "tipo": "relieve"
+    },
+    {
+      "texto": "Vado de Shabtuna, más al sur",
+      "x": 0.8,
+      "y": 0.965,
+      "tipo": "relieve"
+    }
+  ],
+  "general": {
+    "posiciones": {
+      "campamento": {
+        "x": 0.36,
+        "y": 0.24,
+        "w": 0.1,
+        "h": 0.06,
+        "rotulo_abajo": false
+      },
+      "ramses": {
+        "x": 0.36,
+        "y": 0.24,
+        "w": 0.035,
+        "h": 0.025,
+        "rotulo": false
+      },
+      "re": {
+        "x": 0.535,
+        "y": 0.76,
+        "w": 0.06,
+        "estado": "desorden"
+      },
+      "nearin": {
+        "x": 0.12,
+        "y": 0.15,
+        "w": 0.06
+      },
+      "carros_h": {
+        "x": 0.76,
+        "y": 0.52,
+        "w": 0.075
+      },
+      "infanteria_h": {
+        "x": 0.8,
+        "y": 0.32,
+        "w": 0.08,
+        "h": 0.03
+      },
+      "muwatalli": {
+        "x": 0.83,
+        "y": 0.18,
+        "w": 0.035,
+        "h": 0.025
+      }
+    },
+    "flechas": [
+      {
+        "bando": "egipto",
+        "numero": 1,
+        "puntos": [
+          [
+            0.63,
+            0.97
+          ],
+          [
+            0.5,
+            0.8
+          ],
+          [
+            0.37,
+            0.56
+          ],
+          [
+            0.335,
+            0.31
+          ]
+        ]
+      },
+      {
+        "bando": "hatti",
+        "numero": 2,
+        "puntos": [
+          [
+            0.72,
+            0.63
+          ],
+          [
+            0.65,
+            0.69
+          ],
+          [
+            0.57,
+            0.735
+          ]
+        ]
+      },
+      {
+        "bando": "hatti",
+        "numero": 3,
+        "puntos": [
+          [
+            0.51,
+            0.66
+          ],
+          [
+            0.48,
+            0.47
+          ],
+          [
+            0.42,
+            0.31
+          ]
+        ]
+      },
+      {
+        "bando": "egipto",
+        "numero": 4,
+        "puntos": [
+          [
+            0.4,
+            0.2
+          ],
+          [
+            0.47,
+            0.18
+          ],
+          [
+            0.53,
+            0.24
+          ]
+        ]
+      },
+      {
+        "bando": "egipto",
+        "numero": 5,
+        "puntos": [
+          [
+            0.17,
+            0.16
+          ],
+          [
+            0.24,
+            0.2
+          ],
+          [
+            0.31,
+            0.24
+          ]
+        ]
+      },
+      {
+        "bando": "hatti",
+        "numero": 6,
+        "discontinua": true,
+        "puntos": [
+          [
+            0.46,
+            0.35
+          ],
+          [
+            0.55,
+            0.27
+          ],
+          [
+            0.68,
+            0.33
+          ]
+        ]
+      }
+    ],
+    "pasos": [
+      "Ramsés avanza con la división de Amón y acampa al noroeste de Qadesh, engañado sobre la posición hitita.",
+      "Los carros hititas cruzan el Orontes al sur de la ciudad y caen sobre la división de Ra, que se dispersa.",
+      "Los carros hititas asaltan el campamento egipcio.",
+      "Ramsés contraataca con su guardia.",
+      "Llegan los Ne'arin y atacan a los hititas, ocupados en saquear el campamento.",
+      "Los carros hititas se retiran al otro lado del Orontes. Muwatalli no hace cruzar a su infantería."
+    ]
+  },
+  "fases": [
+    {
+      "titulo": "1 · Despliegue: el avance egipcio",
+      "texto": "Engañado por dos beduinos, Ramsés cree lejos a los hititas. Avanza con la división de Amón y acampa al noroeste de Qadesh; la de Ra le sigue. El ejército hitita espera oculto al este de la ciudad, al otro lado del Orontes.",
+      "posiciones": {
+        "campamento": {
+          "x": 0.36,
+          "y": 0.24,
+          "w": 0.1,
+          "h": 0.06,
+          "rotulo_abajo": false
+        },
+        "re": {
+          "x": 0.71,
+          "y": 0.9,
+          "w": 0.06
+        },
+        "carros_h": {
+          "x": 0.75,
+          "y": 0.5,
+          "w": 0.075
+        },
+        "infanteria_h": {
+          "x": 0.8,
+          "y": 0.3,
+          "w": 0.08,
+          "h": 0.03
+        },
+        "muwatalli": {
+          "x": 0.83,
+          "y": 0.18,
+          "w": 0.035,
+          "h": 0.025
+        }
+      },
+      "flechas": [
+        {
+          "bando": "egipto",
+          "puntos": [
+            [
+              0.63,
+              0.97
+            ],
+            [
+              0.5,
+              0.8
+            ],
+            [
+              0.37,
+              0.56
+            ],
+            [
+              0.335,
+              0.31
+            ]
+          ]
+        },
+        {
+          "bando": "egipto",
+          "puntos": [
+            [
+              0.71,
+              0.86
+            ],
+            [
+              0.66,
+              0.76
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "2 · Inicio: el ataque de los carros hititas",
+      "texto": "Los carros hititas (2.500 según los textos egipcios) cruzan el Orontes al sur de Qadesh y caen sobre el flanco de la división de Ra en plena marcha, que se dispersa.",
+      "posiciones": {
+        "campamento": {
+          "x": 0.36,
+          "y": 0.24,
+          "w": 0.1,
+          "h": 0.06,
+          "rotulo_abajo": false
+        },
+        "re": {
+          "x": 0.47,
+          "y": 0.74,
+          "w": 0.06,
+          "estado": "desorden"
+        },
+        "carros_h": {
+          "x": 0.58,
+          "y": 0.66,
+          "w": 0.075,
+          "ang": 20
+        },
+        "infanteria_h": {
+          "x": 0.8,
+          "y": 0.3,
+          "w": 0.08,
+          "h": 0.03
+        },
+        "muwatalli": {
+          "x": 0.83,
+          "y": 0.18,
+          "w": 0.035,
+          "h": 0.025
+        }
+      },
+      "flechas": [
+        {
+          "bando": "hatti",
+          "puntos": [
+            [
+              0.76,
+              0.5
+            ],
+            [
+              0.72,
+              0.6
+            ],
+            [
+              0.63,
+              0.65
+            ]
+          ]
+        },
+        {
+          "bando": "egipto",
+          "discontinua": true,
+          "puntos": [
+            [
+              0.44,
+              0.69
+            ],
+            [
+              0.39,
+              0.52
+            ],
+            [
+              0.35,
+              0.32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "3 · Maniobra: el asalto al campamento",
+      "texto": "Los carros hititas persiguen a los fugitivos de Ra hasta el campamento egipcio e irrumpen en él.",
+      "posiciones": {
+        "campamento": {
+          "x": 0.36,
+          "y": 0.24,
+          "w": 0.1,
+          "h": 0.06,
+          "rotulo_abajo": false
+        },
+        "re": {
+          "x": 0.3,
+          "y": 0.33,
+          "ang": 0,
+          "estado": "desorden",
+          "rotulo": false
+        },
+        "carros_h": {
+          "x": 0.43,
+          "y": 0.33,
+          "ang": -60
+        },
+        "infanteria_h": {
+          "x": 0.8,
+          "y": 0.3,
+          "w": 0.08,
+          "h": 0.03
+        },
+        "muwatalli": {
+          "x": 0.83,
+          "y": 0.18,
+          "w": 0.035,
+          "h": 0.025
+        }
+      },
+      "flechas": [
+        {
+          "bando": "hatti",
+          "puntos": [
+            [
+              0.53,
+              0.68
+            ],
+            [
+              0.49,
+              0.52
+            ],
+            [
+              0.445,
+              0.385
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "4 · Punto decisivo: contraataque y llegada de los Ne'arin",
+      "texto": "Ramsés contraataca con su guardia. Mientras los hititas saquean el campamento, llegan desde el oeste los Ne'arin y los atacan.",
+      "posiciones": {
+        "campamento": {
+          "x": 0.36,
+          "y": 0.24,
+          "w": 0.1,
+          "h": 0.06,
+          "rotulo_abajo": false
+        },
+        "ramses": {
+          "x": 0.47,
+          "y": 0.2,
+          "w": 0.035,
+          "h": 0.025
+        },
+        "nearin": {
+          "x": 0.24,
+          "y": 0.22,
+          "ang": 20
+        },
+        "carros_h": {
+          "x": 0.43,
+          "y": 0.33,
+          "ang": -60,
+          "estado": "desorden"
+        },
+        "infanteria_h": {
+          "x": 0.8,
+          "y": 0.3,
+          "w": 0.08,
+          "h": 0.03
+        },
+        "muwatalli": {
+          "x": 0.83,
+          "y": 0.18,
+          "w": 0.035,
+          "h": 0.025
+        }
+      },
+      "flechas": [
+        {
+          "bando": "egipto",
+          "puntos": [
+            [
+              0.4,
+              0.2
+            ],
+            [
+              0.46,
+              0.22
+            ],
+            [
+              0.47,
+              0.29
+            ]
+          ]
+        },
+        {
+          "bando": "egipto",
+          "puntos": [
+            [
+              0.03,
+              0.1
+            ],
+            [
+              0.12,
+              0.15
+            ],
+            [
+              0.2,
+              0.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "titulo": "5 · Desenlace: retirada hitita",
+      "texto": "Los carros hititas se retiran al otro lado del Orontes; una segunda oleada de carros tampoco rompe la línea egipcia. La infantería hitita no cruza. Llega la división de Ptah. Ninguno vence de forma decisiva y los egipcios se retiran al sur.",
+      "posiciones": {
+        "campamento": {
+          "x": 0.36,
+          "y": 0.24,
+          "w": 0.1,
+          "h": 0.06,
+          "rotulo_abajo": false
+        },
+        "ramses": {
+          "x": 0.46,
+          "y": 0.26,
+          "w": 0.035,
+          "h": 0.025
+        },
+        "nearin": {
+          "x": 0.3,
+          "y": 0.3,
+          "ang": 0
+        },
+        "ptah": {
+          "x": 0.57,
+          "y": 0.82,
+          "w": 0.06
+        },
+        "carros_h": {
+          "x": 0.73,
+          "y": 0.4,
+          "w": 0.075
+        },
+        "infanteria_h": {
+          "x": 0.8,
+          "y": 0.24,
+          "w": 0.08,
+          "h": 0.03
+        },
+        "muwatalli": {
+          "x": 0.86,
+          "y": 0.13,
+          "w": 0.035,
+          "h": 0.025
+        }
+      },
+      "flechas": [
+        {
+          "bando": "hatti",
+          "discontinua": true,
+          "puntos": [
+            [
+              0.46,
+              0.36
+            ],
+            [
+              0.56,
+              0.3
+            ],
+            [
+              0.67,
+              0.35
+            ]
+          ]
+        },
+        {
+          "bando": "egipto",
+          "puntos": [
+            [
+              0.64,
+              0.99
+            ],
+            [
+              0.6,
+              0.89
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "notas": "Según las fuentes egipcias, únicas que narran la batalla. El lugar exacto del campamento y del cruce del río es discutido. La división de Set no llegó a combatir.",
+  "fuentes": "«Poema» y «Boletín» de Qadesh; relieves de Abu Simbel, Luxor, el Ramesseo y Abidos; menciones en textos hititas posteriores."
+}

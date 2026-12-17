@@ -179,3 +179,26 @@ Migraciones, fundaciones, colonizaciones, expansión: movimiento y amplitud, sin
 
 ### Diseño D · perfil «esc_crisis»
 Crisis, abandono, destrucción o colapso, con sobriedad: sin sensacionalismo, sin gore, sin cielos apocalípticos. Ejemplo: `caida-de-ur` (la mañana después del saqueo elamita de 2004 a. C.).
+
+## Batallas
+Cinco diseños. Los narrativos (A, B, E) van a OpenAI; los didácticos (C, D) los dibuja el código sobre un terreno generado sin texto. Todos comparten la descripción común de la batalla (`BASE:`), para que ejércitos, equipo, terreno y secuencia coincidan.
+- `DOCUMENTACION:` obligatoria en A, B y E, como en las escenas, y repertorio de composiciones propio de cada diseño.
+- Los prompts prohíben banderas, uniformes y formaciones sin pruebas, y la violencia gráfica.
+- Descripción común preparada: `batalla-de-qadesh` (1274 a. C.). Es el ejemplo de los cinco diseños porque sus fases están narradas en detalle (fuentes egipcias); para Sumer no hay maniobras documentadas con las que hacer mapas.
+
+### Diseño A · perfil «bat_panoramica»
+La batalla entera: ambos ejércitos, el terreno y las líneas de combate. Ejemplo: `qadesh` (el ataque de los carros hititas contra la división de Ra).
+
+### Diseño B · perfil «bat_primera_linea»
+Combate cercano, con todo el detalle de armas, carros y gestos, intenso pero sin violencia gratuita. Ejemplo: `qadesh` (la lucha en el campamento egipcio).
+
+### Diseño C · mapa estratégico (perfil «bat_terreno» + mapa.py)
+1. La IA genera solo el **terreno** visto desde arriba, en estilo atlas, sin tropas, flechas ni nombres (`bat_terreno/<id>.txt`).
+2. `batallas/<id>.json` guarda bandos, unidades (infantería, carros, campamento, rey), posiciones, flechas numeradas, nombres de lugares, pasos, notas y fuentes. Mientras no haya terreno aprobado, se dibuja un esquema provisional con los datos de `esquema`.
+3. `python herramientas/imagenes/mapa.py <id>` dibuja el mapa con leyenda, norte, pasos numerados y la indicación de si es documentado o aproximado.
+
+### Diseño D · desarrollo por fases (mapa.py --fases)
+Las fases del mismo JSON (despliegue, inicio, maniobra, punto decisivo, desenlace) en una lámina de mapas pequeños sobre el mismo terreno, cada uno con su título y su explicación: coherentes entre sí por construcción. `python herramientas/imagenes/mapa.py <id> --fases`.
+
+### Diseño E · perfil «bat_comandantes»
+El mando: el líder observando, dirigiendo o reaccionando, con oficiales, mensajeros y guardia. Ejemplo: `qadesh` (Muwatalli II en la orilla este con su infantería; escena hipotética).

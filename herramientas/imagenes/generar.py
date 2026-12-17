@@ -114,7 +114,8 @@ def sujetos_carpeta(cfg: dict) -> list[dict]:
         sujetos.append({"id": f.stem, "t": titulo or f.stem.replace("-", " ").capitalize(), "c": "sujeto", "e": None,
                         "texto": "\n".join(lineas).strip(), "etiquetas": etiquetas, "formato": formato,
                         "bases": bases, "coherencia": coherencia,
-                        "documentacion": documentacion, "composicion": composicion})
+                        "documentacion": documentacion, "composicion": composicion,
+                        "titulo_propio": bool(titulo)})
     return sujetos
 
 
@@ -130,7 +131,8 @@ def seleccionar(cat: dict, args, cfg: dict) -> list[dict]:
             fallo(f"No hay descripción en {cfg['carpeta_sujetos']}/ para: " + ", ".join(faltan))
         titulos = {i["id"]: i["t"] for i in cat.get("items", [])}
         for i in ids:
-            sujetos[i]["t"] = titulos.get(i, sujetos[i]["t"])
+            if not sujetos[i]["titulo_propio"]:          # el TITULO: de la ficha manda
+                sujetos[i]["t"] = titulos.get(i, sujetos[i]["t"])
         rej = cfg.get("rejilla")
         if rej and rej["columnas"] == "auto":
             # una sola fila; el número de personajes lo da la línea ETIQUETAS
