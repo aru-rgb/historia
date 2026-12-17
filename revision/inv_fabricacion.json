@@ -1,0 +1,33 @@
+{
+ "papel-en-china": {
+  "estado": "pendiente",
+  "titulo": "Cómo se hacía el papel en China (según el Tiangong Kaiwu, 1637)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/inv-fabricacion/papel-en-china.webp",
+  "mini": "img/inv-fabricacion/papel-en-china-mini.webp",
+  "fondo": {
+   "medido": "#E6BB89",
+   "final": "#E9C894"
+  },
+  "rotulos": [
+   "1 · Remojar y machacar el bambú",
+   "2 · Cocer con cal",
+   "3 · Formar la hoja",
+   "4 · Prensar",
+   "5 · Secar en el muro caliente"
+  ],
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "documentacion": "documentado",
+  "prompt_sha": "c05990a8274c267b",
+  "coste_usd": 0.058,
+  "fecha": "2026-12-17T17:45:12Z",
+  "kb": 363.7
+ }
+}

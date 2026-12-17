@@ -1,0 +1,15 @@
+Encyclopedic historical illustration, hyper-realistic, in the rendering style of the attached reference image: a sequential plate of a historical manufacturing process, showing FIVE stages in a single horizontal row from left to right, each stage in its own equal-width column with clear empty parchment between them: the raw materials, the tools and the hands or figures at work, the intermediate products and finally the finished product, as described below, all at a consistent scale and viewpoint, resting on the same imaginary baseline at about 80% of the image height, with an empty strip of parchment below (the name of each stage will be added there by code), in a wide horizontal format. Plain warm parchment-beige background, colour #E9C8A1, empty except for a subtle paper texture, small patches of ground only where needed; soft, even light from the upper left. Only procedures supported by historical or archaeological evidence, exactly as described. Every material, component, mechanism and technique must be historically accurate for the exact culture and date described below, based on surviving objects, archaeology, images and texts; do not add any part, mechanism or capability that is not described, and do not attribute the invention to the wrong people or period. 
+
+Process: the making of bamboo paper in Ming China as described and illustrated by Song Yingxing in the Tiangong Kaiwu ("The Exploitation of the Works of Nature", 1637), a technique descended from the paper of the Han dynasty (Cai Lun, AD 105).
+Stage 1 — soaking and pounding: young bamboo stems soaked in a pool, then pounded into fibre in a stone mortar with a wooden hammer worked by a worker treading on a long lever.
+Stage 2 — cooking: the bamboo fibre cooked with lime in a large wooden vat set over a brick stove, with steam rising.
+Stage 3 — forming the sheet: a papermaker standing at a vat of watery pulp dipping a fine bamboo screen mould held in a wooden frame, lifting it out with a thin layer of fibres.
+Stage 4 — pressing: the wet sheets stacked on a board and pressed with a wooden beam and weights to squeeze out the water.
+Stage 5 — drying: a worker brushing the damp sheets one by one onto a heated wall made of bricks, with a fire inside, where they dry flat and white.
+The workers in Ming-period working clothes: short jackets, trousers, cloth head wraps.
+
+This scene is well documented by contemporary images, texts or archaeological finds: follow the description exactly and add nothing that is not described.
+
+The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only what this prompt describes.
+
+Exactly the number of stages described. No text, letters, numbers, captions, labels, arrows, leader lines, logos, watermarks, signatures, borders or frames. No modern materials (plastic, rubber, steel, glass, paint where it did not exist), no anachronisms, no fantasy, no cartoon or stylised look. 

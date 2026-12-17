@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 3.33,
-   "imagenes": 52
+   "usd": 3.388,
+   "imagenes": 53
   }
  },
  "historial": [
@@ -992,6 +992,25 @@
      "text_tokens": 0
     },
     "total_tokens": 3706
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:45:12Z",
+   "perfil": "inv_fabricacion",
+   "id": "papel-en-china",
+   "usd": 0.058,
+   "usage": {
+    "input_tokens": 2193,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 657
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 3606
    }
   }
  ]
