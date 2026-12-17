@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 0.3017,
-   "imagenes": 3
+   "usd": 0.3687,
+   "imagenes": 4
   }
  },
  "historial": [
@@ -61,6 +61,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2447
+   }
+  },
+  {
+   "fecha": "2026-12-17T05:15:34Z",
+   "perfil": "armas",
+   "id": "punal-de-oro-de-ur",
+   "usd": 0.067,
+   "usage": {
+    "input_tokens": 2205,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 669
+    },
+    "output_tokens": 1712,
+    "output_tokens_details": {
+     "image_tokens": 1712,
+     "text_tokens": 0
+    },
+    "total_tokens": 3917
    }
   }
  ]
