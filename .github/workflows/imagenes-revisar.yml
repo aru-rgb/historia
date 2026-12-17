@@ -1,4 +1,4 @@
-name: Imágenes · revisar y publicar
+name: Imágenes · revisar (muestras o publicación)
 
 # Paso manual y separado: solo aquí una imagen pasa de la rama de revisión
 # a la web. No usa la clave de OpenAI.
@@ -11,13 +11,19 @@ on:
         options: [fichas, guerreros, gobernantes, poblacion, armas, unidades, formacion, vehiculos, vehiculos_uso, despiece, arq_ciudad, arq_edificio, arq_seccion, arq_interior, arq_calle]
         default: fichas
       aprobar:
-        description: "Ids a publicar en la web (separados por comas)"
+        description: "Ids aprobados. En modo muestras se guardan como muestra (NO se publican); en modo definitivo se publican"
         required: false
       rechazar:
         description: "Ids a rechazar (se podrán regenerar nombrándolos)"
         required: false
+      promover:
+        description: "Solo modo definitivo: ids de muestras ya aprobadas que se publican sin regenerarlas"
+        required: false
+      nota:
+        description: "Comentario de la revisión (se guarda con la muestra)"
+        required: false
       confirmar:
-        description: "Escribe PUBLICAR para confirmar la publicación"
+        description: "Solo modo definitivo: escribe PUBLICAR para confirmar la publicación"
         required: false
       reemplazar:
         description: "Escribe REEMPLAZAR si alguna ya estaba publicada"
@@ -49,6 +55,8 @@ jobs:
           IN_APROBAR: ${{ inputs.aprobar }}
           IN_RECHAZAR: ${{ inputs.rechazar }}
           IN_CONFIRMAR: ${{ inputs.confirmar }}
+          IN_PROMOVER: ${{ inputs.promover }}
+          IN_NOTA: ${{ inputs.nota }}
           IN_REEMPLAZAR: ${{ inputs.reemplazar }}
         run: |
           git config --global user.name "github-actions[bot]"
@@ -56,15 +64,15 @@ jobs:
           git fetch -q --depth=1 origin "$RAMA_REVISION"
           git worktree add -q "$RUNNER_TEMP/revision" FETCH_HEAD
           python herramientas/imagenes/revisar.py --revision "$RUNNER_TEMP/revision" --perfil "$IN_PERFIL" \
-            --aprobar "$IN_APROBAR" --rechazar "$IN_RECHAZAR" \
+            --aprobar "$IN_APROBAR" --rechazar "$IN_RECHAZAR" --promover "$IN_PROMOVER" --nota "$IN_NOTA" \
             --confirmar "$IN_CONFIRMAR" --reemplazar "$IN_REEMPLAZAR"
-          git -C "$RUNNER_TEMP/revision" add -A revision
+          git -C "$RUNNER_TEMP/revision" add -A revision muestras 2>/dev/null || git -C "$RUNNER_TEMP/revision" add -A revision
           git -C "$RUNNER_TEMP/revision" diff --cached --quiet || {
             git -C "$RUNNER_TEMP/revision" commit -q -m "Revisión de imágenes"
             git -C "$RUNNER_TEMP/revision" push -q origin "HEAD:$RAMA_REVISION"
           }
           git add -A img
           git diff --cached --quiet || {
-            git commit -q -m "Publicar imágenes de fichas: $IN_APROBAR"
+            git commit -q -m "Publicar imágenes ($IN_PERFIL): $IN_APROBAR $IN_PROMOVER"
             git push -q origin "HEAD:${{ github.event.repository.default_branch }}"
           }

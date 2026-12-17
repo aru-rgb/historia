@@ -15,6 +15,10 @@
     "calidad_webp_mini": 75
   },
 
+  "_modo_nota": "modo «muestras»: todo lo que se genera son pruebas de identidad visual. Aprobar NO publica: guarda la muestra en la rama de revisión, en muestras/<categoría>/<diseño>/. Solo con modo «definitivo» (que se cambia a mano, con permiso expreso) se puede publicar en img/ o promover una muestra ya aprobada. En modo muestras no se puede activar la generación masiva.",
+  "modo": "muestras",
+  "rutas_muestras": {"fichas": "fichas", "guerreros": "01-guerreros", "gobernantes": "02-gobernantes", "poblacion": "03-poblacion-civil", "armas": "04-armas-y-equipamiento/diseno-a-objeto", "equipamiento": "04-armas-y-equipamiento/diseno-c-equipamiento-sobre-guerrero", "unidades": "05-unidades-militares/diseno-a-comparacion", "formacion": "05-unidades-militares/diseno-b-formacion", "organizacion": "05-unidades-militares/diseno-c-organizacion", "vehiculos": "06-vehiculos/diseno-a-vehiculo", "vehiculos_uso": "06-vehiculos/diseno-b-en-uso", "despiece": "06-vehiculos/diseno-c-despiece", "arq_ciudad": "07-arquitectura/diseno-a-ciudad", "arq_edificio": "07-arquitectura/diseno-b-edificio", "arq_seccion": "07-arquitectura/diseno-c-seccion", "arq_interior": "07-arquitectura/diseno-d-interior", "arq_calle": "07-arquitectura/diseno-e-calle"},
+  "max_muestras_por_ejecucion": 3,
   "generacion_masiva_activada": false,
   "max_imagenes_sin_masiva": 1,
   "max_imagenes_por_ejecucion": 25,

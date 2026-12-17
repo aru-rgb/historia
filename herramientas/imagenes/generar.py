@@ -447,6 +447,16 @@ def main():
     gasto = cargar_json(gasto_p, {"meses": {}, "historial": []})
     publicadas = cargar_json(RAIZ / carpeta / f"{args.perfil}.json", {})
 
+    # ---- modo muestras: solo pruebas individuales de identidad visual
+    if cfg.get("modo", "muestras") == "muestras":
+        if cfg["generacion_masiva_activada"]:
+            fallo("config.json está en modo «muestras»: la generación masiva no puede estar activada.")
+        if not lista(args.ids):
+            fallo("Modo «muestras»: indica en «ids» la prueba o pruebas concretas que quieres generar.")
+        if len(lista(args.ids)) > cfg.get("max_muestras_por_ejecucion", 3):
+            fallo(f"Modo «muestras»: como máximo {cfg.get('max_muestras_por_ejecucion', 3)} pruebas por ejecución.")
+        log("Modo «muestras»: lo generado es una prueba; al aprobarla se guarda como muestra, no se publica.")
+
     # ---- límites de cantidad
     limite = cfg["max_imagenes_por_ejecucion"] if cfg["generacion_masiva_activada"] else cfg["max_imagenes_sin_masiva"]
     maximo = max(1, min(args.max, limite))

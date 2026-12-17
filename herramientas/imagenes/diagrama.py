@@ -216,7 +216,11 @@ def main():
     texto(d, (M, yp), "Fuentes: " + datos.get("fuentes", ""), f_pq, c_sec, W - 2 * M)
 
     final = lienzo.resize((W, H), Image.LANCZOS).convert("RGB")
-    salida = Path(a.salida) if a.salida else RAIZ / cfg["perfiles"]["organizacion"]["carpeta_publicadas"] / f"{a.id}.webp"
+    if cfg.get("modo", "muestras") == "muestras":   # pruebas: nunca a img/
+        defecto = RAIZ / "muestras" / cfg["rutas_muestras"]["organizacion"] / f"{a.id}.webp"
+    else:
+        defecto = RAIZ / cfg["perfiles"]["organizacion"]["carpeta_publicadas"] / f"{a.id}.webp"
+    salida = Path(a.salida) if a.salida else defecto
     salida.parent.mkdir(parents=True, exist_ok=True)
     final.save(salida, "WEBP", quality=90, method=6) if salida.suffix == ".webp" else final.save(salida)
     print(f"OK {salida}")

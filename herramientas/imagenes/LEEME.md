@@ -1,5 +1,10 @@
 # Imágenes de fichas con OpenAI
 
+> **Modo actual: «muestras».** Todo lo que se genera son pruebas para definir la identidad visual de HISTORIA. Aprobar una imagen **no la publica**: la guarda como muestra de referencia en la rama `imagenes-revision`, en `muestras/<categoría>/<diseño>/`, con su ficha en `muestras/indice.json`. Nada se copia a `img/` ni a la rama principal. El generador exige ids concretos (como máximo 3 por ejecución) y no admite la generación masiva. `anotar.py` y `diagrama.py` también guardan sus resultados en `muestras/`.
+>
+> Para pasar a la generación definitiva hay que cambiar a mano `"modo": "definitivo"` en `config.json`, **solo con permiso expreso**. Entonces aprobar publica en `img/`, y el campo «promover» del flujo de revisión publica una muestra ya aprobada sin volver a generarla, para no gastar créditos.
+
+
 Todo se maneja desde la pestaña **Actions** del repositorio. La clave vive solo en el secreto `OPENAI_API_KEY`; no aparece en el código ni en los registros (el script además tapa cualquier texto que se parezca a una clave).
 
 ## Flujos
