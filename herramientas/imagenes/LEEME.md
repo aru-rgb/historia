@@ -148,3 +148,16 @@ Edificio completo, entero y sin ruina, en vista de tres cuartos sobre el pergami
 
 ### Diseño E · perfil «arq_calle» (a pie de calle)
 16:9 con la cámara a 1,70 m: calle, fachadas, tiendas y vida cotidiana, como si se paseara por allí. Ejemplo: `calle-de-ur-paleobabilonica` (misma base que el interior, para que casen).
+
+## Paisajes y territorios
+Valles fluviales, llanuras, montañas, bosques, estepas, desiertos, archipiélagos y costas de cada civilización. Tres diseños bien diferenciados, todos 16:9 y sin referencia fija. **La IA nunca hace mapas, fronteras ni cartografía**: los tres prompts lo prohíben; los mapas se harán aparte con datos cartográficos y código.
+- Una descripción común por territorio y época en `bases/` (relieve, aguas, clima, vegetación, fauna, colores y lo que no debe aparecer), compartida por los tres diseños con `BASE:`. Preparada: `baja-mesopotamia-dinastico-arcaico` (Sumer, c. 2500 a. C.; la costa antigua del Golfo, incierta, no se dibuja con precisión).
+
+### Diseño A · perfil «pais_natural» (paisaje natural)
+El terreno es el protagonista: relieve, aguas, vegetación, clima; sin personas ni construcciones protagonistas. Ejemplo: `baja-mesopotamia` (las marismas al amanecer).
+
+### Diseño B · perfil «pais_aereo» (territorio desde el aire)
+Vista aérea oblicua muy alta, realista y enciclopédica, para entender cómo el relieve, los ríos, las zonas fértiles y las rutas condicionaban a la civilización; asentamientos y campos solo a su escala y si ayudan. No es un mapa. Ejemplo: `baja-mesopotamia` (el Éufrates, sus diques, los canales, las marismas y la estepa, con Ur diminuta).
+
+### Diseño C · perfil «pais_habitado» (paisaje habitado)
+El paisaje sigue siendo protagonista, con caminos, campos, rebaños, poblados, barcas y trabajos a escala real y con la tecnología de la época. Ejemplo: `baja-mesopotamia` (siega de la cebada junto a un canal; sin cigoñales, que aparecen después).
