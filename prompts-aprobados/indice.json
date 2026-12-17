@@ -1,4 +1,105 @@
 {
+ "armas/punal-de-oro-de-ur": {
+  "perfil": "armas",
+  "id": "punal-de-oro-de-ur",
+  "titulo": "Puñal de oro de Ur y su vaina",
+  "categoria": "04-armas-y-equipamiento/diseno-a-objeto",
+  "prompt": "prompts-aprobados/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur.txt",
+  "prompt_sha": "136dd5aa448c3f53",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur.webp",
+  "mini": "validadas/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur-mini.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.067,
+  "usage": {
+   "input_tokens": 2205,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 669
+   },
+   "output_tokens": 1712,
+   "output_tokens_details": {
+    "image_tokens": 1712,
+    "text_tokens": 0
+   },
+   "total_tokens": 3917
+  },
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "arq_ciudad/ur-iii": {
+  "perfil": "arq_ciudad",
+  "id": "ur-iii",
+  "titulo": "Ur en tiempos de la III dinastía",
+  "categoria": "07-arquitectura/diseno-a-ciudad",
+  "prompt": "prompts-aprobados/07-arquitectura/diseno-a-ciudad/ur-iii.txt",
+  "prompt_sha": "34420ef871af9a63",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/07-arquitectura/diseno-a-ciudad/ur-iii.webp",
+  "mini": "validadas/07-arquitectura/diseno-a-ciudad/ur-iii-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0474,
+  "usage": {
+   "input_tokens": 1000,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1000
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2413
+  },
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "gobernantes/gudea-de-lagash": {
+  "perfil": "gobernantes",
+  "id": "gudea-de-lagash",
+  "titulo": "Gudea de Lagash",
+  "categoria": "02-gobernantes",
+  "prompt": "prompts-aprobados/02-gobernantes/gudea-de-lagash.txt",
+  "prompt_sha": "d3d7d5d1939e4c09",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/02-gobernantes/gudea-de-lagash.webp",
+  "mini": "validadas/02-gobernantes/gudea-de-lagash-mini.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.055,
+  "usage": {
+   "input_tokens": 735,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 735
+   },
+   "output_tokens": 1712,
+   "output_tokens_details": {
+    "image_tokens": 1712,
+    "text_tokens": 0
+   },
+   "total_tokens": 2447
+  },
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
  "guerreros/guerrero-sumerio": {
   "perfil": "guerreros",
   "id": "guerrero-sumerio",
@@ -34,5 +135,176 @@
   },
   "destino": "Archivo de Sumeria (pendiente de incorporar)",
   "referencia_definitiva_de": "guerreros"
+ },
+ "inv_despiece/torno-de-alfarero": {
+  "perfil": "inv_despiece",
+  "id": "torno-de-alfarero",
+  "titulo": "Despiece del torno de alfarero mesopotámico",
+  "categoria": "13-inventos/diseno-c-despiece",
+  "prompt": "prompts-aprobados/13-inventos/diseno-c-despiece/torno-de-alfarero.txt",
+  "prompt_sha": "865f8ac615bf5602",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/13-inventos/diseno-c-despiece/torno-de-alfarero.webp",
+  "mini": "validadas/13-inventos/diseno-c-despiece/torno-de-alfarero-mini.webp",
+  "tamano": "1536x1536",
+  "complejidad": "high",
+  "coste_usd": 0.0908,
+  "usage": {
+   "input_tokens": 2163,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 627
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 4674
+  },
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "pais_natural/baja-mesopotamia": {
+  "perfil": "pais_natural",
+  "id": "baja-mesopotamia",
+  "titulo": "Marismas de la Baja Mesopotamia",
+  "categoria": "08-paisajes/diseno-a-natural",
+  "prompt": "prompts-aprobados/08-paisajes/diseno-a-natural/baja-mesopotamia.txt",
+  "prompt_sha": "3d5729d55b4e62e0",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/08-paisajes/diseno-a-natural/baja-mesopotamia.webp",
+  "mini": "validadas/08-paisajes/diseno-a-natural/baja-mesopotamia-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0465,
+  "usage": {
+   "input_tokens": 826,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 826
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2239
+  },
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "rel_dioses/enki": {
+  "perfil": "rel_dioses",
+  "id": "enki",
+  "titulo": "Enki (Ea), dios de las aguas dulces y la sabiduría",
+  "categoria": "12-religion/diseno-a-dioses",
+  "prompt": "prompts-aprobados/12-religion/diseno-a-dioses/enki.txt",
+  "prompt_sha": "b47ed56463294be2",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/12-religion/diseno-a-dioses/enki.webp",
+  "mini": "validadas/12-religion/diseno-a-dioses/enki-mini.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.108,
+  "usage": {
+   "input_tokens": 2282,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 746
+   },
+   "output_tokens": 3067,
+   "output_tokens_details": {
+    "image_tokens": 3067,
+    "text_tokens": 0
+   },
+   "total_tokens": 5349
+  },
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "vehiculos/carro-de-guerra-sumerio": {
+  "perfil": "vehiculos",
+  "id": "carro-de-guerra-sumerio",
+  "titulo": "Carro de guerra sumerio",
+  "categoria": "06-vehiculos/diseno-a-vehiculo",
+  "prompt": "prompts-aprobados/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio.txt",
+  "prompt_sha": "4899087d3ac3d512",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio.webp",
+  "mini": "validadas/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio-mini.webp",
+  "tamano": "1920x1280",
+  "complejidad": "high",
+  "coste_usd": 0.1092,
+  "usage": {
+   "input_tokens": 2525,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 989
+   },
+   "output_tokens": 3067,
+   "output_tokens_details": {
+    "image_tokens": 3067,
+    "text_tokens": 0
+   },
+   "total_tokens": 5592
+  },
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "vida_comercio/puerto-de-ur-cobre-de-dilmun": {
+  "perfil": "vida_comercio",
+  "id": "puerto-de-ur-cobre-de-dilmun",
+  "titulo": "El cobre de Dilmun llega al puerto de Ur",
+  "categoria": "11-vida-cotidiana/diseno-c-comercio",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun.txt",
+  "prompt_sha": "a6982486a61259fd",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun.webp",
+  "mini": "validadas/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.047,
+  "usage": {
+   "input_tokens": 914,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 914
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2327
+  },
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
  }
 }

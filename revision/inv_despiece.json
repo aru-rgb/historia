@@ -1,6 +1,6 @@
 {
  "torno-de-alfarero": {
-  "estado": "pendiente",
+  "estado": "validada",
   "titulo": "Despiece del torno de alfarero mesopotámico",
   "categoria": "sujeto",
   "epoca": null,
@@ -21,6 +21,7 @@
   "prompt_sha": "865f8ac615bf5602",
   "coste_usd": 0.0908,
   "fecha": "2026-12-17T05:26:40Z",
-  "kb": 252.6
+  "kb": 252.6,
+  "fecha_revision": "2026-12-17T07:35:04Z"
  }
 }

@@ -1,6 +1,6 @@
 {
  "carro-de-guerra-sumerio": {
-  "estado": "pendiente",
+  "estado": "validada",
   "titulo": "Carro de guerra sumerio",
   "categoria": "sujeto",
   "epoca": null,
@@ -20,6 +20,7 @@
   "prompt_sha": "4899087d3ac3d512",
   "coste_usd": 0.1092,
   "fecha": "2026-12-17T07:23:29Z",
-  "kb": 327.1
+  "kb": 327.1,
+  "fecha_revision": "2026-12-17T07:35:04Z"
  }
 }

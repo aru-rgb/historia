@@ -1,6 +1,6 @@
 {
  "puerto-de-ur-cobre-de-dilmun": {
-  "estado": "pendiente",
+  "estado": "validada",
   "titulo": "El cobre de Dilmun llega al puerto de Ur",
   "categoria": "sujeto",
   "epoca": null,
@@ -17,6 +17,7 @@
   "prompt_sha": "a6982486a61259fd",
   "coste_usd": 0.047,
   "fecha": "2026-12-17T05:24:11Z",
-  "kb": 735.5
+  "kb": 735.5,
+  "fecha_revision": "2026-12-17T07:35:04Z"
  }
 }

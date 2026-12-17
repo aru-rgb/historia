@@ -1,6 +1,6 @@
 {
  "punal-de-oro-de-ur": {
-  "estado": "pendiente",
+  "estado": "validada",
   "titulo": "Puñal de oro de Ur y su vaina",
   "categoria": "sujeto",
   "epoca": null,
@@ -20,6 +20,7 @@
   "prompt_sha": "136dd5aa448c3f53",
   "coste_usd": 0.067,
   "fecha": "2026-12-17T05:15:34Z",
-  "kb": 226.9
+  "kb": 226.9,
+  "fecha_revision": "2026-12-17T07:35:04Z"
  }
 }

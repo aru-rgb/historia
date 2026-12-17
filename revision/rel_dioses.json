@@ -1,6 +1,6 @@
 {
  "enki": {
-  "estado": "pendiente",
+  "estado": "validada",
   "titulo": "Enki (Ea), dios de las aguas dulces y la sabiduría",
   "categoria": "sujeto",
   "epoca": null,
@@ -20,6 +20,7 @@
   "prompt_sha": "b47ed56463294be2",
   "coste_usd": 0.108,
   "fecha": "2026-12-17T07:28:26Z",
-  "kb": 433.4
+  "kb": 433.4,
+  "fecha_revision": "2026-12-17T07:35:04Z"
  }
 }
