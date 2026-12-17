@@ -117,6 +117,42 @@
     },
     "destino": "Archivo de Sumeria (pendiente de incorporar)"
   },
+  "arq_edificio/partenon": {
+    "perfil": "arq_edificio",
+    "id": "partenon",
+    "titulo": "El Partenón de Atenas (c. 432 a. C.)",
+    "categoria": "07-arquitectura/diseno-b-edificio",
+    "prompt": "prompts-aprobados/07-arquitectura/diseno-b-edificio/partenon.txt",
+    "prompt_sha": "8a78e55d07d0b6d9",
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "estado": "validada visualmente",
+    "fecha": "2026-12-17T18:41:44Z",
+    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+    "imagen": "validadas/07-arquitectura/diseno-b-edificio/partenon.webp",
+    "mini": "validadas/07-arquitectura/diseno-b-edificio/partenon-mini.webp",
+    "tamano": "1920x1280",
+    "complejidad": "high",
+    "coste_usd": 0.1083,
+    "usage": {
+      "input_tokens": 2332,
+      "input_tokens_details": {
+        "image_tokens": 1536,
+        "text_tokens": 796
+      },
+      "output_tokens": 3067,
+      "output_tokens_details": {
+        "image_tokens": 3067,
+        "text_tokens": 0
+      },
+      "total_tokens": 5399
+    },
+    "civilizacion": "Grecia (Atenas)",
+    "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+  },
   "arq_interior/casa-de-deir-el-medina": {
     "perfil": "arq_interior",
     "id": "casa-de-deir-el-medina",
@@ -337,6 +373,42 @@
     },
     "civilizacion": "Egipto e hititas",
     "destino": "Archivo de Egipto e hititas (pendiente de incorporar, sin regenerar)"
+  },
+  "despiece/barco-de-gokstad": {
+    "perfil": "despiece",
+    "id": "barco-de-gokstad",
+    "titulo": "Despiece del barco vikingo de Gokstad",
+    "categoria": "06-vehiculos/diseno-c-despiece",
+    "prompt": "prompts-aprobados/06-vehiculos/diseno-c-despiece/barco-de-gokstad.txt",
+    "prompt_sha": "dd74d6d68bc230a8",
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "estado": "validada visualmente",
+    "fecha": "2026-12-17T18:41:44Z",
+    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+    "imagen": "validadas/06-vehiculos/diseno-c-despiece/barco-de-gokstad.webp",
+    "mini": "validadas/06-vehiculos/diseno-c-despiece/barco-de-gokstad-mini.webp",
+    "tamano": "1920x1280",
+    "complejidad": "high",
+    "coste_usd": 0.1097,
+    "usage": {
+      "input_tokens": 2610,
+      "input_tokens_details": {
+        "image_tokens": 1536,
+        "text_tokens": 1074
+      },
+      "output_tokens": 3067,
+      "output_tokens_details": {
+        "image_tokens": 3067,
+        "text_tokens": 0
+      },
+      "total_tokens": 5677
+    },
+    "civilizacion": "Vikingos",
+    "destino": "Archivo de Vikingos (pendiente de incorporar, sin regenerar)"
   },
   "esc_acontecimiento/victoria-de-eannatum": {
     "perfil": "esc_acontecimiento",
