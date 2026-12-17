@@ -43,7 +43,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add imagenes resultados gasto.json 2>/dev/null || true
+          for f in imagenes resultados gasto.json; do [ -e "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then echo "Nada que guardar"; exit 0; fi
           git commit -q -m "Imágenes de Shorts generadas"
           for i in 1 2 3; do
