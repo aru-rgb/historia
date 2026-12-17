@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 0.496,
-   "imagenes": 6
+   "usd": 0.5434,
+   "imagenes": 7
   }
  },
  "historial": [
@@ -118,6 +118,25 @@
      "text_tokens": 0
     },
     "total_tokens": 4057
+   }
+  },
+  {
+   "fecha": "2026-12-17T05:19:23Z",
+   "perfil": "arq_ciudad",
+   "id": "ur-iii",
+   "usd": 0.0474,
+   "usage": {
+    "input_tokens": 1000,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 1000
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2413
    }
   }
  ]
