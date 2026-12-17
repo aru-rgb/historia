@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 2.583,
-   "imagenes": 38
+   "usd": 2.6282,
+   "imagenes": 39
   }
  },
  "historial": [
@@ -726,6 +726,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2009
+   }
+  },
+  {
+   "fecha": "2026-12-17T17:26:07Z",
+   "perfil": "vida_familiar",
+   "id": "familia-campesina-siglo-xv",
+   "usd": 0.0452,
+   "usage": {
+    "input_tokens": 555,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 555
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 1968
    }
   }
  ]
