@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 4.3668,
-   "imagenes": 65
+   "usd": 4.4455,
+   "imagenes": 66
   }
  },
  "historial": [
@@ -1239,6 +1239,25 @@
      "text_tokens": 0
     },
     "total_tokens": 4833
+   }
+  },
+  {
+   "fecha": "2026-12-17T18:13:29Z",
+   "perfil": "vida_oficios",
+   "id": "taller-de-ceramista-ateniense",
+   "usd": 0.0787,
+   "usage": {
+    "input_tokens": 668,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 668
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3179
    }
   }
  ]
