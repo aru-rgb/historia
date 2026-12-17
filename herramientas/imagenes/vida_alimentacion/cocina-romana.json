@@ -4,114 +4,114 @@
   "imagen": "img/vida-alimentacion/cocina-romana.webp",
   "estilo": {
     "columna_izq": [
-      0.005,
-      0.105
+      0.01,
+      0.17
     ],
     "columna_der": [
-      0.89,
-      0.995
+      0.81,
+      0.99
     ],
-    "tamano": 0.0105
+    "tamano": 0.0115
   },
   "elementos": [
     {
       "id": "pan",
       "nombre": "Pan de ocho porciones (como los de Pompeya)",
       "lado": "izq",
-      "y": 0.15,
+      "y": 0.1,
       "punto": [
-        0.264,
-        0.177
+        0.282,
+        0.161
       ]
     },
     {
       "id": "garum",
       "nombre": "Garum, salsa de pescado, en su urceus",
       "lado": "izq",
-      "y": 0.04,
+      "y": 0.245,
       "punto": [
-        0.473,
-        0.15
+        0.418,
+        0.225
       ]
     },
     {
       "id": "aceitunas",
       "nombre": "Aceitunas y aceite de oliva",
       "lado": "der",
-      "y": 0.07,
+      "y": 0.1,
       "punto": [
-        0.655,
-        0.205
+        0.609,
+        0.164
       ]
     },
     {
       "id": "vino",
       "nombre": "Vino en jarra de terra sigillata y vaso de vidrio",
       "lado": "izq",
-      "y": 0.3,
+      "y": 0.38,
       "punto": [
-        0.168,
-        0.43
+        0.282,
+        0.382
       ]
     },
     {
       "id": "puls",
       "nombre": "Puls, gachas de trigo",
-      "lado": "izq",
-      "y": 0.52,
+      "lado": "der",
+      "y": 0.3,
       "punto": [
-        0.423,
-        0.437
+        0.614,
+        0.362
       ]
     },
     {
       "id": "frutas",
       "nombre": "Higos, uvas y granada",
-      "lado": "der",
-      "y": 0.2,
+      "lado": "izq",
+      "y": 0.55,
       "punto": [
-        0.718,
-        0.382
+        0.232,
+        0.559
       ]
     },
     {
       "id": "huevos",
       "nombre": "Huevos y queso fresco",
       "lado": "izq",
-      "y": 0.8,
+      "y": 0.72,
       "punto": [
-        0.173,
-        0.744
+        0.273,
+        0.73
       ]
     },
     {
       "id": "mortarium",
       "nombre": "Mortero (mortarium) con hierbas",
-      "lado": "izq",
-      "y": 0.64,
+      "lado": "der",
+      "y": 0.62,
       "punto": [
-        0.436,
-        0.655
+        0.509,
+        0.709
       ]
     },
     {
       "id": "patella",
       "nombre": "Sartén de bronce (patella)",
-      "lado": "der",
-      "y": 0.72,
+      "lado": "izq",
+      "y": 0.88,
       "punto": [
-        0.691,
-        0.696
+        0.382,
+        0.894
       ]
     },
     {
       "id": "sal",
       "nombre": "Sal y pimienta (importada de la India)",
       "lado": "der",
-      "y": 0.88,
+      "y": 0.86,
       "punto": [
-        0.7,
-        0.859
+        0.609,
+        0.9
       ]
     }
   ],

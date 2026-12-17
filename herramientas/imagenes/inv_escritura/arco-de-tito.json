@@ -7,8 +7,8 @@
   "edicion": "CIL VI 945. Arco de Tito, cara oriental del ático, Roma (81-82 d. C.).",
   "estilo": {
     "panel_x": [
-      0.89,
-      0.995
+      0.845,
+      0.99
     ],
     "panel_y": 0.1,
     "columna_izq": [
@@ -27,20 +27,20 @@
       "fuente": "latina",
       "esquinas": [
         [
-          0.195,
-          0.27
+          0.223,
+          0.235
         ],
         [
-          0.822,
-          0.307
+          0.777,
+          0.235
         ],
         [
-          0.824,
-          0.722
+          0.777,
+          0.696
         ],
         [
-          0.195,
-          0.722
+          0.223,
+          0.696
         ]
       ],
       "lineas": [

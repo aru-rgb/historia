@@ -5,10 +5,10 @@
   "estilo": {
     "columna_izq": [
       0.015,
-      0.2
+      0.22
     ],
     "columna_der": [
-      0.8,
+      0.81,
       0.985
     ],
     "tamano": 0.011
@@ -18,40 +18,40 @@
       "id": "porticus",
       "nombre": "Pórtico de 16 columnas de granito",
       "lado": "izq",
-      "y": 0.19,
+      "y": 0.13,
       "punto": [
-        0.145,
-        0.655
+        0.186,
+        0.682
       ]
     },
     {
       "id": "puertas",
       "nombre": "Puertas de bronce",
       "lado": "izq",
-      "y": 0.26,
+      "y": 0.2,
       "punto": [
-        0.314,
-        0.682
+        0.409,
+        0.737
       ]
     },
     {
       "id": "bloque",
       "nombre": "Cuerpo intermedio",
       "lado": "izq",
-      "y": 0.12,
+      "y": 0.06,
       "punto": [
-        0.359,
-        0.409
+        0.309,
+        0.293
       ]
     },
     {
       "id": "muro",
       "nombre": "Muro del tambor (c. 6 m) con arcos de descarga",
       "lado": "der",
-      "y": 0.975,
+      "y": 0.965,
       "punto": [
-        0.859,
-        0.682
+        0.864,
+        0.641
       ]
     },
     {
@@ -60,68 +60,68 @@
       "lado": "izq",
       "y": 0.985,
       "punto": [
-        0.605,
-        0.668
+        0.595,
+        0.737
       ]
     },
     {
       "id": "cupula",
       "nombre": "Cúpula de hormigón (43,3 m de diámetro)",
       "lado": "der",
-      "y": 0.25,
+      "y": 0.15,
       "punto": [
-        0.8,
-        0.341
+        0.781,
+        0.33
       ]
     },
     {
       "id": "casetones",
       "nombre": "Cinco anillos de 28 casetones",
-      "lado": "der",
-      "y": 0.18,
+      "lado": "izq",
+      "y": 0.27,
       "punto": [
         0.582,
-        0.355
+        0.327
       ]
     },
     {
       "id": "oculo",
       "nombre": "Óculo (c. 9 m)",
       "lado": "der",
-      "y": 0.04,
+      "y": 0.03,
       "punto": [
-        0.605,
-        0.112
+        0.595,
+        0.13
       ]
     },
     {
       "id": "aligerado",
       "nombre": "Hormigón aligerado con piedra pómez arriba",
       "lado": "der",
-      "y": 0.11,
+      "y": 0.09,
       "punto": [
-        0.691,
-        0.136
+        0.727,
+        0.191
       ]
     },
     {
       "id": "anillos",
       "nombre": "Anillos escalonados exteriores",
-      "lado": "izq",
-      "y": 0.05,
+      "lado": "der",
+      "y": 0.215,
       "punto": [
-        0.427,
-        0.218
+        0.845,
+        0.318
       ]
     },
     {
       "id": "suelo",
       "nombre": "Pavimento de mármol",
       "lado": "izq",
-      "y": 0.925,
+      "y": 0.945,
       "punto": [
-        0.636,
-        0.819
+        0.618,
+        0.832
       ]
     }
   ],
