@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 0.5434,
-   "imagenes": 7
+   "usd": 0.5899,
+   "imagenes": 8
   }
  },
  "historial": [
@@ -137,6 +137,25 @@
      "text_tokens": 0
     },
     "total_tokens": 2413
+   }
+  },
+  {
+   "fecha": "2026-12-17T05:20:36Z",
+   "perfil": "pais_natural",
+   "id": "baja-mesopotamia",
+   "usd": 0.0465,
+   "usage": {
+    "input_tokens": 826,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 826
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2239
    }
   }
  ]

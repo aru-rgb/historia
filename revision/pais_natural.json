@@ -1,0 +1,20 @@
+{
+ "baja-mesopotamia": {
+  "estado": "pendiente",
+  "titulo": "Marismas de la Baja Mesopotamia",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/pais-natural/baja-mesopotamia.webp",
+  "mini": "img/pais-natural/baja-mesopotamia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "prompt_sha": "3d5729d55b4e62e0",
+  "coste_usd": 0.0465,
+  "fecha": "2026-12-17T05:20:36Z",
+  "kb": 716.3
+ }
+}
