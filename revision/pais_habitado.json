@@ -1,0 +1,20 @@
+{
+ "valle-sagrado-inca": {
+  "estado": "pendiente",
+  "titulo": "El valle del Urubamba en época inca (c. 1500)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/pais-habitado/valle-sagrado-inca.webp",
+  "mini": "img/pais-habitado/valle-sagrado-inca-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "prompt_sha": "fb0c4967e509a4bd",
+  "coste_usd": 0.0456,
+  "fecha": "2026-12-17T17:16:45Z",
+  "kb": 1039.8
+ }
+}
