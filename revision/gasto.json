@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 3.8785,
-   "imagenes": 59
+   "usd": 3.9579,
+   "imagenes": 60
   }
  },
  "historial": [
@@ -1125,6 +1125,25 @@
      "text_tokens": 0
     },
     "total_tokens": 5420
+   }
+  },
+  {
+   "fecha": "2026-12-17T18:03:07Z",
+   "perfil": "esc_transformacion",
+   "id": "ferrocarril-liverpool-manchester-1830",
+   "usd": 0.0794,
+   "usage": {
+    "input_tokens": 815,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 815
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3326
    }
   }
  ]
