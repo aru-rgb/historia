@@ -1,0 +1,25 @@
+{
+ "carro-de-guerra-sumerio": {
+  "estado": "pendiente",
+  "titulo": "Carro de guerra sumerio",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/vehiculos/carro-de-guerra-sumerio.webp",
+  "mini": "img/vehiculos/carro-de-guerra-sumerio-mini.webp",
+  "fondo": {
+   "medido": "#E7BC8D",
+   "final": "#E9C898"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "00bcf707816f7f0e",
+  "coste_usd": 0.0677,
+  "fecha": "2026-12-17T05:17:56Z",
+  "kb": 324.9
+ }
+}

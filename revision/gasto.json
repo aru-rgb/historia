@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 0.4283,
-   "imagenes": 5
+   "usd": 0.496,
+   "imagenes": 6
   }
  },
  "historial": [
@@ -99,6 +99,25 @@
      "text_tokens": 0
     },
     "total_tokens": 3933
+   }
+  },
+  {
+   "fecha": "2026-12-17T05:17:56Z",
+   "perfil": "vehiculos",
+   "id": "carro-de-guerra-sumerio",
+   "usd": 0.0677,
+   "usage": {
+    "input_tokens": 2345,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 809
+    },
+    "output_tokens": 1712,
+    "output_tokens_details": {
+     "image_tokens": 1712,
+     "text_tokens": 0
+    },
+    "total_tokens": 4057
    }
   }
  ]
