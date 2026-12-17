@@ -1,0 +1,29 @@
+# Archivos de civilizaciones e imágenes
+
+Cada civilización vive en `civilizaciones/<id>/` (el id es el de `catalog.json`):
+
+| Archivo | Qué es | Quién lo escribe |
+|---|---|---|
+| `ficha.json` | Índice común de 24 apartados (con sus subapartados), textos, fuentes y qué está documentado | Claude, con fuentes históricas fiables |
+| `imagenes.json` | Plan visual: un recurso por imagen, con apartado, orden, diseño, ficha del prompt, título, descripción, avisos | Claude; lo completa `planificar.py` |
+| `plan-visual.md` | Informe legible del plan: qué hay, qué falta, dónde va y cuánto cuesta | `planificar.py` |
+| `web.json` | Variantes web de cada imagen (tamaños y pesos) | `preparar_web.py` |
+
+El documento HTML **no se escribe a mano**: lo genera `construir_html.py` a partir de `ficha.json` e `imagenes.json`.
+
+## Herramientas (ninguna gasta créditos salvo la generación real)
+
+- `planificar.py <civ> [--proponer]`: completa el plan (diseño del manual, estado, imagen validada que se reutiliza, capa de código, coste pagado y estimado) y propone los diseños que la documentación permite.
+- `comprobar_civilizacion.py <civ>`: índice, apartados, duplicados (misma imagen, mismo prompt, parecido visual), fichas y documentación, anotaciones marcadas, inscripciones verificadas, aviso de IA en todo, tamaño y calidad del diseño validado, pergamino, texto escrito por la IA (OCR) y presupuesto.
+- `preparar_web.py <civ>`: variantes WebP (1600 px, calidad 86; 640 px, calidad 80; 2048 px, calidad 88, solo con almacenamiento externo) con la marca de IA en los metadatos. En modo muestras van a `vista-previa/web/`.
+- `construir_html.py <civ> [--idioma en]`: el documento, con las imágenes en su apartado, pie con título, descripción, **aviso de IA siempre**, nivel de documentación y aviso de rigor; los rótulos, identificaciones y anotaciones son **texto real en una capa SVG**, traducible. En modo muestras va a `vista-previa/docs/`.
+- `generar_civilizacion.py <civ>`: una sola orden para todas las imágenes pendientes, con la calidad validada de cada diseño y el tope de la civilización. Solo simulación mientras la generación masiva esté desactivada. En GitHub: flujo **Imágenes · civilización completa**.
+
+## Reglas
+
+- Sin portadas: «Ficha rápida» y «En pocas palabras» no llevan imágenes; el perfil `fichas` está excluido de la producción.
+- Toda imagen hecha con IA lleva el aviso de reconstrucción con IA, sea cual sea su nivel de documentación.
+- Las imágenes validadas se reutilizan sin regenerar cuando son históricamente adecuadas para la civilización.
+- La web sirve siempre la imagen limpia; los textos los pone el código.
+- Los originales PNG de OpenAI se guardan fuera del repositorio, como descargas adjuntas de la publicación `originales-<civ>` (o `originales-pruebas`). Para servir las imágenes desde otro sitio basta con cambiar `almacenamiento.base_url` (y `base_url_externo`) en `config.json` y volver a construir el HTML.
+- Presupuesto (`presupuesto.py`): 94 USD por ciclo de facturación de OpenAI y 7 USD por civilización, contando pruebas y regeneraciones. El día de inicio del ciclo está en `presupuesto.ciclo.dia_inicio` (pendiente de confirmar).

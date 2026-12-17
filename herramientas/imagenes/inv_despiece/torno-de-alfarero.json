@@ -2,12 +2,60 @@
   "_nota": "Anotaciones del despiece (diseño C de inventos). Sobre la imagen ya generada: punto = lugar exacto (x, y en proporción 0–1); lado; y = altura del rótulo; punto null = sin marcar. hipotetico: true → línea discontinua y leyenda. movimientos: flechas de funcionamiento ({\"puntos\": [[x,y],...], \"texto\": \"…\", \"texto_en\": [x,y]}), p. ej. el giro de la rueda. medidas: solo con fuente.",
   "titulo": "Despiece del torno de alfarero mesopotámico",
   "imagen": "img/inv-despiece/torno-de-alfarero.webp",
-  "estilo": {"columna_izq": [0.02, 0.19], "columna_der": [0.81, 0.98], "tamano": 0.017},
+  "estilo": {
+    "columna_izq": [
+      0.02,
+      0.19
+    ],
+    "columna_der": [
+      0.81,
+      0.98
+    ],
+    "tamano": 0.017
+  },
   "elementos": [
-    {"id": "barro", "nombre": "Pella de barro", "lado": "der", "y": 0.18, "punto": null},
-    {"id": "rueda", "nombre": "Rueda o cabezal de arcilla cocida", "lado": "der", "y": 0.42, "punto": null, "hipotetico": true},
-    {"id": "pivote", "nombre": "Pivote", "lado": "izq", "y": 0.60, "punto": null, "hipotetico": true},
-    {"id": "piedra", "nombre": "Piedra de apoyo con cavidad cónica (hallada en excavaciones)", "lado": "izq", "y": 0.80, "punto": null}
+    {
+      "id": "barro",
+      "nombre": "Pella de barro",
+      "lado": "der",
+      "y": 0.18,
+      "punto": [
+        0.573,
+        0.182
+      ]
+    },
+    {
+      "id": "rueda",
+      "nombre": "Rueda o cabezal de arcilla cocida",
+      "lado": "der",
+      "y": 0.42,
+      "punto": [
+        0.691,
+        0.4
+      ],
+      "hipotetico": true
+    },
+    {
+      "id": "pivote",
+      "nombre": "Pivote",
+      "lado": "izq",
+      "y": 0.64,
+      "punto": [
+        0.473,
+        0.645
+      ],
+      "hipotetico": true
+    },
+    {
+      "id": "piedra",
+      "nombre": "Piedra de apoyo con cavidad cónica (hallada en excavaciones)",
+      "lado": "izq",
+      "y": 0.82,
+      "punto": [
+        0.382,
+        0.818
+      ]
+    }
   ],
   "movimientos": [],
   "medidas": []

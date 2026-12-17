@@ -1,0 +1,25 @@
+# Ur-Nammu construye el zigurat de Ur
+# perfil: esc_acontecimiento · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 2048x1152
+# referencias: ninguna
+# documentación: mixto
+# composición: diagonal
+
+Hyper-realistic, cinematic historical reconstruction of a specific historical event, like a still from a carefully researched historical film, in a horizontal 16:9 format. The image must make it immediately clear what is happening, who the protagonists are, where and at what moment, as described below; the protagonists are clearly identifiable by their position, dress and attributes. Composition: the action organised along a strong diagonal from foreground to background, leading the eye to the protagonists. Light and atmosphere suited to the event (time of day, weather, dust, smoke), with natural, slightly muted colours and realistic depth. Maximum historical accuracy and coherence between clothing, hairstyles, weapons, objects, architecture, landscape and chronology for the exact place and date described below, based on texts, images and archaeological evidence. 
+
+Shared description of this place and period, common to every image of it in this series (follow it exactly, so that all the images are consistent):
+Building: the ziggurat of Nanna at Ur, built by Ur-Nammu and completed by Shulgi, around 2100 BC, as excavated by Leonard Woolley.
+Plan and size: a solid stepped tower on a rectangular plan of about 62 by 43 metres at the base, its corners oriented to the cardinal points; the first stage about 11 metres high.
+Construction: a solid core of sun-dried mud brick (no rooms inside), encased in a thick skin of baked brick laid in bitumen mortar, about 2.5 metres thick; the outer walls slope slightly inwards and are articulated by shallow buttresses; rows of narrow vertical slots (weeper holes) pierce the casing to drain the core.
+Stairs: three stairways of about one hundred steps each on the north-east face: a central stairway perpendicular to the facade and two side stairways running along the facade, all three meeting at a gateway at the top of the first stage.
+Upper stages: a second, smaller stage is partly preserved; the third stage and the shrine on top are not preserved and are hypothetical reconstructions.
+Colours: the brown and buff of baked brick and bitumen; no glazed bricks, no paint, no stone.
+
+Event: the building of the great ziggurat of the moon god Nanna at Ur by King Ur-Nammu, around 2100 BC, known from his building inscriptions stamped on the bricks, the Stele of Ur-Nammu (which shows the king carrying building tools before the god) and his copper foundation figures (the king carrying a basket of earth on his head), and from the excavation of the ziggurat by Leonard Woolley.
+Documented (follow it): the solid mud-brick core of the first stage rising with its inward-sloping walls and shallow buttresses, being cased with baked bricks laid in bitumen; the three great stairways on the north-east face under construction; thousands of bricks; Ur-Nammu in his brimmed royal cap and fringed shawl, carrying a basket of earth on his head as on his foundation figures, leading the ceremony at the foot of the stairway, with priests and officials around him.
+Reconstructed (keep generic): workers in plain wool kilts carrying bricks in baskets on their heads and backs up wooden ramps and ladders, others moulding mud bricks in wooden frames and stacking them to dry, a fire heating bitumen in a large pot, a scribe counting bricks on a tablet, overseers; the city of Ur with its walls and the river in the distance; dust and morning light.
+Realism: it must look like a real photograph of real people and real objects, taken on the spot with a professional camera, with natural skin, real materials, worn and used surfaces, dust and imperfections; no painterly, illustrated, video-game or poster look; every object, weapon and tool drawn with correct construction, proportions and scale.
+No upper stages or shrine finished yet, no glazed bricks, no iron tools, no wheelbarrows, no cranes or pulleys, no horses, no text on bricks shown legibly.
+
+The event itself is documented, but many visual details are reconstructions: keep those details plausible, sober and generic, and add nothing spectacular or specific that is not described.
+
+No gore, no mutilation, no close-up of wounds or dead bodies; violence is suggested, never shown graphically. No text, letters, readable inscriptions, numbers, captions, labels, logos, watermarks, signatures, borders, frames, vignettes or decorative elements. No anachronisms, no fantasy, no supernatural elements, no gods or spirits shown as real beings, no exaggerated heroics, no modern faces or make-up, no cartoon or stylised look.

@@ -478,6 +478,18 @@ def a_webp(cfg: dict, png: bytes, destino: Path, mini: Path, etiquetas: list[str
 # --------------------------------------------------------------------------
 # Git (rama de revisión)
 # --------------------------------------------------------------------------
+def guardar_original(cfg: dict, perfil: str, iid: str, png: bytes):
+    """El PNG tal como lo entrega OpenAI, en máxima calidad, se deja en _originales/
+    (fuera de git). El flujo de GitHub lo sube como descarga adjunta de una
+    publicación (config.json, almacenamiento.originales); no entra en el repositorio."""
+    if not cfg.get("almacenamiento", {}).get("originales"):
+        return
+    d = DIR / "_originales" / perfil
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{iid}.png").write_bytes(png)
+
+
+# --------------------------------------------------------------------------
 def git(rev: Path, *a):
     subprocess.run(["git", "-C", str(rev), *a], check=True, stdout=subprocess.DEVNULL)
 
@@ -497,6 +509,7 @@ def main():
     ap.add_argument("--perfil", default="fichas")
     ap.add_argument("--ids", default="")
     ap.add_argument("--civilizacion", default="")
+    ap.add_argument("--civ", default="", help="Civilización del plan (civilizaciones/<id>/): aplica su tope de gasto")
     ap.add_argument("--epoca", default="")
     ap.add_argument("--categoria", default="")
     ap.add_argument("--texto", default="")
@@ -571,9 +584,17 @@ def main():
         if len(elegidas) >= maximo:
             break
 
-    # ---- presupuesto
+    # ---- presupuesto: ciclo de facturación de OpenAI y tope por civilización (presupuesto.py)
+    import presupuesto as pres
     mes = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m")
-    gastado_mes = gasto["meses"].get(mes, {}).get("usd", 0.0)
+    ini_c, fin_c = pres.ciclo_de(dt.datetime.now(dt.timezone.utc), cfg)
+    ciclo_txt = pres.etiqueta_ciclo(ini_c, fin_c)
+    tope_ciclo = cfg["presupuesto"]["mensual_usd"]
+    gastado_mes = pres.gasto_en_ciclo(gasto["historial"], cfg)
+    tope_civ = cfg["presupuesto"]["por_civilizacion_usd"]
+    gastado_civ = pres.gasto_civilizacion(gasto["historial"], args.civ) if args.civ else 0.0
+    if args.civ and args.perfil in cfg.get("perfiles_excluidos_produccion", []):
+        fallo(f"El perfil «{args.perfil}» no se usa en la producción por civilizaciones.")
     presupuesto_ejec = args.presupuesto if args.presupuesto is not None else cfg["presupuesto_por_ejecucion_usd_por_defecto"]
     est_unidad = coste_estimado(cfg, args.calidad, len(refs))
 
@@ -581,7 +602,10 @@ def main():
     resumen(f"- Modelo: `{cfg['modelo']}` · calidad `{args.calidad}` · complejidad `{cfg.get('complejidad', '—')}`"
             f" · tamaño `{cfg['tamano_api']}`"
             f"{' · referencias: ' + ', '.join(refs) if refs else ''}")
-    resumen(f"- Gasto registrado este mes ({mes}): **{gastado_mes:.3f} USD** de {cfg['presupuesto_mensual_usd']:.2f} USD")
+    resumen(f"- Gasto del ciclo de facturación {ciclo_txt}: **{gastado_mes:.3f} USD** de {tope_ciclo:.2f} USD"
+            + ("" if cfg["presupuesto"]["ciclo"].get("confirmado") else " (día de inicio del ciclo pendiente de confirmar)"))
+    if args.civ:
+        resumen(f"- Gasto de la civilización «{args.civ}» (pruebas y regeneraciones incluidas): **{gastado_civ:.3f} USD** de {tope_civ:.2f} USD")
     resumen(f"- Tope de esta ejecución: {presupuesto_ejec:.2f} USD · estimación por imagen (con margen): {est_unidad:.3f} USD")
     resumen(f"- Seleccionadas: {len(elegidas)} · saltadas: {len(saltadas)}\n")
     if saltadas:
@@ -626,9 +650,13 @@ def main():
             log("Me detengo: la siguiente imagen superaría el tope de esta ejecución.")
             resumen("\n**Detenido:** se alcanzó el tope de gasto de esta ejecución.")
             break
-        if gastado_mes + est_it > cfg["presupuesto_mensual_usd"]:
-            log("Me detengo: la siguiente imagen superaría el presupuesto mensual.")
-            resumen("\n**Detenido:** se alcanzó el presupuesto mensual de config.json.")
+        if gastado_mes + est_it > tope_ciclo:
+            log("Me detengo: la siguiente imagen superaría el presupuesto del ciclo de facturación.")
+            resumen("\n**Detenido:** se alcanzó el presupuesto del ciclo de facturación de config.json.")
+            break
+        if args.civ and gastado_civ + est_it > tope_civ:
+            log(f"Me detengo: la siguiente imagen superaría el tope de la civilización «{args.civ}».")
+            resumen(f"\n**Detenido:** se alcanzó el tope de {tope_civ:.2f} USD de la civilización «{args.civ}».")
             break
         duplicado = next((k for k, v in manif.items() if v.get("prompt_sha") == sha and k != iid), None)
         if duplicado:
@@ -648,6 +676,7 @@ def main():
         ruta = rev / "revision" / carpeta / f"{iid}.webp"
         mini = rev / "revision" / carpeta / f"{iid}-mini.webp"
         fondo = a_webp(cfg_it, png, ruta, mini, it.get("etiquetas"))
+        guardar_original(cfg, args.perfil, iid, png)
         (rev / "revision" / "prompts" / args.perfil).mkdir(parents=True, exist_ok=True)
         (rev / "revision" / "prompts" / args.perfil / f"{iid}.txt").write_text(prompt + "\n", encoding="utf-8")
 
@@ -666,7 +695,10 @@ def main():
         m = gasto["meses"].setdefault(mes, {"usd": 0.0, "imagenes": 0})
         m["usd"] = round(m["usd"] + coste, 4)
         m["imagenes"] += 1
-        gasto["historial"].append({"fecha": ahora, "perfil": args.perfil, "id": iid, "usd": round(coste, 4), "usage": usage})
+        gasto["historial"].append({"fecha": ahora, "perfil": args.perfil, "id": iid, "usd": round(coste, 4), "usage": usage,
+                                   "ciclo": ciclo_txt, "tipo": "prueba" if cfg.get("modo", "muestras") == "muestras" else "produccion",
+                                   "regeneracion": pres.es_regeneracion(gasto["historial"], args.perfil, iid),
+                                   **({"civilizacion": args.civ} if args.civ else {})})
         guardar_json(manif_p, manif)
         guardar_json(gasto_p, gasto)
         # Se guarda tras CADA imagen: si se cancela la ejecución, no se pierde lo hecho.
@@ -674,13 +706,14 @@ def main():
 
         gastado_ejec += coste
         gastado_mes += coste
+        gastado_civ += coste
         hechas += 1
         log(f"OK {iid}: {manif[iid]['kb']} KB · coste {coste_txt}" + (f" · fondo {fondo['medido']} → {fondo['final']}" if fondo else ""))
         url = f"{servidor}/{repo}/blob/{rama_rev}/revision/{carpeta}/{iid}.webp"
         resumen(f"- ✅ **{it['t']}** (`{iid}`) · {manif[iid]['kb']} KB · {coste_txt} · [ver imagen]({url})")
 
     resumen(f"\n**Total:** {hechas} imagen(es) · {gastado_ejec:.4f} USD en esta ejecución · "
-            f"{gastado_mes:.4f} USD este mes.")
+            f"{gastado_mes:.4f} USD en el ciclo {ciclo_txt}" + (f" · {gastado_civ:.4f} USD en «{args.civ}»." if args.civ else "."))
 
 
 if __name__ == "__main__":

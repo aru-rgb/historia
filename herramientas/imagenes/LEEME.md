@@ -1,5 +1,7 @@
 # Imágenes de fichas con OpenAI
 
+> **Integración con las civilizaciones:** ver `herramientas/civilizaciones/LEEME.md` (plan visual, HTML generado, rótulos por código, almacenamiento y la orden única por civilización). Los PNG originales se guardan fuera del repositorio, como descargas adjuntas de GitHub.
+
 > **Modo actual: «muestras».** Todo lo que se genera son pruebas para definir la identidad visual de HISTORIA. **No se guarda ninguna imagen como muestra ni se publica nada**: aprobar una prueba guarda solo su **prompt** en la rama `imagenes-revision`, en `prompts-aprobados/<categoría>/<diseño>/<id>.txt`, con su ficha en `prompts-aprobados/indice.json`. Nada se copia a `img/` ni a la rama principal. El generador exige ids concretos (máximo 3 por ejecución) y no admite la generación masiva. `anotar.py` y `diagrama.py` dejan sus resultados en `vista-previa/`, que no se sube.
 >
 > **Prompts listos para OpenAI:** `python herramientas/imagenes/exportar_prompts.py` escribe en `prompts/<categoría>/<diseño>/<id>.txt` el prompt final de cada ficha preparada, exactamente como se enviaría, con su perfil, tamaño y referencias. No genera nada.
@@ -46,7 +48,7 @@ Todo se maneja desde la pestaña **Actions** del repositorio. La clave vive solo
 El estilo común está en `config.json` (`estilo`, `prohibido`, `plantillas_categoria`). Para usar imágenes existentes como referencia de estilo, rellena `referencias` con rutas del repo (p. ej. `img/portada/p02.webp`); entonces se usa `/v1/images/edits`.
 
 ## Gasto
-- Tope por ejecución (campo `presupuesto_usd`) y tope mensual (`presupuesto_mensual_usd` en `config.json`, 20 USD).
+- Tope por ejecución (campo `presupuesto_usd`), tope por **ciclo de facturación de OpenAI** (94 USD) y tope por civilización (7 USD), en el bloque `presupuesto` de `config.json`. Se cuentan desde el historial completo de `revision/gasto.json`, pruebas y regeneraciones incluidas (`presupuesto.py` da el informe). La estimación previa usa el consumo real medido (margen del 20 %).
 - El coste real se calcula con los tokens que devuelve OpenAI y se apunta en `revision/gasto.json` de la rama de revisión.
 - Antes de cada imagen se comprueba que la siguiente no supere ningún tope.
 

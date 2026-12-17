@@ -114,6 +114,12 @@ jobs:
             --referencias "$IN_REFS" --reemplazar "$IN_REEMPLAZAR" \
             --revision "$RUNNER_TEMP/revision" "${extra[@]}"
 
+      - name: Guardar los originales PNG fuera del repositorio
+        if: ${{ !inputs.simulacion && always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash herramientas/imagenes/subir_originales.sh pruebas
+
       - name: Copia descargable de las imágenes nuevas
         if: ${{ !inputs.simulacion && always() }}
         uses: actions/upload-artifact@v4

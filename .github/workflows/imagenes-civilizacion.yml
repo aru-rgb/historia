@@ -1,0 +1,81 @@
+name: "Imágenes · civilización completa"
+# Una sola orden para todas las imágenes pendientes de una civilización
+# (civilizaciones/<id>/imagenes.json). Lo generado queda en la rama de revisión,
+# pendiente de aprobación; no se publica nada. Mientras la generación masiva esté
+# desactivada en config.json, solo funciona la simulación (sin gasto).
+
+on:
+  workflow_dispatch:
+    inputs:
+      civilizacion:
+        description: "Identificador de la civilización (carpeta de civilizaciones/, p. ej. sumer)"
+        required: true
+        default: sumer
+      simulacion:
+        description: "Simulación: comprueba el plan y enseña prompts y costes sin llamar a OpenAI (no gasta créditos)"
+        type: boolean
+        default: true
+      confirmar:
+        description: "Para generar de verdad escribe GENERAR (además hace falta la generación masiva activada)"
+        required: false
+
+permissions:
+  contents: write   # rama de revisión y descargas adjuntas con los originales
+
+concurrency:
+  group: imagenes-generar   # la misma cola que el flujo de pruebas: nunca dos generaciones a la vez
+  cancel-in-progress: false
+
+jobs:
+  civilizacion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      RAMA_REVISION: imagenes-revision
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: |
+          pip install -q -r herramientas/imagenes/requirements.txt
+          sudo apt-get install -y -qq tesseract-ocr >/dev/null
+
+      - name: Preparar rama de revisión
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin "$RAMA_REVISION:refs/remotes/origin/$RAMA_REVISION"
+          git worktree add -q "$RUNNER_TEMP/revision" "origin/$RAMA_REVISION"
+          git -C "$RUNNER_TEMP/revision" switch -q -c "$RAMA_REVISION"
+
+      - name: Comprobar el plan y el presupuesto
+        env:
+          IN_CIV: ${{ inputs.civilizacion }}
+        run: |
+          python herramientas/civilizaciones/comprobar_civilizacion.py "$IN_CIV" --gasto "$RUNNER_TEMP/revision/revision/gasto.json"
+          python herramientas/imagenes/presupuesto.py --gasto "$RUNNER_TEMP/revision/revision/gasto.json" --civ "$IN_CIV"
+
+      - name: Generar las imágenes pendientes
+        env:
+          OPENAI_API_KEY: ${{ !inputs.simulacion && secrets.OPENAI_API_KEY || '' }}
+          IN_CIV: ${{ inputs.civilizacion }}
+          IN_SIM: ${{ inputs.simulacion }}
+          IN_CONF: ${{ inputs.confirmar }}
+        run: |
+          extra=()
+          if [ "$IN_SIM" = "true" ]; then extra+=(--simulacion); fi
+          python herramientas/civilizaciones/generar_civilizacion.py "$IN_CIV" --revision "$RUNNER_TEMP/revision" \
+            --confirmar "$IN_CONF" "${extra[@]}"
+
+      - name: Guardar los originales PNG fuera del repositorio
+        if: ${{ !inputs.simulacion && always() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          IN_CIV: ${{ inputs.civilizacion }}
+        run: bash herramientas/imagenes/subir_originales.sh "$IN_CIV"

@@ -1,0 +1,15 @@
+# Inanna (Ishtar), diosa del amor y de la guerra
+# perfil: rel_dioses · modelo: gpt-image-2.6-sunburst · calidad: xhigh · complejidad: high · tamaño: 1280x1920
+# referencias: herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp
+
+Encyclopedic historical illustration, hyper-realistic, in the exact rendering style of the attached reference image: a single deity of an ancient religion, shown full-body from head to feet as the culture's own images represent it, standing (or seated or in the pose described), centred, in a vertical 2:3 format, rendered as a realistic figure with real materials and textures while keeping exactly the traditional iconography. Plain warm parchment-beige background, colour #E9C8A1, empty except for a subtle paper texture and a soft ground shadow; soft, natural light from the upper left. All iconography (attributes, symbols, headdress, clothing, hairstyle, associated animals, gestures) must follow how this exact culture and period represented them in its own art and texts, as described below; no modern reinterpretations, no fantasy art conventions and no elements borrowed from other cultures. Do not invent attributes that are not described. 
+
+Deity: Inanna, called Ishtar by the Akkadians, goddess of love, fertility and war, the planet Venus, city goddess of Uruk; iconography of the Akkadian period, around 2300–2150 BC, as on the cylinder seal of Ishtar (Oriental Institute, Chicago) and other seals of the period.
+Appearance: a young woman with long dark hair falling over her back, a strong, proud face; on her head the horned crown of divinity, a tall cap with superimposed pairs of horns, topped by a small star; a long robe of flounced tiers reaching the ankles, covering her completely, with a cape over the shoulders; a broad necklace of beads.
+Attributes: maces and quivers of arrows rising from behind her shoulders like a fan, as on the seals; a pair of folded wings on her back, as on the Ishtar seal; she holds a curved sickle-sword or a bunch of dates in one hand; one foot placed on the back of a crouching lion beside her.
+Pose: standing, upright and commanding, seen from the front in three-quarter view.
+No nudity, no Greek or Roman dress, no Western fantasy armour, no glowing effects.
+
+The attached image is the fixed style reference for this whole series: copy its rendering technique, parchment background colour and texture and soft lighting. Do NOT copy the person, face, clothing, weapon or pose from the reference: this image shows the deity described in this prompt.
+
+Only the deity; no worshippers, no temple, no scenery. No text, letters, readable inscriptions, numbers, captions, labels, logos, watermarks, signatures, borders, frames or vignettes. No fantasy glow, magic effects, halos, light rays (unless described as part of the iconography), no cartoon, anime, comic or stylised look, no modern faces or make-up, no elements of other religions or cultures. 

@@ -1,0 +1,1462 @@
+{
+  "_nota": "Plan visual de la civilización: un recurso por imagen. Lo completa y comprueba herramientas/civilizaciones/planificar.py (diseño, estado, imagen reutilizada, capa de código, coste). Los campos de texto van por idioma para poder traducirlos.",
+  "civ": "sumer",
+  "recursos": [
+    {
+      "id": "sumer-01",
+      "apartado": "territorio-y-geografia",
+      "subapartado": "dos-rios-caprichosos",
+      "orden": 1,
+      "perfil": "pais_natural",
+      "ficha": "baja-mesopotamia",
+      "descripcion": {
+        "es": "Las marismas y los campos de la Baja Mesopotamia, entre el Tigris y el Éufrates."
+      },
+      "diseno": "08 A · Paisajes · natural",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Marismas de la Baja Mesopotamia"
+      },
+      "aviso_ia": true,
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/08-paisajes/diseno-a-natural/baja-mesopotamia.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "coste": {
+        "pagado_usd": 0.0465,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      }
+    },
+    {
+      "id": "sumer-02",
+      "apartado": "territorio-y-geografia",
+      "subapartado": "un-pais-pequeno",
+      "orden": 2,
+      "perfil": "pais_aereo",
+      "ficha": "baja-mesopotamia",
+      "descripcion": {
+        "es": "Vista aérea de la llanura aluvial: ciudades, canales, campos y marismas hasta el golfo."
+      },
+      "diseno": "08 B · Paisajes · aéreo",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El territorio de Sumer desde el aire"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0452
+      }
+    },
+    {
+      "id": "sumer-03",
+      "apartado": "territorio-y-geografia",
+      "subapartado": "hacer-un-campo",
+      "orden": 3,
+      "perfil": "pais_habitado",
+      "ficha": "baja-mesopotamia",
+      "descripcion": {
+        "es": "La siega de la cebada junto a un canal de riego, con pastores, aldeas y barcas de juncos."
+      },
+      "diseno": "08 C · Paisajes · habitado",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Campos y marismas de Sumer"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0456
+      }
+    },
+    {
+      "id": "sumer-04",
+      "apartado": "origenes-del-pueblo",
+      "subapartado": "antes-de-las-ciudades",
+      "orden": 1,
+      "perfil": "pais_habitado",
+      "ficha": "aldea-de-el-obeid",
+      "descripcion": {
+        "es": "Una aldea de la época de El Obeid junto a las marismas de Eridu, mil años antes de las primeras ciudades."
+      },
+      "diseno": "08 C · Paisajes · habitado",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0456
+      }
+    },
+    {
+      "id": "sumer-05",
+      "apartado": "historia-por-etapas",
+      "subapartado": "1-uruk-y-la-revolucion-urbana-c-4000-3100-a-c",
+      "orden": 1,
+      "perfil": "arq_edificio",
+      "ficha": "templo-blanco-de-uruk",
+      "descripcion": {
+        "es": "El Templo Blanco sobre la gran terraza de Uruk, uno de los primeros edificios monumentales."
+      },
+      "diseno": "07 B · Arquitectura · edificio",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El Templo Blanco de Uruk"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.1083
+      }
+    },
+    {
+      "id": "sumer-06",
+      "apartado": "historia-por-etapas",
+      "subapartado": "1-uruk-y-la-revolucion-urbana-c-4000-3100-a-c",
+      "orden": 2,
+      "perfil": "esc_transformacion",
+      "ficha": "fundacion-de-habuba-kabira",
+      "descripcion": {
+        "es": "Colonos de Uruk fundan Habuba Kabira junto al Éufrates sirio: la expansión de Uruk."
+      },
+      "diseno": "09 C · Escenas · transformaciones",
+      "tipo": "ia",
+      "titulo": {
+        "es": "La fundación de Habuba Kabira, colonia de Uruk"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0804
+      }
+    },
+    {
+      "id": "sumer-07",
+      "apartado": "historia-por-etapas",
+      "subapartado": "3-dinastico-arcaico-c-2900-2334-a-c",
+      "orden": 3,
+      "perfil": "esc_acontecimiento",
+      "ficha": "victoria-de-eannatum",
+      "descripcion": {
+        "es": "Eannatum de Lagash vence a Umma en la guerra por el Gu-edena (Estela de los Buitres)."
+      },
+      "diseno": "09 A · Escenas · acontecimiento",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Victoria de Eannatum de Lagash sobre Umma"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "coste": {
+        "pagado_usd": 0.2098,
+        "generaciones": 3,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      }
+    },
+    {
+      "id": "sumer-08",
+      "apartado": "historia-por-etapas",
+      "subapartado": "4-bajo-acad-2334-c-2154-a-c",
+      "orden": 4,
+      "perfil": "esc_acontecimiento",
+      "ficha": "sargon-y-lugalzagesi",
+      "descripcion": {
+        "es": "Sargón de Acad lleva cautivo a Lugalzagesi de Uruk ante la puerta de Enlil en Nippur."
+      },
+      "diseno": "09 A · Escenas · acontecimiento",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Sargón de Acad lleva cautivo a Lugalzagesi a Nippur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0819
+      }
+    },
+    {
+      "id": "sumer-09",
+      "apartado": "historia-por-etapas",
+      "subapartado": "5-el-renacimiento-sumerio-y-la-iii-dinastia-de-ur-2112-2004-a-c",
+      "orden": 5,
+      "perfil": "esc_acontecimiento",
+      "ficha": "ur-nammu-construye-el-zigurat",
+      "descripcion": {
+        "es": "Ur-Nammu dirige la construcción del gran zigurat de Ur."
+      },
+      "diseno": "09 A · Escenas · acontecimiento",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Ur-Nammu construye el zigurat de Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0819
+      }
+    },
+    {
+      "id": "sumer-10",
+      "apartado": "gobernantes-principales",
+      "subapartado": "quien-mandaba-en-una-ciudad-sumeria",
+      "orden": 1,
+      "perfil": "gobernantes",
+      "ficha": "rey-sacerdote-de-uruk",
+      "descripcion": {
+        "es": "El gobernante de Uruk hacia el 3300 a. C., llamado hoy «rey-sacerdote»: no conocemos su nombre."
+      },
+      "diseno": "02 · Gobernantes",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El «rey-sacerdote» de Uruk"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.055
+      }
+    },
+    {
+      "id": "sumer-11",
+      "apartado": "gobernantes-principales",
+      "subapartado": "algunas-figuras-de-cerca",
+      "orden": 2,
+      "perfil": "gobernantes",
+      "ficha": "gudea-de-lagash",
+      "descripcion": {
+        "es": "Gudea, gobernante de Lagash, según sus estatuas de diorita."
+      },
+      "diseno": "02 · Gobernantes",
+      "tipo": "ia",
+      "aviso_ia": true,
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/02-gobernantes/gudea-de-lagash.webp",
+        "calidad": "high",
+        "tamano": "1280x1920"
+      },
+      "coste": {
+        "pagado_usd": 0.055,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "titulo": {
+        "es": "Gudea, gobernante de Lagash"
+      }
+    },
+    {
+      "id": "sumer-12",
+      "apartado": "gobernantes-principales",
+      "subapartado": "algunas-figuras-de-cerca",
+      "orden": 3,
+      "perfil": "gobernantes",
+      "ficha": "ur-nammu",
+      "descripcion": {
+        "es": "Ur-Nammu, fundador de la III dinastía de Ur."
+      },
+      "diseno": "02 · Gobernantes",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Ur-Nammu, rey de Ur"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.055
+      }
+    },
+    {
+      "id": "sumer-13",
+      "apartado": "ejercito-y-guerras",
+      "subapartado": "como-se-combatia",
+      "orden": 1,
+      "perfil": "guerreros",
+      "ficha": "guerrero-sumerio",
+      "descripcion": {
+        "es": "Un lancero sumerio del Dinástico Arcaico, según el Estandarte de Ur y la Estela de los Buitres."
+      },
+      "diseno": "01 · Guerreros",
+      "tipo": "ia",
+      "aviso_ia": true,
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/01-guerreros/guerrero-sumerio.webp",
+        "calidad": "high",
+        "tamano": "1280x1920"
+      },
+      "coste": {
+        "pagado_usd": 0.2467,
+        "generaciones": 2,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "titulo": {
+        "es": "Lancero sumerio"
+      }
+    },
+    {
+      "id": "sumer-14",
+      "apartado": "ejercito-y-guerras",
+      "subapartado": "como-se-combatia",
+      "orden": 2,
+      "perfil": "equipamiento",
+      "ficha": "guerrero-sumerio",
+      "descripcion": {
+        "es": "El equipo del lancero, pieza a pieza."
+      },
+      "imagen_base": "guerreros/guerrero-sumerio",
+      "diseno": "04 C · Armas · sobre el guerrero",
+      "tipo": "codigo",
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/equipamiento/guerrero-sumerio.json",
+        "existe": true
+      },
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/04-armas-y-equipamiento/diseno-c-equipamiento-sobre-guerrero/guerrero-sumerio.webp",
+        "calidad": null,
+        "tamano": null
+      },
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": null,
+        "estimado_usd": 0.0
+      },
+      "titulo": {
+        "es": "El equipo del lancero sumerio"
+      }
+    },
+    {
+      "id": "sumer-15",
+      "apartado": "ejercito-y-guerras",
+      "subapartado": "como-se-combatia",
+      "orden": 3,
+      "perfil": "armas",
+      "ficha": "punal-de-oro-de-ur",
+      "descripcion": {
+        "es": "El puñal de oro y lapislázuli del Cementerio Real de Ur."
+      },
+      "diseno": "04 A · Armas · objeto",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Puñal de oro de Ur y su vaina"
+      },
+      "aviso_ia": true,
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur.webp",
+        "calidad": "high",
+        "tamano": "1280x1920"
+      },
+      "coste": {
+        "pagado_usd": 0.067,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      }
+    },
+    {
+      "id": "sumer-16",
+      "apartado": "ejercito-y-guerras",
+      "subapartado": "como-se-combatia",
+      "orden": 4,
+      "perfil": "armas",
+      "ficha": "casco-sumerio-de-cobre",
+      "descripcion": {
+        "es": "Casco de cobre de los soldados del Cementerio Real de Ur."
+      },
+      "diseno": "04 A · Armas · objeto",
+      "tipo": "ia",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.067
+      },
+      "titulo": {
+        "es": "Casco sumerio de cobre"
+      }
+    },
+    {
+      "id": "sumer-17",
+      "apartado": "ejercito-y-guerras",
+      "subapartado": "como-se-combatia",
+      "orden": 5,
+      "perfil": "unidades",
+      "ficha": "ejercito-sumerio",
+      "descripcion": {
+        "es": "Los tipos de soldado del ejército sumerio, a la misma escala."
+      },
+      "diseno": "05 A · Unidades · comparación",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Ejército sumerio (Dinástico Arcaico III)"
+      },
+      "aviso_ia": true,
+      "rotulos": [
+        "Lancero con capa",
+        "Infante de falange",
+        "Soldado de carro",
+        "Rey en campaña"
+      ],
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "coste": {
+        "pagado_usd": 0.3408,
+        "generaciones": 4,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      }
+    },
+    {
+      "id": "sumer-18",
+      "apartado": "ejercito-y-guerras",
+      "subapartado": "como-se-combatia",
+      "orden": 6,
+      "perfil": "formacion",
+      "ficha": "falange-de-lagash",
+      "descripcion": {
+        "es": "La falange de Lagash en formación cerrada."
+      },
+      "diseno": "05 B · Unidades · formación",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Falange de Lagash"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0798
+      }
+    },
+    {
+      "id": "sumer-19",
+      "apartado": "ejercito-y-guerras",
+      "subapartado": "como-se-combatia",
+      "orden": 7,
+      "perfil": "bat_primera_linea",
+      "ficha": "lagash-contra-umma",
+      "descripcion": {
+        "es": "El choque de las falanges de Lagash y Umma."
+      },
+      "diseno": "10 B · Batallas · primera línea",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Lagash contra Umma: el choque de las falanges"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0796
+      }
+    },
+    {
+      "id": "sumer-20",
+      "apartado": "ejercito-y-guerras",
+      "subapartado": "como-se-combatia",
+      "orden": 8,
+      "perfil": "vehiculos",
+      "ficha": "carro-de-guerra-sumerio",
+      "descripcion": {
+        "es": "El carro de guerra sumerio de cuatro ruedas macizas."
+      },
+      "diseno": "06 A · Vehículos · vehículo",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Carro de guerra sumerio"
+      },
+      "aviso_ia": true,
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280"
+      },
+      "coste": {
+        "pagado_usd": 0.1769,
+        "generaciones": 2,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      }
+    },
+    {
+      "id": "sumer-21",
+      "apartado": "ejercito-y-guerras",
+      "subapartado": "como-se-combatia",
+      "orden": 9,
+      "perfil": "vehiculos_uso",
+      "ficha": "carro-de-guerra-sumerio",
+      "descripcion": {
+        "es": "El carro en combate, tirado por cuatro onagros híbridos."
+      },
+      "diseno": "06 B · Vehículos · en uso",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Carro de guerra sumerio en combate"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0813
+      }
+    },
+    {
+      "id": "sumer-22",
+      "apartado": "ejercito-y-guerras",
+      "subapartado": "como-se-combatia",
+      "orden": 10,
+      "perfil": "despiece",
+      "ficha": "carro-de-guerra-sumerio",
+      "descripcion": {
+        "es": "Las piezas del carro, separadas."
+      },
+      "diseno": "06 C · Vehículos · despiece",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Despiece del carro de guerra sumerio"
+      },
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/despiece/carro-de-guerra-sumerio.json",
+        "existe": true
+      },
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.1097
+      }
+    },
+    {
+      "id": "sumer-23",
+      "apartado": "relaciones-con-otros-pueblos",
+      "subapartado": null,
+      "orden": 1,
+      "perfil": "esc_politica",
+      "ficha": "juramento-de-umma",
+      "descripcion": {
+        "es": "El gobernante de Umma jura ante los dioses respetar la frontera con Lagash."
+      },
+      "diseno": "09 B · Escenas · política",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El juramento de Umma ante Eannatum"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0453
+      }
+    },
+    {
+      "id": "sumer-24",
+      "apartado": "relaciones-con-otros-pueblos",
+      "subapartado": "la-ruta-del-golfo",
+      "orden": 2,
+      "perfil": "vida_comercio",
+      "ficha": "puerto-de-ur-cobre-de-dilmun",
+      "descripcion": {
+        "es": "El cobre llegado de Dilmun se descarga en el puerto de Ur."
+      },
+      "diseno": "11 C · Vida cotidiana · comercio",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El cobre de Dilmun llega al puerto de Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "coste": {
+        "pagado_usd": 0.047,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      }
+    },
+    {
+      "id": "sumer-25",
+      "apartado": "gobierno-administracion-y-leyes",
+      "subapartado": "los-escribas-columna-vertebral-del-estado",
+      "orden": 1,
+      "perfil": "inv_fabricacion",
+      "ficha": "tablilla-de-arcilla",
+      "descripcion": {
+        "es": "Cómo se hacía y se escribía una tablilla de arcilla."
+      },
+      "diseno": "13 E · Inventos · fabricación",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Cómo se hacía una tablilla de arcilla"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "rotulos": [
+        "1 · Preparar la arcilla",
+        "2 · Dar forma",
+        "3 · Cortar el cálamo",
+        "4 · Escribir",
+        "5 · Secar y archivar"
+      ],
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0915
+      }
+    },
+    {
+      "id": "sumer-26",
+      "apartado": "sociedad",
+      "subapartado": "libres-dependientes-y-esclavos",
+      "orden": 1,
+      "perfil": "poblacion",
+      "ficha": "sumer",
+      "descripcion": {
+        "es": "Seis personas de distintas clases sociales de Sumer."
+      },
+      "aviso_rigor": {
+        "es": "La vestimenta cubre el torso más que en las fuentes: en el arte sumerio muchos hombres aparecen con el torso descubierto y la dama noble con el hombro derecho descubierto."
+      },
+      "diseno": "03 · Población civil",
+      "tipo": "ia",
+      "aviso_ia": true,
+      "rotulos": [
+        "Rey",
+        "Sacerdote",
+        "Dama noble",
+        "Escriba",
+        "Campesino",
+        "Mujer del pueblo"
+      ],
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/03-poblacion-civil/sumer.webp",
+        "calidad": "xhigh",
+        "tamano": "1280x1920"
+      },
+      "coste": {
+        "pagado_usd": 0.1103,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "titulo": {
+        "es": "Las clases sociales de Sumer"
+      }
+    },
+    {
+      "id": "sumer-27",
+      "apartado": "sociedad",
+      "subapartado": "la-familia",
+      "orden": 2,
+      "perfil": "vida_familiar",
+      "ficha": "casa-de-ur-manana",
+      "descripcion": {
+        "es": "Una mañana en una casa de Ur."
+      },
+      "diseno": "11 A · Vida cotidiana · familia",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Una mañana en una casa de Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0452
+      }
+    },
+    {
+      "id": "sumer-28",
+      "apartado": "vida-cotidiana",
+      "subapartado": "un-dia-en-la-escuela",
+      "orden": 1,
+      "perfil": "inv_ciencia",
+      "ficha": "matematicas-en-la-escuela-de-ur",
+      "descripcion": {
+        "es": "Alumnos copiando tablas de multiplicar en la escuela de escribas (edubba) de Ur."
+      },
+      "diseno": "13 F · Inventos · ciencia",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Matemáticas en una escuela de escribas de Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0454
+      }
+    },
+    {
+      "id": "sumer-29",
+      "apartado": "vida-cotidiana",
+      "subapartado": "la-ciudad",
+      "orden": 2,
+      "perfil": "arq_ciudad",
+      "ficha": "ur-iii",
+      "descripcion": {
+        "es": "La ciudad de Ur en la época de la III dinastía, con el zigurat y el puerto."
+      },
+      "diseno": "07 A · Arquitectura · ciudad",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Ur en tiempos de la III dinastía"
+      },
+      "aviso_ia": true,
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/07-arquitectura/diseno-a-ciudad/ur-iii.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "coste": {
+        "pagado_usd": 0.0474,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      }
+    },
+    {
+      "id": "sumer-30",
+      "apartado": "vida-cotidiana",
+      "subapartado": "la-ciudad",
+      "orden": 3,
+      "perfil": "arq_calle",
+      "ficha": "calle-de-ur-paleobabilonica",
+      "descripcion": {
+        "es": "Una calle del barrio residencial de Ur."
+      },
+      "aviso_rigor": {
+        "es": "Basada en el barrio excavado por Woolley, de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer."
+      },
+      "diseno": "07 E · Arquitectura · a pie de calle",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Una calle de Ur (periodo paleobabilónico)"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0454
+      }
+    },
+    {
+      "id": "sumer-31",
+      "apartado": "vida-cotidiana",
+      "subapartado": "la-ciudad",
+      "orden": 4,
+      "perfil": "arq_interior",
+      "ficha": "casa-de-ur-paleobabilonica",
+      "descripcion": {
+        "es": "El patio de una casa de Ur."
+      },
+      "aviso_rigor": {
+        "es": "Basada en casas excavadas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la tradición sumeria."
+      },
+      "diseno": "07 D · Arquitectura · interior",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Patio de una casa de Ur (periodo paleobabilónico)"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0456
+      }
+    },
+    {
+      "id": "sumer-32",
+      "apartado": "vida-cotidiana",
+      "subapartado": null,
+      "orden": 5,
+      "perfil": "vida_alimentacion",
+      "ficha": "cocina-paleobabilonica",
+      "descripcion": {
+        "es": "Alimentos, bebidas y utensilios de Mesopotamia."
+      },
+      "aviso_rigor": {
+        "es": "Las recetas conservadas (tablillas de Yale) son paleobabilónicas, c. 1750 a. C., posteriores a Sumer."
+      },
+      "diseno": "11 D · Vida cotidiana · alimentación",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Alimentos y utensilios de Mesopotamia (periodo paleobabilónico)"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/vida_alimentacion/cocina-paleobabilonica.json",
+        "existe": true
+      },
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.1081
+      }
+    },
+    {
+      "id": "sumer-33",
+      "apartado": "vida-cotidiana",
+      "subapartado": null,
+      "orden": 6,
+      "perfil": "vida_ocio",
+      "ficha": "banquete-de-ur",
+      "descripcion": {
+        "es": "Un banquete con música de lira, como en el Estandarte de Ur."
+      },
+      "diseno": "11 E · Vida cotidiana · ocio",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Un banquete en Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0452
+      }
+    },
+    {
+      "id": "sumer-34",
+      "apartado": "economia",
+      "subapartado": null,
+      "orden": 1,
+      "perfil": "vida_agricultura",
+      "ficha": "lecheria-de-tell-al-ubaid",
+      "descripcion": {
+        "es": "Ordeño y elaboración de productos lácteos, como en el friso de Tell al-Ubaid."
+      },
+      "diseno": "11 F · Vida cotidiana · agricultura",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Ordeño y elaboración de lácteos en Sumer"
+      },
+      "documentacion": "documentado",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0454
+      }
+    },
+    {
+      "id": "sumer-35",
+      "apartado": "economia",
+      "subapartado": "prestamos-e-intereses",
+      "orden": 2,
+      "perfil": "inv_individual",
+      "ficha": "balanza-y-pesas-de-pato",
+      "descripcion": {
+        "es": "Balanza y pesas en forma de pato: así se pesaba la plata."
+      },
+      "diseno": "13 A · Inventos · invento",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Balanza de platillos y pesas de piedra en forma de pato"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0667
+      }
+    },
+    {
+      "id": "sumer-36",
+      "apartado": "economia",
+      "subapartado": "la-lana-el-gran-negocio",
+      "orden": 3,
+      "perfil": "vida_oficios",
+      "ficha": "taller-textil-ur-iii",
+      "descripcion": {
+        "es": "Tejedoras en un taller de lana de la III dinastía de Ur."
+      },
+      "diseno": "11 B · Vida cotidiana · oficios",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Un taller textil de la III dinastía de Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0787
+      }
+    },
+    {
+      "id": "sumer-37",
+      "apartado": "religion-y-mitologia",
+      "subapartado": null,
+      "orden": 1,
+      "perfil": "rel_panteon",
+      "ficha": "panteon-acadio",
+      "descripcion": {
+        "es": "Cuatro grandes dioses de Mesopotamia y sus atributos."
+      },
+      "diseno": "12 B · Religión · panteón",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Dioses de Mesopotamia en la época acadia"
+      },
+      "aviso_ia": true,
+      "rotulos": [
+        "Enki · aguas dulces y sabiduría",
+        "Utu · sol y justicia",
+        "Inanna · amor y guerra",
+        "Nanna · luna"
+      ],
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0584
+      }
+    },
+    {
+      "id": "sumer-38",
+      "apartado": "religion-y-mitologia",
+      "subapartado": null,
+      "orden": 2,
+      "perfil": "rel_dioses",
+      "ficha": "enki",
+      "descripcion": {
+        "es": "Enki, dios de las aguas dulces y la sabiduría."
+      },
+      "diseno": "12 A · Religión · dioses",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Enki (Ea), dios de las aguas dulces y la sabiduría"
+      },
+      "aviso_ia": true,
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/12-religion/diseno-a-dioses/enki.webp",
+        "calidad": "xhigh",
+        "tamano": "1280x1920"
+      },
+      "coste": {
+        "pagado_usd": 0.1747,
+        "generaciones": 2,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      }
+    },
+    {
+      "id": "sumer-39",
+      "apartado": "religion-y-mitologia",
+      "subapartado": "como-era-un-templo-sumerio",
+      "orden": 3,
+      "perfil": "rel_rituales",
+      "ficha": "libacion-de-ur-nammu",
+      "descripcion": {
+        "es": "Ur-Nammu ofrece una libación ante el dios luna Nanna."
+      },
+      "diseno": "12 C · Religión · rituales",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Libación de Ur-Nammu ante Nanna"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0789
+      }
+    },
+    {
+      "id": "sumer-40",
+      "apartado": "religion-y-mitologia",
+      "subapartado": "como-era-un-templo-sumerio",
+      "orden": 4,
+      "perfil": "rel_sacerdotes",
+      "ficha": "enheduanna",
+      "descripcion": {
+        "es": "Enheduanna, gran sacerdotisa de Nanna en Ur y autora de himnos."
+      },
+      "diseno": "12 D · Religión · sacerdotes",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Enheduanna, gran sacerdotisa de Nanna en Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0667
+      }
+    },
+    {
+      "id": "sumer-41",
+      "apartado": "religion-y-mitologia",
+      "subapartado": "como-era-un-templo-sumerio",
+      "orden": 5,
+      "perfil": "rel_objetos",
+      "ficha": "objetos-religiosos-sumerios",
+      "descripcion": {
+        "es": "Objetos religiosos de Sumer: estatuas de orantes, figuras de fundación, sellos y símbolos."
+      },
+      "diseno": "12 F · Religión · objetos",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Objetos religiosos de Sumer"
+      },
+      "documentacion": "documentado",
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/rel_objetos/objetos-religiosos-sumerios.json",
+        "existe": true
+      },
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.067
+      }
+    },
+    {
+      "id": "sumer-42",
+      "apartado": "religion-y-mitologia",
+      "subapartado": "el-descenso-de-inanna",
+      "orden": 6,
+      "perfil": "rel_dioses",
+      "ficha": "inanna",
+      "descripcion": {
+        "es": "Inanna, diosa del amor y de la guerra."
+      },
+      "diseno": "12 A · Religión · dioses",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Inanna (Ishtar), diosa del amor y de la guerra"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.108
+      }
+    },
+    {
+      "id": "sumer-43",
+      "apartado": "lengua-y-escritura",
+      "subapartado": "como-funcionaba-el-cuneiforme",
+      "orden": 1,
+      "perfil": "inv_escritura",
+      "ficha": "ladrillo-de-ur-namma",
+      "descripcion": {
+        "es": "Ladrillo con la inscripción de Ur-Nammu para el templo de Nanna."
+      },
+      "aviso_rigor": {
+        "es": "Texto pendiente de cotejar signo a signo con la edición (RIME 3/2)."
+      },
+      "diseno": "13 G · Inventos · escritura",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Ladrillo inscrito de Ur-Namma"
+      },
+      "documentacion": "documentado",
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "inscripcion",
+        "datos": "herramientas/imagenes/inv_escritura/ladrillo-de-ur-namma.json",
+        "existe": true
+      },
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.1079
+      }
+    },
+    {
+      "id": "sumer-44",
+      "apartado": "arte-y-arquitectura",
+      "subapartado": "el-zigurat-de-ur-por-dentro",
+      "orden": 1,
+      "perfil": "arq_edificio",
+      "ficha": "zigurat-de-ur",
+      "descripcion": {
+        "es": "El zigurat de Ur reconstruido."
+      },
+      "diseno": "07 B · Arquitectura · edificio",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Zigurat de Ur"
+      },
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.1083
+      }
+    },
+    {
+      "id": "sumer-45",
+      "apartado": "arte-y-arquitectura",
+      "subapartado": "el-zigurat-de-ur-por-dentro",
+      "orden": 2,
+      "perfil": "arq_seccion",
+      "ficha": "zigurat-de-ur",
+      "descripcion": {
+        "es": "Sección del zigurat: núcleo de adobe y revestimiento de ladrillo cocido."
+      },
+      "diseno": "07 C · Arquitectura · sección",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Sección del zigurat de Ur"
+      },
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/arq_seccion/zigurat-de-ur.json",
+        "existe": true
+      },
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.1084
+      }
+    },
+    {
+      "id": "sumer-46",
+      "apartado": "arte-y-arquitectura",
+      "subapartado": null,
+      "orden": 3,
+      "perfil": "inv_fabricacion",
+      "ficha": "ladrillo-de-barro",
+      "descripcion": {
+        "es": "Cómo se hacía un ladrillo en Mesopotamia."
+      },
+      "diseno": "13 E · Inventos · fabricación",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Cómo se hacía un ladrillo en Mesopotamia"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "rotulos": [
+        "1 · Mezclar barro y paja",
+        "2 · Moldear",
+        "3 · Secar al sol",
+        "4 · Cocer en el horno",
+        "5 · Colocar con betún"
+      ],
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0915
+      }
+    },
+    {
+      "id": "sumer-47",
+      "apartado": "arte-y-arquitectura",
+      "subapartado": "el-cementerio-real-de-ur",
+      "orden": 4,
+      "perfil": "rel_funerarias",
+      "ficha": "entierro-de-puabi",
+      "descripcion": {
+        "es": "El entierro de la reina Puabi en el Cementerio Real de Ur."
+      },
+      "diseno": "12 G · Religión · funerarias",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El entierro de la reina Puabi en Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0792
+      }
+    },
+    {
+      "id": "sumer-48",
+      "apartado": "literatura-ciencia-y-tecnica",
+      "subapartado": "gilgamesh-en-sumerio",
+      "orden": 1,
+      "perfil": "rel_mitos",
+      "ficha": "gilgamesh-y-humbaba",
+      "descripcion": {
+        "es": "Gilgamesh y Enkidu contra Humbaba en el Bosque de los Cedros."
+      },
+      "diseno": "12 E · Religión · mitos",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Gilgamesh y Enkidu contra Humbaba"
+      },
+      "documentacion": "mito",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0788
+      }
+    },
+    {
+      "id": "sumer-49",
+      "apartado": "literatura-ciencia-y-tecnica",
+      "subapartado": null,
+      "orden": 2,
+      "perfil": "inv_despiece",
+      "ficha": "torno-de-alfarero",
+      "descripcion": {
+        "es": "El torno de alfarero mesopotámico, pieza a pieza."
+      },
+      "diseno": "13 C · Inventos · despiece",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Despiece del torno de alfarero mesopotámico"
+      },
+      "documentacion": "hipotetico",
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/inv_despiece/torno-de-alfarero.json",
+        "existe": true
+      },
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/13-inventos/diseno-c-despiece/torno-de-alfarero.webp",
+        "calidad": "high",
+        "tamano": "1536x1536"
+      },
+      "coste": {
+        "pagado_usd": 0.0908,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      }
+    },
+    {
+      "id": "sumer-50",
+      "apartado": "literatura-ciencia-y-tecnica",
+      "subapartado": null,
+      "orden": 3,
+      "perfil": "inv_uso",
+      "ficha": "torno-de-alfarero",
+      "descripcion": {
+        "es": "Un alfarero trabajando con el torno."
+      },
+      "diseno": "13 B · Inventos · en uso",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El torno de alfarero en Mesopotamia"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0454
+      }
+    },
+    {
+      "id": "sumer-51",
+      "apartado": "literatura-ciencia-y-tecnica",
+      "subapartado": null,
+      "orden": 4,
+      "perfil": "inv_evolucion",
+      "ficha": "hoces-de-mesopotamia",
+      "descripcion": {
+        "es": "De la hoz de sílex a la de hierro."
+      },
+      "diseno": "13 D · Inventos · evolución",
+      "tipo": "ia",
+      "titulo": {
+        "es": "De la hoz de sílex a la de hierro en Mesopotamia"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "rotulos": [
+        "Hoz de láminas de sílex · Neolítico, c. 7000 a. C.",
+        "Hoz de arcilla cocida · El Obeid, c. 5000 a. C.",
+        "Hoz de cobre · III milenio a. C.",
+        "Hoz de hierro · Época neoasiria, c. 800 a. C."
+      ],
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "high",
+        "estimado_usd": 0.0585
+      }
+    },
+    {
+      "id": "sumer-52",
+      "apartado": "decadencia-y-fin",
+      "subapartado": "desaparecieron-los-sumerios",
+      "orden": 1,
+      "perfil": "esc_crisis",
+      "ficha": "caida-de-ur",
+      "descripcion": {
+        "es": "La caída de Ur ante los elamitas (2004 a. C.)."
+      },
+      "diseno": "09 D · Escenas · crisis",
+      "tipo": "ia",
+      "titulo": {
+        "es": "La caída de Ur, 2004 a. C."
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "estado": "ficha lista",
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0798
+      }
+    }
+  ],
+  "resumen": {
+    "recursos": 52,
+    "por_estado": {
+      "ficha lista": 39,
+      "validada": 13
+    },
+    "con_ia": 51,
+    "solo_codigo": 1,
+    "pagado_usd": 1.6129,
+    "pendiente_estimado_usd": 2.8156,
+    "pendiente_con_regeneraciones_usd": 3.5195,
+    "total_previsto_usd": 5.1324,
+    "tope_civilizacion_usd": 7.0
+  }
+}

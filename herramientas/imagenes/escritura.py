@@ -133,6 +133,8 @@ def main():
     ap.add_argument("id")
     ap.add_argument("--imagen", help="Imagen del soporte en blanco (por defecto la del JSON)")
     ap.add_argument("--salida")
+    ap.add_argument("--sin-panel", action="store_true",
+                    help="Solo los signos grabados: la transcripción y la traducción las pone la web, traducibles")
     a = ap.parse_args()
     cfg = json.loads((DIR / "config.json").read_text(encoding="utf-8"))
     datos = json.loads((DIR / "inv_escritura" / f"{a.id}.json").read_text(encoding="utf-8"))
@@ -141,9 +143,9 @@ def main():
     for sup in datos["superficies"]:
         im = grabar(im, sup)
     estilo = datos.get("estilo", {})
-    if datos.get("transcripcion"):
+    if datos.get("transcripcion") and not a.sin_panel:
         im = panel(im, datos, estilo)
-    if datos.get("elementos"):
+    if datos.get("elementos") and not a.sin_panel:
         im = anotar.anotar(im, datos)
     if not datos.get("verificado"):
         d = ImageDraw.Draw(im)

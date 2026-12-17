@@ -384,7 +384,8 @@
         "id": "ejercito-sumerio",
         "rama": "imagenes-revision",
         "archivo": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.webp",
-        "mini": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio-mini.webp"
+        "mini": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio-mini.webp",
+        "sin_rotulos": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio-sin-rotulos.webp"
       },
       "prompt_exacto": "herramientas/imagenes/validados/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.prompt.txt",
       "prompt_sha": "046039e1001d85c1",

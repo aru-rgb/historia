@@ -1,0 +1,403 @@
+{
+  "_nota": "Archivo de civilización de HISTORIA. Lo redacta Claude con fuentes históricas fiables siguiendo el índice común de 24 apartados. El HTML se genera con herramientas/civilizaciones/construir_html.py a partir de este archivo y de imagenes.json. Los textos (campo «texto», en HTML sencillo) se redactan en una fase posterior; mientras «texto» sea null el apartado sale como «en preparación».",
+  "esquema": 1,
+  "id": "sumer",
+  "catalogo_id": "sumer",
+  "nombre": "Sumer",
+  "nombre_largo": "Civilización sumeria",
+  "periodo": "c. 4000 – 2004 a. C.",
+  "region": "Baja Mesopotamia (sur del actual Irak)",
+  "estado": "estructura: textos pendientes de redactar",
+  "documentacion": {
+    "_nota": "Qué está documentado: lo usa planificar.py para proponer solo los diseños que tienen base histórica.",
+    "escritura": true,
+    "textos_descifrados": true,
+    "ejercito": true,
+    "vehiculos": true,
+    "armas_conservadas": true,
+    "organizacion_militar": false,
+    "batallas_con_desarrollo_conocido": [],
+    "batallas_documentadas": [
+      "Lagash contra Umma (c. 2450 a. C., Estela de los Buitres)"
+    ],
+    "arquitectura_excavada": true,
+    "vida_cotidiana_documentada": true,
+    "religion_documentada": true,
+    "mitos": true,
+    "tecnologia": true
+  },
+  "apartados": [
+    {
+      "id": "ficha-rapida",
+      "titulo": "Ficha rápida",
+      "admite_imagenes": false,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "en-pocas-palabras",
+      "titulo": "En pocas palabras",
+      "admite_imagenes": false,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "territorio-y-geografia",
+      "titulo": "Territorio y geografía",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "dos-rios-caprichosos",
+          "titulo": "Dos ríos caprichosos",
+          "texto": null
+        },
+        {
+          "id": "un-pais-pequeno",
+          "titulo": "Un país pequeño",
+          "texto": null
+        },
+        {
+          "id": "hacer-un-campo",
+          "titulo": "Hacer un campo",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "como-lo-sabemos",
+      "titulo": "Cómo lo sabemos",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "leer-el-barro",
+          "titulo": "Leer el barro",
+          "texto": null
+        },
+        {
+          "id": "los-problemas-de-la-arqueologia-en-irak",
+          "titulo": "Los problemas de la arqueología en Irak",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "origenes-del-pueblo",
+      "titulo": "Orígenes del pueblo",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "antes-de-las-ciudades",
+          "titulo": "Antes de las ciudades",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "historia-por-etapas",
+      "titulo": "Historia por etapas",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "1-uruk-y-la-revolucion-urbana-c-4000-3100-a-c",
+          "titulo": "1. Uruk y la revolución urbana (c. 4000 – 3100 a. C.)",
+          "texto": null
+        },
+        {
+          "id": "2-yemdet-nasr-c-3100-2900-a-c",
+          "titulo": "2. Yemdet Nasr (c. 3100 – 2900 a. C.)",
+          "texto": null
+        },
+        {
+          "id": "3-dinastico-arcaico-c-2900-2334-a-c",
+          "titulo": "3. Dinástico Arcaico (c. 2900 – 2334 a. C.)",
+          "texto": null
+        },
+        {
+          "id": "4-bajo-acad-2334-c-2154-a-c",
+          "titulo": "4. Bajo Acad (2334 – c. 2154 a. C.)",
+          "texto": null
+        },
+        {
+          "id": "5-el-renacimiento-sumerio-y-la-iii-dinastia-de-ur-2112-2004-a-c",
+          "titulo": "5. El renacimiento sumerio y la III dinastía de Ur (2112 – 2004 a. C.)",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "gobernantes-principales",
+      "titulo": "Gobernantes principales",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "quien-mandaba-en-una-ciudad-sumeria",
+          "titulo": "¿Quién mandaba en una ciudad sumeria?",
+          "texto": null
+        },
+        {
+          "id": "algunas-figuras-de-cerca",
+          "titulo": "Algunas figuras de cerca",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "ejercito-y-guerras",
+      "titulo": "Ejército y guerras",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "como-se-combatia",
+          "titulo": "Cómo se combatía",
+          "texto": null
+        },
+        {
+          "id": "murallas-y-asedios",
+          "titulo": "Murallas y asedios",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "relaciones-con-otros-pueblos",
+      "titulo": "Relaciones con otros pueblos",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "la-ruta-del-golfo",
+          "titulo": "La ruta del golfo",
+          "texto": null
+        },
+        {
+          "id": "los-semitas-de-acad-y-los-amorreos",
+          "titulo": "Los semitas de Acad y los amorreos",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "gobierno-administracion-y-leyes",
+      "titulo": "Gobierno, administración y leyes",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "los-escribas-columna-vertebral-del-estado",
+          "titulo": "Los escribas, columna vertebral del Estado",
+          "texto": null
+        },
+        {
+          "id": "las-primeras-leyes",
+          "titulo": "Las primeras leyes",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "sociedad",
+      "titulo": "Sociedad",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "libres-dependientes-y-esclavos",
+          "titulo": "Libres, dependientes y esclavos",
+          "texto": null
+        },
+        {
+          "id": "la-familia",
+          "titulo": "La familia",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "vida-cotidiana",
+      "titulo": "Vida cotidiana",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "un-dia-en-la-escuela",
+          "titulo": "Un día en la escuela",
+          "texto": null
+        },
+        {
+          "id": "la-ciudad",
+          "titulo": "La ciudad",
+          "texto": null
+        },
+        {
+          "id": "proverbios-sumerios",
+          "titulo": "Proverbios sumerios",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "titulo": "Economía",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "prestamos-e-intereses",
+          "titulo": "Préstamos e intereses",
+          "texto": null
+        },
+        {
+          "id": "la-lana-el-gran-negocio",
+          "titulo": "La lana, el gran negocio",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "religion-y-mitologia",
+      "titulo": "Religión y mitología",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "como-era-un-templo-sumerio",
+          "titulo": "Cómo era un templo sumerio",
+          "texto": null
+        },
+        {
+          "id": "el-mundo-de-los-muertos",
+          "titulo": "El mundo de los muertos",
+          "texto": null
+        },
+        {
+          "id": "el-descenso-de-inanna",
+          "titulo": "El Descenso de Inanna",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "lengua-y-escritura",
+      "titulo": "Lengua y escritura",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "de-la-ficha-a-la-tablilla",
+          "titulo": "De la ficha a la tablilla",
+          "texto": null
+        },
+        {
+          "id": "como-funcionaba-el-cuneiforme",
+          "titulo": "Cómo funcionaba el cuneiforme",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "arte-y-arquitectura",
+      "titulo": "Arte y arquitectura",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "el-zigurat-de-ur-por-dentro",
+          "titulo": "El zigurat de Ur por dentro",
+          "texto": null
+        },
+        {
+          "id": "el-cementerio-real-de-ur",
+          "titulo": "El Cementerio Real de Ur",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "literatura-ciencia-y-tecnica",
+      "titulo": "Literatura, ciencia y técnica",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "gilgamesh-en-sumerio",
+          "titulo": "Gilgamesh en sumerio",
+          "texto": null
+        },
+        {
+          "id": "las-matematicas-del-escriba",
+          "titulo": "Las matemáticas del escriba",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "decadencia-y-fin",
+      "titulo": "Decadencia y fin",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": [
+        {
+          "id": "desaparecieron-los-sumerios",
+          "titulo": "¿Desaparecieron los sumerios?",
+          "texto": null
+        }
+      ]
+    },
+    {
+      "id": "legado-hasta-hoy",
+      "titulo": "Legado hasta hoy",
+      "admite_imagenes": false,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "mitos-y-errores-frecuentes",
+      "titulo": "Mitos y errores frecuentes",
+      "admite_imagenes": false,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "donde-verlo-hoy",
+      "titulo": "Dónde verlo hoy",
+      "admite_imagenes": false,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "cronologia",
+      "titulo": "Cronología",
+      "admite_imagenes": false,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "glosario",
+      "titulo": "Glosario",
+      "admite_imagenes": false,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "relacionados-y-fuentes",
+      "titulo": "Relacionados y fuentes",
+      "admite_imagenes": false,
+      "texto": null,
+      "subapartados": []
+    }
+  ],
+  "fuentes": [
+    "Crawford, H., Sumer and the Sumerians (2.ª ed., Cambridge UP, 2004).",
+    "Postgate, J. N., Early Mesopotamia: Society and Economy at the Dawn of History (Routledge, 1992).",
+    "Kramer, S. N., The Sumerians: Their History, Culture, and Character (University of Chicago Press, 1963).",
+    "Van De Mieroop, M., A History of the Ancient Near East, ca. 3000–323 BC (3.ª ed., Wiley-Blackwell, 2016).",
+    "Frayne, D., Royal Inscriptions of Mesopotamia, Early Periods (RIME 1–3, University of Toronto Press).",
+    "Electronic Text Corpus of Sumerian Literature (ETCSL, Universidad de Oxford) y Open Richly Annotated Cuneiform Corpus (ORACC)."
+  ]
+}
