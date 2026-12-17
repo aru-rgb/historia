@@ -1,0 +1,9 @@
+{
+ "id": "2026-12-17-legionario",
+ "calidad": "medium",
+ "imagenes": [
+  {"nombre": "hoja", "tipo": "personaje", "prompt": "Personaje: legionario romano del siglo I d. C. (Antigüedad clásica, Imperio romano). Acciones de las poses 3 y 4: levantando el escudo para protegerse y lanzando el pilum. Equipo: casco galea de bronce con carrilleras y cubrenuca, lorica segmentata gris, pañuelo blanco al cuello, túnica roja hasta la rodilla, cinturón de cuero con tiras, gladius en la cadera derecha, sandalias caligae, scutum rectangular curvado rojo con borde de bronce, umbo central y rayos dorados sencillos, y pilum con punta de hierro."},
+  {"nombre": "piezas", "tipo": "piezas", "prompt": "Objetos sueltos: escudo scutum de frente y pilum.", "transparente": true, "referencias": ["imagenes/2026-12-17-legionario/hoja.png"]},
+  {"nombre": "fondo-campamento", "tipo": "fondo", "prompt": "Campamento romano al atardecer: empalizada de estacas de madera sobre un terraplén, una torre de vigilancia de madera con bandera roja, dos tiendas de cuero, colinas al fondo y un camino de tierra."}
+ ]
+}
