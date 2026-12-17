@@ -18,70 +18,70 @@
       "id": "quilla",
       "nombre": "Quilla de una sola pieza de roble",
       "lado": "izq",
-      "y": 0.78,
+      "y": 0.8,
       "punto": [
-        0.455,
-        0.787
+        0.473,
+        0.802
       ]
     },
     {
       "id": "rodas",
       "nombre": "Roda y codaste tallados",
       "lado": "izq",
-      "y": 0.45,
+      "y": 0.58,
       "punto": [
-        0.205,
-        0.614
+        0.186,
+        0.641
       ]
     },
     {
       "id": "tracas",
       "nombre": "Tracas solapadas (tingladillo) con remaches de hierro",
       "lado": "izq",
-      "y": 0.62,
+      "y": 0.7,
       "punto": [
-        0.364,
-        0.641
+        0.391,
+        0.709
       ]
     },
     {
       "id": "cuadernas",
       "nombre": "Cuadernas de roble",
       "lado": "izq",
-      "y": 0.3,
+      "y": 0.46,
       "punto": [
-        0.409,
-        0.491
+        0.382,
+        0.532
       ]
     },
     {
       "id": "baos",
       "nombre": "Baos y tablas del suelo",
       "lado": "izq",
-      "y": 0.2,
+      "y": 0.22,
       "punto": [
-        0.436,
+        0.455,
         0.357
       ]
     },
     {
       "id": "kerling",
       "nombre": "Carlinga (kerling)",
-      "lado": "der",
-      "y": 0.7,
+      "lado": "izq",
+      "y": 0.34,
       "punto": [
-        0.495,
-        0.75
+        0.509,
+        0.454
       ]
     },
     {
       "id": "mastfisk",
       "nombre": "Fogonadura (mastfisk)",
       "lado": "der",
-      "y": 0.24,
+      "y": 0.25,
       "punto": [
         0.509,
-        0.289
+        0.293
       ]
     },
     {
@@ -90,8 +90,8 @@
       "lado": "der",
       "y": 0.14,
       "punto": [
-        0.503,
-        0.205
+        0.505,
+        0.218
       ]
     },
     {
@@ -100,8 +100,8 @@
       "lado": "der",
       "y": 0.06,
       "punto": [
-        0.5,
-        0.13
+        0.509,
+        0.109
       ],
       "hipotetico": true
     },
@@ -109,29 +109,29 @@
       "id": "timon",
       "nombre": "Remo de gobierno a estribor",
       "lado": "der",
-      "y": 0.55,
+      "y": 0.76,
       "punto": [
-        0.8,
-        0.546
+        0.85,
+        0.573
       ]
     },
     {
       "id": "remos",
       "nombre": "Remos y portas con tapas",
       "lado": "izq",
-      "y": 0.9,
+      "y": 0.91,
       "punto": [
-        0.391,
-        0.914
+        0.364,
+        0.907
       ]
     },
     {
       "id": "escudos",
       "nombre": "Escudos amarillos y negros (se hallaron 64)",
       "lado": "der",
-      "y": 0.9,
+      "y": 0.91,
       "punto": [
-        0.677,
+        0.65,
         0.911
       ]
     }
