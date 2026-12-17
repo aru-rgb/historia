@@ -1612,6 +1612,83 @@
       "coste_real_usd": 0,
       "civilizacion_de_prueba": "Egipto e hititas",
       "destino": "Archivo de Egipto e hititas (pendiente de incorporar)"
+    },
+    "arq_edificio": {
+      "categoria": "07 Arquitectura",
+      "diseno": "B · Edificio",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "partenon",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/07-arquitectura/diseno-b-edificio/partenon.webp",
+        "mini": "validadas/07-arquitectura/diseno-b-edificio/partenon-mini.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/07-arquitectura/diseno-b-edificio/partenon.prompt.txt",
+      "prompt_sha": "8a78e55d07d0b6d9",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "1920x1280",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.1083,
+      "tokens": {
+        "texto_entrada": 796,
+        "imagen_entrada": 1536,
+        "imagen_salida": 3067,
+        "total": 5399
+      },
+      "civilizacion_de_prueba": "Grecia (Atenas)",
+      "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+    },
+    "despiece": {
+      "categoria": "06 Vehículos",
+      "diseno": "C · Despiece (imagen IA + anotar.py)",
+      "estado": "validado visualmente",
+      "fecha": "2026-12-17",
+      "aprobacion": "Aprobada por el usuario en la prueba de los 35 diseños pendientes («todas las pruebas que quedan bien»).",
+      "imagen_validada": {
+        "id": "barco-de-gokstad",
+        "rama": "imagenes-revision",
+        "archivo": "validadas/06-vehiculos/diseno-c-despiece/barco-de-gokstad.webp",
+        "mini": "validadas/06-vehiculos/diseno-c-despiece/barco-de-gokstad-mini.webp",
+        "con_codigo": "validadas/06-vehiculos/diseno-c-despiece/barco-de-gokstad-anotado.webp"
+      },
+      "prompt_exacto": "herramientas/imagenes/validados/06-vehiculos/diseno-c-despiece/barco-de-gokstad.prompt.txt",
+      "prompt_sha": "dd74d6d68bc230a8",
+      "parametros": {
+        "modelo": "gpt-image-2.6-sunburst",
+        "calidad": "xhigh",
+        "complejidad": "high",
+        "tamano": "1920x1280",
+        "formato_api": "png",
+        "calidad_webp": 90,
+        "calidad_webp_mini": 80,
+        "referencias_usadas": [
+          "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+        ]
+      },
+      "coste_real_usd": 0.1097,
+      "tokens": {
+        "texto_entrada": 1074,
+        "imagen_entrada": 1536,
+        "imagen_salida": 3067,
+        "total": 5677
+      },
+      "civilizacion_de_prueba": "Vikingos",
+      "destino": "Archivo de Vikingos (pendiente de incorporar, sin regenerar)",
+      "capa_de_codigo": {
+        "script": "anotar.py --datos despiece",
+        "datos": "herramientas/imagenes/despiece/barco-de-gokstad.json"
+      }
     }
   }
 }

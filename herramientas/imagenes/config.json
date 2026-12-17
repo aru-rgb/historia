@@ -238,7 +238,7 @@
         "horizontal": {"tamano_api": "1920x1280", "salida": {"ancho": 1920, "alto": 1280, "calidad_webp": 90, "mini_ancho": 600, "mini_alto": 400, "calidad_webp_mini": 80}, "texto_formato": "horizontal 3:2 format."},
         "alargado": {"tamano_api": "2048x1152", "salida": {"ancho": 2048, "alto": 1152, "calidad_webp": 90, "mini_ancho": 640, "mini_alto": 360, "calidad_webp_mini": 80}, "texto_formato": "wide 16:9 format, for a long vehicle (ship, long wagon)."}
       },
-      "calidad_por_defecto": "high",
+      "calidad_por_defecto": "xhigh",
       "referencias_fijas": ["herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"],
       "color_fondo": "#E9C8A1",
       "ajuste_color_max": 0.08,
@@ -268,7 +268,7 @@
         "cuadrado": {"tamano_api": "1536x1536", "salida": {"ancho": 1536, "alto": 1536, "calidad_webp": 90, "mini_ancho": 480, "mini_alto": 480, "calidad_webp_mini": 80}, "texto_formato": "square 1:1 format, for a compact building."},
         "vertical": {"tamano_api": "1280x1920", "salida": {"ancho": 1280, "alto": 1920, "calidad_webp": 90, "mini_ancho": 400, "mini_alto": 600, "calidad_webp_mini": 80}, "texto_formato": "vertical 2:3 format, for a tower, minaret or other tall building."}
       },
-      "calidad_por_defecto": "high",
+      "calidad_por_defecto": "xhigh",
       "referencias_fijas": ["herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"],
       "color_fondo": "#E9C8A1",
       "ajuste_color_max": 0.08,
