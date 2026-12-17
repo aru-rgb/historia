@@ -7,19 +7,19 @@
   "archivo": "img/rel-dioses/enki.webp",
   "mini": "img/rel-dioses/enki-mini.webp",
   "fondo": {
-   "medido": "#EAC193",
-   "final": "#E9C89F"
+   "medido": "#E9C094",
+   "final": "#E9C8A0"
   },
   "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
+  "calidad": "xhigh",
   "complejidad": "high",
   "tamano": "1280x1920",
   "referencias": [
    "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
   ],
-  "prompt_sha": "c74bff45ef9d26e4",
-  "coste_usd": 0.0667,
-  "fecha": "2026-12-17T05:25:27Z",
-  "kb": 442.2
+  "prompt_sha": "b47ed56463294be2",
+  "coste_usd": 0.108,
+  "fecha": "2026-12-17T07:28:26Z",
+  "kb": 433.4
  }
 }
