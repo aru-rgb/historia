@@ -8,13 +8,13 @@
   "mini": "img/vehiculos-uso/trirreme-ateniense-mini.webp",
   "fondo": null,
   "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
+  "calidad": "xhigh",
   "complejidad": "high",
   "tamano": "2048x1152",
   "referencias": [],
-  "prompt_sha": "24f7e1f11caaf481",
-  "coste_usd": 0.0461,
-  "fecha": "2026-12-17T17:07:22Z",
-  "kb": 555.9
+  "prompt_sha": "021e1e0c0a568422",
+  "coste_usd": 0.0804,
+  "fecha": "2026-12-17T17:56:55Z",
+  "kb": 576.3
  }
 }
