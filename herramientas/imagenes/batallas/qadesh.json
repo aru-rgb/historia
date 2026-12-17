@@ -201,8 +201,8 @@
   "rotulos": [
     {
       "texto": "QADESH",
-      "x": 0.553,
-      "y": 0.365
+      "x": 0.617,
+      "y": 0.372
     },
     {
       "texto": "Orontes",
@@ -213,7 +213,7 @@
     {
       "texto": "Afluente del Orontes",
       "x": 0.3,
-      "y": 0.68,
+      "y": 0.585,
       "tipo": "agua"
     },
     {

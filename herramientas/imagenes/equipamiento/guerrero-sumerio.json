@@ -1,16 +1,108 @@
 {
-  "_nota": "Diseño C. punto: lugar exacto del elemento en la imagen (x, y en proporción 0–1). lado: izq o der. y: altura del rótulo (0–1). Sirve igual para grabar los rótulos con anotar.py o para pintarlos en la web.",
+  "_nota": "Diseño C. punto: lugar exacto del elemento en la imagen (x, y en proporción 0–1). lado: izq o der. y: altura del rótulo (0–1). Sirve igual para grabar los rótulos con anotar.py o para pintarlos en la web. Puntos ajustados el 17-12-2026 a la imagen validada (referencias/guerreros-validada-guerrero-sumerio.webp).",
   "titulo": "Guerrero sumerio",
   "imagen": "img/guerreros/guerrero-sumerio.webp",
   "elementos": [
-    {"id": "punta-lanza", "nombre": "Punta de lanza de cobre", "lado": "izq", "y": 0.085, "punto": [0.257, 0.110]},
-    {"id": "cinturon", "nombre": "Cinturón", "lado": "izq", "y": 0.405, "punto": [0.455, 0.440]},
-    {"id": "punal", "nombre": "Puñal de cobre", "lado": "izq", "y": 0.520, "punto": [0.405, 0.505]},
-    {"id": "asta", "nombre": "Asta de madera", "lado": "izq", "y": 0.700, "punto": [0.301, 0.700]},
-    {"id": "casco", "nombre": "Casco de cobre sobre gorro acolchado", "lado": "der", "y": 0.110, "punto": [0.545, 0.118]},
-    {"id": "barboquejo", "nombre": "Barboquejo de cuero", "lado": "der", "y": 0.215, "punto": [0.515, 0.238]},
-    {"id": "capa", "nombre": "Capa de fieltro con discos de cobre", "lado": "der", "y": 0.400, "punto": [0.700, 0.420]},
-    {"id": "falda", "nombre": "Falda «kaunakes» de lana", "lado": "der", "y": 0.770, "punto": [0.640, 0.765]},
-    {"id": "pies", "nombre": "Descalzo", "lado": "der", "y": 0.905, "punto": [0.640, 0.925]}
-  ]
+    {
+      "id": "punta-lanza",
+      "nombre": "Punta de lanza de cobre",
+      "lado": "izq",
+      "y": 0.085,
+      "punto": [
+        0.233,
+        0.067
+      ]
+    },
+    {
+      "id": "cinturon",
+      "nombre": "Cinturón",
+      "lado": "izq",
+      "y": 0.405,
+      "punto": [
+        0.417,
+        0.392
+      ]
+    },
+    {
+      "id": "punal",
+      "nombre": "Puñal de cobre",
+      "lado": "izq",
+      "y": 0.55,
+      "punto": [
+        0.54,
+        0.45
+      ]
+    },
+    {
+      "id": "asta",
+      "nombre": "Asta de madera",
+      "lado": "izq",
+      "y": 0.7,
+      "punto": [
+        0.25,
+        0.667
+      ]
+    },
+    {
+      "id": "casco",
+      "nombre": "Casco de cobre sobre gorro acolchado",
+      "lado": "der",
+      "y": 0.11,
+      "punto": [
+        0.47,
+        0.05
+      ]
+    },
+    {
+      "id": "barboquejo",
+      "nombre": "Barboquejo de cuero",
+      "lado": "der",
+      "y": 0.215,
+      "punto": [
+        0.505,
+        0.152
+      ]
+    },
+    {
+      "id": "capa",
+      "nombre": "Capa de fieltro con discos de cobre",
+      "lado": "der",
+      "y": 0.3,
+      "punto": [
+        0.78,
+        0.37
+      ]
+    },
+    {
+      "id": "falda",
+      "nombre": "Falda «kaunakes» de lana",
+      "lado": "der",
+      "y": 0.77,
+      "punto": [
+        0.64,
+        0.765
+      ]
+    },
+    {
+      "id": "pies",
+      "nombre": "Descalzo",
+      "lado": "der",
+      "y": 0.905,
+      "punto": [
+        0.64,
+        0.925
+      ]
+    }
+  ],
+  "estilo": {
+    "columna_izq": [
+      0.015,
+      0.18
+    ],
+    "columna_der": [
+      0.81,
+      0.985
+    ],
+    "tamano": 0.017
+  }
 }
