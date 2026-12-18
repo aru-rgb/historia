@@ -23,7 +23,24 @@
   "superficies": [
     {
       "id": "columna-1",
-      "esquinas": null,
+      "esquinas": [
+        [
+          0.277,
+          0.184
+        ],
+        [
+          0.465,
+          0.184
+        ],
+        [
+          0.465,
+          0.693
+        ],
+        [
+          0.277,
+          0.693
+        ]
+      ],
       "lineas": [
         "𒀭𒋀𒆠",
         "𒈗𒀀𒉌",
@@ -32,11 +49,30 @@
       ],
       "alineacion": "izquierda",
       "renglones": true,
-      "profundidad": 0.6
+      "profundidad": 0.6,
+      "tamano": 0.85,
+      "margen": 0.08
     },
     {
       "id": "columna-2",
-      "esquinas": null,
+      "esquinas": [
+        [
+          0.479,
+          0.184
+        ],
+        [
+          0.653,
+          0.184
+        ],
+        [
+          0.653,
+          0.693
+        ],
+        [
+          0.479,
+          0.693
+        ]
+      ],
       "lineas": [
         "𒂍𒀀𒉌",
         "𒈬𒈾𒆕",
@@ -45,7 +81,9 @@
       ],
       "alineacion": "izquierda",
       "renglones": true,
-      "profundidad": 0.6
+      "profundidad": 0.6,
+      "tamano": 0.85,
+      "margen": 0.08
     }
   ],
   "transcripcion": [

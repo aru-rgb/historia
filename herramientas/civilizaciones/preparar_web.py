@@ -18,6 +18,7 @@ import argparse
 import io
 import json
 import subprocess
+import sys
 from pathlib import Path
 
 from PIL import Image
@@ -65,6 +66,17 @@ def main():
             print(f"Falta la imagen de {r['id']} ({ruta})")
             continue
         im = Image.open(io.BytesIO(datos)).convert("RGB")
+        if r.get("capa_codigo", {}).get("tipo") == "inscripcion":
+            # La inscripción auténtica va grabada en la imagen; la transcripción la pone la web (traducible).
+            import tempfile
+            datos_ins = json.loads((RAIZ / r["capa_codigo"]["datos"]).read_text(encoding="utf-8"))
+            if any(sup.get("esquinas") for sup in datos_ins.get("superficies", [])):
+                with tempfile.TemporaryDirectory() as td:
+                    ent, sal = Path(td) / "e.webp", Path(td) / "s.webp"
+                    im.save(ent, "WEBP", quality=95)
+                    subprocess.run([sys.executable, str(IMG / "escritura.py"), Path(r["capa_codigo"]["datos"]).stem,
+                                    "--imagen", str(ent), "--salida", str(sal), "--sin-panel"], check=True, capture_output=True)
+                    im = Image.open(sal).convert("RGB")
         exif = Image.Exif()
         exif[0x010E] = alm["metadatos_exif"]                  # ImageDescription (ASCII)
         exif[0x0131] = "HISTORIA · gpt-image-2.6-sunburst"   # Software

@@ -48,12 +48,20 @@
         "es": "El territorio de Sumer desde el aire"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0471,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0452
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/pais-aereo/baja-mesopotamia.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "7a5adaa39078c04d",
+        "coste_usd": 0.0471
       }
     },
     {
@@ -72,12 +80,20 @@
         "es": "Campos y marismas de Sumer"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.048,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0456
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/pais-habitado/baja-mesopotamia.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "8204b7c4dfafd6fc",
+        "coste_usd": 0.048
       }
     },
     {
@@ -96,12 +112,20 @@
         "es": "Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0459,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0456
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/pais-habitado/aldea-de-el-obeid.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "b80237ecb32428f9",
+        "coste_usd": 0.0459
       }
     },
     {
@@ -120,12 +144,20 @@
         "es": "El Templo Blanco de Uruk"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.1079,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.1083
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/arq-edificio/templo-blanco-de-uruk.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280",
+        "prompt_sha": "2668fa822a62d1bd",
+        "coste_usd": 0.1079
       }
     },
     {
@@ -145,12 +177,20 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0793,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0804
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/esc-transformacion/fundacion-de-habuba-kabira.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "e59ac455d525516b",
+        "coste_usd": 0.0793
       }
     },
     {
@@ -201,12 +241,20 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0793,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0819
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/esc-acontecimiento/sargon-y-lugalzagesi.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "4f019ece819d6c26",
+        "coste_usd": 0.0793
       }
     },
     {
@@ -226,14 +274,22 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0804,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0819
+        "estimado_usd": 0.0
       },
-      "coherencia_con": "sumer-12"
+      "coherencia_con": "sumer-12",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/esc-acontecimiento/ur-nammu-construye-el-zigurat.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "c4d5436ca51b050d",
+        "coste_usd": 0.0804
+      }
     },
     {
       "id": "sumer-10",
@@ -251,12 +307,20 @@
         "es": "El «rey-sacerdote» de Uruk"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0548,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.055
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/gobernantes/rey-sacerdote-de-uruk.webp",
+        "calidad": "high",
+        "tamano": "1280x1920",
+        "prompt_sha": "14547f2697fc7eb2",
+        "coste_usd": 0.0548
       }
     },
     {
@@ -305,12 +369,20 @@
         "es": "Ur-Nammu, rey de Ur"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0548,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.055
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/gobernantes/ur-nammu.webp",
+        "calidad": "high",
+        "tamano": "1280x1920",
+        "prompt_sha": "f11ab6ead1846d07",
+        "coste_usd": 0.0548
       }
     },
     {
@@ -422,15 +494,23 @@
       "diseno": "04 A · Armas · objeto",
       "tipo": "ia",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0911,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.067
+        "estimado_usd": 0.0
       },
       "titulo": {
         "es": "Casco sumerio de cobre"
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/armas/casco-sumerio-de-cobre.webp",
+        "calidad": "high",
+        "tamano": "1536x1536",
+        "prompt_sha": "b37d29e3ee9dfb14",
+        "coste_usd": 0.0911
       }
     },
     {
@@ -485,14 +565,22 @@
         "es": "Falange de Lagash"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0796,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0798
+        "estimado_usd": 0.0
       },
-      "coherencia_con": "sumer-07"
+      "coherencia_con": "sumer-07",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/formacion/falange-de-lagash.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "4f75b70e70ae1214",
+        "coste_usd": 0.0796
+      }
     },
     {
       "id": "sumer-19",
@@ -511,14 +599,22 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0811,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0796
+        "estimado_usd": 0.0
       },
-      "coherencia_con": "sumer-07"
+      "coherencia_con": "sumer-07",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/bat-primera-linea/lagash-contra-umma.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "7c1de0c9d6deb8fb",
+        "coste_usd": 0.0811
+      }
     },
     {
       "id": "sumer-20",
@@ -566,12 +662,20 @@
         "es": "Carro de guerra sumerio en combate"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0793,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0813
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/vehiculos-uso/carro-de-guerra-sumerio.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "b43d0105c4f8deca",
+        "coste_usd": 0.0793
       }
     },
     {
@@ -595,12 +699,20 @@
         "datos": "herramientas/imagenes/despiece/carro-de-guerra-sumerio.json",
         "existe": true
       },
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.1084,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.1097
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/despiece/carro-de-guerra-sumerio.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280",
+        "prompt_sha": "bd6fbcbb824a8407",
+        "coste_usd": 0.1084
       }
     },
     {
@@ -620,14 +732,22 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0481,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0453
+        "estimado_usd": 0.0
       },
-      "coherencia_con": "sumer-07"
+      "coherencia_con": "sumer-07",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/esc-politica/juramento-de-umma.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "ad68f4f5d54e50a9",
+        "coste_usd": 0.0481
+      }
     },
     {
       "id": "sumer-24",
@@ -684,12 +804,20 @@
         "4 · Escribir",
         "5 · Secar y archivar"
       ],
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0912,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0915
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/inv-fabricacion/tablilla-de-arcilla.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "15dfcd4a496aaf4b",
+        "coste_usd": 0.0912
       }
     },
     {
@@ -750,15 +878,23 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0473,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0452
+        "estimado_usd": 0.0
       },
       "aviso_rigor": {
         "es": "Basada en casas y textos escolares de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer."
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/vida-familiar/casa-de-ur-manana.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "05de0fab0ab889e3",
+        "coste_usd": 0.0473
       }
     },
     {
@@ -778,15 +914,23 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0478,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0454
+        "estimado_usd": 0.0
       },
       "aviso_rigor": {
         "es": "Basada en las escuelas y tablillas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la escuela sumeria."
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/inv-ciencia/matematicas-en-la-escuela-de-ur.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "72e8c365b712f9e4",
+        "coste_usd": 0.0478
       }
     },
     {
@@ -838,12 +982,20 @@
         "es": "Una calle de Ur (periodo paleobabilónico)"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0468,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0454
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/arq-calle/calle-de-ur-paleobabilonica.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "34550c1700eb6a52",
+        "coste_usd": 0.0468
       }
     },
     {
@@ -865,12 +1017,20 @@
         "es": "Patio de una casa de Ur (periodo paleobabilónico)"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0471,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0456
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/arq-interior/casa-de-ur-paleobabilonica.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "b823e7f563ba38f9",
+        "coste_usd": 0.0471
       }
     },
     {
@@ -898,12 +1058,20 @@
         "datos": "herramientas/imagenes/vida_alimentacion/cocina-paleobabilonica.json",
         "existe": true
       },
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.1081,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.1081
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/vida-alimentacion/cocina-paleobabilonica.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280",
+        "prompt_sha": "1b89a0d8c09157ef",
+        "coste_usd": 0.1081
       }
     },
     {
@@ -923,12 +1091,20 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0457,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0452
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/vida-ocio/banquete-de-ur.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "49092d8ccbfa4032",
+        "coste_usd": 0.0457
       }
     },
     {
@@ -948,12 +1124,17 @@
       },
       "documentacion": "documentado",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "rechazada por el filtro",
       "coste": {
         "pagado_usd": 0,
         "generaciones": 0,
         "calidad": "high",
         "estimado_usd": 0.0454
+      },
+      "incidencia": {
+        "fecha": "2026-12-18T04:47:02Z",
+        "tipo": "filtro",
+        "mensaje": "OpenAI 400: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_8d21ba13698d46498dc74e9b57497cff. safety_violations=[sexual]."
       }
     },
     {
@@ -972,12 +1153,20 @@
         "es": "Balanza de platillos y pesas de piedra en forma de pato"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0667,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0667
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/inv-individual/balanza-y-pesas-de-pato.webp",
+        "calidad": "high",
+        "tamano": "1920x1280",
+        "prompt_sha": "3f7c182fc1e1b357",
+        "coste_usd": 0.0667
       }
     },
     {
@@ -997,12 +1186,20 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.08,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0787
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/vida-oficios/taller-textil-ur-iii.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "cd230c49af91ff6b",
+        "coste_usd": 0.08
       }
     },
     {
@@ -1027,12 +1224,20 @@
         "Inanna · amor y guerra",
         "Nanna · luna"
       ],
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0581,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0584
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/rel-panteon/panteon-acadio.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "a96a0e7b46b3f9cc",
+        "coste_usd": 0.0581
       }
     },
     {
@@ -1082,14 +1287,22 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0805,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0789
+        "estimado_usd": 0.0
       },
-      "coherencia_con": "sumer-12"
+      "coherencia_con": "sumer-12",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/rel-rituales/libacion-de-ur-nammu.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "291a0acff3774f01",
+        "coste_usd": 0.0805
+      }
     },
     {
       "id": "sumer-40",
@@ -1108,12 +1321,20 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0665,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0667
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/rel-sacerdotes/enheduanna.webp",
+        "calidad": "high",
+        "tamano": "1280x1920",
+        "prompt_sha": "76b21288372c2c56",
+        "coste_usd": 0.0665
       }
     },
     {
@@ -1138,12 +1359,20 @@
         "datos": "herramientas/imagenes/rel_objetos/objetos-religiosos-sumerios.json",
         "existe": true
       },
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0674,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.067
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/rel-objetos/objetos-religiosos-sumerios.webp",
+        "calidad": "high",
+        "tamano": "1920x1280",
+        "prompt_sha": "622b72a87c700d96",
+        "coste_usd": 0.0674
       }
     },
     {
@@ -1162,12 +1391,20 @@
         "es": "Inanna (Ishtar), diosa del amor y de la guerra"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.1073,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.108
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/rel-dioses/inanna.webp",
+        "calidad": "xhigh",
+        "tamano": "1280x1920",
+        "prompt_sha": "17ebe14129786457",
+        "coste_usd": 0.1073
       }
     },
     {
@@ -1195,12 +1432,20 @@
         "datos": "herramientas/imagenes/inv_escritura/ladrillo-de-ur-namma.json",
         "existe": true
       },
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.108,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.1079
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/inv-escritura/ladrillo-de-ur-namma.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280",
+        "prompt_sha": "5c7fa8138fff402a",
+        "coste_usd": 0.108
       }
     },
     {
@@ -1219,12 +1464,20 @@
         "es": "Zigurat de Ur"
       },
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.1086,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.1083
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/arq-edificio/zigurat-de-ur.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280",
+        "prompt_sha": "3d936657ea601417",
+        "coste_usd": 0.1086
       }
     },
     {
@@ -1248,12 +1501,20 @@
         "datos": "herramientas/imagenes/arq_seccion/zigurat-de-ur.json",
         "existe": true
       },
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.1091,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.1084
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/arq-seccion/zigurat-de-ur.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280",
+        "prompt_sha": "cce41126a28e2c27",
+        "coste_usd": 0.1091
       }
     },
     {
@@ -1280,12 +1541,20 @@
         "4 · Cocer en el horno",
         "5 · Colocar con betún"
       ],
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.091,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0915
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/inv-fabricacion/ladrillo-de-barro.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "9cc301adc66811da",
+        "coste_usd": 0.091
       }
     },
     {
@@ -1305,12 +1574,20 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.079,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0792
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/rel-funerarias/entierro-de-puabi.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "0b1ee090ee2a081b",
+        "coste_usd": 0.079
       }
     },
     {
@@ -1330,12 +1607,20 @@
       },
       "documentacion": "mito",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0783,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0788
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/rel-mitos/gilgamesh-y-humbaba.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "533d178c316d5cab",
+        "coste_usd": 0.0783
       }
     },
     {
@@ -1391,12 +1676,20 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.047,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0454
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/inv-uso/torno-de-alfarero.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "5bbb02e8ef0657fc",
+        "coste_usd": 0.047
       }
     },
     {
@@ -1422,12 +1715,20 @@
         "Hoz de cobre · III milenio a. C.",
         "Hoz de hierro · Época neoasiria, c. 800 a. C."
       ],
-      "estado": "ficha lista",
+      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0583,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0585
+        "estimado_usd": 0.0
+      },
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/inv-evolucion/hoces-de-mesopotamia.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "9e52e1d482d15661",
+        "coste_usd": 0.0583
       }
     },
     {
@@ -1447,27 +1748,33 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "ficha lista",
+      "estado": "rechazada por el filtro",
       "coste": {
         "pagado_usd": 0,
         "generaciones": 0,
         "calidad": "xhigh",
         "estimado_usd": 0.0798
+      },
+      "incidencia": {
+        "fecha": "2026-12-18T05:01:15Z",
+        "tipo": "filtro",
+        "mensaje": "OpenAI 400: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_1c645235ec3949c09834c577a4c324f0. safety_violations=[violence]."
       }
     }
   ],
   "resumen": {
     "recursos": 52,
     "por_estado": {
-      "ficha lista": 39,
+      "pendiente de revisión": 37,
+      "rechazada por el filtro": 2,
       "validada": 13
     },
     "con_ia": 51,
     "solo_codigo": 1,
-    "pagado_usd": 1.6129,
-    "pendiente_estimado_usd": 2.8156,
-    "pendiente_con_regeneraciones_usd": 3.5195,
-    "total_previsto_usd": 5.1324,
+    "pagado_usd": 4.3378,
+    "pendiente_estimado_usd": 0.1252,
+    "pendiente_con_regeneraciones_usd": 0.1565,
+    "total_previsto_usd": 4.4943,
     "tope_civilizacion_usd": 7.0
   },
   "_nota_coherencia": "«coherencia_con»: el recurso muestra a la misma persona que otro (Ur-Nammu: sumer-12; Eannatum: sumer-07). Su descripción es la misma en todas las fichas; al aprobar la imagen de referencia se puede añadir como COHERENCIA en la ficha."

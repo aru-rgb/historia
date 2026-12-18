@@ -2,18 +2,118 @@
   "_nota": "Nombres de la lámina de alimentación (diseño D de vida cotidiana). Se rellenan sobre la imagen ya generada: punto = lugar exacto (x, y en proporción 0–1); lado = izq o der; y = altura del rótulo. punto null = aún sin marcar (no se dibuja). hipotetico: true → línea discontinua y leyenda. El mismo archivo sirve para la web.",
   "titulo": "Alimentos y utensilios de Mesopotamia (periodo paleobabilónico)",
   "imagen": "img/vida-alimentacion/cocina-paleobabilonica.webp",
-  "estilo": {"columna_izq": [0.02, 0.15], "columna_der": [0.85, 0.98], "tamano": 0.0125},
+  "estilo": {
+    "columna_izq": [
+      0.008,
+      0.095
+    ],
+    "columna_der": [
+      0.885,
+      0.995
+    ],
+    "tamano": 0.0105
+  },
   "elementos": [
-    {"id": "cerveza", "nombre": "Jarra de cerveza de cebada con cañas para beber", "lado": "izq", "y": 0.20, "punto": null},
-    {"id": "pan", "nombre": "Panes planos de cebada", "lado": "izq", "y": 0.38, "punto": null},
-    {"id": "datiles", "nombre": "Dátiles", "lado": "izq", "y": 0.55, "punto": null},
-    {"id": "verduras", "nombre": "Puerros, ajos y cebollas", "lado": "izq", "y": 0.70, "punto": null},
-    {"id": "legumbres", "nombre": "Lentejas y garbanzos", "lado": "izq", "y": 0.85, "punto": null},
-    {"id": "guiso", "nombre": "Guiso de cordero con puerros (tablillas de Yale)", "lado": "der", "y": 0.18, "punto": null},
-    {"id": "pescado", "nombre": "Pescado de río seco", "lado": "der", "y": 0.34, "punto": null},
-    {"id": "aceite", "nombre": "Aceite de sésamo y jarabe de dátil", "lado": "der", "y": 0.50, "punto": null},
-    {"id": "especias", "nombre": "Comino y cilantro", "lado": "der", "y": 0.65, "punto": null},
-    {"id": "molino", "nombre": "Molino de mano de basalto con cebada", "lado": "der", "y": 0.82, "punto": null}
+    {
+      "id": "cerveza",
+      "nombre": "Jarra de cerveza de cebada con cañas para beber",
+      "lado": "izq",
+      "y": 0.25,
+      "punto": [
+        0.173,
+        0.355
+      ]
+    },
+    {
+      "id": "pan",
+      "nombre": "Panes planos de cebada",
+      "lado": "izq",
+      "y": 0.06,
+      "punto": [
+        0.359,
+        0.252
+      ]
+    },
+    {
+      "id": "datiles",
+      "nombre": "Dátiles",
+      "lado": "der",
+      "y": 0.06,
+      "punto": [
+        0.505,
+        0.273
+      ]
+    },
+    {
+      "id": "verduras",
+      "nombre": "Puerros, ajos y cebollas",
+      "lado": "der",
+      "y": 0.2,
+      "punto": [
+        0.691,
+        0.355
+      ]
+    },
+    {
+      "id": "legumbres",
+      "nombre": "Lentejas y garbanzos",
+      "lado": "der",
+      "y": 0.32,
+      "punto": [
+        0.809,
+        0.259
+      ]
+    },
+    {
+      "id": "guiso",
+      "nombre": "Guiso de cordero con puerros (tablillas de Yale)",
+      "lado": "izq",
+      "y": 0.62,
+      "punto": [
+        0.209,
+        0.641
+      ]
+    },
+    {
+      "id": "pescado",
+      "nombre": "Pescado de río seco",
+      "lado": "izq",
+      "y": 0.9,
+      "punto": [
+        0.359,
+        0.819
+      ]
+    },
+    {
+      "id": "aceite",
+      "nombre": "Aceite de sésamo y jarabe de dátil",
+      "lado": "der",
+      "y": 0.96,
+      "punto": [
+        0.523,
+        0.771
+      ]
+    },
+    {
+      "id": "especias",
+      "nombre": "Comino y cilantro",
+      "lado": "der",
+      "y": 0.84,
+      "punto": [
+        0.636,
+        0.737
+      ]
+    },
+    {
+      "id": "molino",
+      "nombre": "Molino de mano de basalto con cebada",
+      "lado": "der",
+      "y": 0.55,
+      "punto": [
+        0.791,
+        0.682
+      ]
+    }
   ],
   "medidas": []
 }

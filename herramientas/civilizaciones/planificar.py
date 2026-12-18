@@ -102,6 +102,35 @@ def directivas(perfil: str, ficha: str) -> dict:
     return d
 
 
+_MANIF: dict = {}
+
+
+def manifiesto_revision(perfil: str) -> dict:
+    """Manifiesto de la rama de revisión (imágenes generadas pendientes de aprobar)."""
+    if perfil not in _MANIF:
+        _MANIF[perfil] = {}
+        for ref in ("origin/imagenes-revision", "FETCH_HEAD"):
+            r = subprocess.run(["git", "-C", str(RAIZ), "show", f"{ref}:revision/{perfil}.json"], capture_output=True, text=True)
+            if r.returncode == 0:
+                try:
+                    _MANIF[perfil] = json.loads(r.stdout)
+                    break
+                except json.JSONDecodeError:
+                    pass
+    return _MANIF[perfil]
+
+
+def incidencias_revision() -> list:
+    for ref in ("origin/imagenes-revision", "FETCH_HEAD"):
+        r = subprocess.run(["git", "-C", str(RAIZ), "show", f"{ref}:revision/incidencias.json"], capture_output=True, text=True)
+        if r.returncode == 0:
+            try:
+                return json.loads(r.stdout).get("incidencias", [])
+            except json.JSONDecodeError:
+                pass
+    return []
+
+
 def historial_gasto(ruta: str | None) -> list:
     if ruta:
         return leer_json(Path(ruta), {}).get("historial", [])
@@ -158,6 +187,16 @@ def completar(civ: str, historial: list) -> tuple[dict, dict, list]:
             r["estado"] = "validada"
             r["imagen"] = {"rama": v["imagen_validada"]["rama"], "archivo": v["imagen_validada"]["archivo"],
                            "calidad": v.get("parametros", {}).get("calidad"), "tamano": v.get("parametros", {}).get("tamano")}
+        elif tipo != "codigo" and r["ficha"] in manifiesto_revision(perfil) and \
+                manifiesto_revision(perfil)[r["ficha"]].get("estado") not in ("rechazada",):
+            m = manifiesto_revision(perfil)[r["ficha"]]
+            r["estado"] = "pendiente de revisión"
+            r["imagen"] = {"rama": "imagenes-revision", "archivo": "revision/" + m["archivo"], "calidad": m.get("calidad"),
+                           "tamano": m.get("tamano"), "prompt_sha": m.get("prompt_sha"), "coste_usd": m.get("coste_usd")}
+        elif tipo != "codigo" and any(i["perfil"] == perfil and i["id"] == r["ficha"] for i in incidencias_revision()):
+            ult = [i for i in incidencias_revision() if i["perfil"] == perfil and i["id"] == r["ficha"]][-1]
+            r["estado"] = "rechazada por el filtro" if ult["tipo"] == "filtro" else "error técnico"
+            r["incidencia"] = {"fecha": ult["fecha"], "tipo": ult["tipo"], "mensaje": ult["mensaje"][:300]}
         elif tipo == "codigo":
             r["estado"] = "codigo listo" if r.get("capa_codigo", {}).get("existe") else "datos por preparar"
         elif (IMG / perfil / f"{r['ficha']}.txt").exists():
@@ -171,14 +210,14 @@ def completar(civ: str, historial: list) -> tuple[dict, dict, list]:
         calidad = cfg["perfiles"].get(perfil, {}).get("calidad_por_defecto", cfg["calidad_por_defecto"])
         r["coste"] = {"pagado_usd": round(pagado, 4), "generaciones": veces,
                       "calidad": calidad if tipo != "codigo" else None,
-                      "estimado_usd": 0.0 if r["estado"] == "validada" or tipo == "codigo" else round(ref or 0.0, 4)}
+                      "estimado_usd": 0.0 if r["estado"] in ("validada", "pendiente de revisión") or tipo == "codigo" else round(ref or 0.0, 4)}
     plan["resumen"] = resumir(plan, cfg)
     return ficha, plan, avisos
 
 
 def resumir(plan: dict, cfg: dict) -> dict:
     rs = plan["recursos"]
-    falta = [r for r in rs if r["estado"] not in ("validada",) and r["tipo"] != "codigo"]
+    falta = [r for r in rs if r["estado"] not in ("validada", "pendiente de revisión") and r["tipo"] != "codigo"]
     est = sum(r["coste"]["estimado_usd"] for r in falta)
     pagado = sum(r["coste"]["pagado_usd"] for r in rs)
     margen = cfg["presupuesto"].get("margen_regeneraciones", 0.25)
