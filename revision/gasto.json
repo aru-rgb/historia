@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 6.752,
-   "imagenes": 96
+   "usd": 6.7977,
+   "imagenes": 97
   }
  },
  "historial": [
@@ -1908,6 +1908,29 @@
      "text_tokens": 0
     },
     "total_tokens": 5358
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:46:22Z",
+   "perfil": "vida_ocio",
+   "id": "banquete-de-ur",
+   "usd": 0.0457,
+   "usage": {
+    "input_tokens": 663,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 663
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2076
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
