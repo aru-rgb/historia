@@ -1,0 +1,14 @@
+{
+ "_nota": "Rechazos del filtro de OpenAI y errores técnicos de generación (no tienen coste).",
+ "incidencias": [
+  {
+   "fecha": "2026-12-18T04:47:02Z",
+   "perfil": "vida_agricultura",
+   "id": "lecheria-de-tell-al-ubaid",
+   "tipo": "filtro",
+   "mensaje": "OpenAI 400: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_8d21ba13698d46498dc74e9b57497cff. safety_violations=[sexual].",
+   "prompt_sha": "129a3e407418e063",
+   "civilizacion": "sumer"
+  }
+ ]
+}
