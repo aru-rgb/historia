@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 5.3738,
-   "imagenes": 77
+   "usd": 5.4196,
+   "imagenes": 78
   }
  },
  "historial": [
@@ -1471,6 +1471,29 @@
      "text_tokens": 0
     },
     "total_tokens": 2532
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:30:15Z",
+   "perfil": "pais_habitado",
+   "id": "aldea-de-el-obeid",
+   "usd": 0.0459,
+   "usage": {
+    "input_tokens": 692,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 692
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2105
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",

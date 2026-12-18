@@ -35,5 +35,23 @@
   "coste_usd": 0.048,
   "fecha": "2026-12-18T04:29:24Z",
   "kb": 679.9
+ },
+ "aldea-de-el-obeid": {
+  "estado": "pendiente",
+  "titulo": "Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/pais-habitado/aldea-de-el-obeid.webp",
+  "mini": "img/pais-habitado/aldea-de-el-obeid-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "prompt_sha": "b80237ecb32428f9",
+  "coste_usd": 0.0459,
+  "fecha": "2026-12-18T04:30:15Z",
+  "kb": 755.7
  }
 }
