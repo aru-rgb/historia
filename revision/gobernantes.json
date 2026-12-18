@@ -35,5 +35,23 @@
   "coste_usd": 0.0548,
   "fecha": "2026-12-18T04:34:57Z",
   "kb": 545.5
+ },
+ "ur-nammu": {
+  "estado": "pendiente",
+  "titulo": "Ur-Nammu, rey de Ur",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/gobernantes/ur-nammu.webp",
+  "mini": "img/gobernantes/ur-nammu-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1280x1920",
+  "referencias": [],
+  "prompt_sha": "f11ab6ead1846d07",
+  "coste_usd": 0.0548,
+  "fecha": "2026-12-18T04:35:38Z",
+  "kb": 536.7
  }
 }
