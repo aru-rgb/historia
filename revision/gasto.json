@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 5.8761,
-   "imagenes": 84
+   "usd": 5.9672,
+   "imagenes": 85
   }
  },
  "historial": [
@@ -1632,6 +1632,29 @@
      "text_tokens": 0
     },
     "total_tokens": 2392
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:36:24Z",
+   "perfil": "armas",
+   "id": "casco-sumerio-de-cobre",
+   "usd": 0.0911,
+   "usage": {
+    "input_tokens": 2230,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 694
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 4741
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",

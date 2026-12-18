@@ -22,5 +22,28 @@
   "fecha": "2026-12-17T05:15:34Z",
   "kb": 226.9,
   "fecha_revision": "2026-12-17T07:35:04Z"
+ },
+ "casco-sumerio-de-cobre": {
+  "estado": "pendiente",
+  "titulo": "Casco sumerio de cobre",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/armas/casco-sumerio-de-cobre.webp",
+  "mini": "img/armas/casco-sumerio-de-cobre-mini.webp",
+  "fondo": {
+   "medido": "#E8BE8F",
+   "final": "#E9C89B"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1536x1536",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "b37d29e3ee9dfb14",
+  "coste_usd": 0.0911,
+  "fecha": "2026-12-18T04:36:24Z",
+  "kb": 222.9
  }
 }
