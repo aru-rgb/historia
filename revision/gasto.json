@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 5.6861,
-   "imagenes": 81
+   "usd": 5.7665,
+   "imagenes": 82
   }
  },
  "historial": [
@@ -1563,6 +1563,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3309
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:34:18Z",
+   "perfil": "esc_acontecimiento",
+   "id": "ur-nammu-construye-el-zigurat",
+   "usd": 0.0804,
+   "usage": {
+    "input_tokens": 1008,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 1008
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3519
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",

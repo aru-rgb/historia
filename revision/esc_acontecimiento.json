@@ -39,5 +39,25 @@
   "coste_usd": 0.0793,
   "fecha": "2026-12-18T04:33:16Z",
   "kb": 578.3
+ },
+ "ur-nammu-construye-el-zigurat": {
+  "estado": "pendiente",
+  "titulo": "Ur-Nammu construye el zigurat de Ur",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/esc-acontecimiento/ur-nammu-construye-el-zigurat.webp",
+  "mini": "img/esc-acontecimiento/ur-nammu-construye-el-zigurat-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "diagonal",
+  "prompt_sha": "c4d5436ca51b050d",
+  "coste_usd": 0.0804,
+  "fecha": "2026-12-18T04:34:18Z",
+  "kb": 721.6
  }
 }
