@@ -203,6 +203,10 @@ def completar(civ: str, historial: list) -> tuple[dict, dict, list]:
             r["estado"] = "ficha lista"
         else:
             r["estado"] = "ficha por redactar"
+        if r.get("imagen") and r.get("ajuste_imagen"):
+            # versión retocada sin regenerar (p. ej. márgenes abiertos con ajustar_margenes.py)
+            r["imagen"]["original"] = r["imagen"]["archivo"]
+            r["imagen"]["archivo"] = r["ajuste_imagen"]["archivo"]
         # Coste: pagado (todo el historial de esa imagen) y estimado para lo que falta
         pagado = sum(h["usd"] for h in historial if h["perfil"] == perfil and h["id"] == r["ficha"])
         veces = sum(1 for h in historial if h["perfil"] == perfil and h["id"] == r["ficha"])

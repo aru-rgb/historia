@@ -2,19 +2,131 @@
   "_nota": "Anotaciones de la sección (diseño C de arquitectura). Se rellenan sobre la imagen ya generada: punto = lugar exacto (x, y en proporción 0–1); lado = izq o der; y = altura del rótulo. hipotetico: true → línea discontinua y leyenda «reconstrucción hipotética». punto null = aún sin marcar (no se dibuja). medidas: solo con fuente fiable.",
   "titulo": "Sección del zigurat de Ur",
   "imagen": "img/arq-seccion/zigurat-de-ur.webp",
-  "estilo": {"columna_izq": [0.025, 0.19], "columna_der": [0.81, 0.975], "tamano": 0.0125},
+  "estilo": {
+    "columna_izq": [
+      0.02,
+      0.16
+    ],
+    "columna_der": [
+      0.84,
+      0.98
+    ],
+    "tamano": 0.0118
+  },
   "elementos": [
-    {"id": "nucleo", "nombre": "Núcleo macizo de adobe", "lado": "izq", "y": 0.45, "punto": null},
-    {"id": "revestimiento", "nombre": "Revestimiento de ladrillo cocido con betún (c. 2,5 m)", "lado": "izq", "y": 0.60, "punto": null},
-    {"id": "drenajes", "nombre": "Aberturas de drenaje", "lado": "izq", "y": 0.72, "punto": null},
-    {"id": "contrafuertes", "nombre": "Muros en talud con contrafuertes", "lado": "izq", "y": 0.32, "punto": null},
-    {"id": "escalera-central", "nombre": "Escalera central (c. 100 peldaños)", "lado": "der", "y": 0.62, "punto": null},
-    {"id": "escalera-lateral", "nombre": "Escalera lateral", "lado": "der", "y": 0.74, "punto": null},
-    {"id": "puerta", "nombre": "Puerta de llegada de las tres escaleras", "lado": "der", "y": 0.44, "punto": null},
-    {"id": "segunda-terraza", "nombre": "Segunda terraza (conservada en parte)", "lado": "der", "y": 0.30, "punto": null},
-    {"id": "tercera-terraza", "nombre": "Tercera terraza", "lado": "der", "y": 0.18, "punto": null, "hipotetico": true},
-    {"id": "santuario", "nombre": "Santuario superior", "lado": "izq", "y": 0.14, "punto": null, "hipotetico": true},
-    {"id": "terraza", "nombre": "Pavimento de la terraza del témenos", "lado": "izq", "y": 0.88, "punto": null}
+    {
+      "id": "nucleo",
+      "nombre": "Núcleo macizo de adobe",
+      "lado": "izq",
+      "y": 0.7,
+      "punto": [
+        0.427,
+        0.587
+      ]
+    },
+    {
+      "id": "revestimiento",
+      "nombre": "Revestimiento de ladrillo cocido con betún (c. 2,5 m)",
+      "lado": "izq",
+      "y": 0.6,
+      "punto": [
+        0.375,
+        0.6
+      ]
+    },
+    {
+      "id": "drenajes",
+      "nombre": "Aberturas de drenaje",
+      "lado": "izq",
+      "y": 0.4,
+      "punto": [
+        0.31,
+        0.48
+      ]
+    },
+    {
+      "id": "contrafuertes",
+      "nombre": "Muros en talud con contrafuertes",
+      "lado": "izq",
+      "y": 0.5,
+      "punto": [
+        0.273,
+        0.573
+      ]
+    },
+    {
+      "id": "escalera-central",
+      "nombre": "Escalera central (c. 100 peldaños)",
+      "lado": "der",
+      "y": 0.68,
+      "punto": [
+        0.691,
+        0.641
+      ]
+    },
+    {
+      "id": "escalera-lateral",
+      "nombre": "Escalera lateral",
+      "lado": "der",
+      "y": 0.52,
+      "punto": [
+        0.764,
+        0.6
+      ]
+    },
+    {
+      "id": "puerta",
+      "nombre": "Puerta de llegada de las tres escaleras",
+      "lado": "der",
+      "y": 0.3,
+      "punto": [
+        0.618,
+        0.437
+      ]
+    },
+    {
+      "id": "segunda-terraza",
+      "nombre": "Segunda terraza (conservada en parte)",
+      "lado": "izq",
+      "y": 0.3,
+      "punto": [
+        0.382,
+        0.357
+      ]
+    },
+    {
+      "id": "tercera-terraza",
+      "nombre": "Tercera terraza",
+      "lado": "izq",
+      "y": 0.2,
+      "punto": [
+        0.491,
+        0.273
+      ],
+      "hipotetico": true
+    },
+    {
+      "id": "santuario",
+      "nombre": "Santuario superior",
+      "lado": "der",
+      "y": 0.12,
+      "punto": [
+        0.523,
+        0.205
+      ],
+      "hipotetico": true
+    },
+    {
+      "id": "terraza",
+      "nombre": "Pavimento de la terraza del témenos",
+      "lado": "izq",
+      "y": 0.85,
+      "punto": [
+        0.382,
+        0.712
+      ]
+    }
   ],
-  "medidas": []
+  "medidas": [],
+  "_ajuste_margenes": "Lámina reducida al 80 % y centrada sin regenerar (ajustar_margenes.py); puntos marcados sobre la imagen ajustada."
 }

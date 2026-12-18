@@ -18,18 +18,18 @@
         "es": "Marismas de la Baja Mesopotamia"
       },
       "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0465,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
       "estado": "validada",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "validadas/08-paisajes/diseno-a-natural/baja-mesopotamia.webp",
         "calidad": "high",
         "tamano": "2048x1152"
-      },
-      "coste": {
-        "pagado_usd": 0.0465,
-        "generaciones": 1,
-        "calidad": "high",
-        "estimado_usd": 0.0
       }
     },
     {
@@ -48,13 +48,13 @@
         "es": "El territorio de Sumer desde el aire"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0471,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/pais-aereo/baja-mesopotamia.webp",
@@ -80,13 +80,13 @@
         "es": "Campos y marismas de Sumer"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.048,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/pais-habitado/baja-mesopotamia.webp",
@@ -112,20 +112,20 @@
         "es": "Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0.0459,
-        "generaciones": 1,
+        "pagado_usd": 0.0927,
+        "generaciones": 2,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/pais-habitado/aldea-de-el-obeid.webp",
         "calidad": "high",
         "tamano": "2048x1152",
-        "prompt_sha": "b80237ecb32428f9",
-        "coste_usd": 0.0459
+        "prompt_sha": "58d6c97d4b77a1a9",
+        "coste_usd": 0.0468
       }
     },
     {
@@ -144,13 +144,13 @@
         "es": "El Templo Blanco de Uruk"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.1079,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/arq-edificio/templo-blanco-de-uruk.webp",
@@ -177,13 +177,13 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0793,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/esc-transformacion/fundacion-de-habuba-kabira.webp",
@@ -210,18 +210,18 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.2098,
+        "generaciones": 3,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
       "estado": "validada",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "validadas/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.webp",
         "calidad": "xhigh",
         "tamano": "2048x1152"
-      },
-      "coste": {
-        "pagado_usd": 0.2098,
-        "generaciones": 3,
-        "calidad": "xhigh",
-        "estimado_usd": 0.0
       }
     },
     {
@@ -241,13 +241,13 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0793,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/esc-acontecimiento/sargon-y-lugalzagesi.webp",
@@ -274,7 +274,6 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0804,
         "generaciones": 1,
@@ -282,6 +281,7 @@
         "estimado_usd": 0.0
       },
       "coherencia_con": "sumer-12",
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/esc-acontecimiento/ur-nammu-construye-el-zigurat.webp",
@@ -307,13 +307,13 @@
         "es": "El «rey-sacerdote» de Uruk"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0548,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/gobernantes/rey-sacerdote-de-uruk.webp",
@@ -336,13 +336,6 @@
       "diseno": "02 · Gobernantes",
       "tipo": "ia",
       "aviso_ia": true,
-      "estado": "validada",
-      "imagen": {
-        "rama": "imagenes-revision",
-        "archivo": "validadas/02-gobernantes/gudea-de-lagash.webp",
-        "calidad": "high",
-        "tamano": "1280x1920"
-      },
       "coste": {
         "pagado_usd": 0.055,
         "generaciones": 1,
@@ -351,6 +344,13 @@
       },
       "titulo": {
         "es": "Gudea, gobernante de Lagash"
+      },
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/02-gobernantes/gudea-de-lagash.webp",
+        "calidad": "high",
+        "tamano": "1280x1920"
       }
     },
     {
@@ -369,13 +369,13 @@
         "es": "Ur-Nammu, rey de Ur"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0548,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/gobernantes/ur-nammu.webp",
@@ -398,13 +398,6 @@
       "diseno": "01 · Guerreros",
       "tipo": "ia",
       "aviso_ia": true,
-      "estado": "validada",
-      "imagen": {
-        "rama": "imagenes-revision",
-        "archivo": "validadas/01-guerreros/guerrero-sumerio.webp",
-        "calidad": "high",
-        "tamano": "1280x1920"
-      },
       "coste": {
         "pagado_usd": 0.2467,
         "generaciones": 2,
@@ -413,6 +406,13 @@
       },
       "titulo": {
         "es": "Lancero sumerio"
+      },
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/01-guerreros/guerrero-sumerio.webp",
+        "calidad": "high",
+        "tamano": "1280x1920"
       }
     },
     {
@@ -434,13 +434,6 @@
         "datos": "herramientas/imagenes/equipamiento/guerrero-sumerio.json",
         "existe": true
       },
-      "estado": "validada",
-      "imagen": {
-        "rama": "imagenes-revision",
-        "archivo": "validadas/04-armas-y-equipamiento/diseno-c-equipamiento-sobre-guerrero/guerrero-sumerio.webp",
-        "calidad": null,
-        "tamano": null
-      },
       "coste": {
         "pagado_usd": 0,
         "generaciones": 0,
@@ -449,6 +442,13 @@
       },
       "titulo": {
         "es": "El equipo del lancero sumerio"
+      },
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/04-armas-y-equipamiento/diseno-c-equipamiento-sobre-guerrero/guerrero-sumerio.webp",
+        "calidad": null,
+        "tamano": null
       }
     },
     {
@@ -467,18 +467,18 @@
         "es": "Puñal de oro de Ur y su vaina"
       },
       "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.067,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
       "estado": "validada",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "validadas/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur.webp",
         "calidad": "high",
         "tamano": "1280x1920"
-      },
-      "coste": {
-        "pagado_usd": 0.067,
-        "generaciones": 1,
-        "calidad": "high",
-        "estimado_usd": 0.0
       }
     },
     {
@@ -494,7 +494,6 @@
       "diseno": "04 A · Armas · objeto",
       "tipo": "ia",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0911,
         "generaciones": 1,
@@ -504,6 +503,7 @@
       "titulo": {
         "es": "Casco sumerio de cobre"
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/armas/casco-sumerio-de-cobre.webp",
@@ -535,18 +535,18 @@
         "Soldado de carro",
         "Rey en campaña"
       ],
+      "coste": {
+        "pagado_usd": 0.3408,
+        "generaciones": 4,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
       "estado": "validada",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.webp",
         "calidad": "xhigh",
         "tamano": "2048x1152"
-      },
-      "coste": {
-        "pagado_usd": 0.3408,
-        "generaciones": 4,
-        "calidad": "xhigh",
-        "estimado_usd": 0.0
       }
     },
     {
@@ -565,7 +565,6 @@
         "es": "Falange de Lagash"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0796,
         "generaciones": 1,
@@ -573,6 +572,7 @@
         "estimado_usd": 0.0
       },
       "coherencia_con": "sumer-07",
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/formacion/falange-de-lagash.webp",
@@ -599,7 +599,6 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0811,
         "generaciones": 1,
@@ -607,6 +606,7 @@
         "estimado_usd": 0.0
       },
       "coherencia_con": "sumer-07",
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/bat-primera-linea/lagash-contra-umma.webp",
@@ -632,18 +632,18 @@
         "es": "Carro de guerra sumerio"
       },
       "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.1769,
+        "generaciones": 2,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
       "estado": "validada",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "validadas/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio.webp",
         "calidad": "xhigh",
         "tamano": "1920x1280"
-      },
-      "coste": {
-        "pagado_usd": 0.1769,
-        "generaciones": 2,
-        "calidad": "xhigh",
-        "estimado_usd": 0.0
       }
     },
     {
@@ -662,13 +662,13 @@
         "es": "Carro de guerra sumerio en combate"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0793,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/vehiculos-uso/carro-de-guerra-sumerio.webp",
@@ -699,13 +699,13 @@
         "datos": "herramientas/imagenes/despiece/carro-de-guerra-sumerio.json",
         "existe": true
       },
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.1084,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/despiece/carro-de-guerra-sumerio.webp",
@@ -732,7 +732,6 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0481,
         "generaciones": 1,
@@ -740,6 +739,7 @@
         "estimado_usd": 0.0
       },
       "coherencia_con": "sumer-07",
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/esc-politica/juramento-de-umma.webp",
@@ -766,18 +766,18 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.047,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
       "estado": "validada",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "validadas/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun.webp",
         "calidad": "high",
         "tamano": "2048x1152"
-      },
-      "coste": {
-        "pagado_usd": 0.047,
-        "generaciones": 1,
-        "calidad": "high",
-        "estimado_usd": 0.0
       }
     },
     {
@@ -804,13 +804,13 @@
         "4 · Escribir",
         "5 · Secar y archivar"
       ],
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0912,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/inv-fabricacion/tablilla-de-arcilla.webp",
@@ -844,13 +844,6 @@
         "Campesino",
         "Mujer del pueblo"
       ],
-      "estado": "validada",
-      "imagen": {
-        "rama": "imagenes-revision",
-        "archivo": "validadas/03-poblacion-civil/sumer.webp",
-        "calidad": "xhigh",
-        "tamano": "1280x1920"
-      },
       "coste": {
         "pagado_usd": 0.1103,
         "generaciones": 1,
@@ -859,6 +852,13 @@
       },
       "titulo": {
         "es": "Las clases sociales de Sumer"
+      },
+      "estado": "validada",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "validadas/03-poblacion-civil/sumer.webp",
+        "calidad": "xhigh",
+        "tamano": "1280x1920"
       }
     },
     {
@@ -878,7 +878,6 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0473,
         "generaciones": 1,
@@ -888,6 +887,7 @@
       "aviso_rigor": {
         "es": "Basada en casas y textos escolares de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer."
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/vida-familiar/casa-de-ur-manana.webp",
@@ -914,7 +914,6 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0478,
         "generaciones": 1,
@@ -924,6 +923,7 @@
       "aviso_rigor": {
         "es": "Basada en las escuelas y tablillas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la escuela sumeria."
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/inv-ciencia/matematicas-en-la-escuela-de-ur.webp",
@@ -949,18 +949,18 @@
         "es": "Ur en tiempos de la III dinastía"
       },
       "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0474,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
       "estado": "validada",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "validadas/07-arquitectura/diseno-a-ciudad/ur-iii.webp",
         "calidad": "high",
         "tamano": "2048x1152"
-      },
-      "coste": {
-        "pagado_usd": 0.0474,
-        "generaciones": 1,
-        "calidad": "high",
-        "estimado_usd": 0.0
       }
     },
     {
@@ -982,13 +982,13 @@
         "es": "Una calle de Ur (periodo paleobabilónico)"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0468,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/arq-calle/calle-de-ur-paleobabilonica.webp",
@@ -1017,13 +1017,13 @@
         "es": "Patio de una casa de Ur (periodo paleobabilónico)"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0471,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/arq-interior/casa-de-ur-paleobabilonica.webp",
@@ -1058,20 +1058,25 @@
         "datos": "herramientas/imagenes/vida_alimentacion/cocina-paleobabilonica.json",
         "existe": true
       },
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.1081,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "ajuste_imagen": {
+        "archivo": "revision/img/vida-alimentacion/cocina-paleobabilonica-margenes.webp",
+        "nota": "Contenido reducido al 78 % y centrado sobre el mismo pergamino, sin regenerar, para dejar sitio a los rótulos."
+      },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
-        "archivo": "revision/img/vida-alimentacion/cocina-paleobabilonica.webp",
+        "archivo": "revision/img/vida-alimentacion/cocina-paleobabilonica-margenes.webp",
         "calidad": "xhigh",
         "tamano": "1920x1280",
         "prompt_sha": "1b89a0d8c09157ef",
-        "coste_usd": 0.1081
+        "coste_usd": 0.1081,
+        "original": "revision/img/vida-alimentacion/cocina-paleobabilonica.webp"
       }
     },
     {
@@ -1091,13 +1096,13 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0457,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/vida-ocio/banquete-de-ur.webp",
@@ -1124,17 +1129,23 @@
       },
       "documentacion": "documentado",
       "aviso_ia": true,
-      "estado": "rechazada por el filtro",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0479,
+        "generaciones": 1,
         "calidad": "high",
-        "estimado_usd": 0.0454
+        "estimado_usd": 0.0
       },
-      "incidencia": {
-        "fecha": "2026-12-18T04:47:02Z",
-        "tipo": "filtro",
-        "mensaje": "OpenAI 400: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_8d21ba13698d46498dc74e9b57497cff. safety_violations=[sexual]."
+      "aviso_rigor": {
+        "es": "Ropa de trabajo completa: en el friso de Tell al-Ubaid los trabajadores llevan solo falda."
+      },
+      "estado": "pendiente de revisión",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/vida-agricultura/lecheria-de-tell-al-ubaid.webp",
+        "calidad": "high",
+        "tamano": "2048x1152",
+        "prompt_sha": "2a48fc03dbfa1b5e",
+        "coste_usd": 0.0479
       }
     },
     {
@@ -1153,13 +1164,13 @@
         "es": "Balanza de platillos y pesas de piedra en forma de pato"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0667,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/inv-individual/balanza-y-pesas-de-pato.webp",
@@ -1186,13 +1197,13 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.08,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/vida-oficios/taller-textil-ur-iii.webp",
@@ -1224,13 +1235,13 @@
         "Inanna · amor y guerra",
         "Nanna · luna"
       ],
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0581,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/rel-panteon/panteon-acadio.webp",
@@ -1256,18 +1267,18 @@
         "es": "Enki (Ea), dios de las aguas dulces y la sabiduría"
       },
       "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.1747,
+        "generaciones": 2,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
       "estado": "validada",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "validadas/12-religion/diseno-a-dioses/enki.webp",
         "calidad": "xhigh",
         "tamano": "1280x1920"
-      },
-      "coste": {
-        "pagado_usd": 0.1747,
-        "generaciones": 2,
-        "calidad": "xhigh",
-        "estimado_usd": 0.0
       }
     },
     {
@@ -1287,7 +1298,6 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0805,
         "generaciones": 1,
@@ -1295,6 +1305,7 @@
         "estimado_usd": 0.0
       },
       "coherencia_con": "sumer-12",
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/rel-rituales/libacion-de-ur-nammu.webp",
@@ -1321,13 +1332,13 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0665,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/rel-sacerdotes/enheduanna.webp",
@@ -1359,13 +1370,13 @@
         "datos": "herramientas/imagenes/rel_objetos/objetos-religiosos-sumerios.json",
         "existe": true
       },
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0674,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/rel-objetos/objetos-religiosos-sumerios.webp",
@@ -1391,13 +1402,13 @@
         "es": "Inanna (Ishtar), diosa del amor y de la guerra"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.1073,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/rel-dioses/inanna.webp",
@@ -1432,13 +1443,13 @@
         "datos": "herramientas/imagenes/inv_escritura/ladrillo-de-ur-namma.json",
         "existe": true
       },
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.108,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/inv-escritura/ladrillo-de-ur-namma.webp",
@@ -1464,13 +1475,13 @@
         "es": "Zigurat de Ur"
       },
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.1086,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/arq-edificio/zigurat-de-ur.webp",
@@ -1501,20 +1512,25 @@
         "datos": "herramientas/imagenes/arq_seccion/zigurat-de-ur.json",
         "existe": true
       },
-      "estado": "pendiente de revisión",
       "coste": {
-        "pagado_usd": 0.1091,
-        "generaciones": 1,
+        "pagado_usd": 0.219,
+        "generaciones": 2,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "ajuste_imagen": {
+        "archivo": "revision/img/arq-seccion/zigurat-de-ur-margenes.webp",
+        "nota": "Contenido reducido al 80 % y centrado sobre el mismo pergamino, sin regenerar, para dejar sitio a los rótulos."
+      },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
-        "archivo": "revision/img/arq-seccion/zigurat-de-ur.webp",
+        "archivo": "revision/img/arq-seccion/zigurat-de-ur-margenes.webp",
         "calidad": "xhigh",
         "tamano": "1920x1280",
-        "prompt_sha": "cce41126a28e2c27",
-        "coste_usd": 0.1091
+        "prompt_sha": "c80083182728f42a",
+        "coste_usd": 0.1099,
+        "original": "revision/img/arq-seccion/zigurat-de-ur.webp"
       }
     },
     {
@@ -1541,13 +1557,13 @@
         "4 · Cocer en el horno",
         "5 · Colocar con betún"
       ],
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.091,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/inv-fabricacion/ladrillo-de-barro.webp",
@@ -1574,13 +1590,13 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.079,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/rel-funerarias/entierro-de-puabi.webp",
@@ -1607,13 +1623,13 @@
       },
       "documentacion": "mito",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0783,
         "generaciones": 1,
         "calidad": "xhigh",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/rel-mitos/gilgamesh-y-humbaba.webp",
@@ -1645,18 +1661,18 @@
         "datos": "herramientas/imagenes/inv_despiece/torno-de-alfarero.json",
         "existe": true
       },
+      "coste": {
+        "pagado_usd": 0.0908,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
       "estado": "validada",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "validadas/13-inventos/diseno-c-despiece/torno-de-alfarero.webp",
         "calidad": "high",
         "tamano": "1536x1536"
-      },
-      "coste": {
-        "pagado_usd": 0.0908,
-        "generaciones": 1,
-        "calidad": "high",
-        "estimado_usd": 0.0
       }
     },
     {
@@ -1676,13 +1692,13 @@
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.047,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/inv-uso/torno-de-alfarero.webp",
@@ -1715,13 +1731,13 @@
         "Hoz de cobre · III milenio a. C.",
         "Hoz de hierro · Época neoasiria, c. 800 a. C."
       ],
-      "estado": "pendiente de revisión",
       "coste": {
         "pagado_usd": 0.0583,
         "generaciones": 1,
         "calidad": "high",
         "estimado_usd": 0.0
       },
+      "estado": "pendiente de revisión",
       "imagen": {
         "rama": "imagenes-revision",
         "archivo": "revision/img/inv-evolucion/hoces-de-mesopotamia.webp",
@@ -1744,37 +1760,39 @@
       "diseno": "09 D · Escenas · crisis",
       "tipo": "ia",
       "titulo": {
-        "es": "La caída de Ur, 2004 a. C."
+        "es": "Ur después de su caída (2004 a. C.)"
       },
       "documentacion": "mixto",
       "aviso_ia": true,
-      "estado": "rechazada por el filtro",
       "coste": {
-        "pagado_usd": 0,
-        "generaciones": 0,
+        "pagado_usd": 0.0824,
+        "generaciones": 1,
         "calidad": "xhigh",
-        "estimado_usd": 0.0798
+        "estimado_usd": 0.0
       },
-      "incidencia": {
-        "fecha": "2026-12-18T05:01:15Z",
-        "tipo": "filtro",
-        "mensaje": "OpenAI 400: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_1c645235ec3949c09834c577a4c324f0. safety_violations=[violence]."
+      "estado": "pendiente de revisión",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "revision/img/esc-crisis/caida-de-ur.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152",
+        "prompt_sha": "7a055d4831474e96",
+        "coste_usd": 0.0824
       }
     }
   ],
   "resumen": {
     "recursos": 52,
     "por_estado": {
-      "pendiente de revisión": 37,
-      "rechazada por el filtro": 2,
+      "pendiente de revisión": 39,
       "validada": 13
     },
     "con_ia": 51,
     "solo_codigo": 1,
-    "pagado_usd": 4.3378,
-    "pendiente_estimado_usd": 0.1252,
-    "pendiente_con_regeneraciones_usd": 0.1565,
-    "total_previsto_usd": 4.4943,
+    "pagado_usd": 4.6248,
+    "pendiente_estimado_usd": 0,
+    "pendiente_con_regeneraciones_usd": 0.0,
+    "total_previsto_usd": 4.6248,
     "tope_civilizacion_usd": 7.0
   },
   "_nota_coherencia": "«coherencia_con»: el recurso muestra a la misma persona que otro (Ur-Nammu: sumer-12; Eannatum: sumer-07). Su descripción es la misma en todas las fichas; al aprobar la imagen de referencia se puede añadir como COHERENCIA en la ficha."

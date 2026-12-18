@@ -1,10 +1,10 @@
 # Plan visual · Sumer
 
-52 recursos (51 con IA, 1 solo con código) · 37 pendiente de revisión · 2 rechazada por el filtro · 13 validada
+52 recursos (51 con IA, 1 solo con código) · 39 pendiente de revisión · 13 validada
 
-Pagado hasta ahora por imágenes de este plan (pruebas y regeneraciones incluidas): 4.34 USD  
-Falta por generar, estimado con el coste real de cada diseño validado: 0.13 USD (0.16 USD con un margen de regeneraciones)  
-Total previsto: 4.49 USD de un tope de 7.00 USD
+Pagado hasta ahora por imágenes de este plan (pruebas y regeneraciones incluidas): 4.62 USD  
+Falta por generar, estimado con el coste real de cada diseño validado: 0.00 USD (0.00 USD con un margen de regeneraciones)  
+Total previsto: 4.62 USD de un tope de 7.00 USD
 
 
 ## Territorio y geografía
@@ -19,7 +19,7 @@ Total previsto: 4.49 USD de un tope de 7.00 USD
 
 | Recurso | Diseño | Lugar | Estado | Coste |
 |---|---|---|---|---|
-| Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.) | 08 C · Paisajes · habitado | Antes de las ciudades | pendiente de revisión | pagado 0.046 |
+| Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.) | 08 C · Paisajes · habitado | Antes de las ciudades | pendiente de revisión | pagado 0.093 |
 
 ## Historia por etapas
 
@@ -89,7 +89,7 @@ Total previsto: 4.49 USD de un tope de 7.00 USD
 
 | Recurso | Diseño | Lugar | Estado | Coste |
 |---|---|---|---|---|
-| Ordeño y elaboración de lácteos en Sumer | 11 F · Vida cotidiana · agricultura | inicio del apartado | rechazada por el filtro | falta ≈ 0.045 (high) |
+| Ordeño y elaboración de lácteos en Sumer | 11 F · Vida cotidiana · agricultura | inicio del apartado | pendiente de revisión | pagado 0.048 |
 | Balanza de platillos y pesas de piedra en forma de pato | 13 A · Inventos · invento | Préstamos e intereses | pendiente de revisión | pagado 0.067 |
 | Un taller textil de la III dinastía de Ur | 11 B · Vida cotidiana · oficios | La lana, el gran negocio | pendiente de revisión | pagado 0.080 |
 
@@ -115,7 +115,7 @@ Total previsto: 4.49 USD de un tope de 7.00 USD
 | Recurso | Diseño | Lugar | Estado | Coste |
 |---|---|---|---|---|
 | Zigurat de Ur | 07 B · Arquitectura · edificio | El zigurat de Ur por dentro | pendiente de revisión | pagado 0.109 |
-| Sección del zigurat de Ur | 07 C · Arquitectura · sección | El zigurat de Ur por dentro | pendiente de revisión | pagado 0.109 |
+| Sección del zigurat de Ur | 07 C · Arquitectura · sección | El zigurat de Ur por dentro | pendiente de revisión | pagado 0.219 |
 | Cómo se hacía un ladrillo en Mesopotamia | 13 E · Inventos · fabricación | inicio del apartado | pendiente de revisión | pagado 0.091 |
 | El entierro de la reina Puabi en Ur | 12 G · Religión · funerarias | El Cementerio Real de Ur | pendiente de revisión | pagado 0.079 |
 
@@ -132,4 +132,4 @@ Total previsto: 4.49 USD de un tope de 7.00 USD
 
 | Recurso | Diseño | Lugar | Estado | Coste |
 |---|---|---|---|---|
-| La caída de Ur, 2004 a. C. | 09 D · Escenas · crisis | ¿Desaparecieron los sumerios? | rechazada por el filtro | falta ≈ 0.080 (xhigh) |
+| Ur después de su caída (2004 a. C.) | 09 D · Escenas · crisis | ¿Desaparecieron los sumerios? | pendiente de revisión | pagado 0.082 |
