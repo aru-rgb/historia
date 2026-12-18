@@ -1,6 +1,6 @@
 # Guía de redacción: Civilización sumeria
 
-40 apartados · 26 redactados (21169 palabras) · 64 figuras en el documento.
+40 apartados · 40 redactados (25492 palabras) · 64 figuras en el documento.
 
 Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano. Normas: `herramientas/civilizaciones/normas_redaccion.md`.
 
@@ -15,7 +15,7 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano
 - Texto: redactado, 475 palabras
 
 ### 1.3 Las fuentes: cómo lo sabemos
-- Texto: redactado, 1675 palabras · secciones: Los textos: leer el barro, El arte como fuente, Las dificultades de la arqueología en Irak
+- Texto: redactado, 1703 palabras · secciones: Los textos: leer el barro, El arte como fuente, Las dificultades de la arqueología en Irak
 - Figura 3 · `sumer-foto-ur-aire` · Ur desde el aire en 1927 (foto real o esquema por código)
 - Figura 4 · `sumer-foto-cono` · Cono de fundación de Aannepada de Ur (foto real o esquema por código)
 - Figura 5 · `sumer-foto-uruk` · Las ruinas de Uruk hoy (foto real o esquema por código)
@@ -96,7 +96,7 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano
 - Figura 33 · `sumer-33` · Un banquete en Ur · colocada con marca
 
 ### 5.4 Cultura
-- Texto: redactado, 1303 palabras · secciones: La escritura, La literatura, Las matemáticas y la ciencia, El arte, La arquitectura
+- Texto: redactado, 1311 palabras · secciones: La escritura, La literatura, Las matemáticas y la ciencia, El arte, La arquitectura
 - Figura 34 · `sumer-25` · Cómo se hacía una tablilla de arcilla · colocada con marca
 - Figura 36 · `sumer-28` · Matemáticas en una escuela de escribas de Ur · colocada con marca · rigor: Basada en las escuelas y tablillas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la escuela sumeria.
 - Figura 40 · `sumer-29` · Ur en tiempos de la III dinastía · colocada con marca
@@ -126,7 +126,7 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano
 - Figura 45 · `sumer-16` · Casco sumerio de cobre · colocada con marca
 
 ### 6.5 El arma estrella: el carro de cuatro ruedas
-- Texto: redactado, 465 palabras · secciones: Cómo era, Cómo se usaba
+- Texto: redactado, 464 palabras · secciones: Cómo era, Cómo se usaba
 - Figura 47 · `sumer-20` · Carro de guerra sumerio · colocada con marca
 - Figura 49 · `sumer-21` · Carro de guerra sumerio en combate · colocada con marca
 - Figura 48 · `sumer-22` · Despiece del carro de guerra sumerio · colocada con marca
@@ -150,59 +150,59 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano
 ## VII. En breve
 
 ### 7.1 Personajes importantes
-- Texto: por redactar
-- Figura 54 · `sumer-40` · Enheduanna, gran sacerdotisa de Nanna en Ur · sin marca (se reparte sola; marca `<?fig sumer-40?>`)
+- Texto: redactado, 333 palabras
+- Figura 54 · `sumer-40` · Enheduanna, gran sacerdotisa de Nanna en Ur · colocada con marca
 
 ### 7.2 Religión y mitología
-- Texto: por redactar
-- Figura 55 · `sumer-37` · Dioses de Mesopotamia en la época acadia · sin marca (se reparte sola; marca `<?fig sumer-37?>`)
-- Figura 57 · `sumer-38` · Enki (Ea), dios de las aguas dulces y la sabiduría · sin marca (se reparte sola; marca `<?fig sumer-38?>`)
-- Figura 58 · `sumer-39` · Libación de Ur-Nammu ante Nanna · sin marca (se reparte sola; marca `<?fig sumer-39?>`)
-- Figura 59 · `sumer-41` · Objetos religiosos de Sumer · sin marca (se reparte sola; marca `<?fig sumer-41?>`)
-- Figura 60 · `sumer-42` · Inanna (Ishtar), diosa del amor y de la guerra · sin marca (se reparte sola; marca `<?fig sumer-42?>`)
-- Figura 56 · `sumer-48` · Gilgamesh y Enkidu contra Humbaba · sin marca (se reparte sola; marca `<?fig sumer-48?>`)
+- Texto: redactado, 330 palabras
+- Figura 55 · `sumer-37` · Dioses de Mesopotamia en la época acadia · colocada con marca
+- Figura 56 · `sumer-38` · Enki (Ea), dios de las aguas dulces y la sabiduría · colocada con marca
+- Figura 58 · `sumer-39` · Libación de Ur-Nammu ante Nanna · colocada con marca
+- Figura 59 · `sumer-41` · Objetos religiosos de Sumer · colocada con marca
+- Figura 57 · `sumer-42` · Inanna (Ishtar), diosa del amor y de la guerra · colocada con marca
+- Figura 60 · `sumer-48` · Gilgamesh y Enkidu contra Humbaba · colocada con marca
 
 ### 7.3 Inventos y aportaciones
-- Texto: por redactar
-- Figura 61 · `sumer-49` · Despiece del torno de alfarero mesopotámico · sin marca (se reparte sola; marca `<?fig sumer-49?>`)
-- Figura 62 · `sumer-50` · El torno de alfarero en Mesopotamia · sin marca (se reparte sola; marca `<?fig sumer-50?>`)
-- Figura 63 · `sumer-51` · De la hoz de sílex a la de hierro en Mesopotamia · sin marca (se reparte sola; marca `<?fig sumer-51?>`)
+- Texto: redactado, 189 palabras
+- Figura 62 · `sumer-49` · Despiece del torno de alfarero mesopotámico · colocada con marca
+- Figura 61 · `sumer-50` · El torno de alfarero en Mesopotamia · colocada con marca
+- Figura 63 · `sumer-51` · De la hoz de sílex a la de hierro en Mesopotamia · colocada con marca
 
 ### 7.4 Grandes acontecimientos
-- Texto: por redactar
+- Texto: redactado, 163 palabras
 
 ## VIII. El final
 
 ### 8.1 Decadencia y caída
-- Texto: por redactar
-- Figura 64 · `sumer-52` · Ur después de su caída (2004 a. C.) · sin marca (se reparte sola; marca `<?fig sumer-52?>`)
+- Texto: redactado, 526 palabras · secciones: Las causas, El desarrollo, La escena: la caída de Ur (2004 a. C.)
+- Figura 64 · `sumer-52` · Ur después de su caída (2004 a. C.) · colocada con marca
 
 ### 8.2 Lo que vino después
-- Texto: por redactar
+- Texto: redactado, 194 palabras
 
 ### 8.3 Legado
-- Texto: por redactar
+- Texto: redactado, 156 palabras
 
 ### 8.4 Mito y realidad
-- Texto: por redactar
+- Texto: redactado, 223 palabras
 
 ### 8.5 Dónde verlo hoy
-- Texto: por redactar
+- Texto: redactado, 185 palabras
 
 ## IX. Apéndices
 
 ### 9.1 Cronología detallada
-- Texto: por redactar
+- Texto: redactado, 427 palabras
 
-### 9.2 Lista de gobernantes
-- Texto: por redactar
+### 9.2 Gobernantes
+- Texto: redactado, 221 palabras
 
 ### 9.3 Glosario
-- Texto: por redactar
+- Texto: redactado, 370 palabras
 
 ### 9.4 Relacionados
-- Texto: por redactar
+- Texto: redactado, 74 palabras
 
 ### 9.5 Fuentes
-- Texto: por redactar
+- Texto: redactado, 897 palabras
 
