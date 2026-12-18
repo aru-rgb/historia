@@ -1,51 +1,52 @@
 {
- "objetos-religiosos-egipcios": {
-  "estado": "validada",
-  "titulo": "Objetos religiosos del antiguo Egipto",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/rel-objetos/objetos-religiosos-egipcios.webp",
-  "mini": "img/rel-objetos/objetos-religiosos-egipcios-mini.webp",
-  "fondo": {
-   "medido": "#E7BD8D",
-   "final": "#E9C898"
+  "objetos-religiosos-egipcios": {
+    "estado": "validada",
+    "titulo": "Objetos religiosos del antiguo Egipto",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/rel-objetos/objetos-religiosos-egipcios.webp",
+    "mini": "img/rel-objetos/objetos-religiosos-egipcios-mini.webp",
+    "fondo": {
+      "medido": "#E7BD8D",
+      "final": "#E9C898"
+    },
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "1920x1280",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "documentacion": "documentado",
+    "prompt_sha": "28c546964d558664",
+    "coste_usd": 0.067,
+    "fecha": "2026-12-17T17:38:31Z",
+    "kb": 284.8,
+    "fecha_revision": "2026-12-17T18:36:51Z"
   },
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "1920x1280",
-  "referencias": [
-   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-  ],
-  "documentacion": "documentado",
-  "prompt_sha": "28c546964d558664",
-  "coste_usd": 0.067,
-  "fecha": "2026-12-17T17:38:31Z",
-  "kb": 284.8,
-  "fecha_revision": "2026-12-17T18:36:51Z"
- },
- "objetos-religiosos-sumerios": {
-  "estado": "pendiente",
-  "titulo": "Objetos religiosos de Sumer",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/rel-objetos/objetos-religiosos-sumerios.webp",
-  "mini": "img/rel-objetos/objetos-religiosos-sumerios-mini.webp",
-  "fondo": {
-   "medido": "#E9BF91",
-   "final": "#E9C89C"
-  },
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "high",
-  "complejidad": "high",
-  "tamano": "1920x1280",
-  "referencias": [
-   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-  ],
-  "documentacion": "documentado",
-  "prompt_sha": "622b72a87c700d96",
-  "coste_usd": 0.0674,
-  "fecha": "2026-12-18T04:51:55Z",
-  "kb": 352.1
- }
+  "objetos-religiosos-sumerios": {
+    "estado": "validada",
+    "titulo": "Objetos religiosos de Sumer",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/rel-objetos/objetos-religiosos-sumerios.webp",
+    "mini": "img/rel-objetos/objetos-religiosos-sumerios-mini.webp",
+    "fondo": {
+      "medido": "#E9BF91",
+      "final": "#E9C89C"
+    },
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "high",
+    "complejidad": "high",
+    "tamano": "1920x1280",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "documentacion": "documentado",
+    "prompt_sha": "622b72a87c700d96",
+    "coste_usd": 0.0674,
+    "fecha": "2026-12-18T04:51:55Z",
+    "kb": 352.1,
+    "fecha_revision": "2026-12-18T14:43:14Z"
+  }
 }

@@ -1,49 +1,50 @@
 {
- "panteon-de-roma": {
-  "estado": "validada",
-  "titulo": "Sección del Panteón de Roma",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/arq-seccion/panteon-de-roma.webp",
-  "mini": "img/arq-seccion/panteon-de-roma-mini.webp",
-  "fondo": {
-   "medido": "#EDC190",
-   "final": "#E9C89C"
+  "panteon-de-roma": {
+    "estado": "validada",
+    "titulo": "Sección del Panteón de Roma",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/arq-seccion/panteon-de-roma.webp",
+    "mini": "img/arq-seccion/panteon-de-roma-mini.webp",
+    "fondo": {
+      "medido": "#EDC190",
+      "final": "#E9C89C"
+    },
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "complejidad": "high",
+    "tamano": "1920x1280",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "prompt_sha": "8b2c1c3cb028bf39",
+    "coste_usd": 0.1084,
+    "fecha": "2026-12-17T18:01:47Z",
+    "kb": 512.0,
+    "fecha_revision": "2026-12-17T18:36:50Z"
   },
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "xhigh",
-  "complejidad": "high",
-  "tamano": "1920x1280",
-  "referencias": [
-   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-  ],
-  "prompt_sha": "8b2c1c3cb028bf39",
-  "coste_usd": 0.1084,
-  "fecha": "2026-12-17T18:01:47Z",
-  "kb": 512.0,
-  "fecha_revision": "2026-12-17T18:36:50Z"
- },
- "zigurat-de-ur": {
-  "estado": "pendiente",
-  "titulo": "Sección del zigurat de Ur",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/arq-seccion/zigurat-de-ur.webp",
-  "mini": "img/arq-seccion/zigurat-de-ur-mini.webp",
-  "fondo": {
-   "medido": "#EBC092",
-   "final": "#E9C89D"
-  },
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "xhigh",
-  "complejidad": "high",
-  "tamano": "1920x1280",
-  "referencias": [
-   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-  ],
-  "prompt_sha": "c80083182728f42a",
-  "coste_usd": 0.1099,
-  "fecha": "2026-12-18T14:26:08Z",
-  "kb": 447.8
- }
+  "zigurat-de-ur": {
+    "estado": "validada",
+    "titulo": "Sección del zigurat de Ur",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/arq-seccion/zigurat-de-ur.webp",
+    "mini": "img/arq-seccion/zigurat-de-ur-mini.webp",
+    "fondo": {
+      "medido": "#EBC092",
+      "final": "#E9C89D"
+    },
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "complejidad": "high",
+    "tamano": "1920x1280",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "prompt_sha": "c80083182728f42a",
+    "coste_usd": 0.1099,
+    "fecha": "2026-12-18T14:26:08Z",
+    "kb": 447.8,
+    "fecha_revision": "2026-12-18T14:43:14Z"
+  }
 }

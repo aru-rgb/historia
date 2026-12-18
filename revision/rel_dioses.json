@@ -1,49 +1,50 @@
 {
- "enki": {
-  "estado": "validada",
-  "titulo": "Enki (Ea), dios de las aguas dulces y la sabiduría",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/rel-dioses/enki.webp",
-  "mini": "img/rel-dioses/enki-mini.webp",
-  "fondo": {
-   "medido": "#E9C094",
-   "final": "#E9C8A0"
+  "enki": {
+    "estado": "validada",
+    "titulo": "Enki (Ea), dios de las aguas dulces y la sabiduría",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/rel-dioses/enki.webp",
+    "mini": "img/rel-dioses/enki-mini.webp",
+    "fondo": {
+      "medido": "#E9C094",
+      "final": "#E9C8A0"
+    },
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "complejidad": "high",
+    "tamano": "1280x1920",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "prompt_sha": "b47ed56463294be2",
+    "coste_usd": 0.108,
+    "fecha": "2026-12-17T07:28:26Z",
+    "kb": 433.4,
+    "fecha_revision": "2026-12-17T07:35:04Z"
   },
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "xhigh",
-  "complejidad": "high",
-  "tamano": "1280x1920",
-  "referencias": [
-   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-  ],
-  "prompt_sha": "b47ed56463294be2",
-  "coste_usd": 0.108,
-  "fecha": "2026-12-17T07:28:26Z",
-  "kb": 433.4,
-  "fecha_revision": "2026-12-17T07:35:04Z"
- },
- "inanna": {
-  "estado": "pendiente",
-  "titulo": "Inanna (Ishtar), diosa del amor y de la guerra",
-  "categoria": "sujeto",
-  "epoca": null,
-  "archivo": "img/rel-dioses/inanna.webp",
-  "mini": "img/rel-dioses/inanna-mini.webp",
-  "fondo": {
-   "medido": "#E9C093",
-   "final": "#E9C89F"
-  },
-  "modelo": "gpt-image-2.6-sunburst",
-  "calidad": "xhigh",
-  "complejidad": "high",
-  "tamano": "1280x1920",
-  "referencias": [
-   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-  ],
-  "prompt_sha": "17ebe14129786457",
-  "coste_usd": 0.1073,
-  "fecha": "2026-12-18T04:52:55Z",
-  "kb": 521.7
- }
+  "inanna": {
+    "estado": "validada",
+    "titulo": "Inanna (Ishtar), diosa del amor y de la guerra",
+    "categoria": "sujeto",
+    "epoca": null,
+    "archivo": "img/rel-dioses/inanna.webp",
+    "mini": "img/rel-dioses/inanna-mini.webp",
+    "fondo": {
+      "medido": "#E9C093",
+      "final": "#E9C89F"
+    },
+    "modelo": "gpt-image-2.6-sunburst",
+    "calidad": "xhigh",
+    "complejidad": "high",
+    "tamano": "1280x1920",
+    "referencias": [
+      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+    ],
+    "prompt_sha": "17ebe14129786457",
+    "coste_usd": 0.1073,
+    "fecha": "2026-12-18T04:52:55Z",
+    "kb": 521.7,
+    "fecha_revision": "2026-12-18T14:43:14Z"
+  }
 }

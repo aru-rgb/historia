@@ -1,1611 +1,2187 @@
 {
-  "armas/punal-de-oro-de-ur": {
-    "perfil": "armas",
-    "id": "punal-de-oro-de-ur",
-    "titulo": "Puñal de oro de Ur y su vaina",
-    "categoria": "04-armas-y-equipamiento/diseno-a-objeto",
-    "prompt": "prompts-aprobados/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur.txt",
-    "prompt_sha": "136dd5aa448c3f53",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T07:35:04Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
-    "imagen": "validadas/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur.webp",
-    "mini": "validadas/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur-mini.webp",
-    "tamano": "1280x1920",
-    "complejidad": "high",
-    "coste_usd": 0.067,
-    "usage": {
-      "input_tokens": 2205,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 669
-      },
-      "output_tokens": 1712,
-      "output_tokens_details": {
-        "image_tokens": 1712,
-        "text_tokens": 0
-      },
-      "total_tokens": 3917
-    },
-    "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ "armas/casco-sumerio-de-cobre": {
+  "perfil": "armas",
+  "id": "casco-sumerio-de-cobre",
+  "titulo": "Casco sumerio de cobre",
+  "categoria": "04-armas-y-equipamiento/diseno-a-objeto",
+  "prompt": "prompts-aprobados/04-armas-y-equipamiento/diseno-a-objeto/casco-sumerio-de-cobre.txt",
+  "prompt_sha": "b37d29e3ee9dfb14",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:13Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "armas/punal-de-oro-de-ur": {
+  "perfil": "armas",
+  "id": "punal-de-oro-de-ur",
+  "titulo": "Puñal de oro de Ur y su vaina",
+  "categoria": "04-armas-y-equipamiento/diseno-a-objeto",
+  "prompt": "prompts-aprobados/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur.txt",
+  "prompt_sha": "136dd5aa448c3f53",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur.webp",
+  "mini": "validadas/04-armas-y-equipamiento/diseno-a-objeto/punal-de-oro-de-ur-mini.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.067,
+  "usage": {
+   "input_tokens": 2205,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 669
+   },
+   "output_tokens": 1712,
+   "output_tokens_details": {
+    "image_tokens": 1712,
+    "text_tokens": 0
+   },
+   "total_tokens": 3917
   },
-  "armas_c/guerrero-sumerio": {
-    "perfil": "armas_c",
-    "id": "guerrero-sumerio",
-    "tipo": "solo código",
-    "categoria": "04 Armas · C · Sobre el guerrero",
-    "estado": "validada visualmente",
-    "imagen": "validadas/04-armas-y-equipamiento/diseno-c-equipamiento-sobre-guerrero/guerrero-sumerio.webp",
-    "codigo": {
-      "script": "anotar.py",
-      "datos": "herramientas/imagenes/equipamiento/guerrero-sumerio.json"
-    },
-    "coste_usd": 0,
-    "civilizacion": "Sumeria",
-    "destino": "Archivo de Sumeria (pendiente de incorporar)",
-    "fecha": "2026-12-17"
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "armas_c/guerrero-sumerio": {
+  "perfil": "armas_c",
+  "id": "guerrero-sumerio",
+  "tipo": "solo código",
+  "categoria": "04 Armas · C · Sobre el guerrero",
+  "estado": "validada visualmente",
+  "imagen": "validadas/04-armas-y-equipamiento/diseno-c-equipamiento-sobre-guerrero/guerrero-sumerio.webp",
+  "codigo": {
+   "script": "anotar.py",
+   "datos": "herramientas/imagenes/equipamiento/guerrero-sumerio.json"
   },
-  "arq_calle/nihonbashi-edo": {
-    "perfil": "arq_calle",
-    "id": "nihonbashi-edo",
-    "titulo": "Calle de Nihonbashi en Edo (c. 1830)",
-    "categoria": "07-arquitectura/diseno-e-calle",
-    "prompt": "prompts-aprobados/07-arquitectura/diseno-e-calle/nihonbashi-edo.txt",
-    "prompt_sha": "d73ad9cd3c2630a1",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/07-arquitectura/diseno-e-calle/nihonbashi-edo.webp",
-    "mini": "validadas/07-arquitectura/diseno-e-calle/nihonbashi-edo-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0454,
-    "usage": {
-      "input_tokens": 603,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 603
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 2016
-    },
-    "civilizacion": "Japón (época Edo)",
-    "destino": "Archivo de Japón (época Edo) (pendiente de incorporar, sin regenerar)"
+  "coste_usd": 0,
+  "civilizacion": "Sumeria",
+  "destino": "Archivo de Sumeria (pendiente de incorporar)",
+  "fecha": "2026-12-17"
+ },
+ "arq_calle/calle-de-ur-paleobabilonica": {
+  "perfil": "arq_calle",
+  "id": "calle-de-ur-paleobabilonica",
+  "titulo": "Una calle de Ur (periodo paleobabilónico)",
+  "categoria": "07-arquitectura/diseno-e-calle",
+  "prompt": "prompts-aprobados/07-arquitectura/diseno-e-calle/calle-de-ur-paleobabilonica.txt",
+  "prompt_sha": "34550c1700eb6a52",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "arq_calle/nihonbashi-edo": {
+  "perfil": "arq_calle",
+  "id": "nihonbashi-edo",
+  "titulo": "Calle de Nihonbashi en Edo (c. 1830)",
+  "categoria": "07-arquitectura/diseno-e-calle",
+  "prompt": "prompts-aprobados/07-arquitectura/diseno-e-calle/nihonbashi-edo.txt",
+  "prompt_sha": "d73ad9cd3c2630a1",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/07-arquitectura/diseno-e-calle/nihonbashi-edo.webp",
+  "mini": "validadas/07-arquitectura/diseno-e-calle/nihonbashi-edo-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0454,
+  "usage": {
+   "input_tokens": 603,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 603
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2016
   },
-  "arq_ciudad/ur-iii": {
-    "perfil": "arq_ciudad",
-    "id": "ur-iii",
-    "titulo": "Ur en tiempos de la III dinastía",
-    "categoria": "07-arquitectura/diseno-a-ciudad",
-    "prompt": "prompts-aprobados/07-arquitectura/diseno-a-ciudad/ur-iii.txt",
-    "prompt_sha": "34420ef871af9a63",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T07:35:04Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
-    "imagen": "validadas/07-arquitectura/diseno-a-ciudad/ur-iii.webp",
-    "mini": "validadas/07-arquitectura/diseno-a-ciudad/ur-iii-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0474,
-    "usage": {
-      "input_tokens": 1000,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 1000
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 2413
-    },
-    "destino": "Archivo de Sumeria (pendiente de incorporar)"
+  "civilizacion": "Japón (época Edo)",
+  "destino": "Archivo de Japón (época Edo) (pendiente de incorporar, sin regenerar)"
+ },
+ "arq_ciudad/ur-iii": {
+  "perfil": "arq_ciudad",
+  "id": "ur-iii",
+  "titulo": "Ur en tiempos de la III dinastía",
+  "categoria": "07-arquitectura/diseno-a-ciudad",
+  "prompt": "prompts-aprobados/07-arquitectura/diseno-a-ciudad/ur-iii.txt",
+  "prompt_sha": "34420ef871af9a63",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/07-arquitectura/diseno-a-ciudad/ur-iii.webp",
+  "mini": "validadas/07-arquitectura/diseno-a-ciudad/ur-iii-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0474,
+  "usage": {
+   "input_tokens": 1000,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1000
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2413
   },
-  "arq_edificio/partenon": {
-    "perfil": "arq_edificio",
-    "id": "partenon",
-    "titulo": "El Partenón de Atenas (c. 432 a. C.)",
-    "categoria": "07-arquitectura/diseno-b-edificio",
-    "prompt": "prompts-aprobados/07-arquitectura/diseno-b-edificio/partenon.txt",
-    "prompt_sha": "8a78e55d07d0b6d9",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:41:44Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/07-arquitectura/diseno-b-edificio/partenon.webp",
-    "mini": "validadas/07-arquitectura/diseno-b-edificio/partenon-mini.webp",
-    "tamano": "1920x1280",
-    "complejidad": "high",
-    "coste_usd": 0.1083,
-    "usage": {
-      "input_tokens": 2332,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 796
-      },
-      "output_tokens": 3067,
-      "output_tokens_details": {
-        "image_tokens": 3067,
-        "text_tokens": 0
-      },
-      "total_tokens": 5399
-    },
-    "civilizacion": "Grecia (Atenas)",
-    "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "arq_edificio/partenon": {
+  "perfil": "arq_edificio",
+  "id": "partenon",
+  "titulo": "El Partenón de Atenas (c. 432 a. C.)",
+  "categoria": "07-arquitectura/diseno-b-edificio",
+  "prompt": "prompts-aprobados/07-arquitectura/diseno-b-edificio/partenon.txt",
+  "prompt_sha": "8a78e55d07d0b6d9",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:41:44Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/07-arquitectura/diseno-b-edificio/partenon.webp",
+  "mini": "validadas/07-arquitectura/diseno-b-edificio/partenon-mini.webp",
+  "tamano": "1920x1280",
+  "complejidad": "high",
+  "coste_usd": 0.1083,
+  "usage": {
+   "input_tokens": 2332,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 796
+   },
+   "output_tokens": 3067,
+   "output_tokens_details": {
+    "image_tokens": 3067,
+    "text_tokens": 0
+   },
+   "total_tokens": 5399
   },
-  "arq_interior/casa-de-deir-el-medina": {
-    "perfil": "arq_interior",
-    "id": "casa-de-deir-el-medina",
-    "titulo": "Casa de un artesano de Deir el-Medina (Egipto, c. 1250 a. C.)",
-    "categoria": "07-arquitectura/diseno-d-interior",
-    "prompt": "prompts-aprobados/07-arquitectura/diseno-d-interior/casa-de-deir-el-medina.txt",
-    "prompt_sha": "aa46c623b5eb309b",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/07-arquitectura/diseno-d-interior/casa-de-deir-el-medina.webp",
-    "mini": "validadas/07-arquitectura/diseno-d-interior/casa-de-deir-el-medina-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0456,
-    "usage": {
-      "input_tokens": 633,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 633
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 2046
-    },
-    "civilizacion": "Egipto",
-    "destino": "Archivo de Egipto (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Grecia (Atenas)",
+  "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+ },
+ "arq_edificio/templo-blanco-de-uruk": {
+  "perfil": "arq_edificio",
+  "id": "templo-blanco-de-uruk",
+  "titulo": "El Templo Blanco de Uruk",
+  "categoria": "07-arquitectura/diseno-b-edificio",
+  "prompt": "prompts-aprobados/07-arquitectura/diseno-b-edificio/templo-blanco-de-uruk.txt",
+  "prompt_sha": "2668fa822a62d1bd",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:13Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "arq_edificio/zigurat-de-ur": {
+  "perfil": "arq_edificio",
+  "id": "zigurat-de-ur",
+  "titulo": "Zigurat de Ur",
+  "categoria": "07-arquitectura/diseno-b-edificio",
+  "prompt": "prompts-aprobados/07-arquitectura/diseno-b-edificio/zigurat-de-ur.txt",
+  "prompt_sha": "3d936657ea601417",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "arq_interior/casa-de-deir-el-medina": {
+  "perfil": "arq_interior",
+  "id": "casa-de-deir-el-medina",
+  "titulo": "Casa de un artesano de Deir el-Medina (Egipto, c. 1250 a. C.)",
+  "categoria": "07-arquitectura/diseno-d-interior",
+  "prompt": "prompts-aprobados/07-arquitectura/diseno-d-interior/casa-de-deir-el-medina.txt",
+  "prompt_sha": "aa46c623b5eb309b",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/07-arquitectura/diseno-d-interior/casa-de-deir-el-medina.webp",
+  "mini": "validadas/07-arquitectura/diseno-d-interior/casa-de-deir-el-medina-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0456,
+  "usage": {
+   "input_tokens": 633,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 633
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2046
   },
-  "arq_seccion/panteon-de-roma": {
-    "perfil": "arq_seccion",
-    "id": "panteon-de-roma",
-    "titulo": "Sección del Panteón de Roma",
-    "categoria": "07-arquitectura/diseno-c-seccion",
-    "prompt": "prompts-aprobados/07-arquitectura/diseno-c-seccion/panteon-de-roma.txt",
-    "prompt_sha": "8b2c1c3cb028bf39",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/07-arquitectura/diseno-c-seccion/panteon-de-roma.webp",
-    "mini": "validadas/07-arquitectura/diseno-c-seccion/panteon-de-roma-mini.webp",
-    "tamano": "1920x1280",
-    "complejidad": "high",
-    "coste_usd": 0.1084,
-    "usage": {
-      "input_tokens": 2353,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 817
-      },
-      "output_tokens": 3067,
-      "output_tokens_details": {
-        "image_tokens": 3067,
-        "text_tokens": 0
-      },
-      "total_tokens": 5420
-    },
-    "civilizacion": "Roma",
-    "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Egipto",
+  "destino": "Archivo de Egipto (pendiente de incorporar, sin regenerar)"
+ },
+ "arq_interior/casa-de-ur-paleobabilonica": {
+  "perfil": "arq_interior",
+  "id": "casa-de-ur-paleobabilonica",
+  "titulo": "Patio de una casa de Ur (periodo paleobabilónico)",
+  "categoria": "07-arquitectura/diseno-d-interior",
+  "prompt": "prompts-aprobados/07-arquitectura/diseno-d-interior/casa-de-ur-paleobabilonica.txt",
+  "prompt_sha": "b823e7f563ba38f9",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "arq_seccion/panteon-de-roma": {
+  "perfil": "arq_seccion",
+  "id": "panteon-de-roma",
+  "titulo": "Sección del Panteón de Roma",
+  "categoria": "07-arquitectura/diseno-c-seccion",
+  "prompt": "prompts-aprobados/07-arquitectura/diseno-c-seccion/panteon-de-roma.txt",
+  "prompt_sha": "8b2c1c3cb028bf39",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/07-arquitectura/diseno-c-seccion/panteon-de-roma.webp",
+  "mini": "validadas/07-arquitectura/diseno-c-seccion/panteon-de-roma-mini.webp",
+  "tamano": "1920x1280",
+  "complejidad": "high",
+  "coste_usd": 0.1084,
+  "usage": {
+   "input_tokens": 2353,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 817
+   },
+   "output_tokens": 3067,
+   "output_tokens_details": {
+    "image_tokens": 3067,
+    "text_tokens": 0
+   },
+   "total_tokens": 5420
   },
-  "bat_comandantes/hastings": {
-    "perfil": "bat_comandantes",
-    "id": "hastings",
-    "titulo": "Hastings: Guillermo de Normandía se descubre ante sus tropas (1066)",
-    "categoria": "10-batallas/diseno-e-comandantes",
-    "prompt": "prompts-aprobados/10-batallas/diseno-e-comandantes/hastings.txt",
-    "prompt_sha": "aa8ad86b33b705f5",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/10-batallas/diseno-e-comandantes/hastings.webp",
-    "mini": "validadas/10-batallas/diseno-e-comandantes/hastings-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0792,
-    "usage": {
-      "input_tokens": 775,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 775
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 3286
-    },
-    "civilizacion": "Normandos y anglosajones",
-    "destino": "Archivo de Normandos y anglosajones (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Roma",
+  "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)"
+ },
+ "arq_seccion/zigurat-de-ur": {
+  "perfil": "arq_seccion",
+  "id": "zigurat-de-ur",
+  "titulo": "Sección del zigurat de Ur",
+  "categoria": "07-arquitectura/diseno-c-seccion",
+  "prompt": "prompts-aprobados/07-arquitectura/diseno-c-seccion/zigurat-de-ur.txt",
+  "prompt_sha": "c80083182728f42a",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "bat_comandantes/hastings": {
+  "perfil": "bat_comandantes",
+  "id": "hastings",
+  "titulo": "Hastings: Guillermo de Normandía se descubre ante sus tropas (1066)",
+  "categoria": "10-batallas/diseno-e-comandantes",
+  "prompt": "prompts-aprobados/10-batallas/diseno-e-comandantes/hastings.txt",
+  "prompt_sha": "aa8ad86b33b705f5",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/10-batallas/diseno-e-comandantes/hastings.webp",
+  "mini": "validadas/10-batallas/diseno-e-comandantes/hastings-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0792,
+  "usage": {
+   "input_tokens": 775,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 775
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3286
   },
-  "bat_fases/qadesh": {
-    "perfil": "bat_fases",
-    "id": "qadesh",
-    "tipo": "solo código",
-    "categoria": "10 Batallas · D · Fases",
-    "estado": "validada visualmente",
-    "imagen": "validadas/10-batallas/diseno-d-fases/qadesh.webp",
-    "codigo": {
-      "script": "mapa.py --fases",
-      "datos": "herramientas/imagenes/batallas/qadesh.json"
-    },
-    "coste_usd": 0,
-    "civilizacion": "Egipto e hititas",
-    "destino": "Archivo de Egipto e hititas (pendiente de incorporar)",
-    "fecha": "2026-12-17"
+  "civilizacion": "Normandos y anglosajones",
+  "destino": "Archivo de Normandos y anglosajones (pendiente de incorporar, sin regenerar)"
+ },
+ "bat_fases/qadesh": {
+  "perfil": "bat_fases",
+  "id": "qadesh",
+  "tipo": "solo código",
+  "categoria": "10 Batallas · D · Fases",
+  "estado": "validada visualmente",
+  "imagen": "validadas/10-batallas/diseno-d-fases/qadesh.webp",
+  "codigo": {
+   "script": "mapa.py --fases",
+   "datos": "herramientas/imagenes/batallas/qadesh.json"
   },
-  "bat_panoramica/qadesh": {
-    "perfil": "bat_panoramica",
-    "id": "qadesh",
-    "titulo": "Batalla de Qadesh: el ataque de los carros hititas",
-    "categoria": "10-batallas/diseno-a-panoramica",
-    "prompt": "prompts-aprobados/10-batallas/diseno-a-panoramica/qadesh.txt",
-    "prompt_sha": "4801720a2b75f626",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T07:44:58Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (tercera versión, xhigh).",
-    "imagen": "validadas/10-batallas/diseno-a-panoramica/qadesh.webp",
-    "mini": "validadas/10-batallas/diseno-a-panoramica/qadesh-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.083,
-    "usage": {
-      "input_tokens": 1525,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 1525
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 4036
-    },
-    "destino": "Archivo de la civilización egipcia o hitita (Qadesh)"
+  "coste_usd": 0,
+  "civilizacion": "Egipto e hititas",
+  "destino": "Archivo de Egipto e hititas (pendiente de incorporar)",
+  "fecha": "2026-12-17"
+ },
+ "bat_panoramica/qadesh": {
+  "perfil": "bat_panoramica",
+  "id": "qadesh",
+  "titulo": "Batalla de Qadesh: el ataque de los carros hititas",
+  "categoria": "10-batallas/diseno-a-panoramica",
+  "prompt": "prompts-aprobados/10-batallas/diseno-a-panoramica/qadesh.txt",
+  "prompt_sha": "4801720a2b75f626",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:44:58Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (tercera versión, xhigh).",
+  "imagen": "validadas/10-batallas/diseno-a-panoramica/qadesh.webp",
+  "mini": "validadas/10-batallas/diseno-a-panoramica/qadesh-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.083,
+  "usage": {
+   "input_tokens": 1525,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1525
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 4036
   },
-  "bat_primera_linea/maraton": {
-    "perfil": "bat_primera_linea",
-    "id": "maraton",
-    "titulo": "Maratón: los hoplitas atenienses chocan con los persas (490 a. C.)",
-    "categoria": "10-batallas/diseno-b-primera-linea",
-    "prompt": "prompts-aprobados/10-batallas/diseno-b-primera-linea/maraton.txt",
-    "prompt_sha": "e5d9407dcf8ed078",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/10-batallas/diseno-b-primera-linea/maraton.webp",
-    "mini": "validadas/10-batallas/diseno-b-primera-linea/maraton-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0796,
-    "usage": {
-      "input_tokens": 850,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 850
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 3361
-    },
-    "civilizacion": "Grecia y Persia",
-    "destino": "Archivo de Grecia y Persia (pendiente de incorporar, sin regenerar)"
+  "destino": "Archivo de la civilización egipcia o hitita (Qadesh)"
+ },
+ "bat_primera_linea/lagash-contra-umma": {
+  "perfil": "bat_primera_linea",
+  "id": "lagash-contra-umma",
+  "titulo": "Lagash contra Umma: el choque de las falanges",
+  "categoria": "10-batallas/diseno-b-primera-linea",
+  "prompt": "prompts-aprobados/10-batallas/diseno-b-primera-linea/lagash-contra-umma.txt",
+  "prompt_sha": "7c1de0c9d6deb8fb",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "bat_primera_linea/maraton": {
+  "perfil": "bat_primera_linea",
+  "id": "maraton",
+  "titulo": "Maratón: los hoplitas atenienses chocan con los persas (490 a. C.)",
+  "categoria": "10-batallas/diseno-b-primera-linea",
+  "prompt": "prompts-aprobados/10-batallas/diseno-b-primera-linea/maraton.txt",
+  "prompt_sha": "e5d9407dcf8ed078",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/10-batallas/diseno-b-primera-linea/maraton.webp",
+  "mini": "validadas/10-batallas/diseno-b-primera-linea/maraton-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0796,
+  "usage": {
+   "input_tokens": 850,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 850
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3361
   },
-  "bat_terreno/qadesh": {
-    "perfil": "bat_terreno",
-    "id": "qadesh",
-    "titulo": "Terreno de la batalla de Qadesh",
-    "categoria": "10-batallas/base-terreno-c-d",
-    "prompt": "prompts-aprobados/10-batallas/base-terreno-c-d/qadesh.txt",
-    "prompt_sha": "0a4bf3a0d168e79c",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/10-batallas/base-terreno-c-d/qadesh.webp",
-    "mini": "validadas/10-batallas/base-terreno-c-d/qadesh-mini.webp",
-    "tamano": "1920x1280",
-    "complejidad": "high",
-    "coste_usd": 0.0536,
-    "usage": {
-      "input_tokens": 440,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 440
-      },
-      "output_tokens": 1712,
-      "output_tokens_details": {
-        "image_tokens": 1712,
-        "text_tokens": 0
-      },
-      "total_tokens": 2152
-    },
-    "civilizacion": "Egipto e hititas",
-    "destino": "Archivo de Egipto e hititas (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Grecia y Persia",
+  "destino": "Archivo de Grecia y Persia (pendiente de incorporar, sin regenerar)"
+ },
+ "bat_terreno/qadesh": {
+  "perfil": "bat_terreno",
+  "id": "qadesh",
+  "titulo": "Terreno de la batalla de Qadesh",
+  "categoria": "10-batallas/base-terreno-c-d",
+  "prompt": "prompts-aprobados/10-batallas/base-terreno-c-d/qadesh.txt",
+  "prompt_sha": "0a4bf3a0d168e79c",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/10-batallas/base-terreno-c-d/qadesh.webp",
+  "mini": "validadas/10-batallas/base-terreno-c-d/qadesh-mini.webp",
+  "tamano": "1920x1280",
+  "complejidad": "high",
+  "coste_usd": 0.0536,
+  "usage": {
+   "input_tokens": 440,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 440
+   },
+   "output_tokens": 1712,
+   "output_tokens_details": {
+    "image_tokens": 1712,
+    "text_tokens": 0
+   },
+   "total_tokens": 2152
   },
-  "despiece/barco-de-gokstad": {
-    "perfil": "despiece",
-    "id": "barco-de-gokstad",
-    "titulo": "Despiece del barco vikingo de Gokstad",
-    "categoria": "06-vehiculos/diseno-c-despiece",
-    "prompt": "prompts-aprobados/06-vehiculos/diseno-c-despiece/barco-de-gokstad.txt",
-    "prompt_sha": "dd74d6d68bc230a8",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:41:44Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/06-vehiculos/diseno-c-despiece/barco-de-gokstad.webp",
-    "mini": "validadas/06-vehiculos/diseno-c-despiece/barco-de-gokstad-mini.webp",
-    "tamano": "1920x1280",
-    "complejidad": "high",
-    "coste_usd": 0.1097,
-    "usage": {
-      "input_tokens": 2610,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 1074
-      },
-      "output_tokens": 3067,
-      "output_tokens_details": {
-        "image_tokens": 3067,
-        "text_tokens": 0
-      },
-      "total_tokens": 5677
-    },
-    "civilizacion": "Vikingos",
-    "destino": "Archivo de Vikingos (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Egipto e hititas",
+  "destino": "Archivo de Egipto e hititas (pendiente de incorporar, sin regenerar)"
+ },
+ "despiece/barco-de-gokstad": {
+  "perfil": "despiece",
+  "id": "barco-de-gokstad",
+  "titulo": "Despiece del barco vikingo de Gokstad",
+  "categoria": "06-vehiculos/diseno-c-despiece",
+  "prompt": "prompts-aprobados/06-vehiculos/diseno-c-despiece/barco-de-gokstad.txt",
+  "prompt_sha": "dd74d6d68bc230a8",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:41:44Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/06-vehiculos/diseno-c-despiece/barco-de-gokstad.webp",
+  "mini": "validadas/06-vehiculos/diseno-c-despiece/barco-de-gokstad-mini.webp",
+  "tamano": "1920x1280",
+  "complejidad": "high",
+  "coste_usd": 0.1097,
+  "usage": {
+   "input_tokens": 2610,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 1074
+   },
+   "output_tokens": 3067,
+   "output_tokens_details": {
+    "image_tokens": 3067,
+    "text_tokens": 0
+   },
+   "total_tokens": 5677
   },
-  "esc_acontecimiento/victoria-de-eannatum": {
-    "perfil": "esc_acontecimiento",
-    "id": "victoria-de-eannatum",
-    "titulo": "Victoria de Eannatum de Lagash sobre Umma",
-    "categoria": "09-escenas/diseno-a-acontecimiento",
-    "prompt": "prompts-aprobados/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.txt",
-    "prompt_sha": "40ea0aca25d3e886",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T07:44:58Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (tercera versión, xhigh).",
-    "imagen": "validadas/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.webp",
-    "mini": "validadas/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0819,
-    "usage": {
-      "input_tokens": 1305,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 1305
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 3816
-    },
-    "destino": "Archivo de Sumeria (pendiente de incorporar)"
+  "civilizacion": "Vikingos",
+  "destino": "Archivo de Vikingos (pendiente de incorporar, sin regenerar)"
+ },
+ "despiece/carro-de-guerra-sumerio": {
+  "perfil": "despiece",
+  "id": "carro-de-guerra-sumerio",
+  "titulo": "Despiece del carro de guerra sumerio",
+  "categoria": "06-vehiculos/diseno-c-despiece",
+  "prompt": "prompts-aprobados/06-vehiculos/diseno-c-despiece/carro-de-guerra-sumerio.txt",
+  "prompt_sha": "bd6fbcbb824a8407",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "esc_acontecimiento/sargon-y-lugalzagesi": {
+  "perfil": "esc_acontecimiento",
+  "id": "sargon-y-lugalzagesi",
+  "titulo": "Sargón de Acad lleva cautivo a Lugalzagesi a Nippur",
+  "categoria": "09-escenas/diseno-a-acontecimiento",
+  "prompt": "prompts-aprobados/09-escenas/diseno-a-acontecimiento/sargon-y-lugalzagesi.txt",
+  "prompt_sha": "4f019ece819d6c26",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:13Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "esc_acontecimiento/ur-nammu-construye-el-zigurat": {
+  "perfil": "esc_acontecimiento",
+  "id": "ur-nammu-construye-el-zigurat",
+  "titulo": "Ur-Nammu construye el zigurat de Ur",
+  "categoria": "09-escenas/diseno-a-acontecimiento",
+  "prompt": "prompts-aprobados/09-escenas/diseno-a-acontecimiento/ur-nammu-construye-el-zigurat.txt",
+  "prompt_sha": "c4d5436ca51b050d",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:13Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "esc_acontecimiento/victoria-de-eannatum": {
+  "perfil": "esc_acontecimiento",
+  "id": "victoria-de-eannatum",
+  "titulo": "Victoria de Eannatum de Lagash sobre Umma",
+  "categoria": "09-escenas/diseno-a-acontecimiento",
+  "prompt": "prompts-aprobados/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.txt",
+  "prompt_sha": "40ea0aca25d3e886",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:44:58Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (tercera versión, xhigh).",
+  "imagen": "validadas/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum.webp",
+  "mini": "validadas/09-escenas/diseno-a-acontecimiento/victoria-de-eannatum-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0819,
+  "usage": {
+   "input_tokens": 1305,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1305
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3816
   },
-  "esc_crisis/erupcion-del-vesubio-79": {
-    "perfil": "esc_crisis",
-    "id": "erupcion-del-vesubio-79",
-    "titulo": "La erupción del Vesubio en Pompeya (79 d. C.)",
-    "categoria": "09-escenas/diseno-d-crisis",
-    "prompt": "prompts-aprobados/09-escenas/diseno-d-crisis/erupcion-del-vesubio-79.txt",
-    "prompt_sha": "e3cd55b41bd81cfc",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/09-escenas/diseno-d-crisis/erupcion-del-vesubio-79.webp",
-    "mini": "validadas/09-escenas/diseno-d-crisis/erupcion-del-vesubio-79-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0798,
-    "usage": {
-      "input_tokens": 885,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 885
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 3396
-    },
-    "civilizacion": "Roma",
-    "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)"
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "esc_crisis/caida-de-ur": {
+  "perfil": "esc_crisis",
+  "id": "caida-de-ur",
+  "titulo": "Ur después de su caída (2004 a. C.)",
+  "categoria": "09-escenas/diseno-d-crisis",
+  "prompt": "prompts-aprobados/09-escenas/diseno-d-crisis/caida-de-ur.txt",
+  "prompt_sha": "7a055d4831474e96",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:15Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "esc_crisis/erupcion-del-vesubio-79": {
+  "perfil": "esc_crisis",
+  "id": "erupcion-del-vesubio-79",
+  "titulo": "La erupción del Vesubio en Pompeya (79 d. C.)",
+  "categoria": "09-escenas/diseno-d-crisis",
+  "prompt": "prompts-aprobados/09-escenas/diseno-d-crisis/erupcion-del-vesubio-79.txt",
+  "prompt_sha": "e3cd55b41bd81cfc",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/09-escenas/diseno-d-crisis/erupcion-del-vesubio-79.webp",
+  "mini": "validadas/09-escenas/diseno-d-crisis/erupcion-del-vesubio-79-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0798,
+  "usage": {
+   "input_tokens": 885,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 885
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3396
   },
-  "esc_politica/asamblea-en-la-pnyx": {
-    "perfil": "esc_politica",
-    "id": "asamblea-en-la-pnyx",
-    "titulo": "La Asamblea de Atenas en la Pnyx (c. 430 a. C.)",
-    "categoria": "09-escenas/diseno-b-politica",
-    "prompt": "prompts-aprobados/09-escenas/diseno-b-politica/asamblea-en-la-pnyx.txt",
-    "prompt_sha": "dd76403e06fc3cc3",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/09-escenas/diseno-b-politica/asamblea-en-la-pnyx.webp",
-    "mini": "validadas/09-escenas/diseno-b-politica/asamblea-en-la-pnyx-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0453,
-    "usage": {
-      "input_tokens": 588,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 588
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 2001
-    },
-    "civilizacion": "Grecia (Atenas)",
-    "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Roma",
+  "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)"
+ },
+ "esc_politica/asamblea-en-la-pnyx": {
+  "perfil": "esc_politica",
+  "id": "asamblea-en-la-pnyx",
+  "titulo": "La Asamblea de Atenas en la Pnyx (c. 430 a. C.)",
+  "categoria": "09-escenas/diseno-b-politica",
+  "prompt": "prompts-aprobados/09-escenas/diseno-b-politica/asamblea-en-la-pnyx.txt",
+  "prompt_sha": "dd76403e06fc3cc3",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/09-escenas/diseno-b-politica/asamblea-en-la-pnyx.webp",
+  "mini": "validadas/09-escenas/diseno-b-politica/asamblea-en-la-pnyx-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0453,
+  "usage": {
+   "input_tokens": 588,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 588
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2001
   },
-  "esc_transformacion/ferrocarril-liverpool-manchester-1830": {
-    "perfil": "esc_transformacion",
-    "id": "ferrocarril-liverpool-manchester-1830",
-    "titulo": "La inauguración del ferrocarril de Liverpool a Mánchester (1830)",
-    "categoria": "09-escenas/diseno-c-transformacion",
-    "prompt": "prompts-aprobados/09-escenas/diseno-c-transformacion/ferrocarril-liverpool-manchester-1830.txt",
-    "prompt_sha": "61a600632a5d91f6",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/09-escenas/diseno-c-transformacion/ferrocarril-liverpool-manchester-1830.webp",
-    "mini": "validadas/09-escenas/diseno-c-transformacion/ferrocarril-liverpool-manchester-1830-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0804,
-    "usage": {
-      "input_tokens": 1014,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 1014
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 3525
-    },
-    "civilizacion": "Revolución industrial (Gran Bretaña)",
-    "destino": "Archivo de Revolución industrial (Gran Bretaña) (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Grecia (Atenas)",
+  "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+ },
+ "esc_politica/juramento-de-umma": {
+  "perfil": "esc_politica",
+  "id": "juramento-de-umma",
+  "titulo": "El juramento de Umma ante Eannatum",
+  "categoria": "09-escenas/diseno-b-politica",
+  "prompt": "prompts-aprobados/09-escenas/diseno-b-politica/juramento-de-umma.txt",
+  "prompt_sha": "ad68f4f5d54e50a9",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "esc_transformacion/ferrocarril-liverpool-manchester-1830": {
+  "perfil": "esc_transformacion",
+  "id": "ferrocarril-liverpool-manchester-1830",
+  "titulo": "La inauguración del ferrocarril de Liverpool a Mánchester (1830)",
+  "categoria": "09-escenas/diseno-c-transformacion",
+  "prompt": "prompts-aprobados/09-escenas/diseno-c-transformacion/ferrocarril-liverpool-manchester-1830.txt",
+  "prompt_sha": "61a600632a5d91f6",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/09-escenas/diseno-c-transformacion/ferrocarril-liverpool-manchester-1830.webp",
+  "mini": "validadas/09-escenas/diseno-c-transformacion/ferrocarril-liverpool-manchester-1830-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0804,
+  "usage": {
+   "input_tokens": 1014,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1014
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3525
   },
-  "formacion/falange-macedonia": {
-    "perfil": "formacion",
-    "id": "falange-macedonia",
-    "titulo": "Falange macedonia en formación (época de Alejandro Magno)",
-    "categoria": "05-unidades-militares/diseno-b-formacion",
-    "prompt": "prompts-aprobados/05-unidades-militares/diseno-b-formacion/falange-macedonia.txt",
-    "prompt_sha": "8fd34c5b59527afd",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/05-unidades-militares/diseno-b-formacion/falange-macedonia.webp",
-    "mini": "validadas/05-unidades-militares/diseno-b-formacion/falange-macedonia-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0798,
-    "usage": {
-      "input_tokens": 886,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 886
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 3397
-    },
-    "civilizacion": "Macedonia",
-    "destino": "Archivo de Macedonia (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Revolución industrial (Gran Bretaña)",
+  "destino": "Archivo de Revolución industrial (Gran Bretaña) (pendiente de incorporar, sin regenerar)"
+ },
+ "esc_transformacion/fundacion-de-habuba-kabira": {
+  "perfil": "esc_transformacion",
+  "id": "fundacion-de-habuba-kabira",
+  "titulo": "La fundación de Habuba Kabira, colonia de Uruk",
+  "categoria": "09-escenas/diseno-c-transformacion",
+  "prompt": "prompts-aprobados/09-escenas/diseno-c-transformacion/fundacion-de-habuba-kabira.txt",
+  "prompt_sha": "e59ac455d525516b",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:13Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "formacion/falange-de-lagash": {
+  "perfil": "formacion",
+  "id": "falange-de-lagash",
+  "titulo": "Falange de Lagash",
+  "categoria": "05-unidades-militares/diseno-b-formacion",
+  "prompt": "prompts-aprobados/05-unidades-militares/diseno-b-formacion/falange-de-lagash.txt",
+  "prompt_sha": "4f75b70e70ae1214",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "formacion/falange-macedonia": {
+  "perfil": "formacion",
+  "id": "falange-macedonia",
+  "titulo": "Falange macedonia en formación (época de Alejandro Magno)",
+  "categoria": "05-unidades-militares/diseno-b-formacion",
+  "prompt": "prompts-aprobados/05-unidades-militares/diseno-b-formacion/falange-macedonia.txt",
+  "prompt_sha": "8fd34c5b59527afd",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/05-unidades-militares/diseno-b-formacion/falange-macedonia.webp",
+  "mini": "validadas/05-unidades-militares/diseno-b-formacion/falange-macedonia-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0798,
+  "usage": {
+   "input_tokens": 886,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 886
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3397
   },
-  "gobernantes/gudea-de-lagash": {
-    "perfil": "gobernantes",
-    "id": "gudea-de-lagash",
-    "titulo": "Gudea de Lagash",
-    "categoria": "02-gobernantes",
-    "prompt": "prompts-aprobados/02-gobernantes/gudea-de-lagash.txt",
-    "prompt_sha": "d3d7d5d1939e4c09",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T07:35:04Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
-    "imagen": "validadas/02-gobernantes/gudea-de-lagash.webp",
-    "mini": "validadas/02-gobernantes/gudea-de-lagash-mini.webp",
-    "tamano": "1280x1920",
-    "complejidad": "high",
-    "coste_usd": 0.055,
-    "usage": {
-      "input_tokens": 735,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 735
-      },
-      "output_tokens": 1712,
-      "output_tokens_details": {
-        "image_tokens": 1712,
-        "text_tokens": 0
-      },
-      "total_tokens": 2447
-    },
-    "destino": "Archivo de Sumeria (pendiente de incorporar)"
+  "civilizacion": "Macedonia",
+  "destino": "Archivo de Macedonia (pendiente de incorporar, sin regenerar)"
+ },
+ "gobernantes/gudea-de-lagash": {
+  "perfil": "gobernantes",
+  "id": "gudea-de-lagash",
+  "titulo": "Gudea de Lagash",
+  "categoria": "02-gobernantes",
+  "prompt": "prompts-aprobados/02-gobernantes/gudea-de-lagash.txt",
+  "prompt_sha": "d3d7d5d1939e4c09",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/02-gobernantes/gudea-de-lagash.webp",
+  "mini": "validadas/02-gobernantes/gudea-de-lagash-mini.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.055,
+  "usage": {
+   "input_tokens": 735,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 735
+   },
+   "output_tokens": 1712,
+   "output_tokens_details": {
+    "image_tokens": 1712,
+    "text_tokens": 0
+   },
+   "total_tokens": 2447
   },
-  "guerreros/guerrero-sumerio": {
-    "perfil": "guerreros",
-    "id": "guerrero-sumerio",
-    "titulo": "Guerrero sumerio",
-    "categoria": "01-guerreros",
-    "prompt": "prompts-aprobados/01-guerreros/guerrero-sumerio.txt",
-    "prompt_sha": "6f48a2ea93251ba4",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerrero-referencia.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T05:07:53Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026: calidad artística, composición, realismo y estilo. Referencia definitiva de Guerreros; se incorporará a Sumeria.",
-    "imagen": "validadas/01-guerreros/guerrero-sumerio.webp",
-    "mini": "validadas/01-guerreros/guerrero-sumerio-mini.webp",
-    "tamano": "1280x1920",
-    "complejidad": "high",
-    "coste_usd": 0.0667,
-    "usage": {
-      "input_tokens": 2152,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 616
-      },
-      "output_tokens": 1712,
-      "output_tokens_details": {
-        "image_tokens": 1712,
-        "text_tokens": 0
-      },
-      "total_tokens": 3864
-    },
-    "destino": "Archivo de Sumeria (pendiente de incorporar)",
-    "referencia_definitiva_de": "guerreros"
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "gobernantes/rey-sacerdote-de-uruk": {
+  "perfil": "gobernantes",
+  "id": "rey-sacerdote-de-uruk",
+  "titulo": "El «rey-sacerdote» de Uruk",
+  "categoria": "02-gobernantes",
+  "prompt": "prompts-aprobados/02-gobernantes/rey-sacerdote-de-uruk.txt",
+  "prompt_sha": "14547f2697fc7eb2",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:13Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "gobernantes/ur-nammu": {
+  "perfil": "gobernantes",
+  "id": "ur-nammu",
+  "titulo": "Ur-Nammu, rey de Ur",
+  "categoria": "02-gobernantes",
+  "prompt": "prompts-aprobados/02-gobernantes/ur-nammu.txt",
+  "prompt_sha": "f11ab6ead1846d07",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:13Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "guerreros/guerrero-sumerio": {
+  "perfil": "guerreros",
+  "id": "guerrero-sumerio",
+  "titulo": "Guerrero sumerio",
+  "categoria": "01-guerreros",
+  "prompt": "prompts-aprobados/01-guerreros/guerrero-sumerio.txt",
+  "prompt_sha": "6f48a2ea93251ba4",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerrero-referencia.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T05:07:53Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026: calidad artística, composición, realismo y estilo. Referencia definitiva de Guerreros; se incorporará a Sumeria.",
+  "imagen": "validadas/01-guerreros/guerrero-sumerio.webp",
+  "mini": "validadas/01-guerreros/guerrero-sumerio-mini.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.0667,
+  "usage": {
+   "input_tokens": 2152,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 616
+   },
+   "output_tokens": 1712,
+   "output_tokens_details": {
+    "image_tokens": 1712,
+    "text_tokens": 0
+   },
+   "total_tokens": 3864
   },
-  "inv_ciencia/observatorio-de-ulugh-beg": {
-    "perfil": "inv_ciencia",
-    "id": "observatorio-de-ulugh-beg",
-    "titulo": "El observatorio de Ulugh Beg en Samarcanda (c. 1430)",
-    "categoria": "13-inventos/diseno-f-ciencia",
-    "prompt": "prompts-aprobados/13-inventos/diseno-f-ciencia/observatorio-de-ulugh-beg.txt",
-    "prompt_sha": "90a706328f6deba4",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/13-inventos/diseno-f-ciencia/observatorio-de-ulugh-beg.webp",
-    "mini": "validadas/13-inventos/diseno-f-ciencia/observatorio-de-ulugh-beg-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0454,
-    "usage": {
-      "input_tokens": 605,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 605
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 2018
-    },
-    "civilizacion": "Timúridas (Samarcanda)",
-    "destino": "Archivo de Timúridas (Samarcanda) (pendiente de incorporar, sin regenerar)"
+  "destino": "Archivo de Sumeria (pendiente de incorporar)",
+  "referencia_definitiva_de": "guerreros"
+ },
+ "inv_ciencia/matematicas-en-la-escuela-de-ur": {
+  "perfil": "inv_ciencia",
+  "id": "matematicas-en-la-escuela-de-ur",
+  "titulo": "Matemáticas en una escuela de escribas de Ur",
+  "categoria": "13-inventos/diseno-f-ciencia",
+  "prompt": "prompts-aprobados/13-inventos/diseno-f-ciencia/matematicas-en-la-escuela-de-ur.txt",
+  "prompt_sha": "72e8c365b712f9e4",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "inv_ciencia/observatorio-de-ulugh-beg": {
+  "perfil": "inv_ciencia",
+  "id": "observatorio-de-ulugh-beg",
+  "titulo": "El observatorio de Ulugh Beg en Samarcanda (c. 1430)",
+  "categoria": "13-inventos/diseno-f-ciencia",
+  "prompt": "prompts-aprobados/13-inventos/diseno-f-ciencia/observatorio-de-ulugh-beg.txt",
+  "prompt_sha": "90a706328f6deba4",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/13-inventos/diseno-f-ciencia/observatorio-de-ulugh-beg.webp",
+  "mini": "validadas/13-inventos/diseno-f-ciencia/observatorio-de-ulugh-beg-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0454,
+  "usage": {
+   "input_tokens": 605,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 605
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2018
   },
-  "inv_despiece/torno-de-alfarero": {
-    "perfil": "inv_despiece",
-    "id": "torno-de-alfarero",
-    "titulo": "Despiece del torno de alfarero mesopotámico",
-    "categoria": "13-inventos/diseno-c-despiece",
-    "prompt": "prompts-aprobados/13-inventos/diseno-c-despiece/torno-de-alfarero.txt",
-    "prompt_sha": "865f8ac615bf5602",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T07:35:04Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
-    "imagen": "validadas/13-inventos/diseno-c-despiece/torno-de-alfarero.webp",
-    "mini": "validadas/13-inventos/diseno-c-despiece/torno-de-alfarero-mini.webp",
-    "tamano": "1536x1536",
-    "complejidad": "high",
-    "coste_usd": 0.0908,
-    "usage": {
-      "input_tokens": 2163,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 627
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 4674
-    },
-    "destino": "Archivo de Sumeria (pendiente de incorporar)"
+  "civilizacion": "Timúridas (Samarcanda)",
+  "destino": "Archivo de Timúridas (Samarcanda) (pendiente de incorporar, sin regenerar)"
+ },
+ "inv_despiece/torno-de-alfarero": {
+  "perfil": "inv_despiece",
+  "id": "torno-de-alfarero",
+  "titulo": "Despiece del torno de alfarero mesopotámico",
+  "categoria": "13-inventos/diseno-c-despiece",
+  "prompt": "prompts-aprobados/13-inventos/diseno-c-despiece/torno-de-alfarero.txt",
+  "prompt_sha": "865f8ac615bf5602",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/13-inventos/diseno-c-despiece/torno-de-alfarero.webp",
+  "mini": "validadas/13-inventos/diseno-c-despiece/torno-de-alfarero-mini.webp",
+  "tamano": "1536x1536",
+  "complejidad": "high",
+  "coste_usd": 0.0908,
+  "usage": {
+   "input_tokens": 2163,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 627
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 4674
   },
-  "inv_escritura/arco-de-tito": {
-    "perfil": "inv_escritura",
-    "id": "arco-de-tito",
-    "titulo": "La inscripción del arco de Tito (Roma, 81-82 d. C.)",
-    "categoria": "13-inventos/diseno-g-escritura",
-    "prompt": "prompts-aprobados/13-inventos/diseno-g-escritura/arco-de-tito.txt",
-    "prompt_sha": "038db8beff215b84",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/13-inventos/diseno-g-escritura/arco-de-tito.webp",
-    "mini": "validadas/13-inventos/diseno-g-escritura/arco-de-tito-mini.webp",
-    "tamano": "1920x1280",
-    "complejidad": "high",
-    "coste_usd": 0.1079,
-    "usage": {
-      "input_tokens": 2259,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 723
-      },
-      "output_tokens": 3067,
-      "output_tokens_details": {
-        "image_tokens": 3067,
-        "text_tokens": 0
-      },
-      "total_tokens": 5326
-    },
-    "civilizacion": "Roma",
-    "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)"
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "inv_escritura/arco-de-tito": {
+  "perfil": "inv_escritura",
+  "id": "arco-de-tito",
+  "titulo": "La inscripción del arco de Tito (Roma, 81-82 d. C.)",
+  "categoria": "13-inventos/diseno-g-escritura",
+  "prompt": "prompts-aprobados/13-inventos/diseno-g-escritura/arco-de-tito.txt",
+  "prompt_sha": "038db8beff215b84",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/13-inventos/diseno-g-escritura/arco-de-tito.webp",
+  "mini": "validadas/13-inventos/diseno-g-escritura/arco-de-tito-mini.webp",
+  "tamano": "1920x1280",
+  "complejidad": "high",
+  "coste_usd": 0.1079,
+  "usage": {
+   "input_tokens": 2259,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 723
+   },
+   "output_tokens": 3067,
+   "output_tokens_details": {
+    "image_tokens": 3067,
+    "text_tokens": 0
+   },
+   "total_tokens": 5326
   },
-  "inv_evolucion/medir-el-tiempo": {
-    "perfil": "inv_evolucion",
-    "id": "medir-el-tiempo",
-    "titulo": "De la sombra al cronómetro: cómo se ha medido el tiempo",
-    "categoria": "13-inventos/diseno-d-evolucion",
-    "prompt": "prompts-aprobados/13-inventos/diseno-d-evolucion/medir-el-tiempo.txt",
-    "prompt_sha": "fdfd31d22cbd0b83",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/13-inventos/diseno-d-evolucion/medir-el-tiempo.webp",
-    "mini": "validadas/13-inventos/diseno-d-evolucion/medir-el-tiempo-mini.webp",
-    "sin_rotulos": "validadas/13-inventos/diseno-d-evolucion/medir-el-tiempo-sin-rotulos.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0585,
-    "usage": {
-      "input_tokens": 2293,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 757
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 3706
-    },
-    "civilizacion": "Varias civilizaciones",
-    "destino": "Archivo de Varias civilizaciones (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Roma",
+  "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)"
+ },
+ "inv_escritura/ladrillo-de-ur-namma": {
+  "perfil": "inv_escritura",
+  "id": "ladrillo-de-ur-namma",
+  "titulo": "Ladrillo inscrito de Ur-Namma",
+  "categoria": "13-inventos/diseno-g-escritura",
+  "prompt": "prompts-aprobados/13-inventos/diseno-g-escritura/ladrillo-de-ur-namma.txt",
+  "prompt_sha": "5c7fa8138fff402a",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "inv_evolucion/hoces-de-mesopotamia": {
+  "perfil": "inv_evolucion",
+  "id": "hoces-de-mesopotamia",
+  "titulo": "De la hoz de sílex a la de hierro en Mesopotamia",
+  "categoria": "13-inventos/diseno-d-evolucion",
+  "prompt": "prompts-aprobados/13-inventos/diseno-d-evolucion/hoces-de-mesopotamia.txt",
+  "prompt_sha": "9e52e1d482d15661",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:15Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "inv_evolucion/medir-el-tiempo": {
+  "perfil": "inv_evolucion",
+  "id": "medir-el-tiempo",
+  "titulo": "De la sombra al cronómetro: cómo se ha medido el tiempo",
+  "categoria": "13-inventos/diseno-d-evolucion",
+  "prompt": "prompts-aprobados/13-inventos/diseno-d-evolucion/medir-el-tiempo.txt",
+  "prompt_sha": "fdfd31d22cbd0b83",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/13-inventos/diseno-d-evolucion/medir-el-tiempo.webp",
+  "mini": "validadas/13-inventos/diseno-d-evolucion/medir-el-tiempo-mini.webp",
+  "sin_rotulos": "validadas/13-inventos/diseno-d-evolucion/medir-el-tiempo-sin-rotulos.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0585,
+  "usage": {
+   "input_tokens": 2293,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 757
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 3706
   },
-  "inv_fabricacion/papel-en-china": {
-    "perfil": "inv_fabricacion",
-    "id": "papel-en-china",
-    "titulo": "Cómo se hacía el papel en China (según el Tiangong Kaiwu, 1637)",
-    "categoria": "13-inventos/diseno-e-fabricacion",
-    "prompt": "prompts-aprobados/13-inventos/diseno-e-fabricacion/papel-en-china.txt",
-    "prompt_sha": "9a704e3c857a33d2",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/13-inventos/diseno-e-fabricacion/papel-en-china.webp",
-    "mini": "validadas/13-inventos/diseno-e-fabricacion/papel-en-china-mini.webp",
-    "sin_rotulos": "validadas/13-inventos/diseno-e-fabricacion/papel-en-china-sin-rotulos.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0915,
-    "usage": {
-      "input_tokens": 2322,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 786
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 4833
-    },
-    "civilizacion": "China",
-    "destino": "Archivo de China (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Varias civilizaciones",
+  "destino": "Archivo de Varias civilizaciones (pendiente de incorporar, sin regenerar)"
+ },
+ "inv_fabricacion/ladrillo-de-barro": {
+  "perfil": "inv_fabricacion",
+  "id": "ladrillo-de-barro",
+  "titulo": "Cómo se hacía un ladrillo en Mesopotamia",
+  "categoria": "13-inventos/diseno-e-fabricacion",
+  "prompt": "prompts-aprobados/13-inventos/diseno-e-fabricacion/ladrillo-de-barro.txt",
+  "prompt_sha": "9cc301adc66811da",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "inv_fabricacion/papel-en-china": {
+  "perfil": "inv_fabricacion",
+  "id": "papel-en-china",
+  "titulo": "Cómo se hacía el papel en China (según el Tiangong Kaiwu, 1637)",
+  "categoria": "13-inventos/diseno-e-fabricacion",
+  "prompt": "prompts-aprobados/13-inventos/diseno-e-fabricacion/papel-en-china.txt",
+  "prompt_sha": "9a704e3c857a33d2",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/13-inventos/diseno-e-fabricacion/papel-en-china.webp",
+  "mini": "validadas/13-inventos/diseno-e-fabricacion/papel-en-china-mini.webp",
+  "sin_rotulos": "validadas/13-inventos/diseno-e-fabricacion/papel-en-china-sin-rotulos.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0915,
+  "usage": {
+   "input_tokens": 2322,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 786
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 4833
   },
-  "inv_individual/astrolabio-andalusi": {
-    "perfil": "inv_individual",
-    "id": "astrolabio-andalusi",
-    "titulo": "Astrolabio de al-Ándalus (siglo XI)",
-    "categoria": "13-inventos/diseno-a-invento",
-    "prompt": "prompts-aprobados/13-inventos/diseno-a-invento/astrolabio-andalusi.txt",
-    "prompt_sha": "2c1e9055049f7036",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/13-inventos/diseno-a-invento/astrolabio-andalusi.webp",
-    "mini": "validadas/13-inventos/diseno-a-invento/astrolabio-andalusi-mini.webp",
-    "tamano": "1280x1920",
-    "complejidad": "high",
-    "coste_usd": 0.0667,
-    "usage": {
-      "input_tokens": 2146,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 610
-      },
-      "output_tokens": 1712,
-      "output_tokens_details": {
-        "image_tokens": 1712,
-        "text_tokens": 0
-      },
-      "total_tokens": 3858
-    },
-    "civilizacion": "Al-Ándalus",
-    "destino": "Archivo de Al-Ándalus (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "China",
+  "destino": "Archivo de China (pendiente de incorporar, sin regenerar)"
+ },
+ "inv_fabricacion/tablilla-de-arcilla": {
+  "perfil": "inv_fabricacion",
+  "id": "tablilla-de-arcilla",
+  "titulo": "Cómo se hacía una tablilla de arcilla",
+  "categoria": "13-inventos/diseno-e-fabricacion",
+  "prompt": "prompts-aprobados/13-inventos/diseno-e-fabricacion/tablilla-de-arcilla.txt",
+  "prompt_sha": "15dfcd4a496aaf4b",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "inv_individual/astrolabio-andalusi": {
+  "perfil": "inv_individual",
+  "id": "astrolabio-andalusi",
+  "titulo": "Astrolabio de al-Ándalus (siglo XI)",
+  "categoria": "13-inventos/diseno-a-invento",
+  "prompt": "prompts-aprobados/13-inventos/diseno-a-invento/astrolabio-andalusi.txt",
+  "prompt_sha": "2c1e9055049f7036",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/13-inventos/diseno-a-invento/astrolabio-andalusi.webp",
+  "mini": "validadas/13-inventos/diseno-a-invento/astrolabio-andalusi-mini.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.0667,
+  "usage": {
+   "input_tokens": 2146,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 610
+   },
+   "output_tokens": 1712,
+   "output_tokens_details": {
+    "image_tokens": 1712,
+    "text_tokens": 0
+   },
+   "total_tokens": 3858
   },
-  "inv_uso/imprenta-de-gutenberg": {
-    "perfil": "inv_uso",
-    "id": "imprenta-de-gutenberg",
-    "titulo": "La imprenta de Gutenberg en funcionamiento (Maguncia, c. 1455)",
-    "categoria": "13-inventos/diseno-b-en-uso",
-    "prompt": "prompts-aprobados/13-inventos/diseno-b-en-uso/imprenta-de-gutenberg.txt",
-    "prompt_sha": "836b6b0333551de8",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/13-inventos/diseno-b-en-uso/imprenta-de-gutenberg.webp",
-    "mini": "validadas/13-inventos/diseno-b-en-uso/imprenta-de-gutenberg-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0454,
-    "usage": {
-      "input_tokens": 592,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 592
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 2005
-    },
-    "civilizacion": "Europa del siglo XV",
-    "destino": "Archivo de Europa del siglo XV (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Al-Ándalus",
+  "destino": "Archivo de Al-Ándalus (pendiente de incorporar, sin regenerar)"
+ },
+ "inv_individual/balanza-y-pesas-de-pato": {
+  "perfil": "inv_individual",
+  "id": "balanza-y-pesas-de-pato",
+  "titulo": "Balanza de platillos y pesas de piedra en forma de pato",
+  "categoria": "13-inventos/diseno-a-invento",
+  "prompt": "prompts-aprobados/13-inventos/diseno-a-invento/balanza-y-pesas-de-pato.txt",
+  "prompt_sha": "3f7c182fc1e1b357",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "inv_uso/imprenta-de-gutenberg": {
+  "perfil": "inv_uso",
+  "id": "imprenta-de-gutenberg",
+  "titulo": "La imprenta de Gutenberg en funcionamiento (Maguncia, c. 1455)",
+  "categoria": "13-inventos/diseno-b-en-uso",
+  "prompt": "prompts-aprobados/13-inventos/diseno-b-en-uso/imprenta-de-gutenberg.txt",
+  "prompt_sha": "836b6b0333551de8",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/13-inventos/diseno-b-en-uso/imprenta-de-gutenberg.webp",
+  "mini": "validadas/13-inventos/diseno-b-en-uso/imprenta-de-gutenberg-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0454,
+  "usage": {
+   "input_tokens": 592,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 592
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2005
   },
-  "organizacion/legion-romana-alto-imperio": {
-    "perfil": "organizacion",
-    "id": "legion-romana-alto-imperio",
-    "tipo": "solo código",
-    "categoria": "05 Unidades militares · C · Organización",
-    "estado": "validada visualmente",
-    "imagen": "validadas/05-unidades-militares/diseno-c-organizacion/legion-romana-alto-imperio.webp",
-    "codigo": {
-      "script": "diagrama.py",
-      "datos": "herramientas/imagenes/organizacion/legion-romana-alto-imperio.json"
-    },
-    "coste_usd": 0,
-    "civilizacion": "Roma",
-    "destino": "Archivo de Roma (pendiente de incorporar)",
-    "fecha": "2026-12-17"
+  "civilizacion": "Europa del siglo XV",
+  "destino": "Archivo de Europa del siglo XV (pendiente de incorporar, sin regenerar)"
+ },
+ "inv_uso/torno-de-alfarero": {
+  "perfil": "inv_uso",
+  "id": "torno-de-alfarero",
+  "titulo": "El torno de alfarero en Mesopotamia",
+  "categoria": "13-inventos/diseno-b-en-uso",
+  "prompt": "prompts-aprobados/13-inventos/diseno-b-en-uso/torno-de-alfarero.txt",
+  "prompt_sha": "5bbb02e8ef0657fc",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:15Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "organizacion/legion-romana-alto-imperio": {
+  "perfil": "organizacion",
+  "id": "legion-romana-alto-imperio",
+  "tipo": "solo código",
+  "categoria": "05 Unidades militares · C · Organización",
+  "estado": "validada visualmente",
+  "imagen": "validadas/05-unidades-militares/diseno-c-organizacion/legion-romana-alto-imperio.webp",
+  "codigo": {
+   "script": "diagrama.py",
+   "datos": "herramientas/imagenes/organizacion/legion-romana-alto-imperio.json"
   },
-  "pais_aereo/fiordo-noruego-epoca-vikinga": {
-    "perfil": "pais_aereo",
-    "id": "fiordo-noruego-epoca-vikinga",
-    "titulo": "Un fiordo de Noruega en la época vikinga (c. 900)",
-    "categoria": "08-paisajes/diseno-b-aereo",
-    "prompt": "prompts-aprobados/08-paisajes/diseno-b-aereo/fiordo-noruego-epoca-vikinga.txt",
-    "prompt_sha": "5bb36c49e6241443",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/08-paisajes/diseno-b-aereo/fiordo-noruego-epoca-vikinga.webp",
-    "mini": "validadas/08-paisajes/diseno-b-aereo/fiordo-noruego-epoca-vikinga-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0452,
-    "usage": {
-      "input_tokens": 570,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 570
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 1983
-    },
-    "civilizacion": "Vikingos",
-    "destino": "Archivo de Vikingos (pendiente de incorporar, sin regenerar)"
+  "coste_usd": 0,
+  "civilizacion": "Roma",
+  "destino": "Archivo de Roma (pendiente de incorporar)",
+  "fecha": "2026-12-17"
+ },
+ "pais_aereo/baja-mesopotamia": {
+  "perfil": "pais_aereo",
+  "id": "baja-mesopotamia",
+  "titulo": "El territorio de Sumer desde el aire",
+  "categoria": "08-paisajes/diseno-b-aereo",
+  "prompt": "prompts-aprobados/08-paisajes/diseno-b-aereo/baja-mesopotamia.txt",
+  "prompt_sha": "7a5adaa39078c04d",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:13Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "pais_aereo/fiordo-noruego-epoca-vikinga": {
+  "perfil": "pais_aereo",
+  "id": "fiordo-noruego-epoca-vikinga",
+  "titulo": "Un fiordo de Noruega en la época vikinga (c. 900)",
+  "categoria": "08-paisajes/diseno-b-aereo",
+  "prompt": "prompts-aprobados/08-paisajes/diseno-b-aereo/fiordo-noruego-epoca-vikinga.txt",
+  "prompt_sha": "5bb36c49e6241443",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/08-paisajes/diseno-b-aereo/fiordo-noruego-epoca-vikinga.webp",
+  "mini": "validadas/08-paisajes/diseno-b-aereo/fiordo-noruego-epoca-vikinga-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0452,
+  "usage": {
+   "input_tokens": 570,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 570
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 1983
   },
-  "pais_habitado/valle-sagrado-inca": {
-    "perfil": "pais_habitado",
-    "id": "valle-sagrado-inca",
-    "titulo": "El valle del Urubamba en época inca (c. 1500)",
-    "categoria": "08-paisajes/diseno-c-habitado",
-    "prompt": "prompts-aprobados/08-paisajes/diseno-c-habitado/valle-sagrado-inca.txt",
-    "prompt_sha": "fb0c4967e509a4bd",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/08-paisajes/diseno-c-habitado/valle-sagrado-inca.webp",
-    "mini": "validadas/08-paisajes/diseno-c-habitado/valle-sagrado-inca-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0456,
-    "usage": {
-      "input_tokens": 649,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 649
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 2062
-    },
-    "civilizacion": "Incas",
-    "destino": "Archivo de Incas (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Vikingos",
+  "destino": "Archivo de Vikingos (pendiente de incorporar, sin regenerar)"
+ },
+ "pais_habitado/aldea-de-el-obeid": {
+  "perfil": "pais_habitado",
+  "id": "aldea-de-el-obeid",
+  "titulo": "Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)",
+  "categoria": "08-paisajes/diseno-c-habitado",
+  "prompt": "prompts-aprobados/08-paisajes/diseno-c-habitado/aldea-de-el-obeid.txt",
+  "prompt_sha": "58d6c97d4b77a1a9",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:13Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "pais_habitado/baja-mesopotamia": {
+  "perfil": "pais_habitado",
+  "id": "baja-mesopotamia",
+  "titulo": "Campos y marismas de Sumer",
+  "categoria": "08-paisajes/diseno-c-habitado",
+  "prompt": "prompts-aprobados/08-paisajes/diseno-c-habitado/baja-mesopotamia.txt",
+  "prompt_sha": "8204b7c4dfafd6fc",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:13Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "pais_habitado/valle-sagrado-inca": {
+  "perfil": "pais_habitado",
+  "id": "valle-sagrado-inca",
+  "titulo": "El valle del Urubamba en época inca (c. 1500)",
+  "categoria": "08-paisajes/diseno-c-habitado",
+  "prompt": "prompts-aprobados/08-paisajes/diseno-c-habitado/valle-sagrado-inca.txt",
+  "prompt_sha": "fb0c4967e509a4bd",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/08-paisajes/diseno-c-habitado/valle-sagrado-inca.webp",
+  "mini": "validadas/08-paisajes/diseno-c-habitado/valle-sagrado-inca-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0456,
+  "usage": {
+   "input_tokens": 649,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 649
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2062
   },
-  "pais_natural/baja-mesopotamia": {
-    "perfil": "pais_natural",
-    "id": "baja-mesopotamia",
-    "titulo": "Marismas de la Baja Mesopotamia",
-    "categoria": "08-paisajes/diseno-a-natural",
-    "prompt": "prompts-aprobados/08-paisajes/diseno-a-natural/baja-mesopotamia.txt",
-    "prompt_sha": "3d5729d55b4e62e0",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T07:35:04Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
-    "imagen": "validadas/08-paisajes/diseno-a-natural/baja-mesopotamia.webp",
-    "mini": "validadas/08-paisajes/diseno-a-natural/baja-mesopotamia-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0465,
-    "usage": {
-      "input_tokens": 826,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 826
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 2239
-    },
-    "destino": "Archivo de Sumeria (pendiente de incorporar)"
+  "civilizacion": "Incas",
+  "destino": "Archivo de Incas (pendiente de incorporar, sin regenerar)"
+ },
+ "pais_natural/baja-mesopotamia": {
+  "perfil": "pais_natural",
+  "id": "baja-mesopotamia",
+  "titulo": "Marismas de la Baja Mesopotamia",
+  "categoria": "08-paisajes/diseno-a-natural",
+  "prompt": "prompts-aprobados/08-paisajes/diseno-a-natural/baja-mesopotamia.txt",
+  "prompt_sha": "3d5729d55b4e62e0",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/08-paisajes/diseno-a-natural/baja-mesopotamia.webp",
+  "mini": "validadas/08-paisajes/diseno-a-natural/baja-mesopotamia-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0465,
+  "usage": {
+   "input_tokens": 826,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 826
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2239
   },
-  "poblacion/sumer": {
-    "perfil": "poblacion",
-    "id": "sumer",
-    "titulo": "Civilización sumeria",
-    "categoria": "03-poblacion-civil",
-    "prompt": "prompts-aprobados/03-poblacion-civil/sumer.txt",
-    "prompt_sha": "1e165413091bc92e",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T16:53:37Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026. Aviso de rigor: la vestimenta se aleja algo de las fuentes (cobertura del torso), por el filtro de OpenAI; revisable en el futuro.",
-    "imagen": "validadas/03-poblacion-civil/sumer.webp",
-    "mini": "validadas/03-poblacion-civil/sumer-mini.webp",
-    "sin_rotulos": "validadas/03-poblacion-civil/sumer-sin-rotulos.webp",
-    "tamano": "1280x1920",
-    "complejidad": "high",
-    "coste_usd": 0.1103,
-    "usage": {
-      "input_tokens": 2745,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 1209
-      },
-      "output_tokens": 3067,
-      "output_tokens_details": {
-        "image_tokens": 3067,
-        "text_tokens": 0
-      },
-      "total_tokens": 5812
-    },
-    "rotulos": "Recolocados después de generar (y = 0,478 y 0,968) sobre la copia sin rótulos, sin regenerar.",
-    "aviso_rigor": "La vestimenta se aleja algo de las fuentes históricas, sobre todo por la cobertura del torso: en el arte sumerio muchos hombres aparecen con el torso descubierto y la dama noble con el hombro derecho descubierto. Se describió así para pasar el filtro de seguridad de OpenAI. Revisable en futuras mejoras.",
-    "referencia_definitiva_de": "poblacion",
-    "destino": "Archivo de Sumeria (pendiente de incorporar)"
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "poblacion/sumer": {
+  "perfil": "poblacion",
+  "id": "sumer",
+  "titulo": "Civilización sumeria",
+  "categoria": "03-poblacion-civil",
+  "prompt": "prompts-aprobados/03-poblacion-civil/sumer.txt",
+  "prompt_sha": "1e165413091bc92e",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T16:53:37Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026. Aviso de rigor: la vestimenta se aleja algo de las fuentes (cobertura del torso), por el filtro de OpenAI; revisable en el futuro.",
+  "imagen": "validadas/03-poblacion-civil/sumer.webp",
+  "mini": "validadas/03-poblacion-civil/sumer-mini.webp",
+  "sin_rotulos": "validadas/03-poblacion-civil/sumer-sin-rotulos.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.1103,
+  "usage": {
+   "input_tokens": 2745,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 1209
+   },
+   "output_tokens": 3067,
+   "output_tokens_details": {
+    "image_tokens": 3067,
+    "text_tokens": 0
+   },
+   "total_tokens": 5812
   },
-  "rel_dioses/enki": {
-    "perfil": "rel_dioses",
-    "id": "enki",
-    "titulo": "Enki (Ea), dios de las aguas dulces y la sabiduría",
-    "categoria": "12-religion/diseno-a-dioses",
-    "prompt": "prompts-aprobados/12-religion/diseno-a-dioses/enki.txt",
-    "prompt_sha": "b47ed56463294be2",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T07:35:04Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
-    "imagen": "validadas/12-religion/diseno-a-dioses/enki.webp",
-    "mini": "validadas/12-religion/diseno-a-dioses/enki-mini.webp",
-    "tamano": "1280x1920",
-    "complejidad": "high",
-    "coste_usd": 0.108,
-    "usage": {
-      "input_tokens": 2282,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 746
-      },
-      "output_tokens": 3067,
-      "output_tokens_details": {
-        "image_tokens": 3067,
-        "text_tokens": 0
-      },
-      "total_tokens": 5349
-    },
-    "destino": "Archivo de Sumeria (pendiente de incorporar)"
+  "rotulos": "Recolocados después de generar (y = 0,478 y 0,968) sobre la copia sin rótulos, sin regenerar.",
+  "aviso_rigor": "La vestimenta se aleja algo de las fuentes históricas, sobre todo por la cobertura del torso: en el arte sumerio muchos hombres aparecen con el torso descubierto y la dama noble con el hombro derecho descubierto. Se describió así para pasar el filtro de seguridad de OpenAI. Revisable en futuras mejoras.",
+  "referencia_definitiva_de": "poblacion",
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "rel_dioses/enki": {
+  "perfil": "rel_dioses",
+  "id": "enki",
+  "titulo": "Enki (Ea), dios de las aguas dulces y la sabiduría",
+  "categoria": "12-religion/diseno-a-dioses",
+  "prompt": "prompts-aprobados/12-religion/diseno-a-dioses/enki.txt",
+  "prompt_sha": "b47ed56463294be2",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/12-religion/diseno-a-dioses/enki.webp",
+  "mini": "validadas/12-religion/diseno-a-dioses/enki-mini.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.108,
+  "usage": {
+   "input_tokens": 2282,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 746
+   },
+   "output_tokens": 3067,
+   "output_tokens_details": {
+    "image_tokens": 3067,
+    "text_tokens": 0
+   },
+   "total_tokens": 5349
   },
-  "rel_funerarias/sutton-hoo": {
-    "perfil": "rel_funerarias",
-    "id": "sutton-hoo",
-    "titulo": "El entierro en barco de Sutton Hoo (c. 625)",
-    "categoria": "12-religion/diseno-g-funerarias",
-    "prompt": "prompts-aprobados/12-religion/diseno-g-funerarias/sutton-hoo.txt",
-    "prompt_sha": "c3a1072acfb7eae9",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/12-religion/diseno-g-funerarias/sutton-hoo.webp",
-    "mini": "validadas/12-religion/diseno-g-funerarias/sutton-hoo-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0792,
-    "usage": {
-      "input_tokens": 779,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 779
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 3290
-    },
-    "civilizacion": "Anglosajones",
-    "destino": "Archivo de Anglosajones (pendiente de incorporar, sin regenerar)"
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "rel_dioses/inanna": {
+  "perfil": "rel_dioses",
+  "id": "inanna",
+  "titulo": "Inanna (Ishtar), diosa del amor y de la guerra",
+  "categoria": "12-religion/diseno-a-dioses",
+  "prompt": "prompts-aprobados/12-religion/diseno-a-dioses/inanna.txt",
+  "prompt_sha": "17ebe14129786457",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "rel_funerarias/entierro-de-puabi": {
+  "perfil": "rel_funerarias",
+  "id": "entierro-de-puabi",
+  "titulo": "El entierro de la reina Puabi en Ur",
+  "categoria": "12-religion/diseno-g-funerarias",
+  "prompt": "prompts-aprobados/12-religion/diseno-g-funerarias/entierro-de-puabi.txt",
+  "prompt_sha": "0b1ee090ee2a081b",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "rel_funerarias/sutton-hoo": {
+  "perfil": "rel_funerarias",
+  "id": "sutton-hoo",
+  "titulo": "El entierro en barco de Sutton Hoo (c. 625)",
+  "categoria": "12-religion/diseno-g-funerarias",
+  "prompt": "prompts-aprobados/12-religion/diseno-g-funerarias/sutton-hoo.txt",
+  "prompt_sha": "c3a1072acfb7eae9",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/12-religion/diseno-g-funerarias/sutton-hoo.webp",
+  "mini": "validadas/12-religion/diseno-g-funerarias/sutton-hoo-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0792,
+  "usage": {
+   "input_tokens": 779,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 779
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3290
   },
-  "rel_mitos/batido-del-oceano-de-leche": {
-    "perfil": "rel_mitos",
-    "id": "batido-del-oceano-de-leche",
-    "titulo": "El batido del océano de leche (mito hindú)",
-    "categoria": "12-religion/diseno-e-mitos",
-    "prompt": "prompts-aprobados/12-religion/diseno-e-mitos/batido-del-oceano-de-leche.txt",
-    "prompt_sha": "fddf9ccb0e0a5d18",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/12-religion/diseno-e-mitos/batido-del-oceano-de-leche.webp",
-    "mini": "validadas/12-religion/diseno-e-mitos/batido-del-oceano-de-leche-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0788,
-    "usage": {
-      "input_tokens": 694,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 694
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 3205
-    },
-    "civilizacion": "India y jemeres",
-    "destino": "Archivo de India y jemeres (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Anglosajones",
+  "destino": "Archivo de Anglosajones (pendiente de incorporar, sin regenerar)"
+ },
+ "rel_mitos/batido-del-oceano-de-leche": {
+  "perfil": "rel_mitos",
+  "id": "batido-del-oceano-de-leche",
+  "titulo": "El batido del océano de leche (mito hindú)",
+  "categoria": "12-religion/diseno-e-mitos",
+  "prompt": "prompts-aprobados/12-religion/diseno-e-mitos/batido-del-oceano-de-leche.txt",
+  "prompt_sha": "fddf9ccb0e0a5d18",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/12-religion/diseno-e-mitos/batido-del-oceano-de-leche.webp",
+  "mini": "validadas/12-religion/diseno-e-mitos/batido-del-oceano-de-leche-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0788,
+  "usage": {
+   "input_tokens": 694,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 694
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3205
   },
-  "rel_objetos/objetos-religiosos-egipcios": {
-    "perfil": "rel_objetos",
-    "id": "objetos-religiosos-egipcios",
-    "titulo": "Objetos religiosos del antiguo Egipto",
-    "categoria": "12-religion/diseno-f-objetos",
-    "prompt": "prompts-aprobados/12-religion/diseno-f-objetos/objetos-religiosos-egipcios.txt",
-    "prompt_sha": "28c546964d558664",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/12-religion/diseno-f-objetos/objetos-religiosos-egipcios.webp",
-    "mini": "validadas/12-religion/diseno-f-objetos/objetos-religiosos-egipcios-mini.webp",
-    "tamano": "1920x1280",
-    "complejidad": "high",
-    "coste_usd": 0.067,
-    "usage": {
-      "input_tokens": 2198,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 662
-      },
-      "output_tokens": 1712,
-      "output_tokens_details": {
-        "image_tokens": 1712,
-        "text_tokens": 0
-      },
-      "total_tokens": 3910
-    },
-    "civilizacion": "Egipto",
-    "destino": "Archivo de Egipto (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "India y jemeres",
+  "destino": "Archivo de India y jemeres (pendiente de incorporar, sin regenerar)"
+ },
+ "rel_mitos/gilgamesh-y-humbaba": {
+  "perfil": "rel_mitos",
+  "id": "gilgamesh-y-humbaba",
+  "titulo": "Gilgamesh y Enkidu contra Humbaba",
+  "categoria": "12-religion/diseno-e-mitos",
+  "prompt": "prompts-aprobados/12-religion/diseno-e-mitos/gilgamesh-y-humbaba.txt",
+  "prompt_sha": "533d178c316d5cab",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "rel_objetos/objetos-religiosos-egipcios": {
+  "perfil": "rel_objetos",
+  "id": "objetos-religiosos-egipcios",
+  "titulo": "Objetos religiosos del antiguo Egipto",
+  "categoria": "12-religion/diseno-f-objetos",
+  "prompt": "prompts-aprobados/12-religion/diseno-f-objetos/objetos-religiosos-egipcios.txt",
+  "prompt_sha": "28c546964d558664",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/12-religion/diseno-f-objetos/objetos-religiosos-egipcios.webp",
+  "mini": "validadas/12-religion/diseno-f-objetos/objetos-religiosos-egipcios-mini.webp",
+  "tamano": "1920x1280",
+  "complejidad": "high",
+  "coste_usd": 0.067,
+  "usage": {
+   "input_tokens": 2198,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 662
+   },
+   "output_tokens": 1712,
+   "output_tokens_details": {
+    "image_tokens": 1712,
+    "text_tokens": 0
+   },
+   "total_tokens": 3910
   },
-  "rel_panteon/dioses-de-egipto": {
-    "perfil": "rel_panteon",
-    "id": "dioses-de-egipto",
-    "titulo": "Dioses del antiguo Egipto (Imperio Nuevo)",
-    "categoria": "12-religion/diseno-b-panteon",
-    "prompt": "prompts-aprobados/12-religion/diseno-b-panteon/dioses-de-egipto.txt",
-    "prompt_sha": "e0ab09b7777e1d93",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/12-religion/diseno-b-panteon/dioses-de-egipto.webp",
-    "mini": "validadas/12-religion/diseno-b-panteon/dioses-de-egipto-mini.webp",
-    "sin_rotulos": "validadas/12-religion/diseno-b-panteon/dioses-de-egipto-sin-rotulos.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0584,
-    "usage": {
-      "input_tokens": 2278,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 742
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 3691
-    },
-    "civilizacion": "Egipto",
-    "destino": "Archivo de Egipto (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Egipto",
+  "destino": "Archivo de Egipto (pendiente de incorporar, sin regenerar)"
+ },
+ "rel_objetos/objetos-religiosos-sumerios": {
+  "perfil": "rel_objetos",
+  "id": "objetos-religiosos-sumerios",
+  "titulo": "Objetos religiosos de Sumer",
+  "categoria": "12-religion/diseno-f-objetos",
+  "prompt": "prompts-aprobados/12-religion/diseno-f-objetos/objetos-religiosos-sumerios.txt",
+  "prompt_sha": "622b72a87c700d96",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "rel_panteon/dioses-de-egipto": {
+  "perfil": "rel_panteon",
+  "id": "dioses-de-egipto",
+  "titulo": "Dioses del antiguo Egipto (Imperio Nuevo)",
+  "categoria": "12-religion/diseno-b-panteon",
+  "prompt": "prompts-aprobados/12-religion/diseno-b-panteon/dioses-de-egipto.txt",
+  "prompt_sha": "e0ab09b7777e1d93",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/12-religion/diseno-b-panteon/dioses-de-egipto.webp",
+  "mini": "validadas/12-religion/diseno-b-panteon/dioses-de-egipto-mini.webp",
+  "sin_rotulos": "validadas/12-religion/diseno-b-panteon/dioses-de-egipto-sin-rotulos.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0584,
+  "usage": {
+   "input_tokens": 2278,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 742
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 3691
   },
-  "rel_rituales/panateneas": {
-    "perfil": "rel_rituales",
-    "id": "panateneas",
-    "titulo": "La procesión de las Panateneas en la Acrópolis (c. 438 a. C.)",
-    "categoria": "12-religion/diseno-c-rituales",
-    "prompt": "prompts-aprobados/12-religion/diseno-c-rituales/panateneas.txt",
-    "prompt_sha": "17104058778b9fdc",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/12-religion/diseno-c-rituales/panateneas.webp",
-    "mini": "validadas/12-religion/diseno-c-rituales/panateneas-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0789,
-    "usage": {
-      "input_tokens": 717,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 717
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 3228
-    },
-    "civilizacion": "Grecia (Atenas)",
-    "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Egipto",
+  "destino": "Archivo de Egipto (pendiente de incorporar, sin regenerar)"
+ },
+ "rel_panteon/panteon-acadio": {
+  "perfil": "rel_panteon",
+  "id": "panteon-acadio",
+  "titulo": "Dioses de Mesopotamia en la época acadia",
+  "categoria": "12-religion/diseno-b-panteon",
+  "prompt": "prompts-aprobados/12-religion/diseno-b-panteon/panteon-acadio.txt",
+  "prompt_sha": "a96a0e7b46b3f9cc",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "rel_rituales/libacion-de-ur-nammu": {
+  "perfil": "rel_rituales",
+  "id": "libacion-de-ur-nammu",
+  "titulo": "Libación de Ur-Nammu ante Nanna",
+  "categoria": "12-religion/diseno-c-rituales",
+  "prompt": "prompts-aprobados/12-religion/diseno-c-rituales/libacion-de-ur-nammu.txt",
+  "prompt_sha": "291a0acff3774f01",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "rel_rituales/panateneas": {
+  "perfil": "rel_rituales",
+  "id": "panateneas",
+  "titulo": "La procesión de las Panateneas en la Acrópolis (c. 438 a. C.)",
+  "categoria": "12-religion/diseno-c-rituales",
+  "prompt": "prompts-aprobados/12-religion/diseno-c-rituales/panateneas.txt",
+  "prompt_sha": "17104058778b9fdc",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/12-religion/diseno-c-rituales/panateneas.webp",
+  "mini": "validadas/12-religion/diseno-c-rituales/panateneas-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0789,
+  "usage": {
+   "input_tokens": 717,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 717
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3228
   },
-  "rel_sacerdotes/vestal-romana": {
-    "perfil": "rel_sacerdotes",
-    "id": "vestal-romana",
-    "titulo": "Una vestal de Roma (siglo II d. C.)",
-    "categoria": "12-religion/diseno-d-sacerdotes",
-    "prompt": "prompts-aprobados/12-religion/diseno-d-sacerdotes/vestal-romana.txt",
-    "prompt_sha": "aab134ad69a17975",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/12-religion/diseno-d-sacerdotes/vestal-romana.webp",
-    "mini": "validadas/12-religion/diseno-d-sacerdotes/vestal-romana-mini.webp",
-    "tamano": "1280x1920",
-    "complejidad": "high",
-    "coste_usd": 0.0667,
-    "usage": {
-      "input_tokens": 2150,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 614
-      },
-      "output_tokens": 1712,
-      "output_tokens_details": {
-        "image_tokens": 1712,
-        "text_tokens": 0
-      },
-      "total_tokens": 3862
-    },
-    "civilizacion": "Roma",
-    "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Grecia (Atenas)",
+  "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+ },
+ "rel_sacerdotes/enheduanna": {
+  "perfil": "rel_sacerdotes",
+  "id": "enheduanna",
+  "titulo": "Enheduanna, gran sacerdotisa de Nanna en Ur",
+  "categoria": "12-religion/diseno-d-sacerdotes",
+  "prompt": "prompts-aprobados/12-religion/diseno-d-sacerdotes/enheduanna.txt",
+  "prompt_sha": "76b21288372c2c56",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "rel_sacerdotes/vestal-romana": {
+  "perfil": "rel_sacerdotes",
+  "id": "vestal-romana",
+  "titulo": "Una vestal de Roma (siglo II d. C.)",
+  "categoria": "12-religion/diseno-d-sacerdotes",
+  "prompt": "prompts-aprobados/12-religion/diseno-d-sacerdotes/vestal-romana.txt",
+  "prompt_sha": "aab134ad69a17975",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/12-religion/diseno-d-sacerdotes/vestal-romana.webp",
+  "mini": "validadas/12-religion/diseno-d-sacerdotes/vestal-romana-mini.webp",
+  "tamano": "1280x1920",
+  "complejidad": "high",
+  "coste_usd": 0.0667,
+  "usage": {
+   "input_tokens": 2150,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 614
+   },
+   "output_tokens": 1712,
+   "output_tokens_details": {
+    "image_tokens": 1712,
+    "text_tokens": 0
+   },
+   "total_tokens": 3862
   },
-  "unidades/ejercito-sumerio": {
-    "perfil": "unidades",
-    "id": "ejercito-sumerio",
-    "titulo": "Ejército sumerio (Dinástico Arcaico III)",
-    "categoria": "05-unidades-militares/diseno-a-comparacion",
-    "prompt": "prompts-aprobados/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.txt",
-    "prompt_sha": "046039e1001d85c1",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T07:49:45Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (cuarta versión, xhigh).",
-    "imagen": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.webp",
-    "mini": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.094,
-    "usage": {
-      "input_tokens": 2812,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 1276
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 5323
-    },
-    "destino": "Archivo de Sumeria (pendiente de incorporar)"
+  "civilizacion": "Roma",
+  "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)"
+ },
+ "unidades/ejercito-sumerio": {
+  "perfil": "unidades",
+  "id": "ejercito-sumerio",
+  "titulo": "Ejército sumerio (Dinástico Arcaico III)",
+  "categoria": "05-unidades-militares/diseno-a-comparacion",
+  "prompt": "prompts-aprobados/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.txt",
+  "prompt_sha": "046039e1001d85c1",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:49:45Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (cuarta versión, xhigh).",
+  "imagen": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio.webp",
+  "mini": "validadas/05-unidades-militares/diseno-a-comparacion/ejercito-sumerio-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.094,
+  "usage": {
+   "input_tokens": 2812,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 1276
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 5323
   },
-  "vehiculos/carro-de-guerra-sumerio": {
-    "perfil": "vehiculos",
-    "id": "carro-de-guerra-sumerio",
-    "titulo": "Carro de guerra sumerio",
-    "categoria": "06-vehiculos/diseno-a-vehiculo",
-    "prompt": "prompts-aprobados/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio.txt",
-    "prompt_sha": "4899087d3ac3d512",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T07:35:04Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
-    "imagen": "validadas/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio.webp",
-    "mini": "validadas/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio-mini.webp",
-    "tamano": "1920x1280",
-    "complejidad": "high",
-    "coste_usd": 0.1092,
-    "usage": {
-      "input_tokens": 2525,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 989
-      },
-      "output_tokens": 3067,
-      "output_tokens_details": {
-        "image_tokens": 3067,
-        "text_tokens": 0
-      },
-      "total_tokens": 5592
-    },
-    "destino": "Archivo de Sumeria (pendiente de incorporar)"
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "vehiculos/carro-de-guerra-sumerio": {
+  "perfil": "vehiculos",
+  "id": "carro-de-guerra-sumerio",
+  "titulo": "Carro de guerra sumerio",
+  "categoria": "06-vehiculos/diseno-a-vehiculo",
+  "prompt": "prompts-aprobados/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio.txt",
+  "prompt_sha": "4899087d3ac3d512",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio.webp",
+  "mini": "validadas/06-vehiculos/diseno-a-vehiculo/carro-de-guerra-sumerio-mini.webp",
+  "tamano": "1920x1280",
+  "complejidad": "high",
+  "coste_usd": 0.1092,
+  "usage": {
+   "input_tokens": 2525,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 989
+   },
+   "output_tokens": 3067,
+   "output_tokens_details": {
+    "image_tokens": 3067,
+    "text_tokens": 0
+   },
+   "total_tokens": 5592
   },
-  "vehiculos_uso/trirreme-ateniense": {
-    "perfil": "vehiculos_uso",
-    "id": "trirreme-ateniense",
-    "titulo": "Trirreme ateniense a remo",
-    "categoria": "06-vehiculos/diseno-b-en-uso",
-    "prompt": "prompts-aprobados/06-vehiculos/diseno-b-en-uso/trirreme-ateniense.txt",
-    "prompt_sha": "6205211532ffae8e",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:50Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/06-vehiculos/diseno-b-en-uso/trirreme-ateniense.webp",
-    "mini": "validadas/06-vehiculos/diseno-b-en-uso/trirreme-ateniense-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0813,
-    "usage": {
-      "input_tokens": 1187,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 1187
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 3698
-    },
-    "civilizacion": "Grecia (Atenas)",
-    "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "vehiculos_uso/carro-de-guerra-sumerio": {
+  "perfil": "vehiculos_uso",
+  "id": "carro-de-guerra-sumerio",
+  "titulo": "Carro de guerra sumerio en combate",
+  "categoria": "06-vehiculos/diseno-b-en-uso",
+  "prompt": "prompts-aprobados/06-vehiculos/diseno-b-en-uso/carro-de-guerra-sumerio.txt",
+  "prompt_sha": "b43d0105c4f8deca",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "vehiculos_uso/trirreme-ateniense": {
+  "perfil": "vehiculos_uso",
+  "id": "trirreme-ateniense",
+  "titulo": "Trirreme ateniense a remo",
+  "categoria": "06-vehiculos/diseno-b-en-uso",
+  "prompt": "prompts-aprobados/06-vehiculos/diseno-b-en-uso/trirreme-ateniense.txt",
+  "prompt_sha": "6205211532ffae8e",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:50Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/06-vehiculos/diseno-b-en-uso/trirreme-ateniense.webp",
+  "mini": "validadas/06-vehiculos/diseno-b-en-uso/trirreme-ateniense-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0813,
+  "usage": {
+   "input_tokens": 1187,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 1187
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3698
   },
-  "vida_agricultura/chinampas-mexicas": {
-    "perfil": "vida_agricultura",
-    "id": "chinampas-mexicas",
-    "titulo": "Las chinampas del valle de México (c. 1500)",
-    "categoria": "11-vida-cotidiana/diseno-f-agricultura",
-    "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-f-agricultura/chinampas-mexicas.txt",
-    "prompt_sha": "7c7a2a08bc643133",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/11-vida-cotidiana/diseno-f-agricultura/chinampas-mexicas.webp",
-    "mini": "validadas/11-vida-cotidiana/diseno-f-agricultura/chinampas-mexicas-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0454,
-    "usage": {
-      "input_tokens": 602,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 602
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 2015
-    },
-    "civilizacion": "Mexicas",
-    "destino": "Archivo de Mexicas (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Grecia (Atenas)",
+  "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+ },
+ "vida_agricultura/chinampas-mexicas": {
+  "perfil": "vida_agricultura",
+  "id": "chinampas-mexicas",
+  "titulo": "Las chinampas del valle de México (c. 1500)",
+  "categoria": "11-vida-cotidiana/diseno-f-agricultura",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-f-agricultura/chinampas-mexicas.txt",
+  "prompt_sha": "7c7a2a08bc643133",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/11-vida-cotidiana/diseno-f-agricultura/chinampas-mexicas.webp",
+  "mini": "validadas/11-vida-cotidiana/diseno-f-agricultura/chinampas-mexicas-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0454,
+  "usage": {
+   "input_tokens": 602,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 602
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2015
   },
-  "vida_alimentacion/cocina-romana": {
-    "perfil": "vida_alimentacion",
-    "id": "cocina-romana",
-    "titulo": "Alimentos y utensilios de la Roma imperial (siglo I d. C.)",
-    "categoria": "11-vida-cotidiana/diseno-d-alimentacion",
-    "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-d-alimentacion/cocina-romana.txt",
-    "prompt_sha": "65bd064fe398db64",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/11-vida-cotidiana/diseno-d-alimentacion/cocina-romana.webp",
-    "mini": "validadas/11-vida-cotidiana/diseno-d-alimentacion/cocina-romana-mini.webp",
-    "tamano": "1920x1280",
-    "complejidad": "high",
-    "coste_usd": 0.1081,
-    "usage": {
-      "input_tokens": 2302,
-      "input_tokens_details": {
-        "image_tokens": 1536,
-        "text_tokens": 766
-      },
-      "output_tokens": 3067,
-      "output_tokens_details": {
-        "image_tokens": 3067,
-        "text_tokens": 0
-      },
-      "total_tokens": 5369
-    },
-    "civilizacion": "Roma",
-    "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Mexicas",
+  "destino": "Archivo de Mexicas (pendiente de incorporar, sin regenerar)"
+ },
+ "vida_agricultura/lecheria-de-tell-al-ubaid": {
+  "perfil": "vida_agricultura",
+  "id": "lecheria-de-tell-al-ubaid",
+  "titulo": "Ordeño y elaboración de lácteos en Sumer",
+  "categoria": "11-vida-cotidiana/diseno-f-agricultura",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-f-agricultura/lecheria-de-tell-al-ubaid.txt",
+  "prompt_sha": "2a48fc03dbfa1b5e",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "vida_alimentacion/cocina-paleobabilonica": {
+  "perfil": "vida_alimentacion",
+  "id": "cocina-paleobabilonica",
+  "titulo": "Alimentos y utensilios de Mesopotamia (periodo paleobabilónico)",
+  "categoria": "11-vida-cotidiana/diseno-d-alimentacion",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-d-alimentacion/cocina-paleobabilonica.txt",
+  "prompt_sha": "1b89a0d8c09157ef",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "vida_alimentacion/cocina-romana": {
+  "perfil": "vida_alimentacion",
+  "id": "cocina-romana",
+  "titulo": "Alimentos y utensilios de la Roma imperial (siglo I d. C.)",
+  "categoria": "11-vida-cotidiana/diseno-d-alimentacion",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-d-alimentacion/cocina-romana.txt",
+  "prompt_sha": "65bd064fe398db64",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/11-vida-cotidiana/diseno-d-alimentacion/cocina-romana.webp",
+  "mini": "validadas/11-vida-cotidiana/diseno-d-alimentacion/cocina-romana-mini.webp",
+  "tamano": "1920x1280",
+  "complejidad": "high",
+  "coste_usd": 0.1081,
+  "usage": {
+   "input_tokens": 2302,
+   "input_tokens_details": {
+    "image_tokens": 1536,
+    "text_tokens": 766
+   },
+   "output_tokens": 3067,
+   "output_tokens_details": {
+    "image_tokens": 3067,
+    "text_tokens": 0
+   },
+   "total_tokens": 5369
   },
-  "vida_comercio/puerto-de-ur-cobre-de-dilmun": {
-    "perfil": "vida_comercio",
-    "id": "puerto-de-ur-cobre-de-dilmun",
-    "titulo": "El cobre de Dilmun llega al puerto de Ur",
-    "categoria": "11-vida-cotidiana/diseno-c-comercio",
-    "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun.txt",
-    "prompt_sha": "a6982486a61259fd",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T07:35:04Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
-    "imagen": "validadas/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun.webp",
-    "mini": "validadas/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.047,
-    "usage": {
-      "input_tokens": 914,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 914
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 2327
-    },
-    "destino": "Archivo de Sumeria (pendiente de incorporar)"
+  "civilizacion": "Roma",
+  "destino": "Archivo de Roma (pendiente de incorporar, sin regenerar)"
+ },
+ "vida_comercio/puerto-de-ur-cobre-de-dilmun": {
+  "perfil": "vida_comercio",
+  "id": "puerto-de-ur-cobre-de-dilmun",
+  "titulo": "El cobre de Dilmun llega al puerto de Ur",
+  "categoria": "11-vida-cotidiana/diseno-c-comercio",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun.txt",
+  "prompt_sha": "a6982486a61259fd",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T07:35:04Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 en la prueba de calidad de las categorías.",
+  "imagen": "validadas/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun.webp",
+  "mini": "validadas/11-vida-cotidiana/diseno-c-comercio/puerto-de-ur-cobre-de-dilmun-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.047,
+  "usage": {
+   "input_tokens": 914,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 914
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 2327
   },
-  "vida_familiar/familia-campesina-siglo-xv": {
-    "perfil": "vida_familiar",
-    "id": "familia-campesina-siglo-xv",
-    "titulo": "Una familia campesina en invierno (Francia, c. 1415)",
-    "categoria": "11-vida-cotidiana/diseno-a-familiar",
-    "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-a-familiar/familia-campesina-siglo-xv.txt",
-    "prompt_sha": "8a673e387d069b11",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/11-vida-cotidiana/diseno-a-familiar/familia-campesina-siglo-xv.webp",
-    "mini": "validadas/11-vida-cotidiana/diseno-a-familiar/familia-campesina-siglo-xv-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0452,
-    "usage": {
-      "input_tokens": 555,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 555
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 1968
-    },
-    "civilizacion": "Francia medieval",
-    "destino": "Archivo de Francia medieval (pendiente de incorporar, sin regenerar)"
+  "destino": "Archivo de Sumeria (pendiente de incorporar)"
+ },
+ "vida_familiar/casa-de-ur-manana": {
+  "perfil": "vida_familiar",
+  "id": "casa-de-ur-manana",
+  "titulo": "Una mañana en una casa de Ur",
+  "categoria": "11-vida-cotidiana/diseno-a-familiar",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-a-familiar/casa-de-ur-manana.txt",
+  "prompt_sha": "05de0fab0ab889e3",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "vida_familiar/familia-campesina-siglo-xv": {
+  "perfil": "vida_familiar",
+  "id": "familia-campesina-siglo-xv",
+  "titulo": "Una familia campesina en invierno (Francia, c. 1415)",
+  "categoria": "11-vida-cotidiana/diseno-a-familiar",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-a-familiar/familia-campesina-siglo-xv.txt",
+  "prompt_sha": "8a673e387d069b11",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/11-vida-cotidiana/diseno-a-familiar/familia-campesina-siglo-xv.webp",
+  "mini": "validadas/11-vida-cotidiana/diseno-a-familiar/familia-campesina-siglo-xv-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0452,
+  "usage": {
+   "input_tokens": 555,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 555
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 1968
   },
-  "vida_ocio/juego-de-pelota-maya": {
-    "perfil": "vida_ocio",
-    "id": "juego-de-pelota-maya",
-    "titulo": "El juego de pelota en Copán (c. 750)",
-    "categoria": "11-vida-cotidiana/diseno-e-ocio",
-    "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-e-ocio/juego-de-pelota-maya.txt",
-    "prompt_sha": "8e4d4542374599a2",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/11-vida-cotidiana/diseno-e-ocio/juego-de-pelota-maya.webp",
-    "mini": "validadas/11-vida-cotidiana/diseno-e-ocio/juego-de-pelota-maya-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0452,
-    "usage": {
-      "input_tokens": 566,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 566
-      },
-      "output_tokens": 1413,
-      "output_tokens_details": {
-        "image_tokens": 1413,
-        "text_tokens": 0
-      },
-      "total_tokens": 1979
-    },
-    "civilizacion": "Mayas",
-    "destino": "Archivo de Mayas (pendiente de incorporar, sin regenerar)"
+  "civilizacion": "Francia medieval",
+  "destino": "Archivo de Francia medieval (pendiente de incorporar, sin regenerar)"
+ },
+ "vida_ocio/banquete-de-ur": {
+  "perfil": "vida_ocio",
+  "id": "banquete-de-ur",
+  "titulo": "Un banquete en Ur",
+  "categoria": "11-vida-cotidiana/diseno-e-ocio",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-e-ocio/banquete-de-ur.txt",
+  "prompt_sha": "49092d8ccbfa4032",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ },
+ "vida_ocio/juego-de-pelota-maya": {
+  "perfil": "vida_ocio",
+  "id": "juego-de-pelota-maya",
+  "titulo": "El juego de pelota en Copán (c. 750)",
+  "categoria": "11-vida-cotidiana/diseno-e-ocio",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-e-ocio/juego-de-pelota-maya.txt",
+  "prompt_sha": "8e4d4542374599a2",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/11-vida-cotidiana/diseno-e-ocio/juego-de-pelota-maya.webp",
+  "mini": "validadas/11-vida-cotidiana/diseno-e-ocio/juego-de-pelota-maya-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0452,
+  "usage": {
+   "input_tokens": 566,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 566
+   },
+   "output_tokens": 1413,
+   "output_tokens_details": {
+    "image_tokens": 1413,
+    "text_tokens": 0
+   },
+   "total_tokens": 1979
   },
-  "vida_oficios/taller-de-ceramista-ateniense": {
-    "perfil": "vida_oficios",
-    "id": "taller-de-ceramista-ateniense",
-    "titulo": "El taller de un ceramista en Atenas (c. 500 a. C.)",
-    "categoria": "11-vida-cotidiana/diseno-b-oficios",
-    "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-b-oficios/taller-de-ceramista-ateniense.txt",
-    "prompt_sha": "e52e78c8ce5e2542",
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "referencias": [],
-    "estado": "validada visualmente",
-    "fecha": "2026-12-17T18:36:51Z",
-    "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
-    "imagen": "validadas/11-vida-cotidiana/diseno-b-oficios/taller-de-ceramista-ateniense.webp",
-    "mini": "validadas/11-vida-cotidiana/diseno-b-oficios/taller-de-ceramista-ateniense-mini.webp",
-    "tamano": "2048x1152",
-    "complejidad": "high",
-    "coste_usd": 0.0787,
-    "usage": {
-      "input_tokens": 668,
-      "input_tokens_details": {
-        "image_tokens": 0,
-        "text_tokens": 668
-      },
-      "output_tokens": 2511,
-      "output_tokens_details": {
-        "image_tokens": 2511,
-        "text_tokens": 0
-      },
-      "total_tokens": 3179
-    },
-    "civilizacion": "Grecia (Atenas)",
-    "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
-  }
+  "civilizacion": "Mayas",
+  "destino": "Archivo de Mayas (pendiente de incorporar, sin regenerar)"
+ },
+ "vida_oficios/taller-de-ceramista-ateniense": {
+  "perfil": "vida_oficios",
+  "id": "taller-de-ceramista-ateniense",
+  "titulo": "El taller de un ceramista en Atenas (c. 500 a. C.)",
+  "categoria": "11-vida-cotidiana/diseno-b-oficios",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-b-oficios/taller-de-ceramista-ateniense.txt",
+  "prompt_sha": "e52e78c8ce5e2542",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "validada visualmente",
+  "fecha": "2026-12-17T18:36:51Z",
+  "nota": "Validada visualmente por el usuario el 17-12-2026 (prueba de los 35 diseños).",
+  "imagen": "validadas/11-vida-cotidiana/diseno-b-oficios/taller-de-ceramista-ateniense.webp",
+  "mini": "validadas/11-vida-cotidiana/diseno-b-oficios/taller-de-ceramista-ateniense-mini.webp",
+  "tamano": "2048x1152",
+  "complejidad": "high",
+  "coste_usd": 0.0787,
+  "usage": {
+   "input_tokens": 668,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 668
+   },
+   "output_tokens": 2511,
+   "output_tokens_details": {
+    "image_tokens": 2511,
+    "text_tokens": 0
+   },
+   "total_tokens": 3179
+  },
+  "civilizacion": "Grecia (Atenas)",
+  "destino": "Archivo de Grecia (Atenas) (pendiente de incorporar, sin regenerar)"
+ },
+ "vida_oficios/taller-textil-ur-iii": {
+  "perfil": "vida_oficios",
+  "id": "taller-textil-ur-iii",
+  "titulo": "Un taller textil de la III dinastía de Ur",
+  "categoria": "11-vida-cotidiana/diseno-b-oficios",
+  "prompt": "prompts-aprobados/11-vida-cotidiana/diseno-b-oficios/taller-textil-ur-iii.txt",
+  "prompt_sha": "cd230c49af91ff6b",
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "referencias": [],
+  "estado": "prompt aprobado",
+  "fecha": "2026-12-18T14:43:14Z",
+  "nota": "Aprobada como definitiva por el usuario el 18-12-2026 (archivo de Sumer)."
+ }
 }

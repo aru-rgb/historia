@@ -1,0 +1,27 @@
+Technical architectural encyclopedic illustration, hyper-realistic, of one historical building shown as a cut-away section: horizontal 3:2 format. A clean vertical transverse section (or a sectioned three-quarter perspective) through the building reveals its interior layout, rooms, courtyards, floors and stairs, wall thickness, foundations, materials and structural and construction systems (brick or stone courses, timber beams, roofing, drains), with the cut surfaces shown flat and slightly lighter so the section line is clear; furniture and historical objects in the rooms only where described. Composition ordered and readable, the building centred in the middle 60% of the width, leaving the left and right fifths of the image as EMPTY parchment (labels will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, flat and empty except for an extremely subtle paper texture; soft, even light from the upper left. Show ONLY the spaces and structures listed below; parts marked as hypothetical are drawn plainly, with the same technique and no extra invented detail; do not add rooms, floors, openings or structures that are not listed.
+
+Shared description of this place and period, common to every image of it in this series (follow it exactly, so that all the images are consistent):
+Building: the ziggurat of Nanna at Ur, built by Ur-Nammu and completed by Shulgi, around 2100 BC, as excavated by Leonard Woolley.
+Plan and size: a solid stepped tower on a rectangular plan of about 62 by 43 metres at the base, its corners oriented to the cardinal points; the first stage about 11 metres high.
+Construction: a solid core of sun-dried mud brick (no rooms inside), encased in a thick skin of baked brick laid in bitumen mortar, about 2.5 metres thick; the outer walls slope slightly inwards and are articulated by shallow buttresses; rows of narrow vertical slots (weeper holes) pierce the casing to drain the core.
+Stairs: three stairways of about one hundred steps each on the north-east face: a central stairway perpendicular to the facade and two side stairways running along the facade, all three meeting at a gateway at the top of the first stage.
+Upper stages: a second, smaller stage is partly preserved; the third stage and the shrine on top are not preserved and are hypothetical reconstructions.
+Colours: the brown and buff of baked brick and bitumen; no glazed bricks, no paint, no stone.
+
+Drawing, the essential point: a true architectural CUTAWAY, like a plate of an architectural history book: the ziggurat seen in three-quarter view from the north-east, slightly from above, with its near corner (about a quarter of the building) removed by two vertical cutting planes, so that the INSIDE of the structure is clearly visible on two flat cut faces; the cut faces are drawn flat and a little lighter than the outer surfaces, with every brick course visible.
+What the cut must show, from outside to inside:
+1. The outer casing: a thick skin of baked bricks laid in bitumen mortar, about 2.5 m thick, reddish-brown and dark, with its courses and the black lines of bitumen clearly visible on the cut face.
+2. The core: the whole interior filled solid with sun-dried mud bricks, lighter, greyish-buff, in regular courses, with no rooms, passages or chambers; the boundary between the baked-brick casing and the mud-brick core sharp and obvious.
+3. The weeper holes: narrow vertical slots running through the baked-brick casing into the core, to let the core dry out.
+4. The outer walls of the first stage sloping slightly inwards, with shallow buttresses.
+5. The three great stairways on the north-east face: the central one rising perpendicular to the facade and the two side ones running along the facade, all meeting at a gateway on top of the first stage.
+6. The second stage, smaller, partly preserved.
+7. The third stage and the small shrine on top, drawn plainly and lightly, as a hypothetical reconstruction.
+8. The foundation on the earlier mound and the paved terrace around the base.
+Proportions from Woolley's survey: base of the first stage about 62 by 43 m; first stage about 11 m high.
+Layout: everything must fit inside the central 64% of the width; the outer 18% of the width on the left and on the right must stay completely empty, plain parchment from top to bottom (labels will be written there by code).
+Nothing else: no interior rooms, tunnels, chambers or tombs inside the ziggurat, no people, no text.
+
+The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the building described in this prompt.
+
+No people. No text, letters, numbers, captions, labels, arrows, leader lines, dimension lines, callouts, scales, logos, watermarks or signatures: all annotation is added later by code. No borders, frames, grids or decorative elements. No invented spaces or structures, no anachronisms and no elements from other civilizations or later periods.

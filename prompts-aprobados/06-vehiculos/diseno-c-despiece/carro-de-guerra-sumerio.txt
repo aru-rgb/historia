@@ -1,0 +1,20 @@
+Technical encyclopedic illustration, hyper-realistic, of one historical vehicle shown as an exploded perspective view: horizontal 3:2 format. The main components are separated from each other along their assembly axes, with clear empty gaps between them, keeping their correct relative positions, so that the structure and the way the parts fit together can be understood; where the inside matters and is known, a clean cut-away section shows it. Composition ordered, symmetrical and readable, the whole exploded vehicle centred in the middle 60% of the width, leaving the left and right fifths of the image as EMPTY parchment (labels will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, flat and empty except for an extremely subtle paper texture; soft, even light from the upper left, soft shadows under each part. Maximum detail in materials, joints, pegs, lashings, studs and fittings. Show ONLY the components listed below, as they are known from archaeological remains, models and reliefs for this exact vehicle and period; do not add any part, mechanism, brake, suspension or fitting that is not listed.
+
+Drawing: a precise technical exploded view, like the plates of a museum catalogue, every part drawn with real wood grain, leather, copper and joints and correct proportions, moved apart along its own assembly axis so that it is clear where it fits; no animals, no people, no guide lines (they will be added by code if needed).
+Vehicle: Sumerian four-wheeled battle wagon, Early Dynastic III period, around 2600–2450 BC (Standard of Ur, remains from the Royal Cemetery of Ur and Kish), in an exploded three-quarter view from the front left and slightly above.
+Components to show, separated along their assembly axes and nothing else:
+1. Platform: the short narrow wooden floor of the body.
+2. Front screen: the high curved panel of wood or wickerwork, shown slightly lifted above the front of the platform, with its leather covering.
+3. Side panels: the two low side boards, moved outward to left and right.
+4. Quiver: the leather quiver with javelins, moved forward from the front screen.
+5. Axles: the two straight wooden axles, shown below the platform.
+6. Wheels: the four solid wheels moved outward along the axle lines; on the nearest front wheel make clear the three planks (central plank and two crescent-shaped side planks) and the wooden battens that join them, and the copper nails studding the rim.
+7. Draught pole: the single curved wooden pole, moved forward.
+8. Yoke: the wooden yoke, moved forward from the end of the pole.
+9. Rein ring: the double rein ring (terret) of copper or silver, lifted above the pole where it is fixed.
+Do not show how the wheels turn on the axles, any linch-pins, bearings, suspension, brakes or joinery that is not listed: they are not known.
+Layout: everything must fit inside the central 64% of the width; the outer 18% of the width on the left and on the right must stay completely empty, plain parchment from top to bottom (labels will be written there by code).
+
+The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the exploded vehicle described in this prompt.
+
+No people and no animals. No text, letters, numbers, captions, labels, arrows, leader lines, dimension lines, callouts, scales, logos, watermarks or signatures: all annotation is added later by code. No borders, frames, grids, panels or decorative elements. No invented components, no anachronisms and no elements from other civilizations or later periods.
