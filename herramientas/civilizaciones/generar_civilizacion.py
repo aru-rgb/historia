@@ -10,13 +10,19 @@ antes de cada imagen) o si existe el archivo de pausa. Lo generado queda en la r
 de revisión, pendiente de aprobación: no se publica nada.
 
 - --simulacion: no llama a OpenAI; enseña cada prompt y el coste estimado.
-- Sin --simulacion solo funciona con la generación masiva activada en config.json
-  (hoy desactivada) y escribiendo GENERAR en --confirmar.
+- Sin --simulacion solo funciona si la civilización figura en
+  «generacion_civilizaciones_autorizadas» de config.json (autorización expresa del
+  usuario para esa civilización; no activa la producción masiva general) o con la
+  generación masiva activada, y escribiendo GENERAR en --confirmar.
+- Rechazos del filtro de OpenAI: se registran (revision/incidencias.json), se salta esa
+  imagen y se sigue; NUNCA se reescribe una ficha automáticamente. Si hay 3 rechazos
+  seguidos o 2 errores técnicos seguidos, se detiene todo y se avisa.
 
 Uso: python herramientas/civilizaciones/generar_civilizacion.py sumer --revision RUTA [--simulacion]
 """
 import argparse
 import json
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -38,8 +44,10 @@ def main():
     a = ap.parse_args()
     cfg = json.loads((IMG / "config.json").read_text(encoding="utf-8"))
     if not a.simulacion:
-        if not cfg.get("generacion_masiva_activada"):
-            sys.exit("La generación masiva está desactivada en config.json: solo se permite la simulación.")
+        autorizadas = cfg.get("generacion_civilizaciones_autorizadas", [])
+        if not cfg.get("generacion_masiva_activada") and a.civ not in autorizadas:
+            sys.exit(f"«{a.civ}» no está autorizada para generar (config.json, generacion_civilizaciones_autorizadas) "
+                     "y la generación masiva está desactivada: solo se permite la simulación.")
         if a.confirmar.strip() != "GENERAR":
             sys.exit("Para generar de verdad escribe exactamente GENERAR en el campo de confirmación.")
     gasto = Path(a.revision) / "revision" / "gasto.json"
@@ -52,7 +60,7 @@ def main():
         print("Sin ficha (no se generan):", ", ".join(por_redactar))
     print(f"{len(pendientes)} imágenes pendientes · estimado {sum(r['coste']['estimado_usd'] for r in pendientes):.2f} USD"
           f" · tope de la civilización {cfg['presupuesto']['por_civilizacion_usd']:.2f} USD")
-    hechas = 0
+    hechas, fallos, seg_filtro, seg_tecnico = 0, [], 0, 0
     for r in pendientes:
         if (RAIZ / cfg["archivo_pausa"]).exists():
             print("Pausa pedida: me detengo.")
@@ -74,10 +82,27 @@ def main():
             print("Detenido por presupuesto.")
             break
         if res.returncode:
-            print(f"  Fallo en {r['id']}: se apunta y sigo con el siguiente.")
+            filtro = "RECHAZO DEL FILTRO" in salida
+            motivo = next((l for l in salida.splitlines() if "RECHAZO DEL FILTRO" in l or "ERROR TÉCNICO" in l or "ERROR" in l), "error sin detalle")
+            fallos.append((r["id"], f"{r['perfil']}/{r['ficha']}", "filtro de OpenAI" if filtro else "técnico", motivo.strip()[:300]))
+            seg_filtro = seg_filtro + 1 if filtro else 0
+            seg_tecnico = 0 if filtro else seg_tecnico + 1
+            print(f"  Fallo en {r['id']} ({'filtro de OpenAI' if filtro else 'técnico'}): no se toca la ficha; sigo con la siguiente.")
+            if seg_filtro >= 3 or seg_tecnico >= 2:
+                print("DETENIDO: patrón de " + ("rechazos del filtro" if seg_filtro >= 3 else "errores técnicos") + " seguidos. Revisar antes de continuar.")
+                break
             continue
+        seg_filtro = seg_tecnico = 0
         hechas += 1
     print(f"Fin: {hechas} de {len(pendientes)} {'simuladas' if a.simulacion else 'generadas'}. Todo queda pendiente de revisión.")
+    for f in fallos:
+        print("FALLO:", " · ".join(f))
+    resumen = os.environ.get("GITHUB_STEP_SUMMARY")
+    if resumen:
+        with open(resumen, "a", encoding="utf-8") as fh:
+            fh.write(f"\n## Civilización «{a.civ}»\n\n{hechas} de {len(pendientes)} {'simuladas' if a.simulacion else 'generadas'}.\n")
+            for f in fallos:
+                fh.write(f"- ❌ `{f[0]}` ({f[1]}) · {f[2]} · {f[3]}\n")
 
 
 if __name__ == "__main__":

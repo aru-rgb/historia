@@ -668,7 +668,18 @@ def main():
             png, usage = llamar_api(cfg_it, prompt, args.calidad, refs_it)
         except RuntimeError as e:
             resumen(f"\n**Fallo en `{iid}`:** {e}")
-            fallo(str(e))
+            # Toda incidencia queda registrada en la rama de revisión (revision/incidencias.json):
+            # rechazos del filtro de seguridad de OpenAI y errores técnicos. No cuesta nada.
+            txt = str(e)
+            filtro = any(k in txt.lower() for k in ("safety", "moderation", "rejected", "content policy", "safety_violations"))
+            inc_p = rev / "revision" / "incidencias.json"
+            inc = cargar_json(inc_p, {"_nota": "Rechazos del filtro de OpenAI y errores técnicos de generación (no tienen coste).", "incidencias": []})
+            inc["incidencias"].append({"fecha": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
+                                       "perfil": args.perfil, "id": iid, "tipo": "filtro" if filtro else "tecnico",
+                                       "mensaje": txt[:500], "prompt_sha": sha, **({"civilizacion": args.civ} if args.civ else {})})
+            guardar_json(inc_p, inc)
+            guardar_en_rama(rev, f"Incidencia ({'filtro de OpenAI' if filtro else 'técnica'}): {iid}", empujar=not args.no_push)
+            fallo(("RECHAZO DEL FILTRO: " if filtro else "ERROR TÉCNICO: ") + txt)
         coste = coste_real(cfg, usage)
         coste_txt = f"{coste:.4f} USD" if coste is not None else "desconocido (se apunta la estimación)"
         coste = coste if coste is not None else est_it
@@ -696,7 +707,7 @@ def main():
         m["usd"] = round(m["usd"] + coste, 4)
         m["imagenes"] += 1
         gasto["historial"].append({"fecha": ahora, "perfil": args.perfil, "id": iid, "usd": round(coste, 4), "usage": usage,
-                                   "ciclo": ciclo_txt, "tipo": "prueba" if cfg.get("modo", "muestras") == "muestras" else "produccion",
+                                   "ciclo": ciclo_txt, "tipo": "produccion" if (args.civ or cfg.get("modo") == "definitivo") else "prueba",
                                    "regeneracion": pres.es_regeneracion(gasto["historial"], args.perfil, iid),
                                    **({"civilizacion": args.civ} if args.civ else {})})
         guardar_json(manif_p, manif)

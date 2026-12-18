@@ -811,6 +811,8 @@
   "archivo_pausa": "herramientas/imagenes/PAUSA",
   "_produccion_nota": "Perfiles que la producción por civilizaciones no usa nunca: «fichas» es el antiguo generador de portadas (sin portadas en HISTORIA).",
   "perfiles_excluidos_produccion": ["fichas"],
+  "_autorizacion_nota": "Civilizaciones que el usuario ha autorizado expresamente a generar con la orden única (generar_civilizacion.py), con su tope por civilización. No activa la producción masiva general («generacion_masiva_activada» sigue en false). Sumer: autorizada el 18-12-2026 para sus 39 imágenes pendientes, máximo 7 USD, todo pendiente de revisión.",
+  "generacion_civilizaciones_autorizadas": ["sumer"],
   "_almacenamiento_nota": "Dónde viven las imágenes. Los originales PNG de OpenAI, en máxima calidad, se guardan FUERA del repositorio: como descargas adjuntas de una publicación de GitHub (release) por civilización, o en un proveedor externo en el futuro. La web solo conoce «base_url»: para servir las imágenes desde otro sitio (un CDN, R2, S3…) basta con cambiarla aquí y volver a construir el HTML. Variantes web en WebP de alta calidad: en el repositorio, 1600 px (calidad 86, ≈ 320 KB) y 640 px (≈ 55 KB); la de 2048 px (calidad 88, ≈ 440 KB) solo se crea y se sirve cuando haya almacenamiento externo («base_url_externo»).",
   "almacenamiento": {
     "base_url": "img/civ/",
