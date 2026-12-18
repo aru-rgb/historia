@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 7.2169,
-   "imagenes": 103
+   "usd": 7.3242,
+   "imagenes": 104
   }
  },
  "historial": [
@@ -2069,6 +2069,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3997
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:52:55Z",
+   "perfil": "rel_dioses",
+   "id": "inanna",
+   "usd": 0.1073,
+   "usage": {
+    "input_tokens": 2140,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 604
+    },
+    "output_tokens": 3067,
+    "output_tokens_details": {
+     "image_tokens": 3067,
+     "text_tokens": 0
+    },
+    "total_tokens": 5207
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",

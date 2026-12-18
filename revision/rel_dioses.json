@@ -22,5 +22,28 @@
   "fecha": "2026-12-17T07:28:26Z",
   "kb": 433.4,
   "fecha_revision": "2026-12-17T07:35:04Z"
+ },
+ "inanna": {
+  "estado": "pendiente",
+  "titulo": "Inanna (Ishtar), diosa del amor y de la guerra",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/rel-dioses/inanna.webp",
+  "mini": "img/rel-dioses/inanna-mini.webp",
+  "fondo": {
+   "medido": "#E9C093",
+   "final": "#E9C89F"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "1280x1920",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "17ebe14129786457",
+  "coste_usd": 0.1073,
+  "fecha": "2026-12-18T04:52:55Z",
+  "kb": 521.7
  }
 }
