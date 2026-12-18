@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 7.3242,
-   "imagenes": 104
+   "usd": 7.4322,
+   "imagenes": 105
   }
  },
  "historial": [
@@ -2092,6 +2092,29 @@
      "text_tokens": 0
     },
     "total_tokens": 5207
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:53:48Z",
+   "perfil": "inv_escritura",
+   "id": "ladrillo-de-ur-namma",
+   "usd": 0.108,
+   "usage": {
+    "input_tokens": 2273,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 737
+    },
+    "output_tokens": 3067,
+    "output_tokens_details": {
+     "image_tokens": 3067,
+     "text_tokens": 0
+    },
+    "total_tokens": 5340
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",

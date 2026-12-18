@@ -1,27 +1,51 @@
 {
-  "arco-de-tito": {
-    "estado": "validada",
-    "titulo": "La inscripción del arco de Tito (Roma, 81-82 d. C.)",
-    "categoria": "sujeto",
-    "epoca": null,
-    "archivo": "img/inv-escritura/arco-de-tito.webp",
-    "mini": "img/inv-escritura/arco-de-tito-mini.webp",
-    "fondo": {
-      "medido": "#E9C191",
-      "final": "#E9C89D"
-    },
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "complejidad": "high",
-    "tamano": "1920x1280",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "documentacion": "documentado",
-    "prompt_sha": "038db8beff215b84",
-    "coste_usd": 0.1079,
-    "fecha": "2026-12-17T18:17:52Z",
-    "kb": 346.6,
-    "fecha_revision": "2026-12-17T18:36:51Z"
-  }
+ "arco-de-tito": {
+  "estado": "validada",
+  "titulo": "La inscripción del arco de Tito (Roma, 81-82 d. C.)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/inv-escritura/arco-de-tito.webp",
+  "mini": "img/inv-escritura/arco-de-tito-mini.webp",
+  "fondo": {
+   "medido": "#E9C191",
+   "final": "#E9C89D"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "documentacion": "documentado",
+  "prompt_sha": "038db8beff215b84",
+  "coste_usd": 0.1079,
+  "fecha": "2026-12-17T18:17:52Z",
+  "kb": 346.6,
+  "fecha_revision": "2026-12-17T18:36:51Z"
+ },
+ "ladrillo-de-ur-namma": {
+  "estado": "pendiente",
+  "titulo": "Ladrillo inscrito de Ur-Namma",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/inv-escritura/ladrillo-de-ur-namma.webp",
+  "mini": "img/inv-escritura/ladrillo-de-ur-namma-mini.webp",
+  "fondo": {
+   "medido": "#E7BE8A",
+   "final": "#E9C895"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "documentacion": "documentado",
+  "prompt_sha": "5c7fa8138fff402a",
+  "coste_usd": 0.108,
+  "fecha": "2026-12-18T04:53:48Z",
+  "kb": 403.0
+ }
 }
