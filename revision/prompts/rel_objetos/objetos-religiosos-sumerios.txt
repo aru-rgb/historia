@@ -1,0 +1,16 @@
+Encyclopedic museum illustration, hyper-realistic, of religious objects of an ancient civilization (amulets, idols, figurines, portable altars, ritual vessels, sacred symbols), in a horizontal 3:2 format: the objects described below, each one complete, as it looked when in use (not broken or corroded, unless described), clearly separated and arranged in a clean, orderly, balanced composition, occupying the middle 70% of the width and leaving the left and right edges as EMPTY parchment (names will be added there later by code). Plain warm parchment-beige background, colour #E9C8A1, empty except for a subtle paper texture, with soft contact shadows; soft, even light from the upper left. Maximum detail in materials, carving, inlay, engraving and forms; engraved inscriptions only as illegible, faithful patterns of signs, never readable modern letters. All iconography (attributes, symbols, headdress, clothing, hairstyle, associated animals, gestures) must follow how this exact culture and period represented them in its own art and texts, as described below; no modern reinterpretations, no fantasy art conventions and no elements borrowed from other cultures. Do not invent attributes that are not described. 
+
+Objects: religious objects of Sumer, arranged in a loose row, each separated from the others, each based on a real find:
+1. A votive statue of a worshipper of gypsum from the Square Temple of Tell Asmar (Early Dynastic, around 2700 BC): a standing man with a long beard and black hair, clasped hands at the chest, huge inlaid eyes of shell and black stone, a fringed skirt.
+2. A copper foundation figure of King Ur-Nammu (around 2100 BC): a standing man, bare to the waist, carrying a basket of earth on his head with both hands, his body ending below the waist in a long tapering peg.
+3. The libation vase of Gudea of Lagash (around 2120 BC) of dark green steatite: a slim vessel with a spout, carved with two entwined serpents around a staff and two winged, horned dragons (the emblem of the god Ningishzida).
+4. A cylinder seal of lapis lazuli of the Akkadian period, with beside it its rolled impression on a strip of clay showing a presentation scene (a worshipper led by a minor goddess before a seated god in horned crown).
+5. The symbol of the goddess Inanna: a tall bundle of reeds bound together and ending in a loop with streamers, as on the Warka Vase and Uruk seals, shown standing upright.
+All surfaces plain: no inscriptions on any object.
+Layout: everything must fit inside the central 64% of the width; the outer 18% of the width on the left and on the right must stay completely empty, plain parchment from top to bottom (labels will be written there by code).
+
+This scene is well documented by contemporary images, texts or archaeological finds: follow the description exactly and add nothing that is not described.
+
+The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the objects described.
+
+No people, no hands, no display cases, no scenery. No text, letters, numbers, captions, labels, logos, watermarks, signatures, borders, frames or vignettes. No arrows or leader lines. No modern materials. 

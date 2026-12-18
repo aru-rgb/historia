@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 7.1495,
-   "imagenes": 102
+   "usd": 7.2169,
+   "imagenes": 103
   }
  },
  "historial": [
@@ -2046,6 +2046,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3810
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:51:55Z",
+   "perfil": "rel_objetos",
+   "id": "objetos-religiosos-sumerios",
+   "usd": 0.0674,
+   "usage": {
+    "input_tokens": 2285,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 749
+    },
+    "output_tokens": 1712,
+    "output_tokens_details": {
+     "image_tokens": 1712,
+     "text_tokens": 0
+    },
+    "total_tokens": 3997
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
