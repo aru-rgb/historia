@@ -9,7 +9,7 @@ on:
       perfil:
         description: "Perfil (diseño) del manual de identidad visual; qué es cada uno en herramientas/imagenes/LEEME.md. Todos generan en calidad alta. «fichas» es el perfil anterior al manual"
         type: choice
-        options: [fichas, guerreros, gobernantes, poblacion, armas, unidades, formacion, vehiculos, vehiculos_uso, despiece, arq_ciudad, arq_edificio, arq_seccion, arq_interior, arq_calle, pais_natural, pais_aereo, pais_habitado, esc_acontecimiento, esc_politica, esc_transformacion, esc_crisis, bat_panoramica, bat_primera_linea, bat_comandantes, bat_terreno, vida_familiar, vida_oficios, vida_comercio, vida_alimentacion, vida_ocio, vida_agricultura, rel_dioses, rel_panteon, rel_rituales, rel_sacerdotes, rel_mitos, rel_objetos, rel_funerarias, inv_individual, inv_uso, inv_despiece, inv_evolucion, inv_fabricacion, inv_ciencia, inv_escritura]
+        options: [civilizacion-completa, fichas, guerreros, gobernantes, poblacion, armas, unidades, formacion, vehiculos, vehiculos_uso, despiece, arq_ciudad, arq_edificio, arq_seccion, arq_interior, arq_calle, pais_natural, pais_aereo, pais_habitado, esc_acontecimiento, esc_politica, esc_transformacion, esc_crisis, bat_panoramica, bat_primera_linea, bat_comandantes, bat_terreno, vida_familiar, vida_oficios, vida_comercio, vida_alimentacion, vida_ocio, vida_agricultura, rel_dioses, rel_panteon, rel_rituales, rel_sacerdotes, rel_mitos, rel_objetos, rel_funerarias, inv_individual, inv_uso, inv_despiece, inv_evolucion, inv_fabricacion, inv_ciencia, inv_escritura]
         default: guerreros
       ids:
         description: "Obligatorio en modo muestras (máximo 3, separados por comas): nombre de la ficha sin .txt en la carpeta del perfil (p. ej. guerrero-sumerio, zigurat-de-ur). En «fichas», ids de catalog.json"
@@ -58,7 +58,7 @@ concurrency:
 jobs:
   generar:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 180
     env:
       RAMA_REVISION: imagenes-revision
       RAMA_PRINCIPAL: ${{ github.event.repository.default_branch }}
@@ -108,6 +108,16 @@ jobs:
         run: |
           extra=()
           if [ "$IN_SIM" = "true" ]; then extra+=(--simulacion); fi
+          if [ "$IN_PERFIL" = "civilizacion-completa" ]; then
+            # Orden única por civilización (herramientas/civilizaciones/generar_civilizacion.py):
+            # civilización en «civilizacion», confirmación GENERAR en «reemplazar».
+            sudo apt-get install -y -qq tesseract-ocr >/dev/null || true
+            python herramientas/civilizaciones/comprobar_civilizacion.py "$IN_CIV" --gasto "$RUNNER_TEMP/revision/revision/gasto.json"
+            python herramientas/imagenes/presupuesto.py --gasto "$RUNNER_TEMP/revision/revision/gasto.json" --civ "$IN_CIV"
+            python herramientas/civilizaciones/generar_civilizacion.py "$IN_CIV" --revision "$RUNNER_TEMP/revision" \
+              --confirmar "$IN_REEMPLAZAR" "${extra[@]}"
+            exit 0
+          fi
           python herramientas/imagenes/generar.py \
             --perfil "$IN_PERFIL" --ids "$IN_IDS" --civilizacion "$IN_CIV" --epoca "$IN_EPOCA" --categoria "$IN_CAT" \
             --max "$IN_MAX" --presupuesto "$IN_PRESU" --calidad "$IN_CALIDAD" \
@@ -118,7 +128,9 @@ jobs:
         if: ${{ !inputs.simulacion && always() }}
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bash herramientas/imagenes/subir_originales.sh pruebas
+          IN_PERFIL: ${{ inputs.perfil }}
+          IN_CIV: ${{ inputs.civilizacion }}
+        run: bash herramientas/imagenes/subir_originales.sh "$([ "$IN_PERFIL" = civilizacion-completa ] && echo "$IN_CIV" || echo pruebas)"
 
       - name: Copia descargable de las imágenes nuevas
         if: ${{ !inputs.simulacion && always() }}
