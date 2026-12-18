@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 5.6068,
-   "imagenes": 80
+   "usd": 5.6861,
+   "imagenes": 81
   }
  },
  "historial": [
@@ -1527,6 +1527,29 @@
    "fecha": "2026-12-18T04:32:24Z",
    "perfil": "esc_transformacion",
    "id": "fundacion-de-habuba-kabira",
+   "usd": 0.0793,
+   "usage": {
+    "input_tokens": 798,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 798
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3309
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:33:16Z",
+   "perfil": "esc_acontecimiento",
+   "id": "sargon-y-lugalzagesi",
    "usd": 0.0793,
    "usage": {
     "input_tokens": 798,

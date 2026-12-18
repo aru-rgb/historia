@@ -19,5 +19,25 @@
   "fecha": "2026-12-17T07:40:02Z",
   "kb": 770.5,
   "fecha_revision": "2026-12-17T07:44:58Z"
+ },
+ "sargon-y-lugalzagesi": {
+  "estado": "pendiente",
+  "titulo": "Sargón de Acad lleva cautivo a Lugalzagesi a Nippur",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/esc-acontecimiento/sargon-y-lugalzagesi.webp",
+  "mini": "img/esc-acontecimiento/sargon-y-lugalzagesi-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "desplazada",
+  "prompt_sha": "4f019ece819d6c26",
+  "coste_usd": 0.0793,
+  "fecha": "2026-12-18T04:33:16Z",
+  "kb": 578.3
  }
 }
