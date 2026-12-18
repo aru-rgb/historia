@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 6.4549,
-   "imagenes": 91
+   "usd": 6.5022,
+   "imagenes": 92
   }
  },
  "historial": [
@@ -1793,6 +1793,29 @@
      "text_tokens": 0
     },
     "total_tokens": 4764
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:42:39Z",
+   "perfil": "vida_familiar",
+   "id": "casa-de-ur-manana",
+   "usd": 0.0473,
+   "usage": {
+    "input_tokens": 974,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 974
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2387
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
