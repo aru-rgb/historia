@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 6.5968,
-   "imagenes": 94
+   "usd": 6.6439,
+   "imagenes": 95
   }
  },
  "historial": [
@@ -1862,6 +1862,29 @@
      "text_tokens": 0
     },
     "total_tokens": 2297
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:44:46Z",
+   "perfil": "arq_interior",
+   "id": "casa-de-ur-paleobabilonica",
+   "usd": 0.0471,
+   "usage": {
+    "input_tokens": 939,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 939
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2352
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
