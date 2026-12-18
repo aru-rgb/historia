@@ -1,26 +1,49 @@
 {
-  "barco-de-gokstad": {
-    "estado": "validada",
-    "titulo": "Despiece del barco vikingo de Gokstad",
-    "categoria": "sujeto",
-    "epoca": null,
-    "archivo": "img/despiece/barco-de-gokstad.webp",
-    "mini": "img/despiece/barco-de-gokstad-mini.webp",
-    "fondo": {
-      "medido": "#EABF8F",
-      "final": "#E9C89B"
-    },
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "complejidad": "high",
-    "tamano": "1920x1280",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "prompt_sha": "dd74d6d68bc230a8",
-    "coste_usd": 0.1097,
-    "fecha": "2026-12-17T18:35:47Z",
-    "kb": 328.3,
-    "fecha_revision": "2026-12-17T18:41:44Z"
-  }
+ "barco-de-gokstad": {
+  "estado": "validada",
+  "titulo": "Despiece del barco vikingo de Gokstad",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/despiece/barco-de-gokstad.webp",
+  "mini": "img/despiece/barco-de-gokstad-mini.webp",
+  "fondo": {
+   "medido": "#EABF8F",
+   "final": "#E9C89B"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "dd74d6d68bc230a8",
+  "coste_usd": 0.1097,
+  "fecha": "2026-12-17T18:35:47Z",
+  "kb": 328.3,
+  "fecha_revision": "2026-12-17T18:41:44Z"
+ },
+ "carro-de-guerra-sumerio": {
+  "estado": "pendiente",
+  "titulo": "Despiece del carro de guerra sumerio",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/despiece/carro-de-guerra-sumerio.webp",
+  "mini": "img/despiece/carro-de-guerra-sumerio-mini.webp",
+  "fondo": {
+   "medido": "#ECC293",
+   "final": "#E9C89F"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "bd6fbcbb824a8407",
+  "coste_usd": 0.1084,
+  "fecha": "2026-12-18T04:40:24Z",
+  "kb": 267.0
+ }
 }
