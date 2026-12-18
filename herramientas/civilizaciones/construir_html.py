@@ -85,6 +85,7 @@ figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:4
 .ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
 .ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
 .ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+.hoja .box{background:#F6E8D3}.hoja .sm-tab{background:#F8EEDF}.hoja .sm-tab tr:nth-child(even) td{background:#F2E2CB}.hoja .sm-sum div{background:#F6E8D3}
 .ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
 </style>"""
 
@@ -255,14 +256,13 @@ def construir(civ: str, idioma: str, pendientes: bool) -> str:
     if (d / "escudo.html").exists():
         partes.append((d / "escudo.html").read_text(encoding="utf-8"))
     indice = json_de(Path(__file__).resolve().parent / "indice_comun.json")
-    n_ap = 0
     for parte in indice["partes"]:
         aps = [a for a in ficha["apartados"] if a.get("parte") == parte["id"]]
         rot = f'{parte["num"]}. {tx(parte["titulo"], idioma)}'
         for k, a in enumerate(aps):
-            # cada apartado con su propio fondo: tonos suaves de igual luminosidad, tono distinto en cada uno
-            fondo, acento = color_apartado(n_ap)
-            n_ap += 1
+            # interior: el mismo beige pergamino de las láminas (#E9C8A1) en todos los apartados;
+            # los títulos llevan el color de su parte para distinguirse
+            fondo, acento = FONDO_INTERIOR, parte["hc"]
             partes.append(f'<section class="hoja" data-blk="{escape(rot)}" data-c="{parte["c"]}" '
                           f'style="--h:{fondo};--hc:{acento}">' + (f'\n<span class="hb">{escape(rot)}</span>' if k == 0 else ""))
             partes += apartado(a)
@@ -280,15 +280,7 @@ def construir(civ: str, idioma: str, pendientes: bool) -> str:
     return html
 
 
-def color_apartado(i: int) -> tuple[str, str]:
-    """Fondo suave y color de acento del apartado i: el tono avanza por el ángulo áureo (137,5°), así dos apartados
-    seguidos nunca se parecen; saturación y luminosidad fijas para que todos los fondos sean igual de suaves."""
-    import colorsys
-    h = ((i * 137.508) + 42) % 360 / 360
-    f = colorsys.hls_to_rgb(h, 0.935, 0.60)
-    c = colorsys.hls_to_rgb(h, 0.36, 0.55)
-    hx = lambda t: "#" + "".join(f"{round(v * 255):02X}" for v in t)
-    return hx(f), hx(c)
+FONDO_INTERIOR = "#E9C8A1"   # el pergamino del manual de identidad visual
 
 
 def numeracion(civ: str) -> dict:

@@ -259,7 +259,7 @@ def fases(d: dict, idioma: str = "es") -> str:
             if mk["tipo"] == "batalla":
                 o.append(f'<g transform="translate({mx:.1f} {my:.1f})"><circle r="10" fill="#fff" stroke="#1C1B19" stroke-width="1.4"/>'
                          f'<path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#B3261E" stroke-width="2.4" stroke-linecap="round"/></g>')
-            else:
+            elif mk["tipo"] == "estela":
                 o.append(f'<rect x="{mx - 4:.1f}" y="{my - 11:.1f}" width="8" height="16" rx="3" fill="#5B564C" stroke="#fff" stroke-width="1.5"/>')
         for n in f.get("ciudades", []):
             cx, cy = P(*d["ciudades"][n])
