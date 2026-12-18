@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 8.0503,
-   "imagenes": 113
+   "usd": 8.0982,
+   "imagenes": 114
   }
  },
  "historial": [
@@ -2303,6 +2303,29 @@
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
    "regeneracion": true,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T14:25:02Z",
+   "perfil": "vida_agricultura",
+   "id": "lecheria-de-tell-al-ubaid",
+   "usd": 0.0479,
+   "usage": {
+    "input_tokens": 1096,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 1096
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2509
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
    "civilizacion": "sumer"
   }
  ]
