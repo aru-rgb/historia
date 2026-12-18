@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 5.3258,
-   "imagenes": 76
+   "usd": 5.3738,
+   "imagenes": 77
   }
  },
  "historial": [
@@ -1448,6 +1448,29 @@
      "text_tokens": 0
     },
     "total_tokens": 2351
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:29:24Z",
+   "perfil": "pais_habitado",
+   "id": "baja-mesopotamia",
+   "usd": 0.048,
+   "usage": {
+    "input_tokens": 1119,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 1119
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2532
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",

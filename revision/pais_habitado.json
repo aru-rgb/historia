@@ -1,21 +1,39 @@
 {
-  "valle-sagrado-inca": {
-    "estado": "validada",
-    "titulo": "El valle del Urubamba en época inca (c. 1500)",
-    "categoria": "sujeto",
-    "epoca": null,
-    "archivo": "img/pais-habitado/valle-sagrado-inca.webp",
-    "mini": "img/pais-habitado/valle-sagrado-inca-mini.webp",
-    "fondo": null,
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "complejidad": "high",
-    "tamano": "2048x1152",
-    "referencias": [],
-    "prompt_sha": "fb0c4967e509a4bd",
-    "coste_usd": 0.0456,
-    "fecha": "2026-12-17T17:16:45Z",
-    "kb": 1039.8,
-    "fecha_revision": "2026-12-17T18:36:50Z"
-  }
+ "valle-sagrado-inca": {
+  "estado": "validada",
+  "titulo": "El valle del Urubamba en época inca (c. 1500)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/pais-habitado/valle-sagrado-inca.webp",
+  "mini": "img/pais-habitado/valle-sagrado-inca-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "prompt_sha": "fb0c4967e509a4bd",
+  "coste_usd": 0.0456,
+  "fecha": "2026-12-17T17:16:45Z",
+  "kb": 1039.8,
+  "fecha_revision": "2026-12-17T18:36:50Z"
+ },
+ "baja-mesopotamia": {
+  "estado": "pendiente",
+  "titulo": "Campos y marismas de Sumer",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/pais-habitado/baja-mesopotamia.webp",
+  "mini": "img/pais-habitado/baja-mesopotamia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "prompt_sha": "8204b7c4dfafd6fc",
+  "coste_usd": 0.048,
+  "fecha": "2026-12-18T04:29:24Z",
+  "kb": 679.9
+ }
 }
