@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 6.3156,
-   "imagenes": 89
+   "usd": 6.3637,
+   "imagenes": 90
   }
  },
  "historial": [
@@ -1747,6 +1747,29 @@
      "text_tokens": 0
     },
     "total_tokens": 5420
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:41:07Z",
+   "perfil": "esc_politica",
+   "id": "juramento-de-umma",
+   "usd": 0.0481,
+   "usage": {
+    "input_tokens": 1143,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 1143
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2556
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
