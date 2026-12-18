@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 6.3637,
-   "imagenes": 90
+   "usd": 6.4549,
+   "imagenes": 91
   }
  },
  "historial": [
@@ -1770,6 +1770,29 @@
      "text_tokens": 0
     },
     "total_tokens": 2556
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:41:58Z",
+   "perfil": "inv_fabricacion",
+   "id": "tablilla-de-arcilla",
+   "usd": 0.0912,
+   "usage": {
+    "input_tokens": 2253,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 717
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 4764
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",

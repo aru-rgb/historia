@@ -1,34 +1,65 @@
 {
-  "papel-en-china": {
-    "estado": "validada",
-    "titulo": "Cómo se hacía el papel en China (según el Tiangong Kaiwu, 1637)",
-    "categoria": "sujeto",
-    "epoca": null,
-    "archivo": "img/inv-fabricacion/papel-en-china.webp",
-    "mini": "img/inv-fabricacion/papel-en-china-mini.webp",
-    "fondo": {
-      "medido": "#E8C093",
-      "final": "#E9C89F"
-    },
-    "rotulos": [
-      "1 · Remojar y machacar el bambú",
-      "2 · Cocer con cal",
-      "3 · Formar la hoja",
-      "4 · Prensar",
-      "5 · Secar en el muro caliente"
-    ],
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "complejidad": "high",
-    "tamano": "2048x1152",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "documentacion": "documentado",
-    "prompt_sha": "9a704e3c857a33d2",
-    "coste_usd": 0.0915,
-    "fecha": "2026-12-17T18:10:30Z",
-    "kb": 351.9,
-    "fecha_revision": "2026-12-17T18:36:51Z"
-  }
+ "papel-en-china": {
+  "estado": "validada",
+  "titulo": "Cómo se hacía el papel en China (según el Tiangong Kaiwu, 1637)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/inv-fabricacion/papel-en-china.webp",
+  "mini": "img/inv-fabricacion/papel-en-china-mini.webp",
+  "fondo": {
+   "medido": "#E8C093",
+   "final": "#E9C89F"
+  },
+  "rotulos": [
+   "1 · Remojar y machacar el bambú",
+   "2 · Cocer con cal",
+   "3 · Formar la hoja",
+   "4 · Prensar",
+   "5 · Secar en el muro caliente"
+  ],
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "documentacion": "documentado",
+  "prompt_sha": "9a704e3c857a33d2",
+  "coste_usd": 0.0915,
+  "fecha": "2026-12-17T18:10:30Z",
+  "kb": 351.9,
+  "fecha_revision": "2026-12-17T18:36:51Z"
+ },
+ "tablilla-de-arcilla": {
+  "estado": "pendiente",
+  "titulo": "Cómo se hacía una tablilla de arcilla",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/inv-fabricacion/tablilla-de-arcilla.webp",
+  "mini": "img/inv-fabricacion/tablilla-de-arcilla-mini.webp",
+  "fondo": {
+   "medido": "#E8BF8F",
+   "final": "#E9C89A"
+  },
+  "rotulos": [
+   "1 · Preparar la arcilla",
+   "2 · Dar forma",
+   "3 · Cortar el cálamo",
+   "4 · Escribir",
+   "5 · Secar y archivar"
+  ],
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "documentacion": "mixto",
+  "prompt_sha": "15dfcd4a496aaf4b",
+  "coste_usd": 0.0912,
+  "fecha": "2026-12-18T04:41:58Z",
+  "kb": 327.3
+ }
 }
