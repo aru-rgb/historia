@@ -23,6 +23,7 @@ from html import escape
 from pathlib import Path
 
 import capa_svg
+import esquemas
 
 RAIZ = Path(__file__).resolve().parents[2]
 IMG = RAIZ / "herramientas" / "imagenes"
@@ -53,6 +54,8 @@ T = {
                  "ca": "Representació d'un relat mitològic, generada amb IA: no mostra fets històrics.",
                  "fr": "Représentation d'un récit mythologique, générée par IA : elle ne montre pas des faits historiques."},
     },
+    "esquema": {"es": "Esquema dibujado para HISTORIA con datos de las fuentes citadas.", "en": "Diagram drawn for HISTORIA from the cited sources.",
+                "ca": "Esquema dibuixat per a HISTORIA amb dades de les fonts citades.", "fr": "Schéma dessiné pour HISTORIA d'après les sources citées."},
     "figura": {"es": "Figura", "en": "Figure", "ca": "Figura", "fr": "Figure"},
     "fuente": {"es": "Fuentes", "en": "Sources", "ca": "Fonts", "fr": "Sources"},
     "ampliar": {"es": "Ampliar imagen", "en": "Enlarge image", "ca": "Amplia la imatge", "fr": "Agrandir l'image"},
@@ -64,8 +67,8 @@ T = {
 }
 
 CSS = """<style>
-figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}
-@media (max-width:760px){figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
 .ia .ia-m{position:relative;width:100%}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
 .ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
 .ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
@@ -81,6 +84,7 @@ figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:4
 .ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
 .ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
 .ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
 </style>"""
 
@@ -102,13 +106,13 @@ def variantes(r, w_info, alm):
     return sorted(srcset, key=lambda x: x[1])
 
 
-def figura(r: dict, web: dict, cfg: dict, idioma: str, pendientes: bool, num: int = 0, lado: str = "") -> str:
+def figura(r: dict, web: dict, cfg: dict, idioma: str, pendientes: bool, lado: str = "") -> str:
     """Figura enciclopédica: número, imagen con rótulos traducibles en SVG, ampliación sin JavaScript
     (<details>: los documentos se cargan con innerHTML y la web usa el # para navegar) y pie completo."""
     alm = cfg["almacenamiento"]
     titulo = tx(r.get("titulo", r["ficha"]), idioma)
     desc = tx(r.get("descripcion", ""), idioma)
-    etiqueta = f'{tx(T["figura"], idioma)} {num}.' if num else ""
+    etiqueta = f'{tx(T["figura"], idioma)} @@N:{r["id"]}@@.'
     w_info = web.get(r["id"])
     if not w_info:
         if not pendientes:
@@ -152,13 +156,45 @@ def figura(r: dict, web: dict, cfg: dict, idioma: str, pendientes: bool, num: in
             f'{fuentes}<span class="ia-av">{escape(aviso)}</span>{rigor}{sr}</figcaption></figure>')
 
 
+def figura_libre(fid: str, cuerpo: str, ar: float, titulo: str, desc: str, fuentes: str, aviso: str, idioma: str,
+                 clase: str = "", zoom: str | None = None) -> str:
+    """Foto real o esquema dibujado por código (mapa, línea del tiempo): mismo pie y misma ampliación."""
+    et = f'{tx(T["figura"], idioma)} @@N:{fid}@@.'
+    fu = f'<span class="ia-fu">{escape(tx(T["fuente"], idioma))}: {fuentes}</span>' if fuentes else ""
+    av = f'<span class="ia-av ia-av-no">{escape(aviso)}</span>' if aviso else ""
+    z = zoom if zoom is not None else cuerpo
+    return (f'<figure class="ia{(" " + clase) if clase else ""}" id="{fid}" style="--ar:{ar:.4f}"><details>'
+            f'<summary title="{escape(tx(T["ampliar"], idioma))}" aria-label="{escape(tx(T["ampliar"], idioma))}: {escape(titulo)}">'
+            f'<div class="ia-m">{cuerpo}</div><span class="ia-lupa" aria-hidden="true">+</span></summary>'
+            f'<div class="ia-zv" role="dialog" aria-label="{escape(titulo)}"><div class="ia-m">{z}</div></div></details>'
+            f'<figcaption><span class="ia-n">{escape(et)}</span><b>{escape(titulo)}</b>. {desc}{fu}{av}</figcaption></figure>')
+
+
+def foto(f: dict, idioma: str) -> str:
+    """f: {"id", "archivo", "ancho", "alto", "titulo", "pie", "credito"} · fotos reales con licencia libre."""
+    img = (f'<img src="{escape(f["archivo"])}" width="{f["ancho"]}" height="{f["alto"]}" loading="lazy" decoding="async" '
+           f'alt="{escape(tx(f["titulo"], idioma))}">')
+    return figura_libre(f["id"], img, f["ancho"] / f["alto"], tx(f["titulo"], idioma), tx(f["pie"], idioma),
+                        tx(f.get("fuentes"), idioma) or "", tx(f["credito"], idioma), idioma, f.get("clase", ""))
+
+
+def esquema(e: dict, civ: str, idioma: str) -> str:
+    """e: {"id", "archivo" (HTML con un <svg> dibujado por código), "ar", "titulo", "pie", "fuentes"}."""
+    if e.get("tipo") == "linea_tiempo":
+        svg = esquemas.linea_tiempo(e["datos"], idioma)
+    else:
+        svg = (RAIZ / "civilizaciones" / civ / e["archivo"]).read_text(encoding="utf-8")
+    return figura_libre(e["id"], svg, e["ar"], tx(e["titulo"], idioma), tx(e["pie"], idioma),
+                        tx(e.get("fuentes"), idioma) or "", tx(T["esquema"], idioma), idioma, e.get("clase", ""))
+
+
 MARCA = re.compile(r"<\?fig\s+([\w-]+)\s*\?>")
 
 
-def repartir(texto: str, figs: list[tuple[str, str]]) -> str:
+def repartir(texto: str, figs: list[tuple[str, str]], extra: dict | None = None) -> str:
     """Coloca las figuras entre los párrafos. Primero las marcas <?fig id?> que ponga el texto; las que
     no tengan marca se reparten a intervalos regulares tras los párrafos, nunca antes del primero."""
-    html_fig = dict(figs)
+    html_fig = dict(extra or {}); html_fig.update(dict(figs))
     usadas = set()
     def poner(m):
         usadas.add(m.group(1))
@@ -183,38 +219,62 @@ def repartir(texto: str, figs: list[tuple[str, str]]) -> str:
 
 def construir(civ: str, idioma: str, pendientes: bool) -> str:
     cfg = json_de(IMG / "config.json")
-    ficha = json_de(RAIZ / "civilizaciones" / civ / "ficha.json")
-    plan = json_de(RAIZ / "civilizaciones" / civ / "imagenes.json")
-    web = json_de(RAIZ / "civilizaciones" / civ / "web.json", {"recursos": {}})["recursos"]
+    d = RAIZ / "civilizaciones" / civ
+    ficha = json_de(d / "ficha.json")
+    plan = json_de(d / "imagenes.json")
+    web = json_de(d / "web.json", {"recursos": {}})["recursos"]
     rs = sorted(plan["recursos"], key=lambda r: r.get("orden", 0))
+    extra = {f["id"]: foto(f, idioma) for f in ficha.get("fotos", [])}
+    extra.update({e["id"]: esquema(e, civ, idioma) for e in ficha.get("esquemas", [])})
     pend = f'<p class="ia-pt">{escape(tx(T["pendiente_texto"], idioma))}</p>'
-    num, lado = [0], ["izq"]
-    def figs_de(a_id, s_id, texto):
+    def figs_de(a_id, s_id):
         out = []
         for r in rs:
             if r["apartado"] != a_id or (r.get("subapartado") or None) != s_id:
                 continue
             w = web.get(r["id"])
             vertical = bool(w) and w["ancho"] / w["alto"] < 1.15 and not r.get("ancho_completo")
-            l = ""
-            if vertical:
-                l = "med"   # el texto nunca rodea una imagen: los retratos van aparte, centrados
-            num[0] += 1
-            out.append((r["id"], figura(r, web, cfg, idioma, pendientes, num[0], l)))
+            out.append((r["id"], figura(r, web, cfg, idioma, pendientes, "med" if vertical else "")))
         return [f for f in out if f[1]]
-    partes = [CSS, f'<h1>{escape(tx(ficha["nombre_largo"], idioma))}</h1>']
-    for a in ficha["apartados"]:
-        partes.append(f'<h2 id="{a["id"]}">{escape(tx(a["titulo"], idioma))}</h2>')
+    def apartado(a):
         t = tx(a.get("texto"), idioma)
-        partes.append(repartir(t or pend, figs_de(a["id"], None, t)))
-        partes.append('<div class="ia-fin"></div>')
-        for s in a["subapartados"]:
-            partes.append(f'<h3 id="{s["id"]}">{escape(tx(s["titulo"], idioma))}</h3>')
-            t = tx(s.get("texto"), idioma)
-            partes.append(repartir(t or pend, figs_de(a["id"], s["id"], t)))
-            partes.append('<div class="ia-fin"></div>')
-        partes.append('<div class="ia-fin"></div>')
-    return "\n".join(p for p in partes if p) + "\n"
+        num = f'{a["num"]} ' if a.get("num") else ""
+        h = [f'<h2 id="{a["id"]}">{escape(num + tx(a["titulo"], idioma))}</h2>', repartir(t or pend, figs_de(a["id"], None), extra)]
+        for s_ in a["subapartados"]:
+            t = tx(s_.get("texto"), idioma)
+            h += [f'<h3 id="{s_["id"]}">{escape(tx(s_["titulo"], idioma))}</h3>', repartir(t or pend, figs_de(a["id"], s_["id"]), extra)]
+        return h
+    partes = [CSS]
+    if (d / "escudo.html").exists():
+        partes.append((d / "escudo.html").read_text(encoding="utf-8"))
+    indice = json_de(Path(__file__).resolve().parent / "indice_comun.json")
+    for parte in indice["partes"]:
+        aps = [a for a in ficha["apartados"] if a.get("parte") == parte["id"]]
+        if not aps:
+            continue
+        rot = f'{parte["num"]}. {tx(parte["titulo"], idioma)}'
+        partes.append(f'<section class="hoja" data-blk="{escape(rot)}" data-c="{parte["c"]}" '
+                      f'style="--h:{parte["h"]};--hc:{parte["hc"]}">\n<span class="hb">{escape(rot)}</span>')
+        for a in aps:
+            partes += apartado(a)
+        partes.append("</section>")
+    html = "\n".join(p for p in partes if p) + "\n"
+    # numeración de las figuras en el orden en que aparecen y referencias <?ref id?> → «fig. N»
+    orden = []
+    for fid in re.findall(r"@@N:([\w-]+)@@", html):
+        if fid not in orden:
+            orden.append(fid)
+    num = {f: i for i, f in enumerate(orden, 1)}
+    html = re.sub(r"@@N:([\w-]+)@@", lambda m: str(num[m.group(1)]), html)
+    html = re.sub(r"<\?ref\s+([\w-]+)\s*\?>", lambda m: f'<span class="ia-ref">fig. {num.get(m.group(1), "?")}</span>'
+                  if m.group(1) in num else "", html)
+    return html
+
+
+def numeracion(civ: str) -> dict:
+    """Número de cada figura tal como sale en el documento (para la guía de redacción)."""
+    html = construir(civ, "es", True)
+    return {m.group(1): int(m.group(2)) for m in re.finditer(r'<figure[^>]*id="([\w-]+)".*?class="ia-n">[^<]*? (\d+)\.', html, re.S)}
 
 
 def main():
@@ -231,11 +291,20 @@ def main():
         destino = RAIZ / "vista-previa" / "docs" / f"{a.civ}{'' if a.idioma == 'es' else '-' + a.idioma}.html"
         vista = destino.with_name(destino.stem + "-vista.html")
         destino.parent.mkdir(parents=True, exist_ok=True)
-        # página completa para mirarla en local: las imágenes se leen de vista-previa/web/
-        pagina = html.replace(f'{cfg["almacenamiento"]["base_url"]}{a.civ}/', f'../web/{a.civ}/').replace(' loading="lazy"', '').replace(' decoding="async"', '')
-        vista.write_text('<!doctype html><html lang="' + a.idioma + '"><meta charset="utf-8"><title>Vista previa</title>'
-                         '<style>body{max-width:960px;margin:40px auto;padding:0 20px;font:16px/1.6 Inter,system-ui,sans-serif;'
-                         'background:#FBF8F1;color:#1C1B19}h2{margin-top:56px}</style><body>' + pagina + "</body></html>",
+        # página completa para mirarla en local, con los estilos reales de la web; las imágenes salen de vista-previa/web/
+        estilos = ""
+        try:
+            idx = subprocess.run(["git", "show", "origin/main:index.html"], cwd=RAIZ, capture_output=True, text=True, check=True).stdout
+            estilos = "".join(re.findall(r"<style[^>]*>.*?</style>", idx, re.S))
+        except Exception:
+            pass
+        pagina = (html.replace(f'{cfg["almacenamiento"]["base_url"]}{a.civ}/', f'../web/{a.civ}/')
+                  .replace(' loading="lazy"', '').replace(' decoding="async"', '').replace('src="img/', 'src="../../img/')
+                  .replace('href="img/', 'href="../../img/'))
+        vista.write_text('<!doctype html><html lang="' + a.idioma + '"><meta charset="utf-8"><title>Vista previa</title>' + estilos +
+                         '<style>body{background:#E9ECF1;margin:0}.vp{max-width:900px;margin:30px auto}[data-escudo]{display:none}</style>'
+                         '<body><div class="vp" style="--cc:#2F6AD8;--cd:#2F6AD8;--gold:#F5C451;--line:#D5DAE2;--ink:#1C1B19">'
+                         '<article class="page"><div class="bd" id="body">' + pagina + "</div></article></div></body></html>",
                          encoding="utf-8")
     destino.parent.mkdir(parents=True, exist_ok=True)
     destino.write_text(html, encoding="utf-8")

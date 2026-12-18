@@ -1,5 +1,5 @@
 {
-  "_nota": "Archivo de civilización de HISTORIA. Lo redacta Claude con fuentes históricas fiables siguiendo el índice común de 24 apartados. El HTML se genera con herramientas/civilizaciones/construir_html.py a partir de este archivo y de imagenes.json. Los textos (campo «texto», en HTML sencillo) se redactan en una fase posterior; mientras «texto» sea null el apartado sale como «en preparación».",
+  "_nota": "Archivo de civilización de HISTORIA. Sigue el índice común de herramientas/civilizaciones/indice_comun.json (8 partes, 39 apartados). El texto de cada apartado va en «texto», en HTML sencillo, con sus propios <h3>; las figuras se colocan con <?fig id?> y se citan con <?ref id?>. El HTML lo genera construir_html.py.",
   "esquema": 1,
   "id": "sumer",
   "catalogo_id": "sumer",
@@ -28,365 +28,352 @@
   },
   "apartados": [
     {
-      "id": "ficha-rapida",
-      "titulo": "Ficha rápida",
-      "admite_imagenes": false,
-      "texto": null,
+      "id": "de-un-vistazo",
+      "num": "1.1",
+      "parte": "introduccion",
+      "titulo": "De un vistazo",
+      "admite_imagenes": true,
+      "texto": "<h3 id=\"ficha-rapida\">Ficha rápida</h3>\n<p class=\"sm-lead\">Entre el 4000 y el 2000 a. C., en la llanura aluvial del sur de Irak, los sumerios levantaron algunas de las primeras ciudades del mundo, desarrollaron la escritura cuneiforme y crearon instituciones —templos, palacios, archivos, escuelas, leyes escritas— que heredaron todos los pueblos de Mesopotamia durante los tres milenios siguientes.</p>\n<div class=\"box\" style=\"border-top-color:#B8862A\"><dl class=\"sm-ficha\">\n<dt>Nombre propio</dt><dd>Su país era <i>ki-en-gi</i> (leído también <i>kengir</i>) o, simplemente, <i>kalam</i>, «el país». Ellos se llamaban <i>saĝ gíg-ga</i>, «los de cabeza negra». «Sumer» viene del acadio <i>Šumerum</i>, el nombre que les daban sus vecinos del norte, de lengua semítica.</dd>\n<dt>Cronología</dt><dd>c. 4000 – 2004 a. C., del periodo de Uruk a la caída de Ur. Antecedente directo: la cultura de El Obeid (c. 6500 – 4000 a. C.). Las fechas siguen la cronología media; antes del 2900 a. C. proceden del radiocarbono y tienen márgenes de un siglo o más.</dd>\n<dt>Territorio</dt><dd>Baja Mesopotamia, en el sur del actual Irak: la llanura del Tigris y el Éufrates desde la zona de Nippur hasta el golfo Pérsico, unos 200 km de norte a sur. Al norte limitaba con el país de Acad; al este, con Elam.</dd>\n<dt>Clima y recursos</dt><dd>Árido (menos de 200 mm de lluvia al año) y muy caluroso en verano. Tierra muy fértil cuando se riega, con arcilla, cañas, palmeras y pesca abundantes. No tenía piedra, madera de construcción ni metales.</dd>\n<dt>Ciudades principales</dt><dd>Eridu, Ur, Uruk, Larsa, Lagash y Girsu, Umma, Shuruppak, Adab, Isin y Nippur, el gran centro religioso. Más al norte, Kish.</dd>\n<dt>Organización política</dt><dd>Ciudades-estado independientes, cada una bajo la protección de su dios. Sus gobernantes llevaban los títulos de <i>en</i>, <i>ensi</i> o <i>lugal</i>. Hubo unificaciones breves: Lugalzagesi (c. 2350 a. C.), el Imperio acadio (2334 – 2154 a. C.) y la III dinastía de Ur (2112 – 2004 a. C.).</dd>\n<dt>Población</dt><dd>Hacia el 2900 a. C., Uruk ocupaba unas 550 hectáreas dentro de su muralla de unos 9 km, con quizá entre 40.000 y 80.000 habitantes (las estimaciones varían mucho). No hay cifras fiables para el conjunto del país.</dd>\n<dt>Lengua</dt><dd>Sumerio, una lengua aislada, sin parientes conocidos. Convivió desde muy pronto con el acadio, de la familia semítica. Dejó de hablarse en algún momento entre el 2000 y el 1700 a. C. (la fecha se discute), pero siguió usándose como lengua religiosa y de estudio hasta los últimos siglos antes de Cristo.</dd>\n<dt>Escritura</dt><dd>Cuneiforme, trazada con un cálamo sobre tablillas de arcilla. Los primeros textos datan de c. 3350 – 3200 a. C. (nivel IV de Uruk).</dd>\n<dt>Economía</dt><dd>Agricultura de regadío (sobre todo cebada), palmera datilera, ganado ovino para lana, y pesca y caza en las marismas. La organizaban grandes instituciones (templos y palacio) junto a familias y mercaderes. Comerciaban a larga distancia por el golfo.</dd>\n<dt>Religión</dt><dd>Politeísta, con un dios protector en cada ciudad: Enlil en Nippur, Enki en Eridu, Inanna y An en Uruk, Nanna en Ur, Utu en Larsa.</dd>\n<dt>Aportaciones</dt><dd>Escritura y archivos, vida urbana, cálculo en base 60 (de ahí los 60 minutos y los 360 grados), la colección de leyes más antigua conservada (la de Ur-Nammu, c. 2100 a. C.) y la primera literatura escrita, como los poemas de Gilgamesh.</dd>\n<dt>Antes y después</dt><dd>Antes: las aldeas de El Obeid. Después: los reinos amorreos de Isin, Larsa y Babilonia, que conservaron el sumerio como lengua de cultura.</dd>\n<dt>Escudo</dt><dd>Los sumerios no usaban heráldica. El escudo de la portada es simbólico, creado para HISTORIA: la estrella de ocho puntas (signo cuneiforme de lo divino), el zigurat y los dos ríos.</dd>\n</dl></div>\n<h3 id=\"mapa-de-situacion\">Mapa de situación</h3>\n<p>Sumer ocupaba una franja de llanura en el extremo sur de Mesopotamia, entre el país de Acad al norte, Elam al este y el golfo al sur. El mapa muestra los ríos actuales. En época sumeria, el Éufrates pasaba junto a Nippur, Uruk y Ur, y la costa estaba más al norte (línea discontinua, aproximada).</p>\n<?fig sumer-mapa?>\n<h3 id=\"linea-del-tiempo\">Línea del tiempo</h3>\n<p>La época anterior a las ciudades se dibuja comprimida, porque duró más que todas las demás juntas. La tabla explica qué define cada periodo; el resto del documento usa constantemente estos nombres.</p>\n<?fig sumer-linea-tiempo?>\n<table class=\"sm-tab\"><thead><tr><th>Periodo</th><th>Fechas aproximadas</th><th>Qué lo define</th></tr></thead><tbody>\n<tr><td><b>El Obeid</b></td><td>c. 6500 – 4000 a. C.</td><td>Aldeas de agricultores y pescadores, cerámica pintada y primeros santuarios, como los de Eridu. Es el antecedente de Sumer (<?ref sumer-04?>).</td></tr>\n<tr><td><b>Uruk</b></td><td>c. 4000 – 3100 a. C.</td><td>Nacen las ciudades. Uruk se convierte probablemente en la mayor del mundo, con templos monumentales, sellos cilíndricos y, hacia el 3300 a. C., la escritura. Funda colonias hasta Siria (<?ref sumer-05?>, <?ref sumer-06?>).</td></tr>\n<tr><td><b>Yemdet Nasr</b></td><td>c. 3100 – 2900 a. C.</td><td>Transición. La escritura y la administración se extienden a otras ciudades y las colonias del norte se abandonan.</td></tr>\n<tr><td><b>Dinástico Arcaico</b></td><td>c. 2900 – 2334 a. C.</td><td>Ciudades-estado amuralladas con reyes y ejércitos, como en la guerra entre Lagash y Umma. Es la época del Cementerio Real de Ur y de los primeros textos literarios (<?ref sumer-07?>).</td></tr>\n<tr><td><b>Imperio acadio</b></td><td>2334 – 2154 a. C.</td><td>Sargón de Acad y sus sucesores, de lengua acadia, gobiernan Sumer y buena parte de Mesopotamia (<?ref sumer-08?>).</td></tr>\n<tr><td><b>Gutis y Lagash II</b></td><td>c. 2154 – 2112 a. C.</td><td>Hundimiento de Acad y vuelta a la fragmentación. En Lagash gobierna Gudea.</td></tr>\n<tr><td><b>III dinastía de Ur</b></td><td>2112 – 2004 a. C.</td><td>Último estado sumerio, muy centralizado y burocrático, con los grandes zigurats. Termina con el saqueo de Ur por Elam (<?ref sumer-09?>).</td></tr>\n</tbody></table>\n<p class=\"nota\">Las fechas siguen la cronología media, la más usada, que sitúa a Hammurabi de Babilonia en 1792 – 1750 a. C. Otras cronologías adelantan o retrasan todas las fechas anteriores al 1500 a. C. hasta en un siglo. Las fechas anteriores al 2900 a. C. proceden del radiocarbono y son aproximadas. El Dinástico Arcaico se subdivide en I, II y III, pero esos límites se discuten.</p>",
       "subapartados": []
     },
     {
-      "id": "en-pocas-palabras",
-      "titulo": "En pocas palabras",
-      "admite_imagenes": false,
-      "texto": null,
+      "id": "por-que-importa",
+      "num": "1.2",
+      "parte": "introduccion",
+      "titulo": "Por qué importa",
+      "admite_imagenes": true,
+      "texto": "<p>Sumer no fue, durante la mayor parte de su historia, ni un imperio ni un estado unido. Fue un conjunto de ciudades-estado que compartían lengua, dioses, escritura y forma de vida, y que guerreaban a menudo entre sí por el agua y la tierra. Su importancia no está en las conquistas, sino en que allí aparecieron por primera vez, o entre las primeras, varias de las piezas con las que se construyeron todas las civilizaciones posteriores.</p>\n<div class=\"sm-sum\"><div><b>c. 3300 a. C.</b><span>Primeras tablillas escritas, en Uruk</span></div><div><b>≈ 9 km</b><span>Muralla de Uruk hacia el 2900 a. C., la mayor ciudad de su tiempo</span></div><div><b>2004 a. C.</b><span>Los elamitas saquean Ur: fin del último estado sumerio</span></div></div>\n<table class=\"sm-tab\"><thead><tr><th>Aportación</th><th>Qué hicieron los sumerios</th><th>Matiz necesario</th></tr></thead><tbody>\n<tr><td><b>La ciudad</b></td><td>Uruk reunió hacia el 3200 a. C. a decenas de miles de personas, con barrios, templos monumentales, talleres y murallas.</td><td>Hubo grandes poblados antes, como Çatalhöyük, pero no ciudades con instituciones de gobierno, especialistas y un territorio dependiente.</td></tr>\n<tr><td><b>La escritura</b></td><td>Desarrollaron hacia el 3300 a. C. el sistema que se convertiría en el cuneiforme, usado durante más de 3.000 años para una docena de lenguas.</td><td>Egipto desarrolló su escritura casi al mismo tiempo y, al parecer, de forma independiente.</td></tr>\n<tr><td><b>La administración</b></td><td>Archivos, contabilidad, raciones, pesos y medidas oficiales, sellos y calendarios administrativos.</td><td>Es la aportación mejor documentada, porque la mayoría de las tablillas son cuentas.</td></tr>\n<tr><td><b>El derecho escrito</b></td><td>Reformas de Urukagina de Lagash (c. 2350 a. C.) y la colección de leyes más antigua conservada, la de Ur-Nammu (c. 2100 a. C.).</td><td>El Código de Hammurabi, más famoso, es tres siglos posterior y sigue esa tradición.</td></tr>\n<tr><td><b>Las matemáticas</b></td><td>Un sistema de numeración en base 60, del que proceden nuestros 60 minutos y 360 grados.</td><td>La notación posicional aparece a finales del III milenio, en la III dinastía de Ur, y se generaliza en época paleobabilónica.</td></tr>\n<tr><td><b>La literatura</b></td><td>Himnos, mitos, lamentaciones, proverbios y los poemas de Gilgamesh; la primera autora con nombre conocido, Enheduanna, hija de Sargón.</td><td>Muchos textos se conocen por copias de hacia el 1800 a. C.</td></tr>\n</tbody></table>\n<p><b>Un legado que llegó por otros.</b> Casi nada de esto llegó a Europa directamente. Acadios, babilonios y asirios adoptaron la escritura, los dioses, la literatura y la manera de gobernar de Sumer, y a través de ellos pasaron a los hititas, a los pueblos de Siria y Canaán y, de forma muy indirecta, a los griegos y a la Biblia. Por eso se ha llamado a Sumer «el comienzo de la historia»: con ellos empiezan los documentos escritos que permiten conocer a un pueblo por sus propias palabras.</p>\n<p>Los sumerios tampoco desaparecieron de golpe. Se fueron mezclando con acadios y amorreos, y su lengua sobrevivió casi dos mil años en templos y escuelas, como el latín en la Europa medieval. Su herencia se estudia en <a href=\"#doc-babilonia-de-hammurabi\">Babilonia de Hammurabi</a> y <a href=\"#doc-invencion-de-la-escritura\">Invención de la escritura</a>.</p>",
+      "subapartados": []
+    },
+    {
+      "id": "las-fuentes",
+      "num": "1.3",
+      "parte": "introduccion",
+      "titulo": "Las fuentes",
+      "admite_imagenes": true,
+      "texto": "<p>Hace doscientos años nadie sabía que los sumerios habían existido. Ningún autor griego ni romano los menciona, y la Biblia solo recuerda la «tierra de Sinar» y la ciudad de «Ur de los caldeos». Todo lo que sabemos procede de tres tipos de fuentes, recuperadas en poco más de siglo y medio.</p>\n<table class=\"sm-tab\"><thead><tr><th>Fuente</th><th>Qué aporta</th><th>Límites</th></tr></thead><tbody>\n<tr><td><b>Arqueología</b>: excavaciones de ciudades, templos, casas y tumbas; prospecciones del territorio</td><td>Arquitectura, objetos, alimentación, tamaño de las ciudades y cambios del paisaje. También cubre las épocas sin escritura.</td><td>Se conserva sobre todo lo duradero y lo excavado; los niveles más antiguos están muy profundos.</td></tr>\n<tr><td><b>Textos cuneiformes</b>: cuentas, contratos, cartas, inscripciones reales, leyes, listas de palabras, literatura</td><td>Nombres, fechas, instituciones, precios, leyes, creencias y la voz de los propios sumerios.</td><td>Escritos casi siempre por y para las instituciones y las élites. Muchas obras literarias se conocen por copias posteriores.</td></tr>\n<tr><td><b>Imágenes</b>: relieves, estelas, sellos cilíndricos, estatuas, incrustaciones</td><td>Aspecto de personas, ropa, armas, ritos y escenas de la vida.</td><td>Son imágenes oficiales o religiosas, con convenciones propias, no retratos de la vida corriente.</td></tr>\n</tbody></table>\n<p><b>Un pueblo descubierto en los libros.</b> El primer paso no fue una excavación, sino un problema de lectura. A mediados del siglo XIX se descifró el acadio, la lengua semítica de las inscripciones de Asiria y Babilonia. Los asiriólogos advirtieron que muchos signos cuneiformes tenían valores que no se explicaban en acadio y que en Nínive se habían copiado textos bilingües en otra lengua desconocida. Edward Hincks sospechó que la escritura había sido inventada por otro pueblo. En 1869, Jules Oppert propuso llamarlo «sumerio», a partir del título real «rey de Sumer y Acad». Durante treinta años, Joseph Halévy defendió que el sumerio no era una lengua, sino un código secreto de los sacerdotes babilonios.</p>\n<p><b>Las grandes excavaciones.</b> Lo que zanjó el debate fueron las excavaciones:</p>\n<ul>\n<li><b>Tello</b>, la antigua Girsu (1877 – 1900), por el cónsul francés Ernest de Sarzec. Sacó a la luz las estatuas de Gudea y miles de tablillas, hoy en el Louvre.</li>\n<li><b>Nippur</b> (1889 – 1900), por la Universidad de Pensilvania. Encontró decenas de miles de tablillas, entre ellas buena parte de la literatura sumeria conocida.</li>\n<li><b>Uruk</b>, por equipos alemanes desde 1912 y, de forma continua, desde 1928. Allí aparecieron los primeros textos escritos y los grandes templos del IV milenio.</li>\n<li><b>Ur</b> (1922 – 1934), por Leonard Woolley, para el Museo Británico y la Universidad de Pensilvania. Excavó el Cementerio Real y la ciudad de la III dinastía (<?ref sumer-foto-ur-aire?>).</li>\n</ul>\n<?fig sumer-foto-ur-aire?>\n<p>Desde los años cincuenta se sumaron las <b>prospecciones de superficie</b>, como las de Robert McC. Adams, que cartografiaron cientos de yacimientos y antiguos canales para estudiar cómo cambió el poblamiento a lo largo de los milenios. Hoy la investigación combina las excavaciones con fotografías aéreas y de satélite, análisis de sedimentos, restos de plantas y animales, y bases de datos con decenas de miles de textos traducidos.</p>\n<h3 id=\"leer-el-barro\">Los textos: leer el barro</h3>\n<p>La gran suerte de la historia de Sumer es que escribieron sobre <b>arcilla</b>. El papiro y el pergamino se pudren; la arcilla seca resiste milenios bajo tierra. Y cuando un incendio arrasaba un archivo, las tablillas se cocían y se volvían casi indestructibles. Por eso conservamos un volumen de documentos enorme. Solo de la III dinastía de Ur (2112 – 2004 a. C.) se conocen más de 100.000 tablillas administrativas, y el mayor catálogo en línea, la <i>Cuneiform Digital Library Initiative</i> (CDLI), reúne varios cientos de miles de textos cuneiformes de todas las épocas.</p>\n<p><b>Qué hay escrito.</b> Las tablillas más antiguas, las de Uruk (c. 3350 – 3200 a. C.), son en casi su totalidad <b>cuentas</b>: cebada, cerveza, ovejas, tejidos, trabajadores. El resto son listas de palabras para aprender a escribir. Con el tiempo aparecieron otros géneros:</p>\n<table class=\"sm-tab\"><thead><tr><th>Tipo de texto</th><th>Desde</th><th>Ejemplos</th></tr></thead><tbody>\n<tr><td>Administrativos</td><td>c. 3300 a. C.</td><td>Raciones, rebaños, campos, almacenes de templos y palacios</td></tr>\n<tr><td>Listas léxicas (de palabras)</td><td>c. 3300 a. C.</td><td>Listas de profesiones, de animales, de objetos, para formar escribas</td></tr>\n<tr><td>Inscripciones reales</td><td>c. 2700 a. C.</td><td>Dedicatorias en estatuas, ladrillos y conos de fundación; relatos de guerras</td></tr>\n<tr><td>Contratos y textos jurídicos</td><td>c. 2600 a. C.</td><td>Compraventas, préstamos, juicios; leyes de Ur-Nammu (c. 2100 a. C.)</td></tr>\n<tr><td>Literatura</td><td>c. 2600 a. C.</td><td>Himnos, mitos, proverbios, epopeyas de Gilgamesh, lamentaciones</td></tr>\n<tr><td>Cartas</td><td>c. 2400 a. C.</td><td>Correspondencia administrativa y, más tarde, real</td></tr>\n</tbody></table>\n<?fig sumer-foto-cono?>\n<p><b>Cómo se aprendió a leer el sumerio.</b> La clave fueron los textos <b>bilingües</b>: listas de palabras y obras religiosas con el sumerio en una línea y su traducción acadia debajo, copiadas por los escribas asirios y babilonios mucho después de que el sumerio dejara de hablarse. Muchas procedían de la biblioteca de Asurbanipal en Nínive (siglo VII a. C.). Como el acadio ya se leía, sirvieron como diccionario. Después, François Thureau-Dangin publicó en 1905 las primeras traducciones fiables de las inscripciones reales, y Arno Poebel una gramática sistemática en 1923. Desde los años cincuenta, Samuel Noah Kramer y otros reconstruyeron la literatura uniendo fragmentos dispersos por museos de medio mundo. Hoy las traducciones están reunidas en proyectos abiertos como el <i>Electronic Text Corpus of Sumerian Literature</i> (ETCSL) y el ORACC (<?ref sumer-foto-cono?>).</p>\n<div class=\"box\"><h4>Lo que hay que tener en cuenta al leer estas fuentes</h4>\n<ul>\n<li><b>El sumerio todavía no se entiende por completo.</b> Como no tiene parientes, el significado de muchas palabras se deduce del contexto, y las traducciones de un mismo texto pueden diferir bastante.</li>\n<li><b>Gran parte de la literatura se conoce por copias tardías</b>, hechas en las escuelas de Nippur y Ur hacia el 1800 a. C., cuando el sumerio probablemente ya no era lengua materna de nadie. Lo que leemos es, en muchos casos, la tradición sumeria tal como la conservaron los babilonios.</li>\n<li><b>Las tablillas hablan sobre todo de lo que interesaba a las instituciones</b>: templos, palacio y élites. Los campesinos, las mujeres y los esclavos aparecen casi siempre como cifras en una cuenta.</li>\n<li><b>Las inscripciones reales son propaganda.</b> Cuentan victorias, no derrotas, y deben contrastarse con las de los enemigos y con la arqueología.</li>\n</ul></div>\n<h3 id=\"el-arte-como-fuente\">El arte como fuente</h3>\n<p>Los relieves, las estelas, las estatuas y los miles de sellos cilíndricos son la tercera gran fuente. Muestran lo que los textos no describen: cómo vestían, qué armas usaban, cómo eran los templos, los carros y los ritos. Entre los más importantes están el <b>Vaso de Warka</b> y la <b>Estela de la caza del león</b> de Uruk (finales del IV milenio a. C.), el <b>Estandarte de Ur</b> y los objetos del Cementerio Real (c. 2600 – 2450 a. C.), la <b>Estela de los Buitres</b> de Eannatum (c. 2450 a. C.) y las <b>estatuas de Gudea</b> (c. 2120 a. C.).</p>\n<p>Pero son imágenes con reglas propias. El personaje más importante se representa más grande que los demás (perspectiva jerárquica). Los enemigos aparecen desnudos o vencidos. Las escenas se ordenan en franjas horizontales que se leen como una historieta. Y lo que se representa es lo que el poder quería mostrar: piedad, victoria y abundancia. Por eso las ilustraciones de este archivo combinan esas imágenes con los objetos reales excavados, y avisan cuando un detalle es una reconstrucción.</p>\n<p class=\"nota\">Las ilustraciones de este documento son reconstrucciones generadas con inteligencia artificial a partir de esas fuentes, y cada una lo indica en su pie. Cuando una ilustración y las fuentes no coinciden, mandan las fuentes: el texto explica la diferencia.</p>\n<h3 id=\"las-dificultades-de-la-arqueologia-en-irak\">Las dificultades de la arqueología en Irak</h3>\n<p>Excavar en el sur de Irak es difícil por razones naturales e históricas. Conocerlas ayuda a entender por qué hay épocas y lugares tan bien conocidos y otros casi en blanco.</p>\n<?fig sumer-foto-uruk?>\n<table class=\"sm-tab\"><thead><tr><th>Problema</th><th>Consecuencia</th><th>Cómo se intenta resolver</th></tr></thead><tbody>\n<tr><td><b>Ciudades de barro.</b> Casas, templos y murallas eran de adobe, que se deshace y se reconstruía una y otra vez encima.</td><td>Las ciudades forman colinas artificiales (<i>tells</i>) de decenas de capas superpuestas, difíciles de distinguir.</td><td>Excavación estratigráfica minuciosa, capa a capa, y dataciones por radiocarbono.</td></tr>\n<tr><td><b>El agua subterránea.</b> El nivel freático está muy alto en el sur.</td><td>Los niveles más antiguos, de la época de El Obeid y del primer Uruk, quedan bajo el agua y casi no se han excavado.</td><td>Sondeos con bombas de achique, como los de Tell el-Oueili, y perforaciones geológicas.</td></tr>\n<tr><td><b>El aluvión.</b> Los ríos han depositado metros de limo durante milenios.</td><td>Muchos yacimientos pequeños y antiguos están enterrados y no se ven en superficie.</td><td>Prospección con imágenes de satélite, geofísica y estudio de los antiguos cauces.</td></tr>\n<tr><td><b>Excavaciones antiguas.</b> En los siglos XIX y XX se buscaban estatuas y tablillas para los museos.</td><td>Mucha información de contexto se perdió, y miles de tablillas salieron de los yacimientos sin saberse de dónde.</td><td>Revisión de diarios y archivos de excavación, y estudios de procedencia en los museos.</td></tr>\n<tr><td><b>Sesgo hacia lo monumental.</b> Se excavaron sobre todo templos, palacios y tumbas ricas.</td><td>Sabemos mucho más de reyes y sacerdotes que de aldeas y barrios populares.</td><td>Excavación de barrios y casas, y arqueología del paisaje rural.</td></tr>\n<tr><td><b>Guerras y saqueos.</b> Guerra con Irán (1980 – 1988), guerra del Golfo (1991), sanciones y la invasión de 2003.</td><td>Décadas casi sin excavaciones extranjeras. En 2003 se robaron unas 15.000 piezas del Museo de Irak, de las que solo una parte se ha recuperado, y yacimientos como Umma, Isin o Adab quedaron cubiertos de agujeros de saqueadores.</td><td>Recuperación y devolución de piezas (en 2021 Estados Unidos devolvió a Irak unas 17.000), vigilancia de yacimientos y nuevas excavaciones.</td></tr>\n<tr><td><b>Fechas inseguras.</b> Las listas de reyes y las cronologías no siempre encajan.</td><td>Las fechas anteriores al 1500 a. C. pueden variar hasta un siglo según la cronología elegida.</td><td>Combinar listas de reyes, observaciones astronómicas antiguas, dendrocronología y radiocarbono.</td></tr>\n</tbody></table>\n<p><b>Una nueva etapa.</b> Desde la década de 2010 la investigación de campo ha vuelto con fuerza al sur de Irak, con equipos iraquíes y extranjeros en Ur, Lagash, Girsu, Eridu y otros yacimientos menores. Sus resultados empiezan a cambiar la imagen tradicional. En Lagash, por ejemplo, la excavación de barrios corrientes sacó a la luz en 2022 una taberna o cocina pública de hacia el 2700 a. C., con hornos, bancos y un sistema de enfriamiento de vasijas (<?ref sumer-foto-uruk?>).</p>",
       "subapartados": []
     },
     {
       "id": "territorio-y-geografia",
+      "num": "2.1",
+      "parte": "el-escenario",
       "titulo": "Territorio y geografía",
       "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "dos-rios-caprichosos",
-          "titulo": "Dos ríos caprichosos",
-          "texto": null
-        },
-        {
-          "id": "un-pais-pequeno",
-          "titulo": "Un país pequeño",
-          "texto": null
-        },
-        {
-          "id": "hacer-un-campo",
-          "titulo": "Hacer un campo",
-          "texto": null
-        }
-      ]
+      "texto": "<p>«Mesopotamia» es una palabra griega que significa «entre ríos». Designa las tierras regadas por el Tigris y el Éufrates. Sumer ocupaba su extremo sur, una llanura aluvial formada por los sedimentos que los dos ríos arrastran desde las montañas de Anatolia y de Irán. Es una de las tierras más llanas del planeta: entre Bagdad y el golfo, unos 500 km, el terreno solo desciende unos 35 metros. Esa planitud lo explica casi todo: los ríos se desbordan con facilidad, cambian de cauce y pueden desviarse con canales sin necesidad de grandes obras.</p>\n<h3 id=\"dos-rios-caprichosos\">Dos ríos caprichosos</h3>\n<p>Los sumerios llamaban al Tigris <i>Idigna</i> y al Éufrates <i>Buranun</i>. De esos nombres, a través del acadio y del persa antiguo, vienen las formas griegas que usamos hoy. Los dos nacen en las montañas del este de Anatolia, pero se comportan de forma muy distinta, y esa diferencia decidió dónde se levantaron las ciudades.</p>\n<table class=\"sm-tab\"><thead><tr><th></th><th>Tigris (<i>Idigna</i>)</th><th>Éufrates (<i>Buranun</i>)</th></tr></thead><tbody>\n<tr><td>Longitud aproximada</td><td>1.850 km</td><td>2.800 km</td></tr>\n<tr><td>Afluentes</td><td>Muchos y caudalosos desde los Zagros (Gran Zab, Pequeño Zab, Diyala)</td><td>Casi ninguno en su curso bajo</td></tr>\n<tr><td>Carácter</td><td>Rápido, encajado y con crecidas violentas</td><td>Más lento y con el cauce más alto que la llanura</td></tr>\n<tr><td>Para regar</td><td>Difícil de sangrar con canales</td><td>Fácil: el agua cae por gravedad a los campos</td></tr>\n</tbody></table>\n<p>Por eso casi todas las ciudades sumerias crecieron junto a los brazos del Éufrates: Kish, Nippur, Shuruppak, Uruk y Ur. Lagash y Girsu, más al este, dependían de un gran canal; si tomaba el agua del Tigris o de un brazo del Éufrates es una cuestión que se discute.</p>\n<p><b>Una crecida a destiempo.</b> Los ríos crecen con el deshielo de las montañas. La crecida máxima del Tigris llega hacia abril y la del Éufrates hacia mayo. Es el peor momento para un agricultor: el cereal se siembra en otoño y se cosecha en primavera, de modo que el agua sobra cuando el grano está a punto de recogerse y falta cuando hay que sembrar. Era al revés que en Egipto, donde el Nilo inundaba los campos en verano, antes de la siembra (véase <a href=\"#doc-antiguo-egipto\">Antiguo Egipto</a>). En Sumer había que <b>proteger</b> los campos de la crecida con diques y, a la vez, <b>llevar</b> el agua en otoño mediante canales y depósitos. Ese doble esfuerzo exigía mucha mano de obra organizada.</p>\n<p><b>Ríos que cambian de sitio.</b> Al desbordarse, los ríos depositan limo en sus orillas y forman bancos naturales, los diques naturales o <i>levées</i>, que con los siglos elevan el cauce por encima de la llanura. Cuando una crecida rompe ese dique, el río puede abrirse un cauce nuevo y no volver al antiguo. Los geólogos llaman a este fenómeno avulsión. En el III milenio a. C., el Éufrates pasaba junto a Nippur, Uruk y Ur; hoy corre a varios kilómetros de sus ruinas. Una ciudad que perdía su río perdía también el riego, el transporte y el agua potable, y por eso algunos de los grandes abandonos de ciudades mesopotámicas coinciden con cambios de cauce.</p>\n<?fig sumer-01?>\n<p><b>Las marismas.</b> Al sur, donde los ríos se encontraban con el golfo, se extendían grandes marismas de agua dulce y salobre, con cañaverales, lagunas e islotes. Eran tan importantes como los campos: daban pescado (uno de los alimentos básicos, a juzgar por los textos y las espinas de los yacimientos), aves, cañas, juncos y pasto. Las marismas de época sumeria ocupaban buena parte del extremo sur de Mesopotamia. Las que sobrevivieron hasta el siglo XX, desecadas en gran parte en los años noventa y restauradas solo en parte, dan una idea de aquel paisaje (<?ref sumer-01?>).</p>\n<div class=\"box\"><h4>Se discute: ¿dónde estaba la costa?</h4><p>Hacia el 4000 a. C., el nivel del mar en el golfo estaba algo más alto que hoy y el agua salobre se adentraba más tierra adentro. Los sondeos geológicos indican que las marismas y lagunas costeras llegaban cerca de Ur y Eridu. Hasta dónde exactamente, y cuándo empezaron a retirarse, se discute. En el siglo XIX se pensó que la costa estaba casi a la altura de Bagdad. En 1952, los geólogos Lees y Falcon sostuvieron lo contrario: que apenas se había movido. Hoy se acepta una posición intermedia, con una costa y unas marismas más septentrionales que las actuales durante el IV milenio a. C. La línea de la costa en el mapa (<?ref sumer-mapa?>) es solo aproximada.</p></div>\n<div class=\"box\"><h4>¿Un diluvio real?</h4><p><b>Lo documentado.</b> En 1929, Leonard Woolley encontró en Ur una capa de unos tres metros de limo sin restos humanos entre niveles de la época de El Obeid. La interpretó como la huella del Diluvio bíblico. También hay depósitos de inundación en Kish, Shuruppak y Uruk, pero de fechas distintas, y en otras ciudades no aparece ninguno.</p><p><b>Lo que se deduce.</b> Hubo crecidas catastróficas frecuentes, pero no una sola inundación que cubriera todo el país.</p><p><b>Lo hipotético.</b> El recuerdo de esas grandes crecidas pudo inspirar el relato sumerio del diluvio, protagonizado por Ziusudra, y la idea de la Lista real sumeria de un tiempo «antes del diluvio». De ese relato derivan el de la <i>Epopeya de Gilgamesh</i> y, probablemente, el del Génesis. La relación exacta entre las capas de limo y los mitos no puede probarse.</p></div>\n<h3 id=\"un-pais-pequeno\">Un país pequeño</h3>\n<p>Sumer era un país pequeño. De Nippur, en el norte, a Ur, en el sur, hay unos 150 km, cinco o seis días a pie. Entre Ur y Uruk hay unos 60 km, y entre Girsu y Umma, dos ciudades que lucharon durante más de un siglo, unos 30. Dentro de ese espacio convivieron una docena larga de ciudades-estado independientes.</p>\n<?fig sumer-02?>\n<p><b>Cómo era una ciudad-estado.</b> Cada una comprendía una ciudad principal con su gran templo, varias ciudades menores y aldeas, los campos, los canales, los palmerales, los pastos y una parte de la marisma. El estado de Lagash, por ejemplo, incluía tres ciudades importantes (Girsu, Lagash y Nigin) y un puerto, Guabba. Según la teología oficial, la tierra pertenecía al dios de la ciudad, y el gobernante la administraba en su nombre. Las fronteras eran canales, diques y mojones de piedra, y la falta de agua y de tierra fue la principal causa de guerra. El conflicto mejor conocido, entre Lagash y Umma por la llanura fronteriza del Gu-edena, duró más de un siglo (véase <a href=\"#doc-guerra-entre-lagash-y-umma\">Guerra entre Lagash y Umma</a>) (<?ref sumer-02?>).</p>\n<table class=\"sm-tab\"><thead><tr><th>Ciudad</th><th>Yacimiento actual</th><th>Dios principal</th><th>Por qué es importante</th></tr></thead><tbody>\n<tr><td><a href=\"#doc-eridu\">Eridu</a></td><td>Abu Shahrain</td><td>Enki</td><td>Para los sumerios, la primera ciudad. Tiene la secuencia de templos más larga de Mesopotamia, desde la época de El Obeid.</td></tr>\n<tr><td><a href=\"#doc-ur\">Ur</a></td><td>Tell el-Muqayyar</td><td>Nanna (dios Luna)</td><td>Cementerio Real, capital de la III dinastía y gran zigurat.</td></tr>\n<tr><td><a href=\"#doc-uruk\">Uruk</a></td><td>Warka</td><td>Inanna y An</td><td>La mayor ciudad del IV milenio, primeras tablillas escritas y ciudad de Gilgamesh.</td></tr>\n<tr><td>Larsa</td><td>Tell Senkereh</td><td>Utu (dios Sol)</td><td>Gran potencia tras la caída de Ur.</td></tr>\n<tr><td><a href=\"#doc-lagash\">Lagash</a> y Girsu</td><td>Al-Hiba y Tello</td><td>Ningirsu</td><td>El mayor archivo del Dinástico Arcaico. Ciudad de Eannatum, Urukagina y Gudea. Primer yacimiento sumerio excavado (Tello, 1877).</td></tr>\n<tr><td><a href=\"#doc-umma\">Umma</a></td><td>Tell Jokha</td><td>Shara</td><td>Rival de Lagash. Miles de tablillas de la III dinastía de Ur.</td></tr>\n<tr><td><a href=\"#doc-shuruppak\">Shuruppak</a></td><td>Fara</td><td>Sud (Ninlil)</td><td>Archivos de c. 2600 a. C. En la tradición, ciudad de Ziusudra, el héroe del diluvio.</td></tr>\n<tr><td>Adab</td><td>Bismaya</td><td>Ninhursag</td><td>Ciudad del centro del país, con un archivo importante de época acadia.</td></tr>\n<tr><td>Isin</td><td>Ishan al-Bahriyat</td><td>Ninisina (diosa de la medicina)</td><td>Capital de la dinastía que recogió la herencia de Ur.</td></tr>\n<tr><td><a href=\"#doc-nippur\">Nippur</a></td><td>Nuffar</td><td>Enlil</td><td>Centro religioso de todo el país. Quien dominaba Sumer buscaba el reconocimiento de su templo.</td></tr>\n<tr><td><a href=\"#doc-kish\">Kish</a></td><td>Tell al-Uhaymir e Ingharra</td><td>Zababa</td><td>En el norte, en tierras de habla acadia. «Rey de Kish» llegó a ser un título de supremacía.</td></tr>\n</tbody></table>\n<p><b>Unidad cultural, división política.</b> Los sumerios tenían conciencia de formar un solo pueblo, el «país», distinto de los montañeses del este y de los nómadas del oeste. Compartían lengua, escritura, dioses y santuarios comunes, sobre todo el templo de Enlil en Nippur. Pero esa unidad casi nunca fue política. Los reyes que lograban imponerse a sus vecinos lo expresaban con títulos: «rey de Kish» en el Dinástico Arcaico y, desde la III dinastía de Ur, «rey de Sumer y Acad» (<i>lugal ki-en-gi ki-uri</i>). Este último título reconocía que el país tenía dos mitades: el sur, de tradición sumeria, y el norte, de mayoría acadia.</p>\n<div class=\"box\"><h4>Fuente y realidad: la Lista real sumeria</h4><p>La <i>Lista real sumeria</i>, compuesta hacia el final de la III dinastía de Ur o poco después, cuenta que la realeza «bajó del cielo» a Eridu y pasó después de una ciudad a otra, como si en cada momento solo hubiera habido un rey legítimo. Las inscripciones de la época demuestran que no fue así: muchas de esas dinastías reinaron <b>a la vez</b> en ciudades distintas, y los primeros reyes tienen reinados de miles de años. Es una obra de propaganda que justificaba el dominio de una sola ciudad sobre las demás, no un registro histórico. Aun así, es valiosa para conocer cómo se veían los sumerios a sí mismos, y algunos de sus nombres, como Enmebaragesi de Kish, están confirmados por inscripciones.</p></div>",
+      "subapartados": []
     },
     {
-      "id": "como-lo-sabemos",
-      "titulo": "Cómo lo sabemos",
+      "id": "clima-y-recursos",
+      "num": "2.2",
+      "parte": "el-escenario",
+      "titulo": "Clima y recursos",
       "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "leer-el-barro",
-          "titulo": "Leer el barro",
-          "texto": null
-        },
-        {
-          "id": "los-problemas-de-la-arqueologia-en-irak",
-          "titulo": "Los problemas de la arqueología en Irak",
-          "texto": null
-        }
-      ]
+      "texto": "<p>El clima es árido. En el sur llueven menos de 200 mm al año, casi siempre en invierno, y en verano se superan con frecuencia los 45 °C. Sin riego no se puede cultivar cereal: la agricultura que solo depende de la lluvia necesita al menos unos 200–250 mm. Todo lo que crecía en Sumer, salvo los juncos de las marismas y las plantas de las orillas, dependía del agua que el ser humano llevaba hasta los campos.</p>\n<p>A cambio, la llanura regada era muy fértil y ofrecía en abundancia unos pocos recursos. Le faltaban, en cambio, casi todas las materias primas que una ciudad necesita para construir, fabricar armas o mostrar riqueza. Esa combinación de abundancia agrícola y pobreza en materias primas es la clave económica de Sumer: había que producir excedentes para intercambiarlos por lo que no había.</p>\n<table class=\"sm-tab\"><thead><tr><th>Recurso</th><th>¿Había en Sumer?</th><th>Procedencia</th><th>Uso principal</th></tr></thead><tbody>\n<tr><td>Arcilla</td><td>Sí, en todas partes</td><td>Local</td><td>Ladrillos, tablillas, cerámica, incluso hoces y clavos</td></tr>\n<tr><td>Caña (carrizo)</td><td>Sí</td><td>Marismas</td><td>Casas, barcas, esteras, cestos y el cálamo para escribir</td></tr>\n<tr><td>Palmera datilera</td><td>Sí</td><td>Orillas de ríos y canales</td><td>Dátiles, fibras, vigas de poca calidad</td></tr>\n<tr><td>Betún</td><td>Cerca</td><td>Afloramientos del Éufrates medio (Hit) y de otras zonas</td><td>Impermeabilizar barcas y suelos, mortero, adhesivo</td></tr>\n<tr><td>Madera de calidad</td><td>No</td><td>Montes Zagros, Líbano y el Amanus; por mar, desde Magan y Meluhha</td><td>Vigas de templos y palacios, puertas, muebles, carros</td></tr>\n<tr><td>Piedra</td><td>Casi no</td><td>Zagros, desierto occidental; la diorita, desde Magan (Omán)</td><td>Estatuas, umbrales, pesas, sellos</td></tr>\n<tr><td>Cobre y estaño</td><td>No</td><td>Cobre de Magan, Irán y Anatolia; estaño de Irán y Asia central</td><td>Herramientas, armas y vasos de cobre y bronce</td></tr>\n<tr><td>Lapislázuli y cornalina</td><td>No</td><td>Lapislázuli de Badajshán (Afganistán); cornalina del valle del Indo</td><td>Joyas, sellos, incrustaciones</td></tr>\n</tbody></table>\n<p>Por eso el comercio aparece en los textos desde muy pronto. Los mercaderes que viajaban al golfo a por cobre, y las rutas que traían piedras preciosas desde el otro lado de Irán, se tratan en <a href=\"#doc-dilmun\">Dilmun</a>, <a href=\"#doc-magan\">Magan</a> y <a href=\"#doc-ruta-del-lapislazuli\">Ruta del lapislázuli</a>.</p>\n<h3 id=\"hacer-un-campo\">Hacer un campo</h3>\n<p>Un campo de cereal en Sumer era una obra humana. Había que traer el agua, impedir que se encharcara, lavar las sales del suelo y defender los cultivos de la crecida. Lo sabemos por tres tipos de fuentes: las cuentas agrícolas de templos y palacios (sobre todo de Girsu, Umma y Ur, entre el 2400 y el 2000 a. C.), los planos de campos dibujados por los agrimensores y un poema didáctico, las <i>Instrucciones del agricultor</i> (ETCSL 5.6.3). En él, un padre explica a su hijo todo el ciclo agrícola, desde la inundación del campo hasta el aventado del grano.</p>\n<p><b>La forma del paisaje.</b> Los mejores terrenos estaban en las orillas de los ríos y canales, más altas y mejor drenadas. Allí se plantaban palmerales y, a su sombra, huertos. Desde esas orillas, los campos se extendían en <b>franjas largas y estrechas</b>, perpendiculares al canal, hasta las tierras bajas del fondo, más húmedas y saladas, que acababan en pastos y marismas. Así cada parcela recibía agua de la acequia y desaguaba hacia la parte baja. Los planos de la III dinastía de Ur muestran campos de cientos de metros de largo y pocas decenas de ancho.</p>\n<?fig sumer-03?>\n<p><b>El trabajo.</b> El arado lo tiraban bueyes. Textos y sellos documentan además un <b>arado sembrador</b> con un embudo que dejaba caer la semilla en el surco, una técnica que ahorraba grano. La herramienta de cosecha era la hoz, primero de arcilla cocida o con dientes de sílex, después de cobre (<?ref sumer-03?>). Los campos se dejaban en barbecho un año de cada dos para que el suelo descansara y para limitar la subida de las sales. En los diques y canales trabajaban cuadrillas obligadas a prestar servicio, cuya organización corría a cargo de templos y gobernantes.</p>\n<table class=\"sm-tab\"><thead><tr><th>Época del año</th><th>Tareas</th></tr></thead><tbody>\n<tr><td>Verano (junio – agosto)</td><td>Ríos bajos. Limpieza y reparación de canales y diques; se riegan los palmerales.</td></tr>\n<tr><td>Otoño (octubre – diciembre)</td><td>Se inunda el campo para empapar y lavar el suelo, se ara y se siembra la cebada y el trigo.</td></tr>\n<tr><td>Invierno (enero – marzo)</td><td>Riegos regulares y vigilancia de los brotes, de los pájaros y de las plagas.</td></tr>\n<tr><td>Primavera (abril – mayo)</td><td>Crecida de los ríos: hay que defender los diques. Siega, trilla y aventado; el grano se almacena y se reparte en raciones.</td></tr>\n<tr><td>Final del verano (agosto – septiembre)</td><td>Cosecha de los dátiles.</td></tr>\n</tbody></table>\n<p><b>Qué se cultivaba.</b> Sobre todo <b>cebada</b>, que tolera mejor la sal y el calor que el trigo. Era la base del pan, de la cerveza y de las raciones con que se pagaba a los trabajadores, y servía como unidad de cuenta junto a la plata. También cultivaban escanda y trigo, lino, legumbres, cebollas, ajos y pepinos. La palmera datilera daba un alimento muy energético y fácil de conservar. En las tierras sin regar pastaban enormes rebaños de ovejas y cabras, la base de la industria de la lana.</p>\n<p><b>Los rendimientos.</b> Algunas cuentas de Girsu del Dinástico Arcaico y de la III dinastía de Ur registran cosechas de 20 a 30 veces lo sembrado, y hasta más. Son cifras muy altas si se comparan con las de la Europa medieval, de unas 3 a 5 veces. Pero no sabemos bien si reflejan medias reales u objetivos de la administración, y por eso se discuten.</p>\n<div class=\"box\"><h4>Se discute: ¿la sal arruinó Sumer?</h4><p><b>La hipótesis.</b> En 1958, Thorkild Jacobsen y Robert McC. Adams propusieron que el riego continuado había salinizado los suelos del sur. Según ellos, por eso los textos muestran que el trigo casi desapareció en favor de la cebada entre el 2400 y el 1700 a. C., que los rendimientos bajaron, y que la decadencia del sur y el desplazamiento del poder hacia Babilonia tendrían una causa ecológica.</p><p><b>Las críticas.</b> En 1985, Marvin Powell objetó que los datos de rendimientos son escasos, proceden de unas pocas ciudades y no siempre son comparables, y que la preferencia por la cebada pudo tener otras causas. Que la sal fue un problema real está documentado: los textos hablan de campos «blancos». Que fuera la causa de la decadencia de Sumer sigue siendo una hipótesis.</p></div>",
+      "subapartados": []
     },
     {
-      "id": "origenes-del-pueblo",
-      "titulo": "Orígenes del pueblo",
+      "id": "pueblos-y-lenguas",
+      "num": "2.3",
+      "parte": "el-escenario",
+      "titulo": "Pueblos y lenguas",
       "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "antes-de-las-ciudades",
-          "titulo": "Antes de las ciudades",
-          "texto": null
-        }
-      ]
+      "texto": "<p>Sumer nunca fue un país de una sola lengua ni de un solo pueblo. Las tablillas, que conservan miles de nombres de personas, permiten ver quién vivía allí y qué lenguas hablaba, porque los nombres propios suelen estar formados en la lengua materna de la familia.</p>\n<table class=\"sm-tab\"><thead><tr><th>Pueblo</th><th>Lengua</th><th>Dónde</th><th>Relación con Sumer</th></tr></thead><tbody>\n<tr><td><b>Sumerios</b></td><td>Sumerio (lengua aislada)</td><td>Sur de la Baja Mesopotamia</td><td>La cultura dominante de las ciudades del sur durante el IV y el III milenio.</td></tr>\n<tr><td><b>Acadios</b></td><td>Acadio (semítico oriental)</td><td>Norte de la Baja Mesopotamia (Kish, Sippar, Acad) y, cada vez más, todo el país</td><td>Presentes desde los primeros textos. Escribas con nombres acadios aparecen ya hacia el 2600 a. C. Gobernaron Sumer con <a href=\"#doc-imperio-acadio\">Sargón</a>.</td></tr>\n<tr><td><b>Amorreos</b></td><td>Amorreo (semítico occidental)</td><td>Estepas de Siria y del Éufrates medio</td><td>Pastores e inmigrantes. La III dinastía de Ur levantó una muralla contra ellos, y tras el 2000 a. C. fundaron dinastías en Isin, Larsa y Babilonia (<a href=\"#doc-amorreos\">Amorreos</a>).</td></tr>\n<tr><td><b>Elamitas</b></td><td>Elamita (lengua aislada)</td><td>Suroeste de Irán (Susa, Anshan)</td><td>Vecinos, rivales y socios comerciales; saquearon Ur en el 2004 a. C. (<a href=\"#doc-elam\">Elam</a>).</td></tr>\n<tr><td><b>Gutis</b></td><td>Desconocida</td><td>Montes Zagros</td><td>Montañeses a los que la tradición culpó de la caída de Acad (<a href=\"#doc-gutis\">Gutis</a>).</td></tr>\n<tr><td><b>Gentes del golfo y del Indo</b></td><td>Desconocidas</td><td>Dilmun (Baréin), Magan (Omán), Meluhha (valle del Indo)</td><td>Mercaderes. En tiempos de la III dinastía de Ur, cerca de Lagash había una aldea «de Meluhha» (<a href=\"#doc-civilizacion-del-valle-del-indo\">Valle del Indo</a>).</td></tr>\n</tbody></table>\n<h3 id=\"la-lengua-sumeria\">La lengua sumeria</h3>\n<p>Los sumerios llamaban a su idioma <i>eme-gi</i>, «la lengua nativa». Es una <b>lengua aislada</b>: no se le conoce ningún pariente. Se ha intentado emparentar con el turco, el vasco, las lenguas dravídicas o el georgiano, entre otras, y ninguna de esas propuestas ha convencido a los especialistas. Tres rasgos la distinguen del acadio y de las lenguas europeas:</p>\n<ul>\n<li><b>Es aglutinante.</b> Las palabras se forman encadenando partículas a una raíz. En el ladrillo de Ur-Nammu (<?ref sumer-43?>), <i>mu-na-du₃</i> significa «se lo construyó»: <i>mu-</i> marca la acción, <i>-na-</i> indica «para él» y <i>du₃</i> es «construir».</li>\n<li><b>Es ergativa.</b> El sujeto de un verbo que tiene objeto («el rey construyó el templo») lleva una marca distinta del sujeto de un verbo sin objeto («el rey llegó»). El vasco funciona igual.</li>\n<li><b>No distingue masculino y femenino</b>, sino personas y cosas: los seres humanos y los dioses por un lado, y los animales y los objetos por otro.</li>\n</ul>\n<p>Además del sumerio corriente existía un registro llamado <i>emesal</i>, con otra pronunciación y otro vocabulario. En la literatura lo usan las diosas y las mujeres, y también los cantores de lamentaciones del culto.</p>\n<p><b>¿Cuándo dejó de hablarse?</b> Es uno de los grandes debates de la asiriología. Unos piensan que ya se hablaba poco en la III dinastía de Ur (2112 – 2004 a. C.), cuyas inscripciones oficiales están en sumerio por tradición. Otros creen que siguió siendo lengua materna en el sur hasta hacia el 1800 – 1700 a. C. Lo seguro es que después quedó como lengua culta y religiosa. Los escribas babilonios y asirios la aprendían con listas bilingües, como el latín en la Europa medieval, y se siguieron copiando textos en sumerio hasta los últimos siglos antes de Cristo.</p>\n<h3 id=\"quienes-eran-los-sumerios\">¿Quiénes eran los sumerios?</h3>\n<p>Como su lengua no tiene parientes, los investigadores se preguntaron pronto de dónde habían venido. Es la llamada «cuestión sumeria», y sigue sin una respuesta definitiva.</p>\n<table class=\"sm-tab\"><thead><tr><th>Hipótesis</th><th>Argumentos a favor</th><th>Problemas</th></tr></thead><tbody>\n<tr><td><b>Llegaron de fuera</b> hacia el 4000 – 3500 a. C., quizá desde Irán o por el golfo</td><td>La lengua no se parece a ninguna vecina. Algunos mitos sitúan el origen de la civilización en Dilmun o en el mar.</td><td>La arqueología no muestra ninguna ruptura clara: no hay un cambio brusco de cerámica, casas, enterramientos ni santuarios.</td></tr>\n<tr><td><b>Estaban allí desde la época de El Obeid</b> o antes</td><td>Continuidad de poblados y templos. En Eridu, los santuarios se reconstruyeron uno sobre otro durante casi dos milenios, desde El Obeid hasta los sumerios históricos.</td><td>La continuidad de objetos no demuestra continuidad de lengua.</td></tr>\n<tr><td><b>Hubo un pueblo anterior</b> (el «sustrato»), cuya lengua dejó huella en el sumerio</td><td>Algunas palabras para oficios básicos y nombres de ciudades no parecen sumerias (propuesta de Benno Landsberger, 1944).</td><td>Muchas de esas palabras pueden explicarse de otra forma, y no hay ningún texto en esa supuesta lengua.</td></tr>\n</tbody></table>\n<p>Hoy la mayoría de los especialistas cree que la población del sur fue mezcla desde muy pronto y que la cultura sumeria se formó <b>allí mismo</b>, a partir de las comunidades de El Obeid, sin necesidad de una gran migración. Los estudios de ADN antiguo, que han aclarado los orígenes de otros pueblos, apenas disponen todavía de muestras del sur de Mesopotamia. Conviene recordar, en cualquier caso, que «sumerio» es una etiqueta lingüística y cultural: designa a quienes hablaban y escribían esa lengua y vivían en sus ciudades, no a una raza.</p>",
+      "subapartados": []
     },
     {
-      "id": "historia-por-etapas",
-      "titulo": "Historia por etapas",
+      "id": "origenes-y-nacimiento-del-estado",
+      "num": "2.4",
+      "parte": "el-escenario",
+      "titulo": "Orígenes y nacimiento del Estado",
       "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "1-uruk-y-la-revolucion-urbana-c-4000-3100-a-c",
-          "titulo": "1. Uruk y la revolución urbana (c. 4000 – 3100 a. C.)",
-          "texto": null
-        },
-        {
-          "id": "2-yemdet-nasr-c-3100-2900-a-c",
-          "titulo": "2. Yemdet Nasr (c. 3100 – 2900 a. C.)",
-          "texto": null
-        },
-        {
-          "id": "3-dinastico-arcaico-c-2900-2334-a-c",
-          "titulo": "3. Dinástico Arcaico (c. 2900 – 2334 a. C.)",
-          "texto": null
-        },
-        {
-          "id": "4-bajo-acad-2334-c-2154-a-c",
-          "titulo": "4. Bajo Acad (2334 – c. 2154 a. C.)",
-          "texto": null
-        },
-        {
-          "id": "5-el-renacimiento-sumerio-y-la-iii-dinastia-de-ur-2112-2004-a-c",
-          "titulo": "5. El renacimiento sumerio y la III dinastía de Ur (2112 – 2004 a. C.)",
-          "texto": null
-        }
-      ]
+      "texto": "<p>Las primeras ciudades de Sumer no aparecieron en una tierra vacía. Durante más de dos milenios antes, la llanura del sur estuvo ocupada por las aldeas de la <a href=\"#doc-cultura-de-el-obeid\">cultura de El Obeid</a>, que toma su nombre de Tell al-Ubaid, un pequeño yacimiento cerca de Ur excavado en 1919 y en los años veinte.</p>\n<h3 id=\"antes-de-las-ciudades\">Antes de las ciudades: El Obeid (c. 6500 – 4000 a. C.)</h3>\n<p><b>De dónde vinieron los primeros agricultores.</b> Los primeros pobladores conocidos del sur llegaron probablemente desde el centro y el norte de Mesopotamia, donde ya existían comunidades agrícolas, como las de la <a href=\"#doc-cultura-de-samarra\">cultura de Samarra</a>. En Choga Mami, al pie de los Zagros, se han encontrado canales de riego de hacia el 6000 a. C.: cuando aquellos campesinos bajaron a la llanura del sur, ya sabían regar. El nivel más antiguo conocido, llamado Obeid 0, se excavó en Tell el-Oueili, cerca de Larsa, por debajo del nivel freático y con ayuda de bombas.</p>\n<p>Los arqueólogos dividen esta época en fases, que llevan el nombre de los yacimientos donde se identificaron: Obeid 0 (Oueili), 1 (Eridu), 2 (Hajji Muhammad), 3 y 4. Sus fechas, obtenidas por radiocarbono, son aproximadas.</p>\n<?fig sumer-04?>\n<p><b>Cómo eran las aldeas.</b> Eran poblados de unas pocas hectáreas, con casas de adobe de planta tripartita (una gran sala central con habitaciones a los lados), cabañas de caña, graneros y hornos de alfarero. Sus habitantes cultivaban cebada y trigo con riego, criaban ovejas, cabras, vacas y cerdos, y aprovechaban mucho la marisma: pescado, aves y cañas. Fabricaban una cerámica muy reconocible, de color claro con dibujos geométricos oscuros. Con arcilla cocida hacían también hoces, husos para hilar y unos curiosos «clavos» doblados de uso discutido. Los metales eran escasísimos. La escena de Eridu (<?ref sumer-04?>) reconstruye una de estas aldeas hacia el 5000 a. C., con un pequeño santuario sobre una plataforma baja.</p>\n<p><b>Los santuarios de Eridu.</b> El hallazgo más importante de esta época se hizo en Eridu, entre 1946 y 1949, a cargo de Fuad Safar y Seton Lloyd. Bajo el templo del dios Enki de la III dinastía de Ur encontraron una secuencia de unos dieciocho edificios superpuestos. Empezaba con una pequeña habitación de unos tres metros de lado, con un altar y una mesa de ofrendas, y terminaba en templos tripartitos mucho mayores, sobre plataformas y con muros articulados con contrafuertes. En algunos aparecieron restos de ofrendas de pescado. Que el lugar se dedicara al mismo dios del agua dulce durante dos mil años es una hipótesis atractiva, no un hecho probado. Pero la continuidad del lugar sagrado y del tipo de edificio es real, y es uno de los principales argumentos a favor de que la cultura sumeria nació de la de El Obeid.</p>\n<p><b>Una cultura que viajaba.</b> La cerámica de El Obeid apareció en todo el norte de Mesopotamia, en Siria y en el sureste de Anatolia, y también a lo largo de la costa arábiga del golfo, en decenas de yacimientos. En uno de ellos, H3, en Kuwait, se encontraron la maqueta de arcilla de una barca y trozos de betún con huellas de cañas, restos de embarcaciones de hacia el 5500 – 5000 a. C., entre las más antiguas conocidas del mundo (<a href=\"#doc-cultura-de-ubaid-en-el-golfo\">Cultura de Ubaid en el Golfo</a>).</p>\n<p><b>Una sociedad poco desigual.</b> En el cementerio de Eridu, con cerca de un millar de tumbas de las que se excavaron unas doscientas, los difuntos se enterraban de forma parecida, con vasijas y pocos objetos de valor. Había diferencias, sobre todo entre las casas grandes y las pequeñas y en torno a los santuarios, pero nada parecido a las tumbas reales de Ur dos mil años después. Al final de la época, algunos asentamientos eran ya bastante mayores que las aldeas que los rodeaban.</p>\n<h3 id=\"como-nacio-el-estado\">Cómo nació el Estado</h3>\n<p>Entre el 4000 y el 3100 a. C., en el periodo de Uruk, esas aldeas dieron paso a ciudades con templos monumentales, artesanos especializados, administración y, al final, escritura (se cuenta en el apartado 3.1). Es una de las grandes transformaciones de la historia humana, y no hay acuerdo sobre su causa. Estas son las principales explicaciones:</p>\n<table class=\"sm-tab\"><thead><tr><th>Explicación</th><th>Qué propone</th><th>Valoración actual</th></tr></thead><tbody>\n<tr><td><b>Hidráulica</b> (Karl Wittfogel, 1957)</td><td>Los grandes regadíos exigían un poder central fuerte que organizara el trabajo.</td><td>Hoy se cree lo contrario: los primeros regadíos eran locales y pequeños, y los grandes canales llegaron <b>después</b> del Estado.</td></tr>\n<tr><td><b>La «ciudad-templo»</b> (Anton Deimel, Adam Falkenstein, años 1920 – 1950)</td><td>El templo poseía toda la tierra y lo redistribuía todo.</td><td>Exagerada: se basaba en el archivo de un solo templo de Girsu. Había también tierras de familias, de la comunidad y del palacio.</td></tr>\n<tr><td><b>Comercio y expansión</b> (Guillermo Algaze, 1993)</td><td>El sur, con transporte fluvial barato, sacó ventaja intercambiando sus productos por materias primas y fundó colonias como Habuba Kabira (<?ref sumer-06?>).</td><td>Muy influyente; se discute cuánto pesó el comercio frente a los cambios internos.</td></tr>\n<tr><td><b>Marismas y diversidad</b> (Jennifer Pournelle, 2003; Kennett y Kennett, 2006)</td><td>Las primeras ciudades surgieron al borde de las marismas, donde se combinaban agricultura, pesca y pastoreo, y el retroceso del agua obligó a concentrar a la población.</td><td>Hipótesis reciente y sugestiva, apoyada en estudios del paisaje; necesita más excavación.</td></tr>\n</tbody></table>\n<p>La mayoría de los especialistas combina varios factores: una agricultura capaz de producir grandes excedentes, la necesidad de coordinar el agua y el intercambio, el prestigio religioso de los grandes templos y la competencia entre comunidades. Lo que sí está documentado es el resultado. Hacia el 3300 a. C., en Uruk había una administración que repartía raciones a cientos de trabajadores (los miles de cuencos de borde biselado, hechos en serie, se interpretan como recipientes de ración), controlaba los bienes con sellos cilíndricos y, finalmente, los anotaba en tablillas. El Estado ya existía.</p>",
+      "subapartados": []
     },
     {
-      "id": "gobernantes-principales",
-      "titulo": "Gobernantes principales",
+      "id": "formacion",
+      "num": "3.1",
+      "parte": "historia-completa",
+      "titulo": "Formación: Uruk y Yemdet Nasr (c. 4000 – 2900 a. C.)",
       "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "quien-mandaba-en-una-ciudad-sumeria",
-          "titulo": "¿Quién mandaba en una ciudad sumeria?",
-          "texto": null
-        },
-        {
-          "id": "algunas-figuras-de-cerca",
-          "titulo": "Algunas figuras de cerca",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "ejercito-y-guerras",
-      "titulo": "Ejército y guerras",
-      "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "como-se-combatia",
-          "titulo": "Cómo se combatía",
-          "texto": null
-        },
-        {
-          "id": "murallas-y-asedios",
-          "titulo": "Murallas y asedios",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "relaciones-con-otros-pueblos",
-      "titulo": "Relaciones con otros pueblos",
-      "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "la-ruta-del-golfo",
-          "titulo": "La ruta del golfo",
-          "texto": null
-        },
-        {
-          "id": "los-semitas-de-acad-y-los-amorreos",
-          "titulo": "Los semitas de Acad y los amorreos",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "gobierno-administracion-y-leyes",
-      "titulo": "Gobierno, administración y leyes",
-      "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "los-escribas-columna-vertebral-del-estado",
-          "titulo": "Los escribas, columna vertebral del Estado",
-          "texto": null
-        },
-        {
-          "id": "las-primeras-leyes",
-          "titulo": "Las primeras leyes",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "sociedad",
-      "titulo": "Sociedad",
-      "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "libres-dependientes-y-esclavos",
-          "titulo": "Libres, dependientes y esclavos",
-          "texto": null
-        },
-        {
-          "id": "la-familia",
-          "titulo": "La familia",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "vida-cotidiana",
-      "titulo": "Vida cotidiana",
-      "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "un-dia-en-la-escuela",
-          "titulo": "Un día en la escuela",
-          "texto": null
-        },
-        {
-          "id": "la-ciudad",
-          "titulo": "La ciudad",
-          "texto": null
-        },
-        {
-          "id": "proverbios-sumerios",
-          "titulo": "Proverbios sumerios",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "economia",
-      "titulo": "Economía",
-      "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "prestamos-e-intereses",
-          "titulo": "Préstamos e intereses",
-          "texto": null
-        },
-        {
-          "id": "la-lana-el-gran-negocio",
-          "titulo": "La lana, el gran negocio",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "religion-y-mitologia",
-      "titulo": "Religión y mitología",
-      "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "como-era-un-templo-sumerio",
-          "titulo": "Cómo era un templo sumerio",
-          "texto": null
-        },
-        {
-          "id": "el-mundo-de-los-muertos",
-          "titulo": "El mundo de los muertos",
-          "texto": null
-        },
-        {
-          "id": "el-descenso-de-inanna",
-          "titulo": "El Descenso de Inanna",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "lengua-y-escritura",
-      "titulo": "Lengua y escritura",
-      "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "de-la-ficha-a-la-tablilla",
-          "titulo": "De la ficha a la tablilla",
-          "texto": null
-        },
-        {
-          "id": "como-funcionaba-el-cuneiforme",
-          "titulo": "Cómo funcionaba el cuneiforme",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "arte-y-arquitectura",
-      "titulo": "Arte y arquitectura",
-      "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "el-zigurat-de-ur-por-dentro",
-          "titulo": "El zigurat de Ur por dentro",
-          "texto": null
-        },
-        {
-          "id": "el-cementerio-real-de-ur",
-          "titulo": "El Cementerio Real de Ur",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "literatura-ciencia-y-tecnica",
-      "titulo": "Literatura, ciencia y técnica",
-      "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "gilgamesh-en-sumerio",
-          "titulo": "Gilgamesh en sumerio",
-          "texto": null
-        },
-        {
-          "id": "las-matematicas-del-escriba",
-          "titulo": "Las matemáticas del escriba",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "decadencia-y-fin",
-      "titulo": "Decadencia y fin",
-      "admite_imagenes": true,
-      "texto": null,
-      "subapartados": [
-        {
-          "id": "desaparecieron-los-sumerios",
-          "titulo": "¿Desaparecieron los sumerios?",
-          "texto": null
-        }
-      ]
-    },
-    {
-      "id": "legado-hasta-hoy",
-      "titulo": "Legado hasta hoy",
-      "admite_imagenes": false,
       "texto": null,
       "subapartados": []
     },
     {
-      "id": "mitos-y-errores-frecuentes",
-      "titulo": "Mitos y errores frecuentes",
-      "admite_imagenes": false,
+      "id": "primeras-etapas-y-consolidacion",
+      "num": "3.2",
+      "parte": "historia-completa",
+      "titulo": "Consolidación: las ciudades-estado del Dinástico Arcaico (c. 2900 – 2334 a. C.)",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "apogeo-y-maxima-expansion",
+      "num": "3.3",
+      "parte": "historia-completa",
+      "titulo": "Sumer en el Imperio acadio (2334 – 2154 a. C.)",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "crisis-y-periodos-intermedios",
+      "num": "3.4",
+      "parte": "historia-completa",
+      "titulo": "Crisis: los gutis y la Lagash de Gudea (c. 2154 – 2112 a. C.)",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "etapas-finales",
+      "num": "3.5",
+      "parte": "historia-completa",
+      "titulo": "Esplendor final y caída: la III dinastía de Ur (2112 – 2004 a. C.)",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "gobierno",
+      "num": "4.1",
+      "parte": "como-funcionaba",
+      "titulo": "Gobierno",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "economia",
+      "num": "4.2",
+      "parte": "como-funcionaba",
+      "titulo": "Economía",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "sociedad",
+      "num": "4.3",
+      "parte": "como-funcionaba",
+      "titulo": "Sociedad",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "cultura",
+      "num": "4.4",
+      "parte": "como-funcionaba",
+      "titulo": "Cultura",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "el-ejercito-a-lo-largo-del-tiempo",
+      "num": "5.1",
+      "parte": "la-guerra",
+      "titulo": "El ejército a lo largo del tiempo",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "organizacion-y-unidades",
+      "num": "5.2",
+      "parte": "la-guerra",
+      "titulo": "Organización y unidades",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "el-guerrero",
+      "num": "5.3",
+      "parte": "la-guerra",
+      "titulo": "El guerrero",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "armas-y-equipo",
+      "num": "5.4",
+      "parte": "la-guerra",
+      "titulo": "Armas y equipo",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "el-arma-estrella",
+      "num": "5.5",
+      "parte": "la-guerra",
+      "titulo": "El arma estrella",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "tactica-logistica-y-fortalezas",
+      "num": "5.6",
+      "parte": "la-guerra",
+      "titulo": "Táctica, logística y fortalezas",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "campanas-y-batallas-principales",
+      "num": "5.7",
+      "parte": "la-guerra",
+      "titulo": "Campañas y batallas principales",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "enemigos-y-aliados",
+      "num": "5.8",
+      "parte": "la-guerra",
+      "titulo": "Enemigos y aliados",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "balance-militar",
+      "num": "5.9",
+      "parte": "la-guerra",
+      "titulo": "Balance militar",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "personajes-importantes",
+      "num": "6.1",
+      "parte": "en-breve",
+      "titulo": "Personajes importantes",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "religion-y-mitologia",
+      "num": "6.2",
+      "parte": "en-breve",
+      "titulo": "Religión y mitología",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "inventos-y-aportaciones",
+      "num": "6.3",
+      "parte": "en-breve",
+      "titulo": "Inventos y aportaciones",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "grandes-acontecimientos",
+      "num": "6.4",
+      "parte": "en-breve",
+      "titulo": "Grandes acontecimientos",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "decadencia-y-caida",
+      "num": "7.1",
+      "parte": "el-final",
+      "titulo": "Decadencia y caída",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "lo-que-vino-despues",
+      "num": "7.2",
+      "parte": "el-final",
+      "titulo": "Lo que vino después",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "legado",
+      "num": "7.3",
+      "parte": "el-final",
+      "titulo": "Legado",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "mito-y-realidad",
+      "num": "7.4",
+      "parte": "el-final",
+      "titulo": "Mito y realidad",
+      "admite_imagenes": true,
       "texto": null,
       "subapartados": []
     },
     {
       "id": "donde-verlo-hoy",
+      "num": "7.5",
+      "parte": "el-final",
       "titulo": "Dónde verlo hoy",
+      "admite_imagenes": true,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "cronologia-detallada",
+      "num": "8.1",
+      "parte": "apendices",
+      "titulo": "Cronología detallada",
       "admite_imagenes": false,
       "texto": null,
       "subapartados": []
     },
     {
-      "id": "cronologia",
-      "titulo": "Cronología",
+      "id": "lista-de-gobernantes",
+      "num": "8.2",
+      "parte": "apendices",
+      "titulo": "Lista de gobernantes",
       "admite_imagenes": false,
       "texto": null,
       "subapartados": []
     },
     {
       "id": "glosario",
+      "num": "8.3",
+      "parte": "apendices",
       "titulo": "Glosario",
       "admite_imagenes": false,
       "texto": null,
       "subapartados": []
     },
     {
-      "id": "relacionados-y-fuentes",
-      "titulo": "Relacionados y fuentes",
+      "id": "relacionados",
+      "num": "8.4",
+      "parte": "apendices",
+      "titulo": "Relacionados",
+      "admite_imagenes": false,
+      "texto": null,
+      "subapartados": []
+    },
+    {
+      "id": "fuentes",
+      "num": "8.5",
+      "parte": "apendices",
+      "titulo": "Fuentes",
       "admite_imagenes": false,
       "texto": null,
       "subapartados": []
@@ -399,5 +386,178 @@
     "Van De Mieroop, M., A History of the Ancient Near East, ca. 3000–323 BC (3.ª ed., Wiley-Blackwell, 2016).",
     "Frayne, D., Royal Inscriptions of Mesopotamia, Early Periods (RIME 1–3, University of Toronto Press).",
     "Electronic Text Corpus of Sumerian Literature (ETCSL, Universidad de Oxford) y Open Richly Annotated Cuneiform Corpus (ORACC)."
+  ],
+  "fotos": [
+    {
+      "id": "sumer-foto-ur-aire",
+      "archivo": "img/fotos/ur-from-the-air.jpg",
+      "ancho": 670,
+      "alto": 1100,
+      "clase": "med",
+      "titulo": "Ur desde el aire en 1927",
+      "pie": "Fotografía aérea de las excavaciones de Woolley en Ur, con el zigurat arriba a la izquierda. Alrededor, la llanura que en época sumeria regaba el Éufrates.",
+      "credito": "Fotografía real. Royal Air Force · Wikimedia Commons, dominio público."
+    },
+    {
+      "id": "sumer-foto-cono",
+      "archivo": "img/fotos/foundation-cone-of-a-annepada-for-inanna-british-museum-bm-9.jpg",
+      "ancho": 369,
+      "alto": 1100,
+      "clase": "est",
+      "titulo": "Cono de fundación de Aannepada de Ur",
+      "pie": "Inscripción del rey Aannepada de Ur dedicada a la diosa Inanna (c. 2450 a. C.). Estos conos se clavaban en los muros de los templos como testimonio de quién los había construido. Museo Británico.",
+      "credito": "Fotografía real. Gary Todd · Wikimedia Commons, CC0."
+    },
+    {
+      "id": "sumer-foto-uruk",
+      "archivo": "img/fotos/uruk-temple-of-charyos-2.jpg",
+      "ancho": 1100,
+      "alto": 595,
+      "titulo": "Las ruinas de Uruk hoy",
+      "pie": "Las colinas de adobe de Uruk (Warka) en el desierto del sur de Irak. En primer plano, restos de un templo de época parta, la última fase de una ciudad habitada durante unos 5.000 años.",
+      "credito": "Fotografía real. tobeytravels · Wikimedia Commons, CC BY-SA 2.0."
+    }
+  ],
+  "esquemas": [
+    {
+      "id": "sumer-mapa",
+      "archivo": "figuras/mapa-ciudades.html",
+      "ar": 1.091703056768559,
+      "titulo": "Las ciudades de Sumer",
+      "pie": "Mapa de situación: las ciudades-estado sumerias, el país de Acad al norte y Elam al este. Las flechas resumen la conquista acadia (c. 2334 a. C.) y el ataque elamita que acabó con Ur (2004 a. C.).",
+      "fuentes": "Relieve: datos de elevación SRTM y GEBCO (teselas Terrarium de Mapzen/AWS). Costas, ríos y lagos: Natural Earth (dominio público). Capas históricas dibujadas para HISTORIA; fronteras, costa antigua y recorridos aproximados."
+    },
+    {
+      "id": "sumer-linea-tiempo",
+      "tipo": "linea_tiempo",
+      "ar": 1.704035874439462,
+      "titulo": "Sumer en el tiempo",
+      "pie": "Los grandes periodos de la historia de Sumer y algunos hechos clave. El tramo de El Obeid está comprimido.",
+      "fuentes": "Fechas según la cronología media (Van De Mieroop 2016; Crawford 2004); antes del 2900 a. C., radiocarbono aproximado.",
+      "datos": {
+        "titulo": "Sumer en el tiempo",
+        "tramos": [
+          {
+            "desde": -6500,
+            "hasta": -4000,
+            "ancho": 150
+          },
+          {
+            "desde": -4000,
+            "hasta": -1950,
+            "ancho": 550
+          }
+        ],
+        "ticks": [
+          -6500,
+          -5000,
+          -4000,
+          -3500,
+          -3000,
+          -2500,
+          -2000
+        ],
+        "periodos": [
+          {
+            "nombre": "El Obeid",
+            "desde": -6500,
+            "hasta": -4000,
+            "color": "#8FA36B"
+          },
+          {
+            "nombre": "Uruk",
+            "desde": -4000,
+            "hasta": -3100,
+            "color": "#C9A46A"
+          },
+          {
+            "nombre": "Yemdet Nasr",
+            "corto": "YN",
+            "desde": -3100,
+            "hasta": -2900,
+            "color": "#3B7BF0"
+          },
+          {
+            "nombre": "Dinástico Arcaico",
+            "desde": -2900,
+            "hasta": -2334,
+            "color": "#A35BE0",
+            "corto": "D. Arcaico"
+          },
+          {
+            "nombre": "Acad",
+            "desde": -2334,
+            "hasta": -2154,
+            "color": "#F0613E"
+          },
+          {
+            "nombre": "Gutis",
+            "corto": "",
+            "desde": -2154,
+            "hasta": -2112,
+            "color": "#9AA6B8"
+          },
+          {
+            "nombre": "Ur III",
+            "desde": -2112,
+            "hasta": -2004,
+            "color": "#22B37A"
+          }
+        ],
+        "hitos": [
+          {
+            "ano": -6500,
+            "texto": "c. 6500 · primeras aldeas del sur (Oueili)",
+            "arriba": true
+          },
+          {
+            "ano": -5000,
+            "texto": "c. 5000 · santuarios de Eridu",
+            "arriba": false
+          },
+          {
+            "ano": -3500,
+            "texto": "c. 3500 · colonias de Uruk en Siria",
+            "arriba": true
+          },
+          {
+            "ano": -3300,
+            "texto": "c. 3300 · primeras tablillas",
+            "arriba": false
+          },
+          {
+            "ano": -2900,
+            "texto": "c. 2900 · muralla de Uruk",
+            "arriba": true
+          },
+          {
+            "ano": -2550,
+            "texto": "c. 2600–2450 · Cementerio Real de Ur",
+            "arriba": false
+          },
+          {
+            "ano": -2450,
+            "texto": "c. 2450 · Estela de los Buitres",
+            "arriba": true
+          },
+          {
+            "ano": -2334,
+            "texto": "2334 · Sargón de Acad",
+            "arriba": false
+          },
+          {
+            "ano": -2112,
+            "texto": "2112 · Ur-Nammu",
+            "arriba": true
+          },
+          {
+            "ano": -2004,
+            "texto": "2004 · Elam saquea Ur",
+            "arriba": false
+          }
+        ],
+        "nota": "Cronología media. Las fechas anteriores al 2900 a. C. son aproximadas."
+      }
+    }
   ]
 }

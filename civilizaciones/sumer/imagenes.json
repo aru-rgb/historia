@@ -5,7 +5,7 @@
     {
       "id": "sumer-01",
       "apartado": "territorio-y-geografia",
-      "subapartado": "dos-rios-caprichosos",
+      "subapartado": null,
       "orden": 1,
       "perfil": "pais_natural",
       "ficha": "baja-mesopotamia",
@@ -54,12 +54,16 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "territorio-y-geografia",
+        "dos-rios-caprichosos"
+      ]
     },
     {
       "id": "sumer-02",
       "apartado": "territorio-y-geografia",
-      "subapartado": "un-pais-pequeno",
+      "subapartado": null,
       "orden": 2,
       "perfil": "pais_aereo",
       "ficha": "baja-mesopotamia",
@@ -109,12 +113,16 @@
           "publicacion": "originales-sumer",
           "archivo": "pais_aereo__baja-mesopotamia.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "territorio-y-geografia",
+        "un-pais-pequeno"
+      ]
     },
     {
       "id": "sumer-03",
-      "apartado": "territorio-y-geografia",
-      "subapartado": "hacer-un-campo",
+      "apartado": "clima-y-recursos",
+      "subapartado": null,
       "orden": 3,
       "perfil": "pais_habitado",
       "ficha": "baja-mesopotamia",
@@ -164,13 +172,17 @@
           "publicacion": "originales-sumer",
           "archivo": "pais_habitado__baja-mesopotamia.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "territorio-y-geografia",
+        "hacer-un-campo"
+      ]
     },
     {
       "id": "sumer-04",
-      "apartado": "origenes-del-pueblo",
-      "subapartado": "antes-de-las-ciudades",
-      "orden": 1,
+      "apartado": "origenes-y-nacimiento-del-estado",
+      "subapartado": null,
+      "orden": 4,
       "perfil": "pais_habitado",
       "ficha": "aldea-de-el-obeid",
       "descripcion": {
@@ -219,13 +231,17 @@
           "publicacion": "originales-sumer",
           "archivo": "pais_habitado__aldea-de-el-obeid.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "origenes-del-pueblo",
+        "antes-de-las-ciudades"
+      ]
     },
     {
       "id": "sumer-05",
-      "apartado": "historia-por-etapas",
-      "subapartado": "1-uruk-y-la-revolucion-urbana-c-4000-3100-a-c",
-      "orden": 1,
+      "apartado": "formacion",
+      "subapartado": null,
+      "orden": 5,
       "perfil": "arq_edificio",
       "ficha": "templo-blanco-de-uruk",
       "descripcion": {
@@ -274,13 +290,17 @@
           "publicacion": "originales-sumer",
           "archivo": "arq_edificio__templo-blanco-de-uruk.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "historia-por-etapas",
+        "1-uruk-y-la-revolucion-urbana-c-4000-3100-a-c"
+      ]
     },
     {
       "id": "sumer-06",
-      "apartado": "historia-por-etapas",
-      "subapartado": "1-uruk-y-la-revolucion-urbana-c-4000-3100-a-c",
-      "orden": 2,
+      "apartado": "formacion",
+      "subapartado": null,
+      "orden": 7,
       "perfil": "esc_transformacion",
       "ficha": "fundacion-de-habuba-kabira",
       "descripcion": {
@@ -330,13 +350,17 @@
           "publicacion": "originales-sumer",
           "archivo": "esc_transformacion__fundacion-de-habuba-kabira.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "historia-por-etapas",
+        "1-uruk-y-la-revolucion-urbana-c-4000-3100-a-c"
+      ]
     },
     {
       "id": "sumer-07",
-      "apartado": "historia-por-etapas",
-      "subapartado": "3-dinastico-arcaico-c-2900-2334-a-c",
-      "orden": 3,
+      "apartado": "primeras-etapas-y-consolidacion",
+      "subapartado": null,
+      "orden": 8,
       "perfil": "esc_acontecimiento",
       "ficha": "victoria-de-eannatum",
       "descripcion": {
@@ -385,13 +409,17 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "historia-por-etapas",
+        "3-dinastico-arcaico-c-2900-2334-a-c"
+      ]
     },
     {
       "id": "sumer-08",
-      "apartado": "historia-por-etapas",
-      "subapartado": "4-bajo-acad-2334-c-2154-a-c",
-      "orden": 4,
+      "apartado": "apogeo-y-maxima-expansion",
+      "subapartado": null,
+      "orden": 10,
       "perfil": "esc_acontecimiento",
       "ficha": "sargon-y-lugalzagesi",
       "descripcion": {
@@ -441,13 +469,17 @@
           "publicacion": "originales-sumer",
           "archivo": "esc_acontecimiento__sargon-y-lugalzagesi.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "historia-por-etapas",
+        "4-bajo-acad-2334-c-2154-a-c"
+      ]
     },
     {
       "id": "sumer-09",
-      "apartado": "historia-por-etapas",
-      "subapartado": "5-el-renacimiento-sumerio-y-la-iii-dinastia-de-ur-2112-2004-a-c",
-      "orden": 5,
+      "apartado": "etapas-finales",
+      "subapartado": null,
+      "orden": 13,
       "perfil": "esc_acontecimiento",
       "ficha": "ur-nammu-construye-el-zigurat",
       "descripcion": {
@@ -498,13 +530,17 @@
           "publicacion": "originales-sumer",
           "archivo": "esc_acontecimiento__ur-nammu-construye-el-zigurat.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "historia-por-etapas",
+        "5-el-renacimiento-sumerio-y-la-iii-dinastia-de-ur-2112-2004-a-c"
+      ]
     },
     {
       "id": "sumer-10",
-      "apartado": "gobernantes-principales",
-      "subapartado": "quien-mandaba-en-una-ciudad-sumeria",
-      "orden": 1,
+      "apartado": "formacion",
+      "subapartado": null,
+      "orden": 6,
       "perfil": "gobernantes",
       "ficha": "rey-sacerdote-de-uruk",
       "descripcion": {
@@ -553,13 +589,17 @@
           "publicacion": "originales-sumer",
           "archivo": "gobernantes__rey-sacerdote-de-uruk.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "gobernantes-principales",
+        "quien-mandaba-en-una-ciudad-sumeria"
+      ]
     },
     {
       "id": "sumer-11",
-      "apartado": "gobernantes-principales",
-      "subapartado": "algunas-figuras-de-cerca",
-      "orden": 2,
+      "apartado": "crisis-y-periodos-intermedios",
+      "subapartado": null,
+      "orden": 11,
       "perfil": "gobernantes",
       "ficha": "gudea-de-lagash",
       "descripcion": {
@@ -607,13 +647,17 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "gobernantes-principales",
+        "algunas-figuras-de-cerca"
+      ]
     },
     {
       "id": "sumer-12",
-      "apartado": "gobernantes-principales",
-      "subapartado": "algunas-figuras-de-cerca",
-      "orden": 3,
+      "apartado": "etapas-finales",
+      "subapartado": null,
+      "orden": 12,
       "perfil": "gobernantes",
       "ficha": "ur-nammu",
       "descripcion": {
@@ -662,13 +706,17 @@
           "publicacion": "originales-sumer",
           "archivo": "gobernantes__ur-nammu.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "gobernantes-principales",
+        "algunas-figuras-de-cerca"
+      ]
     },
     {
       "id": "sumer-13",
-      "apartado": "ejercito-y-guerras",
-      "subapartado": "como-se-combatia",
-      "orden": 1,
+      "apartado": "el-guerrero",
+      "subapartado": null,
+      "orden": 32,
       "perfil": "guerreros",
       "ficha": "guerrero-sumerio",
       "descripcion": {
@@ -716,13 +764,17 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
     },
     {
       "id": "sumer-14",
-      "apartado": "ejercito-y-guerras",
-      "subapartado": "como-se-combatia",
-      "orden": 2,
+      "apartado": "el-guerrero",
+      "subapartado": null,
+      "orden": 33,
       "perfil": "equipamiento",
       "ficha": "guerrero-sumerio",
       "descripcion": {
@@ -775,13 +827,17 @@
         "original": {
           "nota": "Solo código sobre sumer-13."
         }
-      }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
     },
     {
       "id": "sumer-15",
-      "apartado": "ejercito-y-guerras",
-      "subapartado": "como-se-combatia",
-      "orden": 3,
+      "apartado": "armas-y-equipo",
+      "subapartado": null,
+      "orden": 34,
       "perfil": "armas",
       "ficha": "punal-de-oro-de-ur",
       "descripcion": {
@@ -829,13 +885,17 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
     },
     {
       "id": "sumer-16",
-      "apartado": "ejercito-y-guerras",
-      "subapartado": "como-se-combatia",
-      "orden": 4,
+      "apartado": "armas-y-equipo",
+      "subapartado": null,
+      "orden": 35,
       "perfil": "armas",
       "ficha": "casco-sumerio-de-cobre",
       "descripcion": {
@@ -884,13 +944,17 @@
           "publicacion": "originales-sumer",
           "archivo": "armas__casco-sumerio-de-cobre.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
     },
     {
       "id": "sumer-17",
-      "apartado": "ejercito-y-guerras",
-      "subapartado": "como-se-combatia",
-      "orden": 5,
+      "apartado": "organizacion-y-unidades",
+      "subapartado": null,
+      "orden": 31,
       "perfil": "unidades",
       "ficha": "ejercito-sumerio",
       "descripcion": {
@@ -944,13 +1008,17 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
     },
     {
       "id": "sumer-18",
-      "apartado": "ejercito-y-guerras",
-      "subapartado": "como-se-combatia",
-      "orden": 6,
+      "apartado": "tactica-logistica-y-fortalezas",
+      "subapartado": null,
+      "orden": 39,
       "perfil": "formacion",
       "ficha": "falange-de-lagash",
       "descripcion": {
@@ -1000,13 +1068,17 @@
           "publicacion": "originales-sumer",
           "archivo": "formacion__falange-de-lagash.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
     },
     {
       "id": "sumer-19",
-      "apartado": "ejercito-y-guerras",
-      "subapartado": "como-se-combatia",
-      "orden": 7,
+      "apartado": "campanas-y-batallas-principales",
+      "subapartado": null,
+      "orden": 40,
       "perfil": "bat_primera_linea",
       "ficha": "lagash-contra-umma",
       "descripcion": {
@@ -1057,13 +1129,17 @@
           "publicacion": "originales-sumer",
           "archivo": "bat_primera_linea__lagash-contra-umma.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
     },
     {
       "id": "sumer-20",
-      "apartado": "ejercito-y-guerras",
-      "subapartado": "como-se-combatia",
-      "orden": 8,
+      "apartado": "el-arma-estrella",
+      "subapartado": null,
+      "orden": 36,
       "perfil": "vehiculos",
       "ficha": "carro-de-guerra-sumerio",
       "descripcion": {
@@ -1111,13 +1187,17 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
     },
     {
       "id": "sumer-21",
-      "apartado": "ejercito-y-guerras",
-      "subapartado": "como-se-combatia",
-      "orden": 9,
+      "apartado": "el-arma-estrella",
+      "subapartado": null,
+      "orden": 37,
       "perfil": "vehiculos_uso",
       "ficha": "carro-de-guerra-sumerio",
       "descripcion": {
@@ -1166,13 +1246,17 @@
           "publicacion": "originales-sumer",
           "archivo": "vehiculos_uso__carro-de-guerra-sumerio.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
     },
     {
       "id": "sumer-22",
-      "apartado": "ejercito-y-guerras",
-      "subapartado": "como-se-combatia",
-      "orden": 10,
+      "apartado": "el-arma-estrella",
+      "subapartado": null,
+      "orden": 38,
       "perfil": "despiece",
       "ficha": "carro-de-guerra-sumerio",
       "descripcion": {
@@ -1226,13 +1310,17 @@
           "publicacion": "originales-sumer",
           "archivo": "despiece__carro-de-guerra-sumerio.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
     },
     {
       "id": "sumer-23",
-      "apartado": "relaciones-con-otros-pueblos",
+      "apartado": "enemigos-y-aliados",
       "subapartado": null,
-      "orden": 1,
+      "orden": 41,
       "perfil": "esc_politica",
       "ficha": "juramento-de-umma",
       "descripcion": {
@@ -1283,13 +1371,17 @@
           "publicacion": "originales-sumer",
           "archivo": "esc_politica__juramento-de-umma.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "relaciones-con-otros-pueblos",
+        null
+      ]
     },
     {
       "id": "sumer-24",
-      "apartado": "relaciones-con-otros-pueblos",
-      "subapartado": "la-ruta-del-golfo",
-      "orden": 2,
+      "apartado": "economia",
+      "subapartado": null,
+      "orden": 15,
       "perfil": "vida_comercio",
       "ficha": "puerto-de-ur-cobre-de-dilmun",
       "descripcion": {
@@ -1338,13 +1430,17 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "relaciones-con-otros-pueblos",
+        "la-ruta-del-golfo"
+      ]
     },
     {
       "id": "sumer-25",
-      "apartado": "gobierno-administracion-y-leyes",
-      "subapartado": "los-escribas-columna-vertebral-del-estado",
-      "orden": 1,
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 24,
       "perfil": "inv_fabricacion",
       "ficha": "tablilla-de-arcilla",
       "descripcion": {
@@ -1401,13 +1497,17 @@
           "publicacion": "originales-sumer",
           "archivo": "inv_fabricacion__tablilla-de-arcilla.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "gobierno-administracion-y-leyes",
+        "los-escribas-columna-vertebral-del-estado"
+      ]
     },
     {
       "id": "sumer-26",
       "apartado": "sociedad",
-      "subapartado": "libres-dependientes-y-esclavos",
-      "orden": 1,
+      "subapartado": null,
+      "orden": 18,
       "perfil": "poblacion",
       "ficha": "sumer",
       "descripcion": {
@@ -1466,13 +1566,17 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "sociedad",
+        "libres-dependientes-y-esclavos"
+      ]
     },
     {
       "id": "sumer-27",
       "apartado": "sociedad",
-      "subapartado": "la-familia",
-      "orden": 2,
+      "subapartado": null,
+      "orden": 19,
       "perfil": "vida_familiar",
       "ficha": "casa-de-ur-manana",
       "descripcion": {
@@ -1525,13 +1629,17 @@
           "publicacion": "originales-sumer",
           "archivo": "vida_familiar__casa-de-ur-manana.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "sociedad",
+        "la-familia"
+      ]
     },
     {
       "id": "sumer-28",
-      "apartado": "vida-cotidiana",
-      "subapartado": "un-dia-en-la-escuela",
-      "orden": 1,
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 25,
       "perfil": "inv_ciencia",
       "ficha": "matematicas-en-la-escuela-de-ur",
       "descripcion": {
@@ -1584,13 +1692,17 @@
           "publicacion": "originales-sumer",
           "archivo": "inv_ciencia__matematicas-en-la-escuela-de-ur.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        "un-dia-en-la-escuela"
+      ]
     },
     {
       "id": "sumer-29",
-      "apartado": "vida-cotidiana",
-      "subapartado": "la-ciudad",
-      "orden": 2,
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 28,
       "perfil": "arq_ciudad",
       "ficha": "ur-iii",
       "descripcion": {
@@ -1638,13 +1750,17 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        "la-ciudad"
+      ]
     },
     {
       "id": "sumer-30",
-      "apartado": "vida-cotidiana",
-      "subapartado": "la-ciudad",
-      "orden": 3,
+      "apartado": "sociedad",
+      "subapartado": null,
+      "orden": 20,
       "perfil": "arq_calle",
       "ficha": "calle-de-ur-paleobabilonica",
       "descripcion": {
@@ -1696,13 +1812,17 @@
           "publicacion": "originales-sumer",
           "archivo": "arq_calle__calle-de-ur-paleobabilonica.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        "la-ciudad"
+      ]
     },
     {
       "id": "sumer-31",
-      "apartado": "vida-cotidiana",
-      "subapartado": "la-ciudad",
-      "orden": 4,
+      "apartado": "sociedad",
+      "subapartado": null,
+      "orden": 21,
       "perfil": "arq_interior",
       "ficha": "casa-de-ur-paleobabilonica",
       "descripcion": {
@@ -1754,13 +1874,17 @@
           "publicacion": "originales-sumer",
           "archivo": "arq_interior__casa-de-ur-paleobabilonica.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        "la-ciudad"
+      ]
     },
     {
       "id": "sumer-32",
-      "apartado": "vida-cotidiana",
+      "apartado": "sociedad",
       "subapartado": null,
-      "orden": 5,
+      "orden": 22,
       "perfil": "vida_alimentacion",
       "ficha": "cocina-paleobabilonica",
       "descripcion": {
@@ -1823,13 +1947,17 @@
           "archivo": "vida_alimentacion__cocina-paleobabilonica.png"
         },
         "archivo_web": "definitivas/sumer/sumer-32-margenes.webp"
-      }
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        null
+      ]
     },
     {
       "id": "sumer-33",
-      "apartado": "vida-cotidiana",
+      "apartado": "sociedad",
       "subapartado": null,
-      "orden": 6,
+      "orden": 23,
       "perfil": "vida_ocio",
       "ficha": "banquete-de-ur",
       "descripcion": {
@@ -1879,13 +2007,17 @@
           "publicacion": "originales-sumer",
           "archivo": "vida_ocio__banquete-de-ur.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        null
+      ]
     },
     {
       "id": "sumer-34",
       "apartado": "economia",
       "subapartado": null,
-      "orden": 1,
+      "orden": 14,
       "perfil": "vida_agricultura",
       "ficha": "lecheria-de-tell-al-ubaid",
       "descripcion": {
@@ -1938,13 +2070,17 @@
           "publicacion": "originales-sumer",
           "archivo": "vida_agricultura__lecheria-de-tell-al-ubaid.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "economia",
+        null
+      ]
     },
     {
       "id": "sumer-35",
       "apartado": "economia",
-      "subapartado": "prestamos-e-intereses",
-      "orden": 2,
+      "subapartado": null,
+      "orden": 16,
       "perfil": "inv_individual",
       "ficha": "balanza-y-pesas-de-pato",
       "descripcion": {
@@ -1993,13 +2129,17 @@
           "publicacion": "originales-sumer",
           "archivo": "inv_individual__balanza-y-pesas-de-pato.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "economia",
+        "prestamos-e-intereses"
+      ]
     },
     {
       "id": "sumer-36",
       "apartado": "economia",
-      "subapartado": "la-lana-el-gran-negocio",
-      "orden": 3,
+      "subapartado": null,
+      "orden": 17,
       "perfil": "vida_oficios",
       "ficha": "taller-textil-ur-iii",
       "descripcion": {
@@ -2049,13 +2189,17 @@
           "publicacion": "originales-sumer",
           "archivo": "vida_oficios__taller-textil-ur-iii.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "economia",
+        "la-lana-el-gran-negocio"
+      ]
     },
     {
       "id": "sumer-37",
       "apartado": "religion-y-mitologia",
       "subapartado": null,
-      "orden": 1,
+      "orden": 43,
       "perfil": "rel_panteon",
       "ficha": "panteon-acadio",
       "descripcion": {
@@ -2110,13 +2254,17 @@
           "publicacion": "originales-sumer",
           "archivo": "rel_panteon__panteon-acadio.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        null
+      ]
     },
     {
       "id": "sumer-38",
       "apartado": "religion-y-mitologia",
       "subapartado": null,
-      "orden": 2,
+      "orden": 45,
       "perfil": "rel_dioses",
       "ficha": "enki",
       "descripcion": {
@@ -2164,13 +2312,17 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        null
+      ]
     },
     {
       "id": "sumer-39",
       "apartado": "religion-y-mitologia",
-      "subapartado": "como-era-un-templo-sumerio",
-      "orden": 3,
+      "subapartado": null,
+      "orden": 46,
       "perfil": "rel_rituales",
       "ficha": "libacion-de-ur-nammu",
       "descripcion": {
@@ -2221,13 +2373,17 @@
           "publicacion": "originales-sumer",
           "archivo": "rel_rituales__libacion-de-ur-nammu.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        "como-era-un-templo-sumerio"
+      ]
     },
     {
       "id": "sumer-40",
-      "apartado": "religion-y-mitologia",
-      "subapartado": "como-era-un-templo-sumerio",
-      "orden": 4,
+      "apartado": "personajes-importantes",
+      "subapartado": null,
+      "orden": 42,
       "perfil": "rel_sacerdotes",
       "ficha": "enheduanna",
       "descripcion": {
@@ -2277,13 +2433,17 @@
           "publicacion": "originales-sumer",
           "archivo": "rel_sacerdotes__enheduanna.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        "como-era-un-templo-sumerio"
+      ]
     },
     {
       "id": "sumer-41",
       "apartado": "religion-y-mitologia",
-      "subapartado": "como-era-un-templo-sumerio",
-      "orden": 5,
+      "subapartado": null,
+      "orden": 47,
       "perfil": "rel_objetos",
       "ficha": "objetos-religiosos-sumerios",
       "descripcion": {
@@ -2338,13 +2498,17 @@
           "publicacion": "originales-sumer",
           "archivo": "rel_objetos__objetos-religiosos-sumerios.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        "como-era-un-templo-sumerio"
+      ]
     },
     {
       "id": "sumer-42",
       "apartado": "religion-y-mitologia",
-      "subapartado": "el-descenso-de-inanna",
-      "orden": 6,
+      "subapartado": null,
+      "orden": 48,
       "perfil": "rel_dioses",
       "ficha": "inanna",
       "descripcion": {
@@ -2393,13 +2557,17 @@
           "publicacion": "originales-sumer",
           "archivo": "rel_dioses__inanna.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        "el-descenso-de-inanna"
+      ]
     },
     {
       "id": "sumer-43",
-      "apartado": "lengua-y-escritura",
-      "subapartado": "como-funcionaba-el-cuneiforme",
-      "orden": 1,
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 26,
       "perfil": "inv_escritura",
       "ficha": "ladrillo-de-ur-namma",
       "descripcion": {
@@ -2457,13 +2625,17 @@
           "publicacion": "originales-sumer",
           "archivo": "inv_escritura__ladrillo-de-ur-namma.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "lengua-y-escritura",
+        "como-funcionaba-el-cuneiforme"
+      ]
     },
     {
       "id": "sumer-44",
-      "apartado": "arte-y-arquitectura",
-      "subapartado": "el-zigurat-de-ur-por-dentro",
-      "orden": 1,
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 27,
       "perfil": "arq_edificio",
       "ficha": "zigurat-de-ur",
       "descripcion": {
@@ -2512,13 +2684,17 @@
           "publicacion": "originales-sumer",
           "archivo": "arq_edificio__zigurat-de-ur.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "arte-y-arquitectura",
+        "el-zigurat-de-ur-por-dentro"
+      ]
     },
     {
       "id": "sumer-45",
-      "apartado": "arte-y-arquitectura",
-      "subapartado": "el-zigurat-de-ur-por-dentro",
-      "orden": 2,
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 29,
       "perfil": "arq_seccion",
       "ficha": "zigurat-de-ur",
       "descripcion": {
@@ -2577,13 +2753,17 @@
           "archivo": "arq_seccion__zigurat-de-ur.png"
         },
         "archivo_web": "definitivas/sumer/sumer-45-margenes.webp"
-      }
+      },
+      "apartado_anterior": [
+        "arte-y-arquitectura",
+        "el-zigurat-de-ur-por-dentro"
+      ]
     },
     {
       "id": "sumer-46",
-      "apartado": "arte-y-arquitectura",
+      "apartado": "cultura",
       "subapartado": null,
-      "orden": 3,
+      "orden": 30,
       "perfil": "inv_fabricacion",
       "ficha": "ladrillo-de-barro",
       "descripcion": {
@@ -2640,13 +2820,17 @@
           "publicacion": "originales-sumer",
           "archivo": "inv_fabricacion__ladrillo-de-barro.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "arte-y-arquitectura",
+        null
+      ]
     },
     {
       "id": "sumer-47",
-      "apartado": "arte-y-arquitectura",
-      "subapartado": "el-cementerio-real-de-ur",
-      "orden": 4,
+      "apartado": "primeras-etapas-y-consolidacion",
+      "subapartado": null,
+      "orden": 9,
       "perfil": "rel_funerarias",
       "ficha": "entierro-de-puabi",
       "descripcion": {
@@ -2696,13 +2880,17 @@
           "publicacion": "originales-sumer",
           "archivo": "rel_funerarias__entierro-de-puabi.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "arte-y-arquitectura",
+        "el-cementerio-real-de-ur"
+      ]
     },
     {
       "id": "sumer-48",
-      "apartado": "literatura-ciencia-y-tecnica",
-      "subapartado": "gilgamesh-en-sumerio",
-      "orden": 1,
+      "apartado": "religion-y-mitologia",
+      "subapartado": null,
+      "orden": 44,
       "perfil": "rel_mitos",
       "ficha": "gilgamesh-y-humbaba",
       "descripcion": {
@@ -2752,13 +2940,17 @@
           "publicacion": "originales-sumer",
           "archivo": "rel_mitos__gilgamesh-y-humbaba.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "literatura-ciencia-y-tecnica",
+        "gilgamesh-en-sumerio"
+      ]
     },
     {
       "id": "sumer-49",
-      "apartado": "literatura-ciencia-y-tecnica",
+      "apartado": "inventos-y-aportaciones",
       "subapartado": null,
-      "orden": 2,
+      "orden": 49,
       "perfil": "inv_despiece",
       "ficha": "torno-de-alfarero",
       "descripcion": {
@@ -2812,13 +3004,17 @@
         "original": {
           "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
         }
-      }
+      },
+      "apartado_anterior": [
+        "literatura-ciencia-y-tecnica",
+        null
+      ]
     },
     {
       "id": "sumer-50",
-      "apartado": "literatura-ciencia-y-tecnica",
+      "apartado": "inventos-y-aportaciones",
       "subapartado": null,
-      "orden": 3,
+      "orden": 50,
       "perfil": "inv_uso",
       "ficha": "torno-de-alfarero",
       "descripcion": {
@@ -2868,13 +3064,17 @@
           "publicacion": "originales-sumer",
           "archivo": "inv_uso__torno-de-alfarero.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "literatura-ciencia-y-tecnica",
+        null
+      ]
     },
     {
       "id": "sumer-51",
-      "apartado": "literatura-ciencia-y-tecnica",
+      "apartado": "inventos-y-aportaciones",
       "subapartado": null,
-      "orden": 4,
+      "orden": 51,
       "perfil": "inv_evolucion",
       "ficha": "hoces-de-mesopotamia",
       "descripcion": {
@@ -2930,13 +3130,17 @@
           "publicacion": "originales-sumer",
           "archivo": "inv_evolucion__hoces-de-mesopotamia.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "literatura-ciencia-y-tecnica",
+        null
+      ]
     },
     {
       "id": "sumer-52",
-      "apartado": "decadencia-y-fin",
-      "subapartado": "desaparecieron-los-sumerios",
-      "orden": 1,
+      "apartado": "decadencia-y-caida",
+      "subapartado": null,
+      "orden": 52,
       "perfil": "esc_crisis",
       "ficha": "caida-de-ur",
       "descripcion": {
@@ -2986,7 +3190,11 @@
           "publicacion": "originales-sumer",
           "archivo": "esc_crisis__caida-de-ur.png"
         }
-      }
+      },
+      "apartado_anterior": [
+        "decadencia-y-fin",
+        "desaparecieron-los-sumerios"
+      ]
     }
   ],
   "resumen": {

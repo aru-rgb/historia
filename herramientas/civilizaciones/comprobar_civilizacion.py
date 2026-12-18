@@ -2,7 +2,7 @@
 """Comprueba el archivo de una civilización antes de generar o publicar (no gasta nada).
 
 Estructura
-- ficha.json sigue el índice común de 24 apartados, en orden, y las portadas no llevan imágenes.
+- ficha.json sigue el índice común (indice_comun.json), en orden, y los apéndices no llevan ilustraciones.
 Plan visual (imagenes.json)
 - identificadores únicos; cada recurso en un apartado o subapartado que existe;
 - diseño del manual conocido y permitido en producción (sin portadas);
@@ -39,12 +39,9 @@ import planificar  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parents[2]
 IMG = RAIZ / "herramientas" / "imagenes"
-INDICE = ["Ficha rápida", "En pocas palabras", "Territorio y geografía", "Cómo lo sabemos", "Orígenes del pueblo",
-          "Historia por etapas", "Gobernantes principales", "Ejército y guerras", "Relaciones con otros pueblos",
-          "Gobierno, administración y leyes", "Sociedad", "Vida cotidiana", "Economía", "Religión y mitología",
-          "Lengua y escritura", "Arte y arquitectura", "Literatura, ciencia y técnica", "Decadencia y fin",
-          "Legado hasta hoy", "Mitos y errores frecuentes", "Dónde verlo hoy", "Cronología", "Glosario", "Relacionados y fuentes"]
-SIN_IMAGENES = {"Ficha rápida", "En pocas palabras"}       # sin portadas
+_IDX = json.loads((Path(__file__).resolve().parent / "indice_comun.json").read_text(encoding="utf-8"))
+INDICE = [a["id"] for p in _IDX["partes"] for a in p["apartados"]]
+SIN_IMAGENES = {a["id"] for p in _IDX["partes"] for a in p["apartados"] if a["num"] in _IDX["sin_ilustraciones"]}
 
 
 def huella(im: Image.Image) -> int:
@@ -80,12 +77,11 @@ def main():
     ficha, plan, av = planificar.completar(a.civ, planificar.historial_gasto(a.gasto))
     avisos += av
     # ---- estructura
-    titulos = [x["titulo"] if isinstance(x["titulo"], str) else x["titulo"]["es"] for x in ficha["apartados"]]
-    if titulos != INDICE:
-        errores.append("ficha.json no sigue el índice común de 24 apartados en su orden")
+    if [x["id"] for x in ficha["apartados"]] != INDICE:
+        errores.append("ficha.json no sigue el índice común (indice_comun.json: 8 partes, 39 apartados) en su orden")
     for x in ficha["apartados"]:
-        if x["titulo"] in SIN_IMAGENES and x["admite_imagenes"]:
-            errores.append(f"«{x['titulo']}» no debe llevar imágenes (sin portadas)")
+        if x["id"] in SIN_IMAGENES and x["admite_imagenes"]:
+            errores.append(f"«{x['titulo']}» no debe llevar ilustraciones (apéndices)")
     # ---- plan
     rs = plan["recursos"]
     ids = [r["id"] for r in rs]
