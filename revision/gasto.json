@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 5.4196,
-   "imagenes": 78
+   "usd": 5.5275,
+   "imagenes": 79
   }
  },
  "historial": [
@@ -1494,6 +1494,29 @@
      "text_tokens": 0
     },
     "total_tokens": 2105
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:31:14Z",
+   "perfil": "arq_edificio",
+   "id": "templo-blanco-de-uruk",
+   "usd": 0.1079,
+   "usage": {
+    "input_tokens": 2251,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 715
+    },
+    "output_tokens": 3067,
+    "output_tokens_details": {
+     "image_tokens": 3067,
+     "text_tokens": 0
+    },
+    "total_tokens": 5318
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",

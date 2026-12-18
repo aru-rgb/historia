@@ -1,26 +1,49 @@
 {
-  "partenon": {
-    "estado": "validada",
-    "titulo": "El Partenón de Atenas (c. 432 a. C.)",
-    "categoria": "sujeto",
-    "epoca": null,
-    "archivo": "img/arq-edificio/partenon.webp",
-    "mini": "img/arq-edificio/partenon-mini.webp",
-    "fondo": {
-      "medido": "#E9C193",
-      "final": "#E9C89F"
-    },
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "complejidad": "high",
-    "tamano": "1920x1280",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "prompt_sha": "8a78e55d07d0b6d9",
-    "coste_usd": 0.1083,
-    "fecha": "2026-12-17T18:34:18Z",
-    "kb": 401.3,
-    "fecha_revision": "2026-12-17T18:41:44Z"
-  }
+ "partenon": {
+  "estado": "validada",
+  "titulo": "El Partenón de Atenas (c. 432 a. C.)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/arq-edificio/partenon.webp",
+  "mini": "img/arq-edificio/partenon-mini.webp",
+  "fondo": {
+   "medido": "#E9C193",
+   "final": "#E9C89F"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "8a78e55d07d0b6d9",
+  "coste_usd": 0.1083,
+  "fecha": "2026-12-17T18:34:18Z",
+  "kb": 401.3,
+  "fecha_revision": "2026-12-17T18:41:44Z"
+ },
+ "templo-blanco-de-uruk": {
+  "estado": "pendiente",
+  "titulo": "El Templo Blanco de Uruk",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/arq-edificio/templo-blanco-de-uruk.webp",
+  "mini": "img/arq-edificio/templo-blanco-de-uruk-mini.webp",
+  "fondo": {
+   "medido": "#E8BD8D",
+   "final": "#E9C899"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "2668fa822a62d1bd",
+  "coste_usd": 0.1079,
+  "fecha": "2026-12-18T04:31:14Z",
+  "kb": 460.8
+ }
 }
