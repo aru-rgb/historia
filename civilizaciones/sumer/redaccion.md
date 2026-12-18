@@ -1,6 +1,6 @@
 # Guía de redacción: Civilización sumeria
 
-39 apartados · 7 redactados (7385 palabras) · 57 figuras en el documento.
+39 apartados · 12 redactados (11781 palabras) · 62 figuras en el documento.
 
 Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano. Normas: `herramientas/civilizaciones/normas_redaccion.md`.
 
@@ -41,28 +41,33 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano
 ## III. Historia completa
 
 ### 3.1 Formación: Uruk y Yemdet Nasr (c. 4000 – 2900 a. C.)
-- Texto: por redactar
-- Figura 10 · `sumer-05` · El Templo Blanco de Uruk · sin marca (se reparte sola; marca `<?fig sumer-05?>`)
-- Figura 12 · `sumer-06` · La fundación de Habuba Kabira, colonia de Uruk · sin marca (se reparte sola; marca `<?fig sumer-06?>`)
-- Figura 11 · `sumer-10` · El «rey-sacerdote» de Uruk · sin marca (se reparte sola; marca `<?fig sumer-10?>`)
+- Texto: redactado, 1118 palabras · secciones: Uruk, la primera gran ciudad, Las grandes innovaciones, Gobernantes clave, Los vecinos: la expansión de Uruk, Yemdet Nasr (c. 3100 – 2900 a. C.): la transición
+- Figura 11 · `sumer-05` · El Templo Blanco de Uruk · colocada con marca
+- Figura 13 · `sumer-06` · La fundación de Habuba Kabira, colonia de Uruk · colocada con marca
+- Figura 12 · `sumer-10` · El «rey-sacerdote» de Uruk · colocada con marca
+- Figura 10 · `sumer-mapa-uruk` · La expansión de Uruk (foto real o esquema por código)
 
 ### 3.2 Consolidación: las ciudades-estado del Dinástico Arcaico (c. 2900 – 2334 a. C.)
-- Texto: por redactar
-- Figura 13 · `sumer-07` · Victoria de Eannatum de Lagash sobre Umma · sin marca (se reparte sola; marca `<?fig sumer-07?>`)
-- Figura 14 · `sumer-47` · El entierro de la reina Puabi en Ur · sin marca (se reparte sola; marca `<?fig sumer-47?>`)
+- Texto: redactado, 1051 palabras · secciones: Hechos principales, Gobernantes clave, Los vecinos
+- Figura 16 · `sumer-07` · Victoria de Eannatum de Lagash sobre Umma · colocada con marca
+- Figura 15 · `sumer-47` · El entierro de la reina Puabi en Ur · colocada con marca
+- Figura 14 · `sumer-mapa-da` · Las ciudades-estado rivales (foto real o esquema por código)
 
 ### 3.3 Sumer en el Imperio acadio (2334 – 2154 a. C.)
-- Texto: por redactar
-- Figura 15 · `sumer-08` · Sargón de Acad lleva cautivo a Lugalzagesi a Nippur · sin marca (se reparte sola; marca `<?fig sumer-08?>`)
+- Texto: redactado, 848 palabras · secciones: Hechos principales, Gobernantes clave, Los vecinos
+- Figura 18 · `sumer-08` · Sargón de Acad lleva cautivo a Lugalzagesi a Nippur · colocada con marca
+- Figura 17 · `sumer-mapa-acad` · El Imperio acadio (foto real o esquema por código)
 
 ### 3.4 Crisis: los gutis y la Lagash de Gudea (c. 2154 – 2112 a. C.)
-- Texto: por redactar
-- Figura 16 · `sumer-11` · Gudea, gobernante de Lagash · sin marca (se reparte sola; marca `<?fig sumer-11?>`)
+- Texto: redactado, 574 palabras · secciones: Hechos principales, Gobernantes clave, Los vecinos
+- Figura 20 · `sumer-11` · Gudea, gobernante de Lagash · colocada con marca
+- Figura 19 · `sumer-mapa-gutis` · Gutis, Lagash y Uruk (foto real o esquema por código)
 
 ### 3.5 Esplendor final y caída: la III dinastía de Ur (2112 – 2004 a. C.)
-- Texto: por redactar
-- Figura 18 · `sumer-09` · Ur-Nammu construye el zigurat de Ur · sin marca (se reparte sola; marca `<?fig sumer-09?>`)
-- Figura 17 · `sumer-12` · Ur-Nammu, rey de Ur · sin marca (se reparte sola; marca `<?fig sumer-12?>`)
+- Texto: redactado, 805 palabras · secciones: Hechos principales, Gobernantes clave, Los vecinos
+- Figura 22 · `sumer-09` · Ur-Nammu construye el zigurat de Ur · colocada con marca
+- Figura 23 · `sumer-12` · Ur-Nammu, rey de Ur · colocada con marca
+- Figura 21 · `sumer-mapa-ur3` · El estado de la III dinastía de Ur (foto real o esquema por código)
 
 ## IV. Cómo funcionaba
 
@@ -71,29 +76,29 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano
 
 ### 4.2 Economía
 - Texto: por redactar
-- Figura 20 · `sumer-24` · El cobre de Dilmun llega al puerto de Ur · sin marca (se reparte sola; marca `<?fig sumer-24?>`)
-- Figura 19 · `sumer-34` · Ordeño y elaboración de lácteos en Sumer · sin marca (se reparte sola; marca `<?fig sumer-34?>`) · rigor: Ropa de trabajo completa: en el friso de Tell al-Ubaid los trabajadores llevan solo falda.
-- Figura 21 · `sumer-35` · Balanza de platillos y pesas de piedra en forma de pato · sin marca (se reparte sola; marca `<?fig sumer-35?>`)
-- Figura 22 · `sumer-36` · Un taller textil de la III dinastía de Ur · sin marca (se reparte sola; marca `<?fig sumer-36?>`)
+- Figura 25 · `sumer-24` · El cobre de Dilmun llega al puerto de Ur · sin marca (se reparte sola; marca `<?fig sumer-24?>`)
+- Figura 24 · `sumer-34` · Ordeño y elaboración de lácteos en Sumer · sin marca (se reparte sola; marca `<?fig sumer-34?>`) · rigor: Ropa de trabajo completa: en el friso de Tell al-Ubaid los trabajadores llevan solo falda.
+- Figura 26 · `sumer-35` · Balanza de platillos y pesas de piedra en forma de pato · sin marca (se reparte sola; marca `<?fig sumer-35?>`)
+- Figura 27 · `sumer-36` · Un taller textil de la III dinastía de Ur · sin marca (se reparte sola; marca `<?fig sumer-36?>`)
 
 ### 4.3 Sociedad
 - Texto: por redactar
-- Figura 23 · `sumer-26` · Las clases sociales de Sumer · sin marca (se reparte sola; marca `<?fig sumer-26?>`) · rigor: La vestimenta cubre el torso más que en las fuentes: en el arte sumerio muchos hombres aparecen con el torso descubierto y la dama noble con el hombro derecho descubierto.
-- Figura 24 · `sumer-27` · Una mañana en una casa de Ur · sin marca (se reparte sola; marca `<?fig sumer-27?>`) · rigor: Basada en casas y textos escolares de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer.
-- Figura 25 · `sumer-30` · Una calle de Ur (periodo paleobabilónico) · sin marca (se reparte sola; marca `<?fig sumer-30?>`) · rigor: Basada en el barrio excavado por Woolley, de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer.
-- Figura 26 · `sumer-31` · Patio de una casa de Ur (periodo paleobabilónico) · sin marca (se reparte sola; marca `<?fig sumer-31?>`) · rigor: Basada en casas excavadas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la tradición sumeria.
-- Figura 27 · `sumer-32` · Alimentos y utensilios de Mesopotamia (periodo paleobabilónico) · sin marca (se reparte sola; marca `<?fig sumer-32?>`) · rigor: Las recetas conservadas (tablillas de Yale) son paleobabilónicas, c. 1750 a. C., posteriores a Sumer.
-- Figura 28 · `sumer-33` · Un banquete en Ur · sin marca (se reparte sola; marca `<?fig sumer-33?>`)
+- Figura 28 · `sumer-26` · Las clases sociales de Sumer · sin marca (se reparte sola; marca `<?fig sumer-26?>`) · rigor: La vestimenta cubre el torso más que en las fuentes: en el arte sumerio muchos hombres aparecen con el torso descubierto y la dama noble con el hombro derecho descubierto.
+- Figura 29 · `sumer-27` · Una mañana en una casa de Ur · sin marca (se reparte sola; marca `<?fig sumer-27?>`) · rigor: Basada en casas y textos escolares de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer.
+- Figura 30 · `sumer-30` · Una calle de Ur (periodo paleobabilónico) · sin marca (se reparte sola; marca `<?fig sumer-30?>`) · rigor: Basada en el barrio excavado por Woolley, de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer.
+- Figura 31 · `sumer-31` · Patio de una casa de Ur (periodo paleobabilónico) · sin marca (se reparte sola; marca `<?fig sumer-31?>`) · rigor: Basada en casas excavadas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la tradición sumeria.
+- Figura 32 · `sumer-32` · Alimentos y utensilios de Mesopotamia (periodo paleobabilónico) · sin marca (se reparte sola; marca `<?fig sumer-32?>`) · rigor: Las recetas conservadas (tablillas de Yale) son paleobabilónicas, c. 1750 a. C., posteriores a Sumer.
+- Figura 33 · `sumer-33` · Un banquete en Ur · sin marca (se reparte sola; marca `<?fig sumer-33?>`)
 
 ### 4.4 Cultura
 - Texto: por redactar
-- Figura 29 · `sumer-25` · Cómo se hacía una tablilla de arcilla · sin marca (se reparte sola; marca `<?fig sumer-25?>`)
-- Figura 30 · `sumer-28` · Matemáticas en una escuela de escribas de Ur · sin marca (se reparte sola; marca `<?fig sumer-28?>`) · rigor: Basada en las escuelas y tablillas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la escuela sumeria.
-- Figura 33 · `sumer-29` · Ur en tiempos de la III dinastía · sin marca (se reparte sola; marca `<?fig sumer-29?>`)
-- Figura 31 · `sumer-43` · Ladrillo inscrito de Ur-Namma · sin marca (se reparte sola; marca `<?fig sumer-43?>`) · rigor: Los signos se reproducen con la tipografía cuneiforme estándar de Unicode: el texto es el auténtico, pero la forma de cada signo no copia exactamente la del ladrillo.
-- Figura 32 · `sumer-44` · Zigurat de Ur · sin marca (se reparte sola; marca `<?fig sumer-44?>`)
-- Figura 34 · `sumer-45` · Sección del zigurat de Ur · sin marca (se reparte sola; marca `<?fig sumer-45?>`)
-- Figura 35 · `sumer-46` · Cómo se hacía un ladrillo en Mesopotamia · sin marca (se reparte sola; marca `<?fig sumer-46?>`)
+- Figura 34 · `sumer-25` · Cómo se hacía una tablilla de arcilla · sin marca (se reparte sola; marca `<?fig sumer-25?>`)
+- Figura 35 · `sumer-28` · Matemáticas en una escuela de escribas de Ur · sin marca (se reparte sola; marca `<?fig sumer-28?>`) · rigor: Basada en las escuelas y tablillas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la escuela sumeria.
+- Figura 38 · `sumer-29` · Ur en tiempos de la III dinastía · sin marca (se reparte sola; marca `<?fig sumer-29?>`)
+- Figura 36 · `sumer-43` · Ladrillo inscrito de Ur-Namma · sin marca (se reparte sola; marca `<?fig sumer-43?>`) · rigor: Los signos se reproducen con la tipografía cuneiforme estándar de Unicode: el texto es el auténtico, pero la forma de cada signo no copia exactamente la del ladrillo.
+- Figura 37 · `sumer-44` · Zigurat de Ur · sin marca (se reparte sola; marca `<?fig sumer-44?>`)
+- Figura 39 · `sumer-45` · Sección del zigurat de Ur · sin marca (se reparte sola; marca `<?fig sumer-45?>`)
+- Figura 40 · `sumer-46` · Cómo se hacía un ladrillo en Mesopotamia · sin marca (se reparte sola; marca `<?fig sumer-46?>`)
 
 ## V. La guerra
 
@@ -102,35 +107,35 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano
 
 ### 5.2 Organización y unidades
 - Texto: por redactar
-- Figura 36 · `sumer-17` · Ejército sumerio (Dinástico Arcaico III) · sin marca (se reparte sola; marca `<?fig sumer-17?>`)
+- Figura 41 · `sumer-17` · Ejército sumerio (Dinástico Arcaico III) · sin marca (se reparte sola; marca `<?fig sumer-17?>`)
 
 ### 5.3 El guerrero
 - Texto: por redactar
-- Figura 37 · `sumer-13` · Lancero sumerio · sin marca (se reparte sola; marca `<?fig sumer-13?>`)
-- Figura 38 · `sumer-14` · El equipo del lancero sumerio · sin marca (se reparte sola; marca `<?fig sumer-14?>`)
+- Figura 42 · `sumer-13` · Lancero sumerio · sin marca (se reparte sola; marca `<?fig sumer-13?>`)
+- Figura 43 · `sumer-14` · El equipo del lancero sumerio · sin marca (se reparte sola; marca `<?fig sumer-14?>`)
 
 ### 5.4 Armas y equipo
 - Texto: por redactar
-- Figura 39 · `sumer-15` · Puñal de oro de Ur y su vaina · sin marca (se reparte sola; marca `<?fig sumer-15?>`)
-- Figura 40 · `sumer-16` · Casco sumerio de cobre · sin marca (se reparte sola; marca `<?fig sumer-16?>`)
+- Figura 44 · `sumer-15` · Puñal de oro de Ur y su vaina · sin marca (se reparte sola; marca `<?fig sumer-15?>`)
+- Figura 45 · `sumer-16` · Casco sumerio de cobre · sin marca (se reparte sola; marca `<?fig sumer-16?>`)
 
 ### 5.5 El arma estrella
 - Texto: por redactar
-- Figura 41 · `sumer-20` · Carro de guerra sumerio · sin marca (se reparte sola; marca `<?fig sumer-20?>`)
-- Figura 42 · `sumer-21` · Carro de guerra sumerio en combate · sin marca (se reparte sola; marca `<?fig sumer-21?>`)
-- Figura 43 · `sumer-22` · Despiece del carro de guerra sumerio · sin marca (se reparte sola; marca `<?fig sumer-22?>`)
+- Figura 46 · `sumer-20` · Carro de guerra sumerio · sin marca (se reparte sola; marca `<?fig sumer-20?>`)
+- Figura 47 · `sumer-21` · Carro de guerra sumerio en combate · sin marca (se reparte sola; marca `<?fig sumer-21?>`)
+- Figura 48 · `sumer-22` · Despiece del carro de guerra sumerio · sin marca (se reparte sola; marca `<?fig sumer-22?>`)
 
 ### 5.6 Táctica, logística y fortalezas
 - Texto: por redactar
-- Figura 44 · `sumer-18` · Falange de Lagash · sin marca (se reparte sola; marca `<?fig sumer-18?>`)
+- Figura 49 · `sumer-18` · Falange de Lagash · sin marca (se reparte sola; marca `<?fig sumer-18?>`)
 
 ### 5.7 Campañas y batallas principales
 - Texto: por redactar
-- Figura 45 · `sumer-19` · Lagash contra Umma: el choque de las falanges · sin marca (se reparte sola; marca `<?fig sumer-19?>`)
+- Figura 50 · `sumer-19` · Lagash contra Umma: el choque de las falanges · sin marca (se reparte sola; marca `<?fig sumer-19?>`)
 
 ### 5.8 Enemigos y aliados
 - Texto: por redactar
-- Figura 46 · `sumer-23` · El juramento de Umma ante Eannatum · sin marca (se reparte sola; marca `<?fig sumer-23?>`)
+- Figura 51 · `sumer-23` · El juramento de Umma ante Eannatum · sin marca (se reparte sola; marca `<?fig sumer-23?>`)
 
 ### 5.9 Balance militar
 - Texto: por redactar
@@ -139,22 +144,22 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano
 
 ### 6.1 Personajes importantes
 - Texto: por redactar
-- Figura 47 · `sumer-40` · Enheduanna, gran sacerdotisa de Nanna en Ur · sin marca (se reparte sola; marca `<?fig sumer-40?>`)
+- Figura 52 · `sumer-40` · Enheduanna, gran sacerdotisa de Nanna en Ur · sin marca (se reparte sola; marca `<?fig sumer-40?>`)
 
 ### 6.2 Religión y mitología
 - Texto: por redactar
-- Figura 48 · `sumer-37` · Dioses de Mesopotamia en la época acadia · sin marca (se reparte sola; marca `<?fig sumer-37?>`)
-- Figura 50 · `sumer-38` · Enki (Ea), dios de las aguas dulces y la sabiduría · sin marca (se reparte sola; marca `<?fig sumer-38?>`)
-- Figura 51 · `sumer-39` · Libación de Ur-Nammu ante Nanna · sin marca (se reparte sola; marca `<?fig sumer-39?>`)
-- Figura 52 · `sumer-41` · Objetos religiosos de Sumer · sin marca (se reparte sola; marca `<?fig sumer-41?>`)
-- Figura 53 · `sumer-42` · Inanna (Ishtar), diosa del amor y de la guerra · sin marca (se reparte sola; marca `<?fig sumer-42?>`)
-- Figura 49 · `sumer-48` · Gilgamesh y Enkidu contra Humbaba · sin marca (se reparte sola; marca `<?fig sumer-48?>`)
+- Figura 53 · `sumer-37` · Dioses de Mesopotamia en la época acadia · sin marca (se reparte sola; marca `<?fig sumer-37?>`)
+- Figura 55 · `sumer-38` · Enki (Ea), dios de las aguas dulces y la sabiduría · sin marca (se reparte sola; marca `<?fig sumer-38?>`)
+- Figura 56 · `sumer-39` · Libación de Ur-Nammu ante Nanna · sin marca (se reparte sola; marca `<?fig sumer-39?>`)
+- Figura 57 · `sumer-41` · Objetos religiosos de Sumer · sin marca (se reparte sola; marca `<?fig sumer-41?>`)
+- Figura 58 · `sumer-42` · Inanna (Ishtar), diosa del amor y de la guerra · sin marca (se reparte sola; marca `<?fig sumer-42?>`)
+- Figura 54 · `sumer-48` · Gilgamesh y Enkidu contra Humbaba · sin marca (se reparte sola; marca `<?fig sumer-48?>`)
 
 ### 6.3 Inventos y aportaciones
 - Texto: por redactar
-- Figura 54 · `sumer-49` · Despiece del torno de alfarero mesopotámico · sin marca (se reparte sola; marca `<?fig sumer-49?>`)
-- Figura 55 · `sumer-50` · El torno de alfarero en Mesopotamia · sin marca (se reparte sola; marca `<?fig sumer-50?>`)
-- Figura 56 · `sumer-51` · De la hoz de sílex a la de hierro en Mesopotamia · sin marca (se reparte sola; marca `<?fig sumer-51?>`)
+- Figura 59 · `sumer-49` · Despiece del torno de alfarero mesopotámico · sin marca (se reparte sola; marca `<?fig sumer-49?>`)
+- Figura 60 · `sumer-50` · El torno de alfarero en Mesopotamia · sin marca (se reparte sola; marca `<?fig sumer-50?>`)
+- Figura 61 · `sumer-51` · De la hoz de sílex a la de hierro en Mesopotamia · sin marca (se reparte sola; marca `<?fig sumer-51?>`)
 
 ### 6.4 Grandes acontecimientos
 - Texto: por redactar
@@ -163,7 +168,7 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano
 
 ### 7.1 Decadencia y caída
 - Texto: por redactar
-- Figura 57 · `sumer-52` · Ur después de su caída (2004 a. C.) · sin marca (se reparte sola; marca `<?fig sumer-52?>`)
+- Figura 62 · `sumer-52` · Ur después de su caída (2004 a. C.) · sin marca (se reparte sola; marca `<?fig sumer-52?>`)
 
 ### 7.2 Lo que vino después
 - Texto: por redactar
