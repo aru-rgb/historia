@@ -1,6 +1,6 @@
 # Guía de redacción: Civilización sumeria
 
-39 apartados · 16 redactados (16007 palabras) · 62 figuras en el documento.
+39 apartados · 25 redactados (19052 palabras) · 62 figuras en el documento.
 
 Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano. Normas: `herramientas/civilizaciones/normas_redaccion.md`.
 
@@ -103,42 +103,42 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano
 ## V. La guerra
 
 ### 5.1 El ejército a lo largo del tiempo
-- Texto: por redactar
+- Texto: redactado, 313 palabras
 
 ### 5.2 Organización y unidades
-- Texto: por redactar
-- Figura 41 · `sumer-17` · Ejército sumerio (Dinástico Arcaico III) · sin marca (se reparte sola; marca `<?fig sumer-17?>`)
+- Texto: redactado, 317 palabras
+- Figura 41 · `sumer-17` · Ejército sumerio (Dinástico Arcaico III) · colocada con marca
 
 ### 5.3 El guerrero
-- Texto: por redactar
-- Figura 42 · `sumer-13` · Lancero sumerio · sin marca (se reparte sola; marca `<?fig sumer-13?>`)
-- Figura 43 · `sumer-14` · El equipo del lancero sumerio · sin marca (se reparte sola; marca `<?fig sumer-14?>`)
+- Texto: redactado, 269 palabras
+- Figura 42 · `sumer-13` · Lancero sumerio · colocada con marca
+- Figura 43 · `sumer-14` · El equipo del lancero sumerio · colocada con marca
 
 ### 5.4 Armas y equipo
-- Texto: por redactar
-- Figura 44 · `sumer-15` · Puñal de oro de Ur y su vaina · sin marca (se reparte sola; marca `<?fig sumer-15?>`)
-- Figura 45 · `sumer-16` · Casco sumerio de cobre · sin marca (se reparte sola; marca `<?fig sumer-16?>`)
+- Texto: redactado, 319 palabras
+- Figura 45 · `sumer-15` · Puñal de oro de Ur y su vaina · colocada con marca
+- Figura 44 · `sumer-16` · Casco sumerio de cobre · colocada con marca
 
-### 5.5 El arma estrella
-- Texto: por redactar
-- Figura 46 · `sumer-20` · Carro de guerra sumerio · sin marca (se reparte sola; marca `<?fig sumer-20?>`)
-- Figura 47 · `sumer-21` · Carro de guerra sumerio en combate · sin marca (se reparte sola; marca `<?fig sumer-21?>`)
-- Figura 48 · `sumer-22` · Despiece del carro de guerra sumerio · sin marca (se reparte sola; marca `<?fig sumer-22?>`)
+### 5.5 El arma estrella: el carro de cuatro ruedas
+- Texto: redactado, 465 palabras · secciones: Cómo era, Cómo se usaba
+- Figura 46 · `sumer-20` · Carro de guerra sumerio · colocada con marca
+- Figura 48 · `sumer-21` · Carro de guerra sumerio en combate · colocada con marca
+- Figura 47 · `sumer-22` · Despiece del carro de guerra sumerio · colocada con marca
 
 ### 5.6 Táctica, logística y fortalezas
-- Texto: por redactar
-- Figura 49 · `sumer-18` · Falange de Lagash · sin marca (se reparte sola; marca `<?fig sumer-18?>`)
+- Texto: redactado, 411 palabras · secciones: La falange, La logística, Murallas y asedios
+- Figura 49 · `sumer-18` · Falange de Lagash · colocada con marca
 
 ### 5.7 Campañas y batallas principales
-- Texto: por redactar
-- Figura 50 · `sumer-19` · Lagash contra Umma: el choque de las falanges · sin marca (se reparte sola; marca `<?fig sumer-19?>`)
+- Texto: redactado, 394 palabras · secciones: La guerra de Lagash y Umma (c. 2550 – 2350 a. C.), Otras campañas principales
+- Figura 50 · `sumer-19` · Lagash contra Umma: el choque de las falanges · colocada con marca
 
 ### 5.8 Enemigos y aliados
-- Texto: por redactar
-- Figura 51 · `sumer-23` · El juramento de Umma ante Eannatum · sin marca (se reparte sola; marca `<?fig sumer-23?>`)
+- Texto: redactado, 296 palabras · secciones: Pactos y tratados, Enemigos y aliados principales
+- Figura 51 · `sumer-23` · El juramento de Umma ante Eannatum · colocada con marca
 
 ### 5.9 Balance militar
-- Texto: por redactar
+- Texto: redactado, 261 palabras
 
 ## VI. En breve
 
