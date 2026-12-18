@@ -1,6 +1,6 @@
 # Guía de redacción: Civilización sumeria
 
-39 apartados · 12 redactados (11781 palabras) · 62 figuras en el documento.
+39 apartados · 16 redactados (16007 palabras) · 62 figuras en el documento.
 
 Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano. Normas: `herramientas/civilizaciones/normas_redaccion.md`.
 
@@ -72,33 +72,33 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`; no se edita a mano
 ## IV. Cómo funcionaba
 
 ### 4.1 Gobierno
-- Texto: por redactar
+- Texto: redactado, 1014 palabras · secciones: El soberano, La corte y la administración, Las leyes y la justicia
 
 ### 4.2 Economía
-- Texto: por redactar
-- Figura 25 · `sumer-24` · El cobre de Dilmun llega al puerto de Ur · sin marca (se reparte sola; marca `<?fig sumer-24?>`)
-- Figura 24 · `sumer-34` · Ordeño y elaboración de lácteos en Sumer · sin marca (se reparte sola; marca `<?fig sumer-34?>`) · rigor: Ropa de trabajo completa: en el friso de Tell al-Ubaid los trabajadores llevan solo falda.
-- Figura 26 · `sumer-35` · Balanza de platillos y pesas de piedra en forma de pato · sin marca (se reparte sola; marca `<?fig sumer-35?>`)
-- Figura 27 · `sumer-36` · Un taller textil de la III dinastía de Ur · sin marca (se reparte sola; marca `<?fig sumer-36?>`)
+- Texto: redactado, 952 palabras · secciones: Quién producía: grandes casas y familias, La lana y los tejidos, la gran industria, La artesanía, La plata como dinero, El comercio, Los tributos
+- Figura 27 · `sumer-24` · El cobre de Dilmun llega al puerto de Ur · colocada con marca
+- Figura 24 · `sumer-34` · Ordeño y elaboración de lácteos en Sumer · colocada con marca · rigor: Ropa de trabajo completa: en el friso de Tell al-Ubaid los trabajadores llevan solo falda.
+- Figura 26 · `sumer-35` · Balanza de platillos y pesas de piedra en forma de pato · colocada con marca
+- Figura 25 · `sumer-36` · Un taller textil de la III dinastía de Ur · colocada con marca
 
 ### 4.3 Sociedad
-- Texto: por redactar
-- Figura 28 · `sumer-26` · Las clases sociales de Sumer · sin marca (se reparte sola; marca `<?fig sumer-26?>`) · rigor: La vestimenta cubre el torso más que en las fuentes: en el arte sumerio muchos hombres aparecen con el torso descubierto y la dama noble con el hombro derecho descubierto.
-- Figura 29 · `sumer-27` · Una mañana en una casa de Ur · sin marca (se reparte sola; marca `<?fig sumer-27?>`) · rigor: Basada en casas y textos escolares de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer.
-- Figura 30 · `sumer-30` · Una calle de Ur (periodo paleobabilónico) · sin marca (se reparte sola; marca `<?fig sumer-30?>`) · rigor: Basada en el barrio excavado por Woolley, de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer.
-- Figura 31 · `sumer-31` · Patio de una casa de Ur (periodo paleobabilónico) · sin marca (se reparte sola; marca `<?fig sumer-31?>`) · rigor: Basada en casas excavadas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la tradición sumeria.
-- Figura 32 · `sumer-32` · Alimentos y utensilios de Mesopotamia (periodo paleobabilónico) · sin marca (se reparte sola; marca `<?fig sumer-32?>`) · rigor: Las recetas conservadas (tablillas de Yale) son paleobabilónicas, c. 1750 a. C., posteriores a Sumer.
-- Figura 33 · `sumer-33` · Un banquete en Ur · sin marca (se reparte sola; marca `<?fig sumer-33?>`)
+- Texto: redactado, 957 palabras · secciones: Los grupos sociales, La familia, La mujer, La vida cotidiana
+- Figura 28 · `sumer-26` · Las clases sociales de Sumer · colocada con marca · rigor: La vestimenta cubre el torso más que en las fuentes: en el arte sumerio muchos hombres aparecen con el torso descubierto y la dama noble con el hombro derecho descubierto.
+- Figura 29 · `sumer-27` · Una mañana en una casa de Ur · colocada con marca · rigor: Basada en casas y textos escolares de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer.
+- Figura 30 · `sumer-30` · Una calle de Ur (periodo paleobabilónico) · colocada con marca · rigor: Basada en el barrio excavado por Woolley, de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer.
+- Figura 31 · `sumer-31` · Patio de una casa de Ur (periodo paleobabilónico) · colocada con marca · rigor: Basada en casas excavadas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la tradición sumeria.
+- Figura 32 · `sumer-32` · Alimentos y utensilios de Mesopotamia (periodo paleobabilónico) · colocada con marca · rigor: Las recetas conservadas (tablillas de Yale) son paleobabilónicas, c. 1750 a. C., posteriores a Sumer.
+- Figura 33 · `sumer-33` · Un banquete en Ur · colocada con marca
 
 ### 4.4 Cultura
-- Texto: por redactar
-- Figura 34 · `sumer-25` · Cómo se hacía una tablilla de arcilla · sin marca (se reparte sola; marca `<?fig sumer-25?>`)
-- Figura 35 · `sumer-28` · Matemáticas en una escuela de escribas de Ur · sin marca (se reparte sola; marca `<?fig sumer-28?>`) · rigor: Basada en las escuelas y tablillas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la escuela sumeria.
-- Figura 38 · `sumer-29` · Ur en tiempos de la III dinastía · sin marca (se reparte sola; marca `<?fig sumer-29?>`)
-- Figura 36 · `sumer-43` · Ladrillo inscrito de Ur-Namma · sin marca (se reparte sola; marca `<?fig sumer-43?>`) · rigor: Los signos se reproducen con la tipografía cuneiforme estándar de Unicode: el texto es el auténtico, pero la forma de cada signo no copia exactamente la del ladrillo.
-- Figura 37 · `sumer-44` · Zigurat de Ur · sin marca (se reparte sola; marca `<?fig sumer-44?>`)
-- Figura 39 · `sumer-45` · Sección del zigurat de Ur · sin marca (se reparte sola; marca `<?fig sumer-45?>`)
-- Figura 40 · `sumer-46` · Cómo se hacía un ladrillo en Mesopotamia · sin marca (se reparte sola; marca `<?fig sumer-46?>`)
+- Texto: redactado, 1303 palabras · secciones: La escritura, La literatura, Las matemáticas y la ciencia, El arte, La arquitectura
+- Figura 34 · `sumer-25` · Cómo se hacía una tablilla de arcilla · colocada con marca
+- Figura 36 · `sumer-28` · Matemáticas en una escuela de escribas de Ur · colocada con marca · rigor: Basada en las escuelas y tablillas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la escuela sumeria.
+- Figura 40 · `sumer-29` · Ur en tiempos de la III dinastía · colocada con marca
+- Figura 35 · `sumer-43` · Ladrillo inscrito de Ur-Namma · colocada con marca · rigor: Los signos se reproducen con la tipografía cuneiforme estándar de Unicode: el texto es el auténtico, pero la forma de cada signo no copia exactamente la del ladrillo.
+- Figura 38 · `sumer-44` · Zigurat de Ur · colocada con marca
+- Figura 39 · `sumer-45` · Sección del zigurat de Ur · colocada con marca
+- Figura 37 · `sumer-46` · Cómo se hacía un ladrillo en Mesopotamia · colocada con marca
 
 ## V. La guerra
 
