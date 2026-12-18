@@ -17,5 +17,23 @@
   "fecha": "2026-12-17T05:13:18Z",
   "kb": 522.8,
   "fecha_revision": "2026-12-17T07:35:04Z"
+ },
+ "rey-sacerdote-de-uruk": {
+  "estado": "pendiente",
+  "titulo": "El «rey-sacerdote» de Uruk",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/gobernantes/rey-sacerdote-de-uruk.webp",
+  "mini": "img/gobernantes/rey-sacerdote-de-uruk-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1280x1920",
+  "referencias": [],
+  "prompt_sha": "14547f2697fc7eb2",
+  "coste_usd": 0.0548,
+  "fecha": "2026-12-18T04:34:57Z",
+  "kb": 545.5
  }
 }
