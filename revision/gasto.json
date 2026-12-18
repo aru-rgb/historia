@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 6.8644,
-   "imagenes": 98
+   "usd": 6.9444,
+   "imagenes": 99
   }
  },
  "historial": [
@@ -1954,6 +1954,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3853
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:48:45Z",
+   "perfil": "vida_oficios",
+   "id": "taller-textil-ur-iii",
+   "usd": 0.08,
+   "usage": {
+    "input_tokens": 943,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 943
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3454
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
