@@ -9,6 +9,15 @@
    "mensaje": "OpenAI 400: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_8d21ba13698d46498dc74e9b57497cff. safety_violations=[sexual].",
    "prompt_sha": "129a3e407418e063",
    "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T05:01:15Z",
+   "perfil": "esc_crisis",
+   "id": "caida-de-ur",
+   "tipo": "filtro",
+   "mensaje": "OpenAI 400: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_1c645235ec3949c09834c577a4c324f0. safety_violations=[violence].",
+   "prompt_sha": "8feeff040cf2e476",
+   "civilizacion": "sumer"
   }
  ]
 }
