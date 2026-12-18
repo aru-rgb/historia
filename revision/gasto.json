@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 7.0025,
-   "imagenes": 100
+   "usd": 7.083,
+   "imagenes": 101
   }
  },
  "historial": [
@@ -2000,6 +2000,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3631
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:50:26Z",
+   "perfil": "rel_rituales",
+   "id": "libacion-de-ur-nammu",
+   "usd": 0.0805,
+   "usage": {
+    "input_tokens": 1031,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 1031
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3542
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
