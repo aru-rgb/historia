@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 7.4322,
-   "imagenes": 105
+   "usd": 7.5408,
+   "imagenes": 106
   }
  },
  "historial": [
@@ -2115,6 +2115,29 @@
      "text_tokens": 0
     },
     "total_tokens": 5340
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:54:46Z",
+   "perfil": "arq_edificio",
+   "id": "zigurat-de-ur",
+   "usd": 0.1086,
+   "usage": {
+    "input_tokens": 2397,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 861
+    },
+    "output_tokens": 3067,
+    "output_tokens_details": {
+     "image_tokens": 3067,
+     "text_tokens": 0
+    },
+    "total_tokens": 5464
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",

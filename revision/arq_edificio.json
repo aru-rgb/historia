@@ -45,5 +45,28 @@
   "coste_usd": 0.1079,
   "fecha": "2026-12-18T04:31:14Z",
   "kb": 460.8
+ },
+ "zigurat-de-ur": {
+  "estado": "pendiente",
+  "titulo": "Zigurat de Ur",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/arq-edificio/zigurat-de-ur.webp",
+  "mini": "img/arq-edificio/zigurat-de-ur-mini.webp",
+  "fondo": {
+   "medido": "#E9C193",
+   "final": "#E9C89F"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "3d936657ea601417",
+  "coste_usd": 0.1086,
+  "fecha": "2026-12-18T04:54:46Z",
+  "kb": 509.8
  }
 }
