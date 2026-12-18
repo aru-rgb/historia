@@ -31,8 +31,8 @@
   "archivo": "img/arq-seccion/zigurat-de-ur.webp",
   "mini": "img/arq-seccion/zigurat-de-ur-mini.webp",
   "fondo": {
-   "medido": "#ECC394",
-   "final": "#E9C8A0"
+   "medido": "#EBC092",
+   "final": "#E9C89D"
   },
   "modelo": "gpt-image-2.6-sunburst",
   "calidad": "xhigh",
@@ -41,9 +41,9 @@
   "referencias": [
    "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
   ],
-  "prompt_sha": "cce41126a28e2c27",
-  "coste_usd": 0.1091,
-  "fecha": "2026-12-18T04:55:49Z",
-  "kb": 468.5
+  "prompt_sha": "c80083182728f42a",
+  "coste_usd": 0.1099,
+  "fecha": "2026-12-18T14:26:08Z",
+  "kb": 447.8
  }
 }
