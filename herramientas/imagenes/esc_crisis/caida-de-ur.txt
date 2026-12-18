@@ -1,10 +1,12 @@
-TITULO: La caída de Ur, 2004 a. C.
+TITULO: Ur después de su caída (2004 a. C.)
 DOCUMENTACION: mixto
 COMPOSICION: elevada
 BASE: ur-iii, zigurat-de-ur
-Event: the end of the Third Dynasty of Ur, around 2004 BC: after years of famine and the loss of the provinces, the city of Ur is taken and sacked by the Elamites and their allies; King Ibbi-Sin is carried off captive to Elam. Known from royal letters, year-names and the Sumerian "Lament for Ur" (a literary text written later).
-Documented (follow it): the city of Ur with its walls, its courtyard houses and the ziggurat of Nanna; famine before the fall; the sack, with fires, damaged temples and houses; people leaving the city or taken away.
-Reconstructed (keep sober and generic): the morning after the sack, seen from the top of the city rampart: thin columns of smoke rising from burnt roofs in the residential quarters and from buildings of the sacred precinct, the ziggurat still standing, darkened by smoke at its foot; half-empty lanes, fallen roof beams and broken jars; a slow line of survivors (families, old people, a donkey with bundles) leaving through a gate towards the river; in the distance, a group of Elamite soldiers escorting captives away. The dress of the Elamite soldiers is not well known: keep it simple and generic, without invented armour.
-No bodies in the foreground, no gore, no apocalyptic sky, no flames engulfing the whole city, no Babylonian or Assyrian architecture.
+Event: the end of the Third Dynasty of Ur, around 2004 BC: after years of famine and the loss of its provinces, the city of Ur was taken by the Elamites and their allies, and its last king, Ibbi-Sin, was led away to Elam. Known from royal letters, year-names and the Sumerian "Lament for Ur" (a literary text written later), which mourns the empty, ruined city.
+Scene: the consequences, some days later, seen from the top of the city rampart: a quiet, desolate city in a pale, hazy morning light.
+Documented (follow it): the city of Ur with its walls, its courtyard houses and the great ziggurat of Nanna still standing; damaged temples and houses; the city emptied of most of its people, as the Lament describes.
+Reconstructed (keep sober and generic): roofs fallen in and blackened by old fires, now cold; a few walls collapsed into heaps of mud brick; doorways without doors; streets and courtyards strewn with broken pottery, scattered reed mats and fallen roof beams; the terrace of the ziggurat with dark smoke stains on its baked-brick casing and its upper shrine damaged; an abandoned ox-cart, dry and silted canals, dead date palms; a few survivors: an old woman sitting in a doorway, a man gathering what is left of his belongings, a small family with a donkey slowly walking out through a gate towards the river.
+Mood: silence, loss and decline, not combat.
 Realism: it must look like a real photograph of real people and real objects, taken on the spot with a professional camera, with natural skin, real materials, worn and used surfaces, dust and imperfections; no painterly, illustrated, video-game or poster look; every object, weapon and tool drawn with correct construction, proportions and scale, straight where it should be straight.
 People: each person in a different, natural pose and doing something different, with correct anatomy and hands, in proportion to the buildings and objects around them; nobody looks at the viewer.
+No soldiers, no fighting, no captives, no weapons in use, no bodies, no blood, no burning flames, no apocalyptic sky, no Babylonian or Assyrian architecture.

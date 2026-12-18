@@ -2,8 +2,11 @@ TITULO: Ordeño y elaboración de lácteos en Sumer
 DOCUMENTACION: documentado
 COMPOSICION: amplia
 BASE: baja-mesopotamia-dinastico-arcaico
-Scene: dairy work on the edge of a Sumerian village, Early Dynastic period, around 2500 BC, exactly as shown on the inlaid "milking frieze" from the temple of Ninhursag at Tell al-Ubaid near Ur (British Museum and Iraq Museum). Documented (follow it): a byre of bundled reeds with an arched entrance, from which calves come out; men squatting behind cows to milk them into jars; other men pouring milk through a strainer into a jar and churning milk in a large jar rolled or shaken to make butter; cattle with long horns. Around them (generic): flat fields, a canal with reeds, a few date palms, a herder with a staff, morning light.
-No wooden barns, no metal buckets, no horses, no sheepdogs of modern breeds, no fences.
+Scene: dairy work at a farmstead on the edge of a Sumerian village, Early Dynastic period, around 2500 BC, following the inlaid "milking frieze" from the temple of the goddess Ninhursag at Tell al-Ubaid near Ur (Iraq Museum and British Museum), which shows each step of the work.
+Documented (follow it): a cattle byre built of bundled reeds with an arched entrance, from which calves come out; a man sitting on a low stool behind a cow, milking it into a tall pottery jar held between his knees; another man pouring the milk through a strainer from one jar into another; two men churning milk to make butter, rocking a large pottery jar on its side; jars of finished butter and cheese stacked nearby; cattle with long, curving horns.
+Clothing: the dairy workers are fully dressed for work, in knee-length wool skirts and simple short-sleeved wool tunics, with shaven heads; a herder in a fringed wool cloak with a long staff.
+Around them (generic): flat fields of barley, an irrigation canal with reeds, a few date palms, a reed-and-mud farmhouse, soft morning light and a little dust.
 Realism: it must look like a real photograph of real people and real objects, taken on the spot with a professional camera, with natural skin, real materials, worn and used surfaces, dust and imperfections; no painterly, illustrated, video-game or poster look; every object, weapon and tool drawn with correct construction, proportions and scale, straight where it should be straight.
 People: each person in a different, natural pose and doing something different, with correct anatomy and hands, in proportion to the buildings and objects around them; nobody looks at the viewer.
 No buildings, towers, walls, domes, columns or arches of later periods anywhere in the background; no castles, no churches, no stone fortresses.
+No wooden barns, no metal buckets, no horses, no modern dogs, no fences of wood or wire.

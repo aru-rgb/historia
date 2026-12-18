@@ -114,6 +114,8 @@ jobs:
             sudo apt-get install -y -qq tesseract-ocr >/dev/null || true
             python herramientas/civilizaciones/comprobar_civilizacion.py "$IN_CIV" --gasto "$RUNNER_TEMP/revision/revision/gasto.json"
             python herramientas/imagenes/presupuesto.py --gasto "$RUNNER_TEMP/revision/revision/gasto.json" --civ "$IN_CIV"
+            if [ -n "$IN_IDS" ]; then extra+=(--solo "$IN_IDS"); fi
+            if [ -n "$IN_PRESU" ]; then extra+=(--tope-extra "$IN_PRESU"); fi
             python herramientas/civilizaciones/generar_civilizacion.py "$IN_CIV" --revision "$RUNNER_TEMP/revision" \
               --confirmar "$IN_REEMPLAZAR" "${extra[@]}"
             exit 0

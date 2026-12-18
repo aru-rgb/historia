@@ -1,15 +1,16 @@
 TITULO: Sección del zigurat de Ur
 BASE: zigurat-de-ur
-Drawing: a precise architectural section in perspective, like a plate of an architectural history book: the cut faces flat and slightly lighter, with the brick courses and bitumen visible, correct proportions from Woolley's survey.
-Section: a vertical cut along the axis of the central stairway, seen in a slight three-quarter perspective from the north-east, showing:
-1. The solid mud-brick core, with its regular brick courses, filling the whole interior (no rooms).
-2. The thick outer casing of baked brick laid in bitumen, clearly distinct from the core in colour and texture, on the cut face.
-3. The weeper holes running through the casing.
-4. The slight inward slope of the outer walls and their shallow buttresses.
-5. The central stairway rising perpendicular to the facade, and one of the two side stairways along the facade, up to the gateway on top of the first stage.
-6. The second stage, partly preserved.
-7. The third stage and the small shrine on top, drawn plainly, as a hypothetical reconstruction.
-8. The foundation on the earlier mound and the surrounding terrace pavement.
-Nothing else: no interior rooms, tunnels, chambers or tombs inside the ziggurat.
 FORMATO: horizontal
+Drawing, the essential point: a true architectural CUTAWAY, like a plate of an architectural history book: the ziggurat seen in three-quarter view from the north-east, slightly from above, with its near corner (about a quarter of the building) removed by two vertical cutting planes, so that the INSIDE of the structure is clearly visible on two flat cut faces; the cut faces are drawn flat and a little lighter than the outer surfaces, with every brick course visible.
+What the cut must show, from outside to inside:
+1. The outer casing: a thick skin of baked bricks laid in bitumen mortar, about 2.5 m thick, reddish-brown and dark, with its courses and the black lines of bitumen clearly visible on the cut face.
+2. The core: the whole interior filled solid with sun-dried mud bricks, lighter, greyish-buff, in regular courses, with no rooms, passages or chambers; the boundary between the baked-brick casing and the mud-brick core sharp and obvious.
+3. The weeper holes: narrow vertical slots running through the baked-brick casing into the core, to let the core dry out.
+4. The outer walls of the first stage sloping slightly inwards, with shallow buttresses.
+5. The three great stairways on the north-east face: the central one rising perpendicular to the facade and the two side ones running along the facade, all meeting at a gateway on top of the first stage.
+6. The second stage, smaller, partly preserved.
+7. The third stage and the small shrine on top, drawn plainly and lightly, as a hypothetical reconstruction.
+8. The foundation on the earlier mound and the paved terrace around the base.
+Proportions from Woolley's survey: base of the first stage about 62 by 43 m; first stage about 11 m high.
 Layout: everything must fit inside the central 64% of the width; the outer 18% of the width on the left and on the right must stay completely empty, plain parchment from top to bottom (labels will be written there by code).
+Nothing else: no interior rooms, tunnels, chambers or tombs inside the ziggurat, no people, no text.

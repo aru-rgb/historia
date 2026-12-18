@@ -41,6 +41,8 @@ def main():
     ap.add_argument("--simulacion", action="store_true")
     ap.add_argument("--confirmar", default="")
     ap.add_argument("--no-push", action="store_true")
+    ap.add_argument("--solo", default="", help="Rehacer solo estos recursos (ids del plan separados por comas), aunque ya tengan imagen o hayan sido rechazados; reemplaza la imagen anterior")
+    ap.add_argument("--tope-extra", type=float, default=0.0, help="Gasto máximo autorizado para ESTA ejecución (además del tope de la civilización)")
     a = ap.parse_args()
     cfg = json.loads((IMG / "config.json").read_text(encoding="utf-8"))
     if not a.simulacion:
@@ -54,7 +56,15 @@ def main():
     _, plan, avisos = planificar.completar(a.civ, planificar.historial_gasto(str(gasto) if gasto.exists() else None))
     for x in avisos:
         print("Aviso:", x)
-    pendientes = [r for r in plan["recursos"] if r["tipo"] != "codigo" and r["estado"] == "ficha lista"]
+    solo = [x.strip() for x in a.solo.split(",") if x.strip()]
+    if solo:
+        desconocidos = set(solo) - {r["id"] for r in plan["recursos"]}
+        if desconocidos:
+            sys.exit(f"Recursos que no están en el plan: {', '.join(sorted(desconocidos))}")
+        pendientes = [r for r in plan["recursos"] if r["id"] in solo and r["tipo"] != "codigo" and r["estado"] != "validada"]
+    else:
+        pendientes = [r for r in plan["recursos"] if r["tipo"] != "codigo" and r["estado"] == "ficha lista"]
+    gasto_ini = sum(h["usd"] for h in json.loads(gasto.read_text(encoding="utf-8")).get("historial", [])) if gasto.exists() else 0.0
     por_redactar = [r["id"] for r in plan["recursos"] if r["estado"] == "ficha por redactar"]
     if por_redactar:
         print("Sin ficha (no se generan):", ", ".join(por_redactar))
@@ -70,6 +80,13 @@ def main():
                "--revision", a.revision]
         if a.simulacion:
             cmd.append("--simulacion")
+        if solo and r.get("imagen"):
+            cmd += ["--reemplazar", "REEMPLAZAR"]
+        if a.tope_extra and not a.simulacion and gasto.exists():
+            gastado = sum(h["usd"] for h in json.loads(gasto.read_text(encoding="utf-8")).get("historial", [])) - gasto_ini
+            if gastado + 0.15 > a.tope_extra:      # 0,15 USD: coste máximo prudente de una imagen
+                print(f"Detenido: la siguiente imagen podría superar el gasto autorizado para esta ejecución ({a.tope_extra:.2f} USD).")
+                break
         if a.no_push:
             cmd.append("--no-push")
         print(f"→ {r['id']} · {r['diseno']} · {r['perfil']}/{r['ficha']}")
