@@ -183,7 +183,12 @@ def completar(civ: str, historial: list) -> tuple[dict, dict, list]:
                 avisos.append(f"{r['id']}: faltan los datos de la capa de código ({datos.relative_to(RAIZ)})")
         # Estado e imagen reutilizada
         v = val.get(perfil if perfil not in ("equipamiento", "fases") else {"equipamiento": "armas_c", "fases": "bat_fases"}[perfil])
-        if v and v["imagen_validada"]["id"] == r["ficha"]:
+        if r.get("definitiva"):
+            dfn = r["definitiva"]
+            r["estado"] = "definitiva"
+            r["imagen"] = {"rama": dfn["rama"], "archivo": dfn.get("archivo_web", dfn["archivo"]),
+                           "calidad": dfn.get("parametros", {}).get("calidad"), "tamano": dfn.get("parametros", {}).get("tamano")}
+        elif v and v["imagen_validada"]["id"] == r["ficha"]:
             r["estado"] = "validada"
             r["imagen"] = {"rama": v["imagen_validada"]["rama"], "archivo": v["imagen_validada"]["archivo"],
                            "calidad": v.get("parametros", {}).get("calidad"), "tamano": v.get("parametros", {}).get("tamano")}
@@ -203,7 +208,7 @@ def completar(civ: str, historial: list) -> tuple[dict, dict, list]:
             r["estado"] = "ficha lista"
         else:
             r["estado"] = "ficha por redactar"
-        if r.get("imagen") and r.get("ajuste_imagen"):
+        if r.get("imagen") and r.get("ajuste_imagen") and not r.get("definitiva"):
             # versión retocada sin regenerar (p. ej. márgenes abiertos con ajustar_margenes.py)
             r["imagen"]["original"] = r["imagen"]["archivo"]
             r["imagen"]["archivo"] = r["ajuste_imagen"]["archivo"]
@@ -214,14 +219,14 @@ def completar(civ: str, historial: list) -> tuple[dict, dict, list]:
         calidad = cfg["perfiles"].get(perfil, {}).get("calidad_por_defecto", cfg["calidad_por_defecto"])
         r["coste"] = {"pagado_usd": round(pagado, 4), "generaciones": veces,
                       "calidad": calidad if tipo != "codigo" else None,
-                      "estimado_usd": 0.0 if r["estado"] in ("validada", "pendiente de revisión") or tipo == "codigo" else round(ref or 0.0, 4)}
+                      "estimado_usd": 0.0 if r["estado"] in ("validada", "pendiente de revisión", "definitiva") or tipo == "codigo" else round(ref or 0.0, 4)}
     plan["resumen"] = resumir(plan, cfg)
     return ficha, plan, avisos
 
 
 def resumir(plan: dict, cfg: dict) -> dict:
     rs = plan["recursos"]
-    falta = [r for r in rs if r["estado"] not in ("validada", "pendiente de revisión") and r["tipo"] != "codigo"]
+    falta = [r for r in rs if r["estado"] not in ("validada", "pendiente de revisión", "definitiva") and r["tipo"] != "codigo"]
     est = sum(r["coste"]["estimado_usd"] for r in falta)
     pagado = sum(r["coste"]["pagado_usd"] for r in rs)
     margen = cfg["presupuesto"].get("margen_regeneraciones", 0.25)

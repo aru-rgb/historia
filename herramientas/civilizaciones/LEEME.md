@@ -27,3 +27,10 @@ El documento HTML **no se escribe a mano**: lo genera `construir_html.py` a part
 - La web sirve siempre la imagen limpia; los textos los pone el código.
 - Los originales PNG de OpenAI se guardan fuera del repositorio, como descargas adjuntas de la publicación `originales-<civ>` (o `originales-pruebas`). Para servir las imágenes desde otro sitio basta con cambiar `almacenamiento.base_url` (y `base_url_externo`) en `config.json` y volver a construir el HTML.
 - Presupuesto (`presupuesto.py`): 94 USD por ciclo de facturación de OpenAI y 7 USD por civilización, contando pruebas y regeneraciones. El día de inicio del ciclo está en `presupuesto.ciclo.dia_inicio` (pendiente de confirmar).
+
+## Imágenes definitivas e integración en el archivo
+
+- Una imagen aprobada como definitiva lleva en `imagenes.json` un bloque `definitiva`: archivo en la rama `imagenes-revision` (`definitivas/<civ>/`), prompt exacto (`herramientas/imagenes/validados/civ/<civ>/<id>.prompt.txt`) y su huella, parámetros, coste real con regeneraciones y dónde está el PNG original (publicación `originales-<civ>`). Las fuentes históricas de cada imagen van en `fuentes`.
+- `construir_html.py` numera las figuras siguiendo el índice, pone título, descripción, fuentes, aviso de IA y aviso de rigor en el pie, y deja ampliar cada imagen con sus rótulos sin JavaScript (`<details>`: la web carga los documentos con `innerHTML` y usa el `#` para navegar, así que no sirven ni los scripts ni `:target`).
+- Colocación: la marca `<?fig id?>` dentro del `texto` fija el sitio de una figura; las demás se reparten solas entre los párrafos. Los retratos flotan junto al texto cuando hay texto suficiente y, si no, van centrados.
+- `guia_redaccion.py <civ>` genera `civilizaciones/<civ>/redaccion.md`, la guía para redactar los apartados con sus figuras, marcas, fuentes y avisos.
