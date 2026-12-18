@@ -1,5 +1,7 @@
 TITULO: Ladrillo inscrito de Ur-Namma
 DOCUMENTACION: documentado
 Object: a square baked brick from the temple of Nanna at Ur, reign of Ur-Namma, around 2100 BC, of the kind found by thousands in his buildings, with a royal inscription that will be added later by code from the authentic text.
-Shape and material: a square baked brick about 30 cm on each side and 6–7 cm thick, of buff to reddish-brown fired clay with a slightly rough, sandy texture, small straw voids and a little wear on the edges; on its upper face a slightly recessed rectangular panel (as on stamped and inscribed bricks), smooth and completely BLANK, facing the viewer clearly.
-View: three-quarter view from the front and slightly above, the upper face well lit and readable as a flat plane, the brick centred, with a reed stylus of the kind used by scribes lying beside it for scale.
+Shape and material: a square baked brick about 35 cm on each side and 8 cm thick, like the British Museum brick BM 90009, of buff to reddish-brown fired clay with a slightly rough, sandy texture, small straw voids and a little wear on the edges; on its upper face a slightly recessed rectangular stamp panel divided by a vertical line into two columns, smooth and completely BLANK, facing the viewer clearly (the authentic text, stamped in two columns, is added later by code).
+View: view from the front and slightly above, almost square-on, the upper face well lit and readable as a flat plane, the brick centred, with a reed stylus of the kind used by scribes lying beside it for scale.
+Layout: everything must fit inside the central 64% of the width; the outer 18% of the width on the left and on the right must stay completely empty, plain parchment from top to bottom (labels will be written there by code).
+No letters, signs or pseudo-writing anywhere.

@@ -232,7 +232,8 @@
         "generaciones": 0,
         "calidad": "xhigh",
         "estimado_usd": 0.0819
-      }
+      },
+      "coherencia_con": "sumer-12"
     },
     {
       "id": "sumer-10",
@@ -490,7 +491,8 @@
         "generaciones": 0,
         "calidad": "xhigh",
         "estimado_usd": 0.0798
-      }
+      },
+      "coherencia_con": "sumer-07"
     },
     {
       "id": "sumer-19",
@@ -515,7 +517,8 @@
         "generaciones": 0,
         "calidad": "xhigh",
         "estimado_usd": 0.0796
-      }
+      },
+      "coherencia_con": "sumer-07"
     },
     {
       "id": "sumer-20",
@@ -623,7 +626,8 @@
         "generaciones": 0,
         "calidad": "high",
         "estimado_usd": 0.0453
-      }
+      },
+      "coherencia_con": "sumer-07"
     },
     {
       "id": "sumer-24",
@@ -752,6 +756,9 @@
         "generaciones": 0,
         "calidad": "high",
         "estimado_usd": 0.0452
+      },
+      "aviso_rigor": {
+        "es": "Basada en casas y textos escolares de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer."
       }
     },
     {
@@ -777,6 +784,9 @@
         "generaciones": 0,
         "calidad": "high",
         "estimado_usd": 0.0454
+      },
+      "aviso_rigor": {
+        "es": "Basada en las escuelas y tablillas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la escuela sumeria."
       }
     },
     {
@@ -1078,7 +1088,8 @@
         "generaciones": 0,
         "calidad": "xhigh",
         "estimado_usd": 0.0789
-      }
+      },
+      "coherencia_con": "sumer-12"
     },
     {
       "id": "sumer-40",
@@ -1170,7 +1181,7 @@
         "es": "Ladrillo con la inscripción de Ur-Nammu para el templo de Nanna."
       },
       "aviso_rigor": {
-        "es": "Texto pendiente de cotejar signo a signo con la edición (RIME 3/2)."
+        "es": "Los signos se reproducen con la tipografía cuneiforme estándar de Unicode: el texto es el auténtico, pero la forma de cada signo no copia exactamente la del ladrillo."
       },
       "diseno": "13 G · Inventos · escritura",
       "tipo": "ia+codigo",
@@ -1458,5 +1469,6 @@
     "pendiente_con_regeneraciones_usd": 3.5195,
     "total_previsto_usd": 5.1324,
     "tope_civilizacion_usd": 7.0
-  }
+  },
+  "_nota_coherencia": "«coherencia_con»: el recurso muestra a la misma persona que otro (Ur-Nammu: sumer-12; Eannatum: sumer-07). Su descripción es la misma en todas las fichas; al aprobar la imagen de referencia se puede añadir como COHERENCIA en la ficha."
 }

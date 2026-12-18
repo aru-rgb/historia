@@ -133,11 +133,3 @@ Total previsto: 5.13 USD de un tope de 7.00 USD
 | Recurso | Diseño | Lugar | Estado | Coste |
 |---|---|---|---|---|
 | La caída de Ur, 2004 a. C. | 09 D · Escenas · crisis | ¿Desaparecieron los sumerios? | ficha lista | falta ≈ 0.080 (xhigh) |
-
-## Diseños del manual que este plan no usa
-
-- 05 C Unidades · organización: no se propone (falta documentación: organizacion_militar)
-- 10 A Batallas · panorámica: posible en ejercito-y-guerras
-- 10 C Batallas · mapa estratégico: no se propone (falta documentación: batallas_con_desarrollo_conocido)
-- 10 D Batallas · fases: no se propone (falta documentación: batallas_con_desarrollo_conocido)
-- 10 E Batallas · comandantes: no se propone (falta documentación: batallas_con_desarrollo_conocido)

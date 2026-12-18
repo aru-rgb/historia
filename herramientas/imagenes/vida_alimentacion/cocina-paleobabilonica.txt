@@ -12,3 +12,4 @@ Items: foods and vessels of southern Mesopotamia around 1750 BC, based on texts 
 9. A small dish of cumin and coriander seeds.
 10. A saddle quern of basalt with its grinding stone and a little barley grain and flour on it.
 No pomegranates, citrus, rice, olives, chickens, eggs of hens, sugar, glass, metal cutlery.
+Layout: everything must fit inside the central 64% of the width; the outer 18% of the width on the left and on the right must stay completely empty, plain parchment from top to bottom (labels will be written there by code).

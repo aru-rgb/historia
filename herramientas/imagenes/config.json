@@ -27,7 +27,7 @@
   "max_imagenes_por_ejecucion": 60,
 
   "_presupuesto_nota": "Control de gasto (presupuesto.py). Se cuenta siempre desde el historial completo de revision/gasto.json: pruebas, regeneraciones y producción. «ciclo» es el periodo de renovación de los créditos de OpenAI: empieza el día dia_inicio de cada mes; mientras «confirmado» sea false, el día es provisional. «por_civilizacion_usd» suma todo lo pagado por las imágenes del plan de esa civilización, incluidas las pruebas ya hechas.",
-  "presupuesto": {"mensual_usd": 94.0, "por_civilizacion_usd": 7.0, "margen_regeneraciones": 0.25, "ciclo": {"dia_inicio": 1, "zona": "UTC", "confirmado": false}},
+  "presupuesto": {"mensual_usd": 94.0, "por_civilizacion_usd": 7.0, "margen_regeneraciones": 0.25, "ciclo": {"dia_inicio": 14, "zona": "UTC", "confirmado": true}},
   "presupuesto_mensual_usd": 94.0,
   "presupuesto_por_ejecucion_usd_por_defecto": 0.5,
 

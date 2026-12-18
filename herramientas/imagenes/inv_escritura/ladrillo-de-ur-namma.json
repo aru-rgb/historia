@@ -1,29 +1,86 @@
 {
-  "_nota": "Diseño G (escritura). Los signos se graban por código desde «superficies» (Unicode). esquinas = cuatro esquinas de la cara escrita en la imagen ya generada (sup. izq., sup. der., inf. der., inf. izq.; proporción 0–1). verificado: false hasta cotejar signo a signo con la edición citada; mientras, la imagen lleva el aviso y no se publica. Los glifos son los estándar de Unicode (Noto Sans Cuneiform), no reproducen la paleografía exacta del original.",
+  "_nota": "Diseño G (escritura). Los signos se graban por código desde «superficies» (Unicode). esquinas = cuatro esquinas de la cara escrita en la imagen ya generada (sup. izq., sup. der., inf. der., inf. izq.; proporción 0–1). verificado: true desde el 18-12-2026 (texto cotejado con la transliteración de CDLI de dos ejemplares). Los glifos son los estándar de Unicode (Noto Sans Cuneiform), no reproducen la paleografía exacta del original.",
   "titulo": "Ladrillo inscrito de Ur-Namma",
   "imagen": "img/inv-escritura/ladrillo-de-ur-namma.webp",
-  "verificado": false,
-  "edicion": "Inscripción de ladrillo de Ur-Namma para el templo de Nanna en Ur (Frayne, RIME 3/2, Ur-Namma; ORACC/ETCSL). Comprobar la variante exacta antes de publicar.",
-  "estilo": {"panel_x": [0.80, 0.975], "panel_y": 0.08, "columna_izq": [0.02, 0.16], "columna_der": [0.80, 0.975], "tamano": 0.0115},
+  "verificado": true,
+  "edicion": "Frayne, RIME 3/2.1.1.4 (Ur-Namma 4): ladrillo estampado del templo de Nanna y la muralla de Ur. Cotejado con los ejemplares CDLI P226647 (British Museum 90009) y P227114 (Penn Museum), 18-12-2026.",
+  "estilo": {
+    "panel_x": [
+      0.84,
+      0.99
+    ],
+    "panel_y": 0.08,
+    "columna_izq": [
+      0.02,
+      0.16
+    ],
+    "columna_der": [
+      0.84,
+      0.99
+    ],
+    "tamano": 0.0115
+  },
   "superficies": [
     {
-      "id": "cara",
-      "esquinas": [[0.33, 0.22], [0.64, 0.25], [0.62, 0.74], [0.31, 0.70]],
-      "lineas": ["𒀭𒋀𒆠", "𒈗𒀀𒉌", "𒌨𒀭𒇉", "𒍑𒆗𒂵", "𒈗𒋀𒀊𒆠𒈠", "𒈗𒆠𒂗𒄀𒆠𒌵𒆤", "𒂍𒀀𒉌", "𒈬𒈾𒆕"],
+      "id": "columna-1",
+      "esquinas": null,
+      "lineas": [
+        "𒀭𒋀𒆠",
+        "𒈗𒀀𒉌",
+        "𒌨𒀭𒇉",
+        "𒈗𒋀𒀊𒆠𒈠𒆤"
+      ],
+      "alineacion": "izquierda",
+      "renglones": true,
+      "profundidad": 0.6
+    },
+    {
+      "id": "columna-2",
+      "esquinas": null,
+      "lineas": [
+        "𒂍𒀀𒉌",
+        "𒈬𒈾𒆕",
+        "𒂦𒋀𒀊𒆠𒈠",
+        "𒈬𒈾𒆕"
+      ],
       "alineacion": "izquierda",
       "renglones": true,
       "profundidad": 0.6
     }
   ],
   "transcripcion": [
-    {"translit": "{d}nanna", "traduccion": "Para Nanna,"},
-    {"translit": "lugal-a-ni", "traduccion": "su señor,"},
-    {"translit": "ur-{d}namma", "traduccion": "Ur-Namma,"},
-    {"translit": "nita kalag-ga", "traduccion": "hombre poderoso,"},
-    {"translit": "lugal uri5{ki}-ma", "traduccion": "rey de Ur,"},
-    {"translit": "lugal ki-en-gi ki-uri-ke4", "traduccion": "rey de Sumer y Acad,"},
-    {"translit": "e2-a-ni", "traduccion": "su templo"},
-    {"translit": "mu-na-du3", "traduccion": "le construyó."}
+    {
+      "translit": "{d}nanna",
+      "traduccion": "Para Nanna,"
+    },
+    {
+      "translit": "lugal-a-ni",
+      "traduccion": "su señor,"
+    },
+    {
+      "translit": "ur-{d}namma",
+      "traduccion": "Ur-Namma,"
+    },
+    {
+      "translit": "lugal uri5{ki}-ma-ke4",
+      "traduccion": "rey de Ur,"
+    },
+    {
+      "translit": "e2-a-ni",
+      "traduccion": "su templo"
+    },
+    {
+      "translit": "mu-na-du3",
+      "traduccion": "le construyó;"
+    },
+    {
+      "translit": "bad3 uri5{ki}-ma",
+      "traduccion": "la muralla de Ur"
+    },
+    {
+      "translit": "mu-na-du3",
+      "traduccion": "le construyó."
+    }
   ],
   "elementos": []
 }

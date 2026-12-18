@@ -12,6 +12,7 @@ Stairs: three stairways of about one hundred steps each on the north-east face: 
 Upper stages: a second, smaller stage is partly preserved; the third stage and the shrine on top are not preserved and are hypothetical reconstructions.
 Colours: the brown and buff of baked brick and bitumen; no glazed bricks, no paint, no stone.
 
+Drawing: a precise architectural section in perspective, like a plate of an architectural history book: the cut faces flat and slightly lighter, with the brick courses and bitumen visible, correct proportions from Woolley's survey.
 Section: a vertical cut along the axis of the central stairway, seen in a slight three-quarter perspective from the north-east, showing:
 1. The solid mud-brick core, with its regular brick courses, filling the whole interior (no rooms).
 2. The thick outer casing of baked brick laid in bitumen, clearly distinct from the core in colour and texture, on the cut face.
@@ -22,6 +23,7 @@ Section: a vertical cut along the axis of the central stairway, seen in a slight
 7. The third stage and the small shrine on top, drawn plainly, as a hypothetical reconstruction.
 8. The foundation on the earlier mound and the surrounding terrace pavement.
 Nothing else: no interior rooms, tunnels, chambers or tombs inside the ziggurat.
+Layout: everything must fit inside the central 64% of the width; the outer 18% of the width on the left and on the right must stay completely empty, plain parchment from top to bottom (labels will be written there by code).
 
 The attached image is the fixed style reference for this whole series: copy only its rendering technique, parchment background colour and texture and its soft lighting. Do NOT include any person, body or ground scene from the reference: this image shows only the building described in this prompt.
 

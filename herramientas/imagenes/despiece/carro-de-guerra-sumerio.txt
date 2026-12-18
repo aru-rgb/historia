@@ -1,4 +1,5 @@
 TITULO: Despiece del carro de guerra sumerio
+Drawing: a precise technical exploded view, like the plates of a museum catalogue, every part drawn with real wood grain, leather, copper and joints and correct proportions, moved apart along its own assembly axis so that it is clear where it fits; no animals, no people, no guide lines (they will be added by code if needed).
 Vehicle: Sumerian four-wheeled battle wagon, Early Dynastic III period, around 2600–2450 BC (Standard of Ur, remains from the Royal Cemetery of Ur and Kish), in an exploded three-quarter view from the front left and slightly above.
 Components to show, separated along their assembly axes and nothing else:
 1. Platform: the short narrow wooden floor of the body.
@@ -12,3 +13,4 @@ Components to show, separated along their assembly axes and nothing else:
 9. Rein ring: the double rein ring (terret) of copper or silver, lifted above the pole where it is fixed.
 Do not show how the wheels turn on the axles, any linch-pins, bearings, suspension, brakes or joinery that is not listed: they are not known.
 FORMATO: horizontal
+Layout: everything must fit inside the central 64% of the width; the outer 18% of the width on the left and on the right must stay completely empty, plain parchment from top to bottom (labels will be written there by code).

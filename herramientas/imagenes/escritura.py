@@ -71,6 +71,8 @@ def texto_plano(sup, ancho, alto, escala=3):
 def grabar(im, sup):
     """Pone la máscara en perspectiva sobre la superficie y la «hunde» en el material."""
     w, h = im.size
+    if not sup.get("esquinas"):
+        return im                      # esquinas sin marcar todavía: se marcan sobre la imagen generada
     esq = [(x * w, y * h) for x, y in sup["esquinas"]]
     ancho = int(max(np.hypot(esq[1][0] - esq[0][0], esq[1][1] - esq[0][1]), np.hypot(esq[2][0] - esq[3][0], esq[2][1] - esq[3][1])))
     alto = int(max(np.hypot(esq[3][0] - esq[0][0], esq[3][1] - esq[0][1]), np.hypot(esq[2][0] - esq[1][0], esq[2][1] - esq[1][1])))
