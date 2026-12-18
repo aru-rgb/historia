@@ -1,33 +1,62 @@
 {
-  "dioses-de-egipto": {
-    "estado": "validada",
-    "titulo": "Dioses del antiguo Egipto (Imperio Nuevo)",
-    "categoria": "sujeto",
-    "epoca": null,
-    "archivo": "img/rel-panteon/dioses-de-egipto.webp",
-    "mini": "img/rel-panteon/dioses-de-egipto-mini.webp",
-    "fondo": {
-      "medido": "#E8BF92",
-      "final": "#E9C89E"
-    },
-    "rotulos": [
-      "Ra · sol",
-      "Osiris · muerte y renacimiento",
-      "Isis · gran diosa y madre",
-      "Horus · realeza",
-      "Anubis · embalsamamiento"
-    ],
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "high",
-    "complejidad": "high",
-    "tamano": "2048x1152",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "prompt_sha": "e0ab09b7777e1d93",
-    "coste_usd": 0.0584,
-    "fecha": "2026-12-17T17:32:48Z",
-    "kb": 351.0,
-    "fecha_revision": "2026-12-17T18:36:51Z"
-  }
+ "dioses-de-egipto": {
+  "estado": "validada",
+  "titulo": "Dioses del antiguo Egipto (Imperio Nuevo)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/rel-panteon/dioses-de-egipto.webp",
+  "mini": "img/rel-panteon/dioses-de-egipto-mini.webp",
+  "fondo": {
+   "medido": "#E8BF92",
+   "final": "#E9C89E"
+  },
+  "rotulos": [
+   "Ra · sol",
+   "Osiris · muerte y renacimiento",
+   "Isis · gran diosa y madre",
+   "Horus · realeza",
+   "Anubis · embalsamamiento"
+  ],
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "e0ab09b7777e1d93",
+  "coste_usd": 0.0584,
+  "fecha": "2026-12-17T17:32:48Z",
+  "kb": 351.0,
+  "fecha_revision": "2026-12-17T18:36:51Z"
+ },
+ "panteon-acadio": {
+  "estado": "pendiente",
+  "titulo": "Dioses de Mesopotamia en la época acadia",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/rel-panteon/panteon-acadio.webp",
+  "mini": "img/rel-panteon/panteon-acadio-mini.webp",
+  "fondo": {
+   "medido": "#EAC193",
+   "final": "#E9C89F"
+  },
+  "rotulos": [
+   "Enki · aguas dulces y sabiduría",
+   "Utu · sol y justicia",
+   "Inanna · amor y guerra",
+   "Nanna · luna"
+  ],
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "prompt_sha": "a96a0e7b46b3f9cc",
+  "coste_usd": 0.0581,
+  "fecha": "2026-12-18T04:49:28Z",
+  "kb": 466.3
+ }
 }

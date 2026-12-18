@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 6.9444,
-   "imagenes": 99
+   "usd": 7.0025,
+   "imagenes": 100
   }
  },
  "historial": [
@@ -1977,6 +1977,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3454
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:49:28Z",
+   "perfil": "rel_panteon",
+   "id": "panteon-acadio",
+   "usd": 0.0581,
+   "usage": {
+    "input_tokens": 2218,
+    "input_tokens_details": {
+     "image_tokens": 1536,
+     "text_tokens": 682
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 3631
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
