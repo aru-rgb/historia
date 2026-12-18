@@ -85,7 +85,11 @@ figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:4
 .ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
 .ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
 .ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
-.hoja .box{background:#F6E8D3}.hoja .sm-tab{background:#F8EEDF}.hoja .sm-tab tr:nth-child(even) td{background:#F2E2CB}.hoja .sm-sum div{background:#F6E8D3}
+.hoja:not(.perg){border-top-width:4px}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{font-family:Georgia,"Times New Roman",serif;color:#3B2A17!important;font-size:18px!important;line-height:1.85!important}
+.hoja.perg p.sm-lead{font-style:italic}.hoja.perg h2{font-family:Cinzel,Georgia,serif;color:#6B4416!important;letter-spacing:.04em;text-align:center;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important;font-size:15px!important}
 .ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
 </style>"""
 
@@ -260,10 +264,10 @@ def construir(civ: str, idioma: str, pendientes: bool) -> str:
         aps = [a for a in ficha["apartados"] if a.get("parte") == parte["id"]]
         rot = f'{parte["num"]}. {tx(parte["titulo"], idioma)}'
         for k, a in enumerate(aps):
-            # interior: el mismo beige pergamino de las láminas (#E9C8A1) en todos los apartados;
-            # los títulos llevan el color de su parte para distinguirse
+            # interior blanco; cada apartado se distingue por el color de su parte en el título y en la franja superior
             fondo, acento = FONDO_INTERIOR, parte["hc"]
-            partes.append(f'<section class="hoja" data-blk="{escape(rot)}" data-c="{parte["c"]}" '
+            clase = "hoja perg" if parte["id"] == "la-historia-contada-parte" else "hoja"
+            partes.append(f'<section class="{clase}" data-blk="{escape(rot)}" data-c="{parte["c"]}" '
                           f'style="--h:{fondo};--hc:{acento}">' + (f'\n<span class="hb">{escape(rot)}</span>' if k == 0 else ""))
             partes += apartado(a)
             partes.append("</section>")
@@ -280,7 +284,7 @@ def construir(civ: str, idioma: str, pendientes: bool) -> str:
     return html
 
 
-FONDO_INTERIOR = "#E9C8A1"   # el pergamino del manual de identidad visual
+FONDO_INTERIOR = "#FFFFFF"   # páginas interiores blancas; el relato de la parte II lleva fondo de pergamino antiguo
 
 
 def numeracion(civ: str) -> dict:
