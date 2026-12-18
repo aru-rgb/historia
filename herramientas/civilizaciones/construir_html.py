@@ -64,7 +64,7 @@ T = {
 }
 
 CSS = """<style>
-figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:62%;margin-left:auto;margin-right:auto}
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}
 @media (max-width:760px){figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
 .ia .ia-m{position:relative;width:100%}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
 .ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
@@ -190,9 +190,6 @@ def construir(civ: str, idioma: str, pendientes: bool) -> str:
     pend = f'<p class="ia-pt">{escape(tx(T["pendiente_texto"], idioma))}</p>'
     num, lado = [0], ["izq"]
     def figs_de(a_id, s_id, texto):
-        # un retrato solo flota junto al texto si hay texto bastante para rodearlo (unos 700 caracteres por figura);
-        # si no, va centrado a dos tercios de ancho
-        plano = len(re.sub(r"<[^>]+>", "", texto or ""))
         out = []
         for r in rs:
             if r["apartado"] != a_id or (r.get("subapartado") or None) != s_id:
@@ -201,11 +198,7 @@ def construir(civ: str, idioma: str, pendientes: bool) -> str:
             vertical = bool(w) and w["ancho"] / w["alto"] < 1.15 and not r.get("ancho_completo")
             l = ""
             if vertical:
-                n_vert = sum(1 for x in rs if x["apartado"] == a_id and (x.get("subapartado") or None) == s_id)
-                if plano >= 700 * n_vert:
-                    lado[0] = "der" if lado[0] == "izq" else "izq"; l = lado[0]
-                else:
-                    l = "med"
+                l = "med"   # el texto nunca rodea una imagen: los retratos van aparte, centrados
             num[0] += 1
             out.append((r["id"], figura(r, web, cfg, idioma, pendientes, num[0], l)))
         return [f for f in out if f[1]]

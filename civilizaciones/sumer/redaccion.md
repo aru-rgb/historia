@@ -8,7 +8,7 @@ Generada por `herramientas/civilizaciones/guia_redaccion.py`. No la edites a man
 
 - El texto de cada apartado y subapartado va en su campo `texto` de `ficha.json`, en HTML sencillo: `<p>`, `<ul>`, `<ol>`, `<blockquote>`, `<table>`, `<em>`, `<strong>`. Sin `<script>` ni estilos.
 - Las figuras ya están asignadas. Para fijar dónde va una, escribe su marca `<?fig id?>` entre dos párrafos, justo después del párrafo que la comenta. Las que no lleven marca se reparten solas entre los párrafos.
-- Un retrato o una lámina vertical flota al lado del texto cuando el bloque tiene texto suficiente (unos 700 caracteres por figura); si no, va centrada. Las escenas apaisadas ocupan todo el ancho.
+- El texto va siempre a todo el ancho y las imágenes aparte, entre párrafos: las escenas apaisadas a todo el ancho y los retratos y láminas verticales centrados.
 - Cita las figuras en el texto como «(fig. N)». La numeración la pone `construir_html.py` siguiendo el índice; esta guía usa la misma.
 - El texto no puede contradecir una imagen ni su aviso de rigor. Si una imagen muestra algo hipotético, el texto lo explica como hipótesis.
 - Los rótulos de las imágenes los pinta la web en SVG y se traducen en `imagenes.json` (`rotulos_i18n`) o en los JSON de anotaciones; no se repiten en el texto.
