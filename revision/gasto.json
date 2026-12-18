@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 7.8199,
-   "imagenes": 109
+   "usd": 7.8982,
+   "imagenes": 110
   }
  },
  "historial": [
@@ -2207,6 +2207,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3236
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-18T04:58:53Z",
+   "perfil": "rel_mitos",
+   "id": "gilgamesh-y-humbaba",
+   "usd": 0.0783,
+   "usage": {
+    "input_tokens": 585,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 585
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3096
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
