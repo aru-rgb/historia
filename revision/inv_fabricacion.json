@@ -61,5 +61,36 @@
   "coste_usd": 0.0912,
   "fecha": "2026-12-18T04:41:58Z",
   "kb": 327.3
+ },
+ "ladrillo-de-barro": {
+  "estado": "pendiente",
+  "titulo": "Cómo se hacía un ladrillo en Mesopotamia",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/inv-fabricacion/ladrillo-de-barro.webp",
+  "mini": "img/inv-fabricacion/ladrillo-de-barro-mini.webp",
+  "fondo": {
+   "medido": "#EAC090",
+   "final": "#E9C89B"
+  },
+  "rotulos": [
+   "1 · Mezclar barro y paja",
+   "2 · Moldear",
+   "3 · Secar al sol",
+   "4 · Cocer en el horno",
+   "5 · Colocar con betún"
+  ],
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "documentacion": "mixto",
+  "prompt_sha": "9cc301adc66811da",
+  "coste_usd": 0.091,
+  "fecha": "2026-12-18T04:56:40Z",
+  "kb": 343.4
  }
 }
