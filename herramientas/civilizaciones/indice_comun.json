@@ -1,5 +1,5 @@
 {
-  "_nota": "Índice común de los archivos de civilización de HISTORIA (aprobado el 18-12-2026): 8 partes y 39 apartados. Los títulos de la parte III se adaptan a cada civilización (titulo en ficha.json); los demás son fijos. VI resume y enlaza a los documentos propios. VIII no lleva ilustraciones.",
+  "_nota": "Índice común de los archivos de civilización de HISTORIA (revisado el 18-12-2026): 9 partes y 40 apartados. La parte II es un relato continuo sin numeración interna. Los títulos de la parte IV se adaptan a cada civilización (titulo en ficha.json); los demás son fijos. VII resume y enlaza a los documentos propios. IX no lleva ilustraciones.",
   "partes": [
     {
       "num": "I",
@@ -24,13 +24,29 @@
         {
           "num": "1.3",
           "id": "las-fuentes",
-          "titulo": "Las fuentes",
+          "titulo": "Las fuentes: cómo lo sabemos",
           "alcance": "Textos, arqueología y arte"
         }
       ]
     },
     {
       "num": "II",
+      "titulo": "La historia contada",
+      "id": "la-historia-contada-parte",
+      "c": "#E08A2E",
+      "h": "#FDF3E7",
+      "hc": "#A85E14",
+      "apartados": [
+        {
+          "num": "",
+          "id": "la-historia-contada",
+          "titulo": "La historia contada",
+          "alcance": "Relato de unas pocas páginas, de principio a fin, sin datos ni detalles, para tener la visión completa antes de profundizar."
+        }
+      ]
+    },
+    {
+      "num": "III",
       "titulo": "El escenario",
       "id": "el-escenario",
       "c": "#3B7BF0",
@@ -38,25 +54,25 @@
       "hc": "#2F6AD8",
       "apartados": [
         {
-          "num": "2.1",
+          "num": "3.1",
           "id": "territorio-y-geografia",
           "titulo": "Territorio y geografía",
           "alcance": ""
         },
         {
-          "num": "2.2",
+          "num": "3.2",
           "id": "clima-y-recursos",
           "titulo": "Clima y recursos",
           "alcance": ""
         },
         {
-          "num": "2.3",
+          "num": "3.3",
           "id": "pueblos-y-lenguas",
           "titulo": "Pueblos y lenguas",
           "alcance": ""
         },
         {
-          "num": "2.4",
+          "num": "3.4",
           "id": "origenes-y-nacimiento-del-estado",
           "titulo": "Orígenes y nacimiento del Estado",
           "alcance": ""
@@ -64,39 +80,39 @@
       ]
     },
     {
-      "num": "III",
-      "titulo": "Historia completa",
+      "num": "IV",
+      "titulo": "Historia por etapas",
       "id": "historia-completa",
       "c": "#A35BE0",
       "h": "#F6F0FC",
       "hc": "#8A3FC9",
       "apartados": [
         {
-          "num": "3.1",
+          "num": "4.1",
           "id": "formacion",
           "titulo": "Formación",
           "alcance": ""
         },
         {
-          "num": "3.2",
+          "num": "4.2",
           "id": "primeras-etapas-y-consolidacion",
-          "titulo": "Primeras etapas y consolidación",
+          "titulo": "Consolidación",
           "alcance": ""
         },
         {
-          "num": "3.3",
+          "num": "4.3",
           "id": "apogeo-y-maxima-expansion",
           "titulo": "Apogeo y máxima expansión",
           "alcance": ""
         },
         {
-          "num": "3.4",
+          "num": "4.4",
           "id": "crisis-y-periodos-intermedios",
           "titulo": "Crisis y periodos intermedios",
           "alcance": ""
         },
         {
-          "num": "3.5",
+          "num": "4.5",
           "id": "etapas-finales",
           "titulo": "Etapas finales",
           "alcance": ""
@@ -104,7 +120,7 @@
       ]
     },
     {
-      "num": "IV",
+      "num": "V",
       "titulo": "Cómo funcionaba",
       "id": "como-funcionaba",
       "c": "#F0613E",
@@ -112,25 +128,25 @@
       "hc": "#C9401F",
       "apartados": [
         {
-          "num": "4.1",
+          "num": "5.1",
           "id": "gobierno",
           "titulo": "Gobierno",
           "alcance": "El soberano, la corte, la administración y las leyes"
         },
         {
-          "num": "4.2",
+          "num": "5.2",
           "id": "economia",
           "titulo": "Economía",
           "alcance": "Agricultura, artesanía, comercio y tributos"
         },
         {
-          "num": "4.3",
+          "num": "5.3",
           "id": "sociedad",
           "titulo": "Sociedad",
           "alcance": "Grupos sociales, familia, mujer y vida cotidiana"
         },
         {
-          "num": "4.4",
+          "num": "5.4",
           "id": "cultura",
           "titulo": "Cultura",
           "alcance": "Escritura, arte, arquitectura y ciencia"
@@ -138,7 +154,7 @@
       ]
     },
     {
-      "num": "V",
+      "num": "VI",
       "titulo": "La guerra",
       "id": "la-guerra",
       "c": "#D2463A",
@@ -146,55 +162,55 @@
       "hc": "#9B2C1C",
       "apartados": [
         {
-          "num": "5.1",
+          "num": "6.1",
           "id": "el-ejercito-a-lo-largo-del-tiempo",
           "titulo": "El ejército a lo largo del tiempo",
           "alcance": ""
         },
         {
-          "num": "5.2",
+          "num": "6.2",
           "id": "organizacion-y-unidades",
           "titulo": "Organización y unidades",
-          "alcance": ""
+          "alcance": "Organigrama"
         },
         {
-          "num": "5.3",
+          "num": "6.3",
           "id": "el-guerrero",
           "titulo": "El guerrero",
           "alcance": "Lámina señalada"
         },
         {
-          "num": "5.4",
+          "num": "6.4",
           "id": "armas-y-equipo",
           "titulo": "Armas y equipo",
-          "alcance": ""
+          "alcance": "Tabla"
         },
         {
-          "num": "5.5",
+          "num": "6.5",
           "id": "el-arma-estrella",
           "titulo": "El arma estrella",
           "alcance": ""
         },
         {
-          "num": "5.6",
+          "num": "6.6",
           "id": "tactica-logistica-y-fortalezas",
           "titulo": "Táctica, logística y fortalezas",
           "alcance": ""
         },
         {
-          "num": "5.7",
+          "num": "6.7",
           "id": "campanas-y-batallas-principales",
           "titulo": "Campañas y batallas principales",
-          "alcance": ""
+          "alcance": "Ficha, causas, desarrollo, consecuencias y mapas de fases"
         },
         {
-          "num": "5.8",
+          "num": "6.8",
           "id": "enemigos-y-aliados",
           "titulo": "Enemigos y aliados",
           "alcance": ""
         },
         {
-          "num": "5.9",
+          "num": "6.9",
           "id": "balance-militar",
           "titulo": "Balance militar",
           "alcance": ""
@@ -202,7 +218,7 @@
       ]
     },
     {
-      "num": "VI",
+      "num": "VII",
       "titulo": "En breve",
       "id": "en-breve",
       "c": "#22B37A",
@@ -210,25 +226,25 @@
       "hc": "#157A51",
       "apartados": [
         {
-          "num": "6.1",
+          "num": "7.1",
           "id": "personajes-importantes",
           "titulo": "Personajes importantes",
           "alcance": ""
         },
         {
-          "num": "6.2",
+          "num": "7.2",
           "id": "religion-y-mitologia",
           "titulo": "Religión y mitología",
           "alcance": ""
         },
         {
-          "num": "6.3",
+          "num": "7.3",
           "id": "inventos-y-aportaciones",
           "titulo": "Inventos y aportaciones",
           "alcance": ""
         },
         {
-          "num": "6.4",
+          "num": "7.4",
           "id": "grandes-acontecimientos",
           "titulo": "Grandes acontecimientos",
           "alcance": ""
@@ -236,7 +252,7 @@
       ]
     },
     {
-      "num": "VII",
+      "num": "VIII",
       "titulo": "El final",
       "id": "el-final",
       "c": "#9AA6B8",
@@ -244,31 +260,31 @@
       "hc": "#3D4A5C",
       "apartados": [
         {
-          "num": "7.1",
+          "num": "8.1",
           "id": "decadencia-y-caida",
           "titulo": "Decadencia y caída",
           "alcance": ""
         },
         {
-          "num": "7.2",
+          "num": "8.2",
           "id": "lo-que-vino-despues",
           "titulo": "Lo que vino después",
           "alcance": ""
         },
         {
-          "num": "7.3",
+          "num": "8.3",
           "id": "legado",
           "titulo": "Legado",
           "alcance": ""
         },
         {
-          "num": "7.4",
+          "num": "8.4",
           "id": "mito-y-realidad",
           "titulo": "Mito y realidad",
           "alcance": ""
         },
         {
-          "num": "7.5",
+          "num": "8.5",
           "id": "donde-verlo-hoy",
           "titulo": "Dónde verlo hoy",
           "alcance": ""
@@ -276,7 +292,7 @@
       ]
     },
     {
-      "num": "VIII",
+      "num": "IX",
       "titulo": "Apéndices",
       "id": "apendices",
       "c": "#8A8478",
@@ -284,31 +300,31 @@
       "hc": "#5B564C",
       "apartados": [
         {
-          "num": "8.1",
+          "num": "9.1",
           "id": "cronologia-detallada",
           "titulo": "Cronología detallada",
           "alcance": ""
         },
         {
-          "num": "8.2",
+          "num": "9.2",
           "id": "lista-de-gobernantes",
           "titulo": "Lista de gobernantes",
           "alcance": ""
         },
         {
-          "num": "8.3",
+          "num": "9.3",
           "id": "glosario",
           "titulo": "Glosario",
           "alcance": ""
         },
         {
-          "num": "8.4",
+          "num": "9.4",
           "id": "relacionados",
           "titulo": "Relacionados",
           "alcance": ""
         },
         {
-          "num": "8.5",
+          "num": "9.5",
           "id": "fuentes",
           "titulo": "Fuentes",
           "alcance": ""
@@ -317,17 +333,17 @@
     }
   ],
   "titulos_adaptables": [
-    "3.1",
-    "3.2",
-    "3.3",
-    "3.4",
-    "3.5"
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5"
   ],
   "sin_ilustraciones": [
-    "8.1",
-    "8.2",
-    "8.3",
-    "8.4",
-    "8.5"
+    "9.1",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5"
   ]
 }

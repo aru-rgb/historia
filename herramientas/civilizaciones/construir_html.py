@@ -182,6 +182,10 @@ def esquema(e: dict, civ: str, idioma: str) -> str:
     """e: {"id", "archivo" (HTML con un <svg> dibujado por código), "ar", "titulo", "pie", "fuentes"}."""
     if e.get("tipo") == "linea_tiempo":
         svg = esquemas.linea_tiempo(e["datos"], idioma)
+    elif e.get("tipo") == "organigrama":
+        svg = esquemas.organigrama(e["datos"], idioma)
+    elif e.get("tipo") == "fases":
+        svg = esquemas.fases(e["datos"], idioma)
     elif e.get("tipo") == "mapa_etapa":
         base = (RAIZ / "civilizaciones" / civ / e["base"]).read_text(encoding="utf-8")
         svg = esquemas.mapa_etapa(e["datos"], base, idioma)

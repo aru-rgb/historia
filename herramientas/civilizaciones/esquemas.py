@@ -179,3 +179,110 @@ def mapa_etapa(d: dict, base_svg: str, idioma: str = "es") -> str:
              f'<text x="18" y="31" class="m-tit">{t(d["titulo"])}</text><text x="18" y="52" class="m-subt">{t(d.get("subtitulo", ""))}</text></g>'
              f'<rect x="1" y="1" width="998" height="914" fill="none" stroke="#B8913A" stroke-width="2"/></svg>')
     return "".join(o)
+
+
+def organigrama(d: dict, idioma: str = "es") -> str:
+    """Organigrama por niveles. d: {"titulo", "niveles": [[{"id", "titulo", "texto", "padre"?, "color"?}, ...], ...], "nota"}.
+    Cada fila es un nivel de mando; las líneas unen cada caja con su «padre» de la fila de arriba."""
+    W = 760
+    filas = d["niveles"]
+    BH, GY, Y0 = 62, 46, 58
+    H = Y0 + len(filas) * (BH + GY) + 20
+    pos = {}
+    o = [f'<svg class="sm-svg" viewBox="0 0 {W} {H}" role="img" aria-label="{escape(_tx(d["titulo"], idioma))}" '
+         f'xmlns="http://www.w3.org/2000/svg" style="border:0;background:#FBF8F1"><rect width="{W}" height="{H}" fill="#FBF8F1"/>',
+         f'<text x="24" y="32" font-family="{TIT}" font-size="17" font-weight="700" fill="#1C1B19">{escape(_tx(d["titulo"], idioma))}</text>']
+    for i, fila in enumerate(filas):
+        n = len(fila)
+        bw = min(220, (W - 48 - 16 * (n - 1)) / n)
+        x0 = (W - (n * bw + 16 * (n - 1))) / 2
+        y = Y0 + i * (BH + GY)
+        for j, c in enumerate(fila):
+            x = x0 + j * (bw + 16)
+            pos[c["id"]] = (x + bw / 2, y, y + BH)
+            if c.get("padre"):
+                px, _, pyb = pos[c["padre"]]
+                my = y - GY / 2
+                o.append(f'<path d="M{px:.1f} {pyb} V{my:.1f} H{x + bw / 2:.1f} V{y}" fill="none" stroke="#8A7A62" stroke-width="1.6"/>')
+            col = c.get("color", "#B8862A")
+            o.append(f'<rect x="{x:.1f}" y="{y}" width="{bw:.1f}" height="{BH}" rx="6" fill="#fff" stroke="{col}" stroke-width="2"/>'
+                     f'<rect x="{x:.1f}" y="{y}" width="6" height="{BH}" rx="3" fill="{col}"/>'
+                     f'<text x="{x + bw / 2 + 3:.1f}" y="{y + 25}" font-family="{TIT}" font-size="14" font-weight="700" fill="#1C1B19" text-anchor="middle">{escape(_tx(c["titulo"], idioma))}</text>')
+            lineas = _tx(c.get("texto", ""), idioma).split("\n")
+            for k, li in enumerate(lineas):
+                o.append(f'<text x="{x + bw / 2 + 3:.1f}" y="{y + 42 + 13 * k}" font-family="{FUENTE}" font-size="11" fill="#5B564C" text-anchor="middle">{escape(li)}</text>')
+    if d.get("nota"):
+        o.append(f'<text x="24" y="{H - 10}" font-family="{FUENTE}" font-size="11" fill="#6B655A">{escape(_tx(d["nota"], idioma))}</text>')
+    o.append("</svg>")
+    return "".join(o)
+
+
+def fases(d: dict, idioma: str = "es") -> str:
+    """Lámina de fases: varios paneles con el mismo recorte del relieve y lo que cambia en cada fase.
+    d: {"titulo", "imagen", "img_w", "img_h", "recorte": [x0, y0, x1, y1] (coordenadas del mapa base), "columnas",
+        "ciudades": {nombre: [x, y]}, "fases": [{"titulo", "texto", "ciudades": [...], "regiones": [...], "lineas": [...],
+        "flechas": [...], "marcas": [{"x", "y", "tipo": "batalla"|"estela", "texto"}]}], "leyenda": str}"""
+    t = lambda v: escape(_tx(v, idioma))
+    x0, y0, x1, y1 = d["recorte"]
+    cols = d.get("columnas", 2)
+    W, M, G = 760, 14, 14
+    pw = (W - 2 * M - G * (cols - 1)) / cols
+    s = pw / (x1 - x0)
+    ph = (y1 - y0) * s
+    cap = 58
+    filas = -(-len(d["fases"]) // cols)
+    H = 46 + filas * (ph + cap + 34) + 26
+    o = [f'<svg class="sm-svg" viewBox="0 0 {W} {H:.0f}" role="img" aria-label="{t(d["titulo"])}" xmlns="http://www.w3.org/2000/svg" '
+         f'style="border:0;background:#FBF8F1"><rect width="{W}" height="{H:.0f}" fill="#FBF8F1"/>'
+         f'<text x="{M}" y="30" font-family="{TIT}" font-size="17" font-weight="700" fill="#1C1B19">{t(d["titulo"])}</text>']
+    for i, f in enumerate(d["fases"]):
+        c, r = i % cols, i // cols
+        X = M + c * (pw + G)
+        Y = 46 + r * (ph + cap + 34)
+        P = lambda x, y: (X + (x - x0) * s, Y + 28 + (y - y0) * s)
+        cid = f"fc{i}"
+        o.append(f'<text x="{X}" y="{Y + 18}" font-family="{TIT}" font-size="14" font-weight="700" fill="#8A3FC9">{i + 1}. {t(f["titulo"])}</text>')
+        o.append(f'<defs><clipPath id="{cid}"><rect x="{X}" y="{Y + 28}" width="{pw:.1f}" height="{ph:.1f}" rx="4"/></clipPath></defs>'
+                 f'<g clip-path="url(#{cid})"><image href="{d["imagen"]}" x="{X - x0 * s:.1f}" y="{Y + 28 - y0 * s:.1f}" '
+                 f'width="{d["img_w"] * s:.1f}" height="{d["img_h"] * s:.1f}" preserveAspectRatio="none"/>')
+        for rg in f.get("regiones", []):
+            pts = " ".join("%.1f %.1f" % P(*p) for p in rg["puntos"])
+            o.append(f'<path d="M{pts}Z" fill="{rg["color"]}" fill-opacity=".28" stroke="{rg["color"]}" stroke-width="2"/>')
+        for ln in f.get("lineas", []):
+            pts = " L".join("%.1f %.1f" % P(*p) for p in ln["puntos"])
+            das = ' stroke-dasharray="6 4"' if ln.get("discontinua") else ""
+            o.append(f'<path d="M{pts}" fill="none" stroke="#fff" stroke-width="6" opacity=".8"/><path d="M{pts}" fill="none" stroke="{ln["color"]}" stroke-width="3"{das}/>')
+        for fl in f.get("flechas", []):
+            o.append(_flecha(*P(*fl["de"]), *P(*fl["a"]), fl["color"], fl.get("curva", 0.15), fl.get("discontinua", False)))
+        for mk in f.get("marcas", []):
+            mx, my = P(mk["x"], mk["y"])
+            if mk["tipo"] == "batalla":
+                o.append(f'<g transform="translate({mx:.1f} {my:.1f})"><circle r="10" fill="#fff" stroke="#1C1B19" stroke-width="1.4"/>'
+                         f'<path d="M-5 -5 L5 5 M5 -5 L-5 5" stroke="#B3261E" stroke-width="2.4" stroke-linecap="round"/></g>')
+            else:
+                o.append(f'<rect x="{mx - 4:.1f}" y="{my - 11:.1f}" width="8" height="16" rx="3" fill="#5B564C" stroke="#fff" stroke-width="1.5"/>')
+        for n in f.get("ciudades", []):
+            cx, cy = P(*d["ciudades"][n])
+            o.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="4.5" fill="#fff" stroke="#1C1B19" stroke-width="2"/>'
+                     f'<text x="{cx + 8:.1f}" y="{cy + 4:.1f}" font-family="{FUENTE}" font-size="12.5" font-weight="600" fill="#1C1B19" '
+                     f'style="paint-order:stroke;stroke:#FBF8F1;stroke-width:3px">{escape(n)}</text>')
+        for mk in f.get("marcas", []):
+            if mk.get("texto"):
+                mx, my = P(mk["x"], mk["y"])
+                o.append(f'<text x="{mx + 13:.1f}" y="{my + 4:.1f}" font-family="{FUENTE}" font-size="11.5" font-weight="700" fill="#8E1D16" '
+                         f'style="paint-order:stroke;stroke:#FBF8F1;stroke-width:3px">{t(mk["texto"])}</text>')
+        o.append(f'</g><rect x="{X}" y="{Y + 28}" width="{pw:.1f}" height="{ph:.1f}" rx="4" fill="none" stroke="#B8913A" stroke-width="1.2"/>')
+        # texto de la fase, en dos o tres líneas
+        palabras, lineas, act = _tx(f["texto"], idioma).split(), [], ""
+        for p in palabras:
+            if len(act) + len(p) > pw / 6.1:
+                lineas.append(act); act = p
+            else:
+                act = (act + " " + p).strip()
+        lineas.append(act)
+        for k, li in enumerate(lineas[:4]):
+            o.append(f'<text x="{X}" y="{Y + 28 + ph + 18 + 14 * k:.1f}" font-family="{FUENTE}" font-size="11.5" fill="#2E2B26">{escape(li)}</text>')
+    if d.get("leyenda"):
+        o.append(f'<text x="{M}" y="{H - 10:.0f}" font-family="{FUENTE}" font-size="11" fill="#6B655A">{t(d["leyenda"])}</text>')
+    o.append("</svg>")
+    return "".join(o)

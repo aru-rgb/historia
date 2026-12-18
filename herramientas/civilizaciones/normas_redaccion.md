@@ -12,6 +12,13 @@ Aprobadas por el usuario el 18-12-2026 para todos los archivos de civilización 
 - La profundidad no se limita a lo que muestran las imágenes.
 - Si una ilustración contradice las evidencias, mandan las fuentes y el texto lo explica.
 
+## Fuentes y contraste (añadido el 18-12-2026)
+- Contrastar los datos con fuentes académicas: obras de historiadores reconocidos, enciclopedias como Britannica, museos (British Museum, Louvre, Met) y publicaciones universitarias.
+- En «Fuentes» se citan solo las obras usadas de verdad, nunca inventadas, con autor, título y año.
+- Marcar lo dudoso o debatido («según la Lista real…», «los historiadores no se ponen de acuerdo…»).
+- Dar las cifras antiguas (ejércitos, muertos, poblaciones) con su margen y con quién las da: una inscripción real es propaganda.
+- Separar siempre lo que dicen las fuentes antiguas de lo que confirma la arqueología.
+
 ## Forma
 - Lenguaje profesional, claro, educativo y fácil de entender.
 - Tablas, comparaciones, esquemas y cronologías cuando ayuden a entender.
@@ -24,4 +31,4 @@ Aprobadas por el usuario el 18-12-2026 para todos los archivos de civilización 
 - En los debates, separar con negrita **Lo documentado**, **Lo que se deduce** y **Lo hipotético** cuando ayude.
 - `<div class="sm-sum">` para tres cifras clave; `<p class="nota">` para notas de método y cronología.
 - Figuras: `<?fig id?>` las coloca y `<?ref id?>` las cita como «fig. N». La numeración la pone `construir_html.py`.
-- Índice: `indice_comun.json` (8 partes, 39 apartados). Los títulos de la parte III se adaptan a cada civilización.
+- Índice definitivo: `indice_comun.json` (9 partes, 40 apartados). La parte II, «La historia contada», es un relato continuo de pocas páginas, sin datos ni detalles. Los títulos de la parte IV se adaptan a cada civilización. En 6.2 va un organigrama; en 6.4, una tabla; en 6.7, cada campaña con ficha, causas, desarrollo, consecuencias y mapas de fases.
