@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 5.2787,
-   "imagenes": 75
+   "usd": 5.3258,
+   "imagenes": 76
   }
  },
  "historial": [
@@ -1430,6 +1430,29 @@
     },
     "total_tokens": 5677
    }
+  },
+  {
+   "fecha": "2026-12-18T04:28:39Z",
+   "perfil": "pais_aereo",
+   "id": "baja-mesopotamia",
+   "usd": 0.0471,
+   "usage": {
+    "input_tokens": 938,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 938
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2351
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
   }
  ]
 }
