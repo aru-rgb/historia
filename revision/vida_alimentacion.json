@@ -1,27 +1,51 @@
 {
-  "cocina-romana": {
-    "estado": "validada",
-    "titulo": "Alimentos y utensilios de la Roma imperial (siglo I d. C.)",
-    "categoria": "sujeto",
-    "epoca": null,
-    "archivo": "img/vida-alimentacion/cocina-romana.webp",
-    "mini": "img/vida-alimentacion/cocina-romana-mini.webp",
-    "fondo": {
-      "medido": "#E8BE90",
-      "final": "#E9C89C"
-    },
-    "modelo": "gpt-image-2.6-sunburst",
-    "calidad": "xhigh",
-    "complejidad": "high",
-    "tamano": "1920x1280",
-    "referencias": [
-      "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
-    ],
-    "documentacion": "documentado",
-    "prompt_sha": "65bd064fe398db64",
-    "coste_usd": 0.1081,
-    "fecha": "2026-12-17T18:16:10Z",
-    "kb": 343.0,
-    "fecha_revision": "2026-12-17T18:36:51Z"
-  }
+ "cocina-romana": {
+  "estado": "validada",
+  "titulo": "Alimentos y utensilios de la Roma imperial (siglo I d. C.)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/vida-alimentacion/cocina-romana.webp",
+  "mini": "img/vida-alimentacion/cocina-romana-mini.webp",
+  "fondo": {
+   "medido": "#E8BE90",
+   "final": "#E9C89C"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "documentacion": "documentado",
+  "prompt_sha": "65bd064fe398db64",
+  "coste_usd": 0.1081,
+  "fecha": "2026-12-17T18:16:10Z",
+  "kb": 343.0,
+  "fecha_revision": "2026-12-17T18:36:51Z"
+ },
+ "cocina-paleobabilonica": {
+  "estado": "pendiente",
+  "titulo": "Alimentos y utensilios de Mesopotamia (periodo paleobabilónico)",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/vida-alimentacion/cocina-paleobabilonica.webp",
+  "mini": "img/vida-alimentacion/cocina-paleobabilonica-mini.webp",
+  "fondo": {
+   "medido": "#E8C090",
+   "final": "#E9C89C"
+  },
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "1920x1280",
+  "referencias": [
+   "herramientas/imagenes/referencias/guerreros-validada-guerrero-sumerio.webp"
+  ],
+  "documentacion": "mixto",
+  "prompt_sha": "1b89a0d8c09157ef",
+  "coste_usd": 0.1081,
+  "fecha": "2026-12-18T04:45:42Z",
+  "kb": 380.3
+ }
 }
