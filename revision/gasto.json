@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 8.2905,
-   "imagenes": 116
+   "usd": 8.3363,
+   "imagenes": 117
   }
  },
  "historial": [
@@ -2368,6 +2368,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3917
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-22T15:16:51Z",
+   "perfil": "arq_ciudad",
+   "id": "nippur-ur-iii",
+   "usd": 0.0458,
+   "usage": {
+    "input_tokens": 677,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 677
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2090
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",

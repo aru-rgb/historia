@@ -17,5 +17,23 @@
   "fecha": "2026-12-17T05:19:23Z",
   "kb": 967.0,
   "fecha_revision": "2026-12-17T07:35:04Z"
+ },
+ "nippur-ur-iii": {
+  "estado": "pendiente",
+  "titulo": "Nippur en tiempos de la III dinastía de Ur",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/arq-ciudad/nippur-ur-iii.webp",
+  "mini": "img/arq-ciudad/nippur-ur-iii-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "prompt_sha": "d25e0ea7341ae970",
+  "coste_usd": 0.0458,
+  "fecha": "2026-12-22T15:16:51Z",
+  "kb": 916.3
  }
 }
