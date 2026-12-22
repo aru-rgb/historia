@@ -28,6 +28,7 @@ Está hecho para Supabase (opción recomendada). La web sigue en GitHub Pages; e
 | `historia-lectura`, `historia-historial` | `lecturas` |
 | `historia-quienes` | No se traslada: los puntos no se pueden comprobar |
 | `historia-campanas` | No se traslada: una partida jugada sin servidor no se puede comprobar. Las campañas con recompensa se jugarán en el servidor, que elegirá las preguntas y guardará cada respuesta |
+| `historia-logros` | Como la experiencia: los logros y objetivos los tendrá que comprobar el servidor |
 | `historia-xp`, `historia-xp-lectura` | Por decidir. Lo ganado sin servidor no se puede comprobar: lo prudente es empezar de cero |
 
 ## Al elegir el servicio

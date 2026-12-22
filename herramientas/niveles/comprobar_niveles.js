@@ -14,7 +14,7 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
 
 (async () => {
   await new Promise(r => srv.listen(0, r)); const base = `http://localhost:${srv.address().port}/`, b = await chromium.launch();
-  const abrir = async (o = {}, reloj) => { const cx = await b.newContext({viewport: {width: 1280, height: 850}, locale: "es-ES", ...o}), p = await cx.newPage(); if (reloj) await p.clock.install(); p.on("pageerror", e => mal.push("error de la página: " + e.message)); return p; };
+  const abrir = async (o = {}, reloj) => { const cx = await b.newContext({viewport: {width: 1280, height: 850}, locale: "es-ES", ...o}), p = await cx.newPage(); /* los objetivos semanales también dan experiencia: aquí se apagan (los prueba comprobar_logros.js) */ await p.addInitScript(() => addEventListener("historia:hecho", e => e.stopImmediatePropagation())); if (reloj) await p.clock.install(); p.on("pageerror", e => mal.push("error de la página: " + e.message)); return p; };
   const ir = async (p, h) => { await p.goto(base + h); await p.waitForSelector("#app section,#app .doc"); };
   const foto = (p, n, o) => salida && p.screenshot({path: path.join(salida, n + ".png"), ...o});
   const xp = p => p.evaluate(() => Niveles.Datos.leer().xp), tx = (p, s) => p.locator(s).innerText();
