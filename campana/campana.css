@@ -1,0 +1,52 @@
+/* Juego «Campaña». Se apoya en las clases qe-* de «¿Quién es?» (index.html); aquí solo está lo propio. --cc es el color de la categoría */
+.cp-in{flex:none;display:block}
+.cp-k{font:600 12px Outfit,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--cc,var(--gold))}.cp-k i{font-style:normal;opacity:.6}
+.cp h3{font:600 13px Outfit,sans-serif;letter-spacing:.06em;color:var(--gold);margin:0 0 6px}
+/* elegir campaña */
+.cp-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px;margin:22px 0 34px}
+.cp-c{display:flex;gap:20px;padding:24px;border:1px solid rgba(255,255,255,.1);border-top:3px solid var(--cc);border-radius:16px;background:rgba(10,16,28,.86);color:var(--ink);text-decoration:none;transition:transform .2s,border-color .2s}
+.cp-c:hover{transform:translateY(-3px);border-color:var(--cc);color:var(--ink)}.cp-c>div{flex:1}
+.cp-c h2{font-size:24px;line-height:1.15;margin:8px 0 6px}.cp-c p{margin:0 0 6px;color:#cfc6b2;font-size:14.5px}.cp-c .cp-f{color:var(--gold);font-size:13.5px}
+.cp-b{height:6px;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden;margin:16px 0 8px}.cp-b i{display:block;height:100%;background:var(--cc)}
+.cp-s{font-size:13px;color:var(--mute)}.cp-s b{color:var(--ink);font-weight:500}
+.cp-h{font-size:20px;margin:0 0 12px}
+.cp-cat{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+.cp-cat>div{display:flex;gap:14px;align-items:center;padding:14px 16px;border:1px solid rgba(255,255,255,.08);border-radius:14px;background:rgba(11,18,27,.75)}
+.cp-cat>div>div{display:flex;flex-direction:column;gap:1px}.cp-cat b{font:600 17px Outfit,sans-serif;color:var(--cc)}.cp-cat span{font-size:13.5px;color:#cfc6b2}.cp-cat small{color:var(--mute);font-size:12.5px}.cp-cat small span{font-size:inherit;color:inherit}
+.cp-n{font-size:13.5px;color:var(--mute);max-width:860px;margin:18px 0 20px}
+/* partida */
+.cp-ti{display:flex;gap:16px;align-items:center;flex:1;min-width:min(100%,300px)}.qestage .cp-ti .qe-ttl{min-width:0}
+.cp-r{font-style:normal;color:#F0613E;letter-spacing:2px}.cp-r i{font-style:normal;opacity:.28;color:#fff}
+.cp-et{position:relative;list-style:none;display:flex;gap:6px;margin:0 0 14px;padding:0 0 9px;overflow-x:auto;scrollbar-width:thin}
+.cp-et li{flex:1 1 0;min-width:104px}
+.cp-et button{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;padding:5px 8px;border:1px solid transparent;border-radius:10px;background:rgba(11,18,27,.7);color:#aab3c0;font:500 12.5px/1.2 Inter,sans-serif;text-align:left;cursor:pointer}
+.cp-et button:hover:not(:disabled){border-color:rgba(255,255,255,.35)}.cp-et button:disabled{cursor:default}
+.cp-et button i{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:2px solid #7d8898;font:700 12px Outfit,sans-serif;color:#fff}
+.cp-et .ya button{color:#bfe9d5}.cp-et .ya i{background:#1C8F63;border-color:#4FD29B}.cp-et .ac button{color:#FFE3A0;border-color:rgba(245,196,81,.55)}.cp-et .ac button i{background:var(--gold);border-color:#FFF3CF;color:#0B121B}.cp-et .sel button{border-color:#fff}
+.cp-et li.tot{position:absolute;left:0;right:0;bottom:0;height:4px;min-width:0;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}.cp-et li.tot i{display:block;height:100%;background:#4FD29B;transition:width .4s}
+.cp-le{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:4px 14px;padding:7px 12px;border-radius:10px;background:rgba(6,10,16,.82);font-size:12.5px;color:#d9d2c3;pointer-events:none}
+.cp-le span{display:inline-flex;align-items:center;gap:6px}.cp-le i{width:11px;height:11px;border-radius:50%;background:#1B2638;border:2px solid #9AA7BA}.cp-le .ya{background:#1C8F63;border-color:#4FD29B}.cp-le .ac{background:var(--gold);border-color:#FFF3CF}.cp-le .ap{background:none;border:1px dashed #fff}
+.cp-nm{font-size:12.5px;color:var(--mute);margin:8px 2px 16px;max-width:900px}
+.qestage.cp .qe-play{grid-template-columns:minmax(0,1fr) 420px}.qestage.cp .qe-mapw canvas{height:calc(100vh - 330px);min-height:400px}
+.cp .qe-side{font-size:15px;line-height:1.55;color:#ddd5c4}.cp .qe-side p{margin:0 0 12px}.cp .qe-side h2{color:var(--ink);outline-offset:6px}.cp .qe-side h2:focus,.cp-u b:focus{outline:none}
+.cp .qe-side .qe-q{margin:4px 0 12px}
+.cp-dl{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;margin:0 0 12px;font-size:14px}.cp-dl dt{color:var(--mute)}.cp-dl dd{margin:0}.cp-dl small{color:var(--mute)}
+.cp-hi{margin:14px 0;padding:12px 14px;border-radius:12px;background:rgba(59,123,240,.12);border:1px solid rgba(156,192,255,.25)}.cp-hi h3{color:#9CC0FF}.cp .qe-side .cp-hi p{margin:0;font-size:14.5px}
+.cp-u{padding:12px 14px;border-radius:12px;border:1px solid rgba(240,97,62,.5);background:rgba(240,97,62,.12)}.cp-u.avance{border-color:rgba(79,210,155,.5);background:rgba(34,179,122,.13)}
+.cp-u>b{font:600 18px Outfit,sans-serif;color:var(--ink)}.cp .qe-side .cp-u p{margin:4px 0 0;font-size:14px}
+.cp-re{margin:0 0 16px;padding-left:18px;font-size:14.5px}.cp-re li{margin-bottom:5px}
+.cp .qe-side .cp-p{font-size:13px;color:var(--mute);margin:12px 0 0}.cp .qe-side .cp-l{font-size:14px}
+.cp-q{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.cp-pt{display:flex;gap:4px}.cp-pt i{width:13px;height:7px;border-radius:9px;background:rgba(255,255,255,.16)}.cp-pt .ok{background:#4FD29B}.cp-pt .ko{background:#F0613E}.cp-pt .ah{background:var(--gold)}
+.cp-or{margin:8px 0 0;padding-left:20px}.cp-or small{display:block}
+.cp-fi{text-align:center}.cp-fi .cp-in{margin:0 auto 14px}.cp-fi h2{font-size:28px;margin:0 0 8px}.cp-fi .qe-st{justify-content:center;margin:14px 0}
+.cp a.qe-btn{text-decoration:none}.cp a.qe-btn.sec:hover{color:var(--ink)}
+@media(max-width:980px){
+ .qestage.cp .qe-play{grid-template-columns:minmax(0,1fr)}.qestage.cp .qe-mapw canvas{height:46vh;min-height:280px}
+ .qestage.cp.jug .qe-play>div:first-child{display:none}.cp.jug .cp-et,.cp.jug .cp-ti p{display:none}.qestage.cp.jug .cp-ti h1{font-size:20px}
+ .cp .qe-side{padding:18px 16px}.cp-c{padding:18px 16px;gap:14px}.cp-c .cp-in{width:52px;height:65px}
+}
+/* tarjeta en la portada de Juegos: dos juegos, uno debajo de otro */
+.jgh-grid{gap:26px}
+.cp .qe-side .cp-re{margin-top:12px}.cp .qe-note{margin-bottom:0}.qestage .cp-ti h1{font-size:32px}
+@media(max-width:980px){.cp-le{position:static;border-radius:0}.qestage .cp-ti h1{font-size:25px}}

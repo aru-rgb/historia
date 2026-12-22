@@ -27,6 +27,7 @@ Está hecho para Supabase (opción recomendada). La web sigue en GitHub Pages; e
 | `historia-colecciones` | `colecciones`, `coleccion_docs` |
 | `historia-lectura`, `historia-historial` | `lecturas` |
 | `historia-quienes` | No se traslada: los puntos no se pueden comprobar |
+| `historia-campanas` | No se traslada: una partida jugada sin servidor no se puede comprobar. Las campañas con recompensa se jugarán en el servidor, que elegirá las preguntas y guardará cada respuesta |
 
 ## Al elegir el servicio
 

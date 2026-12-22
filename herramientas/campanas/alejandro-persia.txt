@@ -1,0 +1,299 @@
+# Formato en LEEME.md
+id: alejandro-persia
+titulo: Alejandro Magno contra el Imperio persa
+corto: Alejandro contra Persia
+fechas: 334 – 330 a. C.
+resumen: Del Helesponto a Persépolis: ocho batallas y asedios que acabaron con el imperio de Darío III.
+desde: Sigues la marcha del ejército de Alejandro. Las fuentes principales, como Arriano, escribieron siglos después y a partir de autores cercanos a él.
+encuadre: 21 56.5 27.5 43
+ruta: marcha
+notamapa: El recorrido une con líneas rectas los lugares por los que pasó el ejército según Arriano. No es el camino exacto. No se marca Tápsaco, el paso del Éufrates, porque se discute dónde estaba. Los ríos y las costas del fondo son los actuales.
+paso: 40.76 22.52 | Pela
+paso: 40.21 26.40 | Sesto
+paso: 39.957 26.239 | Ilión (Troya)
+paso: granico
+paso: 38.488 28.04 | Sardes
+paso: 37.94 27.34 | Éfeso
+paso: mileto
+paso: halicarnaso
+paso: 36.52 30.55 | Fasélide
+paso: 36.96 30.85 | Perge
+paso: 38.07 30.17 | Celenas
+paso: 39.65 31.98 | Gordion
+paso: 36.92 34.89 | Tarso
+paso: issos
+paso: 34.12 35.65 | Biblos
+paso: 33.56 35.37 | Sidón
+paso: tiro
+paso: gaza
+paso: 31.04 32.55 | Pelusio
+paso: 29.85 31.25 | Menfis
+paso: 31.2 29.9 | Alejandría
+paso: 29.2 25.52 | Siwa
+paso: 29.85 31.25
+paso: 33.27 35.2
+paso: gaugamela
+paso: 32.54 44.42 | Babilonia
+paso: 32.19 48.25 | Susa
+paso: puertas
+paso: 29.93 52.89 | Persépolis
+
+fuente: arr1 | Arriano, Anábasis de Alejandro, libro I
+fuente: arr2 | Arriano, Anábasis de Alejandro, libro II
+fuente: arr3 | Arriano, Anábasis de Alejandro, libro III
+fuente: diod | Diodoro de Sicilia, Biblioteca histórica, libro XVII
+fuente: gran | Wikipedia en inglés, «Battle of the Granicus», con las versiones de Arriano, Diodoro, Plutarco y los historiadores modernos
+fuente: isso | Wikipedia en inglés, «Battle of Issus»
+fuente: tiro | Wikipedia en inglés, «Siege of Tyre (332 BC)»
+fuente: gaza | Wikipedia en inglés, «Siege of Gaza (332 BC)»
+fuente: gaug | Wikipedia en inglés, «Battle of Gaugamela»
+fuente: puer | Wikipedia en inglés, «Battle of the Persian Gate»
+fuente: hali | Livius.org, «Halicarnassus (334 BCE)»
+fuente: memn | Wikipedia en inglés, «Memnon of Rhodes»
+fuente: dari | Wikipedia en inglés, «Darius III»
+fuente: fala | Wikipedia en inglés, «Macedonian phalanx»
+fuente: guer | Wikipedia en inglés, «Wars of Alexander the Great»
+
+[crono]
+Asesinato de Filipo II de Macedonia | 336 a. C.
+Destrucción de Tebas por Alejandro | 335 a. C.
+Alejandro cruza el Helesponto | primavera del 334 a. C.
+Batalla del Gránico | mayo del 334 a. C.
+Asedio de Mileto | 334 a. C., después del Gránico
+Asedio de Halicarnaso | 334 a. C., después de Mileto
+Muerte de Memnón de Rodas ante Mitilene | verano del 333 a. C.
+Batalla de Issos | noviembre del 333 a. C.
+Toma de Tiro | verano del 332 a. C.
+Toma de Gaza | otoño del 332 a. C.
+Alejandro visita el oráculo de Siwa | invierno del 332 al 331 a. C.
+Batalla de Gaugamela | 1 de octubre del 331 a. C.
+Entrada de Alejandro en Babilonia | otoño del 331 a. C., tras Gaugamela
+Combate de las Puertas Persas | invierno del 331 al 330 a. C.
+Incendio del palacio de Persépolis | primavera del 330 a. C.
+Muerte de Darío III | verano del 330 a. C.
+
+[comun]
+1 | ¿De qué reino era rey Alejandro Magno? | Macedonia | Esparta | Persia | Epiro | Tracia = Heredó el trono de su padre, Filipo II, en el 336 a. C. | guer
+1 | ¿Quién era el rey persa al que se enfrentó Alejandro? | Darío III | Jerjes I | Ciro el Grande | Cambises II | Artajerjes III = Fue el último rey de la dinastía aqueménida. | dari
+1 | ¿Quién era el padre de Alejandro? | Filipo II | Leónidas | Pericles | Antípatro | Parmenión = Filipo II había reformado el ejército macedonio. | guer
+1 | ¿Qué arma larga llevaba la falange macedonia? | La sarisa | El pilum | La katana | El arco largo | La alabarda = Era una pica de unos seis metros que se sujetaba con las dos manos. | fala
+1 | ¿A qué dinastía pertenecía Darío III? | Aqueménida | Sasánida | Ptolemaica | Seléucida | Julio-Claudia = Los aqueménidas reinaron en Persia hasta la conquista de Alejandro. | dari
+1 | ¿Cómo se llamaba el gobernador de una provincia persa? | Sátrapa | Cónsul | Faraón | Éforo | Arconte = Una satrapía era una provincia del Imperio persa. | arr1
+1 | ¿Qué ciudad fundó Alejandro en la costa de Egipto? | Alejandría | Menfis | Tebas | Cartago | Antioquía = La fundó después de tomar Gaza y entrar en Egipto. | guer
+1 | ¿Qué estrecho cruzó Alejandro para pasar de Europa a Asia? | El Helesponto | El de Gibraltar | El de Mesina | El de Ormuz | El de Bab el-Mandeb = Hoy se llama estrecho de los Dardanelos. | arr1
+2 | ¿Quién mandaba el ala izquierda macedonia en las grandes batallas? | Parmenión | Memnón | Clito el Negro | Hefestión | Antípatro = Alejandro solía dirigir el ala derecha, con la caballería de los Compañeros. | arr3
+2 | ¿A quién dejó Alejandro al cuidado de Macedonia durante la campaña? | A Antípatro | A Parmenión | A Crátero | A Filotas | A Ptolomeo = Antípatro tuvo que ocuparse también de la guerra contra Esparta. | guer
+2 | ¿Quién mató a Darío III? | Beso y otros nobles persas que lo habían apresado | Alejandro, en combate | Memnón de Rodas | Sus soldados griegos | Clito el Negro = Alejandro llegó cuando ya había muerto y lo mandó enterrar en las tumbas reales. | arr3
+2 | ¿Cómo se llamaba la caballería de élite que solía cargar con Alejandro? | Los Compañeros | Los Inmortales | Los hoplitas | Los pretorianos | Los hipaspistas = Los hipaspistas eran infantería de élite. | arr3
+2 | ¿Qué ciudad griega destruyó Alejandro en el 335 a. C., antes de pasar a Asia? | Tebas | Atenas | Corinto | Esparta | Argos = Tebas se había sublevado. | guer
+2 | ¿Qué pueblo griego no participó en la expedición, como recordó Alejandro en una inscripción? | Los lacedemonios (espartanos) | Los atenienses | Los tesalios | Los corintios | Los argivos = La inscripción decía: «Alejandro, hijo de Filipo, y los griegos, excepto los lacedemonios». | arr1
+2 | ¿Qué tumba honró Alejandro al llegar a Troya? | La de Aquiles | La de Leónidas | La de Ciro | La de Homero | La de Filipo II = Hefestión honró la de Patroclo, según el relato que recoge Arriano. | arr1
+2 | ¿Qué hizo Alejandro con el nudo de Gordion? | Lo cortó o sacó la clavija: las fuentes no coinciden | Lo quemó | Lo deshizo un sacerdote por él | Se negó a tocarlo | Lo envió a Atenas = Arriano recoge las dos versiones; la de la clavija es de Aristóbulo. | arr2
+3 | ¿Qué enfermedad o accidente detuvo a Alejandro en Tarso? | Unas fiebres tras bañarse en el río Cidno | Una herida de flecha | Una caída del caballo | La picadura de una serpiente | Un envenenamiento probado = Lo curó el médico Filipo de Acarnania, a pesar de una carta que lo acusaba. | arr2
+3 | ¿Dónde murió Memnón de Rodas? | Durante el asedio de Mitilene, en Lesbos | En el Gránico | En Halicarnaso | En Issos | En Rodas = Murió de enfermedad en el 333 a. C. Los persas perdieron a uno de sus mejores jefes. | arr2
+3 | ¿Quién llevó a Darío III al trono y murió después envenenado por él? | Bagoas | Beso | Maceo | Batis | Mitrenes = Bagoas había envenenado antes a dos reyes. | dari
+3 | ¿Qué estatuas robadas por Jerjes recuperó Alejandro en Susa? | Las de Harmodio y Aristogitón | Las de los veinticinco Compañeros | La de Atenea Pártenos | La de Zeus de Olimpia | La de Heracles de Tiro = Eran los «tiranicidas» de Atenas, y las devolvió a la ciudad. | arr3
+3 | ¿Cuántos hombres formaban un «syntagma» de la falange? | 256 | 100 | 64 | 1.000 | 6.000 = Eran dieciséis filas de dieciséis hombres. | fala
+3 | ¿Qué ciudad entregó su ciudadela y su tesoro después del Gránico, sin combatir? | Sardes | Mileto | Halicarnaso | Tiro | Gaza = La entregó su comandante, Mitrenes. | arr1
+3 | ¿Cuál es la fuente antigua que más se sigue para esta campaña, aunque se escribió siglos después? | La Anábasis de Arriano | Las Historias de Heródoto | La Ilíada de Homero | La Anábasis de Jenofonte | Los Comentarios de César = Arriano usó relatos hoy perdidos, como los de Ptolomeo y Aristóbulo. | arr1
+3 | ¿Qué cargo dio Alejandro a Maceo, que había mandado a los persas en Gaugamela? | Sátrapa de Babilonia | Rey de Persia | Almirante de la flota | Regente de Macedonia | Ninguno: lo ejecutó = Alejandro mantuvo en sus puestos a varios nobles persas. | arr3
+
+[etapa] granico
+nombre: Batalla del Gránico
+tipo: Batalla
+fecha: Mayo del 334 a. C.
+ano: -334
+batalla: batalla-del-granico
+bandos: Macedonia y sus aliados griegos contra los sátrapas persas de Asia Menor
+antes: Alejandro acaba de pasar a Asia. Los sátrapas lo esperan detrás de un río, en el noroeste de la actual Turquía.
+historia: Alejandro venció y casi murió en el combate. La mayor parte de Asia Menor occidental quedó abierta a su avance, y Sardes se rindió.
+1 | ¿Quién ganó la batalla del Gránico? | Alejandro | Darío III | Memnón de Rodas | Los atenienses | Nadie: fue un empate = Fue su primera gran victoria en Asia. | arr1
+1 | ¿Qué accidente del terreno separaba a los dos ejércitos en el Gránico? | Un río | Un desierto | Una muralla | Un glaciar | Un volcán = El Gránico es el actual río Biga, en Turquía. | gran
+1 | ¿En qué país actual está el campo de batalla del Gránico? | Turquía | Grecia | Irán | Irak | Egipto = Está en el noroeste del país, no lejos de Troya. | gran
+1 | ¿Quién salvó la vida a Alejandro en el Gránico, según Arriano? | Clito el Negro | Parmenión | Hefestión | Memnón | Antípatro = Cortó el brazo de Espitrídates cuando iba a golpear a Alejandro por la espalda. | arr1
+1 | ¿En qué año se libró la batalla del Gránico? | 334 a. C. | 490 a. C. | 323 a. C. | 264 a. C. | 146 a. C. = Fue en primavera, poco después de cruzar a Asia. | gran
+2 | ¿Qué aconsejó Memnón de Rodas antes de la batalla? | Quemar las cosechas y no combatir | Atacar de noche | Rendirse | Pedir ayuda a Atenas | Cruzar el río y atacar primero = Los sátrapas lo rechazaron. Algunos historiadores dudan de que ese consejo existiera. | arr1
+2 | ¿Qué propuso Parmenión al llegar al río, según Arriano? | Acampar y esperar a la mañana | Retirarse a Macedonia | Construir un puente | Rodear el río por mar | Negociar con Darío = Alejandro no quiso esperar y atacó. Diodoro cuenta, en cambio, un cruce al amanecer. | arr1
+2 | ¿A qué ciudad envió Alejandro trescientas armaduras persas como ofrenda? | Atenas | Esparta | Tebas | Corinto | Delfos = Las dedicó a Atenea en la Acrópolis. | arr1
+2 | ¿Qué escultor hizo las estatuas de los Compañeros caídos? | Lisipo | Fidias | Mirón | Policleto | Praxíteles = Se levantaron en Dión, en Macedonia. | arr1
+2 | ¿Qué hizo Alejandro con los mercenarios griegos capturados? | Los envió encadenados a Macedonia a trabajar la tierra | Los dejó marchar con su paga | Los nombró su guardia personal | Los devolvió a Darío | Los envió a colonizar Egipto = Los consideraba traidores a la causa de los griegos. Fueron unos dos mil, según Arriano. | arr1
+3 | ¿Dónde se reunieron los jefes persas antes de la batalla? | En Zelea | En Susa | En Dascilio | En Éfeso | En Tarso = Allí se discutió, según Arriano y Diodoro, el consejo de Memnón. | gran
+3 | ¿Qué sátrapa huyó a Frigia y se suicidó, culpado de la derrota? | Arsites | Espitrídates | Mitrobúzanes | Orontóbates | Maceo = Había rechazado quemar las tierras de sus súbditos. | arr1
+3 | ¿Cuántos Compañeros murieron en la primera carga, según Arriano? | Unos veinticinco | Ninguno | Unos trescientos | Unos mil | Unos cinco mil = A ellos se dedicaron las estatuas de Dión. | arr1
+3 | ¿En qué se diferencia el relato de Diodoro del de Arriano? | En que el cruce fue al amanecer y sin oposición | En que ganaron los persas | En que Darío estaba presente | En que se luchó en el mar | En que Alejandro no participó = La mayoría de los historiadores prefiere a Arriano. | gran
+3 | ¿De quién era yerno Mitrídates, muerto por Alejandro en el combate? | De Darío III | De Memnón | De Parmenión | De Filipo II | De Artajerjes III = Alejandro lo hirió en la cara con la lanza, según Arriano. | arr1
+
+[etapa] mileto
+nombre: Asedio de Mileto
+tipo: Asedio
+fecha: 334 a. C.
+ano: -334
+batalla: asedio-de-mileto-334-a-c
+bandos: Macedonia y sus aliados griegos contra la guarnición persa de Mileto
+antes: Alejandro baja por la costa de Jonia. Una gran flota persa se acerca para socorrer Mileto.
+historia: La flota griega llegó antes y cerró el puerto. Alejandro asaltó la ciudad, perdonó a los milesios y, poco después, disolvió casi toda su flota.
+1 | ¿Junto a qué mar estaba Mileto? | El mar Egeo | El mar Rojo | El mar Caspio | El mar Báltico | El mar Negro = Era una gran ciudad griega de Jonia, en la actual Turquía. | arr1
+1 | ¿Cómo tomó Alejandro la ciudad de Mileto? | Con un asalto desde tierra mientras la flota cerraba el puerto | Con un caballo de madera | Desviando un río | Comprando a sus habitantes | Tras un asedio de siete años = Arriano cuenta el bloqueo del puerto y el asalto a las murallas. | arr1
+1 | ¿Qué flota era más grande, según Arriano? | La persa | La griega | Eran iguales | Ninguno tenía flota | La romana = Arriano da unas 400 naves persas y 160 griegas. | arr1
+1 | ¿Qué hizo Alejandro con los ciudadanos de Mileto que sobrevivieron? | Los perdonó y los dejó libres | Los vendió a todos como esclavos | Los envió a Babilonia | Los entregó a los persas | Los trasladó a Atenas = Fue mucho más duro con otras ciudades, como Tiro y Gaza. | arr1
+1 | ¿A qué bando defendía la guarnición de Mileto? | Al persa | Al macedonio | Al cartaginés | Al espartano | Al egipcio = En ella había también mercenarios griegos. | arr1
+2 | ¿Qué aconsejó Parmenión en Mileto? | Dar una batalla naval | Abandonar el asedio | Quemar la ciudad | Pactar con Memnón | Marchar hacia Egipto = Alejandro se negó: no quería arriesgarse contra una flota mayor y más experta. | arr1
+2 | ¿Qué animal se interpretó como un presagio de victoria en tierra? | Un águila | Un lobo | Una serpiente | Un delfín | Un toro = Estaba posada en la orilla, y no sobre un barco. | arr1
+2 | ¿Quién mandaba la flota griega que llegó a la isla de Lade? | Nicanor | Memnón | Parmenión | Crátero | Hegesístrato = Llegó antes que la flota persa y le cerró el paso. | arr1
+2 | ¿Qué decidió Alejandro sobre su flota después de Mileto? | Disolver casi toda | Duplicarla | Enviarla a atacar Cartago | Regalarla a Atenas | Quemarla en el puerto = Pensaba vencer a la flota persa desde tierra, quitándole los puertos. | arr1
+2 | ¿Qué razón dio Alejandro para disolver la flota, según Arriano? | Faltaba dinero y era inferior a la persa | Sus marinos se habían rebelado | Un temporal la había destruido | Los atenienses se la reclamaban | Ya no quedaban barcos persas = Fue una decisión arriesgada: los persas siguieron dominando el Egeo durante un tiempo. | arr1
+3 | ¿Qué propuso Glaucipo en nombre de Mileto? | Abrir la ciudad a macedonios y persas por igual | Rendirse sin condiciones | Un duelo entre campeones | Pagar mil talentos | Entregar a Memnón = Alejandro rechazó esa neutralidad y preparó el asalto. | arr1
+3 | ¿Quién mandaba la guarnición de Mileto y dudó entre rendirse y resistir? | Hegesístrato | Orontóbates | Mitrenes | Batis | Ariobarzanes = Había ofrecido entregar la ciudad y cambió de idea al acercarse la flota persa. | arr1
+3 | ¿Dónde fondeó la flota persa durante el asedio? | Junto al monte Mícala | En la isla de Lade | En el Pireo | En Tiro | En Halicarnaso = Alejandro envió a Filotas a impedir que desembarcara para coger agua. | arr1
+3 | ¿Qué fue de los trescientos mercenarios que se refugiaron en un islote? | Alejandro los perdonó y se unieron a su ejército | Fueron ejecutados | Huyeron a Egipto | Los rescató Memnón | Fueron enviados a las minas = Los vio dispuestos a luchar hasta el final. | arr1
+3 | ¿Adónde se retiró la flota persa cuando le faltaron agua y víveres? | A Samos | A Chipre | A Creta | A Sicilia | A Rodas = Después volvió a intentarlo, sin éxito. | arr1
+
+[etapa] halicarnaso
+nombre: Asedio de Halicarnaso
+tipo: Asedio
+fecha: Otoño del 334 a. C.
+ano: -334
+batalla: asedio-de-halicarnaso
+bandos: Macedonia y sus aliados contra Memnón de Rodas y el sátrapa Orontóbates
+antes: Memnón dirige la defensa de una ciudad muy bien amurallada que recibe refuerzos por mar.
+historia: Los defensores quemaron parte de la ciudad y se retiraron a las ciudadelas, que resistieron más de un año. Alejandro siguió su marcha y dejó tropas para vigilarlas.
+1 | ¿Quién dirigió la defensa de Halicarnaso? | Memnón de Rodas | Darío III | Parmenión | Leónidas | Aníbal = Era un griego al servicio de Darío III. | arr1
+1 | ¿Cómo se llama hoy Halicarnaso? | Bodrum | Estambul | Atenas | Beirut | Alejandría = Está en el sudoeste de Turquía. | hali
+1 | ¿Qué hicieron los defensores al ver que perdían la ciudad? | Incendiaron parte de ella y se retiraron a las ciudadelas | Abrieron las puertas y se unieron a Alejandro | Inundaron las calles | Pidieron la paz a Atenas | Se marcharon sin luchar = Ardieron la torre de madera, los almacenes y casas cercanas. | arr1
+1 | ¿Por dónde recibía refuerzos la ciudad durante el asedio? | Por mar | Por un túnel | Por el desierto | Por un río subterráneo | No podía recibirlos = Alejandro había disuelto casi toda su flota y no podía cortar esa vía. | hali
+1 | ¿Quién acabó gobernando Caria por decisión de Alejandro? | Ada | Cleopatra | Olimpia | Roxana | Sisigambis = Era de la familia que había gobernado la región. | arr1
+2 | ¿Qué relación especial estableció Ada con Alejandro? | Lo adoptó como hijo | Se casó con él | Lo retó a un duelo | Lo traicionó | Le vendió su flota = Le había entregado además la fortaleza de Alinda. | arr1
+2 | ¿Quién era el sátrapa persa que defendía la ciudad junto a Memnón? | Orontóbates | Arsites | Maceo | Beso | Ariobarzanes = Era el gobernador persa de Caria. | arr1
+2 | ¿Qué provocó un combate improvisado ante la muralla, según Arriano? | Dos soldados macedonios borrachos | Un eclipse | Un terremoto | La huida de un caballo | Un falso mensajero = Eran de la brigada de Perdicas y quisieron presumir de valor. | arr1
+2 | ¿Qué tuvieron que rellenar los macedonios para acercar sus torres? | Un foso | Un puerto | Un lago | Una mina de plata | Un pantano = Medía unos 30 codos de ancho y 15 de profundidad, según Arriano. | arr1
+2 | ¿Quién había fortificado la ciudad a mediados del siglo IV a. C.? | Mausolo | Filipo II | Creso | Pericles | Jerjes = Fue sátrapa de Caria. De su tumba viene la palabra «mausoleo». | hali
+3 | ¿Qué fuerza dejó Alejandro en Caria al marcharse? | Tres mil infantes y doscientos jinetes | Toda la falange | Solo la flota | Cien Compañeros | Ninguna = Quedaron al mando de un Ptolomeo que no es el futuro rey de Egipto. | arr1
+3 | ¿A qué dos lugares se retiraron los defensores? | A Salmacis y a la isla de Arconeso | A Lade y Mícala | A Mileto y Éfeso | A Rodas y Cos | A Alinda y Mindo = Alejandro prefirió no asediarlos. | arr1
+3 | ¿Qué ciudad vecina intentó tomar Alejandro de noche, sin éxito, durante este asedio? | Mindo | Sardes | Éfeso | Fasélide | Gordion = Derribaron una torre, pero no abrieron brecha. | arr1
+3 | ¿A quiénes dio permiso Alejandro para pasar el invierno en casa después del asedio? | A los macedonios recién casados | A los heridos de Mileto | A los mercenarios griegos | A los marinos de Lade | A los oficiales de más edad = Volvieron después con refuerzos. | arr1
+3 | ¿Qué construyeron los defensores detrás del tramo de muralla derribado? | Un muro de ladrillo en media luna | Un segundo foso con agua | Un templo | Un puente levadizo | Una pirámide de tierra = Así cerraron la brecha por dentro. | arr1
+
+[etapa] issos
+nombre: Batalla de Issos
+tipo: Batalla
+fecha: Noviembre del 333 a. C.
+ano: -333
+batalla: batalla-de-issos
+bandos: Alejandro contra Darío III
+antes: Darío III llega en persona con un gran ejército y aparece a la espalda de Alejandro, en una llanura estrecha entre el mar y las montañas.
+historia: Darío huyó y su madre, su esposa y sus hijos cayeron prisioneros. Alejandro no lo persiguió hacia el interior: siguió hacia Fenicia para quitarle los puertos a la flota persa.
+1 | ¿Qué rey persa combatió en Issos? | Darío III | Jerjes I | Ciro el Grande | Artajerjes I | Cambises II = Fue la primera vez que se enfrentó en persona a Alejandro. | arr2
+1 | ¿Qué hizo Darío durante la batalla de Issos? | Huyó | Murió | Fue hecho prisionero | Mató a Parmenión | Se rindió ante Alejandro = Dejó atrás su carro, su escudo, su manto y su arco. | arr2
+1 | ¿A quiénes capturó Alejandro después de la batalla? | A la familia de Darío | A la familia de Memnón | A los reyes de Esparta | A Ariobarzanes | A los sacerdotes de Tiro = Entre los cautivos estaban la madre, la esposa y los hijos del rey. | arr2
+1 | ¿Entre qué dos obstáculos se luchó en Issos? | Entre el mar y las montañas | Entre dos desiertos | Entre dos murallas | Entre dos lagos helados | Entre un bosque y un volcán = En un espacio tan estrecho, los persas no aprovecharon su número. | arr2
+1 | ¿En qué año fue la batalla de Issos? | 333 a. C. | 480 a. C. | 279 a. C. | 202 a. C. | 31 a. C. = Se libró un año y medio después del Gránico. | isso
+2 | ¿Junto a qué río se combatió en Issos? | El Pínaro | El Éufrates | El Nilo | El Tigris | El Escamandro = Se discute a qué río actual corresponde. | arr2
+2 | ¿Cómo se llamaba la madre de Darío III? | Sisigambis | Ada | Olimpia | Barsine | Estatira = Cuenta Arriano que confundió a Hefestión con Alejandro, aunque no asegura que ocurriera. | arr2
+2 | ¿Qué respondió Alejandro cuando Sisigambis confundió a Hefestión con él? | Que Hefestión también era Alejandro | Que debía ser castigada | Que nunca volviera a hablarle | Que Hefestión era el verdadero rey | Nada: se marchó ofendido = Arriano recoge la anécdota sin darla por segura. | arr2
+2 | ¿Qué ciudad guardaba el resto del tesoro de Darío, que tomó Parmenión? | Damasco | Tiro | Menfis | Sardes | Gordion = En el campamento de Issos había unos 3.000 talentos, según Arriano. | arr2
+2 | ¿Quién mandaba el ala izquierda macedonia, junto al mar? | Parmenión | Alejandro | Filotas | Nicanor | Memnón = Allí resistió la caballería tesalia. | arr2
+3 | ¿Por dónde pasó Darío para llegar a la espalda de Alejandro? | Por las Puertas Amánicas | Por las Puertas Persas | Por las Puertas Caspias | Por las Puertas Cilicias | Por las Termópilas = En Issos mató a los macedonios enfermos que habían quedado allí. | arr2
+3 | ¿Dónde había acampado Darío, en una llanura amplia que luego abandonó? | En Socos | En Tarso | En Zelea | En Arbela | En Miriandro = Amintas, un macedonio exiliado, le aconsejó que no se moviera de allí. | arr2
+3 | ¿Qué tropas de Darío pusieron en apuros al centro macedonio? | Los mercenarios griegos | Los elefantes | Los carros con hoces | Los marinos fenicios | Los arqueros a caballo escitas = Aprovecharon un hueco en la falange al cruzar el río. | arr2
+3 | ¿Desde qué lugar respondió Alejandro a la carta de Darío que pedía a su familia? | Desde Marato | Desde Menfis | Desde Gordion | Desde Babilonia | Desde Atenas = Le exigió que lo tratara como rey de Asia. | arr2
+3 | ¿Qué opinan los historiadores modernos de los 600.000 persas que dan Arriano y Plutarco? | Que la cifra es muy exagerada | Que se queda corta | Que está confirmada por la arqueología | Que incluye a los macedonios | Que se refiere solo a la caballería = La mayoría no pasa de unos 100.000. | isso
+
+[etapa] tiro
+nombre: Asedio de Tiro
+tipo: Asedio
+fecha: Enero a julio del 332 a. C.
+ano: -332
+batalla: asedio-de-tiro-332-a-c
+bandos: Alejandro, con barcos fenicios y chipriotas, contra la ciudad fenicia de Tiro
+antes: Tiro está en una isla, frente a la costa del actual Líbano. Se niega a dejar entrar a Alejandro.
+historia: Alejandro unió la isla a tierra con un terraplén y reunió una flota. La ciudad cayó tras unos siete meses. Miles de tirios murieron y unos 30.000 habitantes y extranjeros fueron vendidos como esclavos, según Arriano.
+1 | ¿Dónde estaba construida la ciudad de Tiro que asedió Alejandro? | En una isla | En lo alto de una montaña | En un oasis | A orillas del Nilo | En el fondo de un valle = Estaba a cerca de un kilómetro de la costa. | tiro
+1 | ¿Qué construyó Alejandro para llegar hasta Tiro? | Un terraplén sobre el mar | Un túnel bajo el mar | Una pirámide | Un canal hasta el Nilo | Un puente colgante = Sus restos cambiaron la costa: hoy Tiro está unida a tierra. | arr2
+1 | ¿En qué país actual está Tiro? | Líbano | Grecia | Túnez | Irak | Chipre = Era una de las grandes ciudades fenicias. | tiro
+1 | ¿A qué pueblo pertenecían los tirios? | A los fenicios | A los persas | A los macedonios | A los asirios | A los escitas = Los fenicios aportaban muchos barcos a la flota persa. | arr2
+1 | ¿Cuánto duró, más o menos, el asedio de Tiro? | Unos siete meses | Tres días | Dos semanas | Tres años | Diez años = Diodoro habla de siete meses. | diod
+2 | ¿Qué pidió Alejandro a los tirios antes del asedio? | Ofrecer un sacrificio a Heracles en la ciudad | Casarse con la hija del rey | Que le vendieran su flota | Que destruyeran sus murallas | Que le entregaran a Memnón = El dios de Tiro, Melqart, se identificaba con Heracles. | arr2
+2 | ¿Cómo destruyeron los tirios las primeras torres de asedio? | Con un barco incendiario | Con elefantes | Con un terremoto provocado | Con una lluvia de flechas de oro | Minando el terraplén desde abajo = Era un antiguo barco para transportar caballos, cargado de materia inflamable. | arr2
+2 | ¿De dónde llegó la mayor parte de los barcos que se unieron a Alejandro en Sidón? | De Chipre y de Fenicia | De Atenas y Esparta | De Cartago y Sicilia | De Egipto y Creta | De Rodas y Licia = Arriano cuenta unos 120 barcos chipriotas y unos 80 fenicios. | arr2
+2 | ¿Por qué quería Alejandro tomar Tiro antes de ir a Egipto? | Para quitar a los persas sus bases navales | Porque Darío vivía allí | Porque allí nació Aquiles | Para cobrar una herencia | Porque era la capital de Persia = Lo explica en un discurso que recoge Arriano. | arr2
+2 | ¿Quiénes se salvaron al refugiarse en el templo de Heracles? | El rey Azemilco y unos enviados cartagineses | Darío y su familia | Los mercenarios griegos del Gránico | Memnón y sus hombres | Los sacerdotes egipcios = Alejandro les concedió el perdón. | arr2
+3 | ¿Quién fue el primero en subir a la muralla de Tiro y murió allí? | Admeto | Neoptólemo | Clito | Coeno | Nicanor = Mandaba a los hipaspistas que asaltaron por los puentes de los barcos. | arr2
+3 | ¿Cuántos tirios fueron crucificados, según Diodoro? | Unos dos mil | Ninguno | Unos doscientos | Unos diez mil | Unos treinta mil = Diodoro da también más de 13.000 esclavizados, menos que Arriano. | diod
+3 | ¿Por qué cambió Alejandro las cuerdas de las anclas por cadenas? | Porque los tirios las cortaban bajo el agua | Porque las cuerdas se quemaban | Porque pesaban menos | Porque lo pedían los dioses | Porque no quedaba cáñamo = Los barcos intentaban retirar las piedras que protegían la muralla. | arr2
+3 | ¿Contra qué barcos hicieron los tirios una salida por sorpresa a mediodía? | Contra los chipriotas | Contra los atenienses | Contra los rodios | Contra los de Sidón | Contra los persas = Hundieron varios, pero Alejandro salió a tiempo y los hizo volver. | arr2
+3 | ¿Qué ancho tenía el terraplén, según Diodoro? | Dos pletros, unos 60 metros | Un codo, medio metro | Medio pletro, unos 15 metros | Diez estadios, casi 2 kilómetros | Un estadio, unos 180 metros = Un pletro equivalía a unos 30 metros. | diod
+
+[etapa] gaza
+nombre: Asedio de Gaza
+tipo: Asedio
+fecha: Otoño del 332 a. C.
+ano: -332
+batalla: asedio-de-gaza-332-a-c
+bandos: Alejandro contra Batis, que defendía Gaza para los persas
+antes: Gaza es la última plaza fuerte en el camino a Egipto. Está sobre una elevación y sus murallas parecen imposibles de alcanzar.
+historia: Tras tres asaltos fallidos, el cuarto tuvo éxito. Los defensores murieron luchando y las mujeres y los niños fueron vendidos como esclavos. Egipto quedó abierto a Alejandro.
+1 | ¿A qué país se dirigía Alejandro cuando asedió Gaza? | A Egipto | A la India | A Grecia | A Italia | A Persia = Gaza cerraba el camino por la costa. | arr2
+1 | ¿Qué le ocurrió a Alejandro durante el asedio de Gaza? | Fue herido en un hombro | Perdió un ojo | Fue hecho prisionero | Enfermó de malaria | Se cayó de una torre = El proyectil de una catapulta atravesó su escudo y su coraza. | arr2
+1 | ¿Qué hizo Alejandro para poner sus máquinas a la altura de las murallas? | Levantar un gran montículo de tierra | Talar un bosque de cedros | Subirlas a barcos | Usar globos | Congelar un río = Gaza estaba sobre una elevación y los ingenieros dudaban de poder tomarla. | arr2
+1 | ¿Quién ganó el asedio de Gaza? | Alejandro | Batis | Darío III | Los egipcios | Nadie: se levantó el asedio = Después entró en Egipto. | arr2
+1 | ¿Qué gran asedio había terminado Alejandro justo antes del de Gaza? | El de Tiro | El de Troya | El de Siracusa | El de Atenas | El de Alesia = Las máquinas que habían servido allí se trajeron por mar. | arr2
+2 | ¿Quién mandaba la defensa de Gaza? | Batis | Maceo | Orontóbates | Ariobarzanes | Mitrenes = Arriano dice que era un eunuco. | arr2
+2 | ¿Qué mercenarios contrató Batis? | Árabes | Galos | Íberos | Escitas | Cretenses = También reunió víveres para un asedio largo. | arr2
+2 | ¿Al cuántos asalto cayó Gaza, según Arriano? | Al cuarto | Al primero | Al segundo | Al décimo | No hubo asaltos = Los defensores rechazaron los tres primeros. | arr2
+2 | ¿Qué fue de las mujeres y los niños de Gaza? | Fueron vendidos como esclavos | Huyeron por mar | Fueron enviados a Atenas | Recibieron tierras en Macedonia | Quedaron libres en su ciudad = Alejandro repobló la ciudad con gente de los alrededores. | arr2
+2 | ¿Qué había ofrecido Darío a Alejandro poco antes, según Arriano? | Diez mil talentos y las tierras al oeste del Éufrates | Solo el perdón | Su corona | La ciudad de Atenas | Mil elefantes = Parmenión habría aceptado; Alejandro contestó que él también, si fuera Parmenión. | arr2
+3 | ¿Qué adivino advirtió a Alejandro que se cuidara aquel día? | Aristandro | Calístenes | Tiresias | Calcante | Aristóbulo = Un ave había dejado caer una piedra sobre el rey durante un sacrificio. | arr2
+3 | ¿Quién fue el primero en subir a la muralla de Gaza? | Neoptólemo | Admeto | Clito | Hefestión | Filotas = Era uno de los Compañeros, de la familia de los Eácidas. | arr2
+3 | ¿Cuánto duró el asedio de Gaza, según Diodoro? | Dos meses | Dos días | Siete meses | Un año | Tres años = Menos de la tercera parte de lo que duró el de Tiro. | diod
+3 | ¿Qué cuenta Curcio Rufo, y no Arriano, sobre la muerte de Batis? | Que fue arrastrado vivo por un carro | Que se suicidó con veneno | Que escapó a Egipto | Que murió de viejo en Gaza | Que lo mató Darío = El relato imita a Aquiles con el cuerpo de Héctor, y muchos dudan de él. | gaza
+3 | ¿A qué distancia del mar estaba Gaza, según Arriano? | A unos veinte estadios | A unos dos estadios | A unos doscientos estadios | A unos mil estadios | Estaba en una isla = Son algo más de tres kilómetros y medio. | arr2
+
+[etapa] gaugamela
+nombre: Batalla de Gaugamela
+tipo: Batalla
+fecha: 1 de octubre del 331 a. C.
+ano: -331
+batalla: batalla-de-gaugamela
+bandos: Alejandro contra Darío III
+antes: Darío ha reunido otro ejército y ha allanado una llanura, en el norte del actual Irak, para que corran sus carros.
+historia: Alejandro cargó por un hueco del centro persa y Darío volvió a huir. Babilonia y Susa se entregaron sin combatir.
+1 | ¿Contra quién luchó Alejandro en Gaugamela? | Darío III | Poro | Jerjes I | Memnón de Rodas | Agis III = Fue su segunda y última batalla en persona contra el rey persa. | arr3
+1 | ¿En qué país actual se sitúa Gaugamela? | Irak | Turquía | Egipto | India | Grecia = Estaba en el norte, en la zona de Mosul. El punto exacto se discute. | gaug
+1 | ¿Qué hizo Darío al final de la batalla? | Huyó hacia Media | Murió en el campo | Se rindió | Se suicidó | Pidió refugio en Atenas = Murió al año siguiente a manos de los suyos. | arr3
+1 | ¿Qué tenían de especial los carros persas? | Llevaban hoces | Los movían elefantes | Eran de bronce macizo | Lanzaban fuego | No tenían ruedas = Los macedonios abrieron sus filas para dejarlos pasar. | arr3
+1 | ¿Qué gran ciudad abrió sus puertas a Alejandro poco después de Gaugamela? | Babilonia | Roma | Cartago | Atenas | Jerusalén = Alejandro mandó reconstruir el templo de Bel. | arr3
+2 | ¿Qué respondió Alejandro cuando Parmenión le propuso atacar de noche? | Que no quería robar la victoria | Que tenía miedo a la oscuridad | Que esperaría un año | Que ya había hecho la paz | Que mandara él el ataque = También era arriesgado: de noche es difícil controlar a un ejército. | arr3
+2 | ¿Qué fenómeno se vio en el cielo unos días antes de la batalla? | Un eclipse de Luna | Un eclipse de Sol | Un cometa | Una aurora boreal | Una lluvia de estrellas = Permite fechar la batalla con mucha precisión. | arr3
+2 | ¿Con qué otro nombre se conoce la batalla de Gaugamela? | Batalla de Arbela | Batalla de Issos | Batalla de Cunaxa | Batalla de Opis | Batalla de Carras = Arbela, la actual Erbil, era la ciudad importante más cercana, pero estaba lejos del campo de batalla. | gaug
+2 | ¿Cómo atacó Alejandro el centro persa? | En cuña, por un hueco de la línea enemiga | De frente, con toda la falange en línea | Con barcos por el Tigris | Con arqueros desde una colina | Por un túnel = Iba con los Compañeros y parte de la falange. | arr3
+2 | ¿Quién pidió ayuda a Alejandro durante la batalla porque el ala izquierda estaba en peligro? | Parmenión | Antípatro | Clito | Beso | Batis = Alejandro dejó la persecución y volvió. | arr3
+3 | ¿Quién mandaba el ala izquierda persa? | Beso | Maceo | Batis | Arsites | Ariobarzanes = Maceo mandaba la derecha, frente a Parmenión. | gaug
+3 | ¿Quién vigilaba el paso del Éufrates en Tápsaco y se retiró al llegar Alejandro? | Maceo | Beso | Memnón | Orontóbates | Espitrídates = Tenía unos 3.000 jinetes, según Arriano. | arr3
+3 | ¿Cuántos elefantes tenía Darío, según Arriano? | Unos quince | Ninguno | Unos cien | Unos doscientos | Unos mil = No aparecen en el relato del combate. | arr3
+3 | ¿Cuántos carros con hoces reunió Darío, según Arriano? | Doscientos | Veinte | Seiscientos | Mil | Tres mil = Diodoro y Curcio dan la misma cifra. | gaug
+3 | ¿Qué cifra de infantería persa da Arriano, considerada imposible hoy? | Un millón | Cincuenta mil | Cien mil | Doscientos mil | Diez millones = Los cálculos modernos van de unos 50.000 a 250.000 hombres en total. | gaug
+
+[etapa] puertas
+nombre: Combate de las Puertas Persas
+tipo: Batalla
+fecha: Invierno del 331 al 330 a. C.
+ano: -330
+batalla: batalla-de-las-puertas-persas
+bandos: Alejandro contra Ariobarzanes
+antes: Un desfiladero de los montes Zagros cierra el camino a Persépolis. Ariobarzanes lo ha cortado con un muro.
+historia: El primer ataque fracasó. Alejandro rodeó la posición de noche, guiado por prisioneros, y tomó el paso. Persépolis cayó sin resistencia y su palacio ardió meses después.
+1 | ¿Quién defendió las Puertas Persas? | Ariobarzanes | Darío III | Memnón de Rodas | Batis | Leónidas = Bloqueó el paso con un muro. | arr3
+1 | ¿A qué gran ciudad persa abría el camino este paso? | A Persépolis | A Menfis | A Atenas | A Sardes | A Tiro = Era uno de los centros de la monarquía persa. | arr3
+1 | ¿En qué país actual están las Puertas Persas? | Irán | Turquía | Líbano | Siria | Pakistán = Se sitúan en los montes Zagros. | puer
+1 | ¿Cómo superó Alejandro el bloqueo del desfiladero? | Rodeándolo de noche por la montaña | Llegando por mar | Pagando un rescate | Esperando a la primavera | Con un caballo de madera = El ataque de frente había fracasado. | arr3
+1 | ¿Qué ocurrió con el palacio de Persépolis meses después? | Fue incendiado | Se convirtió en la tumba de Alejandro | Se trasladó a Atenas | Se hundió en el mar | Lo terminó de construir Darío = Las fuentes discuten si fue una venganza planeada o un impulso. | puer
+2 | ¿Quiénes guiaron a Alejandro por el camino de la montaña, según Arriano? | Unos prisioneros | Unos mercaderes griegos | Los sacerdotes de Babilonia | Los hijos de Darío | Unos desertores macedonios = Otros autores hablan de un pastor. | arr3
+2 | ¿A quién dejó Alejandro en el campamento, frente al muro? | A Crátero | A Antípatro | A Hefestión | A Beso | A Memnón = Debía atacar al oír las trompetas. | arr3
+2 | ¿Con qué batalla se compara a menudo este combate, con los papeles cambiados? | Con las Termópilas | Con Maratón | Con Salamina | Con Troya | Con Queronea = En las dos, un guía enseñó un camino para rodear a los defensores. | puer
+2 | ¿Qué aconsejó Parmenión sobre el palacio de Persépolis? | No quemarlo | Quemarlo cuanto antes | Regalárselo a Darío | Convertirlo en cuartel | Venderlo a los babilonios = Dijo que no convenía destruir lo que ya era suyo. | arr3
+2 | ¿Qué motivo dio Alejandro para quemar el palacio, según Arriano? | Vengar la destrucción de Atenas por los persas | Calentar a las tropas | Un presagio de Aristandro | Castigar a Ariobarzanes | Evitar una epidemia = Arriano pone en duda que fuera una buena decisión. | arr3
+3 | ¿Cuántos hombres da Arriano a Ariobarzanes, una cifra discutida hoy? | 40.000 infantes y 700 jinetes | 300 hoplitas | 1.000 infantes | 200.000 infantes | 5.000 arqueros = La Encyclopaedia Iranica propone entre 700 y 2.000 hombres. | puer
+3 | ¿Por dónde envió Alejandro a Parmenión con los bagajes y las tropas pesadas? | Por el camino de carros | Por mar hasta el golfo | De vuelta a Babilonia | Por el mismo desfiladero | Por el desierto de Siria = Alejandro tomó el camino de montaña con las tropas más rápidas. | arr3
+3 | ¿Qué fue de Ariobarzanes, según Arriano? | Escapó con unos pocos jinetes | Murió en el primer ataque | Fue crucificado | Se unió a Alejandro allí mismo | Se ahogó en el Tigris = Curcio cuenta, en cambio, que volvió a combatir y murió. | arr3
+3 | ¿A qué pueblo de montaña venció Alejandro justo antes, entre Susa y las Puertas Persas? | A los uxios | A los isaurios | A los pisidios | A los escitas | A los malios = Exigían un pago por dejar pasar. | arr3
+3 | ¿Quién se quedó en las posiciones conquistadas con tres mil infantes? | Ptolomeo | Antípatro | Clito | Maceo | Nicanor = Lo cuenta Arriano, que usó la obra del propio Ptolomeo. | arr3

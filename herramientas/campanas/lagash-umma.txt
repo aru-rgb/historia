@@ -1,0 +1,137 @@
+# Formato en LEEME.md
+id: lagash-umma
+titulo: La frontera de Lagash y Umma
+corto: Lagash y Umma
+fechas: c. 2450 – 2340 a. C.
+resumen: Dos ciudades sumerias pelean durante generaciones por una llanura y por el agua que la riega.
+desde: Sigues la guerra desde Lagash, porque casi todos los textos que se conservan son suyos. Son la versión de una de las partes.
+civ: sumer
+doc: guerra-entre-lagash-y-umma
+encuadre: 45.2 47.0 31.1 32.0
+ruta: orden
+notamapa: No se ha localizado ningún campo de batalla. La zona sombreada es la llanura disputada, de contorno desconocido. El recorrido solo une las etapas en orden: no es una marcha. Los ríos del fondo son los actuales: los antiguos seguían otro curso.
+zona: 31.61 46.03 0.13 | Gu-edena (zona aproximada)
+lugar: 31.667 45.888 | Umma
+lugar: 31.562 46.178 | Girsu
+lugar: 31.411 46.407 | Lagash
+
+fuente: cooper | J. S. Cooper, Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict (1983)
+fuente: winter | I. J. Winter, «After the Battle Is Over: The Stele of the Vultures» (1985)
+fuente: molina | M. Molina, «Las “Reformas” de Urukagina» (1995)
+fuente: zolyomi | G. Zólyomi, The vase inscription of Lugal-zagesi and the history of his reign (2013)
+fuente: arcane | W. Sallaberger e I. Schrakamp (eds.), History & Philology, ARCANE 3 (2015)
+fuente: bm | Museo Británico, ficha del vaso 1989,0516.1
+fuente: adams | R. McC. Adams, «An Interdisciplinary Overview of a Mesopotamian City and its Hinterlands» (2008)
+
+[crono]
+Mesalim de Kish fija la frontera con una estela | c. 2550 a. C.
+Ush de Umma arranca la estela y entra en la llanura | c. 2470 a. C.
+Eannatum de Lagash vence a Umma | c. 2450 a. C.
+Enakalle de Umma jura respetar la frontera | c. 2450 a. C., tras la victoria de Eannatum
+Ur-Lumma de Umma quema las estelas de la frontera | c. 2425 a. C.
+Enmetena derrota a Ur-Lumma | c. 2425 a. C., después de la ruptura de Ur-Lumma
+Il desvía el agua y reclama los canales | c. 2400 a. C.
+Urukagina gobierna en Lagash y Lugalzagesi lo presiona | c. 2350 a. C.
+Lugalzagesi saquea los santuarios de Lagash | c. 2340 a. C.
+Sargón de Acad vence a Lugalzagesi | c. 2334 a. C.
+
+[comun]
+1 | ¿En qué país actual estaban Lagash y Umma? | Irak | Egipto | Siria | Turquía | Irán = Las dos ciudades estaban en el sur del actual Irak, en la antigua Sumer. | cooper
+1 | ¿Cómo se llamaba la llanura que se disputaban Lagash y Umma? | Gu-edena | Ur-Nammu | Eanna | Kalam | Antasura = Gu-edena significa «borde de la llanura» o «de la estepa». | cooper
+1 | ¿Qué dos recursos estaban en el centro del conflicto? | Las tierras de cultivo y el agua de riego | El oro y la plata | Los puertos y los barcos | El cobre y el estaño | Los bosques y la caza = Los textos hablan de campos, canales desviados y cebada sin pagar. | cooper
+1 | ¿Quién era el dios principal de Lagash? | Ningirsu | Shara | Nanna | Marduk | Ishtaran = Para Lagash, el Gu-edena era el campo de Ningirsu. | cooper
+1 | ¿Quién era el dios principal de Umma? | Shara | Ningirsu | Enki | Utu | Nanna = Shara, hijo de Inanna, era el dios titular de Umma. | adams
+1 | ¿Sobre qué material escribían los escribas sumerios sus tablillas? | Arcilla | Papiro | Pergamino | Papel | Bambú = Se escribía en arcilla húmeda con signos cuneiformes. | arcane
+2 | ¿Qué era un «ensi»? | El gobernante de una ciudad en nombre de su dios | Un soldado de escudo | Una medida de cebada | Un canal de frontera | Un escriba del templo = El ensi administraba la ciudad en nombre de su dios. «Lugal» significa rey. | cooper
+2 | ¿Qué rey hizo de árbitro y trazó la primera frontera que recuerdan los textos? | Mesalim de Kish | Sargón de Acad | Gudea de Lagash | Ur-Nammu de Ur | Hammurabi de Babilonia = Mesalim midió el campo con la cuerda y levantó una estela, hacia el 2550 a. C. | cooper
+2 | ¿Qué tres ciudades formaban el estado de Lagash? | Girsu, Lagash y Nigin | Umma, Zabala y Adab | Ur, Uruk y Eridu | Kish, Akshak y Sippar | Nippur, Isin y Larsa = Un canal unía las tres. Girsu era la capital religiosa y política. | cooper
+2 | ¿De qué ciudad proceden casi todos los textos que cuentan esta guerra? | De Girsu, en el estado de Lagash | De Umma | De Kish | De Babilonia | De Nínive = Por eso conocemos sobre todo la versión de Lagash. | cooper
+2 | ¿Por qué se considera tan importante esta guerra? | Es la primera cuyas causas y tratados se leen con detalle | Es la primera batalla de la historia | Fue la primera en usar hierro | Acabó con la escritura sumeria | Fue la primera guerra naval = Hubo violencia organizada mucho antes, pero esta es la primera que se puede seguir por escrito. | cooper
+2 | ¿Qué era una estela? | Una losa de piedra con texto o relieves, puesta en pie | Un canal de riego | Una torre de vigilancia | Un carro de cuatro ruedas | Un tributo en grano = Las estelas señalaban la frontera entre las dos ciudades. | cooper
+3 | ¿Por mandato de qué dios fijó Mesalim la frontera, según el cono de Enmetena? | Ishtaran | Nisaba | Dumuzi | Nergal | Ninurta = Ishtaran se asociaba a la justicia. El relato dice también que Enlil fijó el límite entre los dioses. | cooper
+3 | ¿Qué objeto cuenta la historia del conflicto desde Mesalim hasta su propio tiempo? | El cono de Enmetena | La Lista real sumeria | El estandarte de Ur | El código de Ur-Nammu | La paleta de Narmer = Es un alegato de Lagash y uno de los primeros relatos históricos conocidos. | cooper
+3 | ¿Qué fuente conserva la frontera contada por Umma? | Un vaso inscrito del Museo Británico | La Estela de los Buitres | Un cilindro de Gudea | El cono de Enmetena | Una maza de Mesalim = Se conserva mal y probablemente es de Lugalzagesi. Es casi la única voz de Umma. | bm
+3 | ¿Cuánto mide, más o menos, un «nindan»? | Unos 6 metros | Unos 60 centímetros | Unos 60 metros | Unos 600 metros | Unos 2 kilómetros = Con esta medida se dio el ancho de la franja cedida a Umma. | cooper
+3 | ¿Qué medida de capacidad para el grano usan los textos al hablar de la deuda? | El guru | El nindan | El talento | El codo | El estadio = En los cálculos de Cooper, un guru era algo más de medio millón de litros. | cooper
+3 | ¿Qué advierte Cooper, autor del estudio de referencia, sobre esta guerra? | Que la geografía y la cronología siguen siendo inseguras | Que los textos son falsificaciones modernas | Que Umma dejó más textos que Lagash | Que se han excavado todos los campos de batalla | Que las fechas son exactas al año = Toda reconstrucción es provisional. | cooper
+
+[etapa] eannatum
+nombre: Primera guerra de la frontera
+tipo: Batalla
+fecha: c. 2450 a. C.
+ano: -2450
+donde: En el Gu-edena. Se desconoce el lugar exacto
+sinlugar: 31.655 46.03
+ficha: guerra-entre-lagash-y-umma
+bandos: Lagash, con Eannatum, contra Umma
+antes: Umma ha ocupado la llanura que Lagash considera de su dios Ningirsu. Eannatum decide recuperarla.
+historia: Según la Estela de los Buitres, Eannatum venció aunque lo hirió una flecha. No se anexionó Umma: pactó con Enakalle, volvió a marcar la frontera y le hizo jurar que la respetaría.
+1 | ¿Qué gobernante de Lagash venció a Umma hacia el 2450 a. C.? | Eannatum | Gudea | Lugalzagesi | Sargón | Ur-Nammu = Eannatum era nieto de Ur-Nanshe, fundador de la dinastía. | cooper
+1 | ¿Qué monumento mandó hacer Eannatum para recordar su victoria? | La Estela de los Buitres | El zigurat de Ur | El código de Hammurabi | El vaso de Uruk | La puerta de Ishtar = Se llama así por los buitres que se llevan las cabezas de los vencidos. | winter
+1 | ¿Cómo estaba organizada Sumer en tiempos de Eannatum? | En ciudades-estado rivales | En un solo imperio | En provincias romanas | En tribus sin ciudades | En un reino gobernado desde Egipto = Cada ciudad tenía su dios, sus campos y su gobernante. | arcane
+1 | ¿En qué museo están los fragmentos de la Estela de los Buitres? | En el Louvre, en París | En el Prado, en Madrid | En el Museo Egipcio de El Cairo | En la Acrópolis de Atenas | En el Hermitage, en San Petersburgo = Se halló en Girsu, la actual Tello, en Irak. | winter
+1 | ¿Qué aparece en la Estela de los Buitres llevándose las cabezas de los vencidos? | Buitres | Leones | Perros | Serpientes | Cocodrilos = De esa escena toma su nombre. | winter
+2 | ¿Qué herida recibió Eannatum en la batalla, según su propio texto? | Una flecha | Un golpe de maza | Una lanzada en la pierna | Una quemadura | Ninguna: no llegó a combatir = La estela dice que lo alcanzó una flecha y que el combate siguió. | cooper
+2 | ¿Con qué gobernante de Umma pactó Eannatum la frontera? | Enakalle | Lugalzagesi | Urukagina | Akurgal | Il = Enakalle juró por los grandes dioses que no cruzaría el límite. | cooper
+2 | ¿Cómo formaba la infantería de Lagash en la Estela de los Buitres? | En bloque, con lanzas y grandes escudos | A caballo, con arcos | Dispersa, con hondas | En barcas, con redes | En carros de dos ruedas = Es una imagen de propaganda, no una crónica de la batalla. | winter
+2 | ¿Qué hizo Eannatum con Umma después de vencer? | Fijó otra vez la frontera y exigió un juramento | La anexionó con un gobernador propio | La destruyó y la dejó deshabitada | La entregó a Sargón | Le cedió todo el Gu-edena = Umma siguió teniendo gobernante propio. | cooper
+2 | ¿Qué sostiene el dios en una de las caras de la estela? | Una red llena de enemigos | Un arado | Una tablilla y un cálamo | Un pez | Una balanza = Es la red de combate por la que Umma juró respetar el pacto. | winter
+3 | ¿Qué título de prestigio afirmó haber recibido Eannatum, además de gobernar Lagash? | La realeza de Kish | Rey de las cuatro regiones | Faraón | Rey de Asiria | Señor de Dilmun = «Rey de Kish» expresaba autoridad sobre otras ciudades. | cooper
+3 | ¿Quién gobernaba Lagash cuando Ush de Umma arrancó la estela, según Cooper? | Akurgal, padre de Eannatum | Ur-Nanshe, su abuelo | Enannatum I, su hermano | Enmetena, su sobrino | Urukagina = Ningún texto de Akurgal lo cuenta. | cooper
+3 | ¿Cómo interpreta Cooper la franja de 215 nindan que quedó bajo control de Umma? | Como una tierra de nadie | Como un puerto | Como una muralla | Como un cementerio | Como un camino sagrado = Medía unos 1.290 metros de ancho. | cooper
+3 | ¿Cuántos fragmentos se conservan de la Estela de los Buitres? | Siete | Dos | Quince | Treinta | Ninguno: solo hay copias = Falta gran parte del texto y de las imágenes. | winter
+3 | ¿Qué propuso Irene Winter sobre la cara de la estela que muestra a los soldados? | Que se lee de abajo arriba | Que es una falsificación | Que retrata a Sargón | Que se talló mil años después | Que representa una cacería = Según ella, el relato sube hasta culminar en la victoria. | winter
+
+[etapa] ugiga
+nombre: Batalla del campo de Ugiga
+tipo: Batalla
+fecha: c. 2425 a. C.
+ano: -2425
+donde: En el campo de Ugiga, junto a la frontera. Sin localizar
+sinlugar: 31.575 46.0
+ficha: guerra-entre-lagash-y-umma
+bandos: Lagash, con Enannatum I y su hijo Enmetena, contra Umma, con Ur-Lumma
+antes: La deuda de Umma ha crecido hasta ser impagable. Ur-Lumma se niega a pagar, quema las estelas y cruza la frontera.
+historia: Los textos no aclaran cómo le fue a Enannatum I; Cooper sospecha que quedó malherido. Su hijo Enmetena derrotó a Ur-Lumma, que murió en Umma. Después tomó el poder Il y la disputa por los canales continuó.
+1 | ¿Qué gobernante de Umma rompió el pacto y fue derrotado hacia el 2425 a. C.? | Ur-Lumma | Eannatum | Gudea | Urukagina | Shulgi = Era hijo de Enakalle, el que había jurado respetar la frontera. | cooper
+1 | ¿Qué gobernante de Lagash derrotó a Ur-Lumma? | Enmetena | Lugalzagesi | Hammurabi | Mesalim | Sargón = Enmetena, también leído Entemena, era sobrino de Eannatum. | cooper
+1 | ¿Qué debía pagar Umma a Lagash por usar las tierras? | Cebada | Oro | Caballos | Vino | Marfil = Era un pago en grano que fue sumando intereses. | cooper
+1 | ¿Qué hizo Ur-Lumma con las estelas de la frontera? | Les prendió fuego | Las llevó a Kish | Las cubrió de oro | Las devolvió a Lagash | Las copió en arcilla = También derribó las capillas levantadas en el límite. | cooper
+1 | ¿Qué hizo Ur-Lumma con el agua de los canales? | La desvió | La bendijo | La envenenó | La vendió a Ur | La cubrió con un puente = En un país casi sin lluvia, desviar un canal era un acto de guerra. | cooper
+2 | ¿Qué se sabe del lugar exacto de la batalla de Ugiga? | Que no se ha localizado | Que está bajo la ciudad de Bagdad | Que está en Kish | Que lo cubre el mar | Que lo señala un monumento moderno = No se ha identificado ningún campo de batalla de esta guerra. | cooper
+2 | ¿Qué dejó abandonado Ur-Lumma en la orilla del canal al huir? | Sesenta tiros de asnos | Mil caballos | Una flota de barcas | Doce elefantes | Su corona de oro = Es el único dato material sobre el tamaño de un ejército de Umma, y lo da su enemigo. | cooper
+2 | ¿Qué parentesco había entre Enmetena y Enannatum I? | Era su hijo | Era su hermano | Era su abuelo | Era su yerno | No eran parientes = Cooper cree que el hijo terminó la batalla que empezó el padre. | cooper
+2 | ¿Quién tomó el poder en Umma tras la muerte de Ur-Lumma? | Il | Enakalle | Ush | Lugalzagesi | Mesalim = Il administraba un templo en la vecina Zabala. | cooper
+2 | ¿Qué tropas añadió Ur-Lumma a las suyas, según Lagash? | Tropas extranjeras contratadas | Caballería egipcia | Soldados de Sargón | Marinos fenicios | Mercenarios griegos = Lo cuentan los textos de Enmetena. | cooper
+3 | ¿En cuántos lugares levantó túmulos Enmetena para los muertos? | En cinco | En uno | En doce | En veinte | En ninguno = Los túmulos cubrían los restos de los caídos. | cooper
+3 | ¿Cómo llama Enmetena a Il en su relato? | Ladrón de campos | Rey de las cuatro regiones | Hermano querido | Hombre de Kish | Hijo de Shara = El insulto resume el punto de vista de Lagash. | cooper
+3 | ¿Qué nueva reclamación hizo Il? | Que los canales de la frontera eran suyos | Que Lagash le pagara cebada | Que le entregaran la Estela de los Buitres | Que Kish volviera a arbitrar | Que se fundara una ciudad en el Gu-edena = Antes se discutía por el uso del agua; Il reclamó la propiedad. | cooper
+3 | Según su propio relato, ¿cómo respondió Enmetena a Il? | Con mensajeros y no con tropas | Con un asedio a Umma | Con un matrimonio | Entregándole Girsu | Pidiendo ayuda a Sargón = Después reconstruyó el canal de la frontera. | cooper
+3 | ¿Por qué no se toma al pie de la letra la cifra de la deuda de Umma? | Porque es una cuenta de intereses imposible de cosechar | Porque está escrita en griego | Porque se inventó en la Edad Media | Porque Umma la pagó en un año | Porque está expresada en monedas = Las lecturas van de 144.000 a 8.640.000 guru. | cooper
+
+[etapa] lugalzagesi
+nombre: La última ofensiva de Umma
+tipo: Asedio y saqueo
+fecha: c. 2350 – 2340 a. C.
+ano: -2340
+donde: Girsu y los santuarios del territorio de Lagash
+punto: 31.562 46.178 a
+ficha: saqueo-de-lagash-por-lugalzagesi
+bandos: Lagash, con Urukagina, contra Umma y Uruk, con Lugalzagesi
+antes: Tres generaciones después, Umma ya no está sola: su gobernante, Lugalzagesi, es también rey de Uruk. Urukagina resiste desde Girsu.
+historia: Esta vez perdió Lagash. Un texto roto habla de un asedio a Girsu y otro enumera los santuarios saqueados. Superar la etapa en el juego no cambia lo que pasó. Poco después, Sargón de Acad venció a Lugalzagesi.
+1 | ¿Qué gobernante de Umma saqueó los santuarios de Lagash? | Lugalzagesi | Eannatum | Enmetena | Gudea | Ur-Nanshe = Con él, Umma ganó la última ronda del conflicto. | cooper
+1 | ¿Quién gobernaba Lagash durante la ofensiva de Lugalzagesi? | Urukagina | Eannatum | Hammurabi | Akurgal | Gilgamesh = También se le conoce por sus reformas. | molina
+1 | ¿Quién derrotó después a Lugalzagesi? | Sargón de Acad | Alejandro Magno | Eannatum | Ciro el Grande | Ramsés II = Umma y Lagash pasaron a formar parte del imperio de Acad. | zolyomi
+1 | ¿De qué gran ciudad fue rey Lugalzagesi, además de gobernar Umma? | Uruk | Nínive | Menfis | Asur | Babilonia = Uruk era la ciudad de más prestigio del sur. | zolyomi
+1 | ¿Quién ganó esta última fase de la guerra? | Umma | Lagash | Egipto | Elam | Nadie: hubo tregua = Los santuarios de Lagash acabaron quemados y saqueados. | cooper
+2 | ¿Qué se llevaron los saqueadores de los templos, según la tablilla de Lagash? | Plata y lapislázuli | Hierro y seda | Ámbar y vidrio | Monedas de oro | Papiros y tinta = También arrancaron la cebada de los campos de Ningirsu. | cooper
+2 | ¿Por qué otro motivo es conocido Urukagina? | Por sus reformas | Por inventar la escritura | Por construir el zigurat de Ur | Por escribir la epopeya de Gilgamesh | Por conquistar Egipto = Sus inscripciones hablan de abusos corregidos en Lagash. | molina
+2 | ¿A qué dios ofreció Lugalzagesi decenas de vasos de piedra en Nippur? | A Enlil | A Ningirsu | A Marduk | A Asur | A Osiris = En ellos dice que Enlil le dio la realeza del País. | zolyomi
+2 | ¿A quién culpa la tablilla de Lagash por el saqueo? | A Lugalzagesi, y declara inocente a Urukagina | A Urukagina, por no defender la ciudad | A Sargón de Acad | A los elamitas | A Mesalim de Kish = Pide que la diosa de Lugalzagesi le haga llevar ese pecado. | cooper
+2 | ¿Adónde llevó Sargón a Lugalzagesi tras vencerlo, según sus inscripciones? | A la puerta de Enlil, en Nippur | Al templo de Ningirsu, en Girsu | A Susa | A Egipto | Al Mediterráneo = Lo llevó con un cepo al cuello al mismo templo donde había hecho sus ofrendas. | zolyomi
+3 | ¿Quién era la diosa personal de Lugalzagesi? | Nisaba | Bau | Ninhursag | Ereshkigal | Ninlil = Era la diosa del grano y de la escritura. | zolyomi
+3 | ¿Qué ciudad no aparece en la lista de lugares saqueados, según Cooper? | Girsu | Umma | Uruk | Nippur | Ur = Por eso piensa que Girsu pudo librarse del saqueo. | cooper
+3 | ¿Entre qué dos mares decía Lugalzagesi que Enlil le abrió los caminos? | El mar Inferior y el mar Superior | El mar Rojo y el mar Negro | El mar Caspio y el mar de Aral | El mar Egeo y el mar Jónico | El mar Muerto y el mar Rojo = El Inferior es el golfo Pérsico; el Superior, probablemente, el Mediterráneo. | zolyomi
+3 | ¿Cómo llegó Lugalzagesi a ser rey de Uruk? | No se sabe con seguridad | Está probado que por matrimonio | Lo eligió Sargón | Lo compró con cebada | Lo heredó de Urukagina = Pudo ser por conquista, matrimonio o acuerdo. | zolyomi
+3 | ¿Qué propuso Marvin Powell sobre el poder de Lugalzagesi? | Que pudo apoyarse más en la diplomacia que en la conquista | Que nunca gobernó Umma | Que dominó Egipto | Que derrotó a Sargón | Que inventó el título de ensi = Los vasos de Nippur podrían ser ofrendas de ciudades aliadas. | zolyomi
