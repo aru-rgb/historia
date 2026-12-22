@@ -1,0 +1,149 @@
+# ficha | lat | lon | precisión (exacta, aproximada, discutida, ninguna) | lugar nuevo (opcional) | motivo
+# Manda sobre todo lo demás. «ninguna» conserva la ficha sin marcador. Lat y lon vacías = se mantienen las que haya.
+ofensiva-brusilov|50.75|25.34|aproximada||Frente de cientos de kilómetros: el marcador señala Lutsk.
+bombardeo-de-guernica|43.316|-2.678|exacta||
+ofensiva-de-primavera|49.85|3.29|aproximada||Frente muy amplio: el marcador señala San Quintín.
+ofensiva-de-los-cien-dias|49.89|2.3|aproximada||Frente muy amplio: el marcador señala Amiens, donde empezó.
+batalla-del-atlantico|50|-30|aproximada||Se combatió en todo el océano: el marcador es solo orientativo.
+batalla-de-francia|49.7|4.94|aproximada||Campaña sobre todo el país: el marcador señala Sedán.
+batalla-de-inglaterra|51.2|0.6|aproximada||Campaña aérea: el marcador señala el sureste de Inglaterra.
+batalla-de-varsovia-de-1920|52.23|21.01|aproximada||
+operacion-barbarroja|52.1|23.7|aproximada||Frente de miles de kilómetros: el marcador señala Brest.
+sitio-de-leningrado|59.94|30.31|exacta||
+batalla-de-moscu|55.75|37.62|aproximada||El frente estaba al oeste de la ciudad.
+batalla-del-mar-del-coral|-15|155|aproximada||Batalla naval en mar abierto.
+batalla-de-midway|30|-178|aproximada||Batalla en mar abierto, al noroeste del atolón.
+operacion-torch|36.75|3.06|aproximada||Hubo desembarcos en Marruecos y Argelia: el marcador señala Argel.
+desembarco-de-sicilia|37.07|14.25|aproximada||Desembarcos en varias playas: el marcador señala Gela.
+desembarco-de-normandia|49.35|-0.87|aproximada||Desembarcos en cinco playas a lo largo de 80 km.
+batalla-de-las-ardenas|50.0|5.72|aproximada||El marcador señala Bastoña.
+desembarco-de-alhucemas|35.25|-3.93|aproximada||
+bombardeo-de-dresde|51.05|13.74|exacta||
+batallas-del-isonzo|45.94|13.62|aproximada||Doce batallas a lo largo del río: el marcador señala Gorizia.
+batalla-del-somme|||aproximada||Frente de unos 25 km.
+batalla-del-golfo-de-leyte|||aproximada||Cuatro combates navales separados por cientos de kilómetros.
+batalla-de-jutlandia|||aproximada||Batalla naval en mar abierto.
+batalla-de-las-fronteras|||aproximada||Conjunto de combates a lo largo de la frontera.
+batalla-de-guadalcanal|||aproximada||Campaña de seis meses en la isla y sus aguas.
+batalla-del-delta|31.2|31.5|aproximada||Se sabe que fue en el delta del Nilo, pero no dónde.
+batalla-de-djahy|32.77|35.33|aproximada|Djahy, región de Canaán|Djahy es una región del sur del Levante: el punto exacto se desconoce.
+batalla-de-perire|30.6|30.7|aproximada||Se sabe que fue en el oeste del delta del Nilo, pero Perire no se ha identificado con seguridad.
+saqueo-de-lagash-por-lugalzagesi|31.411|46.407|exacta||
+guerra-entre-lagash-y-umma|31.55|46.1|aproximada|Entre Lagash y Umma (Irak)|Zona fronteriza entre las dos ciudades.
+batalla-entre-mesilim-y-la-frontera-de-lagash-y-umma|31.55|46.1|aproximada|Entre Lagash y Umma (Irak)|Zona fronteriza entre las dos ciudades.
+guerra-entre-kish-y-uruk|31.324|45.639|aproximada|Uruk (Irak)|El poema sitúa el episodio ante los muros de Uruk.
+batalla-de-uruk-sargon-contra-lugalzagesi|31.324|45.639|aproximada||Las inscripciones mencionan la ciudad, no el campo de batalla.
+batalla-de-ur-sargon|30.963|46.103|aproximada||Las inscripciones mencionan la ciudad, no el campo de batalla.
+caida-de-ur|30.963|46.103|exacta||
+toma-de-ur-por-gungunum|30.963|46.103|exacta||
+batalla-de-terqa-ebla-contra-mari|34.923|40.568|aproximada||
+toma-de-mari-y-ebla-por-sargon|34.549|40.89|aproximada|Mari (Siria)|El marcador señala Mari.
+batalla-de-abidos-tebas-contra-heracleopolis|26.185|31.919|aproximada||
+asedio-de-razama|||aproximada||Razama no se ha identificado con seguridad.
+asedio-de-urshu|37|37.6|discutida||Urshu no se ha identificado con seguridad.
+saqueo-hitita-de-babilonia|32.542|44.421|exacta||
+saqueo-de-babilonia-por-tukulti-ninurta|32.542|44.421|exacta||
+saqueo-elamita-de-babilonia|32.542|44.421|exacta||
+saqueo-de-el-kab-por-kerma|25.119|32.798|exacta||
+sitio-de-avaris|30.787|31.821|exacta||
+sitio-de-sharuhen|31.467|34.404|discutida||Se suele identificar con Tell el-Ajjul, pero también se han propuesto Tell el-Farah y Tel Haror.
+batalla-del-rio-orontes-de-tutmosis-i|||ninguna||No se sabe en qué punto se combatió.
+batalla-de-megido|32.585|35.184|exacta||
+toma-de-jope|32.053|34.752|exacta||
+batalla-de-alepo-tutmosis-iii|36.2|37.16|aproximada||
+batalla-de-los-diez-reyes|31.5|74.3|discutida||El Rigveda la sitúa junto al río Parushni, que se identifica con el Ravi, sin más precisión.
+asedio-de-biblos-por-abdi-ashirta|34.123|35.651|exacta||
+saqueo-de-washukanni-por-suppiluliuma|36.85|40.07|discutida||Washukanni se busca en Tell Fekheriye, sin confirmación.
+caida-de-mitanni|36.85|40.07|discutida||Washukanni se busca en Tell Fekheriye, sin confirmación.
+batalla-de-sugagu|34.5|44.3|aproximada||El lugar no se conoce con precisión.
+batalla-de-qadesh|34.557|36.519|exacta||
+batalla-de-dapur|||ninguna||Dapur no se ha localizado.
+batalla-del-valle-de-tollense|53.73|13.3|exacta||
+batalla-de-nihriya|37.8|40|discutida||Nihriya no se ha identificado con seguridad.
+batalla-naval-de-alashiya|34.9|33.6|aproximada|Aguas de Chipre|
+caida-de-micenas|37.731|22.756|exacta||
+caida-de-hattusa|40.02|34.615|exacta||
+saqueo-de-carquemis|36.83|38.016|exacta||
+batalla-de-pengcheng-205-a-c-prologo-toma-de-xianyang|34.33|108.71|exacta||
+batalla-de-tzirallum|41.2|27.8|aproximada||
+batalla-de-mardia|42.1|26.2|aproximada||
+batalla-de-solicinium|48.6|9|discutida||El lugar no se ha identificado.
+batalla-del-rio-talas-antecedentes-turgesh-batalla-del-dia-de-la-sed|40.4|71.8|aproximada||
+batalla-de-akroinon|38.757|30.538|exacta||
+batalla-de-batalla-de-musdaba|42.82|-1.64|aproximada||
+batalla-de-levounion|40.72|26.08|aproximada||
+batalla-de-yancheng|33.58|114.0|exacta||
+batalla-del-terek|43.6|46.5|aproximada||
+batalla-de-terek|43.6|46.5|aproximada||
+batalla-del-garellano|41.24|13.76|aproximada||
+guerra-de-candia-caida-de-candia|35.339|25.133|exacta||
+batalla-de-argentovaria|48.03|7.55|aproximada||
+batalla-de-canhebei|40.5|112.6|aproximada||
+batalla-de-pollentia|44.684|7.896|exacta||
+batalla-del-utus|43.5|24.4|aproximada||
+batalla-de-forum-gallorum|44.6|11.03|aproximada||
+batalla-de-tong-pass|34.54|110.25|exacta||
+batalla-de-mount-qi|34.0|105.3|aproximada||
+batalla-de-cassano|45.52|9.52|aproximada||
+batalla-de-gongsan|35.99|128.69|aproximada|Palgongsan, Daegu (Corea del Sur)|
+batalla-de-gochang|36.57|128.73|exacta|Andong (Corea del Sur)|
+batalla-de-brunanburh|53.35|-3.0|discutida||El lugar se discute: Bromborough es la propuesta con más apoyo.
+batalla-de-cervera|41.9|-3.467|exacta|Espinosa de Cervera (España)|La ficha decía Cervera del Río Pisuerga. Wikidata y los estudios de la batalla la sitúan en Espinosa de Cervera (Burgos).
+batalla-de-miriocefalo|38.1|30.5|discutida||El desfiladero exacto se discute.
+batalla-del-lago-peipus|58.23|27.5|aproximada||Se combatió sobre el lago helado: el punto exacto no se conoce.
+batalla-de-sarhu|41.85|124.2|aproximada||
+batalla-de-teutoburgo|52.408|8.129|discutida||Kalkriese es la propuesta con más apoyo, sin acuerdo completo.
+sitio-de-alesia|47.538|4.5|exacta||
+batalla-de-guadalete|||discutida||Hay varias propuestas en la provincia de Cádiz.
+batalla-de-clavijo|||discutida||Batalla legendaria: el marcador señala el lugar que indica la tradición.
+batalla-de-zama|||discutida||Se han propuesto varios lugares del norte de Túnez.
+batalla-de-munda|||discutida||Hay varias propuestas en Andalucía.
+batalla-de-mons-graupius|||discutida||El lugar se desconoce.
+batalla-de-watling-street|||discutida||El lugar se desconoce.
+batalla-de-mons-badonicus|||discutida||El lugar se desconoce.
+batalla-del-hidaspes|||discutida||El curso del río ha cambiado y hay dos propuestas principales.
+batalla-de-issos|||discutida||Se discute qué río es el Pínaro.
+batalla-de-calatanazor|||discutida||Se discute que la batalla existiera.
+batalla-de-los-campos-catalaunicos|||discutida||Se suele situar entre Châlons y Troyes.
+batalla-de-vouille|||discutida||Se discute si fue en Vouillé o en Voulon.
+batalla-de-tolbiac|||discutida||Se suele identificar con Zülpich.
+batalla-de-ilipa|||discutida||Se suele situar cerca de Alcalá del Río.
+batalla-de-baecula|||discutida||El Cerro de las Albahacas, en Santo Tomé, es la propuesta con más apoyo arqueológico.
+batalla-del-metauro|||discutida||El punto exacto del valle se discute.
+batalla-de-vercelas|||discutida||Se discute si fue cerca de Vercelli o más al este.
+batalla-de-arausio|||aproximada||
+batalla-de-sagrajas|||exacta||
+batalla-de-ipsos|||aproximada||
+batalla-de-los-acantilados-rojos|||discutida||Hay varias propuestas a lo largo del Yangtsé.
+batalla-de-ourique|||discutida||No hay acuerdo sobre el lugar.
+batalla-de-dun-nechtain|56.63|-2.8|discutida||Dunnichen y Dunachton son las dos propuestas.
+batalla-de-poitiers|||aproximada||
+batalla-de-roncesvalles|||discutida||El lugar de la emboscada se discute.
+batalla-de-svolder|||discutida||El lugar se desconoce.
+batalla-de-halule|||discutida||El lugar no se ha identificado con seguridad.
+batalla-de-saucourt|50.082|1.6|exacta|Saucourt-en-Vimeu (Francia)|
+batalla-de-auberoche|45.209|0.896|exacta|Auberoche, cerca de Périgueux (Francia)|
+batalla-de-morlaix|48.58|-3.83|aproximada|Morlaix (Francia)|
+batalla-de-mauron|48.09|-2.28|exacta|Mauron (Francia)|
+batalla-de-bileca|42.867|18.433|exacta|Bileća (Bosnia y Herzegovina)|
+batalla-de-homildon-hill|55.559|-2.052|exacta||
+batalla-de-lesnaya|53.542|30.915|exacta||
+batalla-de-holowczyn|54.058|28.913|exacta||
+batalla-de-savra|40.9|19.683|aproximada||
+batalla-de-palkhed|19.906|74.901|exacta||
+batalla-de-gaugamela|||discutida||Se suele situar cerca de Tell Gomel, en el norte de Irak.
+toma-de-la-bastilla|48.853|2.369|exacta||
+sitios-de-zaragoza|41.656|-0.878|exacta||
+sitio-de-gerona|41.983|2.825|exacta||
+toma-de-roma|41.909|12.501|exacta||
+sitio-de-jartum|15.603|32.526|exacta||
+sitio-de-mafeking|-25.865|25.644|exacta||
+sitio-de-port-arthur|38.81|121.26|exacta||
+batalla-de-tsushima|34.57|130.15|aproximada||Batalla naval en mar abierto.
+batalla-del-embalse-de-chosin|40.483|127.2|aproximada||
+operacion-estrella-azul|31.62|74.877|exacta||
+sitio-de-sarajevo|43.856|18.413|exacta||
+batalla-de-mosul|36.34|43.13|exacta||
+batalla-de-raqqa|35.95|39.01|exacta||
+ofensiva-azeri-de-2023|39.815|46.752|aproximada||La ofensiva abarcó toda la región: el marcador señala su capital.
+ataque-de-hamas-del-7-de-octubre|31.4|34.5|aproximada||Hubo ataques en muchos puntos alrededor de Gaza.

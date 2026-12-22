@@ -1,0 +1,165 @@
+# id | guerra o campaña | bando 1 | mandos 1 | bando 2 | mandos 2 | vence (1, 2, 0 = sin vencedor claro, vacío = no consta) | nota
+# Varios nombres se separan con " + ". Un hueco vacío significa que el dato no consta o no se ha comprobado.
+guerra-entre-kish-y-uruk|Guerras del Dinástico Arcaico|Kish|Aga|Uruk|Gilgamesh|2|La cuenta un poema sumerio, «Gilgamesh y Aga», escrito siglos después. Se discute si recoge un hecho real.
+batalla-entre-mesilim-y-la-frontera-de-lagash-y-umma|Conflicto fronterizo de Lagash y Umma|Lagash||Umma||0|No consta un combate: Mesilim, rey de Kish, actuó como árbitro y fijó la frontera con una estela, según el relato posterior de Enmetena.
+guerra-entre-lagash-y-umma|Conflicto fronterizo de Lagash y Umma|Lagash|Eannatum + Enmetena|Umma|Ush + Enakalle + Ur-Lumma|1|Conflicto de varias generaciones conocido sobre todo por las inscripciones de Lagash, es decir, por uno de los dos bandos.
+saqueo-de-lagash-por-lugalzagesi|Conflicto fronterizo de Lagash y Umma|Umma|Lugalzagesi|Lagash|Urukagina|1|Lo cuenta un texto de Lagash que enumera los templos saqueados.
+batalla-de-uruk-sargon-contra-lugalzagesi|Conquistas de Sargón de Acad|Acad|Sargón|Uruk|Lugalzagesi|1|Se conoce por copias posteriores de las inscripciones de Sargón.
+batalla-de-ur-sargon|Conquistas de Sargón de Acad|Acad|Sargón|Ur||1|Se conoce por copias posteriores de las inscripciones de Sargón.
+batalla-de-terqa-ebla-contra-mari|Guerra entre Ebla y Mari|Ebla|Ibbi-Sipish|Mari|Hidar|1|
+toma-de-mari-y-ebla-por-sargon|Conquistas de Sargón de Acad|Acad|Sargón|Mari + Ebla||1|Sargón afirma que Dagan le entregó la región. Se discute si la destrucción de Ebla fue obra suya, de Naram-Sin o de Mari.
+batalla-de-abidos-tebas-contra-heracleopolis|Guerra entre Tebas y Heracleópolis|Tebas (Egipto)||Heracleópolis||0|
+caida-de-ur|Caída de la Tercera Dinastía de Ur|Elam + Shimashki|Kindattu|Ur|Ibbi-Sin|1|
+captura-de-ibbi-sin|Caída de la Tercera Dinastía de Ur|Elam + Shimashki|Kindattu|Ur|Ibbi-Sin|1|=caida-de-ur
+saqueo-de-ur-por-los-elamitas-y-shimashki|Caída de la Tercera Dinastía de Ur|Elam + Shimashki|Kindattu|Ur|Ibbi-Sin|1|=caida-de-ur
+invasion-elamita-de-ur|Caída de la Tercera Dinastía de Ur|Elam + Shimashki|Kindattu|Ur|Ibbi-Sin|1|=caida-de-ur
+toma-de-ur-por-gungunum|Guerras de Isin y Larsa|Larsa|Gungunum|Isin|Lipit-Ishtar|1|
+asedio-de-razama|Guerras del reinado de Zimri-Lim|Eshnunna + Elam||Razama|Sharraya|2|Contado en las cartas de Mari.
+asedio-de-urshu|Campañas de Hattusili I en Siria|Hatti|Hattusili I|Urshu||1|
+saqueo-hitita-de-babilonia|Campaña de Mursili I|Hatti|Mursili I|Babilonia|Samsuditana|1|La fecha depende de la cronología que se siga: 1595 a. C. en la cronología media.
+saqueo-de-el-kab-por-kerma|Guerras entre Egipto y Kerma|Kerma||Egipto||1|Conocido por una inscripción de la tumba de Sobeknajt en El Kab.
+sitio-de-avaris|Expulsión de los hicsos|Egipto|Ahmose I|Hicsos|Khamudi|1|
+sitio-de-sharuhen|Expulsión de los hicsos|Egipto|Ahmose I|Hicsos||1|
+batalla-del-rio-orontes-de-tutmosis-i|Campañas de Tutmosis I en el Éufrates|Egipto|Tutmosis I|Mitanni||1|
+batalla-de-megido|Campañas de Tutmosis III en Asia|Egipto|Tutmosis III|Qadesh + Megido + Coalición cananea|Rey de Qadesh|1|
+toma-de-jope|Campañas de Tutmosis III en Asia|Egipto|Djehuty|Jope||1|El episodio se conoce por un relato literario egipcio.
+batalla-de-alepo-tutmosis-iii|Campañas de Tutmosis III en Asia|Egipto|Tutmosis III|Mitanni||1|
+batalla-de-los-diez-reyes|Guerras de las tribus védicas|Bharata|Sudas|Confederación de diez tribus||1|Tradición del Rigveda. No hay confirmación arqueológica y su fecha es una estimación.
+asedio-de-biblos-por-abdi-ashirta|Expansión de Amurru|Amurru|Abdi-Ashirta|Biblos|Rib-Hadda||Contado en las cartas de Amarna.
+saqueo-de-washukanni-por-suppiluliuma|Gran guerra siria de Suppiluliuma I|Hatti|Suppiluliuma I|Mitanni|Tushratta|1|La capital de Mitanni no se ha localizado con seguridad.
+batalla-de-sugagu|Guerras entre Asiria y Babilonia|Asiria|Enlil-nirari|Babilonia|Kurigalzu II||Las crónicas asiria y babilónica dan vencedores distintos.
+batalla-de-qadesh|Guerras entre Egipto y Hatti|Egipto|Ramsés II|Hatti|Muwatalli II|0|Ramsés II la presentó como una victoria, pero Qadesh siguió en la órbita hitita.
+batalla-de-dapur|Guerras entre Egipto y Hatti|Egipto|Ramsés II|Hatti||1|
+caida-de-mitanni|Conquista asiria de Hanigalbat|Asiria|Salmanasar I|Hanigalbat + Hatti|Shattuara II|1|
+batalla-del-valle-de-tollense|||||||Batalla conocida solo por la arqueología: no se sabe quiénes combatieron ni quién venció.
+batalla-de-nihriya|Guerras entre Asiria y Hatti|Asiria|Tukulti-Ninurta I|Hatti|Tudhaliya IV|1|Se discute dónde estaba Nihriya y si el rey asirio era ya Tukulti-Ninurta I o todavía Salmanasar I.
+saqueo-de-babilonia-por-tukulti-ninurta|Guerras entre Asiria y Babilonia|Asiria|Tukulti-Ninurta I|Babilonia|Kashtiliash IV|1|
+batalla-de-perire|Guerra de Merneptah contra los libios|Egipto|Merneptah|Libios + Pueblos del Mar|Meryey|1|
+batalla-naval-de-alashiya|Campaña hitita contra Alashiya|Hatti|Suppiluliuma II|Alashiya||1|
+batalla-naval-de-suppiluliuma-ii|Campaña hitita contra Alashiya|Hatti|Suppiluliuma II|Alashiya||1|=batalla-naval-de-alashiya
+caida-de-micenas|Colapso del Bronce Final|||Micenas|||No se sabe quién destruyó el palacio ni si hubo un ataque.
+caida-de-hattusa|Colapso del Bronce Final|||Hatti|||La ciudad fue abandonada e incendiada. No se sabe quién lo hizo.
+saqueo-de-carquemis|Colapso del Bronce Final|Pueblos del Mar||Carquemis|||Lo afirma una inscripción de Ramsés III, pero la arqueología no muestra la destrucción de la ciudad.
+batalla-de-djahy|Guerras de Ramsés III contra los Pueblos del Mar|Egipto|Ramsés III|Pueblos del Mar||1|
+batalla-del-delta|Guerras de Ramsés III contra los Pueblos del Mar|Egipto|Ramsés III|Pueblos del Mar||1|
+saqueo-elamita-de-babilonia|Guerras entre Elam y Babilonia|Elam|Shutruk-Nahhunte|Babilonia||1|
+batalla-de-qarqar|Campañas asirias en Siria|Asiria|Salmanasar III|Damasco + Hamat + Israel|Hadadezer + Irhuleni + Acab|0|Salmanasar III la presentó como victoria, pero no tomó Damasco.
+sitio-de-jerusalen-de-701-a-c|Campaña de Senaquerib contra Judá|Asiria|Senaquerib|Judá|Ezequías|0|Jerusalén no fue tomada, aunque Ezequías pagó tributo.
+caida-de-ninive|Caída del Imperio neoasirio|Babilonia + Media|Nabopolasar + Ciaxares|Asiria|Sin-shar-ishkun|1|
+batalla-de-meguido-609-a-c|Campaña de Necao II en Siria|Egipto|Necao II|Judá|Josías|1|
+batalla-de-carquemis|Guerras entre Babilonia y Egipto|Babilonia|Nabucodonosor II|Egipto + Asiria|Necao II|1|
+batalla-de-lade|Revuelta jonia|Persia||Jonios|Dionisio de Focea|1|
+batalla-de-maraton|Guerras médicas|Atenas + Platea|Milcíades + Calímaco|Persia|Datis + Artafernes|1|
+batalla-de-himera|Guerras greco-púnicas|Siracusa + Acragante|Gelón + Terón|Cartago|Amílcar|1|
+batalla-de-salamina|Guerras médicas|Atenas + Esparta + Corinto|Temístocles + Euribíades|Persia|Jerjes I|1|
+batalla-de-las-termopilas|Guerras médicas|Persia|Jerjes I|Esparta + Tespias + Tebas (Grecia)|Leónidas I|1|
+saqueo-de-atenas-por-jerjes|Guerras médicas|Persia|Jerjes I|Atenas||1|
+batalla-de-platea|Guerras médicas|Esparta + Atenas + Tegea|Pausanias + Arístides|Persia|Mardonio|1|
+batalla-de-micala|Guerras médicas|Esparta + Atenas|Leotíquidas + Jantipo|Persia||1|
+batalla-de-artemisio|Guerras médicas|Atenas + Esparta|Euribíades + Temístocles|Persia||0|
+asedio-de-potidea|Guerra del Peloponeso|Atenas||Potidea + Corinto||1|
+batalla-de-naupacto|Guerra del Peloponeso|Atenas|Formión|Esparta + Corinto||1|
+batalla-de-esfacteria|Guerra del Peloponeso|Atenas|Demóstenes + Cleón|Esparta|Epitadas|1|
+batalla-de-pilos|Guerra del Peloponeso|Atenas|Demóstenes|Esparta|Brásidas|1|
+batalla-de-delio|Guerra del Peloponeso|Tebas (Grecia)|Pagondas|Atenas|Hipócrates|1|
+batalla-de-anfipolis|Guerra del Peloponeso|Esparta|Brásidas|Atenas|Cleón|1|Murieron los dos generales.
+batalla-de-mantinea-418-a-c|Guerra del Peloponeso|Esparta|Agis II|Atenas + Argos + Mantinea|Laques + Nicóstrato|1|
+batalla-de-himera-409-a-c|Guerras greco-púnicas|Cartago|Aníbal Magón|Hímera + Siracusa||1|
+batalla-de-abido|Guerra del Peloponeso|Atenas|Trasíbulo + Trásilo|Esparta|Míndaro|1|
+batalla-de-cicico|Guerra del Peloponeso|Atenas|Alcibíades + Trasíbulo + Terámenes|Esparta|Míndaro|1|
+batalla-de-notio|Guerra del Peloponeso|Esparta|Lisandro|Atenas|Antíoco|1|
+batalla-de-las-arginusas|Guerra del Peloponeso|Atenas||Esparta|Calicrátidas|1|
+batalla-de-egospotamos|Guerra del Peloponeso|Esparta|Lisandro|Atenas|Conón|1|
+batalla-de-muniquia|Guerra civil ateniense|Demócratas atenienses|Trasíbulo|Treinta Tiranos|Critias|1|
+batalla-de-cunaxa|Rebelión de Ciro el Joven|Persia|Artajerjes II|Ciro el Joven + Mercenarios griegos|Ciro el Joven + Clearco|1|
+batalla-de-haliarto|Guerra de Corinto|Tebas (Grecia)||Esparta|Lisandro|1|
+batalla-de-cnido|Guerra de Corinto|Persia + Atenas|Conón + Farnabazo|Esparta|Pisandro|1|
+batalla-de-coronea-394-a-c|Guerra de Corinto|Esparta|Agesilao II|Tebas (Grecia) + Argos||1|
+batalla-de-nemea|Guerra de Corinto|Esparta|Aristodemo|Tebas (Grecia) + Atenas + Corinto + Argos||1|
+batalla-de-lequeo|Guerra de Corinto|Atenas|Ifícrates + Calias|Esparta||1|
+batalla-de-leuctra|Hegemonía tebana|Tebas (Grecia)|Epaminondas + Pelópidas|Esparta|Cleómbroto I|1|
+batalla-de-mantinea|Hegemonía tebana|Tebas (Grecia)|Epaminondas|Esparta + Atenas + Mantinea|Agesilao II|0|Vencieron los tebanos, pero perdieron a Epaminondas y la batalla no decidió la guerra.
+batalla-de-queronea|Expansión de Macedonia con Filipo II|Macedonia|Filipo II + Alejandro|Atenas + Tebas (Grecia)|Cares + Lisicles + Teágenes|1|
+batalla-del-granico|Conquistas de Alejandro|Macedonia|Alejandro Magno|Persia|Memnón de Rodas|1|
+batalla-de-issos|Conquistas de Alejandro|Macedonia|Alejandro Magno|Persia|Darío III|1|El río que atravesaba el campo de batalla, el Pínaro, no se ha identificado con seguridad.
+asedio-de-tiro-332-a-c|Conquistas de Alejandro|Macedonia|Alejandro Magno|Tiro||1|
+batalla-de-gaugamela|Conquistas de Alejandro|Macedonia|Alejandro Magno|Persia|Darío III|1|El lugar se sitúa en el norte de Irak, cerca de Tell Gomel, pero sigue en estudio.
+batalla-de-gaugamela-prologo-cruce-del-tigris|Conquistas de Alejandro|Macedonia|Alejandro Magno|Persia|Maceo|1|
+batalla-de-las-puertas-persas|Conquistas de Alejandro|Macedonia|Alejandro Magno|Persia|Ariobarzanes|1|
+batalla-de-megalopolis|Guerra de Agis III|Macedonia|Antípatro|Esparta|Agis III|1|
+batalla-del-hidaspes|Conquistas de Alejandro|Macedonia|Alejandro Magno|Reino de Poro|Poro|1|
+batalla-de-cranon|Guerra lamíaca|Macedonia|Antípatro + Crátero|Atenas + Tesalia||1|
+batalla-de-salamina-de-chipre|Guerras de los diádocos|Antigónidas|Demetrio Poliorcetes|Egipto ptolemaico|Ptolomeo I|1|
+batalla-de-ipsos|Guerras de los diádocos|Lisímaco + Imperio seléucida|Lisímaco + Seleuco I|Antigónidas|Antígono I Monóftalmos + Demetrio Poliorcetes|1|
+batalla-de-corupedio|Guerras de los diádocos|Imperio seléucida|Seleuco I|Lisímaco|Lisímaco|1|
+batalla-de-changping|Guerras de los Reinos Combatientes|Qin|Bai Qi|Zhao|Lian Po + Zhao Kuo|1|
+batalla-de-cannas|Segunda guerra púnica|Cartago|Aníbal|Roma|Cayo Terencio Varrón + Lucio Emilio Paulo|1|
+batalla-del-trasimeno|Segunda guerra púnica|Cartago|Aníbal|Roma|Cayo Flaminio|1|
+batalla-del-trebia|Segunda guerra púnica|Cartago|Aníbal|Roma|Tiberio Sempronio Longo|1|
+batalla-del-tesino|Segunda guerra púnica|Cartago|Aníbal|Roma|Publio Cornelio Escipión|1|
+batalla-de-zama|Segunda guerra púnica|Roma + Numidia|Escipión el Africano + Masinisa|Cartago|Aníbal|1|
+batalla-del-metauro|Segunda guerra púnica|Roma|Cayo Claudio Nerón + Marco Livio Salinator|Cartago|Asdrúbal Barca|1|
+batalla-de-ilipa|Segunda guerra púnica|Roma|Escipión el Africano|Cartago|Asdrúbal Giscón + Magón Barca|1|
+batalla-de-baecula|Segunda guerra púnica|Roma|Escipión el Africano|Cartago|Asdrúbal Barca|1|
+asedio-de-capua|Segunda guerra púnica|Roma|Quinto Fulvio Flaco + Apio Claudio Pulcro|Capua + Cartago||1|
+batalla-de-rafia|Guerras sirias|Egipto ptolemaico|Ptolomeo IV|Imperio seléucida|Antíoco III|1|
+batalla-de-gaixia|Guerra entre Chu y Han|Han|Liu Bang + Han Xin|Chu|Xiang Yu|1|
+batalla-del-panio|Guerras sirias|Imperio seléucida|Antíoco III|Egipto ptolemaico|Escopas|1|
+batalla-de-cinoscefalas|Segunda guerra macedónica|Roma|Tito Quincio Flaminino|Macedonia|Filipo V|1|
+batalla-de-magnesia|Guerra romano-siria|Roma + Pérgamo|Lucio Cornelio Escipión Asiático + Eumenes II|Imperio seléucida|Antíoco III|1|
+batalla-de-pidna|Tercera guerra macedónica|Roma|Lucio Emilio Paulo Macedónico|Macedonia|Perseo|1|
+batalla-de-bet-horon|Revuelta macabea|Macabeos|Judas Macabeo|Imperio seléucida|Serón|1|
+batalla-de-emaus|Revuelta macabea|Macabeos|Judas Macabeo|Imperio seléucida|Gorgias|1|
+batalla-de-beth-zecharia|Revuelta macabea|Imperio seléucida|Lisias|Macabeos|Judas Macabeo|1|
+batalla-de-elasa|Revuelta macabea|Imperio seléucida|Báquides|Macabeos|Judas Macabeo|1|
+batalla-de-arausio|Guerra cimbria|Cimbrios + Teutones|Boiorix|Roma|Quinto Servilio Cepión + Cneo Malio Máximo|1|
+batalla-de-aquae-sextiae|Guerra cimbria|Roma|Cayo Mario|Teutones + Ambrones|Teutobodo|1|
+batalla-de-vercelas|Guerra cimbria|Roma|Cayo Mario + Quinto Lutacio Cátulo|Cimbrios|Boiorix|1|
+batalla-de-carras|Guerras romano-partas|Partia|Surena|Roma|Marco Licinio Craso|1|
+sitio-de-alesia|Guerra de las Galias|Roma|Julio César|Galos|Vercingétorix|1|La mayoría de investigadores la sitúa en Alise-Sainte-Reine, donde se excavaron obras de asedio romanas. Hay propuestas alternativas.
+batalla-de-gergovia|Guerra de las Galias|Galos|Vercingétorix|Roma|Julio César|1|
+batalla-de-farsalia|Segunda guerra civil romana|Cesarianos|Julio César|Pompeyanos|Pompeyo|1|
+batalla-de-munda|Segunda guerra civil romana|Cesarianos|Julio César|Pompeyanos|Cneo Pompeyo el Joven + Tito Labieno|1|Hay varias propuestas para el lugar de Munda, en el sur de España.
+batalla-de-filipos|Guerra civil contra los asesinos de César|Triunviros|Marco Antonio + Octavio|Republicanos|Bruto + Casio|1|
+batalla-de-forum-gallorum|Guerra de Módena|Republicanos|Pansa + Aulo Hircio|Marco Antonio|Marco Antonio|1|
+batalla-del-monte-gindaro|Guerras romano-partas|Roma|Publio Ventidio Baso|Partia|Pacoro I|1|
+batalla-de-accio|Última guerra civil de la República romana|Octavio|Octavio + Agripa|Marco Antonio + Egipto ptolemaico|Marco Antonio + Cleopatra VII|1|
+batalla-de-teutoburgo|Guerras de Germania|Germanos|Arminio|Roma|Publio Quintilio Varo|1|El yacimiento de Kalkriese es la propuesta con más apoyo arqueológico, aunque no hay acuerdo completo.
+saqueo-de-londinium-60|Rebelión de Boudica|Icenos + Trinovantes|Boudica|Roma||1|
+batalla-de-watling-street|Rebelión de Boudica|Roma|Cayo Suetonio Paulino|Icenos + Trinovantes|Boudica|1|El lugar de la batalla se desconoce. Hay varias hipótesis.
+batalla-de-mons-graupius|Conquista romana de Britania|Roma|Cneo Julio Agrícola|Caledonios|Calgaco|1|Solo la cuenta Tácito y el lugar se desconoce.
+primera-batalla-de-bedriacum|Año de los cuatro emperadores|Vitelianos|Cecina + Fabio Valente|Otonianos|Otón|1|
+batalla-de-bedriacum-69|Año de los cuatro emperadores|Vitelianos|Cecina + Fabio Valente|Otonianos|Otón|1|=primera-batalla-de-bedriacum
+batalla-de-bedriacum-segunda|Año de los cuatro emperadores|Flavianos|Marco Antonio Primo|Vitelianos||1|
+batalla-de-cremona-69|Año de los cuatro emperadores|Flavianos|Marco Antonio Primo|Vitelianos||1|=batalla-de-bedriacum-segunda
+primera-batalla-de-tapae|Guerras dacias de Domiciano|Dacia|Decébalo|Roma|Cornelio Fusco|1|
+batalla-de-tapae-86-desastre-de-fusco|Guerras dacias de Domiciano|Dacia|Decébalo|Roma|Cornelio Fusco|1|=primera-batalla-de-tapae
+batalla-de-tapae-88|Guerras dacias de Domiciano|Roma|Tetio Juliano|Dacia||1|
+batalla-de-tapae-101|Primera guerra dacia de Trajano|Roma|Trajano|Dacia|Decébalo|1|
+batalla-de-adamclisi|Primera guerra dacia de Trajano|Roma|Trajano|Dacia + Roxolanos||1|
+asedio-de-sarmizegetusa|Segunda guerra dacia de Trajano|Roma|Trajano|Dacia|Decébalo|1|
+toma-de-sarmizegetusa|Segunda guerra dacia de Trajano|Roma|Trajano|Dacia|Decébalo|1|=asedio-de-sarmizegetusa
+batalla-de-guandu|Fin de la dinastía Han|Cao Cao|Cao Cao|Yuan Shao|Yuan Shao|1|
+batalla-de-los-acantilados-rojos|Fin de la dinastía Han|Sun Quan + Liu Bei|Zhou Yu + Liu Bei|Cao Cao|Cao Cao|1|El punto exacto del Yangtsé donde se combatió se sigue debatiendo.
+batalla-de-tong-pass|Fin de la dinastía Han|Cao Cao|Cao Cao|Señores de Guanxi|Ma Chao + Han Sui|1|
+batalla-de-hefei|Fin de la dinastía Han|Cao Cao|Zhang Liao|Sun Quan|Sun Quan|1|
+batalla-de-fancheng|Fin de la dinastía Han|Cao Cao|Cao Ren + Xu Huang|Liu Bei|Guan Yu|1|
+batalla-de-jieting|Expediciones del norte de Zhuge Liang|Wei|Zhang He|Shu Han|Ma Su|1|
+batalla-de-wuzhang|Expediciones del norte de Zhuge Liang|Shu Han|Zhuge Liang|Wei|Sima Yi|0|Zhuge Liang murió durante la campaña y su ejército se retiró.
+batalla-de-edesa|Guerras romano-sasánidas|Persia sasánida|Sapor I|Roma|Valeriano|1|
+batalla-de-tzirallum|Guerras civiles de la Tetrarquía|Licinio|Licinio|Maximino Daya|Maximino Daya|1|
+batalla-de-mardia|Guerras civiles de Constantino y Licinio|Constantino|Constantino I|Licinio|Licinio|0|
+batalla-del-puente-milvio|Guerras civiles de la Tetrarquía|Constantino|Constantino I|Majencio|Majencio|1|
+batalla-de-adrianopolis-324|Guerras civiles de Constantino y Licinio|Constantino|Constantino I|Licinio|Licinio|1|
+batalla-de-estrasburgo|Guerras romano-alamanas|Roma|Juliano|Alamanes|Conodomario|1|
+batalla-de-solicinium|Guerras romano-alamanas|Roma|Valentiniano I|Alamanes||1|El lugar no se ha identificado con seguridad.
+batalla-de-adrianopolis|Guerra gótica (376-382)|Godos|Fritigerno|Roma|Valente|1|
+batalla-de-argentovaria|Guerras romano-alamanas|Roma|Nanieno + Malobaudes|Alamanes|Priario|1|
+batalla-de-canhebei|Guerra entre Yan Posterior y Wei del Norte|Wei del Norte|Tuoba Gui|Yan Posterior|Murong Bao|1|
+batalla-del-rio-frigido|Guerra civil romana de 394|Teodosio I|Teodosio I|Eugenio|Eugenio + Arbogasto|1|
+batalla-de-pollentia|Guerras góticas de Alarico|Roma|Estilicón|Visigodos|Alarico I|1|
+batalla-del-utus|Invasiones hunas de los Balcanes|Hunos|Atila|Roma de Oriente|Arnegisclo|1|
+batalla-de-avarayr|Rebelión armenia de 451|Persia sasánida||Armenia|Vardán Mamikonián|1|
+batalla-de-los-campos-catalaunicos|Invasión huna de la Galia|Roma de Occidente + Visigodos|Aecio + Teodorico I|Hunos + Ostrogodos + Gépidos|Atila|0|El lugar exacto se discute: se suele situar entre Châlons y Troyes. Atila se retiró después.
+batalla-de-deols|Expansión visigoda en la Galia|Visigodos|Eurico|Bretones|Riotamo|1|
+batalla-de-pengcheng-205-a-c-prologo-toma-de-xianyang|Rebeliones contra Qin|Chu + Han|Liu Bang|Qin|Ziying|1|

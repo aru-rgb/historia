@@ -1,0 +1,130 @@
+# id | guerra o campaña | bando 1 | mandos 1 | bando 2 | mandos 2 | vence | nota | año | lugar | coordenadas (identificador de Wikidata, o lat,lon de la ciudad)
+# Las tres últimas columnas solo se usan en fichas que no tenían fecha ni lugar en el catálogo.
+toma-de-la-bastilla|Revolución francesa|Revolucionarios franceses||Francia|Bernard-René de Launay|1||1789|París (Francia)|48.853,2.369
+batalla-de-valmy|Guerras revolucionarias francesas|Francia|Charles-François Dumouriez + François Christophe Kellermann|Prusia|Duque de Brunswick|1||1792|Valmy (Francia)|Q4411
+batalla-de-arcole|Guerras revolucionarias francesas|Francia|Napoleón Bonaparte|Austria|József Alvinczi|1||1796|Arcole (Italia)|Q776609
+batalla-de-rivoli|Guerras revolucionarias francesas|Francia|Napoleón Bonaparte|Austria|József Alvinczi|1||1797|Rivoli Veronese (Italia)|Q1069936
+batalla-de-las-piramides|Campaña de Egipto|Francia|Napoleón Bonaparte|Mamelucos + Imperio otomano|Murad Bey|1||1798|Embabeh (Egipto)|Q332543
+batalla-del-nilo|Campaña de Egipto|Gran Bretaña|Horatio Nelson|Francia|François-Paul Brueys|1||1798|Bahía de Abukir (Egipto)|Q243979
+batalla-de-marengo|Guerras revolucionarias francesas|Francia|Napoleón Bonaparte|Austria|Michael von Melas|1||1800|Spinetta Marengo (Italia)|Q273011
+batalla-de-hohenlinden|Guerras revolucionarias francesas|Francia|Jean Victor Moreau|Austria + Baviera|Juan de Austria (archiduque)|1||1800|Hohenlinden (Alemania)|Q705813
+batalla-de-trafalgar|Guerras napoleónicas|Reino Unido|Horatio Nelson|Francia + España|Pierre-Charles Villeneuve + Federico Gravina|1||1805|Cabo Trafalgar (España)|Q171416
+batalla-de-austerlitz|Guerras napoleónicas|Francia|Napoleón Bonaparte|Rusia + Austria|Alejandro I de Rusia + Mijaíl Kutúzov + Francisco I de Austria|1||1805|Slavkov u Brna, antigua Austerlitz (Chequia)|Q134114
+batalla-de-jena|Guerras napoleónicas|Francia|Napoleón Bonaparte|Prusia + Sajonia|Príncipe de Hohenlohe|1||1806|Jena (Alemania)|Q154426
+batalla-de-jena-auerstedt|Guerras napoleónicas|Francia|Napoleón Bonaparte + Louis-Nicolas Davout|Prusia + Sajonia|Duque de Brunswick (1806) + Príncipe de Hohenlohe|1|=batalla-de-jena|1806|Jena (Alemania)|Q154426
+batalla-de-eylau|Guerras napoleónicas|Francia|Napoleón Bonaparte|Rusia + Prusia|Levin August von Bennigsen|0||1807|Bagrationovsk, antigua Eylau (Rusia)|Q331347
+batalla-de-friedland|Guerras napoleónicas|Francia|Napoleón Bonaparte|Rusia|Levin August von Bennigsen|1||1807|Pravdinsk, antigua Friedland (Rusia)|Q241108
+batalla-de-bailen|Guerra de la Independencia española|España|Francisco Javier Castaños + Teodoro Reding|Francia|Pierre Dupont|1||1808|Bailén (España)|Q1364346
+sitios-de-zaragoza|Guerra de la Independencia española|Francia|Jean Lannes|España|José de Palafox|1|Hubo dos sitios. El primero, en 1808, fracasó; el segundo terminó con la capitulación de febrero de 1809.|1808|Zaragoza (España)|41.656,-0.878
+sitio-de-gerona|Guerra de la Independencia española|Francia||España|Mariano Álvarez de Castro|1|Tercer sitio, el de 1809. Los dos de 1808 los rechazó la ciudad.|1809|Gerona (España)|41.983,2.825
+batalla-de-talavera|Guerra de la Independencia española|Reino Unido + España|Duque de Wellington + Gregorio García de la Cuesta|Francia|José I Bonaparte + Jean-Baptiste Jourdan|1||1809|Talavera de la Reina (España)|Q169023
+batalla-de-wagram|Guerras napoleónicas|Francia|Napoleón Bonaparte|Austria|Carlos de Austria-Teschen|1||1809|Deutsch-Wagram (Austria)|Q467777
+batalla-de-arapiles|Guerra de la Independencia española|Reino Unido + Portugal + España|Duque de Wellington|Francia|Auguste Marmont|1||1812|Arapiles (España)|Q708580
+batalla-de-borodino|Campaña de Rusia de 1812|Francia|Napoleón Bonaparte|Rusia|Mijaíl Kutúzov|1|Los franceses quedaron dueños del campo, pero no destruyeron al ejército ruso.|1812|Borodinó (Rusia)|Q184320
+batalla-de-vitoria|Guerra de la Independencia española|Reino Unido + Portugal + España|Duque de Wellington|Francia|José I Bonaparte + Jean-Baptiste Jourdan|1||1813|Vitoria (España)|Q276059
+batalla-de-leipzig|Guerras napoleónicas|Rusia + Prusia + Austria + Suecia|Karl Philipp de Schwarzenberg + Gebhard von Blücher|Francia|Napoleón Bonaparte|1||1813|Leipzig (Alemania)|Q151005
+batalla-de-ligny|Guerras napoleónicas|Francia|Napoleón Bonaparte|Prusia|Gebhard von Blücher|1||1815|Ligny (Bélgica)|Q855429
+batalla-de-waterloo|Guerras napoleónicas|Reino Unido + Provincias Unidas + Prusia|Duque de Wellington + Gebhard von Blücher|Francia|Napoleón Bonaparte|1||1815|Waterloo (Bélgica)|Q48314
+batalla-de-chacabuco|Guerras de independencia hispanoamericanas|Ejército de los Andes|José de San Martín + Bernardo O'Higgins|España|Rafael Maroto|1||1817|Chacabuco (Chile)|Q1425658
+batalla-de-maipu|Guerras de independencia hispanoamericanas|Chile + Provincias Unidas del Río de la Plata|José de San Martín|España|Mariano Osorio|1||1818|Maipú (Chile)|Q1073849
+batalla-de-boyaca|Guerras de independencia hispanoamericanas|Independentistas neogranadinos|Simón Bolívar + Francisco de Paula Santander|España|José María Barreiro|1||1819|Puente de Boyacá (Colombia)|Q1150410
+batalla-de-carabobo|Guerras de independencia hispanoamericanas|Gran Colombia|Simón Bolívar + José Antonio Páez|España|Miguel de la Torre|1||1821|Campo de Carabobo (Venezuela)|Q388210
+batalla-de-pichincha|Guerras de independencia hispanoamericanas|Gran Colombia|Antonio José de Sucre|España|Melchor Aymerich|1||1822|Volcán Pichincha, Quito (Ecuador)|Q1402751
+batalla-de-junin|Guerras de independencia hispanoamericanas|Perú + Gran Colombia|Simón Bolívar|España|José de Canterac|1||1824|Junín (Perú)|Q1508820
+batalla-de-ayacucho|Guerras de independencia hispanoamericanas|Perú + Gran Colombia|Antonio José de Sucre|España|José de la Serna|1||1824|Pampa de Ayacucho (Perú)|Q934157
+batalla-de-navarino|Guerra de independencia de Grecia|Reino Unido + Francia + Rusia|Edward Codrington|Imperio otomano + Egipto|Ibrahim Bajá|1||1827|Bahía de Navarino (Grecia)|Q238440
+batalla-de-el-alamo|Independencia de Texas|México|Antonio López de Santa Anna|Texas|William Travis + James Bowie|1||1836|San Antonio (Texas)|Q235344
+batalla-de-san-jacinto|Independencia de Texas|Texas|Sam Houston|México|Antonio López de Santa Anna|1||1836|San Jacinto (Texas)|Q841278
+batalla-de-blood-river|Guerra entre voortrekkers y zulúes|Voortrekkers|Andries Pretorius|Reino zulú|Ndlela kaSompisi|1||1838|Río Ncome (Sudáfrica)|Q1392699
+carga-de-la-brigada-ligera|Guerra de Crimea|Rusia|Pável Liprandi|Reino Unido|Conde de Cardigan|1||1854|Balaclava (Crimea)|Q757870
+sitio-de-sebastopol|Guerra de Crimea|Francia + Reino Unido + Imperio otomano + Cerdeña||Rusia|Pável Najímov + Eduard Totleben|1||1854|Sebastopol (Crimea)|Q815216
+batalla-de-magenta|Segunda guerra de independencia italiana|Francia + Cerdeña|Napoleón III|Austria|Ferenc Gyulay|1||1859|Magenta (Italia)|Q681430
+batalla-de-solferino|Segunda guerra de independencia italiana|Francia + Cerdeña|Napoleón III + Víctor Manuel II|Austria|Francisco José I|1||1859|Solferino (Italia)|Q324916
+batalla-de-bull-run|Guerra de Secesión|Estados Confederados|Joseph E. Johnston + P. G. T. Beauregard|Estados Unidos|Irvin McDowell|1|Primera batalla, julio de 1861. Hubo otra en el mismo lugar en agosto de 1862.|1861|Manassas (Virginia)|Q221469
+batalla-de-shiloh|Guerra de Secesión|Estados Unidos|Ulysses S. Grant|Estados Confederados|Albert Sidney Johnston + P. G. T. Beauregard|1||1862|Shiloh (Tennessee)|Q943277
+batalla-de-puebla|Segunda intervención francesa en México|México|Ignacio Zaragoza|Francia|Conde de Lorencez|1||1862|Puebla (México)|Q1061228
+batalla-de-antietam|Guerra de Secesión|Estados Unidos|George B. McClellan|Estados Confederados|Robert E. Lee|0|Tácticamente indecisa. Lee se retiró después.|1862|Sharpsburg (Maryland)|Q719252
+batalla-de-vicksburg|Guerra de Secesión|Estados Unidos|Ulysses S. Grant|Estados Confederados|John C. Pemberton|1||1863|Vicksburg (Misisipi)|Q1066253
+batalla-de-gettysburg|Guerra de Secesión|Estados Unidos|George G. Meade|Estados Confederados|Robert E. Lee|1||1863|Gettysburg (Pensilvania)|Q905574
+batalla-de-sadowa|Guerra austro-prusiana|Prusia|Helmuth von Moltke|Austria + Sajonia|Ludwig von Benedek|1||1866|Sadová (Chequia)|Q154942
+batalla-de-sedan|Guerra franco-prusiana|Prusia + Estados alemanes|Helmuth von Moltke|Francia|Napoleón III + Patrice de Mac-Mahon|1||1870|Sedán (Francia)|Q156681
+toma-de-roma|Unificación italiana|Italia|Raffaele Cadorna|Estados Pontificios|Hermann Kanzler|1||1870|Roma (Italia)|41.909,12.501
+batalla-de-little-bighorn|Gran guerra siux|Lakotas + Cheyenes del norte + Arapahoes|Toro Sentado + Caballo Loco|Estados Unidos|George Armstrong Custer|1||1876|Río Little Bighorn (Montana)|Q205422
+batalla-de-isandlwana|Guerra anglo-zulú|Reino zulú|Ntshingwayo kaMahole|Reino Unido|Henry Pulleine|1||1879|Isandlwana (Sudáfrica)|Q747589
+batalla-de-rorke-s-drift|Guerra anglo-zulú|Reino Unido|John Chard|Reino zulú|Dabulamanzi kaMpande|1||1879|Rorke's Drift (Sudáfrica)|Q1123353
+batalla-de-iquique|Guerra del Pacífico|Perú|Miguel Grau|Chile|Arturo Prat|1||1879|Iquique (Chile)|Q472672
+sitio-de-jartum|Guerra mahdista|Mahdistas|Muhammad Ahmad|Egipto + Reino Unido|Charles George Gordon|1||1884|Jartum (Sudán)|15.603,32.526
+batalla-de-adua|Primera guerra ítalo-etíope|Etiopía|Menelik II|Italia|Oreste Baratieri|1||1896|Adua (Etiopía)|Q302519
+batalla-de-cavite|Guerra hispano-estadounidense|Estados Unidos|George Dewey|España|Patricio Montojo|1||1898|Bahía de Manila (Filipinas)|Q528550
+batalla-de-santiago-de-cuba|Guerra hispano-estadounidense|Estados Unidos|William T. Sampson + Winfield Scott Schley|España|Pascual Cervera|1||1898|Santiago de Cuba (Cuba)|Q1999889
+batalla-de-omdurman|Guerra mahdista|Reino Unido + Egipto|Herbert Kitchener|Mahdistas|Abdallahi ibn Muhammad|1||1898|Omdurmán (Sudán)|Q1137302
+sitio-de-mafeking|Segunda guerra bóer|Reino Unido|Robert Baden-Powell|Repúblicas bóeres|Piet Cronjé|1||1899|Mahikeng (Sudáfrica)|-25.865,25.644
+sitio-de-port-arthur|Guerra ruso-japonesa|Japón|Nogi Maresuke|Rusia|Anatoli Stessel|1||1904|Lüshunkou (China)|38.81,121.26
+batalla-del-rio-yalu|Guerra ruso-japonesa|Japón|Kuroki Tamemoto|Rusia|Mijaíl Zasúlich|1|En 1894 hubo otra batalla del río Yalu, naval, entre China y Japón.|1904|Río Yalu (Corea y China)|Q2273445
+batalla-de-mukden|Guerra ruso-japonesa|Japón|Ōyama Iwao|Rusia|Alekséi Kuropatkin|1||1905|Shenyang, antigua Mukden (China)|Q384091
+batalla-de-tsushima|Guerra ruso-japonesa|Japón|Tōgō Heihachirō|Rusia|Zinovi Rozhéstvenski|1||1905|Estrecho de Tsushima|34.57,130.15
+batalla-de-las-fronteras|Primera Guerra Mundial|Alemania|Helmuth von Moltke el Joven|Francia + Reino Unido + Bélgica|Joseph Joffre|1|
+batalla-de-tannenberg|Primera Guerra Mundial|Alemania|Paul von Hindenburg + Erich Ludendorff|Rusia|Aleksandr Samsónov|1|
+batalla-de-tannenberg-1914|Primera Guerra Mundial|Alemania|Paul von Hindenburg + Erich Ludendorff|Rusia|Aleksandr Samsónov|1|=batalla-de-tannenberg
+batalla-del-marne|Primera Guerra Mundial|Francia + Reino Unido|Joseph Joffre + John French|Alemania|Helmuth von Moltke el Joven|1|
+primera-batalla-del-marne|Primera Guerra Mundial|Francia + Reino Unido|Joseph Joffre + John French|Alemania|Helmuth von Moltke el Joven|1|=batalla-del-marne
+batalla-de-los-lagos-masurianos|Primera Guerra Mundial|Alemania|Paul von Hindenburg|Rusia|Paul von Rennenkampf|1|
+batalla-de-galipoli|Primera Guerra Mundial|Imperio otomano|Otto Liman von Sanders + Mustafá Kemal|Reino Unido + Francia + Australia + Nueva Zelanda|Ian Hamilton|1|
+segunda-batalla-de-ypres|Primera Guerra Mundial|Alemania||Reino Unido + Francia + Bélgica + Canadá||0|
+batallas-del-isonzo|Primera Guerra Mundial|Italia|Luigi Cadorna|Austria-Hungría|Svetozar Boroević|0|Fueron doce batallas entre 1915 y 1917. La duodécima, Caporetto, tiene ficha propia.
+batalla-de-verdun|Primera Guerra Mundial|Francia|Philippe Pétain + Robert Nivelle|Alemania|Erich von Falkenhayn|1|
+batalla-de-jutlandia|Primera Guerra Mundial|Reino Unido|John Jellicoe + David Beatty|Alemania|Reinhard Scheer + Franz von Hipper|0|
+ofensiva-brusilov|Primera Guerra Mundial|Rusia|Alekséi Brusílov|Austria-Hungría + Alemania||1|
+batalla-del-somme|Primera Guerra Mundial|Reino Unido + Francia|Douglas Haig + Ferdinand Foch|Alemania||0|
+batalla-de-passchendaele|Primera Guerra Mundial|Reino Unido + Francia + Bélgica|Douglas Haig|Alemania||0|
+batalla-de-caporetto|Primera Guerra Mundial|Austria-Hungría + Alemania|Otto von Below + Svetozar Boroević|Italia|Luigi Cadorna|1|
+ofensiva-de-primavera|Primera Guerra Mundial|Alemania|Erich Ludendorff|Reino Unido + Francia|Douglas Haig + Ferdinand Foch|2|
+ofensiva-de-los-cien-dias|Primera Guerra Mundial|Francia + Reino Unido + Estados Unidos|Ferdinand Foch|Alemania|Erich Ludendorff|1|
+batalla-de-megido-de-1918|Primera Guerra Mundial|Reino Unido + Francia + Revuelta árabe|Edmund Allenby|Imperio otomano + Alemania|Otto Liman von Sanders|1|
+batalla-de-varsovia-de-1920|Guerra polaco-soviética|Polonia|Józef Piłsudski|Rusia soviética|Mijaíl Tujachevski|1|
+desastre-de-annual|Guerra del Rif|Rif|Abd el-Krim|España|Manuel Fernández Silvestre|1|
+desembarco-de-alhucemas|Guerra del Rif|España + Francia|Miguel Primo de Rivera + José Sanjurjo|Rif|Abd el-Krim|1|
+batalla-de-madrid|Guerra Civil española|República española|José Miaja|Bando sublevado|Emilio Mola + José Enrique Varela|1|
+batalla-del-jarama|Guerra Civil española|República española||Bando sublevado|Luis Orgaz|0|
+batalla-de-jarama|Guerra Civil española|República española||Bando sublevado|Luis Orgaz|0|=batalla-del-jarama
+bombardeo-de-guernica|Guerra Civil española|Bando sublevado + Alemania + Italia|Wolfram von Richthofen|República española||1|Bombardeo aéreo contra una población civil.
+batalla-de-brunete|Guerra Civil española|Bando sublevado|José Enrique Varela|República española|José Miaja|1|
+batalla-de-belchite|Guerra Civil española|República española||Bando sublevado||0|
+batalla-de-teruel|Guerra Civil española|Bando sublevado|Fidel Dávila|República española|Juan Hernández Saravia|1|
+batalla-del-ebro|Guerra Civil española|Bando sublevado|Francisco Franco|República española|Juan Modesto|1|
+batalla-del-atlantico|Segunda Guerra Mundial|Aliados||Alemania + Italia|Karl Dönitz|1|
+batalla-de-francia|Segunda Guerra Mundial|Alemania + Italia|Gerd von Rundstedt + Fedor von Bock|Francia + Reino Unido + Bélgica + Países Bajos|Maurice Gamelin + Maxime Weygand|1|
+batalla-de-inglaterra|Segunda Guerra Mundial|Reino Unido|Hugh Dowding|Alemania|Hermann Göring|1|
+operacion-barbarroja|Segunda Guerra Mundial|Alemania + Rumanía + Finlandia||Unión Soviética|Gueorgui Zhúkov|2|La invasión no logró su objetivo de derrotar a la Unión Soviética en 1941.
+sitio-de-leningrado|Segunda Guerra Mundial|Unión Soviética||Alemania + Finlandia||1|
+batalla-de-moscu|Segunda Guerra Mundial|Unión Soviética|Gueorgui Zhúkov|Alemania|Fedor von Bock|1|
+ataque-a-pearl-harbor|Segunda Guerra Mundial|Japón|Chūichi Nagumo + Isoroku Yamamoto|Estados Unidos|Husband E. Kimmel|1|
+batalla-del-mar-del-coral|Segunda Guerra Mundial|Estados Unidos + Australia|Frank Jack Fletcher|Japón|Shigeyoshi Inoue|0|Japón obtuvo una ventaja táctica, pero renunció a desembarcar en Port Moresby.
+batalla-de-midway|Segunda Guerra Mundial|Estados Unidos|Chester Nimitz + Raymond Spruance + Frank Jack Fletcher|Japón|Isoroku Yamamoto + Chūichi Nagumo|1|
+batalla-de-stalingrado|Segunda Guerra Mundial|Unión Soviética|Vasili Chuikov + Gueorgui Zhúkov|Alemania + Rumanía + Italia|Friedrich Paulus|1|
+batalla-de-guadalcanal|Segunda Guerra Mundial|Estados Unidos|Alexander Vandegrift + William Halsey|Japón|Harukichi Hyakutake|1|
+batalla-de-el-alamein|Segunda Guerra Mundial|Reino Unido + Australia + Nueva Zelanda|Bernard Montgomery|Alemania + Italia|Erwin Rommel|1|
+operacion-torch|Segunda Guerra Mundial|Estados Unidos + Reino Unido|Dwight D. Eisenhower|Francia de Vichy|François Darlan|1|
+batalla-de-kursk|Segunda Guerra Mundial|Unión Soviética|Gueorgui Zhúkov + Konstantín Rokossovski + Nikolái Vatutin|Alemania|Erich von Manstein + Günther von Kluge|1|
+desembarco-de-sicilia|Segunda Guerra Mundial|Estados Unidos + Reino Unido + Canadá|Harold Alexander + George Patton + Bernard Montgomery|Italia + Alemania|Alfredo Guzzoni|1|
+batalla-de-montecassino|Segunda Guerra Mundial|Aliados|Harold Alexander|Alemania|Albert Kesselring|1|
+desembarco-de-normandia|Segunda Guerra Mundial|Estados Unidos + Reino Unido + Canadá|Dwight D. Eisenhower + Bernard Montgomery|Alemania|Gerd von Rundstedt + Erwin Rommel|1|
+batalla-del-golfo-de-leyte|Segunda Guerra Mundial|Estados Unidos + Australia|William Halsey + Thomas Kinkaid|Japón|Takeo Kurita + Shōji Nishimura + Jisaburō Ozawa|1|
+batalla-de-las-ardenas|Segunda Guerra Mundial|Estados Unidos + Reino Unido|Dwight D. Eisenhower + Omar Bradley|Alemania|Gerd von Rundstedt + Walter Model|1|
+bombardeo-de-dresde|Segunda Guerra Mundial|Reino Unido + Estados Unidos|Arthur Harris|Alemania||1|Bombardeo aéreo contra una ciudad con numerosa población civil.
+batalla-de-iwo-jima|Segunda Guerra Mundial|Estados Unidos|Holland Smith|Japón|Tadamichi Kuribayashi|1|
+batalla-de-okinawa|Segunda Guerra Mundial|Estados Unidos + Reino Unido|Simon Bolivar Buckner Jr.|Japón|Mitsuru Ushijima|1|
+batalla-de-berlin|Segunda Guerra Mundial|Unión Soviética + Polonia|Gueorgui Zhúkov + Iván Kónev|Alemania|Helmuth Weidling|1|
+batalla-de-inchon|Guerra de Corea|Estados Unidos + Corea del Sur|Douglas MacArthur|Corea del Norte||1||1950|Inchon (Corea del Sur)|Q483039
+batalla-del-embalse-de-chosin|Guerra de Corea|China|Song Shilun|Estados Unidos + Corea del Sur + Reino Unido|Edward Almond + Oliver P. Smith|1|Las tropas de Naciones Unidas lograron retirarse por mar con grandes pérdidas chinas.|1950|Embalse de Jangjin o Chosin (Corea del Norte)|40.483,127.2
+batalla-de-dien-bien-phu|Guerra de Indochina|Viet Minh|Võ Nguyên Giáp|Francia|Christian de Castries|1||1954|Dien Bien Phu (Vietnam)|Q604897
+ofensiva-del-tet|Guerra de Vietnam|Vietnam del Norte + Viet Cong|Võ Nguyên Giáp|Vietnam del Sur + Estados Unidos|William Westmoreland|2|Derrota militar del Norte con un gran efecto político a su favor. Se combatió en más de cien localidades a la vez, por eso no lleva marcador.|1968||
+caida-de-saigon|Guerra de Vietnam|Vietnam del Norte + Viet Cong|Văn Tiến Dũng|Vietnam del Sur|Dương Văn Minh|1||1975|Ciudad Ho Chi Minh, antigua Saigón (Vietnam)|Q482456
+operacion-estrella-azul|Conflicto del Punyab|India|Kuldip Singh Brar|Militantes sijs|Jarnail Singh Bhindranwale|1||1984|Amritsar (India)|31.62,74.877
+sitio-de-sarajevo|Guerra de Bosnia|República Srpska + Yugoslavia|Stanislav Galić + Ratko Mladić|Bosnia y Herzegovina||2|El cerco se levantó en 1996, tras los acuerdos de Dayton.|1992|Sarajevo (Bosnia y Herzegovina)|43.856,18.413
+operacion-tormenta-del-desierto|Guerra del Golfo|Coalición internacional + Kuwait|Norman Schwarzkopf|Irak|Sadam Husein|1|Se combatió en Kuwait y en todo el sur de Irak, por eso no lleva marcador.|1991||
+bombardeo-de-la-otan-sobre-yugoslavia|Guerra de Kosovo|OTAN|Wesley Clark|Yugoslavia|Slobodan Milošević|1|Fue una campaña aérea sobre todo el país, por eso no lleva marcador.|1999||
+batalla-de-mosul|Guerra contra el Estado Islámico|Irak + Coalición internacional||Estado Islámico||1||2016|Mosul (Irak)|36.34,43.13
+batalla-de-raqqa|Guerra contra el Estado Islámico|Fuerzas Democráticas Sirias + Coalición internacional||Estado Islámico||1||2017|Raqqa (Siria)|35.95,39.01
+ofensiva-azeri-de-2023|Conflicto de Nagorno Karabaj|Azerbaiyán||Artsaj||1||2023|Stepanakert (Nagorno Karabaj)|39.815,46.752
+ataque-de-hamas-del-7-de-octubre|Conflicto palestino-israelí|Hamás + Yihad Islámica Palestina||Israel||||2023|Entorno de la Franja de Gaza (Israel)|31.4,34.47

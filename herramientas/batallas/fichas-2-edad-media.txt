@@ -1,0 +1,197 @@
+# id | guerra o campaña | bando 1 | mandos 1 | bando 2 | mandos 2 | vence | nota
+batalla-de-soissons|Expansión franca|Francos|Clodoveo I|Reino de Soissons|Siagrio|1|
+sitio-de-ravena-490-493|Conquista ostrogoda de Italia|Ostrogodos|Teodorico el Grande|Reino de Odoacro|Odoacro|1|
+batalla-de-tolbiac|Expansión franca|Francos|Clodoveo I|Alamanes||1|Se discute la fecha y si la batalla de la conversión de Clodoveo fue la de Tolbiac.
+batalla-de-mons-badonicus|Asentamiento anglosajón en Britania|Britanos||Anglosajones||1|No se conocen con seguridad ni el lugar ni el año. La asociación con Arturo es posterior.
+batalla-de-vouille|Expansión franca|Francos|Clodoveo I|Visigodos|Alarico II|1|Se discute si se combatió en Vouillé o en Voulon.
+batalla-de-dara|Guerra de Iberia|Imperio bizantino|Belisario|Persia sasánida|Perozes|1|
+batalla-de-calinico|Guerra de Iberia|Persia sasánida|Azaretes|Imperio bizantino + Gasánidas|Belisario|1|
+batalla-de-ad-decimum|Guerra vándala|Imperio bizantino|Belisario|Reino vándalo|Gelimer|1|
+batalla-de-tricamarum|Guerra vándala|Imperio bizantino|Belisario|Reino vándalo|Gelimer|1|
+batalla-de-tagina|Guerra gótica (535-554)|Imperio bizantino|Narsés|Ostrogodos|Totila|1|
+batalla-de-badr|Guerras entre los musulmanes y Quraysh|Musulmanes|Mahoma|Quraysh|Amr ibn Hisham|1|
+batalla-de-uhud|Guerras entre los musulmanes y Quraysh|Quraysh|Abu Sufyan|Musulmanes|Mahoma|1|
+batalla-de-la-trinchera|Guerras entre los musulmanes y Quraysh|Musulmanes|Mahoma|Quraysh|Abu Sufyan|1|
+sitio-de-constantinopla-de-626|Guerra romano-sasánida (602-628)|Imperio bizantino|Bono|Ávaros + Persia sasánida||1|
+asedio-de-constantinopla-626|Guerra romano-sasánida (602-628)|Imperio bizantino|Bono|Ávaros + Persia sasánida||1|=sitio-de-constantinopla-de-626
+batalla-de-ninive|Guerra romano-sasánida (602-628)|Imperio bizantino|Heraclio|Persia sasánida|Rhahzadh|1|
+batalla-de-jaybar|Campañas de Mahoma|Musulmanes|Mahoma + Alí|Judíos de Jaibar||1|
+batalla-de-jaibar|Campañas de Mahoma|Musulmanes|Mahoma + Alí|Judíos de Jaibar||1|=batalla-de-jaybar
+batalla-de-hunayn|Campañas de Mahoma|Musulmanes|Mahoma|Hawazin + Thaqif||1|
+batalla-de-yarmuk|Conquista musulmana del Levante|Califato ortodoxo|Jálid ibn al-Walid|Imperio bizantino|Vahan|1|
+batalla-de-qadisiya|Conquista musulmana de Persia|Califato ortodoxo|Sad ibn Abi Waqqas|Persia sasánida|Rostam Farrojzad|1|
+batalla-de-al-qadisiyya|Conquista musulmana de Persia|Califato ortodoxo|Sad ibn Abi Waqqas|Persia sasánida|Rostam Farrojzad|1|=batalla-de-qadisiya
+batalla-de-nahavand|Conquista musulmana de Persia|Califato ortodoxo||Persia sasánida||1|
+batalla-del-camello|Primera Fitna|Partidarios de Alí|Alí|Partidarios de Aisha|Aisha + Talha + Zubayr|1|
+batalla-de-siffin|Primera Fitna|Partidarios de Alí|Alí|Partidarios de Muawiya|Muawiya I|0|Terminó en un arbitraje.
+batalla-de-kerbala|Segunda Fitna|Califato omeya|Umar ibn Sad|Partidarios de Husayn|Husayn ibn Ali|1|
+batalla-de-dun-nechtain|Guerras entre pictos y northumbrios|Pictos|Bridei III|Northumbria|Ecgfrith|1|Se discute su lugar: Dunnichen (Angus) o Dunachton (Badenoch).
+batalla-de-nechtansmere|Guerras entre pictos y northumbrios|Pictos|Bridei III|Northumbria|Ecgfrith|1|=batalla-de-dun-nechtain
+batalla-de-guadalete|Conquista musulmana de Hispania|Califato omeya|Táriq ibn Ziyad|Visigodos|Rodrigo|1|El lugar se discute: el río Guadalete, la laguna de la Janda o el río Barbate, entre otros.
+batalla-de-covadonga|Conquista musulmana de Hispania|Asturias|Pelayo|Califato omeya||1|Se discuten la fecha (718 o 722) y la magnitud del combate, muy ampliada por las crónicas posteriores.
+sitio-de-constantinopla-de-717-718|Guerras árabo-bizantinas|Imperio bizantino + Bulgaria|León III + Tervel|Califato omeya|Maslama ibn Abd al-Malik|1|
+asedio-arabe-de-constantinopla-717-718|Guerras árabo-bizantinas|Imperio bizantino + Bulgaria|León III + Tervel|Califato omeya|Maslama ibn Abd al-Malik|1|=sitio-de-constantinopla-de-717-718
+batalla-del-rio-talas-antecedentes-turgesh-batalla-del-dia-de-la-sed|Conquista musulmana de Transoxiana|Turgesh||Califato omeya||1|
+batalla-de-poitiers|Invasión omeya de la Galia|Francos|Carlos Martel|Califato omeya|Abderramán al-Gafiqi|1|El punto exacto, entre Tours y Poitiers, no se conoce con seguridad.
+batalla-de-akroinon|Guerras árabo-bizantinas|Imperio bizantino|León III + Constantino V|Califato omeya|Abdallah al-Battal|1|
+batalla-del-zab|Revolución abasí|Abasíes|Abdallah ibn Ali|Califato omeya|Marwan II|1|
+batalla-de-talas|Expansión Tang en Asia Central|Califato abasí + Karluk|Ziyad ibn Salih|Dinastía Tang|Gao Xianzhi|1|
+batalla-del-rio-talas|Expansión Tang en Asia Central|Califato abasí + Karluk|Ziyad ibn Salih|Dinastía Tang|Gao Xianzhi|1|=batalla-de-talas
+batalla-de-roncesvalles|Campaña de Carlomagno en Hispania|Vascones||Francos|Roldán|1|El lugar exacto de la emboscada en el Pirineo no se conoce con seguridad.
+batalla-de-versinikia|Guerras búlgaro-bizantinas|Bulgaria|Krum|Imperio bizantino|Miguel I Rangabé|1|
+batalla-de-ellendun|Guerras entre reinos anglosajones|Wessex|Egberto|Mercia|Beornwulf|1|
+saqueo-de-amorio|Guerras árabo-bizantinas|Califato abasí|Al-Mutásim|Imperio bizantino||1|
+batalla-de-fontenoy-de-841|Guerra civil carolingia|Carlos el Calvo + Luis el Germánico|Carlos el Calvo + Luis el Germánico|Lotario I + Pipino II de Aquitania|Lotario I|1|
+batalla-de-clavijo|Reconquista|Asturias|Ramiro I|Emirato de Córdoba||1|Es una leyenda: los historiadores consideran que esta batalla no existió como la cuenta la tradición.
+toma-de-york-por-los-vikingos|Invasiones vikingas de Inglaterra|Gran ejército danés|Ivar el Deshuesado|Northumbria|Osberht + Aelle|1|
+batalla-de-hafrsfjord|Unificación de Noruega|Harald I de Noruega|Harald I de Noruega|Reyes noruegos rivales||1|
+batalla-de-edington|Invasiones vikingas de Inglaterra|Wessex|Alfredo el Grande|Gran ejército danés|Guthrum|1|
+batalla-de-gongsan|Guerras de los Tres Reinos Posteriores|Baekje Posterior|Gyeon Hwon|Goryeo|Wang Geon|1|
+batalla-de-gochang|Guerras de los Tres Reinos Posteriores|Goryeo|Wang Geon|Baekje Posterior|Gyeon Hwon|1|
+batalla-de-brunanburh|Unificación de Inglaterra|Inglaterra|Athelstan|Dublín + Escocia + Strathclyde|Olaf Guthfrithson + Constantino II + Owain|1|El lugar se discute. Bromborough, en el Wirral, es la propuesta con más apoyo.
+batalla-de-bach-dang-938|Independencia de Vietnam|Vietnam|Ngô Quyền|Han del Sur|Liu Hongcao|1|
+batalla-de-lechfeld|Invasiones húngaras|Francia Oriental|Otón I|Magiares|Bulcsú + Lél|1|
+sitio-de-dorostolon|Invasión de Bulgaria por Sviatoslav|Imperio bizantino|Juan I Tzimisces|Rus de Kiev|Sviatoslav I|1|
+asedio-de-dorostolon|Invasión de Bulgaria por Sviatoslav|Imperio bizantino|Juan I Tzimisces|Rus de Kiev|Sviatoslav I|1|=sitio-de-dorostolon
+batalla-de-maldon|Invasiones vikingas de Inglaterra|Vikingos||Inglaterra|Byrhtnoth|1|
+batalla-de-cervera|Campañas de Almanzor|Califato de Córdoba|Almanzor|Castilla + León|Sancho García|1|
+batalla-de-calatanazor|Campañas de Almanzor|Castilla + León + Navarra||Califato de Córdoba|Almanzor||Su existencia se discute: las fuentes que la cuentan son muy posteriores.
+batalla-de-clontarf|Guerras de los reinos irlandeses|Munster|Brian Boru|Leinster + Dublín|Máel Mórda + Sigurd el Fuerte|1|Murieron los principales jefes de ambos bandos.
+batalla-de-assandun|Conquista danesa de Inglaterra|Dinamarca|Canuto el Grande|Inglaterra|Edmundo II|1|
+batalla-de-stiklestad|Lucha por el trono de Noruega|Nobles noruegos||Olaf II de Noruega|Olaf II de Noruega|1|
+batalla-de-civitate|Conquista normanda del sur de Italia|Normandos|Hunifredo de Altavilla + Roberto Guiscardo|Papado|León IX|1|
+batalla-de-stamford-bridge|Invasión noruega de Inglaterra|Inglaterra|Haroldo II|Noruega|Harald Hardrada + Tostig Godwinson|1|
+batalla-de-hastings|Conquista normanda de Inglaterra|Normandía|Guillermo el Conquistador|Inglaterra|Haroldo II|1|
+batalla-de-manzikert|Guerras bizantino-selyúcidas|Imperio selyúcida|Alp Arslan|Imperio bizantino|Romano IV Diógenes|1|
+batalla-de-sagrajas|Reconquista|Almorávides + Taifas|Yusuf ibn Tashfin|Castilla y León + Aragón|Alfonso VI|1|
+batalla-de-levounion|Guerras bizantino-pechenegas|Imperio bizantino + Cumanos|Alejo I Comneno|Pechenegos||1|
+sitio-de-jerusalen-de-1099|Primera cruzada|Cruzados|Godofredo de Bouillon + Raimundo IV de Tolosa|Califato fatimí|Iftijar al-Dawla|1|
+toma-de-jerusalen-1099|Primera cruzada|Cruzados|Godofredo de Bouillon + Raimundo IV de Tolosa|Califato fatimí|Iftijar al-Dawla|1|=sitio-de-jerusalen-de-1099
+batalla-de-ascalon|Primera cruzada|Cruzados|Godofredo de Bouillon|Califato fatimí|Al-Afdal|1|
+batalla-de-harran|Guerras de los Estados cruzados|Selyúcidas|Soqman + Jikirmish|Edesa + Antioquía|Balduino II de Jerusalén + Bohemundo I de Antioquía|1|
+batalla-de-tinchebray|Disputa por la sucesión normanda|Inglaterra|Enrique I de Inglaterra|Normandía|Roberto Curthose|1|
+batalla-de-bremule|Guerras entre Inglaterra y Francia|Inglaterra|Enrique I de Inglaterra|Francia|Luis VI|1|
+batalla-de-didgori|Guerras georgiano-selyúcidas|Georgia|David IV|Imperio selyúcida|Ilghazi|1|
+batalla-del-estandarte|Guerras entre Inglaterra y Escocia|Inglaterra|Guillermo de Aumale|Escocia|David I|1|
+batalla-de-yancheng|Guerras Jin-Song|Dinastía Song|Yue Fei|Dinastía Jin|Wuzhu|1|
+batalla-de-lincoln-1141|La Anarquía|Partidarios de Matilde|Roberto de Gloucester + Ranulfo de Chester|Partidarios de Esteban|Esteban de Inglaterra|1|
+toma-de-almeria-1147|Reconquista|Castilla y León + Génova + Barcelona + Navarra|Alfonso VII|Almorávides||1|
+sitio-de-damasco|Segunda cruzada|Damasco|Mu'in ad-Din Unur|Cruzados|Luis VII + Conrado III + Balduino III|1|
+asedio-de-damasco-1148|Segunda cruzada|Damasco|Mu'in ad-Din Unur|Cruzados|Luis VII + Conrado III + Balduino III|1|=sitio-de-damasco
+asedio-de-ascalon-1153|Guerras de los Estados cruzados|Reino de Jerusalén|Balduino III|Califato fatimí||1|
+toma-de-ascalon-1153|Guerras de los Estados cruzados|Reino de Jerusalén|Balduino III|Califato fatimí||1|=asedio-de-ascalon-1153
+batalla-de-alnwick|Gran Revuelta de 1173-1174|Inglaterra|Ranulf de Glanvill|Escocia|Guillermo I de Escocia|1|
+batalla-de-legnano|Guerras entre Federico I y la Liga Lombarda|Liga Lombarda||Sacro Imperio|Federico I Barbarroja|1|
+batalla-de-miriocefalo|Guerras bizantino-selyúcidas|Sultanato de Rum|Kilij Arslan II|Imperio bizantino|Manuel I Comneno|1|El desfiladero exacto no se conoce con seguridad.
+batalla-de-montgisard|Guerras de los Estados cruzados|Reino de Jerusalén|Balduino IV + Reinaldo de Châtillon|Sultanato ayubí|Saladino|1|
+batalla-de-uji-1180|Guerras Genpei|Taira||Minamoto|Minamoto no Yorimasa + Príncipe Mochihito|1|
+batalla-de-kurikara|Guerras Genpei|Minamoto|Minamoto no Yoshinaka|Taira|Taira no Koremori|1|
+batalla-de-ichi-no-tani|Guerras Genpei|Minamoto|Minamoto no Yoshitsune + Minamoto no Noriyori|Taira||1|
+batalla-de-dan-no-ura|Guerras Genpei|Minamoto|Minamoto no Yoshitsune|Taira|Taira no Munemori|1|
+batalla-de-hattin|Guerras de los Estados cruzados|Sultanato ayubí|Saladino|Reino de Jerusalén|Guido de Lusignan|1|
+batalla-de-los-cuernos-de-hattin|Guerras de los Estados cruzados|Sultanato ayubí|Saladino|Reino de Jerusalén|Guido de Lusignan|1|=batalla-de-hattin
+asedio-de-jerusalen-1187|Guerras de los Estados cruzados|Sultanato ayubí|Saladino|Reino de Jerusalén|Balián de Ibelín|1|
+toma-de-jerusalen-por-saladino|Guerras de los Estados cruzados|Sultanato ayubí|Saladino|Reino de Jerusalén|Balián de Ibelín|1|=asedio-de-jerusalen-1187
+batalla-de-arsuf|Tercera cruzada|Cruzados|Ricardo Corazón de León|Sultanato ayubí|Saladino|1|
+batalla-de-alarcos|Reconquista|Imperio almohade|Yaqub al-Mansur|Castilla|Alfonso VIII|1|
+batalla-de-adrianopolis-1205|Guerras búlgaro-latinas|Bulgaria|Kaloján|Imperio latino|Balduino I|1|
+batalla-de-las-navas-de-tolosa|Reconquista|Castilla + Aragón + Navarra|Alfonso VIII + Pedro II de Aragón + Sancho VII de Navarra|Imperio almohade|Muhammad an-Nasir|1|
+batalla-de-muret|Cruzada albigense|Cruzados|Simón de Montfort|Aragón + Tolosa|Pedro II de Aragón + Raimundo VI de Tolosa|1|
+batalla-de-bouvines|Guerra anglo-francesa de 1213-1214|Francia|Felipe II Augusto|Sacro Imperio + Flandes + Inglaterra|Otón IV + Fernando de Flandes|1|
+asedio-de-zhongdu-1215|Conquista mongola de los Jin|Imperio mongol|Gengis Kan|Dinastía Jin||1|
+sitio-de-zhongdu|Conquista mongola de los Jin|Imperio mongol|Gengis Kan|Dinastía Jin||1|=asedio-de-zhongdu-1215
+batalla-de-lincoln-1217|Primera guerra de los Barones|Inglaterra|Guillermo el Mariscal|Barones ingleses + Francia|Tomás de Perche|1|
+batalla-de-sandwich|Primera guerra de los Barones|Inglaterra|Hubert de Burgh|Francia|Eustaquio el Monje|1|
+batalla-del-rio-kalka|Incursión mongola en Europa oriental|Imperio mongol|Jebe + Subotai|Rus de Kiev + Cumanos|Mstislav el Audaz + Mstislav III de Kiev|1|
+batalla-de-bornhoved-1227|Guerra germano-danesa|Príncipes del norte de Alemania||Dinamarca|Valdemar II|1|
+batalla-de-klokotnitsa|Guerras búlgaro-bizantinas|Bulgaria|Iván Asen II|Epiro|Teodoro Comneno Ducas|1|
+batalla-de-kirina|Fundación del Imperio de Malí|Malí|Sundiata Keita|Sosso|Soumaoro Kanté|1|Conocida sobre todo por la tradición oral.
+batalla-de-saule|Cruzada livona|Samogitios||Orden de los Hermanos de la Espada|Volkwin|1|El lugar exacto se discute.
+batalla-de-cortenuova|Guerras de güelfos y gibelinos|Sacro Imperio|Federico II|Liga Lombarda||1|
+batalla-del-puig|Conquista aragonesa de Valencia|Aragón|Bernat Guillem d'Entença|Valencia|Zayyan ibn Mardanish|1|
+batalla-del-rio-sit|Invasión mongola de la Rus|Imperio mongol|Burundai|Vladímir-Súzdal|Yuri II de Vladímir|1|
+batalla-del-neva|Guerras sueco-novgorodenses|Nóvgorod|Alejandro Nevski|Suecia||1|
+saqueo-de-kiev|Invasión mongola de la Rus|Imperio mongol|Batú Kan|Rus de Kiev|Voivoda Dmitro|1|
+batalla-de-legnica|Invasión mongola de Europa|Imperio mongol|Orda + Baidar|Polonia + Silesia|Enrique II el Piadoso|1|
+batalla-de-mohi|Invasión mongola de Europa|Imperio mongol|Batú Kan + Subotai|Hungría|Bela IV|1|
+batalla-del-lago-peipus|Cruzadas del Norte|Nóvgorod|Alejandro Nevski|Orden de Livonia|Hermann de Dorpat|1|
+batalla-de-taillebourg|Guerra de Saintonge|Francia|Luis IX|Inglaterra|Enrique III de Inglaterra|1|
+batalla-de-la-forbie|Guerras de los Estados cruzados|Sultanato ayubí + Jorezmitas|Baibars|Reino de Jerusalén + Damasco|Gualterio IV de Brienne|1|
+batalla-de-mansura|Séptima cruzada|Sultanato ayubí||Cruzados|Luis IX + Roberto de Artois|1|
+saqueo-de-bagdad|Invasiones mongolas de Oriente Próximo|Imperio mongol|Hulagu|Califato abasí|Al-Mustasim|1|
+batalla-de-ain-yalut|Invasiones mongolas de Oriente Próximo|Sultanato mameluco|Qutuz + Baibars|Imperio mongol|Kitbuqa|1|
+batalla-de-ain-jalut|Invasiones mongolas de Oriente Próximo|Sultanato mameluco|Qutuz + Baibars|Imperio mongol|Kitbuqa|1|=batalla-de-ain-yalut
+batalla-de-terek|Guerra entre Berke y Hulagu|Horda de Oro|Nogai|Ilkanato|Abaqa|1|
+batalla-de-largs|Guerra escocesa-noruega|Escocia||Noruega|Haakon IV|0|
+batalla-de-lewes|Segunda guerra de los Barones|Barones ingleses|Simón de Montfort el Joven|Inglaterra|Enrique III de Inglaterra + Eduardo I de Inglaterra|1|
+batalla-de-evesham|Segunda guerra de los Barones|Inglaterra|Eduardo I de Inglaterra|Barones ingleses|Simón de Montfort el Joven|1|
+batalla-de-benevento|Conquista angevina de Sicilia|Casa de Anjou|Carlos I de Anjou|Hohenstaufen|Manfredo de Sicilia|1|
+batalla-de-tagliacozzo|Conquista angevina de Sicilia|Casa de Anjou|Carlos I de Anjou|Hohenstaufen|Conradino|1|
+sitio-de-xiangyang|Conquista mongola de los Song|Imperio mongol|Aju + Bayan|Dinastía Song|Lü Wenhuan|1|
+batalla-de-xiangyang|Conquista mongola de los Song|Imperio mongol|Aju + Bayan|Dinastía Song|Lü Wenhuan|1|=sitio-de-xiangyang
+batalla-de-bun-ei|Invasiones mongolas de Japón|Japón||Imperio mongol + Goryeo||1|
+batalla-de-marchfeld|Conflicto por la herencia austriaca|Habsburgo + Hungría|Rodolfo I + Ladislao IV|Bohemia|Otakar II|1|
+batalla-de-meloria|Guerras entre Génova y Pisa|Génova|Oberto Doria|Pisa|Alberto Morosini|1|
+batalla-de-bach-dang-1288|Invasiones mongolas de Vietnam|Vietnam|Trần Hưng Đạo|Imperio mongol|Omar|1|
+caida-de-acre|Fin de los Estados cruzados|Sultanato mameluco|Al-Ashraf Jalil|Reino de Jerusalén|Guillermo de Beaujeu|1|
+saqueo-de-berwick|Primera guerra de independencia de Escocia|Inglaterra|Eduardo I de Inglaterra|Escocia|Guillermo Douglas|1|
+batalla-de-dunbar-1296|Primera guerra de independencia de Escocia|Inglaterra|Juan de Warenne|Escocia||1|
+batalla-del-puente-de-stirling|Primera guerra de independencia de Escocia|Escocia|William Wallace + Andrew Moray|Inglaterra|Juan de Warenne + Hugh de Cressingham|1|
+batalla-de-falkirk|Primera guerra de independencia de Escocia|Inglaterra|Eduardo I de Inglaterra|Escocia|William Wallace|1|
+batalla-de-curzola|Guerras entre Venecia y Génova|Génova|Lamba Doria|Venecia|Andrea Dandolo|1|
+batalla-de-courtrai|Guerra franco-flamenca|Flandes|Guillermo de Jülich + Guido de Namur|Francia|Roberto II de Artois|1|
+batalla-de-kortrijk|Guerra franco-flamenca|Flandes|Guillermo de Jülich + Guido de Namur|Francia|Roberto II de Artois|1|=batalla-de-courtrai
+batalla-de-bannockburn|Primera guerra de independencia de Escocia|Escocia|Roberto I de Escocia|Inglaterra|Eduardo II|1|
+batalla-de-morgarten|Guerras entre suizos y Habsburgo|Confederación Suiza||Habsburgo|Leopoldo I de Austria|1|
+batalla-de-faughart|Campaña de los Bruce en Irlanda|Inglaterra|Juan de Bermingham|Escocia|Eduardo Bruce|1|
+batalla-de-boroughbridge|Guerra de los Despenser|Inglaterra|Andrew Harclay|Barones ingleses|Tomás de Lancaster|1|
+batalla-de-halidon-hill|Segunda guerra de independencia de Escocia|Inglaterra|Eduardo III|Escocia|Archibald Douglas|1|
+batalla-de-minatogawa|Guerras de las Cortes del Norte y del Sur|Corte del Norte|Ashikaga Takauji|Corte del Sur|Kusunoki Masashige + Nitta Yoshisada|1|
+batalla-de-laupen|Guerras entre suizos y Habsburgo|Berna + Confederación Suiza|Rudolf von Erlach|Friburgo||1|
+batalla-de-sluys|Guerra de los Cien Años|Inglaterra|Eduardo III|Francia|Hugues Quiéret + Nicolas Béhuchet|1|
+batalla-del-salado|Batalla del Estrecho|Castilla + Portugal|Alfonso XI + Alfonso IV de Portugal|Benimerines + Granada|Abu al-Hasan Ali + Yusuf I|1|
+batalla-de-crecy|Guerra de los Cien Años|Inglaterra|Eduardo III|Francia|Felipe VI|1|
+batalla-de-neville-s-cross|Segunda guerra de independencia de Escocia|Inglaterra|Ralph Neville + Henry Percy|Escocia|David II|1|
+sitio-de-calais|Guerra de los Cien Años|Inglaterra|Eduardo III|Francia|Jean de Vienne|1|
+toma-de-galipoli|Guerras otomano-bizantinas|Imperio otomano|Suleimán Bajá|Imperio bizantino||1|
+batalla-de-gallipoli-de-1354|Guerras otomano-bizantinas|Imperio otomano|Suleimán Bajá|Imperio bizantino||1|=toma-de-galipoli
+batalla-de-poitiers-1356|Guerra de los Cien Años|Inglaterra|Eduardo de Woodstock|Francia|Juan II|1|
+batalla-de-poitiers-de-1356|Guerra de los Cien Años|Inglaterra|Eduardo de Woodstock|Francia|Juan II|1|=batalla-de-poitiers-1356
+batalla-de-najera|Primera guerra civil castellana|Partidarios de Pedro I + Inglaterra|Pedro I de Castilla + Eduardo de Woodstock|Partidarios de Enrique de Trastámara + Francia|Enrique II de Castilla + Bertrand du Guesclin|1|
+batalla-de-montiel|Primera guerra civil castellana|Partidarios de Enrique de Trastámara + Francia|Enrique II de Castilla + Bertrand du Guesclin|Partidarios de Pedro I|Pedro I de Castilla|1|
+batalla-de-kulikovo|Guerras entre la Rus y la Horda de Oro|Moscú|Dmitri Donskói|Horda de Oro|Mamai|1|
+batalla-de-aljubarrota|Crisis portuguesa de 1383-1385|Portugal + Inglaterra|Juan I de Portugal + Nuno Álvares Pereira|Castilla + Francia|Juan I de Castilla|1|
+batalla-de-sempach|Guerras entre suizos y Habsburgo|Confederación Suiza||Habsburgo|Leopoldo III de Austria|1|
+batalla-de-otterburn|Guerras entre Inglaterra y Escocia|Escocia|James Douglas|Inglaterra|Henry Percy|1|
+batalla-de-nafels|Guerras entre suizos y Habsburgo|Glaris||Habsburgo||1|
+batalla-de-kosovo|Guerras serbo-otomanas|Imperio otomano|Murad I + Bayaceto I|Serbia|Lazar de Serbia|0|Murieron los dos soberanos. A la larga favoreció a los otomanos.
+batalla-del-terek|Guerra entre Tamerlán y Toqtamish|Imperio timúrida|Tamerlán|Horda de Oro|Toqtamish|1|
+batalla-de-nicopolis|Cruzada de Nicópolis|Imperio otomano + Serbia|Bayaceto I + Stefan Lazarević|Hungría + Borgoña + Francia|Segismundo de Hungría + Juan de Nevers|1|
+batalla-de-ankara|Invasión timúrida de Anatolia|Imperio timúrida|Tamerlán|Imperio otomano|Bayaceto I|1|
+batalla-de-shrewsbury|Rebelión de los Percy|Inglaterra|Enrique IV de Inglaterra|Casa de Percy|Henry Percy|1|
+batalla-de-grunwald|Guerra polaco-lituano-teutónica|Polonia + Lituania|Vladislao II Jagellón + Vitautas|Orden Teutónica|Ulrich von Jungingen|1|
+batalla-de-agincourt|Guerra de los Cien Años|Inglaterra|Enrique V de Inglaterra|Francia|Charles d'Albret + Boucicaut|1|
+batalla-de-vitkov|Guerras husitas|Husitas|Jan Žižka|Sacro Imperio|Segismundo de Hungría|1|
+batalla-de-verneuil|Guerra de los Cien Años|Inglaterra|Juan de Bedford|Francia + Escocia|Archibald Douglas|1|
+sitio-de-orleans|Guerra de los Cien Años|Francia|Juana de Arco + Jean de Dunois|Inglaterra||1|
+batalla-de-patay|Guerra de los Cien Años|Francia|La Hire + Jean Poton de Xaintrailles|Inglaterra|John Fastolf + John Talbot|1|
+batalla-de-varna|Cruzada de Varna|Imperio otomano|Murad II|Hungría + Polonia|Vladislao III + Juan Hunyadi|1|
+batalla-de-formigny|Guerra de los Cien Años|Francia|Conde de Clermont + Arturo de Richemont|Inglaterra|Thomas Kyriell|1|
+batalla-de-castillon|Guerra de los Cien Años|Francia|Jean Bureau|Inglaterra|John Talbot|1|
+caida-de-constantinopla|Guerras otomano-bizantinas|Imperio otomano|Mehmed II|Imperio bizantino|Constantino XI|1|
+batalla-de-st-albans|Guerra de las Dos Rosas|Casa de York|Ricardo de York + Richard Neville|Casa de Lancaster|Edmundo Beaufort|1|
+sitio-de-belgrado|Guerras otomano-húngaras|Hungría|Juan Hunyadi + Juan de Capistrano|Imperio otomano|Mehmed II|1|
+batalla-de-blore-heath|Guerra de las Dos Rosas|Casa de York|Conde de Salisbury|Casa de Lancaster|James Tuchet|1|
+batalla-de-northampton|Guerra de las Dos Rosas|Casa de York|Richard Neville + Eduardo IV|Casa de Lancaster|Humphrey Stafford|1|
+batalla-de-wakefield|Guerra de las Dos Rosas|Casa de Lancaster|Henry Beaufort|Casa de York|Ricardo de York|1|
+batalla-de-mortimer-s-cross|Guerra de las Dos Rosas|Casa de York|Eduardo IV|Casa de Lancaster|Jasper Tudor|1|
+batalla-de-towton|Guerra de las Dos Rosas|Casa de York|Eduardo IV|Casa de Lancaster|Henry Beaufort|1|
+batalla-de-edgecote-moor|Guerra de las Dos Rosas|Partidarios de Warwick||Casa de York|William Herbert|1|
+batalla-de-barnet|Guerra de las Dos Rosas|Casa de York|Eduardo IV|Casa de Lancaster|Richard Neville|1|
+batalla-de-tewkesbury|Guerra de las Dos Rosas|Casa de York|Eduardo IV|Casa de Lancaster|Edmund Beaufort|1|
+batalla-de-vaslui|Guerras moldavo-otomanas|Moldavia|Esteban el Grande|Imperio otomano|Hadım Suleimán Bajá|1|
+batalla-de-toro|Guerra de sucesión castellana|Partidarios de Isabel|Fernando el Católico|Partidarios de Juana + Portugal|Alfonso V de Portugal + Juan II de Portugal|0|Militarmente dudosa, pero políticamente favorable a Isabel y Fernando.
+batalla-de-nancy|Guerras de Borgoña|Lorena + Confederación Suiza|Renato II de Lorena|Borgoña|Carlos el Temerario|1|
+batalla-de-bosworth|Guerra de las Dos Rosas|Casa de Tudor|Enrique VII|Casa de York|Ricardo III|1|
+batalla-de-kosovo-1448|Guerras otomano-húngaras|Imperio otomano|Murad II|Hungría|Juan Hunyadi|1|
+segunda-batalla-de-kosovo|Guerras otomano-húngaras|Imperio otomano|Murad II|Hungría|Juan Hunyadi|1|=batalla-de-kosovo-1448

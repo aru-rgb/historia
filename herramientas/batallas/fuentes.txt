@@ -1,0 +1,956 @@
+# ficha | fuente | referencia | nombre en la fuente | lat | lon | guerra en la fuente (en inglés)
+batalla-de-lade|Wikidata|Q427565|Battle of Lade|37.55|27.1|Ionian Revolt
+batalla-de-maraton|Wikidata|Q31900|Battle of Marathon|38.1181|23.9783|First Persian invasion of Greece
+batalla-de-artemisio|Wikidata|Q747679|Battle of Artemisium|39.0527|23.3178|Greco-Persian Wars
+batalla-de-himera|Wikidata|Q1138660|Battle of Himera|37.9717|13.8114|First Sicilian War
+batalla-de-salamina|Wikidata|Q178850|Battle of Salamis|37.9514|23.5667|Second Persian invasion of Greece
+batalla-de-las-termopilas|Wikidata|Q131969|Battle of Thermopylae|38.7958|22.5369|Second Persian invasion of Greece
+batalla-de-platea|Wikidata|Q204636|Battle of Plataea|38.24|23.318|Greco-Persian Wars
+batalla-de-cumas-474-a-c|Wikidata|Q1892581|Battle of Cumae|40.8486|14.0536|
+batalla-de-soissons|Wikidata|Q39154|Battle of Soissons|49.3817|3.3236|Frankish conquest of Gaul
+batalla-de-tolbiac|Wikidata|Q264737|Battle of Tolbiac|50.6753|6.6011|Frankish expansion
+batalla-de-mons-badonicus|Wikidata|Q595320|Battle of Badon|51.38|-2.36|Anglo-Saxon settlement of England
+batalla-de-vouille|Wikidata|Q851504|Battle of Vouille|46.5833|0.3333|Franco-Visigothic Wars
+batalla-de-dara|Wikidata|Q385604|Battle of Dara|37.18|40.955|Iberian War
+batalla-de-callinicum|Wikidata|Q1265750|Battle of Callinicum|35.95|39.0167|Iberian War
+batalla-de-calinico|Wikidata|Q1265750|Battle of Callinicum|35.95|39.0167|Iberian War
+batalla-de-ad-decimum|Wikidata|Q1127353|Battle of Ad Decimum|36.75|10.3333|Vandalic War
+batalla-de-tricamarum|Wikidata|Q598261|Battle of Tricamarum|36.85|10.3167|Vandalic War
+batalla-de-torrevicente|Wikidata|Q4872578|Battle of Torrevicente|41.3333|-2.9333|Reconquista
+batalla-de-peshawar-1001|Wikidata|Q4872019|Battle of Peshawar|34.0144|71.5675|Ghaznavid campaigns in India
+batalla-de-calatanazor|Wikidata|Q1807089|Battle of Calatañazor|41.7|-2.8167|Reconquista
+batalla-de-clontarf|Wikidata|Q868027|Battle of Clontarf|53.365|-6.1975|
+batalla-de-assandun|Wikidata|Q1704268|Battle of Assandun|51.6028|0.6948|Viking activity in the British Isles
+batalla-de-nesjar|Wikidata|Q1288012|Battle of Nesjar|58.9916|9.8272|
+batalla-de-fornovo|Wikidata|Q764793|Battle of Fornovo|44.6833|10.1|Italian War of 1494–1495
+batalla-de-trafalgar|Wikidata|Q171416|Battle of Trafalgar|36.25|-6.2|Trafalgar Campaign
+batalla-de-austerlitz|Wikidata|Q134114|Battle of Austerlitz|49.1281|16.7625|War of the Third Coalition
+batalla-de-waterloo|Wikidata|Q48314|Battle of Waterloo|50.6781|4.4122|Waterloo Campaign
+batalla-de-valmy|Wikidata|Q4411|Battle of Valmy|49.0803|4.7672|War of the First Coalition
+batalla-de-las-piramides|Wikidata|Q332543|Battle of the Pyramids|30.0833|31.2|Napoleonic Wars
+batalla-del-nilo|Wikidata|Q243979|Battle of the Nile|31.3333|30.1167|French invasion of Egypt and Syria
+batalla-de-marengo|Wikidata|Q273011|Battle of Marengo|44.8833|8.6833|Napoleonic Wars
+batalla-de-jena|Wikidata|Q154426|Battle of Jena–Auerstedt|50.95|11.575|Napoleonic Wars
+batalla-de-eylau|Wikidata|Q331347|Battle of Eylau|54.4|20.6333|Napoleonic Wars
+batalla-de-friedland|Wikidata|Q241108|Battle of Friedland|54.45|21.0167|Napoleonic Wars
+batalla-de-bailen|Wikidata|Q1364346|Battle of Bailén|38.1|-3.8|Peninsular War
+batalla-de-wagram|Wikidata|Q467777|Battle of Wagram|48.2956|16.5578|War of the Fifth Coalition
+batalla-de-arapiles|Wikidata|Q708580|Battle of Salamanca|40.8892|-5.6247|Peninsular War
+batalla-de-borodino|Wikidata|Q184320|Battle of Borodino|55.5167|35.8167|French invasion of Russia
+batalla-de-vitoria|Wikidata|Q276059|Battle of Vitoria|42.85|-2.6833|Peninsular War
+batalla-de-leipzig|Wikidata|Q151005|Battle of Leipzig|51.3122|12.4133|German campaign of 1813
+batalla-de-maipu|Wikidata|Q1073849|Battle of Maipú|-33.5011|-70.7719|Chilean War of Independence
+batalla-de-boyaca|Wikidata|Q1150410|Battle of Boyacá|5.45|-73.4292|Colombian War of Independence
+batalla-de-carabobo|Wikidata|Q388210|Battle of Carabobo|10.0045|-68.1657|Venezuelan War of Independence
+batalla-de-ayacucho|Wikidata|Q934157|Battle of Ayacucho|-13.0425|-74.1317|Peruvian War of Independence
+batalla-de-navarino|Wikidata|Q238440|Battle of Navarino|36.9358|21.6878|Greek War of Independence
+batalla-de-el-alamo|Wikidata|Q235344|Battle of the Alamo|29.4256|-98.4861|Texas Revolution
+carga-de-la-brigada-ligera|Wikidata|Q757870|Charge of the Light Brigade|44.5378|33.6242|Battle of Balaclava
+batalla-de-antietam|Wikidata|Q719252|Battle of Antietam|39.4733|-77.7447|American Civil War
+batalla-de-gettysburg|Wikidata|Q905574|Battle of Gettysburg, Second Day|39.8112|-77.2249|American Civil War
+batalla-de-puebla|Wikidata|Q1061228|Battle of Puebla|19.05|-98.2078|Second French intervention in Mexico
+batalla-de-sadowa|Wikidata|Q154942|Battle of Königgrätz|50.21|15.83|Austro-Prussian War
+batalla-de-sedan|Wikidata|Q156681|Battle of Sedan|49.7|4.9444|Franco-Prussian War
+batalla-de-arcole|Wikidata|Q776609|Battle of the Bridge of Arcole|45.3572|11.2775|French Revolution
+batalla-de-rivoli|Wikidata|Q1069936|Battle of Rivoli|45.5667|10.8167|French Revolutionary Wars
+batalla-de-hohenlinden|Wikidata|Q705813|Battle of Hohenlinden|48.1597|11.9979|War of the Second Coalition
+batalla-de-jena-auerstedt|Wikidata|Q154426|Battle of Jena–Auerstedt|50.95|11.575|Napoleonic Wars
+batalla-de-talavera|Wikidata|Q169023|Battle of Talavera|39.9667|-4.8333|Peninsular War
+batalla-de-ligny|Wikidata|Q855429|Battle of Ligny|50.5122|4.575|Hundred Days
+sitio-de-sebastopol|Wikidata|Q815216|Siege of Sevastopol|44.617|33.517|Crimean War
+batalla-de-solferino|Wikidata|Q324916|Battle of Solferino|45.3672|10.5664|Second Italian War of Independence
+batalla-de-magenta|Wikidata|Q681430|Battle of Magenta|45.4561|8.8019|Second Italian War of Independence
+batalla-de-pichincha|Wikidata|Q1402751|Battle of Pichincha|-0.2191|-78.5273|Ecuadorian War of Independence
+batalla-de-junin|Wikidata|Q1508820|Battle of Junín|-11.2148|-75.9738|Peruvian War of Independence
+batalla-de-chacabuco|Wikidata|Q1425658|Battle of Chacabuco|-32.9931|-70.6839|Argentine War of Independence
+batalla-de-san-jacinto|Wikidata|Q841278|Battle of San Jacinto|29.7493|-95.0814|Texas Revolution
+batalla-de-bull-run|Wikidata|Q221469|First Battle of Bull Run|38.815|-77.5225|Eastern theater of the American Civil War
+batalla-de-shiloh|Wikidata|Q943277|Battle of Shiloh|35.1507|-88.3218|Western theater of the American Civil War
+batalla-de-vicksburg|Wikidata|Q1066253|Siege of Vicksburg|32.3436|-90.8511|American Civil War
+batalla-de-blood-river|Wikidata|Q1392699|Battle of Blood River|-28.1053|30.5417|Great Trek
+batalla-de-little-bighorn|Wikidata|Q205422|Battle of the Little Bighorn|45.565|-107.4289|Great Sioux War of 1876
+batalla-de-isandlwana|Wikidata|Q747589|Battle of Isandlwana|-28.3564|30.6525|Anglo-Zulu War
+batalla-de-rorke-s-drift|Wikidata|Q1123353|Battle of Rorke's Drift|-28.358|30.5366|Anglo-Zulu War
+batalla-de-adua|Wikidata|Q302519|Battle of Adwa|14.0189|38.9733|First Italo-Ethiopian War
+batalla-de-cavite|Wikidata|Q528550|Battle of Manila Bay|14.49|120.93|Spanish–American War
+batalla-de-santiago-de-cuba|Wikidata|Q1999889|Battle of Santiago de Cuba|19.96|-75.875|Spanish-American War
+batalla-de-omdurman|Wikidata|Q1137302|Battle of Omdurman|15.7519|32.5201|Mahdist War
+batalla-de-mukden|Wikidata|Q384091|Battle of Mukden|41.7833|123.4333|Russo-Japanese War
+batalla-del-rio-yalu|Wikidata|Q2273445|Battle of Yalu River|40.1915|124.5258|Russo-Japanese War
+batalla-de-iquique|Wikidata|Q472672|Battle of Iquique|-20.2016|-70.1559|War of the Pacific
+batalla-de-las-fronteras|Wikidata|Q687572|Battle of the Frontiers|49|6|Western Front
+batalla-de-tannenberg|Wikidata|Q153858|Battle of Tannenberg|53.75|20.5|World War I
+batalla-de-tannenberg-1914|Wikidata|Q153858|Battle of Tannenberg|53.75|20.5|World War I
+batalla-del-marne|Wikidata|Q190712|First Battle of the Marne|49.0167|3.3833|Western Front
+primera-batalla-del-marne|CDB90|270 Q190712|First Battle of the Marne|49.01667|3.38333|World War I of 1914-1918
+batalla-de-los-lagos-masurianos|Wikidata|Q660655|First Battle of the Masurian Lakes|54|22|World War I
+batalla-de-galipoli|Wikidata|Q12297894|Battle of Hill 60 (Gallipoli)|40.2726|26.2931|Gallipoli Campaign
+segunda-batalla-de-ypres|Wikidata|Q233219|Second Battle of Ypres|50.8994|2.9406|Western Front
+batallas-del-isonzo|Wikidata|Q1187309|Eighth Battle of the Isonzo|45.933|13.616|Battles of the Isonzo
+batalla-de-verdun|Wikidata|Q130847|Battle of Verdun|49.2081|5.4219|World War I
+batalla-de-jutlandia|Wikidata|Q7033578|Night action at the Battle of Jutland|56.7|5.9|World War I
+batalla-del-somme|CDB90|304 Q132568|Battle of the Somme|50.01556|2.6975|World War I of 1914-1918
+batalla-de-passchendaele|CDB90|319 Q426227|Battle of Passchendaele|50.90028|3.02111|World War I of 1914-1918
+batalla-de-caporetto|CDB90|324 Q242644|Battle of Caporetto|46.21444|13.6425|World War I of 1914-1918
+batalla-de-madrid|Wikidata|Q685062|Siege of Madrid|40.4189|-3.6919|Spanish Civil War
+batalla-de-jarama|Wikidata|Q3956|Battle of Jarama|40.2179|-3.504|Spanish Civil War
+batalla-del-jarama|Wikidata|Q3956|Battle of Jarama|40.2179|-3.504|Spanish Civil War
+batalla-de-brunete|Wikidata|Q2060419|Battle of Brunete|40.4|-3.9833|Spanish Civil War
+batalla-de-belchite|Wikidata|Q1259700|Battle of Belchite|41.3|-0.75|Spanish Civil War
+batalla-de-teruel|Wikidata|Q1467456|Battle of Teruel|40.35|-1.1|Spanish Civil War
+batalla-del-ebro|Wikidata|Q1280119|Battle of the Ebro|41.1639|0.475|Spanish Civil War
+batalla-de-megido-de-1918|Wikidata|Q199371|Battle of Megiddo|32.4|34.883|Sinai and Palestine Campaign
+ataque-a-pearl-harbor|Wikidata|Q52418|Attack on Pearl Harbor|21.365|-157.95|South-East Asian theater of World War II
+desastre-de-annual|Wikidata|Q1138460|Battle of Annual|35.12|-3.5833|Rif War
+batalla-de-stalingrado|Wikidata|Q38789|Battle of Stalingrad|48.715|44.5325|Eastern Front
+batalla-de-guadalcanal|Wikidata|Q696438|Naval Battle of Guadalcanal|-9.1861|159.895|Pacific War
+batalla-de-el-alamein|Wikidata|Q153376|Second Battle of El Alamein|30.8414|28.9428|Western Desert campaign
+batalla-de-kursk|Wikidata|Q130861|Battle of Kursk|51.7|36.1|World War II
+batalla-de-montecassino|Wikidata|Q335288|Battle of Monte Cassino|41.49|13.8139|Italian Campaign
+desembarco-de-normandia|Wikidata|Q16470|Normandy landings|49.34|-0.6|Invasion of Normandy
+batalla-del-golfo-de-leyte|Wikidata|Q308999|Battle of Leyte Gulf|10.37|125.355|World War II
+batalla-de-iwo-jima|Wikidata|Q180182|Battle of Iwo Jima|24.78|141.32|Volcano and Ryukyu Islands campaign
+batalla-de-okinawa|Wikidata|Q192660|Battle of Okinawa|26.5|128|World War II
+batalla-de-berlin|Wikidata|Q154182|Battle of Berlin|52.5186|13.3761|Eastern Front
+batalla-de-dien-bien-phu|Wikidata|Q604897|Battle of Dien Bien Phu|21.3869|103.0156|First Indochina War
+batalla-de-inchon|Wikidata|Q483039|Battle of Inchon|37.4761|126.6028|Korean War
+caida-de-saigon|Wikidata|Q482456|Fall of Saigon|10.7781|106.6961|Vietnam War
+batalla-de-megido|Wikidata|Q733364|Battle of Megiddo|32.5853|35.1844|Egyptian New Kingdom expansion
+batalla-de-qadesh|Wikidata|Q203729|Battle of Kadesh|34.5555|36.498|Egyptian-Hittite conflicts
+batalla-del-valle-de-tollense|Wikidata|Q25517452|Battle of the Tollense River|53.7432|13.3108|
+batalla-de-qarqar|Wikidata|Q849474|Battle of Qarqar|35.7426|36.3305|Assyrian conquest of Aram
+sitio-de-jerusalen-de-701-a-c|Wikidata|Q1267122|Assyrian siege of Jerusalem|31.7683|35.2137|Sennacherib's campaign in the Levant
+batalla-de-changshao|Wikidata|Q15908564|Battle of Changshao|36.3739|117.721|
+saqueo-de-susa|Wikidata|Q4872472|Battle of Susa|32.1892|48.2578|Assyrian conquest of Persia
+batalla-de-chengpu|Wikidata|Q2313318|Battle of Chengpu|34.6711|114.529|Spring and Autumn period
+batalla-de-arrapha|Wikidata|Q4870346|Battle of Arrapha|35.4667|44.3167|
+caida-de-ninive|Wikidata|Q612286|Fall of Nineveh|36.3594|43.1528|Medo-Babylonian conquest of the Assyrian Empire
+batalla-de-meguido-609-a-c|Wikidata|Q913818|Battle of Megiddo|32.5833|35.1833|Egyptian-Judean conflict
+batalla-de-carquemis|Wikidata|Q633560|Battle of Carchemish|36.8297|38.015|Ancient Egypt
+batalla-de-hamat-605-a-c|Wikidata|Q2401276|Battle of Hamath|35.1333|36.75|
+batalla-de-bi|Wikidata|Q1288667|Battle of Bi|34.7878|113.3919|
+batalla-de-pteria|Wikidata|Q1568965|Battle of Pteria|39.9167|35.3333|Cyrus the Great
+batalla-de-opis|Wikidata|Q3434300|Battle of Opis|33.1814|44.7|Cyrus the Great
+batalla-de-pelusio|Wikidata|Q544239|Battle of Pelusium|31.0416|32.5451|First Achaemenid conquest of Egypt
+batalla-del-monte-algido|Wikidata|Q2705449|Battle of Mount Algidus|41.7231|12.7694|Roman expansion in Italy
+batalla-de-tanagra|Wikidata|Q1187461|Battle of Tanagra|38.3167|23.5333|
+batalla-de-coronea-447-a-c|Wikidata|Q930550|Battle of Coronea|38.35|22.9667|First Peloponnesian War
+asedio-de-potidea|Wikidata|Q1356189|Battle of Potidaea|40.1937|23.3278|Peloponnesian War
+batalla-de-naupacto|Wikidata|Q608021|Battle of Naupactus|38.3914|21.8297|Peloponnesian War
+asedio-de-platea|Wikidata|Q11908757|Battle of Plataea|38.2167|23.2667|Peloponnesian War
+batalla-de-olpas|Wikidata|Q617924|Battle of Olpae|38.95|21.1498|Archidamian War
+batalla-de-esfacteria|Wikidata|Q176416|Battle of Sphacteria|36.9301|21.6657|Peloponnesian War
+batalla-de-pilos|Wikidata|Q670128|Battle of Pylos|36.9167|21.7|Peloponnesian War
+batalla-de-delio|Wikidata|Q1424844|Battle of Delium|38.3481|23.6492|Peloponnesian War
+batalla-de-anfipolis|Wikidata|Q637544|Battle of Amphipolis|40.8237|23.847|Archidamian War
+batalla-de-mantinea-418-a-c|Wikidata|Q1362053|Battle of Mantinea|37.6|22.4|Peloponnesian War
+batalla-de-cinosema|Wikidata|Q2119676|Battle of Cynossema|40.1424|26.3878|Peloponnesian War
+batalla-de-himera-409-a-c|Wikidata|Q1287213|Battle of Himera|37.9833|13.7|Greco-Carthaginian War
+batalla-de-las-arginusas|Wikidata|Q389257|Battle of Arginusae|39.0333|26.8|Decelean War
+batalla-de-egospotamos|Wikidata|Q866862|Battle of Aegospotami|40.25|26.55|Decelean War
+batalla-de-muniquia|Wikidata|Q4871830|Battle of Munichia|37.941|23.656|Phyle Campaign
+batalla-de-cunaxa|Wikidata|Q431205|Battle of Cunaxa|33.325|44.08|the Ten Thousand
+batalla-de-catana-397-a-c|Wikidata|Q4269619|Battle of Catana|37.5028|15.0872|Second Greco-Carthaginian War
+batalla-de-haliarto|Wikidata|Q2118879|Battle of Haliartus|38.3792|23.0878|Corinthian War
+batalla-de-sardes-395-a-c|Wikidata|Q28669027|Battle of Sardis|38.4883|28.0403|Spartan–Persian War
+batalla-de-cnido|Wikidata|Q1151812|Battle of Cnidus|36.6858|27.375|Spartan–Persian War
+batalla-de-coronea-394-a-c|Wikidata|Q733113|Battle of Coronea|38.35|22.9667|Corinthian War
+batalla-de-nemea|Wikidata|Q1671704|Battle of Nemea|37.8089|22.7103|Corinthian War
+batalla-de-naxos-376-a-c|Wikidata|Q1887701|Battle of Naxos|37.1068|25.3756|Boeotian War
+batalla-de-tegira|Wikidata|Q174253|Battle of Tegyra|38.5342|22.9577|Boeotian War
+batalla-de-leuctra|Wikidata|Q461599|Battle of Leuctra|38.2656|23.1667|Boeotian War
+batalla-de-mantinea|Wikidata|Q233399|Battle of Mantinea|37.6|22.4|Theban hegemony
+batalla-de-suessula|Wikidata|Q853635|Battle of Suessula|40.9833|14.4|First War of the Samnites
+batalla-de-maling|Wikidata|Q2005185|Battle of Maling|35.8858|115.3975|Warring States period
+batalla-de-queronea|Wikidata|Q200716|Battle of Chaeronea|38.495|22.8475|Fourth Sacred War
+batalla-del-granico|Wikidata|Q192938|Battle of the Granicus|40.2281|27.2422|Wars of Alexander the Great
+batalla-de-issos|Wikidata|Q201526|Battle of Issus|36.8379|36.2111|Wars of Alexander the Great
+batalla-de-gaugamela|Wikidata|Q179670|Battle of Gaugamela|36.36|43.25|Wars of Alexander the Great
+batalla-de-gaugamela-prologo-cruce-del-tigris|Wikidata|Q179670|Battle of Gaugamela|36.36|43.25|Wars of Alexander the Great
+batalla-de-megalopolis|Wikidata|Q223220|Battle of Megalopolis|37.4011|22.1422|War of Agis
+batalla-de-las-puertas-persas|Wikidata|Q112016|Battle of the Persian Gate on the Mountain|30.7083|51.5986|Wars of Alexander the Great
+batalla-del-jaxartes|Wikidata|Q123215|Battle of Jaxartes|40.2833|69.6167|Wars of Alexander the Great
+batalla-del-hidaspes|Wikidata|Q213074|Battle of the Hydaspes|32.8278|73.6389|Indian campaign of Alexander the Great
+batalla-de-amorgos|Wikidata|Q2265548|Battle of Amorgos|36.5|25.54|Lamian War
+batalla-de-cranon|Wikidata|Q1429804|Battle of Crannon|39.5167|22.35|Lamian War
+batalla-del-helesponto-321-a-c|Wikidata|Q1720307|Battle of the Hellespont|40|28|First War of the Diadochi
+batalla-de-paraitacene|Wikidata|Q1407018|Battle of Paraitacene|32.6333|51.65|Second War of the Diadochi
+batalla-de-gabiene|Wikidata|Q954968|Battle of Gabiene|31.7772|51.8016|Second War of the Diadochi
+batalla-de-gaza-312-a-c|Wikidata|Q1231054|Battle of Gaza|31.5167|34.45|Third War of the Diadochi
+batalla-del-rio-himeras-311-a-c|Wikidata|Q1754459|Battle of Himera|37.0667|15.3|Third Greco-Carthaginian War
+batalla-de-salamina-de-chipre|Wikidata|Q1247317|Battle of Salamis|35.1667|33.9167|Wars of the Diadochi
+batalla-de-ipsos|Wikidata|Q319124|Battle of Ipsus|38.95|30.99|Fourth War of the Diadochi
+batalla-de-yique|Wikidata|Q1291237|Battle of Yique|34.5556|112.4697|
+batalla-del-lago-vadimon|Wikidata|Q1482311|Battle of Lake Vadimo|42.484|12.323|Roman-Etruscan Wars
+batalla-de-corupedio|Wikidata|Q47299|Battle of Corupedium|38.5465|27.6178|Wars of the Diadochi
+batalla-del-estrecho-de-mesina|Wikidata|Q4873050|Battle of the Strait of Messina|38.2458|15.6325|Pyrrhic War
+batalla-de-argos-272-a-c|Wikidata|Q96373234|Battle of Argos|37.6167|22.7167|Pyrrhus' invasion of the Peloponnese
+batalla-de-mesina-264-a-c|Wikidata|Q2478491|Battle of Messana|38.18|15.5614|First Punic War
+batalla-de-cos|Wikidata|Q3235767|Battle of Cos|36.85|27.2333|Chremonidean War
+batalla-de-changping|Wikidata|Q1195760|Battle of Changping|35.7981|112.9239|Warring States period
+batalla-del-bagradas-255-a-c|Wikidata|Q6891|Battle of Bagradas|36.7975|10.1659|First Punic War
+batalla-del-rio-bagradas-240-a-c|Wikidata|Q2888088|Battle of the Bagradas River|37.11|10.13|Mercenary War
+batalla-de-geronium|Wikidata|Q1974201|Battle of Geronium|41.7618|14.7334|Second Punic War
+batalla-de-rafia|Wikidata|Q630781|Battle of Raphia|31.2886|34.2519|Fourth Syrian War
+batalla-de-la-silva-litana|Wikidata|Q3636293|Battle of Silva Litana|44.4092|11.0917|Second Punic War
+batalla-de-nola|Wikidata|Q925828|Battle of Nola|40.9261|14.5275|Second Punic War
+batalla-de-beneventum-214-a-c|Wikidata|Q1362016|Battle of Beneventum|41.1333|14.7833|Second Punic War
+toma-de-tarento-por-anibal|Wikidata|Q1362023|First Battle of Tarentum|40.4667|17.2333|Second Punic War
+asedio-de-capua|Wikidata|Q427853|Battle of Capua|41.0833|14.25|Second Punic War
+batalla-de-julu|Wikidata|Q3270429|Battle of Julu|37.0667|114.4833|Chu–Han Contention
+batalla-de-mantinea-207-a-c|Wikidata|Q2330778|Battle of Mantinea|37.6|22.4|First Macedonian War
+batalla-de-pengcheng|Wikidata|Q847402|Battle of Pengcheng|34.2667|117.1667|Chu–Han Contention
+batalla-de-cirta-203-a-c|Wikidata|Q1660792|Battle of Cirta|36.3675|6.6119|Second Punic War
+batalla-de-utica|Wikidata|Q2888065|Battle of Utica|37.0565|10.0623|Second Punic War
+batalla-de-gaixia|Wikidata|Q1349891|Battle of Gaixia|33.3278|117.5511|Chu–Han Contention
+batalla-de-lade-201-a-c|Wikidata|Q932326|Battle of Lade|37.5302|27.2784|Cretan War of 205-200 BCE
+batalla-del-panio|Wikidata|Q1389951|Battle of Panium|33.2472|35.6958|Fifth Syrian War
+batalla-de-emporiae|Wikidata|Q11908712|Batlle of Emporion|42.1333|3.1167|Iberian revolt
+batalla-de-bet-horon|Wikidata|Q1268339|Battle of Beth Horon|31.8855|35.1154|Maccabean Revolt
+batalla-de-emaus|Wikidata|Q1268317|Battle of Emmaus|31.8393|34.9895|Maccabean Revolt
+batalla-de-beth-zecharia|Wikidata|Q1268349|Battle of Beth Zechariah|31.664|35.1232|Maccabean Revolt
+batalla-de-elasa|Wikidata|Q1281077|Battle of Elasa|31.8761|35.2083|Maccabean Revolt
+batalla-de-mayi|Wikidata|Q722331|Battle of Mayi|39.335|112.434|Han–Xiongnu Wars
+batalla-de-verona-312|Wikidata|Q1547153|Battle of Verona|45.4333|10.9833|
+batalla-de-adrianopolis-324|Wikidata|Q767848|Battle of Adrianople (324)|41.67|26.525|Civil Wars of the Tetrarchy
+batalla-de-tagina|Wikidata|Q769358|Battle of Taginae|43.2333|12.7833|Gothic War of 535–554
+batalla-de-mons-lactarius|Wikidata|Q1137764|Battle of Mons Lactarius|40.65|14.5|Gothic War of 535–554
+batalla-del-volturno|Wikidata|Q1458166|Battle of the Volturnus|41.0917|14.0567|Gothic War of 535–554
+batalla-de-viminacio|Wikidata|Q1504536|Battles of Viminacium|44.7119|21.1689|Maurice's Balkan campaigns
+batalla-de-catraeth|Wikidata|Q3403266|Battle of Catraeth|54.3774|-1.6301|
+asedio-de-tesalonica-por-los-eslavos|Wikidata|Q4337451|Siege of Thessalonica|40.6333|22.95|Slavic invasion of the Balkans
+batalla-de-chester|Wikidata|Q2575044|Battle of Chester|53.1675|-2.8856|Anglo-Saxon settlement of England
+batalla-de-huoyi|Wikidata|Q4871255|Battle of Huoyi|36.57|111.75|Transition from Sui to Tang
+batalla-de-hulao|Wikidata|Q4871254|Battle of Hulao|34.8436|113.2064|Transition from Sui to Tang
+batalla-de-badr|Wikidata|Q486124|Battle of Badr|23.7333|38.7667|Muslim–Quraysh War
+batalla-de-uhud|Wikidata|Q488278|Battle of Uhud|24.5033|39.6117|Muslim–Quraysh War
+asedio-de-constantinopla-626|Wikidata|Q312268|Siege of Constantinople|41.0122|28.976|Byzantine–Sassanid War of 602–628
+sitio-de-constantinopla-de-626|Wikidata|Q312268|Siege of Constantinople|41.0122|28.976|Byzantine–Sassanid War of 602–628
+batalla-de-ninive|Wikidata|Q755966|Battle of Nineveh|36.3594|43.1528|Byzantine–Sassanid War of 602–628
+batalla-de-jaybar|Wikidata|Q565661|Battle of Khaybar|25.6986|39.2925|battles of Muhammad
+batalla-de-mu-ta|Wikidata|Q1639459|Battle of Mu'tah|31.0333|35.6972|Arab–Byzantine wars
+batalla-de-mu-tah|Wikidata|Q1639459|Battle of Mu'tah|31.0333|35.6972|Arab–Byzantine wars
+batalla-de-hunayn|Wikidata|Q2300090|Battle of Hunayn|21.5166|40.042|battles of Muhammad
+batalla-de-yamama|Wikidata|Q2456292|Battle of Yamama|24.8867|46.4567|Ridda Wars
+batalla-de-hatfield-chase|Wikidata|Q1758473|Battle of Hatfield Chase|53.585|-0.926|
+batalla-de-ajnadayn|Wikidata|Q888904|Battle of Ajnadayn|31.6833|34.95|Muslim conquest of the Levant
+batalla-de-heavenfield|Wikidata|Q956923|Battle of Heavenfield|55.02|-2.1|
+toma-de-damasco-634|Wikidata|Q639827|Siege of Damascus|33.5131|36.2919|Muslim conquest of the Levant
+toma-de-damasco-por-los-arabes|Wikidata|Q639827|Siege of Damascus|33.5131|36.2919|Muslim conquest of the Levant
+batalla-de-qadisiya|Wikidata|Q836844|Battle of al-Qadisiyyah|31.5833|44.5|Muslim conquest of Persia
+batalla-de-al-qadisiyya|Wikidata|Q836844|Battle of al-Qadisiyyah|31.5833|44.5|Muslim conquest of Persia
+batalla-de-jalula|Wikidata|Q2700721|Battle of Jalula|34.2833|45.1667|Muslim conquest of Persia
+batalla-de-heliopolis|Wikidata|Q2237576|Battle of Heliopolis|30.1294|31.2889|Arab conquest of Egypt
+batalla-de-maserfield|Wikidata|Q1818410|Battle of Maserfield|52.86|-3.054|
+asedio-de-ansi|Wikidata|Q12605729|Siege of Ansi|40.7811|122.7783|First campaign in the Goguryeo–Tang War
+batalla-de-ansi|Wikidata|Q12605729|Siege of Ansi|40.7811|122.7783|First campaign in the Goguryeo–Tang War
+asedio-de-dongola-652|Wikidata|Q7443083|Second battle of Dongola|18.2231|30.7439|Muslim conquests
+batalla-de-dongola-652|Wikidata|Q7443083|Second battle of Dongola|18.2231|30.7439|Muslim conquests
+batalla-del-camello|Wikidata|Q1133574|Battle of the Camel|30.5|47.8167|First Fitna
+batalla-de-siffin|Wikidata|Q735876|Battle of Siffin|35.95|39.0167|First Fitna
+batalla-de-nahrawan|Wikidata|Q2484843|Battle of Nahrawan|34.5214|43.7842|First Fitna
+batalla-de-baekgang|Wikidata|Q608727|Battle of Baekgang|36|126.667|Baekje revival movements
+batalla-de-kerbala|Wikidata|Q626058|Battle of Karbala|32.6153|44.0314|Second Fitna
+batalla-de-vescera|Wikidata|Q2237785|Battle of Vescera|34.8333|5.7333|Muslim conquest of the Maghreb
+batalla-de-marj-rahit|Wikidata|Q2281774|Battle of Marj al-Rahit|33.5839|36.4617|Second Fitna
+batalla-de-dun-nechtain|Wikidata|Q961243|Battle of Dun Nechtain|56.63|-2.8|
+batalla-de-nechtansmere|Wikidata|Q961243|Battle of Dun Nechtain|56.63|-2.8|
+batalla-de-tertry|Wikidata|Q784296|Battle of Tertry|49.8631|3.9694|Frankish succession disputes
+toma-de-cartago-698|Wikidata|Q1478970|Battle of Carthage|36.8528|10.3233|Muslim conquest of the Maghreb
+batalla-de-guadalete|Wikidata|Q504172|Battle of Guadalete|36.6|-6.2167|Umayyad conquest of Hispania
+batalla-de-aror|Wikidata|Q122382759|Battle of Aror|27.65|68.9833|Umayyad conquest of Sindh
+batalla-de-vincy|Wikidata|Q1784832|Battle of Vicy|50.0953|3.2403|
+asedio-arabe-de-constantinopla-717-718|Wikidata|Q27900|Siege of Constantinople|41.0125|28.975|Arab–Byzantine wars
+sitio-de-constantinopla-de-717-718|Wikidata|Q27900|Siege of Constantinople|41.0125|28.975|Arab–Byzantine wars
+batalla-de-tolosa-721|Wikidata|Q652320|Battle of Toulouse|43.6|1.45|Umayyad invasion of Gaul
+batalla-del-rio-berre|Wikidata|Q1508114|Battle of the River Berre|43.0506|2.9242|Muslim conquests
+batalla-del-zab|Wikidata|Q289492|Battle of the Zab|35.9911|43.3436|Abbasid Revolution
+batalla-de-stiklestad|Wikidata|Q830878|Battle of Stiklestad|63.7967|11.5667|Norwegian succession conflict
+batalla-de-tamaron|Wikidata|Q3544388|Battle of Tamarón|42.2103|-4.3952|
+batalla-de-dandanaqan|Wikidata|Q26493|Battle of Dandanaqan|37.3919|61.3454|Seljuk–Ghaznavid Wars
+batalla-de-ostrovo|Wikidata|Q2712298|Battle of Ostrovo|40.8|21.8333|Uprising of Peter Delyan
+batalla-de-kapetron|Wikidata|Q2628015|Battle of Kapetron|39.9797|41.6756|Byzantine–Seljuq Wars
+batalla-de-civitate|Wikidata|Q61100|Battle of Civitate|41.7333|15.2667|Norman conquest of southern Italy
+batalla-de-atapuerca|Wikidata|Q1219645|Battle of Atapuerca|42.35|-3.5167|
+batalla-de-graus|Wikidata|Q1187406|Battle of Graus|42.1833|0.3333|Reconquista
+batalla-de-fulford|Wikidata|Q1113659|Battle of Fulford|53.9325|-1.0708|Viking activity in the British Isles
+batalla-de-hastings|Wikidata|Q83224|Battle of Hastings|50.9119|0.4875|Norman conquest of England
+batalla-de-stamford-bridge|Wikidata|Q203225|Battle of Stamford Bridge|53.9925|-0.9125|Viking activity in the British Isles
+batalla-de-alta|Wikidata|Q2501098|Battle of the Alta River|50.05|31.4333|
+batalla-de-llantada|Wikidata|Q1246460|Battle of Llantada|42.3406|-4.2767|
+batalla-de-golpejera|Wikidata|Q1243260|Battle of Golpejera|42.237|-4.6598|Reconquista
+batalla-de-almenar|Wikidata|Q8243982|Battle of Almenar|41.7986|0.5689|
+batalla-de-sagrajas|Wikidata|Q392538|Battle of Sagrajas|38.9231|-6.9014|Almoravid conquest of al-Andalus
+batalla-de-tevar|Wikidata|Q8244468|Battle of Tevar|40.7128|0.0767|Reconquista
+batalla-de-alnwick-1093|Wikidata|Q3195891|Battle of Alnwick|55.4262|-1.7005|
+batalla-de-cuarte|Wikidata|Q8244136|Battle of Quart de Poblet|39.4806|-0.4306|Almoravid conquest of al-Andalus
+batalla-de-alcoraz|Wikidata|Q2724181|Battle of Alcoraz|42.0871|-0.4982|Reconquista
+batalla-de-bairen|Wikidata|Q2888093|Battle of Bairén|39.0011|-0.255|Almoravid conquest of al-Andalus
+batalla-de-consuegra|Wikidata|Q2888347|Battle of Consuegra|39.45|-3.6|Almoravid conquest of al-Andalus
+batalla-de-gvozd|Wikidata|Q842361|Battle of Gvozd Mountain|44.9|15.5167|
+batalla-de-ascalon|Wikidata|Q827472|Battle of Ascalon|31.6706|34.5581|First Crusade
+sitio-de-jerusalen-de-1099|Wikidata|Q456993|Siege of Jerusalem|31.7833|35.2167|First Crusade
+toma-de-jerusalen-1099|Wikidata|Q456993|Siege of Jerusalem|31.7833|35.2167|First Crusade
+batalla-de-ramla-1101|Wikidata|Q13553969|Battle of Ramla|31.9248|34.8727|Battle of Ramla
+batalla-de-mollerussa-1102|Wikidata|Q20876392|Battle of Mollerussa|41.6317|0.8961|Almoravid conquest of al-Andalus
+batalla-de-ramla-1102|Wikidata|Q13553978|Battle of Ramla|31.925|34.8733|Crusader battles between 1101 and 1145
+batalla-de-harran|Wikidata|Q1500314|Battle of Harran|36.8667|39.0333|Crusader battles between 1101 and 1145
+batalla-de-tinchebray|Wikidata|Q1587893|Battle of Tinchebray|48.7653|-0.7278|Norman succession dispute
+batalla-de-ucles|Wikidata|Q2459925|Battle of Uclés|39.9833|-2.85|Almoravid conquest of al-Andalus
+batalla-de-valtierra|Wikidata|Q2890297|Battle of Valtierra|42.1953|-1.6342|Reconquista
+batalla-de-candespina|Wikidata|Q3754937|Battle of Candespina|41.3667|-3.5|
+batalla-de-bremule|Wikidata|Q1516439|Battle of Brémule|49.3433|1.4058|Anglo-French War
+batalla-de-cutanda|Wikidata|Q2630913|Battle of Cutanda|40.9361|-1.185|Reconquista
+batalla-de-didgori|Wikidata|Q1192616|Battle of Didgori|41.6833|44.5167|Georgian–Seljuk wars
+batalla-de-beroia|Wikidata|Q153702|Battle of Beroia|42.4333|25.65|Byzantine–Pecheneg wars
+batalla-de-fraga|Wikidata|Q1369629|Battle of Fraga|41.5207|0.3516|Almoravid conquest of al-Andalus
+batalla-del-estandarte|Wikidata|Q1852373|Battle of the Standard|54.3667|-1.45|The Anarchy
+batalla-de-ourique|Wikidata|Q1328537|Battle of Ourique|39.17|-8.76|Almoravid conquest of al-Andalus
+batalla-de-lincoln-1141|Wikidata|Q288345|Battle of Lincoln|53.235|-0.555|The Anarchy
+batalla-de-qatwan|Wikidata|Q3950956|Battle of Qatwan|39.8|66.9|
+toma-de-almeria-1147|Wikidata|Q110463232|Conquest of Almeria|36.84|-2.4675|Second Crusade
+asedio-de-damasco-1148|Wikidata|Q382967|Siege of Damascus|33.5122|36.2983|Second Crusade
+sitio-de-damasco|Wikidata|Q382967|Siege of Damascus|33.5122|36.2983|Second Crusade
+batalla-de-inab|Wikidata|Q1328380|Battle of Inab|36.5181|36.9536|Crusader battles between 1149 and 1189
+asedio-de-ascalon-1153|Wikidata|Q677982|Siege of Ascalon|31.6671|34.5481|Crusader battles between 1149 and 1189
+toma-de-ascalon-1153|Wikidata|Q677982|Siege of Ascalon|31.6671|34.5481|Crusader battles between 1149 and 1189
+batalla-de-caishi|Wikidata|Q2397117|Battle of Caishi|31.7|118.44|Jurchen campaigns against the Song dynasty
+batalla-de-tangdao|Wikidata|Q985668|Battle of Tangdao|37|121|Jurchen campaigns against the Song dynasty
+batalla-de-al-babein|Wikidata|Q4872816|Battle of al-Babein|30.0167|31.2167|Crusader invasions of Egypt
+saqueo-de-kiev-de-1169|Wikidata|Q4110452|Sack of Kyiv|50.45|30.5236|
+batalla-de-gammelsdorf|Wikidata|Q877777|Battle of Gammelsdorf|48.5501|11.9451|
+batalla-de-bannockburn|Wikidata|Q222520|Battle of Bannockburn|56.0933|-3.9378|Wars of Scottish Independence
+batalla-de-morgarten|Wikidata|Q326989|Battle of Morgarten|47.09|8.633|War between Switzerland and the House of Habsburg
+batalla-de-faughart|Wikidata|Q2011697|Battle of Faughart|54.04|-6.38|Bruce campaign in Ireland
+batalla-de-la-vega-de-granada|Wikidata|Q5803812|Battle of the Vega of Granada|37.25|-3.75|Reconquista
+batalla-de-boroughbridge|Wikidata|Q2657536|Battle of Boroughbridge|54.0969|-1.3958|Despenser War
+batalla-de-muhldorf|Wikidata|Q688081|Battle of Mühldorf|48.2764|12.5597|
+batalla-de-altopascio|Wikidata|Q3636320|Battle of Altopascio|43.8147|10.6718|Guelphs and Ghibellines
+batalla-de-zappolino|Wikidata|Q402237|Battle of Zappolino|44.5|11.0833|Guelphs and Ghibellines
+batalla-de-cassel-1328|Wikidata|Q2237467|Battle of Cassel|50.8|2.4872|Hundred Years' War
+batalla-de-posada|Wikidata|Q1076246|Battle of Posada|45.2869|25.6183|
+batalla-de-teba|Wikidata|Q914152|Battle of Teba|36.9833|-4.9184|Battle of the Strait
+batalla-de-powce|Wikidata|Q1049697|Battle of Płowce|52.6156|18.6439|Polish–Teutonic War of 1327–1332
+batalla-de-dupplin-moor|Wikidata|Q281648|Battle of Dupplin Moor|56.36|-3.56|Second War of Scottish Independence
+batalla-de-halidon-hill|Wikidata|Q1887057|Battle of Halidon Hill|55.7875|-2.05|Wars of Scottish Independence
+batalla-de-minatogawa|Wikidata|Q114620|Battle of Minatogawa|34.68|135.1659|Nanboku-chō period
+batalla-de-laupen|Wikidata|Q667606|Battle of Laupen|46.9|7.2333|War between Switzerland and the House of Habsburg
+batalla-de-saint-omer|Wikidata|Q63701|Battle of Saint-Omer|50.7461|2.2617|Hundred Years' War
+batalla-de-sluys|Wikidata|Q871366|Battle of Sluys|51.35|3.375|Hundred Years' War
+batalla-del-salado|Wikidata|Q1792643|Battle of Río Salado|36.045|-5.615|Battle of the Strait
+batalla-de-kannanur|Wikidata|Q104858327|Battle of Kannanur|10.9131|78.7414|
+batalla-de-morlaix|Wikidata|Q1887009|Battle of Morlaix|48.63|-3.74|War of the Breton Succession
+sitio-de-algeciras|Wikidata|Q3066445|Siege of Algeciras|36.1275|-5.4539|Battle of the Strait
+batalla-de-auberoche|Wikidata|Q1582486|Battle of Auberoche|45.2089|0.8958|Hundred Years' War
+batalla-de-crecy|Wikidata|Q27759|Battle of Crécy|50.2564|1.8878|Hundred Years' War
+batalla-de-neville-s-cross|Wikidata|Q2204399|Battle of Neville's Cross|54.7725|-1.5933|Hundred Years' War
+sitio-de-calais|Wikidata|Q676340|Siege of Calais|50.958|1.853|Hundred Years' War
+batalla-de-streva|Wikidata|Q693989|Battle of Strėva|54.8|24.4167|Lithuanian Crusade
+batalla-de-epila|Wikidata|Q4870973|Battle of Épila|41.5986|-1.2797|War of the Union
+batalla-de-mauron|Wikidata|Q1165440|Battle of Mauron|48.089|-2.2623|War of the Breton Succession
+batalla-de-gallipoli-de-1354|Wikidata|Q916266|Fall of Gallipoli|40.4133|26.6711|Byzantine–Ottoman wars
+toma-de-galipoli|Wikidata|Q916266|Fall of Gallipoli|40.4133|26.6711|Byzantine–Ottoman wars
+batalla-de-poitiers-1356|Wikidata|Q201692|Battle of Poitiers|46.5222|0.4033|Hundred Years' War
+batalla-de-poitiers-de-1356|Wikidata|Q201692|Battle of Poitiers|46.5222|0.4033|Hundred Years' War
+batalla-de-araviana|Wikidata|Q3817182|Battle of Araviana|41.85|-1.9167|War of the Two Peters
+batalla-de-barcelona-1359|Wikidata|Q4870420|Battle of Barcelona|41.4019|2.1667|War of the Two Peters
+saqueo-de-visby|Wikidata|Q624937|Battle of Visby|57.6333|18.2833|Danish-Hanseatic War of 1361-1370
+batalla-de-blue-waters|Wikidata|Q954356|Battle of Blue Waters|48.6583|30.7833|Great Troubles
+batalla-del-lago-poyang|Wikidata|Q1291963|Battle of Lake Poyang|29.07|116.38|Red Turban Rebellion
+batalla-de-auray|Wikidata|Q1062615|Battle of Auray|47.6686|-2.9814|War of the Breton Succession
+batalla-de-cocherel|Wikidata|Q2602904|Battle of Cocherel|49.059|1.342|Hundred Years' War
+batalla-de-srpsndg|Wikidata|Q4844238|Battle of Sırp Sındığı|40.7306|26.035|Ottoman Wars in Europe
+batalla-de-najera|Wikidata|Q1631158|Battle of Nájera|42.4275|-2.7|Castilian Civil War
+batalla-de-montiel|Wikidata|Q922200|Battle of Montiel|39|-4|Hundred Years' War
+batalla-de-rudau|Wikidata|Q558503|Battle of Rudau|54.8719|20.4603|Northern Crusades
+batalla-de-maritsa|Wikidata|Q939570|Battle of Maritsa|40.7306|26.035|Serbian–Ottoman Wars
+batalla-de-la-rochelle|Wikidata|Q518005|Battle of La Rochelle|46.1667|-1.15|Hundred Years' War
+batalla-del-rio-vozha|Wikidata|Q615922|Battle of the Vozha River|54.7167|39.4442|Mongol-Tatar yoke
+batalla-de-kulikovo|Wikidata|Q210354|Battle of Kulikovo|53.6525|38.6535|Mongol invasion of Kievan Rus'
+batalla-de-roosebeke|Wikidata|Q1651134|Battle of Roosebeke|50.93|3.0136|Hundred Years' War
+batalla-de-atoleiros|Wikidata|Q2530225|Battle of Atoleiros|39.021|-7.626|1383–1385 Portuguese Interregnum
+batalla-de-aljubarrota|Wikidata|Q1341972|Battle of Aljubarrota|39.6394|-8.8444|1383–1385 Portuguese Interregnum
+batalla-de-savra|Wikidata|Q2603935|Battle of Savra|40.9|19.6833|Ottoman Wars in Europe
+batalla-de-plocnik|Wikidata|Q612288|Battle of Pločnik|43.2019|21.3556|Ottoman Wars in Europe
+batalla-de-sempach|Wikidata|Q661759|Battle of Sempach|47.1456|8.2133|War between Switzerland and the House of Habsburg
+batalla-de-bileca|Wikidata|Q700874|Battle of Bileća|42.8667|18.4333|Ottoman conquest of Bosnia and Herzegovina
+batalla-de-nafels|Wikidata|Q667460|Battle of Näfels|47.1011|9.0661|Growth of the Old Swiss Confederacy
+batalla-de-otterburn|Wikidata|Q1648673|Battle of Otterburn|55.2369|-2.1947|Anglo-Scottish Wars
+batalla-de-kosovo|Wikidata|Q179288|Battle of Kosovo|42.63|21.12|Ottoman Wars in Europe
+batalla-del-kondurcha|Wikidata|Q1085253|Battle of the Kondurcha River|53.45|50.45|Timur's first expedition against Tokhtamysh
+batalla-del-rio-kondurcha|Wikidata|Q1085253|Battle of the Kondurcha River|53.45|50.45|Timur's first expedition against Tokhtamysh
+batalla-de-nicopolis|Wikidata|Q212220|Battle of Nicopolis|43.7058|24.8958|Ottoman Wars in Europe
+batalla-de-vorskla|Wikidata|Q597478|Battle of the Vorskla River|48.9042|34.1217|Military conflicts between the Grand Duchy of Lithuania and the Golden Horde
+batalla-de-ankara|Wikidata|Q209387|Battle of Ankara|40.15|32.95|Timurid invasion of the Ottoman Empire
+batalla-de-homildon-hill|Wikidata|Q598069|Battle of Homildon Hill|55.559|-2.052|Anglo-Scottish Wars
+batalla-de-shrewsbury|Wikidata|Q166961|Battle of Shrewsbury|52.7475|-2.7185|Glyndŵr Rebellion
+batalla-de-cerinola|Wikidata|Q2264459|Battle of Cerignola|41.2667|15.9|Second War of Naples
+batalla-de-seminara|Wikidata|Q4872350|Battle of Seminara|38.3333|15.8667|
+batalla-de-agnadello|Wikidata|Q1754732|Battle of Agnadello|45.45|9.5667|War of the League of Cambrai
+batalla-de-diu|Wikidata|Q1628477|Battle of Diu|20|71|
+batalla-de-ravena-1512|Wikidata|Q1137980|Battle of Ravenna|44.4167|12.2|War of the League of Cambrai
+batalla-de-ravena-de-1512|Wikidata|Q1137980|Battle of Ravenna|44.4167|12.2|War of the League of Cambrai
+batalla-de-flodden|Wikidata|Q1300742|Battle of Flodden|55.6269|-2.1753|War of the League of Cambrai
+batalla-de-la-motta|Wikidata|Q1464620|Battle of La Motta|45.5967|11.4886|War of the League of Cambrai
+batalla-de-novara-1513|Wikidata|Q661940|Battle of Novara|45.435|8.72|War of the League of Cambrai
+batalla-de-chaldiran|Wikidata|Q745110|Battle of Chaldiran|39.0889|44.327|Ottoman–Persian wars
+batalla-de-orsha|Wikidata|Q1207310|Battle of Orsha|54.5|30.3833|Muscovite-Lithuanian War of 1512-1522
+batalla-de-marignano|Wikidata|Q330|Battle of Marignano|45.3667|9.3167|War of the League of Cambrai
+batalla-de-marj-dabiq|Wikidata|Q971248|Battle of Marj Dabiq|36.545|37.275|Ottoman–Mamluk War of 1516–17
+batalla-de-otumba|Wikidata|Q2888038|Battle of Otumba|19.6969|-98.7547|Spanish conquest of the Aztec Empire
+batalla-de-mactan|Wikidata|Q2091449|Battle of Mactan|10.3106|124.0151|history of the Philippines (1565–1898)
+batalla-de-noain|Wikidata|Q2889540|Battle of Noáin|42.758|-1.654|Italian War of 1521–1526
+batalla-de-villalar|Wikidata|Q2890338|Battle of Villalar|41.55|-5.1333|Revolt of the Comuneros
+sitio-de-pamplona-1521|Wikidata|Q3174545|Battle of Pamplona|42.8167|-1.65|Italian War of 1521–1526
+toma-de-belgrado-1521|Wikidata|Q535542|Siege of Belgrade|44.8167|20.4667|Hungarian–Ottoman War
+batalla-de-bicoca|Wikidata|Q683341|Battle of Bicocca|45.518|9.21|Italian War of 1521–1526
+batalla-de-frankenhausen|Wikidata|Q703363|Battle of Frankenhausen|51.3558|11.1011|German Peasants' War
+batalla-de-pavia|Wikidata|Q63468|Battle of Pavia|45.1975|9.165|Italian campaign of 1524–1525
+batalla-de-mohacs|Wikidata|Q178510|Battle of Mohács|45.9414|18.6472|Hungarian–Ottoman War
+batalla-de-panipat-de-1526|Wikidata|Q605321|Battle of Panipat|29.4017|76.9728|Mughal Empire
+batalla-de-khanwa|Wikidata|Q4166578|Battle of Khanwa|27.0353|77.5431|Mughal consolidation of India
+batalla-de-landriano|Wikidata|Q2746040|Battle of Landriano|45.3167|9.2667|Italian Wars
+batalla-de-gavinana|Wikidata|Q633362|Battle of Gavinana|43.9333|10.9167|Siege of Florence
+batalla-de-kappel|Wikidata|Q683526|Battle of Kappel|47.2322|8.5268|Second War of Kappel
+batalla-de-cajamarca|Wikidata|Q1425362|Battle of Cajamarca|-7.1569|-78.5175|Spanish conquest of the Inca Empire
+batalla-de-las-salinas|Wikidata|Q947591|Battle of Las Salinas|-13.5667|-71.9781|Civil Wars between the conquerors of Peru
+batalla-de-preveza|Wikidata|Q1054975|Battle of Preveza|38.9592|20.7503|Third Ottoman–Venetian War
+batalla-de-solway-moss|Wikidata|Q2890025|Battle of Solway Moss|55.0112|-3.0257|Anglo-Scottish Wars
+batalla-de-ceresole|Wikidata|Q2237484|Battle of Ceresole|44.805|7.845|Italian War of 1542–46 Un penesote
+batalla-de-muhlberg|Wikidata|Q661327|Battle of Mühlberg|51.4331|13.2167|Schmalkaldic War
+batalla-de-pinkie|Wikidata|Q2368123|Battle of Pinkie|55.933|-3.023|Anglo-Scottish Wars
+batalla-de-jaquijahuana|Wikidata|Q2338093|Battle of Jaquijahuana|-13.4683|-72.2067|Great Encomendero Uprising
+batalla-de-tucapel|Wikidata|Q645257|Battle of Tucapel|-37.7961|-73.4008|Arauco War
+batalla-de-kawanakajima|Wikidata|Q1143044|Battles of Kawanakajima|36.6486|138.1947|
+batallas-de-kawanakajima|Wikidata|Q99526592|Battle of Kawanakajima|36.5913|138.1864|Battles of Kawanakajima
+batalla-de-panipat-de-1556|Wikidata|Q233414|Battle of Panipat|29.39|76.97|Mughal expansion
+batalla-de-lagunillas|Wikidata|Q3636492|Battle of Lagunillas|-36.8472|-73.0947|Arauco War
+batalla-de-mataquito|Wikidata|Q1617667|Battle of Mataquito|-35.0681|-71.6386|Arauco War
+batalla-de-san-quintin|Wikidata|Q2066129|Battle of St. Quentin|49.85|3.29|Italian Wars
+batalla-de-gravelinas|Wikidata|Q2236963|Battle of Gravelines|50.9872|2.1283|Italian War of 1551–1559
+batalla-de-djerba|Wikidata|Q613478|Battle of Djerba|33.7833|10.8833|Ottoman–Spanish War
+batalla-de-okehazama|Wikidata|Q349422|Battle of Okehazama|35.06|136.9808|Three Surprise Attacks of Japan
+batalla-de-dreux|Wikidata|Q751236|Battle of Dreux|48.675|1.389|French Wars of Religion
+batalla-de-talikota|Wikidata|Q1362188|Battle of Talikota|16.4733|76.3118|Muslim conquest in the Indian subcontinent
+gran-sitio-de-malta|Wikidata|Q58732|Siege of Malta|35.8919|14.5183|Ottoman–Habsburg Wars
+sitio-de-szigetvar|Wikidata|Q606621|Siege of Szigetvár|46.0508|17.7969|Ottoman Wars in Europe
+sitio-de-chittorgarh|Wikidata|Q16931406|Siege of Chittorgarh|24.8863|74.647|Mughal-Rajput Wars
+batalla-de-heiligerlee|Wikidata|Q505699|Battle of Heiligerlee|53.1569|7.0028|Eighty Years' War
+batalla-de-jemmingen|Wikidata|Q701367|Battle of Jemmingen|53.25|7.3833|Eighty Years' War
+batalla-de-langside|Wikidata|Q4087439|Battle of Langside|55.8277|-4.2706|Marian civil war
+batalla-de-san-juan-de-ulua|Wikidata|Q2889912|Battle of San Juan de Ulúa|19.2075|-96.1325|
+batalla-de-jarnac|Wikidata|Q1042049|Battle of Jarnac|45.681|-0.175|French Wars of Religion
+batalla-de-moncontour|Wikidata|Q591727|Battle of Moncontour|46.8825|-0.0158|French Wars of Religion
+batalla-de-anegawa|Wikidata|Q964983|Battle of Anegawa|35.4161|136.3222|Sengoku Wars
+batalla-de-manila-1570|Wikidata|Q4871658|Battle of Manila|14.5833|120.9667|history of the Philippines (1565–1898)
+batalla-de-lepanto|Wikidata|Q165425|Battle of Lepanto|38.2|21.3|Ottoman–Venetian War of 1570–1573
+batalla-de-molodi|Wikidata|Q1760784|Battle of Molodi|55.275|37.5086|Crimean-Russian Wars
+toma-de-brielle|Wikidata|Q2112779|Capture of Brielle|51.9|4.1667|Eighty Years' War
+batalla-de-mikatagahara|Wikidata|Q690464|Battle of Mikatagahara|34.7938|137.7018|Operation Nishikami
+ataque-de-limahong-a-manila|Wikidata|Q15197330|Battle of Manila|14.5833|120.9667|Sino-Spanish conflicts
+batalla-de-nagashino|Wikidata|Q428369|Battle of Nagashino|34.9215|137.5251|Sengoku period
+batalla-de-haldighati|Wikidata|Q3635360|Battle of Haldighati|24.8922|73.6978|
+batalla-de-tedorigawa|Wikidata|Q1045768|Battle of Tedorigawa|36.4785|136.4794|
+batalla-de-gembloux|Wikidata|Q764819|Battle of Gembloux|50.55|4.75|Eighty Years' War
+batalla-de-mimigawa|Wikidata|Q4871739|Battle of Mimigawa|32.1662|131.4805|
+sitio-de-pskov-1581-1582|Wikidata|Q815196|Siege of Pskov|57.8167|28.3333|Livonian War
+batalla-de-yamazaki|Wikidata|Q39040|Battle of Yamazaki|34.9071|135.6913|
+batalla-de-shizugatake|Wikidata|Q225562|Battle of Shizugatake|35.5059|136.1927|
+batalla-de-komaki-y-nagakute|Wikidata|Q1353633|Battle of Komaki and Nagakute|35.1737|137.048|
+batalla-de-okitanawate|Wikidata|Q2888011|Battle of Okitanawate|32.8024|130.3645|
+ataque-de-drake-a-cartagena|Wikidata|Q15145481|Battle of Cartagena de Indias|10.4225|-75.5392|Anglo-Spanish War
+ataque-de-drake-a-santo-domingo|Wikidata|Q15145340|Battle of Santo Domingo|18.4732|-69.8817|Anglo-Spanish War
+batalla-de-zutphen|Wikidata|Q2890458|Battle of Zutphen|52.1475|6.205|Eighty Years' War
+batalla-de-arques|Wikidata|Q2408921|Battle of Arques|49.882|1.127|War of the Three Henrys
+batalla-de-chungju|Wikidata|Q486979|Battle of Ch'ungju|36.9667|127.95|First Japanese Invasion of Korea
+batalla-de-hansan|Wikidata|Q487332|Battle of Hansan Island|34.7622|128.5025|First Japanese Invasion of Korea
+batalla-de-hansando|Wikidata|Q487332|Battle of Hansan Island|34.7622|128.5025|First Japanese Invasion of Korea
+batalla-de-okpo|Wikidata|Q484256|Battle of Okpo|34.8942|128.6885|First Japanese Invasion of Korea
+batalla-de-sacheon-1592|Wikidata|Q482970|Battle of Sacheon|35.0038|128.0642|First Japanese Invasion of Korea
+batalla-de-haengju|Wikidata|Q4870736|Battle of Cheongju|36.6333|127.4833|First Japanese Invasion of Korea
+batalla-de-sisak|Wikidata|Q701335|Battle of Sisak|45.4706|16.3861|Long War
+sitio-de-pionyang-1593|Wikidata|Q21060235|Battle of Pyongyang|39.036|125.7543|First Japanese Invasion of Korea
+batalla-de-calugareni|Wikidata|Q2540658|Battle of Călugăreni|44.1833|26|Long War
+batalla-de-keresztes|Wikidata|Q690495|Battle of Keresztes|47.8253|20.6881|Long War
+batalla-de-mezokeresztes|Wikidata|Q690495|Battle of Keresztes|47.8253|20.6881|Long War
+segunda-batalla-de-guararapes|Wikidata|Q3504102|Battle of Guararapes|-8.1122|-35.0156|Dutch–Portuguese War
+batalla-de-dunbar|CDB90|27 Q2605977|Battle of Dunbar (1650)|55.98361|-2.48444|Second English Civil War of 1648-1649
+batalla-de-berestechko|Wikidata|Q593045|Battle of Berestechko|50.35|25.1167|Khmelnytsky Uprising
+batalla-de-worcester|Wikidata|Q1116626|Battle of Worcester|52.1889|-2.2208|English Civil War
+batalla-de-batih|Wikidata|Q2236860|Battle of Batih|48.5917|29.2822|Khmelnytsky Uprising
+batalla-del-faubourg-saint-antoine|CDB90|29 Q2890900|Battle of the Faubourg St Antoine|48.8505|2.3792|The Fronde of 1648-1653
+batalla-de-scheveningen|Wikidata|Q575737|Battle of Scheveningen|52.1081|4.2731|First Anglo-Dutch War
+batalla-de-las-dunas-1658|Wikidata|Q1526883|Battle of the Dunes|51.0383|2.3775|Anglo-Spanish War
+asalto-a-copenhague-1659|Wikidata|Q2567011|Assault on Copenhagen|55.6761|12.5683|Second Northern War
+batalla-de-khajwa|Wikidata|Q4871417|Battle of Khajwa|26.052|80.524|Mughal succession conflict
+batalla-de-konotop|Wikidata|Q2620862|Battle of Konotop|51.2224|33.1585|Russo-Polish War
+batalla-de-nyborg|Wikidata|Q641989|Battle of Nyborg|55.27|10.87|Second Northern War
+sitio-de-copenhague-1659|Wikidata|Q2567011|Assault on Copenhagen|55.6761|12.5683|Second Northern War
+asedio-de-fort-zeelandia|Wikidata|Q697621|Siege of Fort Zeelandia|23.0017|120.1608|Sino-Dutch conflicts
+batalla-de-ameixial|Wikidata|Q2887851|Battle of Ameixial|38.85|-7.65|Portuguese Restoration War
+ataque-a-surat-por-shivaji|Wikidata|Q4872468|Battle of Surat|21.1667|72.8333|battles involving the Maratha Empire
+batalla-de-san-gotardo|Wikidata|Q170113|Battle of Saint Gotthard|46.9417|16.2167|Austro-Turkish War of 1663–1664
+saqueo-de-surat-1664|Wikidata|Q4872468|Battle of Surat|21.1667|72.8333|battles involving the Maratha Empire
+batalla-de-lowestoft|Wikidata|Q1568932|Battle of Lowestoft|52.4833|2.9167|Second Anglo-Dutch War
+batalla-de-montes-claros|Wikidata|Q2889383|Battle of Montes Claros|38.764|-7.472|Portuguese Restoration War
+incursion-en-el-medway|Wikidata|Q331740|Raid on the Medway|51.4039|0.5319|Second Anglo-Dutch War
+batalla-de-solebay|Wikidata|Q1808375|Battle of Solebay|52.4|1.8|Anglo-Dutch Wars
+batalla-de-texel|Wikidata|Q2064362|Battle of Texel|53.15|4.6|
+batalla-de-seneffe|CDB90|35 Q1783252|Battle of Seneffe|50.52871|4.25961|Franco-Dutch War of 1672-1678
+batalla-de-fehrbellin|CDB90|38 Q695057|Battle of Fehrbellin|52.79972|12.76667|Franco-Dutch War of 1672-1678
+batalla-de-sasbach|Wikidata|Q303445|Battle of Salzbach|48.6383|8.0917|Franco-Dutch War
+batalla-de-turckheim|CDB90|37 Q1001093|Battle of Turckheim|48.08583|7.27|Franco-Dutch War of 1672-1678
+batalla-de-augusta-1676|Wikidata|Q939845|Battle of Augusta|37.25|15.35|Franco-Dutch War
+batalla-de-lund|Wikidata|Q1536103|Battle of Lund|55.7208|13.1792|Scanian War
+batalla-de-palermo-1676|Wikidata|Q717322|Battle of Palermo|38.125|13.385|Franco-Dutch War
+batalla-de-penghu|Wikidata|Q276656|Battle of Penghu|23.39|119.53|
+sitio-de-viena-1683|Wikidata|Q200855|Battle of Vienna|48.235|16.335|Muslim conquests
+batalla-de-sedgemoor|CDB90|39 Q2557155|Battle of Sedgemoor|51.11556|-2.92833|Monmouth Rebellion of 1685
+sitio-de-buda-1686|Wikidata|Q697654|Battle of Buda|47.4667|19.05|Great Turkish War
+segunda-batalla-de-mohacs|Wikidata|Q690470|Battle of Mohács|45.8513|18.4094|Great Turkish War
+batalla-de-killiecrankie|CDB90|40 Q2888946|Battle of Killiecrankie|56.75139|-3.785|Nine Years' War of 1688-1697
+batalla-de-beachy-head|Wikidata|Q1248605|Battle of Beachy Head|50.7374|0.2477|Nine Years' War
+batalla-de-fleurus-1690|Wikidata|Q1612417|Battle of Fleurus|50.4833|4.55|Nine Years' War
+batalla-de-ulan-butung|Wikidata|Q4087470|Battle of Ulan Butung|42.41|117.3|Dzungar–Qing War
+batalla-del-boyne|Wikidata|Q644960|Battle of the Boyne|53.7231|-6.4236|Williamite War in Ireland
+batalla-de-aughrim|Wikidata|Q2887916|Battle of Aughrim|53.295|-8.312|Williamite War in Ireland
+batalla-de-slankamen|Wikidata|Q690481|Battle of Slankamen|45.1333|20.2333|Great Turkish War
+batalla-de-la-hogue|Wikidata|Q4438392|Action at La Hogue|49.589|-1.266|Nine Years' War
+batalla-de-steenkerque|CDB90|45 Q1636652|Battle of Steenkerque|50.63333|4.06667|Nine Years' War of 1688-1697
+batalla-de-marsaglia|CDB90|47 Q1862475|Battle of Marsaglia|44.45|7.96667|Nine Years' War of 1688-1697
+batalla-de-zenta|CDB90|48 Q517486|Battle of Zenta|45.92611|20.09806|Great Turkish War of 1683-1699
+saqueo-de-cartagena-1697|Wikidata|Q2663104|Raid on Cartagena de Indias|10.4114|-75.535|Nine Years' War
+batalla-de-narva|Wikidata|Q155726|Battle of Narva|59.375|28.18|Great Northern War
+batalla-de-carpi|Wikidata|Q552296|Battle of Carpi|45.1372|11.3949|War of the Spanish Succession
+batalla-de-chiari|Wikidata|Q636007|Battle of Chiari|45.5333|9.9333|War of the Spanish Succession
+batalla-de-friedlingen|Wikidata|Q552351|Battle of Friedlingen|47.6031|7.6394|War of the Spanish Succession
+batalla-de-kliszow|Wikidata|Q704762|Battle of Klissow|50.6167|20.5258|Great Northern War
+batalla-de-luzzara|Wikidata|Q700316|Battle of Luzzara|44.9667|10.7|War of the Spanish Succession
+batalla-de-speyerbach|Wikidata|Q571861|Battle of Speyerbach|49.3167|8.4333|War of the Spanish Succession
+primera-batalla-de-hochstadt|Wikidata|Q682729|First Battle of Höchstädt|48.6|10.5833|War of the Spanish Succession
+batalla-de-blenheim|Wikidata|Q154635|Battle of Blenheim|48.645|10.6|War of the Spanish Succession
+batalla-de-schellenberg|Wikidata|Q696945|Battle of Schellenberg|48.7|10.8|War of the Spanish Succession
+batalla-de-velez-malaga|Wikidata|Q694502|Battle of Málaga|36.7043|-4.3695|War of the Spanish Succession
+batalla-de-calcinato|Wikidata|Q698166|Battle of Calcinato|45.45|10.4167|War of the Spanish Succession
+batalla-de-fraustadt|Wikidata|Q694068|Battle of Fraustadt|51.8|16.3167|Campaign of Grodno
+batalla-de-ramillies|CDB90|51 Q161325|Battle of Ramillies|50.63639|4.91528|War of the Spanish Succession of 1701-1714
+batalla-de-turin-1706|Wikidata|Q693282|Siege of Turin|45.0711|7.6742|War of the Spanish Succession
+batalla-de-almansa|Wikidata|Q320394|Battle of Almansa|38.8744|-1.0937|War of the Spanish Succession
+batalla-de-holowczyn|Wikidata|Q663359|Battle of Holowczyn|54.0583|28.9133|Great Northern War
+batalla-de-lesnaya|Wikidata|Q166015|Battle of Lesnaya|53.5422|30.915|Great Northern War
+batalla-de-oudenaarde|Wikidata|Q316139|Battle of Oudenarde|50.83|3.6|War of the Spanish Succession
+batalla-de-oudenarde|Wikidata|Q316139|Battle of Oudenarde|50.83|3.6|War of the Spanish Succession
+batalla-de-malplaquet|CDB90|53 Q316897|Battle of Malplaquet|50.31972|3.83667|War of the Spanish Succession of 1701-1714
+batalla-de-poltava|CDB90|49 Q152486|Battle of Poltava|49.63139|34.55278|Great Northern War of 1700-1721
+batalla-de-brihuega|Wikidata|Q1328499|Battle of Brihuega|40.7667|-2.8667|War of the Spanish Succession
+batalla-de-helsingborg|Wikidata|Q705409|Battle of Helsingborg|56.0775|12.72|Great Northern War
+batalla-de-villaviciosa|Wikidata|Q390286|Battle of Villaviciosa|40.7864|-2.8364|War of the Spanish Succession
+batalla-de-zaragoza-1710|Wikidata|Q833861|Battle of Saragossa|41.6086|-0.8897|War of the Spanish Succession in Aragon
+batalla-de-denain|Wikidata|Q41320|Battle of Denain|50.3294|3.3958|War of the Spanish Succession
+batalla-de-gadebusch|Wikidata|Q708866|Battle of Gadebusch|53.6717|11.1119|Great Northern War
+sitio-de-barcelona-1713-1714|Wikidata|Q11908796|Naval Battle of Barcelona|41.4019|2.1667|Siege of Barcelona
+sitio-de-barcelona-de-1714|Wikidata|Q11908796|Naval Battle of Barcelona|41.4019|2.1667|Siege of Barcelona
+batalla-de-gangut|Wikidata|Q681712|Battle of Gangut|59.9372|23.0817|Great Northern War
+batalla-de-sheriffmuir|Wikidata|Q2744242|Battle of Sheriffmuir|56.1952|-3.9101|Jacobite rising of 1715
+batalla-de-petrovaradin|Wikidata|Q690391|Battle of Petrovaradin|45.2525|19.8625|Ottoman Wars in Europe
+sitio-de-belgrado-1717|Wikidata|Q2631076|Siege of Belgrade|44.8233|20.4503|Austro-Turkish War of 1716–1718
+batalla-del-cabo-passaro|Wikidata|Q241110|Battle of Cape Passaro|36.6869|15.1483|War of the Quadruple Alliance
+batalla-de-glen-shiel|Wikidata|Q2485365|Battle of Glen Shiel|57.1664|-5.3172|Jacobite rising of 1719
+batalla-de-palkhed|Wikidata|Q4871975|Battle of Palkhed|19.9058|74.9006|battles involving the Maratha Empire
+batalla-de-damghan-1729|Wikidata|Q2888384|Battle of Damghan|36.25|54.7|
+batalla-de-bitonto|Wikidata|Q574881|Battle of Bitonto|41.1167|16.6833|Bourbon conquest of the Two Sicilies
+batalla-de-guastalla|Wikidata|Q1760280|Battle of Guastalla|44.9167|10.6667|War of the Polish Succession
+batalla-de-san-pietro|Wikidata|Q2312517|Battle of San Pietro|44.8|10.3|War of the Polish Succession
+guerra-de-sucesion-polaca-sitio-de-danzig|Wikidata|Q2354105|Siege of Danzig|54.3667|18.6333|War of the Polish Succession
+batalla-del-rio-fei|Wikidata|Q1333898|Battle of Fei River|31.7361|116.52|
+batalla-de-los-montes-nervasos|Wikidata|Q4872963|Battle of the Nervasos Mountains|42.6033|-5.5772|Suebi-Vandal War
+batalla-de-avarayr|Wikidata|Q734700|Battle of Avarayr|39.3388|45.0571|War of the Vardanants
+batalla-del-rio-orbigo|Wikidata|Q766072|Battle of Órbigo|41.9899|-5.7066|Gothic War in Spain of 456
+batalla-del-orbigo|Wikidata|Q766072|Battle of Órbigo|41.9899|-5.7066|Gothic War in Spain of 456
+batalla-de-bolia|Wikidata|Q13190|Battle of Bolia|47.6833|18.05|Germanic Wars
+batalla-de-deols|Wikidata|Q2888472|Battle of Déols|46.8379|1.7011|Gothic War of 461–476
+batalla-de-arles-471|Wikidata|Q60524381|Battle of Arles|43.677|4.628|Gothic Wars
+asedio-de-asculum|Wikidata|Q137567|Battle of Asculum|41.995|13.5472|Social War of 91-87 BCE
+batalla-del-rio-amnias|Wikidata|Q2708535|Battle of the River Amnias|40.4238|34.136|First Mithridatic War
+batalla-de-clusium-82-a-c|Wikidata|Q384729|Second Battle of Clusium|43.0167|11.95|Sulla's Civil War
+batalla-de-faventia|Wikidata|Q2841547|Battle of Faventia|44.2833|11.8833|Sulla's Civil War
+batalla-de-sacriporto|Wikidata|Q4872231|Battle of Sacriporto|41.7|13.05|Sulla's Civil War
+batalla-del-rio-halis-82-a-c|Wikidata|Q17277303|Battle of Halys|41.7344|35.9564|Second Mithridatic War
+batalla-de-italica|Wikidata|Q60524410|Battle of Italica|37.4439|-6.0467|Sertorian War
+batalla-de-calcedonia-74-a-c|Wikidata|Q2331925|Battle of Chalcedon|40.9833|29.0333|Third Mithridatic War
+batalla-de-tenedos|Wikidata|Q28729885|Battle of Tenedos|39.8219|26.0289|Third Mithridatic War
+batalla-del-silario|Wikidata|Q233344|Battle of the Silarius River|40.4816|14.9425|Third Servile War
+batalla-de-curicta|Wikidata|Q107304813|Siege of Curicta|45.0667|14.6|
+batalla-del-monte-gindaro|Wikidata|Q3498428|Battle of Mount Gindarus|36.3947|36.6889|Pompeian–Parthian Invasion of 40 BCE
+batalla-de-alejandria-30-a-c|Wikidata|Q3636319|Battle of Alexandria|31.1981|29.9192|Final War of the Roman Republic
+batalla-de-kunyang|Wikidata|Q3272217|Battle of Kunyang|33.6269|113.3569|Lülin
+saqueo-de-londinium-60|Wikidata|Q56346643|Battle of Londinium|51.5125|-0.0906|Roman conquest of Britain
+batalla-de-ascalon-66|Wikidata|Q9172764|Siege of Ascalon|31.6658|34.5664|First Jewish-Roman War
+batalla-de-bedriacum-69|Wikidata|Q63146684|Battles of Bedriacum|45.09|10.14|Year of the Four Emperors
+batalla-de-bedriacum-segunda|Wikidata|Q63146684|Battles of Bedriacum|45.09|10.14|Year of the Four Emperors
+primera-batalla-de-bedriacum|Wikidata|Q63146684|Battles of Bedriacum|45.09|10.14|Year of the Four Emperors
+primera-batalla-de-tapae|Wikidata|Q1476280|Battle of Tapae|45.5056|22.7247|Domitian's Dacian War
+batalla-de-tapae-88|Wikidata|Q1476280|Battle of Tapae|45.5056|22.7247|Domitian's Dacian War
+batalla-de-tapae-101|Wikidata|Q2707263|Third Battle of Tapae|45.5056|22.7247|First Dacian War
+batalla-de-adamclisi|Wikidata|Q2887810|Battle of Adamclisi|44.0833|27.95|First Dacian War
+asedio-de-sarmizegetusa|Wikidata|Q3494883|Battle of Sarmisegetusa|45.6219|23.3093|Second Dacian War
+toma-de-sarmizegetusa|Wikidata|Q3494883|Battle of Sarmisegetusa|45.6219|23.3093|Second Dacian War
+batalla-de-xingyang-190|Wikidata|Q3827914|Battle of Xingyang|34.7833|113.35|Campaign against Dong Zhuo
+batalla-de-jieqiao|Wikidata|Q603598|Battle of Jieqiao|36.9808|115.2747|
+batalla-de-yangcheng|Wikidata|Q3780302|Battle of Yangcheng|34.4553|113.0253|end of the Han dynasty
+batalla-de-yan-cao-cao-contra-lu-bu|Wikidata|Q847188|Battle of Yan Province|34.0889|113.6694|
+batalla-de-wancheng|Wikidata|Q847590|Battle of Wancheng|33.0067|112.5369|
+batalla-de-xiapi|Wikidata|Q1151692|Battle of Xiapi|34.3422|118.0097|end of the Han dynasty
+batalla-de-guandu|Wikidata|Q1057910|Battle of Guandu|34.9072|114.6203|end of the Han dynasty
+batalla-de-bowang|Wikidata|Q1132985|Battle of Bowang|33.1661|112.7106|
+batalla-de-changban|Wikidata|Q1330310|Battle of Changban|32.045|112.136|Battle of Red Cliffs
+batalla-de-dingjun|Wikidata|Q2116669|Battle of Mount Dingjun|32.8796|103.8648|Three Kingdoms
+batalla-de-fancheng|Wikidata|Q1330595|Battle of Fancheng|32.045|112.136|Three Kingdoms
+batalla-de-xiaoting|Wikidata|Q1141614|Battle of Xiaoting|30.6919|111.2869|Three Kingdoms
+batalla-de-hormozgan|Wikidata|Q2887977|Battle of Hormozdgan|32.05|48.85|
+batalla-de-jieting|Wikidata|Q663729|Battle of Jieting|35.002|105.9719|Zhuge Liang's Northern Expeditions
+batalla-de-shiting|Wikidata|Q1151697|Battle of Shiting|30.7608|116.5531|Three Kingdoms
+batalla-de-wuzhang|Wikidata|Q1753340|Battle of Wuzhang Plains|34.35|107.3833|Three Kingdoms
+batalla-de-harzhorn|Wikidata|Q555463|Battle at the Harzhorn|51.8324|10.105|Crisis of the Third Century
+batalla-de-verona-249|Wikidata|Q2707586|Battle of Verona|45.4263|10.9925|
+batalla-de-pavia-271|Wikidata|Q1289831|Battle of Pavia|45.1833|9.15|Germanic Wars
+batalla-de-karnal|Wikidata|Q2736986|Battle of Karnal|29.725|77.07|Nadir Shah's invasion of India
+batalla-de-colachel|Wikidata|Q2663849|Battle of Colachel|8.1786|77.2561|Travancore–Dutch War
+batalla-de-mollwitz|Wikidata|Q663435|Battle of Mollwitz|50.85|17.41|War of the Austrian Succession
+sitio-de-cartagena-de-indias|Wikidata|Q2366970|Battle of Cartagena de Indias|10.3853|-75.5386|War of Jenkins' Ear
+batalla-de-chotusitz|CDB90|56 Q688504|Battle of Chotusitz|49.93333|15.38333|War of the Austrian Succession of 1740-1748
+batalla-de-campo-santo|Wikidata|Q2522057|Battle of Campo Santo|44.7946|11.1457|War of the Austrian Succession
+batalla-de-dettingen|Wikidata|Q402312|Battle of Dettingen|50.0406|9.0361|War of the Austrian Succession
+batalla-de-tolon-1744|Wikidata|Q677929|Battle of Toulon|42.7793|5.6909|War of the Austrian Succession
+batalla-de-toulon-1744|Wikidata|Q677929|Battle of Toulon|42.7793|5.6909|War of the Austrian Succession
+batalla-de-fontenoy|Wikidata|Q569953|Battle of Fontenoy|50.5694|3.475|War of the Austrian Succession
+batalla-de-hohenfriedberg|CDB90|59 Q688448|Battle of Hohenfriedberg|50.95896|16.29419|War of the Austrian Succession of 1740-1748
+batalla-de-kesselsdorf|CDB90|61 Q695325|Battle of Kesselsdorf|51.03333|13.6|War of the Austrian Succession of 1740-1748
+batalla-de-prestonpans|CDB90|62 Q546317|Battle of Prestonpans|55.955|-2.95972|Jacobite Rising of 1745
+batalla-de-culloden|CDB90|63 Q651919|Battle of Culloden|57.47722|-4.0925|Jacobite Rising of 1745
+batalla-de-falkirk-muir|Wikidata|Q1417580|Battle of Falkirk Muir|56.001|-3.784|Jacobite risings
+batalla-de-piacenza|Wikidata|Q571675|Battle of Piacenza|45.063|9.693|War of the Austrian Succession
+batalla-de-rocoux|Wikidata|Q32493|Battle of Rocoux|50.6757|5.546|War of the Austrian Succession
+batalla-de-lauffeld|Wikidata|Q696699|Battle of Lauffeld|50.8286|5.6183|War of the Austrian Succession
+batalla-de-alnwick|Wikidata|Q4870275|Battle of Alnwick|55.4167|-1.7172|Revolt of 1173–1174
+batalla-de-talas|Wikidata|Q492415|Battle of Talas|42.525|72.2333|Muslim conquest of Transoxiana
+batalla-del-rio-talas|Wikidata|Q492415|Battle of Talas|42.525|72.2333|Muslim conquest of Transoxiana
+saqueo-de-cadiz-1596|Wikidata|Q2535988|Capture of Cadiz|36.55|-6.2837|
+batalla-de-chilcheollyang|Wikidata|Q483088|Battle of Chilcheollyang|34.8181|128.566|Japanese invasions of Korea
+batalla-de-myeongnyang|Wikidata|Q385677|Battle of Myeongnyang|34.5683|126.3078|Second Japanese Invasion of Korea
+batalla-de-noryang|Wikidata|Q484271|Battle of Noryang|34.9453|127.8764|Japanese invasions of Korea
+desastre-de-curalaba|Wikidata|Q1629355|Disaster of Curalaba|-37.9167|-72.8833|
+batalla-de-chalons-274|Wikidata|Q1231684|Battle of Châlons|48.9575|4.365|Campaigns of Aurelian
+batalla-de-chalons-de-274|Wikidata|Q1231684|Battle of Châlons|48.9575|4.365|Campaigns of Aurelian
+batalla-de-chalons-y-fin-del-imperio-galo|Wikidata|Q1231684|Battle of Châlons|48.9575|4.365|Campaigns of Aurelian
+sitio-de-narbona-752-759|Wikidata|Q16169269|Siege of Narbonne|43.1836|3.0042|Umayyad invasion of Gaul
+batalla-de-suiyang|Wikidata|Q4872459|Battle of Suiyang|34.3831|115.6189|An Lushan Rebellion
+batalla-de-marcelas-792|Wikidata|Q1578852|Battle of Marcellae|42.6376|26.8965|Byzantine–Bulgarian Wars
+batalla-de-lutos|Wikidata|Q2237594|Battle of Lutos|43.3333|-6.4167|Reconquista
+batalla-de-las-babias|Wikidata|Q11908782|Battle of las Babias|42.4581|-6.0544|Reconquista
+toma-de-barcelona-801|Wikidata|Q11915297|Siege of Barcelona|41.4019|2.1667|Carolingian conquest of the Spanish March
+toma-de-barcelona-por-los-francos|Wikidata|Q11915297|Siege of Barcelona|41.4019|2.1667|Carolingian conquest of the Spanish March
+batalla-de-pliska|Wikidata|Q403416|Battle of Pliska|42.9275|26.6683|Byzantine–Bulgarian Wars
+batalla-de-versinikia|Wikidata|Q1048401|Battle of Versinikia|41.6667|26.5667|Byzantine–Bulgarian Wars
+batalla-de-ellendun|Wikidata|Q1939977|Battle of Ellandun|51.525|-1.792|Anglo-Saxon territorial conflicts
+batalla-de-anzen|Wikidata|Q1639273|Battle of Anzen|40.39|36.09|Arab–Byzantine wars
+saqueo-de-amorio|Wikidata|Q1669285|Sack of Amorium|39.0204|31.2891|Arab–Byzantine wars
+batalla-de-fontenoy-de-841|Wikidata|Q1430939|Battle of Fontenoy|47.65|3.3|Civil War between the sons of Louis the Pious
+batalla-de-clavijo|Wikidata|Q635213|Battle of Clavijo|42.3689|-2.4067|Reconquista
+batalla-de-tablada|Wikidata|Q5723004|Battle of Tablada|37.3621|-6.135|Viking raid on Galicia and Asturias
+batalla-de-ostia|Wikidata|Q1268954|Battle of Ostia|41.75|12.2833|
+batalla-de-albelda-851|Wikidata|Q3751537|Battle of Albelda|42.35|-2.4667|Reconquista
+toma-de-york-por-los-vikingos|Wikidata|Q98785100|Battle of York|53.9583|-1.0803|Viking activity in the British Isles
+batalla-de-ashdown|Wikidata|Q2237365|Battle of Ashdown|51.535|-1.23|Viking activity in the British Isles
+batalla-de-hafrsfjord|Wikidata|Q515561|Battle of Hafrsfjord|58.9415|5.6715|Unification of Norway
+batalla-de-andernach|Wikidata|Q908101|Battle of Andernach|50.4392|7.4062|
+batalla-de-edington|Wikidata|Q2305651|Battle of Edington|51.4403|-2.2422|Viking activity in the British Isles
+batalla-de-polvoraria|Wikidata|Q17622621|Battle of Polvoraria|41.9661|-5.6822|
+batalla-de-saucourt|Wikidata|Q2445761|Battle of Saucourt-en-Vimeu|50.0818|1.5994|
+batalla-de-bulgarofigo|Wikidata|Q1811747|Battle of Boulgarophygon|41.4333|27.1|Byzantine–Bulgarian Wars
+batalla-de-tettenhall|Wikidata|Q2253682|Battle of Tettenhall|52.5833|-2.1333|Viking activity in the British Isles
+batalla-de-achelous|Wikidata|Q658731|Battle of Achelous|42.6431|27.6367|Byzantine–Bulgarian War of 913–927
+batalla-de-san-esteban-de-gormaz|Wikidata|Q4872270|Battle of San Esteban de Gormaz|41.5833|-3.2|Reconquista
+batalla-de-valdejunquera|Wikidata|Q1511005|Battle of Valdejunquera|42.7544|-1.9333|Reconquista
+batalla-de-bach-dang-938|Wikidata|Q2890760|Battle of Bach Dang River|20.8442|106.6317|Vietnamese independence wars
+batalla-de-alhandega|Wikidata|Q125861402|Battle of Alhandega|40.7128|-5.6161|Reconquista
+batalla-de-simancas|Wikidata|Q1518266|Battle of Simancas|41.6|-4.8167|Reconquista
+batalla-de-marash-953|Wikidata|Q2889228|Battle of Marash|37.5833|36.9333|Arab–Byzantine wars
+batalla-de-stainmore|Wikidata|Q1992687|Battle of Stainmore|54.524|-2.226|Viking activity in the British Isles
+batalla-de-lechfeld|Wikidata|Q273069|Battle of Lechfeld|48.35|10.92|Hungarian invasions of Europe
+toma-de-alepo-962|Wikidata|Q28717575|Sack of Aleppo|36.2|37.15|Arab–Byzantine wars
+asedio-de-dorostolon|Wikidata|Q737655|Siege of Dorostolon|44.1186|27.2603|Sviatoslav's invasion of Bulgaria
+sitio-de-dorostolon|Wikidata|Q737655|Siege of Dorostolon|44.1186|27.2603|Sviatoslav's invasion of Bulgaria
+batalla-de-cedynia|Wikidata|Q645905|Battle of Cedynia|53.25|14.483|
+batalla-de-gaoliang|Wikidata|Q4871081|Battle of Gaoliang River|39.9042|116.4074|
+batalla-de-tara-980|Wikidata|Q4562817|Battle of Tara|53.5775|-6.6119|
+batalla-de-bach-ang-de-981|Wikidata|Q1073429|Battle of Bạch Đằng|20.99|106.755|
+batalla-de-rueda|Wikidata|Q4872212|Battle of Rueda|41.6|-4.8167|Reconquista
+batalla-del-rio-bach-ang-981|Wikidata|Q1073429|Battle of Bạch Đằng|20.99|106.755|
+batalla-de-stilo|Wikidata|Q703523|Battle of Stilo|39.0254|17.2022|Muslim invasions of Italy
+batalla-de-maldon|Wikidata|Q1442050|Battle of Maldon|51.7153|0.7008|Viking activity in the British Isles
+batalla-de-orontes-994|Wikidata|Q4872981|Battle of the Orontes|35.25|36.5833|Arab–Byzantine wars
+batalla-de-glenmama|Wikidata|Q1992706|Battle of Glenmama|53.28|-6.525|
+batalla-de-svolder|Wikidata|Q1163186|Battle of Svolder|55.75|12.75|Viking Age Norway
+batalla-de-legnano|Wikidata|Q283364|Battle of Legnano|45.6033|8.9086|Guelphs and Ghibellines
+batalla-de-montgisard|Wikidata|Q847287|Battle of Montgisard|31.86|34.92|Crusader battles between 1149 and 1189
+batalla-de-uji-1180|Wikidata|Q1887494|Battle of Uji|34.8808|135.7794|Genpei War
+batalla-de-kurikara|Wikidata|Q2889028|Battle of Kurikara|36.6617|136.821|Genpei War
+batalla-de-ichi-no-tani|Wikidata|Q2116658|Battle of Ichi-no-Tani|34.6403|135.1053|Genpei War
+batalla-de-dan-no-ura|Wikidata|Q968676|Battle of Dan-no-ura|33.9651|130.9566|Genpei War
+batalla-de-yashima|Wikidata|Q2117322|Battle of Yashima|34.3456|134.1223|Genpei War
+asedio-de-jerusalen-1187|Wikidata|Q815161|Conquest of Jerusalem|31.7833|35.2167|Crusader battles between 1149 and 1189
+batalla-de-cresson|Wikidata|Q577190|Battle of Cresson|32.7351|35.3545|Crusader battles between 1149 and 1189
+batalla-de-hattin|Wikidata|Q233568|Battle of Hattin|32.7983|35.4596|Crusader battles between 1149 and 1189
+batalla-de-los-cuernos-de-hattin|Wikidata|Q233568|Battle of Hattin|32.7983|35.4596|Crusader battles between 1149 and 1189
+toma-de-jerusalen-por-saladino|Wikidata|Q815161|Conquest of Jerusalem|31.7833|35.2167|Crusader battles between 1149 and 1189
+batalla-de-arsuf|Wikidata|Q940026|Battle of Arsuf|32.1944|34.8069|Third Crusade
+batalla-de-jaffa|Wikidata|Q2008448|Battle of Jaffa|32.0544|34.7516|Third Crusade
+batalla-de-chandawar|Wikidata|Q4870708|Battle of Chandawar|27.107|78.367|
+batalla-de-alarcos|Wikidata|Q1481920|Battle of Alarcos|38.9528|-4|Spanish Christian–Muslim War of 1172–1212
+batalla-de-shamkor|Wikidata|Q1048657|Battle of Shamkor|40.8297|46.0189|Georgian–Seljuk wars
+batalla-de-gisors|Wikidata|Q2236918|Battle of Gisors|49.2617|1.7436|Anglo-French War of 1194–1199
+batalla-de-basiani|Wikidata|Q2920414|Battle of Basian|39.9797|41.6756|Georgian–Seljuk wars
+batalla-de-andkhud|Wikidata|Q113993568|Battle of Andkhud|36.953|65.1253|
+saqueo-de-constantinopla-1204|Wikidata|Q767844|Siege of Constantinople|41.0167|28.9769|Fourth Crusade
+batalla-de-adrianopolis-1205|Wikidata|Q1427630|Battle of Adrianople|41.6667|26.5667|Byzantine–Bulgarian Wars
+asedio-de-carcasona-1209|Wikidata|Q3485852|Siege of Carcassonne|43.2131|2.3519|Albigensian Crusade
+sitio-de-carcasona|Wikidata|Q3485852|Siege of Carcassonne|43.2131|2.3519|Albigensian Crusade
+batalla-de-yehuling|Wikidata|Q1018947|Battle of Yehuling|41.1037|114.717|Mongol conquest of the Jin dynasty
+batalla-del-paso-de-yehuling|Wikidata|Q1018947|Battle of Yehuling|41.1037|114.717|Mongol conquest of the Jin dynasty
+batalla-de-las-navas-de-tolosa|Wikidata|Q219697|Battle of Las Navas de Tolosa|38.343|-3.549|Spanish Christian–Muslim War of 1172–1212
+batalla-de-muret|Wikidata|Q1354080|Battle of Muret|43.4611|1.3267|Albigensian Crusade
+batalla-de-bouvines|Wikidata|Q830626|Battle of Bouvines|50.58|3.225|Anglo-French War of 1213–14
+sitio-de-zhongdu|Wikidata|Q954923|Siege of Zhongdu|39.905|116.3914|Mongol conquest of the Jin dynasty
+asedio-de-zhongdu-1215|Wikidata|Q954923|Siege of Zhongdu|39.905|116.3914|Mongol conquest of the Jin dynasty
+batalla-de-lincoln-1217|Wikidata|Q1855461|Battle of Lincoln|53.2333|-0.5387|First Barons' War
+batalla-de-sandwich|Wikidata|Q1136870|Battle of Sandwich (1217)|51.2703|1.42|First Barons' War
+batalla-de-lyndanisse|Wikidata|Q1341824|Battle of Lyndanisse|59.4353|24.7394|Northern Crusades
+batalla-del-rio-kalka|Wikidata|Q570204|Battle of the Kalka River|47.2508|37.4957|Mongol invasions and conquests
+batalla-de-garnisi|Wikidata|Q2916261|Battle of Garni|40.1194|44.7231|Khwarazmian campaigns in Georgia
+batalla-de-bornhoved-1227|Wikidata|Q490223|Battle of Bornhöved|54.0667|10.2|Dano–German War
+batalla-de-klokotnitsa|Wikidata|Q1459494|Battle of Klokotnitsa|41.9833|25.5|Byzantine–Bulgarian Wars
+batalla-de-jerez-1231|Wikidata|Q2888869|Battle of Jerez|36.6817|-6.1378|Reconquista
+batalla-de-kirina|Wikidata|Q1319855|Battle of Kirina|12.3064|-8.1517|Mali Empire
+batalla-de-saule|Wikidata|Q853754|Battle of Saule|56.115|23.5144|Livonian Crusade
+batalla-de-cortenuova|Wikidata|Q1169274|Battle of Cortenuova|45.5333|9.7833|Guelphs and Ghibellines
+batalla-del-puig|Wikidata|Q2890815|Battle of the Puig|39.5833|-0.3|Aragonese conquest of Valencia
+batalla-del-rio-sit|Wikidata|Q183249|Battle of the Sit River|58.0685|37.852|Mongol invasion of Kievan Rus'
+batalla-del-neva|Wikidata|Q521799|Battle of the Neva|59.8075|30.6042|Swedish–Novgorodian Wars
+saqueo-de-kiev|Wikidata|Q815162|Siege of Kyiv|50.45|30.5236|Mongol invasion of Kievan Rus'
+batalla-de-legnica|Wikidata|Q159512|Battle of Legnica|51.1453|16.2228|Mongol invasions and conquests
+batalla-de-mohi|Wikidata|Q705874|Battle of Mohi|47.9778|20.9131|Mongol invasions and conquests
+batalla-de-taillebourg|Wikidata|Q1669489|Battle of Taillebourg|45.83|-0.65|Saintonge War
+batalla-de-la-forbie|Wikidata|Q578201|Battle of Forbie|31.6058|34.5464|Crusades
+batalla-de-leitha|Wikidata|Q446410|Battle of the Leitha River|47.7367|16.2303|
+batalla-de-fariskur|Wikidata|Q1148862|Battle of Fariskur|31.3297|31.7147|Seventh Crusade
+batalla-de-mansura|Wikidata|Q2528398|Battle of Mansurah|31.0456|31.3826|Seventh Crusade
+saqueo-de-bagdad|Wikidata|Q369560|Siege of Baghdad|33.3475|44.335|Mongol invasion of Persia and Mesopotamia
+batalla-de-diaoyu|Wikidata|Q48880934|Siege of Diaoyucheng|30.0038|106.3127|Mongol conquest of the Song dynasty
+batalla-de-pelagonia|Wikidata|Q763428|Battle of Pelagonia|40.8167|21.5667|Nicaean–Latin wars
+batalla-de-ain-jalut|Wikidata|Q244356|Battle of Ain Jalut|32.55|35.357|Mongol invasions of the Levant
+batalla-de-ain-yalut|Wikidata|Q244356|Battle of Ain Jalut|32.55|35.357|Mongol invasions of the Levant
+batalla-de-durbe|Wikidata|Q600609|Battle of Durbe|56.595|21.35|Lithuanian Crusade
+batalla-de-homs-1260|Wikidata|Q939358|First Battle of Homs|34.7232|36.7145|
+batalla-de-montaperti|Wikidata|Q587095|Battle of Montaperti|43.3153|11.4394|Guelphs and Ghibellines
+batalla-de-largs|Wikidata|Q2097266|Battle of Largs|55.7925|-4.8678|Scottish–Norwegian War
+batalla-de-lewes|Wikidata|Q2164009|Battle of Lewes|50.8786|-0.0139|Second Barons' War
+batalla-de-evesham|Wikidata|Q1339928|Battle of Evesham|52.1081|-1.9461|Second Barons' War
+batalla-de-benevento|Wikidata|Q283062|Battle of Benevento|41.1342|14.7733|Crusade against the Hohenstaufen
+batalla-de-mari|Wikidata|Q2571558|Battle of Mari|36.5314|36.3642|
+batalla-de-xiangyang|Wikidata|Q1205096|Battle of Xiangyang|32.0306|112.1403|Mongol conquest of the Song dynasty
+sitio-de-xiangyang|Wikidata|Q1205096|Battle of Xiangyang|32.0306|112.1403|Mongol conquest of the Song dynasty
+batalla-de-tagliacozzo|Wikidata|Q1894062|Battle of Tagliacozzo|42.0658|13.2567|Crusade against the Hohenstaufen
+batalla-de-bun-ei|Wikidata|Q2237386|Battle of Bun'ei|33.618|130.333|Mongol invasions of Japan
+batalla-de-ecija-1275|Wikidata|Q4118271|Battle of Écija|37.5333|-5.0833|Battle of the Strait
+batalla-de-alcoy|Wikidata|Q20103586|Battle of Alcoy|38.6983|-0.4736|Aragonese conquest of Valencia
+batalla-de-elbistan|Wikidata|Q2628082|Battle of Elbistan|38.2014|37.1883|Anatolia
+batalla-de-marchfeld|Wikidata|Q700194|Battle on the Marchfeld|48.4815|16.8773|Austrian succession conflict
+batalla-de-aizkraukle|Wikidata|Q1640209|Battle of Aizkraukle|56.6|25.25|Livonian Crusade
+batalla-de-yamen|Wikidata|Q1078359|Battle of Yamen|22.27|113.08|Mongol conquest of the Song dynasty
+batalla-de-moclin-1280|Wikidata|Q4871751|Battle of Moclín|37.3389|-3.7861|Reconquista
+batalla-de-homs-1281|Wikidata|Q2726734|Second Battle of Homs|34.7232|36.7145|Mongol invasions of the Levant
+batalla-de-koan|Wikidata|Q2237622|Battle of Kōan|33.6251|130.3328|Mongol invasions of Japan
+segunda-batalla-de-homs-1281|Wikidata|Q2726734|Second Battle of Homs|34.7232|36.7145|Mongol invasions of the Levant
+batalla-de-malta-1283|Wikidata|Q2889222|Battle of Malta|35.895|14.5206|War of the Sicilian Vespers
+batalla-de-meloria|Wikidata|Q118951|Battle of Meloria|43.3172|9.9756|
+batalla-de-las-formigues|Wikidata|Q2890678|Battle of Les Formigues|41.85|3.1833|Aragonese Crusade
+batalla-del-coll-de-panissars|Wikidata|Q2890887|Battle of the Col de Panissars|42.4556|2.8561|Aragonese Crusade
+batalla-de-bach-dang-1288|Wikidata|Q1369379|Battle of Bạch Đằng|20.937|106.629|Mongol invasions of Vietnam
+batalla-de-worringen|Wikidata|Q152295|Battle of Worringen|51.0425|6.8878|War of the Limburg Succession
+batalla-de-campaldino|Wikidata|Q2888241|Battle of Campaldino|43.7376|11.7526|Guelphs and Ghibellines
+caida-de-acre|Wikidata|Q325985|Siege of Acre|32.9333|35.0833|Fall of Outremer
+batalla-de-dunbar-1296|Wikidata|Q1509663|Battle of Dunbar|55.9769|-2.5212|First War of Scottish Independence
+saqueo-de-berwick|Wikidata|Q5036985|Capture of Berwick|55.775|-2.013|First War of Scottish Independence
+batalla-del-puente-de-stirling|Wikidata|Q499626|Battle of Stirling Bridge|56.13|-3.935|Wars of Scottish Independence
+batalla-de-curzola|Wikidata|Q2139987|Battle of Curzola|42.8675|16.9733|War of Curzola
+batalla-de-falkirk|Wikidata|Q589318|Battle of Falkirk|55.9875|-3.76|Wars of Scottish Independence
+batalla-de-wadi-al-khazandar|Wikidata|Q2290814|Battle of Wadi al-Khaznadar|34.7368|36.7156|Mongol invasions of the Levant
+batalla-de-sanluri|Wikidata|Q1762486|Battle of Sanluri|39.5667|8.9|Aragonese conquest of Sardinia
+batalla-de-grunwald|Wikidata|Q33570|Battle of Grunwald|53.4861|20.1247|Polish-Lithuanian-Teutonic War
+batalla-de-harlaw|Wikidata|Q766136|Battle of Harlaw|57.3081|-2.4119|Macdonald uprising
+batalla-de-agincourt|Wikidata|Q188495|Battle of Agincourt|50.4633|2.1414|Hundred Years' War
+toma-de-ceuta|Wikidata|Q2888296|Conquest of Ceuta|35.8958|-5.3003|Moroccan–Portuguese conflicts
+batalla-de-vitkov|Wikidata|Q181480|Battle of Vítkov Hill|50.0888|14.4514|Hussite Wars
+batalla-de-bauge|Wikidata|Q1785755|Battle of Baugé|47.541|-0.105|Hundred Years' War
+batalla-de-kutna-hora|Wikidata|Q3493159|Battle of Kutná Hora|49.9915|15.2195|Hussite Wars
+batalla-de-cravant|Wikidata|Q1500532|Battle of Cravant|47.6839|3.6917|Hundred Years' War
+batalla-de-verneuil|Wikidata|Q425617|Battle of Verneuil|48.755|0.94|Hundred Years' War
+batalla-de-aussig|Wikidata|Q1787589|Battle of Aussig|50.6598|13.9648|Hussite Wars
+batalla-de-maclodio|Wikidata|Q671340|Battle of Maclodio|45.4833|10.05|Wars in Lombardy
+sitio-de-orleans|Wikidata|Q392213|Siege of Orléans|47.9025|1.9089|Hundred Years' War
+batalla-de-patay|Wikidata|Q648535|Battle of Patay|48.0483|1.6958|Hundred Years' War
+batalla-de-domazlice|Wikidata|Q1968819|Battle of Domažlice|49.4083|12.9934|Hussite Wars
+batalla-de-la-higueruela|Wikidata|Q1807251|Battle of La Higueruela|37.2375|-3.7079|Reconquista
+batalla-de-san-romano|Wikidata|Q2889924|Battle of San Romano|43.689|10.7581|Wars in Lombardy
+batalla-de-lipany|Wikidata|Q935088|Battle of Lipany|50.0286|14.9369|Hussite Wars
+batalla-de-gerberoy|Wikidata|Q1885831|Battle of Gerberoy|49.535|1.8506|Hundred Years' War
+batalla-de-ponza|Wikidata|Q2274566|Battle of Ponza|40.9|12.9667|Aragonese conquest of Naples
+batalla-de-anghiari|Wikidata|Q1779008|Battle of Anghiari|43.5468|12.0696|Wars in Lombardy
+batalla-de-san-jacobo-en-el-birs|Wikidata|Q451853|Battle of St. Jakob an der Birs|47.542|7.618|Old Zürich War
+batalla-de-st-jakob-an-der-birs|Wikidata|Q451853|Battle of St. Jakob an der Birs|47.542|7.618|Old Zürich War
+batalla-de-torvioll|Wikidata|Q1934137|Battle of Torvioll|41.7667|20.3667|Skanderbeg's Albanian campaign
+batalla-de-varna|Wikidata|Q32832|Battle of Varna|43.2167|27.8833|Crusade of Varna
+batalla-de-olmedo|Wikidata|Q2473814|First Battle of Olmedo|41.2872|-4.6867|Castilian Civil War
+batalla-de-kosovo-1448|Wikidata|Q698706|Battle of Kosovo|42.63|21.12|Ottoman Wars in Europe
+segunda-batalla-de-kosovo|Wikidata|Q698706|Battle of Kosovo|42.63|21.12|Ottoman Wars in Europe
+batalla-de-alfarrobeira|Wikidata|Q2887822|Battle of Alfarrobeira|38.8711|-9.0779|
+batalla-de-formigny|Wikidata|Q1140646|Battle of Formigny|49.3372|-0.8978|Hundred Years' War
+batalla-de-castillon|Wikidata|Q932613|Battle of Castillon|44.8517|-0.0189|Hundred Years' War
+batalla-de-gavere|Wikidata|Q1777327|Battle of Gavere|50.9333|3.65|Revolt of Ghent
+batalla-de-st-albans|Wikidata|Q842796|First Battle of St Albans|51.7487|0.339|Wars of the Roses
+sitio-de-belgrado|Wikidata|Q244980|Siege of Belgrade|44.8167|20.4667|Serbian–Ottoman Wars
+batalla-de-albulena|Wikidata|Q74072|Battle of Albulena|41.6019|19.7181|Ottoman Wars in Europe
+batalla-de-blore-heath|Wikidata|Q581401|Battle of Blore Heath|52.9136|-2.4247|Wars of the Roses
+batalla-de-northampton|Wikidata|Q916295|Battle of Northampton|52.2231|-0.8842|Wars of the Roses
+batalla-de-wakefield|Wikidata|Q906912|Battle of Wakefield|53.6801|-1.4922|Wars of the Roses
+batalla-de-mortimer-s-cross|Wikidata|Q620585|Battle of Mortimer's Cross|52.3186|-2.8692|Wars of the Roses
+batalla-de-towton|Wikidata|Q634629|Battle of Towton|53.8397|-1.2683|Wars of the Roses
+batalla-de-hexham|Wikidata|Q1635231|Battle of Hexham|54.97|-2.1|Wars of the Roses
+batalla-de-baia|Wikidata|Q2510875|Battle of Baia|47.425|26.229|
+batalla-de-edgecote-moor|Wikidata|Q4870840|Battle of Danes Moor|52.1144|-1.2472|Viking activity in the British Isles
+batalla-de-barnet|Wikidata|Q1428169|Battle of Barnet|51.6658|-0.1989|Wars of the Roses
+batalla-de-brunkeberg|Wikidata|Q1638031|Battle of Brunkeberg|59.3294|18.0686|Dano-Swedish War
+batalla-de-shelon|Wikidata|Q2536997|Battle of Shelon|58.2|30.7667|Moscow-Novgorod War of 1471
+batalla-de-tewkesbury|Wikidata|Q1337059|Battle of Tewkesbury|51.9864|-2.1614|Wars of the Roses
+batalla-de-otlukbeli|Wikidata|Q2007212|Battle of Otlukbeli|39.9736|40.0222|Ottoman Wars in the Near East
+batalla-de-vaslui|Wikidata|Q1073358|Battle of Vaslui|46.605|27.745|Ottoman–Hungarian Wars
+batalla-de-grandson|Wikidata|Q668008|Battle of Grandson|46.8169|6.6331|Burgundian Wars
+batalla-de-morat|Wikidata|Q688502|Battle of Morat|46.9333|7.1167|Burgundian Wars
+batalla-de-toro|Wikidata|Q2734129|Battle of Toro|41.4958|-5.4444|War of the Castilian Succession
+batalla-de-valea-alba|Wikidata|Q2533670|Battle of Valea Albă|47.0783|26.5603|Moldavian–Ottoman Wars
+batalla-de-nancy|Wikidata|Q316877|Battle of Nancy|48.6953|6.1813|Burgundian Wars
+batalla-de-giornico|Wikidata|Q472614|Battle of Giornico|46.3833|8.8833|Transalpine campaigns of the Old Swiss Confederacy
+batalla-de-breadfield|Wikidata|Q690291|Battle of Breadfield|45.9375|23.3444|Ottoman–Hungarian Wars
+batalla-de-guinegate-1479|Wikidata|Q1456533|Battle of Guinegate|50.6081|2.2711|War of the Burgundian Succession
+toma-de-otranto|Wikidata|Q695198|Ottoman invasion of Otranto|40.15|18.4833|Ottoman Wars in Europe
+batalla-de-lucena|Wikidata|Q20768628|Battle of Lucena|37.4089|-4.4853|Granada War
+batalla-de-bosworth|Wikidata|Q222013|Battle of Bosworth Field|52.5911|-1.4103|Wars of the Roses
+batalla-de-stoke|Wikidata|Q1495481|Battle of Stoke Field|53.035|-0.888|Wars of the Roses
+batalla-de-stoke-field|Wikidata|Q1495481|Battle of Stoke Field|53.035|-0.888|Wars of the Roses
+batalla-de-saint-aubin-du-cormier|Wikidata|Q2889856|Battle of Saint-Aubin-du-Cormier|48.2603|-1.3975|Mad War
+batalla-de-sauchieburn|Wikidata|Q3775989|Battle of Sauchieburn|56.0667|-3.9167|
+batalla-de-krbava|Wikidata|Q694379|Battle of Krbava Field|44.6|15.7|Ottoman Wars in Europe
+batalla-de-acentejo|Wikidata|Q5452496|First Battle of Acentejo|28.4389|-16.4617|Conquest of Tenerife
+batalla-de-zonchio|Wikidata|Q2351714|Battle of Zonchio|36.9|21.6833|Second Ottoman–Venetian War
+batalla-de-hemmingstedt|Wikidata|Q656190|Battle of Hemmingstedt|54.1472|9.0719|
+batalla-de-nieuwpoort|Wikidata|Q1392|Battle of Nieuwpoort|51.1558|2.7383|Eighty Years' War
+batalla-de-sekigahara|Wikidata|Q234188|Battle of Sekigahara|35.3705|136.4616|Sekigahara Campaign
+batalla-de-guraslau|Wikidata|Q3565441|Battle of Guruslău|47.25|23.0167|Long War
+batalla-de-kircholm|Wikidata|Q937332|Battle of Kircholm|56.8486|24.3481|Polish–Swedish War of 1600–11
+batalla-de-gibraltar-1607|Wikidata|Q667179|Battle of Gibraltar|36.1389|-5.3986|Eighty Years' War
+batalla-de-klushino|Wikidata|Q932228|Battle of Klushino|55.6575|34.93|Polish–Muscovite War
+batalla-de-swally|Wikidata|Q2092338|Battle of Swally|21.1667|72.6167|Dutch–Portuguese War
+batalla-de-la-montana-blanca|CDB90|2 Q4373|Battle of White Mountain|50.07833|14.31944|Thirty Years' War of 1618-1648
+batalla-de-hochst|Wikidata|Q661686|Battle of Höchst|50.095|8.5531|Palatinate campaign
+batalla-de-mbumbi|Wikidata|Q4871703|Battle of Mbumbi|-7.025|14.305|
+batalla-de-wimpfen|Wikidata|Q661764|Battle of Wimpfen|49.1972|9.1722|Palatinate campaign
+sitio-de-bergen-op-zoom-1622|Wikidata|Q1838038|Siege of Bergen op Zoom|51.5|4.3|Thirty Years' War
+batalla-de-stadtlohn|Wikidata|Q708574|Battle of Stadtlohn|52.0198|6.9467|Palatinate campaign
+batalla-de-lutter|Wikidata|Q629302|Battle of Lutter|51.9669|10.2386|Thirty Years' War
+batalla-del-puente-de-dessau|CDB90|4 Q677121|Battle of Dessau Bridge|51.83344|12.25177|Thirty Years' War of 1618-1648
+batalla-de-oliwa|Wikidata|Q1967790|Battle of Oliwa|54.352|18.6466|Polish–Swedish War of 1626–1629
+captura-de-la-flota-de-la-plata-en-matanzas|Wikidata|Q2610822|Battle in the Bay of Matanzas|23.3333|-81.5667|Eighty Years' War
+batalla-de-trzciana|Wikidata|Q380067|Battle of Trzciana|53.8005|19.0631|Thirty Years' War
+batalla-de-breitenfeld|CDB90|6 Q205379|Battle of Breitenfeld (1631)|51.4|12.33333|Thirty Years' War of 1618-1648
+batalla-de-alte-veste|CDB90|8 Q2002331|Battle of the Alte Veste|49.45278|10.96528|Thirty Years' War of 1618-1648
+batalla-de-lutzen|CDB90|9 Q167259|Battle of Lützen (1632)|51.26778|12.15667|Thirty Years' War of 1618-1648
+batalla-de-rain|Wikidata|Q703436|Battle of Rain|48.6775|10.9125|Thirty Years' War
+batalla-de-liaoluo|Wikidata|Q2025874|Battle of Liaoluo Bay|24.41|118.38|Sino-Dutch conflicts
+batalla-de-nordlingen|Wikidata|Q312212|Battle of Nördlingen|48.8056|10.4858|Thirty Years' War
+batalla-de-tornavento|Wikidata|Q4245345|Battle of Tornavento|45.6|8.6333|Thirty Years' War
+batalla-de-wittstock|Wikidata|Q428972|Battle of Wittstock|53.1636|12.4855|Thirty Years' War
+batalla-de-rheinfelden|Wikidata|Q331518|Battle of Rheinfelden|47.55|7.8|Thirty Years' War
+sitio-de-breisach|Wikidata|Q331565|Siege of Breisach|48.0325|7.5774|Thirty Years' War
+batalla-de-montjuic|Wikidata|Q331170|Battle of Montjuïc|41.3672|2.1589|Reapers' War
+batalla-de-breitenfeld-1642|Wikidata|Q1754785|Battle of Breitenfeld|51.3403|12.3748|Thirty Years' War
+batalla-de-edgehill|CDB90|20 Q1478525|Battle of Edgehill|52.13997|-1.48416|First English Civil War of 1642-1646
+batalla-de-rocroi|CDB90|13 Q728480|Battle of Rocroi|49.91944|4.52778|Thirty Years' War of 1618-1648
+batalla-de-tuttlingen|Wikidata|Q1436705|Battle of Tuttlingen|47.9811|8.8206|Thirty Years' War
+batalla-de-friburgo-1644|Wikidata|Q174574|Battle of Freiburg|47.9955|7.8522|Thirty Years' War
+batalla-de-marston-moor|Wikidata|Q326417|Battle of Marston Moor|53.9622|-1.2542|English Civil War
+batalla-de-montijo|Wikidata|Q2889392|Battle of Montijo|38.89|-6.6|Portuguese Restoration War
+batalla-de-tippermuir|Wikidata|Q4087469|Battle of Tippermuir|56.3956|-3.54|Wars of the Three Kingdoms
+batalla-del-paso-de-shanhai|Wikidata|Q4520158|Battle of Shanhai Pass|39.9789|119.7756|transition from Ming to Qing
+batalla-de-herbsthausen|Wikidata|Q913821|Battle of Herbsthausen|49.402|9.829|Thirty Years' War
+batalla-de-inverlochy-1645|Wikidata|Q4087424|Battle of Inverlochy|56.831|-5.079|Wars of the Three Kingdoms
+batalla-de-jankau|Wikidata|Q1415925|Battle of Jankau|49.6503|14.7294|Thirty Years' War
+batalla-de-naseby|Wikidata|Q949724|Battle of Naseby|52.4156|-0.9953|English Civil War
+batalla-de-nordlingen-1645|Wikidata|Q630142|Battle of Nördlingen|48.85|10.6167|Thirty Years' War
+batalla-de-philiphaugh|Wikidata|Q4087476|Battle of Philiphaugh|55.5398|-2.8857|Wars of the Three Kingdoms
+batalla-de-benburb|Wikidata|Q522168|Battle of Benburb|54.412|-6.746|Irish Confederate Wars
+batalla-de-korsun|Wikidata|Q2443770|Battle of Korsuń|49.4361|31.1703|Khmelnytsky Uprising
+batalla-de-lens|Wikidata|Q2164950|Battle of Lens|50.4322|2.8333|Thirty Years' War
+batalla-de-preston-1648|CDB90|26 Q510943|Battle of Preston (1648)|53.75278|-2.67944|Second English Civil War of 1648-1649
+batalla-de-pyliavtsi|Wikidata|Q1973061|Battle of Pyliavtsi|49.599|27.46|Khmelnytsky Uprising
+batalla-de-zhovti-vody|Wikidata|Q1073645|Battle of Zhovti Vody|48.6253|33.7259|Khmelnytsky Uprising
+batalla-de-zusmarshausen|Wikidata|Q519818|Battle of Zusmarshausen|48.4002|10.5967|Thirty Years' War
+primera-batalla-de-guararapes|Wikidata|Q3504102|Battle of Guararapes|-8.1122|-35.0156|Dutch–Portuguese War
+sitio-de-praga-1648|Wikidata|Q3494380|Battle of Prague|50.0864|14.4122|Thirty Years' War
+batalla-de-fort-necessity|Wikidata|Q2449358|Battle of Fort Necessity|39.8141|-79.5871|French and Indian War
+batalla-de-monongahela|Wikidata|Q524828|Battle of the Monongahela|40.442|-80.011|Seven Years' War
+batalla-de-lobositz|CDB90|64 Q694478|Battle of Lobositz|50.51278|14.03333|Seven Years' War of 1754-1763
+batalla-de-kolin|CDB90|67 Q127299|Battle of Kolín|50.02889|15.12194|Seven Years' War of 1754-1763
+batalla-de-leuthen|CDB90|70 Q313435|Battle of Leuthen|51.15211|16.75253|Seven Years' War of 1754-1763
+batalla-de-plassey|Wikidata|Q203233|Battle of Plassey|23.8|88.25|Seven Years' War
+batalla-de-rossbach|Wikidata|Q573972|Battle of Rossbach|51.2694|11.8944|Seven Years' War
+sitio-de-fort-william-henry|Wikidata|Q2080325|Siege of Fort William Henry|43.4203|-73.7111|Seven Years' War
+batalla-de-carillon|Wikidata|Q697897|Battle of Carillon|43.8417|-73.3875|Seven Years' War
+batalla-de-hochkirch|CDB90|73 Q695925|Battle of Hochkirch|51.14861|14.57|Seven Years' War of 1754-1763
+batalla-de-zorndorf|Wikidata|Q663405|Battle of Zorndorf|52.6719|14.6544|Seven Years' War
+sitio-de-louisbourg-1758|Wikidata|Q3050672|Siege of Louisbourg|45.9199|-59.9728|French and Indian War
+batalla-de-kunersdorf|Wikidata|Q170400|Battle of Kunersdorf|52.3531|14.6128|Seven Years' War
+batalla-de-minden|Wikidata|Q683044|Battle of Minden|52.3278|8.8909|Seven Years' War
+batalla-de-la-bahia-de-quiberon|Wikidata|Q450318|Battle of Quiberon Bay|47.5167|-3|Seven Years' War
+batalla-de-las-llanuras-de-abraham|CDB90|77 Q311726|Battle of the Plains of Abraham|46.80167|-71.22|Seven Years' War of 1754-1763
+batalla-de-torgau|Wikidata|Q688802|Battle of Torgau|51.5733|12.9146|Seven Years' War
+batalla-de-wandiwash|Wikidata|Q658845|Battle of Wandiwash|12.5|79.62|Seven Years' War
+batalla-de-panipat-de-1761|Wikidata|Q1259218|Third Battle of Panipat|29.39|76.97|
+sitio-de-pondicherry-1761|Wikidata|Q3073029|Siege of Pondicherry|11.93|79.83|Seven Years' War
+tercera-batalla-de-panipat|Wikidata|Q1259218|Third Battle of Panipat|29.39|76.97|
+toma-de-la-habana|Wikidata|Q562277|Battle of Havana|23.0964|-82.3747|Anglo-Spanish War
+toma-de-manila-por-los-britanicos|Wikidata|Q2617813|Battle of Manila|14.58|120.9775|Anglo-Spanish War
+batalla-de-buxar|Wikidata|Q2355467|Battle of Buxar|25.5667|83.9833|Bengal War
+batalla-de-chesme|Wikidata|Q1620408|Battle of Chesma|38.33|26.29|Sixth Russo-Turkish War
+batalla-de-kagul|Wikidata|Q700218|Battle of Kagul|45.9167|28.1833|
+batalla-de-larga|Wikidata|Q2456110|Battle of Larga|46.654|29.2458|
+batalla-de-bunker-hill|Wikidata|Q334029|Battle of Bunker Hill|42.3764|-71.0608|American Revolutionary War
+batallas-de-lexington-y-concord|Wikidata|Q778010|Battles of Lexington and Concord|42.4494|-71.2308|American Revolutionary War
+batalla-de-long-island|Wikidata|Q862751|Battle of Long Island|40.665|-73.981|American Revolutionary War
+batalla-de-trenton|Wikidata|Q653664|Battle of Trenton|40.2258|-74.7647|American Revolutionary War
+batalla-de-brandywine|Wikidata|Q301487|Battle of Brandywine|39.872|-75.5901|American Revolutionary War
+batalla-de-saratoga|Wikidata|Q846674|Battles of Saratoga|42.9989|-73.6375|American Revolutionary War
+batalla-de-monmouth|CDB90|90 Q1638488|Battle of Monmouth|40.25889|-74.27528|American Revolutionary War of 1775-1783
+batalla-de-wadgaon|Wikidata|Q29025937|Battle of Wadgaon|18.7486|73.641|
+batalla-de-camden|CDB90|91 Q1539513|Battle of Camden|34.36455|-80.6139|American Revolutionary War of 1775-1783
+batalla-de-kings-mountain|Wikidata|Q2035455|Battle of Kings Mountain|35.1425|-81.3806|American Revolutionary War
+batalla-de-pollilur|Wikidata|Q4872075|Battle of Pollilur|12.9667|79.7|Second Anglo-Mysore War
+batalla-de-cowpens|CDB90|92 Q1326527|Battle of Cowpens|35.13683|-81.816|American Revolutionary War of 1775-1783
+batalla-de-guilford-courthouse|Wikidata|Q425773|Battle of Guilford Court House|36.132|-79.844|American Revolutionary War
+batalla-de-yorktown|Wikidata|Q459447|Siege of Yorktown|37.2308|-76.5025|American Revolutionary War
+batalla-de-la-bahia-de-chesapeake|Wikidata|Q1419459|Battle of the Chesapeake|36.9675|-75.5392|American Revolutionary War
+sitio-de-pensacola|Wikidata|Q2060558|Siege of Pensacola|30.3478|-87.2972|American Revolutionary War
+batalla-de-rach-gam-xoai-mut|Wikidata|Q1047091|Battle of Rạch Gầm-Xoài Mút|10.3389|106.325|Siamese-Vietnamese Wars
+batalla-de-rymnik|Wikidata|Q2234632|Battle of Rymnik|45.3917|27.0611|Seventh Russo-Turkish War
+batalla-del-isonzo-489|Wikidata|Q1281559|Battle of Isonzo|45.7697|13.3712|Ostrogothic conquest of Italy
+sitio-de-ravena-490-493|Wikidata|Q354560|Siege of Ravenna|44.4178|12.1994|Ostrogothic conquest of Italy
