@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 8.4295,
-   "imagenes": 119
+   "usd": 8.4777,
+   "imagenes": 120
   }
  },
  "historial": [
@@ -2437,6 +2437,29 @@
      "text_tokens": 0
     },
     "total_tokens": 2055
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-22T15:19:34Z",
+   "perfil": "pais_habitado",
+   "id": "lagash-y-su-canal",
+   "usd": 0.0482,
+   "usage": {
+    "input_tokens": 1154,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 1154
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2567
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
