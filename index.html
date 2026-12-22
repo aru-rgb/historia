@@ -505,6 +505,7 @@ body.eshome footer{margin-top:0}
 .lt-card .prep{font-size:12px;color:var(--mute);align-self:center}
 @media(max-width:700px){.lt{--lbl:92px}.lt-lab{font-size:11.5px;padding:8px 6px 8px 10px}.lt-card{bottom:8px;left:8px;right:8px;width:auto}}
 body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
+.lt-fu{font-size:12px;color:var(--soft);margin:-6px 0 12px}.lt-fu a{color:var(--gold)}
 .lt-dur{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 14px}.lt-dur div:first-child{grid-column:1/-1}.lt-dur div{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:9px;padding:7px 10px}.lt-dur span{display:block;font:600 10px Outfit,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}.lt-dur b{font:600 13px Inter,sans-serif;color:#fff}
 .favh{display:flex;align-items:center;gap:8px;font:600 20px Outfit,sans-serif;margin:28px 0 12px}.favh small{color:var(--mute);font:400 14px Inter,sans-serif}
 .favrow{position:relative}.favrow .bitem{padding-right:64px}.favx{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:rgba(245,196,81,.12);color:var(--gold);cursor:pointer;display:grid;place-items:center}.favx:hover{background:rgba(245,196,81,.25)}
@@ -928,6 +929,11 @@ footer .frase .fat{font-style:italic;opacity:.85}
    Las líneas sin traducción en un idioma se quedan en español. */
 const I18N_LANGS=[["es","Español"],["en","English"],["ca","Català"],["fr","Français"]];
 const I18N_T={
+/* Línea del tiempo: temas (2026-12-22) */
+"Tema":["Theme","Tema","Thème"],"Todos los temas":["All themes","Tots els temes","Tous les thèmes"],
+"Guerras y batallas":["Wars and battles","Guerres i batalles","Guerres et batailles"],"Tratados y acuerdos":["Treaties and agreements","Tractats i acords","Traités et accords"],
+"Revoluciones y revueltas":["Revolutions and revolts","Revolucions i revoltes","Révolutions et révoltes"],"Inventos y técnica":["Inventions and technology","Invents i tècnica","Inventions et techniques"],
+"Otros acontecimientos":["Other events","Altres esdeveniments","Autres événements"],
 /* Menú principal y pie */
 "Inicio":["Home","Inici","Accueil"],
 "Épocas":["Eras","Èpoques","Époques"],
@@ -2319,11 +2325,11 @@ function mrel(id){
 function linea(arg){
   const ORDZ=["E","O","F","C","I","A","S","P","N","M","U","G","X"],ORDC=["civ","din","per","acc","ciu","rel"];
   const EP=D.epochs,A0=Math.max(EP[0].y0,-12000),B0=EP[EP.length-1].y1;
-  const S=window._lt||(window._lt={cats:new Set(ORDC),pub:false,k:null,left:null,year:null,open:new Set(),fav:false});
+  const S=window._lt||(window._lt={cats:new Set(ORDC),pub:false,k:null,left:null,year:null,open:new Set(),fav:false});if(S.tm===undefined)S.tm="";
   const jump=arg!==undefined&&arg!==""&&!isNaN(parseInt(arg,10))?parseInt(arg,10):null;S.year=null;
   const yr=y=>y<0?`${-y} a. C.`:`${y} d. C.`,rng=x=>x.f||(x.y[0]===x.y[1]?yr(x.y[0]):`${yr(x.y[0])} – ${yr(x.y[1])}`);
   app.innerHTML=`<div class="tlstage lt"><section class="lt-hd"><h1>Qué pasaba a la vez en el mundo</h1></section>
-  <div class="lt-bar"><div class="lt-cats"><div class="mgrp mgrow" data-multi><span class="mlab">Apartados</span><div class="fb-ps">${ORDC.map(c=>`<button class="fb-p" data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div><div class="fb-x"><button data-t="fav" class="fb-p lt-tg">${STAR}Favoritos</button><button data-t="pub" class="fb-p lt-tg"><i></i>Solo publicados</button></div></div><label class="mgrp lt-epsel"><span class="mlab">Época</span><select id="ltep"><option value="">Toda la historia</option>${EP.map((e,i)=>`<option value="${i}">${esc(e.n)}</option>`).join("")}</select></label><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
+  <div class="lt-bar"><div class="lt-cats"><div class="mgrp mgrow" data-multi><span class="mlab">Apartados</span><div class="fb-ps">${ORDC.map(c=>`<button class="fb-p" data-c="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div><div class="fb-x"><button data-t="fav" class="fb-p lt-tg">${STAR}Favoritos</button><button data-t="pub" class="fb-p lt-tg"><i></i>Solo publicados</button></div></div><label class="mgrp lt-epsel"><span class="mlab">Tema</span><select id="lttm"><option value="">Todos los temas</option>${LTTM.map(([k,n])=>`<option value="${k}">${esc(n)}</option>`).join("")}</select></label><label class="mgrp lt-epsel"><span class="mlab">Época</span><select id="ltep"><option value="">Toda la historia</option>${EP.map((e,i)=>`<option value="${i}">${esc(e.n)}</option>`).join("")}</select></label><div class="lt-zoom"><button data-z="-" title="Alejar">−</button><button data-z="fit" title="Ver toda la historia">Todo</button><button data-z="+" title="Acercar">+</button></div></div>
   <div class="lt-sb"><div class="lt-box" id="ltbox"></div><div class="lt-card" id="ltcard" hidden></div></div></div>`;
   document.body.classList.add("nofoot");
   {const sb=app.querySelector(".lt-sb"),fit=()=>{if(!document.body.contains(sb))return removeEventListener("resize",fit);sb.style.height=Math.max(380,innerHeight-(sb.getBoundingClientRect().top+scrollY)-14)+"px"};fit();addEventListener("resize",fit)}
@@ -2331,7 +2337,7 @@ function linea(arg){
   const F=favGet(),saveF=()=>favSet(F);
   const lblW=()=>parseFloat(getComputedStyle(box.parentNode).getPropertyValue("--lbl"))||150,viewW=()=>box.clientWidth-lblW();
   const kMin=()=>viewW()/(B0-A0),kMax=260;
-  const L=()=>D.items.filter(x=>x.y&&S.cats.has(x.c)&&(!S.pub||x.s===2)&&(!S.fav||F.has(x.id))&&x.y[1]>=A0);
+  const L=()=>D.items.filter(x=>x.y&&S.cats.has(x.c)&&(!S.pub||x.s===2)&&(!S.fav||F.has(x.id))&&(!S.tm||ltTema(x)===S.tm)&&x.y[1]>=A0);
   let k,X,items,cut,curEl,fixEl,tagEl,fixTag;
   const step=()=>{const t=90/k,c=[1,2,5,10,20,25,50,100,200,250,500,1000];return c.find(s=>s>=t)||1000};
   function draw(){
@@ -2341,9 +2347,14 @@ function linea(arg){
     const byZ={};items.forEach(x=>{(byZ[x.z]=byZ[x.z]||[]).push(x)});
     const lanes=ORDZ.filter(z=>byZ[z]).map(z=>{
       const Lz=byZ[z],PR={civ:0,din:1,acc:2,per:3,ciu:4,rel:5},open=S.open.has(z),cap=open?1e9:4,rows=[];let shown=0;
-      const ord=Lz.slice().sort((a,b)=>(b.s===2)-(a.s===2)||PR[a.c]-PR[b.c]||(b.y[1]-b.y[0])-(a.y[1]-a.y[0])||a.y[0]-b.y[0]);
-      const its=ord.map(x=>{const [ya,yb]=x.yd||x.y,x0=X(ya),x1=X(yb),pt=x1-x0<10,lw=x.t.length*6.3+(pt?20:16),end=Math.max(x1,x0+lw);
-        let r=rows.findIndex(R=>R.every(([a,b])=>end+6<a||x0-6>b));if(r<0){if(rows.length>=cap)return "";r=rows.length;rows.push([])}rows[r].push([x0,end]);shown++;
+      /* orden (Adrià 2026-12-22, punto 10): antes salían primero las barras más largas y tapaban todo lo demás. Ahora: lo publicado
+         primero y luego por dónde acaba cada barra en pantalla, colocándola en la fila que mejor encaja: así caben muchas más cosas
+         a la vez en las 4 filas y se mezclan Estados, personajes y acontecimientos. */
+      const geo=x=>{const [ya,yb]=x.yd||x.y,x0=X(ya),x1=X(yb),pt=x1-x0<10,lw=x.t.length*6.3+(pt?20:16);return{x0,x1,pt,end:Math.max(x1,x0+lw)}};
+      const ord=Lz.map(x=>[x,geo(x)]).sort(([a,ga],[b,gb])=>(b.s===2)-(a.s===2)||ga.end-gb.end||PR[a.c]-PR[b.c]||ga.x0-gb.x0);
+      const its=ord.map(([x,G])=>{const {x0,x1,pt,end}=G;
+        let r=-1,best=-Infinity;rows.forEach((R,i)=>{if(!R.every(([a,b])=>end+6<a||x0-6>b))return;const m=R.reduce((v,[,b])=>b<x0&&b>v?b:v,-Infinity);if(m>best||r<0){best=m;r=i}});
+        if(r<0){if(rows.length>=cap)return "";r=rows.length;rows.push([])}rows[r].push([x0,end]);shown++;
         return `<a class="lt-it${pt?" pt":""}${x.s===2?" pub":""}${x.y[0]<A0?" cut":""}" data-id="${x.id}" href="#doc-${x.id}" style="--c:${CATS[x.c].c};left:${pt?x0-5:x0}px;top:${8+r*23}px${pt?"":`;width:${Math.max(x1-x0,4)}px`}" title="${esc(x.t)} · ${esc(rng(x))}">${pt?"<i></i>":""}<span>${F.has(x.id)?"★ ":""}${esc(x.t)}</span></a>`}).join("");
       const h=16+rows.length*23,np=Lz.filter(x=>x.s===2).length;
       return `<div class="lt-row" style="--z:${ZCOL[z]}"><div class="lt-lab">${esc(ZONAS[z].n)}<small>${Lz.length}${np?` · ${np} publ.`:""}</small>${open||shown<Lz.length?`<button class="lt-more" data-z="${z}">${open?"Resumir ▴":`+${Lz.length-shown} más ▾`}</button>`:""}</div><div class="lt-trk" style="width:${W}px;height:${Math.max(h,44)}px;background-size:${st*k}px 100%;background-position:${X(Math.ceil(A0/st)*st)}px 0">${its}</div></div>`}).join("");
@@ -2368,7 +2379,7 @@ function linea(arg){
     const x=byId[id];if(!x)return;const C=CATS[x.c];box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"));const n=box.querySelector(`.lt-it[data-id="${id}"]`);if(n){n.classList.add("sel");if(go){const l=n.offsetLeft;if(l<box.scrollLeft||l>box.scrollLeft+viewW()-60)box.scrollTo({left:l-60,behavior:"smooth"});const t=n.offsetTop+n.offsetParent.offsetTop;box.scrollTo({top:Math.max(0,t-120),behavior:"smooth"})}}
     card.style.setProperty("--c",C.c);card.hidden=false;
     const span=x.y[1]-x.y[0],ap=/^c\./.test(x.f||"")?"unos ":"",dur=span>0?`${ap}${span.toLocaleString("es-ES")} años`:"",fv=F.has(x.id);
-    card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:${C.l}">${esc(C.n)} · ${esc((ZONAS[x.z]||{n:""}).n)}</div><h3>${esc(x.t)}</h3>${x.x?`<p>${esc(x.x)}</p>`:""}<div class="lt-dur"><div><span>Existió</span><b>${esc(rng(x))}</b></div>${dur?`<div><span>Duración</span><b>${dur}</b></div>`:""}${x.lu?`<div><span>Lugar</span><b>${esc(x.lu)}</b></div>`:""}</div><div class="acts"><a class="btn" href="#doc-${x.id}">Ver ficha →</a><button class="btn ghost lt-fav${fv?" on":""}" data-fav="${x.id}" title="${fv?"Quitar de favoritos":"Añadir a favoritos"}">${STAR}${fv?"En favoritos":"Favorito"}</button></div>`;
+    card.innerHTML=`<button class="x" aria-label="Cerrar">×</button><div class="k" style="color:${C.l}">${esc(C.n)} · ${esc((ZONAS[x.z]||{n:""}).n)}</div><h3>${esc(x.t)}</h3>${x.x?`<p>${esc(x.x)}</p>`:""}<div class="lt-dur"><div><span>Existió</span><b>${esc(rng(x))}</b></div>${dur?`<div><span>Duración</span><b>${dur}</b></div>`:""}${x.lu?`<div><span>Lugar</span><b>${esc(x.lu)}</b></div>`:""}</div>${x.fu?`<p class="lt-fu">Fuente: <a href="${esc(x.fu)}" target="_blank" rel="noopener">${esc(ltFuente(x.fu))}</a></p>`:""}<div class="acts"><a class="btn" href="#doc-${x.id}">Ver ficha →</a><button class="btn ghost lt-fav${fv?" on":""}" data-fav="${x.id}" title="${fv?"Quitar de favoritos":"Añadir a favoritos"}">${STAR}${fv?"En favoritos":"Favorito"}</button></div>`;
   }
   card.addEventListener("click",e=>{const fv=e.target.closest("[data-fav]");if(fv){const id=fv.dataset.fav;F.has(id)?F.delete(id):F.add(id);saveF();favAviso(id,F.has(id));const l=box.scrollLeft,t=box.scrollTop;draw();box.scrollLeft=l;box.scrollTop=t;panel();openCard(id);return}if(e.target.closest(".x")){card.hidden=true;box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"))}});
   // arrastrar, pulsar y cursor
@@ -2393,11 +2404,21 @@ function linea(arg){
   cats.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.t){S[b.dataset.t]=!S[b.dataset.t];paintC();const l=box.scrollLeft;draw();box.scrollLeft=l;panel();return}const c=b.dataset.c;if(S.cats.has(c)){if(S.cats.size>1)S.cats.delete(c)}else S.cats.add(c);paintC();const l=box.scrollLeft;draw();box.scrollLeft=l;panel()});
   paintC();
   document.getElementById("ltep").addEventListener("change",e=>{const v=e.target.value;goEp(v===""?"":+v)});
+  {const st=document.getElementById("lttm");st.value=S.tm;st.addEventListener("change",()=>{S.tm=st.value;const l=box.scrollLeft;draw();box.scrollLeft=l})}
   // vista inicial: la Edad del Bronce, o la que había antes
   const b=EP[1];k=S.k||Math.max(kMin(),viewW()/((b.y1-b.y0)*1.12));k=Math.max(kMin(),Math.min(kMax,k));S.k=k;draw();
   const y0=jump!==null?jump-(viewW()/2)/k:S.left!==null?S.left:b.y0-(b.y1-b.y0)*.06;box.scrollLeft=(y0-A0)*k;S.left=yAt(box.scrollLeft);
   panel();
 }
+/* Temas de la línea del tiempo (punto 10 del plan): salen del título de cada acontecimiento, o del campo «tm» si lo trae
+   (los inventos de herramientas/linea/inventos.txt llevan tm:"inv"). Solo los acontecimientos tienen tema. */
+const LTTM=[["gue","Guerras y batallas"],["tra","Tratados y acuerdos"],["rev","Revoluciones y revueltas"],["inv","Inventos y técnica"],["otr","Otros acontecimientos"]];
+const LTTMR=[["inv",/\b(invencion|invento|inventa|imprenta|tipos moviles|maquina|motor|reactor|telescopio|microscopio|brujula|polvora|vacuna|alfabeto|escritura|papel moneda|primeras? (ceramica|moneda|imprenta|vehiculo|locomotora|ferrocarril|vuelo|telefono|mensaje)|rueda d|primer vuelo|satelite|sputnik|llegada (a la luna|del hombre)|internet|ordenador)/],
+  ["tra",/\b(tratados?|paz|acuerdos?|pacto|congreso de|conferencia|concordato|armisticio|capitulacion|capitulaciones|edicto|declaracion|carta magna|bula|concilio|dieta de|union de|alianza|convencion)\b/],
+  ["gue",/\b(guerras?|batalla|sitio|asedio|ofensiva|operacion|invasion|conquista|campana|desembarco|bombardeo|masacre|matanza|genocidio|toma d|saqueo|cruzada|incursion|ataque|atentados?|reconquista|blitz|frente|ocupacion|anexion|destruccion d|caida d|crisis de los misiles)\b/],
+  ["rev",/\b(revolucion|revoluciones|revuelta|rebelion|levantamiento|golpe|insurreccion|motin|sublevacion|protestas|intifada|primavera|independencia|alzamiento|jacquerie|conjura|conspiracion|marcha sobre)\b/]];
+function ltTema(x){if(x._tm!==undefined)return x._tm;if(x.c!=="acc")return x._tm=null;if(x.tm)return x._tm=x.tm;const t=norm(x.t);for(const [k,re] of LTTMR)if(re.test(t))return x._tm=k;return x._tm="otr"}
+const ltFuente=u=>{try{const h=new URL(u).hostname.replace(/^www\./,"");return /wikipedia\.org$/.test(h)?"Wikipedia ("+h.split(".")[0]+"): "+decodeURIComponent(u.split("/wiki/")[1]||"").replace(/_/g," "):h}catch(_){return u}};
 const FAVK="historia-favoritos",STAR='<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/></svg>';
 function favGet(){try{return new Set(JSON.parse(localStorage.getItem(FAVK)||"[]"))}catch(_){return new Set()}}
 function favSet(S){try{localStorage.setItem(FAVK,JSON.stringify([...S]))}catch(_){}}

@@ -1,0 +1,35 @@
+# Inventos nuevos para la línea del tiempo (2026-12-22). Cada línea lleva su fuente, comprobada ese día.
+# id | título | fecha | zona | lugar (@alias de herramientas/epocas o «Nombre | lat, lon» o vacío) | descripción | fuente
+# Los inventos que ya estaban en el catálogo (rueda, arado, escritura, vidrio, papel, brújula, tipos móviles, imprenta,
+# máquina de Watt, primer vuelo de los Wright…) no se repiten.
+invencion-de-la-polvora | Invención de la pólvora | s. IX | A | | Alquimistas chinos de la dinastía Tang dan con la mezcla de salitre, azufre y carbón. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+invencion-de-las-gafas | Invención de las gafas | 1286 | E | Italia | 43.00, 12.00 | Aparecen en Italia las primeras lentes para corregir la vista. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+invencion-del-telescopio | Invención del telescopio | 1608 | E | Países Bajos | 52.10, 5.10 | Hans Lippershey pide la patente del primer telescopio; el inventor real no se conoce. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+invencion-del-microscopio-compuesto | Invención del microscopio compuesto | c. 1620 | E | | Aparecen en Europa los primeros microscopios de varias lentes; se desconoce el inventor. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+invencion-del-reloj-de-pendulo | Invención del reloj de péndulo | 1656 | E | @LaHaya | Christiaan Huygens construye el primer reloj de péndulo, mucho más preciso que los anteriores. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+bomba-de-vapor-de-savery | Bomba de vapor de Savery | 1698 | E | | Thomas Savery patenta una bomba de vapor para sacar agua de las minas. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+maquina-de-vapor-de-newcomen | Máquina de vapor de Newcomen | 1712 | E | | Thomas Newcomen pone en marcha la primera máquina de vapor de uso comercial. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+invencion-de-la-spinning-jenny | Invención de la spinning jenny | 1764 | E | | James Hargreaves inventa una máquina de hilar con varios husos a la vez. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+invencion-del-telegrafo-optico | Invención del telégrafo óptico | 1792 | E | @Paris | Claude Chappe crea un telégrafo de señales con brazos móviles sobre torres. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+vacuna-de-la-viruela | Vacuna de la viruela | 1796 | E | | Edward Jenner crea la primera vacuna, contra la viruela. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+pila-de-volta | Pila de Volta | 1800 | E | Italia | 43.50, 12.50 | Alessandro Volta inventa la pila eléctrica. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+locomotora-de-trevithick | Locomotora de vapor de Trevithick | 1804 | E | | Richard Trevithick hace andar la primera locomotora de vapor sobre raíles. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+invencion-del-telegrafo-electrico | Invención del telégrafo eléctrico | 1816 | E | @Londres | Francis Ronalds construye el primer telégrafo eléctrico que funciona. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+heliografia-de-niepce | Heliografía de Niépce | 1822 | E | | Nicéphore Niépce inventa la heliografía, el primer procedimiento fotográfico. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+codigo-morse | Código Morse | 1837 | N | | Samuel Morse inventa su código de puntos y rayas para el telégrafo. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+daguerrotipo | Daguerrotipo | 1839 | E | @Paris | Louis Daguerre inventa el daguerrotipo, la fotografía práctica. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+invencion-del-telefono | Invención del teléfono | 1876 | N | | Alexander Graham Bell obtiene la patente del teléfono; otros inventores trabajaban en lo mismo. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+invencion-de-la-bombilla | Invención de la bombilla | 1879 | G | | Joseph Swan y Thomas Edison patentan una bombilla incandescente que funciona. | https://en.wikipedia.org/wiki/Timeline_of_historic_inventions
+automovil-de-benz | Automóvil de Benz | 29 ene. 1886 | E | Mannheim (Alemania) | 49.49, 8.47 | Carl Benz patenta el Patent-Motorwagen, considerado el primer automóvil. | https://en.wikipedia.org/wiki/Benz_Patent-Motorwagen
+invencion-de-la-radio | Invención de la radio | 1895 | E | Bolonia (Italia) | 44.49, 11.34 | Guglielmo Marconi transmite señales de radio a unos 2,4 km cerca de Bolonia. | https://en.wikipedia.org/wiki/Invention_of_radio
+invencion-de-la-television | Invención de la televisión | 26 ene. 1926 | E | @Londres | John Logie Baird hace la primera demostración pública de imágenes de televisión. | https://en.wikipedia.org/wiki/John_Logie_Baird
+descubrimiento-de-la-penicilina | Descubrimiento de la penicilina | 3 sep. 1928 | E | @Londres | Alexander Fleming ve que un moho impide crecer a las bacterias en el hospital de St Mary. | https://en.wikipedia.org/wiki/History_of_penicillin
+primer-reactor-nuclear | Primer reactor nuclear (Chicago Pile-1) | 2 dic. 1942 | N | @Chicago | El equipo de Enrico Fermi logra la primera reacción nuclear en cadena controlada. | https://en.wikipedia.org/wiki/Chicago_Pile-1
+eniac | ENIAC, el primer ordenador electrónico | 10 dic. 1945 | N | @Filadelfia | Primer ordenador electrónico de uso general; se presentó al público en febrero de 1946. | https://en.wikipedia.org/wiki/ENIAC
+invencion-del-transistor | Invención del transistor | 23 dic. 1947 | N | Murray Hill (EE. UU.) | 40.68, -74.40 | Bardeen, Brattain y Shockley crean el primer transistor en los Laboratorios Bell. | https://en.wikipedia.org/wiki/History_of_the_transistor
+invencion-del-circuito-integrado | Invención del circuito integrado | 12 sep. 1958 | N | | Jack Kilby, de Texas Instruments, hace funcionar el primer circuito integrado. | https://en.wikipedia.org/wiki/Integrated_circuit
+invencion-del-laser | Invención del láser | 16 may. 1960 | N | Malibú (EE. UU.) | 34.03, -118.78 | Theodore Maiman hace funcionar el primer láser. | https://en.wikipedia.org/wiki/Laser
+primer-mensaje-de-arpanet | Primer mensaje de ARPANET | 29 oct. 1969 | N | @LosAngeles | Primera conexión entre dos ordenadores de la red que dio origen a Internet (UCLA y SRI). | https://en.wikipedia.org/wiki/ARPANET
+primer-telefono-movil | Primer teléfono móvil | 3 abr. 1973 | N | @NuevaYork | Martin Cooper, de Motorola, hace la primera llamada con un teléfono móvil de mano. | https://en.wikipedia.org/wiki/Mobile_phone
+world-wide-web | Invención de la World Wide Web | mar. 1989 – 6 ago. 1991 | E | @Ginebra | Tim Berners-Lee propone la web en el CERN (1989) y la publica en 1991. | https://en.wikipedia.org/wiki/World_Wide_Web
+presentacion-del-iphone | Presentación del iPhone | 9 ene. 2007 | N | @SanFrancisco | Steve Jobs presenta el primer iPhone, el teléfono inteligente que popularizó la pantalla táctil. | https://en.wikipedia.org/wiki/IPhone_(1st_generation)
