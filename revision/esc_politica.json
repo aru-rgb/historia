@@ -100,5 +100,25 @@
   "coste_usd": 0.0461,
   "fecha": "2026-12-22T15:31:10Z",
   "kb": 516.0
+ },
+ "ganado-en-puzrish-dagan": {
+  "estado": "pendiente",
+  "titulo": "La llegada del ganado a Puzrish-Dagan",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/esc-politica/ganado-en-puzrish-dagan.webp",
+  "mini": "img/esc-politica/ganado-en-puzrish-dagan-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "tres-cuartos",
+  "prompt_sha": "ea1c672aa52de46a",
+  "coste_usd": 0.0462,
+  "fecha": "2026-12-22T15:31:58Z",
+  "kb": 627.7
  }
 }
