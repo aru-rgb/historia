@@ -1,0 +1,1674 @@
+# id | fechas | @alias  ó  Lugar | lat, lon   (vacío = sin punto en el mapa)
+# Fechas del conocimiento histórico general, sin contrastar una a una con fuentes.
+# Personajes: nacimiento – muerte («hoy» si vive). Estados: fundación – disolución.
+# ===== Era de las revoluciones (1789–1871) =====
+# civ
+primera-republica-francesa | 21 sep. 1792 – 18 may. 1804 | @Paris
+imperio-napoleonico | 1804 – 1815 | @Paris
+reino-unido | 1 ene. 1801 – hoy | @Londres
+estados-unidos | 4 jul. 1776 – hoy | @Washington
+gran-colombia | 1819 – 1831 | @Bogota
+imperio-de-brasil | 7 sep. 1822 – 15 nov. 1889 | @Rio
+imperio-otomano-en-declive | 1789 – 1871 | @Estambul
+reino-de-espana-en-el-siglo-xix | 1808 – 1874 | @Madrid
+mexico-independiente | 1821 – 1876 | @Mexico
+provincias-unidas-del-rio-de-la-plata | 1810 – 1831 | @BsAs
+chile-independiente | 1818 – 1871 | @Santiago
+peru-independiente | 28 jul. 1821 – 1871 | @Lima
+bolivia | 6 ago. 1825 – hoy | @Sucre
+paraguay | 1811 – hoy | @Asuncion
+uruguay | 1828 – hoy | @Montevideo
+venezuela | 1830 – hoy | @Caracas
+haiti | 1 ene. 1804 – hoy | @PuertoPrincipe
+imperio-austriaco | 1804 – 1867 | @Viena
+confederacion-del-rin | 12 jul. 1806 – 1813 | @Francfort
+confederacion-germanica | 1815 – 1866 | @Francfort
+reino-de-italia | 17 mar. 1861 – 1946 | @Turin
+reino-de-las-dos-sicilias | 1816 – 1861 | @Napoles
+grecia-independiente | 1821 – 1832 | @Nauplia
+principado-de-serbia-moderno | 1815 – 1882 | @Belgrado
+egipto-de-mehmet-ali | 1805 – 1848 | @Cairo
+imperio-sij | 1799 – 1849 | @Lahore
+califato-de-sokoto | 1804 – 1903 | @Sokoto
+reino-de-madagascar | 1817 – 1897 | @Antananarivo
+reino-de-hawai | 1795 – 1893 | @Honolulu
+estados-confederados-de-america | 8 feb. 1861 – 9 may. 1865 | @Richmond
+segundo-imperio-frances | 2 dic. 1852 – 4 sep. 1870 | @Paris
+confederacion-peru-boliviana | 1836 – 1839 | @Lima
+primer-imperio-frances | 18 may. 1804 – 1815 | @Paris
+republica-batava | 1795 – 1806 | @LaHaya
+republica-cisalpina | 1797 – 1802 | @Milan
+republica-helvetica | 1798 – 1803 | @Berna
+reino-de-holanda | 1806 – 1810 | @Amsterdam
+reino-de-westfalia | 1807 – 1813 | @Kassel
+reino-de-napoles-napoleonico | 1806 – 1815 | @Napoles
+reino-de-italia-napoleonico | 1805 – 1814 | @Milan
+gran-ducado-de-varsovia | 1807 – 1815 | @Varsovia
+reino-de-etruria | 1801 – 1807 | @Florencia
+gran-ducado-de-toscana | 1569 – 1859 | @Florencia
+reino-de-baviera | 1 ene. 1806 – 1918 | @Munich
+reino-de-sajonia | 1806 – 1918 | @Dresde
+reino-de-wurtemberg | 1 ene. 1806 – 1918 | @Stuttgart
+reino-de-hannover | 1814 – 1866 | @Hannover
+reino-unido-de-los-paises-bajos | 1815 – 1839 | @Amsterdam
+belgica | 4 oct. 1830 – hoy | @Bruselas
+reino-de-grecia | 1832 – 1924 | @Atenas
+principados-unidos-de-moldavia-y-valaquia | 1859 – 1881 | @Bucarest
+reino-de-prusia | 1701 – 1918 | @Berlin
+gran-ducado-de-finlandia | 1809 – 1917 | @Helsinki
+congreso-de-polonia | 1815 – 1867 | @Varsovia
+reino-de-suecia-y-noruega | 1814 – 1905 | @Estocolmo
+imperio-otomano-de-las-tanzimat | 1839 – 1876 | @Estambul
+emirato-de-afganistan | 1823 – 1926 | @Kabul
+estado-de-jammu-y-cachemira | 1846 – 1952 | @Srinagar
+reino-de-nepal | 1768 – 2008 | @Katmandu
+dinastia-nguyen-vietnam | 1802 – 1945 | @Hue
+reino-taiping-celestial | 1851 – 1864 | @Nankin
+reino-de-tahiti | c. 1788 – 1880 | @Papeete
+reino-de-tonga-moderno | 1845 – hoy | @Nukualofa
+colonia-de-nueva-zelanda | 1841 – 1907 | @Wellington
+colonias-australianas | 26 ene. 1788 – 1 ene. 1901 | @Sidney
+colonia-del-cabo-britanica | 1806 – 1910 | @CiudadCabo
+natal | 1843 – 1910 | @Pietermaritzburg
+estado-libre-de-orange | 1854 – 1902 | @Bloemfontein
+republica-de-transvaal | 1852 – 1902 | @Pretoria
+reino-zulu | c. 1816 – 1887 | @Zululandia
+reino-de-lesoto | 1822 – 1868 | @Maseru
+reino-de-suazilandia | c. 1745 – 1903 | @Mbabane
+reino-de-ndebele | c. 1838 – 1894 | @Bulawayo
+imperio-de-gaza | 1824 – 1895 | @Manjacaze
+califato-de-massina | 1818 – 1862 | @Hamdallahi
+imperio-tucolor | 1852 – 1893 | @Segu
+imperio-de-bornu-de-al-kanemi | 1809 – 1893 | @Kukawa
+reino-lozi | c. 1830 – 1900 | @Mongu
+imperio-etiope-de-tewodros | 1855 – 1868 | @Magdala
+sudan-egipcio | 1820 – 1885 | @Jartum
+sultanato-de-zanzibar | 1856 – 1964 | @Zanzibar
+argelia-francesa | 1830 – 1962 | @Argel
+liberia | 26 jul. 1847 – hoy | @Monrovia
+sierra-leona-britanica | 1808 – 1961 | @Freetown
+imperio-de-haiti | 1804 – 1806 | @PuertoPrincipe
+reino-del-norte-de-haiti | 1811 – 1820 | @CaboHaitiano
+republica-dominicana | 27 feb. 1844 – hoy | @SantoDomingo
+confederacion-argentina | 1831 – 1861 | @BsAs
+estado-de-buenos-aires | 1852 – 1861 | @BsAs
+republica-de-chile | 1818 – hoy | @Santiago
+paraguay-de-francia | 1814 – 1840 | @Asuncion
+reino-unido-de-portugal-brasil-y-el-algarve | 1815 – 1822 | @Rio
+primer-imperio-mexicano | 1821 – 1823 | @Mexico
+republica-federal-de-centroamerica | 1823 – 1841 | @Guatemala
+republica-de-texas | 2 mar. 1836 – 29 dic. 1845 | @Austin
+republica-de-yucatan | 1841 – 1848 | @Merida
+segundo-imperio-mexicano | 1864 – 1867 | @Mexico
+republica-de-california | 14 jun. 1846 – 9 jul. 1846 | Sonoma (California, Estados Unidos) | 38.29, -122.46
+reino-de-araucania-y-patagonia | 1860 – 1862 | Araucanía (Chile) | -38.74, -72.60
+nacion-cheroqui | 1794 – 1907 | Nueva Echota (Georgia, Estados Unidos) | 34.54, -84.91
+# per
+robespierre | 6 may. 1758 – 28 jul. 1794 | @Paris
+napoleon-bonaparte | 15 ago. 1769 – 5 may. 1821 | @Paris
+horatio-nelson | 29 sep. 1758 – 21 oct. 1805 | @Londres
+duque-de-wellington | 1 may. 1769 – 14 sep. 1852 | @Londres
+simon-bolivar | 24 jul. 1783 – 17 dic. 1830 | @Caracas
+jose-de-san-martin | 25 feb. 1778 – 17 ago. 1850 | @BsAs
+abraham-lincoln | 12 feb. 1809 – 15 abr. 1865 | @Washington
+otto-von-bismarck | 1 abr. 1815 – 30 jul. 1898 | @Berlin
+garibaldi | 4 jul. 1807 – 2 jun. 1882 | @Roma
+georges-danton | 26 oct. 1759 – 5 abr. 1794 | @Paris
+jean-paul-marat | 24 may. 1743 – 13 jul. 1793 | @Paris
+talleyrand | 2 feb. 1754 – 17 may. 1838 | @Paris
+josefina-de-beauharnais | 23 jun. 1763 – 29 may. 1814 | @Paris
+joachim-murat | 25 mar. 1767 – 13 oct. 1815 | @Napoles
+michel-ney | 10 ene. 1769 – 7 dic. 1815 | @Paris
+louis-nicolas-davout | 10 may. 1770 – 1 jun. 1823 | @Paris
+mijail-kutuzov | 16 sep. 1745 – 28 abr. 1813 | @Petrogrado
+gebhard-von-blucher | 16 dic. 1742 – 12 sep. 1819 | @Berlin
+klemens-von-metternich | 15 may. 1773 – 11 jun. 1859 | @Viena
+alejandro-i-de-rusia | 23 dic. 1777 – 1 dic. 1825 | @Petrogrado
+nicolas-i-de-rusia | 6 jul. 1796 – 2 mar. 1855 | @Petrogrado
+manuel-godoy | 12 may. 1767 – 4 oct. 1851 | @Madrid
+carlos-iv | 11 nov. 1748 – 20 ene. 1819 | @Madrid
+fernando-vii | 14 oct. 1784 – 29 sep. 1833 | @Madrid
+agustina-de-aragon | 4 mar. 1786 – 29 may. 1857 | @Zaragoza
+jose-de-palafox | 28 oct. 1775 – 15 feb. 1847 | @Zaragoza
+francisco-espoz-y-mina | 17 jun. 1781 – 24 dic. 1836 | @Pamplona
+juan-martin-el-empecinado | 2 sep. 1775 – 19 ago. 1825 | @Madrid
+rafael-del-riego | 7 abr. 1784 – 7 nov. 1823 | @Madrid
+tomas-de-zumalacarregui | 29 dic. 1788 – 24 jun. 1835 | @Pamplona
+baldomero-espartero | 27 feb. 1793 – 8 ene. 1879 | @Madrid
+isabel-ii | 10 oct. 1830 – 9 abr. 1904 | @Madrid
+juan-prim | 6 dic. 1814 – 30 dic. 1870 | @Madrid
+miguel-hidalgo | 8 may. 1753 – 30 jul. 1811 | Dolores Hidalgo (México) | 21.16, -100.93
+jose-maria-morelos | 30 sep. 1765 – 22 dic. 1815 | @Mexico
+agustin-de-iturbide | 27 sep. 1783 – 19 jul. 1824 | @Mexico
+antonio-lopez-de-santa-anna | 21 feb. 1794 – 21 jun. 1876 | @Mexico
+benito-juarez | 21 mar. 1806 – 18 jul. 1872 | @Mexico
+maximiliano-de-mexico | 6 jul. 1832 – 19 jun. 1867 | @Mexico
+antonio-jose-de-sucre | 3 feb. 1795 – 4 jun. 1830 | @Quito
+bernardo-o-higgins | 20 ago. 1778 – 24 oct. 1842 | @Santiago
+francisco-de-miranda | 28 mar. 1750 – 14 jul. 1816 | @Caracas
+toussaint-louverture | 20 may. 1743 – 7 abr. 1803 | @CaboHaitiano
+jean-jacques-dessalines | 20 sep. 1758 – 17 oct. 1806 | @PuertoPrincipe
+pedro-i-de-brasil | 12 oct. 1798 – 24 sep. 1834 | @Rio
+francisco-solano-lopez | 24 jul. 1827 – 1 mar. 1870 | @Asuncion
+andrew-jackson | 15 mar. 1767 – 8 jun. 1845 | @Washington
+tecumseh | 1768 – 5 oct. 1813 | Ohio (Estados Unidos) | 40.00, -83.00
+ulysses-s-grant | 27 abr. 1822 – 23 jul. 1885 | @Washington
+robert-e-lee | 19 ene. 1807 – 12 oct. 1870 | @Richmond
+william-t-sherman | 8 feb. 1820 – 14 feb. 1891 | @Atlanta
+stonewall-jackson | 21 ene. 1824 – 10 may. 1863 | @Richmond
+frederick-douglass | 1818 – 20 feb. 1895 | @Washington
+harriet-tubman | 1822 – 10 mar. 1913 | Maryland (Estados Unidos) | 38.80, -76.10
+camillo-cavour | 10 ago. 1810 – 6 jun. 1861 | @Turin
+victor-manuel-ii | 14 mar. 1820 – 9 ene. 1878 | @Turin
+napoleon-iii | 20 abr. 1808 – 9 ene. 1873 | @Paris
+helmuth-von-moltke | 26 oct. 1800 – 24 abr. 1891 | @Berlin
+guillermo-i-de-alemania | 22 mar. 1797 – 9 mar. 1888 | @Berlin
+lajos-kossuth | 19 sep. 1802 – 20 mar. 1894 | @Budapest
+mehmet-ali | 4 mar. 1769 – 2 ago. 1849 | @Cairo
+ranjit-singh | 13 nov. 1780 – 27 jun. 1839 | @Lahore
+hong-xiuquan | 1 ene. 1814 – 1 jun. 1864 | @Nankin
+sakamoto-ryoma | 3 ene. 1836 – 10 dic. 1867 | @Kioto
+karl-marx | 5 may. 1818 – 14 mar. 1883 | @Londres
+charles-darwin | 12 feb. 1809 – 19 abr. 1882 | @Londres
+mirabeau | 9 mar. 1749 – 2 abr. 1791 | @Paris
+lafayette | 6 sep. 1757 – 20 may. 1834 | @Paris
+sieyes | 3 may. 1748 – 20 jun. 1836 | @Paris
+danton | 26 oct. 1759 – 5 abr. 1794 | @Paris
+marat | 24 may. 1743 – 13 jul. 1793 | @Paris
+saint-just | 25 ago. 1767 – 28 jul. 1794 | @Paris
+camille-desmoulins | 2 mar. 1760 – 5 abr. 1794 | @Paris
+charlotte-corday | 27 jul. 1768 – 17 jul. 1793 | @Paris
+olympe-de-gouges | 7 may. 1748 – 3 nov. 1793 | @Paris
+madame-roland | 17 mar. 1754 – 8 nov. 1793 | @Paris
+fouche | 21 may. 1759 – 26 dic. 1820 | @Paris
+joaquin-murat | 25 mar. 1767 – 13 oct. 1815 | @Napoles
+jean-lannes | 10 abr. 1769 – 31 may. 1809 | @Paris
+andre-massena | 6 may. 1758 – 4 abr. 1817 | @Paris
+jean-baptiste-bernadotte | 26 ene. 1763 – 8 mar. 1844 | @Estocolmo
+jose-bonaparte | 7 ene. 1768 – 28 jul. 1844 | @Madrid
+luis-bonaparte | 2 sep. 1778 – 25 jul. 1846 | @Amsterdam
+jeronimo-bonaparte | 15 nov. 1784 – 24 jun. 1860 | @Kassel
+napoleon-ii | 20 mar. 1811 – 22 jul. 1832 | @Viena
+luis-xviii | 17 nov. 1755 – 16 sep. 1824 | @Paris
+carlos-x | 9 oct. 1757 – 6 nov. 1836 | @Paris
+luis-felipe-i | 6 oct. 1773 – 26 ago. 1850 | @Paris
+francois-guizot | 4 oct. 1787 – 12 sep. 1874 | @Paris
+adolphe-thiers | 15 abr. 1797 – 3 sep. 1877 | @Paris
+alexis-de-tocqueville | 29 jul. 1805 – 16 abr. 1859 | @Paris
+victor-hugo | 26 feb. 1802 – 22 may. 1885 | @Paris
+honore-de-balzac | 20 may. 1799 – 18 ago. 1850 | @Paris
+william-pitt-el-joven | 28 may. 1759 – 23 ene. 1806 | @Londres
+lord-palmerston | 20 oct. 1784 – 18 oct. 1865 | @Londres
+benjamin-disraeli | 21 dic. 1804 – 19 abr. 1881 | @Londres
+william-gladstone | 29 dic. 1809 – 19 may. 1898 | @Londres
+robert-peel | 5 feb. 1788 – 2 jul. 1850 | @Londres
+michael-faraday | 22 sep. 1791 – 25 ago. 1867 | @Londres
+george-stephenson | 9 jun. 1781 – 12 ago. 1848 | Newcastle (Reino Unido) | 54.98, -1.62
+charles-dickens | 7 feb. 1812 – 9 jun. 1870 | @Londres
+daniel-o-connell | 6 ago. 1775 – 15 may. 1847 | @Dublin
+francisco-i-de-austria | 12 feb. 1768 – 2 mar. 1835 | @Viena
+archiduque-carlos | 5 sep. 1771 – 30 abr. 1847 | @Viena
+fernando-i-de-austria | 19 abr. 1793 – 29 jun. 1875 | @Viena
+radetzky | 2 nov. 1766 – 5 ene. 1858 | @Milan
+sandor-petofi | 1 ene. 1823 – 31 jul. 1849 | @Budapest
+friedrich-wilhelm-iii | 3 ago. 1770 – 7 jun. 1840 | @Berlin
+federico-guillermo-iv | 15 oct. 1795 – 2 ene. 1861 | @Berlin
+blucher | 16 dic. 1742 – 12 sep. 1819 | @Berlin
+gneisenau | 27 oct. 1760 – 23 ago. 1831 | @Berlin
+scharnhorst | 12 nov. 1755 – 28 jun. 1813 | @Berlin
+clausewitz | 1 jun. 1780 – 16 nov. 1831 | @Berlin
+helmuth-von-moltke-el-viejo | 26 oct. 1800 – 24 abr. 1891 | @Berlin
+hegel | 27 ago. 1770 – 14 nov. 1831 | @Berlin
+beethoven | 16 dic. 1770 – 26 mar. 1827 | @Viena
+goethe | 28 ago. 1749 – 22 mar. 1832 | @Weimar
+friedrich-engels | 28 nov. 1820 – 5 ago. 1895 | @Londres
+pavel-i | 1 oct. 1754 – 23 mar. 1801 | @Petrogrado
+alejandro-pushkin | 6 jun. 1799 – 10 feb. 1837 | @Petrogrado
+iman-shamil | 1797 – 4 feb. 1871 | @Daguestan
+cavour | 10 ago. 1810 – 6 jun. 1861 | @Turin
+giuseppe-mazzini | 22 jun. 1805 – 10 mar. 1872 | @Roma
+pio-ix | 13 may. 1792 – 7 feb. 1878 | @Vaticano
+carlos-iv-de-espana | 11 nov. 1748 – 20 ene. 1819 | @Madrid
+ramon-maria-narvaez | 5 ago. 1800 – 23 abr. 1868 | @Madrid
+leopoldo-o-donnell | 12 ene. 1809 – 5 nov. 1867 | @Madrid
+carlos-maria-isidro | 29 mar. 1788 – 10 mar. 1855 | @Madrid
+francisco-javier-castanos | 22 abr. 1758 – 24 sep. 1852 | Bailén (España) | 38.09, -3.78
+pedro-ii-de-brasil | 2 dic. 1825 – 5 dic. 1891 | @Rio
+juan-vi-de-portugal | 13 may. 1767 – 10 mar. 1826 | @Lisboa
+ypsilantis | 12 dic. 1792 – 31 ene. 1828 | @Iasi
+theodoros-kolokotronis | 3 abr. 1770 – 4 feb. 1843 | @Nauplia
+ioannis-kapodistrias | 11 feb. 1776 – 9 oct. 1831 | @Nauplia
+karaore | 3 nov. 1768 – 25 jul. 1817 | @Belgrado
+milos-obrenovic | 17 mar. 1780 – 26 sep. 1860 | @Kragujevac
+mahmud-ii | 20 jul. 1785 – 1 jul. 1839 | @Estambul
+abdulmecid-i | 25 abr. 1823 – 25 jun. 1861 | @Estambul
+ibrahim-pacha-de-egipto | 1789 – 10 nov. 1848 | @Cairo
+muhammad-shah-qajar | 5 ene. 1808 – 5 sep. 1848 | @Teheran
+fath-ali-shah | 5 ago. 1772 – 24 oct. 1834 | @Teheran
+naser-al-din-shah | 16 jul. 1831 – 1 may. 1896 | @Teheran
+rani-de-jhansi | 19 nov. 1828 – 18 jun. 1858 | Jhansi (India) | 25.45, 78.57
+bahadur-shah-ii | 24 oct. 1775 – 7 nov. 1862 | @Delhi
+tantia-tope | 1814 – 18 abr. 1859 | Kanpur (India) | 26.45, 80.33
+mangal-pandey | 19 jul. 1827 – 8 abr. 1857 | Barrackpore (India) | 22.76, 88.37
+ram-mohan-roy | 22 may. 1772 – 27 sep. 1833 | @Calcuta
+lin-zexu | 30 ago. 1785 – 22 nov. 1850 | @Canton
+zeng-guofang | 26 nov. 1811 – 12 mar. 1872 | @Nankin
+emperador-daoguang | 16 sep. 1782 – 26 feb. 1850 | @Pekin
+matthew-perry | 10 abr. 1794 – 4 mar. 1858 | Uraga, bahía de Edo (Japón) | 35.24, 139.72
+saigo-takamori | 23 ene. 1828 – 24 sep. 1877 | @Kagoshima
+ii-naosuke | 29 nov. 1815 – 24 mar. 1860 | @Edo
+tokugawa-yoshinobu | 28 oct. 1837 – 22 nov. 1913 | @Kioto
+gia-long | 8 feb. 1762 – 3 feb. 1820 | @Hue
+minh-mang | 25 may. 1791 – 20 ene. 1841 | @Hue
+rama-iv | 18 oct. 1804 – 1 oct. 1868 | @Bangkok
+kamehameha-i | c. 1758 – 8 may. 1819 | @Honolulu
+kamehameha-iii | 17 mar. 1813 – 15 dic. 1854 | @Honolulu
+pomare-ii | c. 1774 – 7 dic. 1821 | @Papeete
+hongi-hika | c. 1772 – 6 mar. 1828 | Bahía de las Islas (Nueva Zelanda) | -35.25, 174.10
+te-rauparaha | c. 1765 – 27 nov. 1849 | Kapiti (Nueva Zelanda) | -40.85, 174.92
+shaka-zulu | c. 1787 – 22 sep. 1828 | @Zululandia
+dingane | c. 1795 – 1840 | @Zululandia
+mzilikazi | c. 1790 – 9 sep. 1868 | @Bulawayo
+moshoeshoe-i | c. 1786 – 11 mar. 1870 | @Maseru
+sobhuza-i | c. 1795 – 1836 | @Mbabane
+usman-dan-fodio | 15 dic. 1754 – 20 abr. 1817 | @Sokoto
+muhammad-bello | 3 nov. 1781 – 25 oct. 1837 | @Sokoto
+el-hadj-umar-tall | c. 1794 – 1864 | @Segu
+abd-el-kader | 6 sep. 1808 – 26 may. 1883 | Mascara (Argelia) | 35.40, 0.14
+tewodros-ii | c. 1818 – 13 abr. 1868 | @Magdala
+radama-i | c. 1793 – 27 jul. 1828 | @Antananarivo
+ranavalona-i | c. 1778 – 16 ago. 1861 | @Antananarivo
+sayyid-said | 1791 – 19 oct. 1856 | @Zanzibar
+henri-christophe | 6 oct. 1767 – 8 oct. 1820 | @CaboHaitiano
+alexandre-petion | 2 abr. 1770 – 29 mar. 1818 | @PuertoPrincipe
+vicente-guerrero | 10 ago. 1782 – 14 feb. 1831 | @Mexico
+guadalupe-victoria | 29 sep. 1786 – 21 mar. 1843 | @Mexico
+francisco-de-paula-santander | 2 abr. 1792 – 6 may. 1840 | @Bogota
+jose-antonio-paez | 13 jun. 1790 – 6 may. 1873 | @Caracas
+manuel-belgrano | 3 jun. 1770 – 20 jun. 1820 | @BsAs
+juan-manuel-de-rosas | 30 mar. 1793 – 14 mar. 1877 | @BsAs
+domingo-faustino-sarmiento | 15 feb. 1811 – 11 sep. 1888 | @BsAs
+jose-gervasio-artigas | 19 jun. 1764 – 23 sep. 1850 | @Montevideo
+jose-gaspar-rodriguez-de-francia | 6 ene. 1766 – 20 sep. 1840 | @Asuncion
+andres-de-santa-cruz | 5 dic. 1792 – 25 sep. 1865 | @LaPaz
+francisco-morazan | 3 oct. 1792 – 15 sep. 1842 | @Tegucigalpa
+john-adams | 30 oct. 1735 – 4 jul. 1826 | @Boston
+james-madison | 16 mar. 1751 – 28 jun. 1836 | @Washington
+alexander-hamilton | 11 ene. 1755 – 12 jul. 1804 | @NuevaYork
+aaron-burr | 6 feb. 1756 – 14 sep. 1836 | @NuevaYork
+john-quincy-adams | 11 jul. 1767 – 23 feb. 1848 | @Washington
+james-k-polk | 2 nov. 1795 – 15 jun. 1849 | @Washington
+sacagawea | c. 1788 – 1812 | Idaho (Estados Unidos) | 44.50, -114.50
+sequoyah | c. 1770 – 1843 | Nueva Echota (Georgia, Estados Unidos) | 34.54, -84.91
+john-brown | 9 may. 1800 – 2 dic. 1859 | Harpers Ferry (Virginia Occidental, Estados Unidos) | 39.32, -77.74
+jefferson-davis | 3 jun. 1808 – 6 dic. 1889 | @Richmond
+nube-roja | 1822 – 10 dic. 1909 | @GrandesLlanuras
+cochise | c. 1805 – 8 jun. 1874 | @Arizona
+jefe-joseph | 3 mar. 1840 – 21 sep. 1904 | @Idaho
+# acc (las batallas las fecha herramientas/batallas)
+revolucion-francesa | 5 may. 1789 – 9 nov. 1799 | @Paris
+guerra-de-la-independencia-espanola | 2 may. 1808 – 17 abr. 1814 | @Madrid
+campana-de-rusia | 24 jun. 1812 – 14 dic. 1812 | @Moscu
+independencias-hispanoamericanas | 1808 – 1826 | @Caracas
+guerra-de-secesion | 12 abr. 1861 – 9 abr. 1865 | @Richmond
+guerra-franco-prusiana | 19 jul. 1870 – 10 may. 1871 | Sedán (Francia) | 49.70, 4.94
+declaracion-de-los-derechos-del-hombre | 26 ago. 1789 | @Versalles
+el-terror | 5 sep. 1793 – 27 jul. 1794 | @Paris
+guerras-revolucionarias-francesas | 20 abr. 1792 – 25 mar. 1802 | @Paris
+revolucion-haitiana | 22 ago. 1791 – 1 ene. 1804 | @CaboHaitiano
+campana-de-italia-de-napoleon | 1796 – 1797 | @Milan
+campana-de-egipto | 1 jul. 1798 – 2 sep. 1801 | @Cairo
+golpe-del-18-de-brumario | 9 nov. 1799 | @Paris
+dos-de-mayo | 2 may. 1808 | @Madrid
+cortes-de-cadiz | 24 sep. 1810 – 1813 | @Cadiz
+grito-de-dolores | 16 sep. 1810 | Dolores Hidalgo (México) | 21.16, -100.93
+guerra-anglo-estadounidense-de-1812 | 18 jun. 1812 – 17 feb. 1815 | @Washington
+congreso-de-viena | 1 nov. 1814 – 9 jun. 1815 | @Viena
+los-cien-dias | 20 mar. 1815 – 8 jul. 1815 | @Paris
+cruce-de-los-andes | 12 ene. 1817 – 8 feb. 1817 | Paso de los Patos, cordillera de los Andes | -32.30, -70.20
+guerra-de-independencia-de-grecia | 1821 – 1829 | @Nauplia
+independencia-de-brasil | 7 sep. 1822 | São Paulo (Brasil) | -23.59, -46.61
+revoluciones-de-1830 | 1830 | @Paris
+primera-guerra-carlista | 1833 – 1840 | @Pamplona
+guerras-del-opio | 1839 – 1860 | @Canton
+guerra-mexicano-estadounidense | 25 abr. 1846 – 2 feb. 1848 | @Mexico
+revoluciones-de-1848 | 1848 – 1849 | @Paris
+rebelion-taiping | 1850 – 1864 | @Nankin
+guerra-de-crimea | 1853 – 1856 | @Sebastopol
+rebelion-india-de-1857 | 10 may. 1857 – 1858 | Meerut (India) | 28.98, 77.71
+guerra-de-la-reforma | 1858 – 1861 | @Mexico
+guerra-de-africa | 1859 – 1860 | @Tetuan
+expedicion-de-los-mil | 5 may. 1860 – 1860 | Marsala (Sicilia, Italia) | 37.80, 12.44
+unificacion-italiana | 1848 – 1871 | @Turin
+abolicion-de-la-esclavitud | 1794 – 1888 |
+intervencion-francesa-en-mexico | 1861 – 1867 | @Puebla
+guerra-de-la-triple-alianza | 1864 – 1870 | @Asuncion
+guerra-austro-prusiana | 14 jun. 1866 – 23 ago. 1866 | Königgrätz (Chequia) | 50.29, 15.83
+guerra-boshin | 27 ene. 1868 – 27 jun. 1869 | @Kioto
+restauracion-meiji | 3 ene. 1868 | @Kioto
+revolucion-de-1868 | 19 sep. 1868 – 1868 | @Cadiz
+guerra-de-los-diez-anos | 10 oct. 1868 – 10 feb. 1878 | @Habana
+comuna-de-paris | 18 mar. 1871 – 28 may. 1871 | @Paris
+juramento-del-juego-de-pelota | 20 jun. 1789 | @Versalles
+gran-miedo | 20 jul. 1789 – 6 ago. 1789 | @Paris
+abolicion-del-feudalismo | 4 ago. 1789 | @Versalles
+marcha-sobre-versalles | 5 oct. 1789 – 6 oct. 1789 | @Versalles
+constitucion-civil-del-clero | 12 jul. 1790 | @Paris
+huida-a-varennes | 20 jun. 1791 – 21 jun. 1791 | Varennes-en-Argonne (Francia) | 49.23, 5.03
+ejecucion-de-luis-xvi | 21 ene. 1793 | @Paris
+guerra-de-la-vendee | 1793 – 1796 | La Vendée (Francia) | 46.67, -1.43
+reinado-del-terror | 5 sep. 1793 – 27 jul. 1794 | @Paris
+reaccion-de-termidor | 27 jul. 1794 | @Paris
+directorio | 2 nov. 1795 – 9 nov. 1799 | @Paris
+concordato-de-1801 | 15 jul. 1801 | @Paris
+codigo-napoleonico | 21 mar. 1804 | @Paris
+coronacion-de-napoleon | 2 dic. 1804 | @Paris
+tratados-de-tilsit | 7 jul. 1807 – 9 jul. 1807 | Tilsit, hoy Sovetsk (Rusia) | 55.08, 21.88
+bloqueo-continental | 21 nov. 1806 – 1814 | @Berlin
+motin-de-aranjuez | 17 mar. 1808 – 19 mar. 1808 | Aranjuez (España) | 40.03, -3.60
+constitucion-de-1812 | 19 mar. 1812 | @Cadiz
+retirada-de-rusia | 19 oct. 1812 – 14 dic. 1812 | @Moscu
+abdicacion-de-napoleon | 6 abr. 1814 | Fontainebleau (Francia) | 48.40, 2.70
+cien-dias | 20 mar. 1815 – 8 jul. 1815 | @Paris
+trienio-liberal | 1 ene. 1820 – 1 oct. 1823 | @Madrid
+decada-ominosa | 1823 – 1833 | @Madrid
+desamortizacion-de-mendizabal | 1836 – 1837 | @Madrid
+revolucion-de-julio | 27 jul. 1830 – 29 jul. 1830 | @Paris
+revolucion-de-1848-en-francia | 22 feb. 1848 – 24 feb. 1848 | @Paris
+revolucion-de-marzo | 13 mar. 1848 – 1849 | @Berlin
+revolucion-hungara-de-1848 | 15 mar. 1848 – 4 oct. 1849 | @Budapest
+revolucion-belga | 25 ago. 1830 – 1831 | @Bruselas
+levantamiento-de-noviembre | 29 nov. 1830 – 21 oct. 1831 | @Varsovia
+levantamiento-de-enero | 22 ene. 1863 – 1864 | @Varsovia
+revuelta-decembrista | 26 dic. 1825 | @Petrogrado
+abolicion-de-la-servidumbre-en-rusia | 3 mar. 1861 | @Petrogrado
+guerra-del-caucaso | 1817 – 1864 | @Daguestan
+guerra-de-independencia-griega | 1821 – 1829 | @Nauplia
+revolucion-serbia | 1804 – 1817 | @Belgrado
+guerras-de-mehmet-ali | 1811 – 1841 | @Cairo
+masacre-de-los-mamelucos | 1 mar. 1811 | @Cairo
+guerra-de-los-ducados | 1 feb. 1864 – 30 oct. 1864 | Schleswig (Alemania) | 54.52, 9.56
+independencia-de-mexico | 16 sep. 1810 – 27 sep. 1821 | @Mexico
+revolucion-de-mayo | 18 may. 1810 – 25 may. 1810 | @BsAs
+grito-de-ipiranga | 7 sep. 1822 | São Paulo (Brasil) | -23.59, -46.61
+guerra-de-la-confederacion | 1836 – 1839 | @Lima
+guerra-grande | 1839 – 1851 | @Montevideo
+guerra-de-reforma | 1858 – 1861 | @Mexico
+revolucion-de-texas | 2 oct. 1835 – 21 abr. 1836 | @SanAntonio
+guerra-de-estados-unidos-mexico | 25 abr. 1846 – 2 feb. 1848 | @Mexico
+compra-de-luisiana | 30 abr. 1803 | @NuevaOrleans
+expedicion-de-lewis-y-clark | 14 may. 1804 – 23 sep. 1806 | San Luis (Misuri, Estados Unidos) | 38.63, -90.20
+doctrina-monroe | 2 dic. 1823 | @Washington
+sendero-de-lagrimas | 1830 – 1850 | @Oklahoma
+fiebre-del-oro-de-california | 24 ene. 1848 – 1855 | @Sacramento
+marcha-de-sherman-al-mar | 15 nov. 1864 – 21 dic. 1864 | @Atlanta
+proclamacion-de-emancipacion | 1 ene. 1863 | @Washington
+asesinato-de-lincoln | 14 abr. 1865 | @Washington
+guerras-indias | 1609 – 1924 | @GrandesLlanuras
+guerra-de-nube-roja | 1866 – 1868 | Wyoming (Estados Unidos) | 44.50, -106.80
+masacre-de-sand-creek | 29 nov. 1864 | Sand Creek (Colorado, Estados Unidos) | 38.55, -102.53
+guerras-seminolas | 1816 – 1858 | @Florida
+segunda-guerra-del-opio | 1856 – 1860 | @Canton
+tratado-de-nankin | 29 ago. 1842 | @Nankin
+rebelion-nian | 1851 – 1868 | Anhui (China) | 33.00, 116.50
+rebelion-de-los-panthay | 1856 – 1873 | Dali, Yunnan (China) | 25.60, 100.27
+apertura-de-japon-por-perry | 8 jul. 1853 – 31 mar. 1854 | Uraga, bahía de Edo (Japón) | 35.24, 139.72
+guerras-anglo-sij | 1845 – 1849 | @Lahore
+primera-guerra-anglo-afgana | 1839 – 1842 | @Kabul
+guerra-anglo-birmana | 1824 – 1885 | @Rangun
+mfecane | c. 1815 – c. 1840 | @Zululandia
+gran-trek | 1835 – 1846 | Transvaal (Sudáfrica) | -26.00, 28.50
+guerras-xhosa | 1779 – 1879 | Cabo Oriental (Sudáfrica) | -32.30, 26.40
+conquista-francesa-de-argelia | 1830 – 1847 | @Argel
+yihad-fulani | 1804 – 1808 | @Sokoto
+abolicion-de-la-esclavitud-britanica | 28 ago. 1833 | @Londres
+abolicion-de-la-trata-atlantica | 25 mar. 1807 – 1867 | @Londres
+exposicion-universal-de-londres | 1 may. 1851 – 15 oct. 1851 | @Londres
+origen-de-las-especies | 24 nov. 1859 | @Londres
+manifiesto-comunista | 21 feb. 1848 | @Londres
+primera-internacional | 28 sep. 1864 – 1876 | @Londres
+fiebre-del-oro-australiana | 1851 – c. 1870 | Ballarat (Australia) | -37.56, 143.85
+gran-hambruna-irlandesa | 1845 – 1852 | @Dublin
+# din
+bonaparte | 1804 – 1870 | @Paris
+saboya | 1003 – 1946 | @Turin
+borbon-dos-sicilias | 1816 – 1861 | @Napoles
+casa-de-orleans | 1830 – 1848 | @Paris
+dinastia-de-mehmet-ali | 1805 – 1953 | @Cairo
+karaorevic-y-obrenovic | 1804 – 1945 | @Belgrado
+jacobinos | 1789 – 1794 | @Paris
+girondinos | 1791 – 1793 | @Paris
+grande-armee | 1805 – 1815 | @Paris
+guardia-imperial-napoleonica | 1804 – 1815 | @Paris
+carbonarios | c. 1800 – 1831 | @Napoles
+legion-extranjera-francesa | 10 mar. 1831 – hoy | @Argel
+guardia-civil | 28 mar. 1844 – hoy | @Madrid
+cruz-roja | 17 feb. 1863 – hoy | @Ginebra
+ku-klux-klan | 24 dic. 1865 – hoy | Pulaski (Tennessee, Estados Unidos) | 35.20, -87.03
+santa-alianza | 26 sep. 1815 – 1825 | @Viena
+casa-de-bonaparte | 1804 – 1870 | @Paris
+casa-de-saboya-carignano | 1831 – 1946 | @Turin
+casa-de-sajonia-coburgo-gotha | 1826 – hoy | @Londres
+casa-de-oldemburgo-glucksburg | 1825 – hoy | @Copenhague
+casa-de-wittelsbach-griega | 1832 – 1862 | @Atenas
+casa-de-bernadotte | 1818 – hoy | @Estocolmo
+casa-obrenovic | 1815 – 1903 | @Belgrado
+casa-karaorevic | 1804 – 1945 | @Belgrado
+dinastia-barakzai | 1826 – 1973 | @Kabul
+dinastia-nguyen | 1802 – 1945 | @Hue
+casa-de-kamehameha | 1795 – 1872 | @Honolulu
+dinastia-pomare | c. 1788 – 1880 | @Papeete
+dinastia-zulu | c. 1709 – hoy | @Zululandia
+casa-de-braganza-brasilena | 1822 – 1889 | @Rio
+casa-de-iturbide | 1822 – 1823 | @Mexico
+montaneses | 1792 – 1794 | @Paris
+sans-culottes | 1789 – 1795 | @Paris
+club-de-los-cordeliers | 1790 – 1794 | @Paris
+guerrilleros-espanoles | 1808 – 1814 |
+joven-italia | 1831 – 1848 | @Roma
+camisas-rojas | 1859 – 1871 | Marsala (Sicilia, Italia) | 37.80, 12.44
+sociedad-de-los-amigos-filiki-eteria | 1814 – 1821 | Odesa (Ucrania) | 46.48, 30.72
+decembristas | 1816 – 1826 | @Petrogrado
+cartistas | 1838 – 1857 | @Londres
+ludditas | 1811 – 1816 | Nottingham (Reino Unido) | 52.95, -1.15
+zollverein | 1 ene. 1834 – 1919 | @Berlin
+cuadruple-alianza | 20 nov. 1815 – 1818 | @Viena
+liga-de-los-comunistas | 1847 – 1852 | @Londres
+sociedad-patriotica | 1810 – 1812 | @Caracas
+logia-lautaro | 1812 – 1820 | @BsAs
+ejercito-de-los-andes | 1814 – 1820 | Mendoza (Argentina) | -32.89, -68.84
+ejercito-libertador | 1813 – 1826 | @Caracas
+rangers-de-texas | 1823 – hoy | @Austin
+ferrocarril-subterraneo | c. 1820 – 1865 |
+partido-republicano-de-estados-unidos | 20 mar. 1854 – hoy | @Washington
+partido-democrata-de-estados-unidos | 1828 – hoy | @Washington
+mormones | 6 abr. 1830 – hoy | @SaltLake
+shinsengumi | 1863 – 1869 | @Kioto
+sociedad-de-adoradores-de-dios | 1844 – 1851 | Guangxi (China) | 23.70, 109.30
+ejercito-de-huai | 1862 – 1895 | Anhui (China) | 31.86, 117.28
+ejercito-de-hunan | 1853 – 1864 | Changsha (China) | 28.23, 112.94
+zulues-impis | c. 1816 – 1879 | @Zululandia
+# ciu
+ciudad-libre-de-cracovia | 1815 – 1846 | @Cracovia
+ciudad-libre-de-danzig-napoleonica | 1807 – 1814 | @Danzig
+ciudad-libre-de-francfort | 1815 – 1866 | @Francfort
+ciudades-libres-hanseaticas | 1815 – 1871 | @Hamburgo
+# ===== Imperialismo (1871–1914) =====
+# civ
+imperio-britanico | 1583 – 1997 | @Londres
+imperio-aleman | 18 ene. 1871 – 9 nov. 1918 | @Berlin
+tercera-republica-francesa | 4 sep. 1870 – 10 jul. 1940 | @Paris
+imperio-austrohungaro | 1867 – 1918 | @Viena
+japon-meiji | 1868 – 1912 | @Tokio
+raj-britanico | 1858 – 15 ago. 1947 | @Delhi
+primera-republica-espanola | 11 feb. 1873 – 29 dic. 1874 | @Madrid
+espana-de-la-restauracion | 29 dic. 1874 – 14 abr. 1931 | @Madrid
+estado-libre-del-congo | 1885 – 1908 | @Kinsasa
+imperio-etiope-de-menelik | 1889 – 1913 | @Adis
+imperio-de-wassoulou | 1878 – 1898 | Bisandugu (Guinea) | 10.20, -8.73
+estado-mahdista | 1885 – 1899 | @Omdurman
+republicas-boeres | 1852 – 1902 | @Pretoria
+egipto-bajo-dominio-britanico | 1882 – 1922 | @Cairo
+imperio-coreano | 1897 – 1910 | @Seul
+siam-de-chulalongkorn | 1868 – 1910 | @Bangkok
+persia-qayar | 1789 – 1925 | @Teheran
+primera-republica-filipina | 23 ene. 1899 – 1901 | Malolos (Filipinas) | 14.84, 120.81
+cuba-colonial | 1511 – 1898 | @Habana
+mexico-porfirista | 1876 – 1911 | @Mexico
+brasil-republicano | 15 nov. 1889 – 1930 | @Rio
+reino-de-bulgaria | 1908 – 1946 | @Sofia
+reino-de-rumania | 1881 – 1947 | @Bucarest
+reino-de-serbia | 1882 – 1918 | @Belgrado
+reino-de-montenegro | 1910 – 1918 | @Cetiña
+principado-de-albania | 1914 – 1925 | Durrës (Albania) | 41.32, 19.45
+africa-occidental-francesa | 1895 – 1958 | @Dakar
+africa-ecuatorial-francesa | 1910 – 1958 | @Brazzaville
+africa-oriental-alemana | 1885 – 1919 | @DarEsSalaam
+africa-del-sudoeste-alemana | 1884 – 1915 | @Windhoek
+kamerun | 1884 – 1916 | Buea (Camerún) | 4.15, 9.24
+togolandia | 1884 – 1916 | Lomé (Togo) | 6.13, 1.22
+africa-oriental-britanica | 1895 – 1920 | @Nairobi
+rodesia | 1895 – 1980 | @Harare
+nigeria-britanica | 1914 – 1960 | @Lagos
+costa-de-oro | 1867 – 1957 | @Accra
+egipto-britanico | 1882 – 1922 | @Cairo
+sudan-angloegipcio | 1899 – 1956 | @Jartum
+somalilandia-britanica | 1884 – 1960 | Hargeisa (Somalilandia) | 9.56, 44.06
+somalilandia-italiana | 1889 – 1960 | @Mogadiscio
+eritrea-italiana | 1890 – 1941 | @Asmara
+libia-italiana | 1911 – 1947 | @Libia
+protectorado-espanol-de-marruecos | 1912 – 1956 | @Tetuan
+rio-de-oro | 1884 – 1958 | Villa Cisneros, hoy Dajla (Sáhara Occidental) | 23.70, -15.93
+guinea-espanola | 1778 – 1968 | Santa Isabel, hoy Malabo (Guinea Ecuatorial) | 3.75, 8.78
+angola-portuguesa | 1575 – 1975 | @Luanda
+mozambique-portugues | 1498 – 1975 | @Maputo
+indochina-francesa | 1887 – 1954 | @Hanoi
+malasia-britanica | 1826 – 1957 | @KualaLumpur
+birmania-britanica | 1824 – 1948 | @Rangun
+ceilan-britanico | 1796 – 1948 | @Colombo
+hong-kong-britanico | 1841 – 1 jul. 1997 | @HongKong
+formosa-japonesa | 1895 – 1945 | @Taipei
+corea-japonesa | 1910 – 1945 | @Seul
+siam | 1782 – 1939 | @Bangkok
+filipinas-estadounidenses | 1898 – 1946 | @Manila
+puerto-rico-estadounidense | 1898 – hoy | @SanJuan
+cuba-independiente | 20 may. 1902 – 1959 | @Habana
+panama | 3 nov. 1903 – hoy | @Panama
+nueva-guinea-alemana | 1884 – 1914 | Rabaul (Papúa Nueva Guinea) | -4.20, 152.17
+samoa-alemana | 1900 – 1914 | Apia (Samoa) | -13.83, -171.76
+islas-marianas-alemanas | 1899 – 1914 | Saipán (Islas Marianas) | 15.18, 145.75
+dominio-de-canada | 1 jul. 1867 – 1982 | @Ottawa
+mancomunidad-de-australia | 1 ene. 1901 – hoy | @Melbourne
+dominio-de-nueva-zelanda | 26 sep. 1907 – 1947 | @Wellington
+union-sudafricana | 31 may. 1910 – 1961 | @Pretoria
+imperio-de-rabih-az-zubayr | 1879 – 1900 | Dikwa (Nigeria) | 12.03, 13.92
+reino-de-ashanti-tardio | 1874 – 1901 | @Kumasi
+reino-de-buganda-tardio | 1856 – 1894 | @Kampala
+reino-de-bunyoro-tardio | 1869 – 1899 | Hoima (Uganda) | 1.43, 31.35
+emirato-de-afganistan-tardio | 1880 – 1919 | @Kabul
+persia-qajar-tardia | 1848 – 1925 | @Teheran
+emirato-de-jabal-shammar | 1836 – 1921 | Hail (Arabia Saudí) | 27.52, 41.69
+emirato-de-riad | 1902 – 1913 | @Riad
+sultanato-de-lahej | 1728 – 1967 | Lahij (Yemen) | 13.06, 44.88
+protectorado-de-aden | 1872 – 1963 | Adén (Yemen) | 12.79, 45.03
+estados-de-la-tregua | 1820 – 1971 | @AbuDabi
+kanato-de-jiva-protectorado-ruso | 1873 – 1920 | Jiva (Uzbekistán) | 41.38, 60.36
+emirato-de-bujara-protectorado-ruso | 1868 – 1920 | Bujará (Uzbekistán) | 39.77, 64.42
+tibet-del-13-o-dalai-lama | 1913 – 1933 | @Lhasa
+mongolia-exterior | 1911 – 1924 | @Ulan
+reino-de-hawai-tardio | 1874 – 1893 | @Honolulu
+republica-de-hawai | 4 jul. 1894 – 1898 | @Honolulu
+reino-de-rarotonga | 1858 – 1888 | Avarua (Islas Cook) | -21.21, -159.78
+mayas-cruzoob | 1850 – 1901 | Chan Santa Cruz, hoy Felipe Carrillo Puerto (México) | 19.58, -88.05
+# per
+reina-victoria | 24 may. 1819 – 22 ene. 1901 | @Londres
+guillermo-ii | 27 ene. 1859 – 4 jun. 1941 | @Berlin
+emperador-meiji | 3 nov. 1852 – 30 jul. 1912 | @Tokio
+cecil-rhodes | 5 jul. 1853 – 26 mar. 1902 | @CiudadCabo
+leopoldo-ii | 9 abr. 1835 – 17 dic. 1909 | @Bruselas
+sun-yat-sen | 12 nov. 1866 – 12 mar. 1925 | @Nankin
+alfonso-xii | 28 nov. 1857 – 25 nov. 1885 | @Madrid
+antonio-canovas-del-castillo | 8 feb. 1828 – 8 ago. 1897 | @Madrid
+praxedes-mateo-sagasta | 21 jul. 1825 – 5 ene. 1903 | @Madrid
+valeriano-weyler | 17 sep. 1838 – 20 oct. 1930 | @Habana
+jose-marti | 28 ene. 1853 – 19 may. 1895 | @Habana
+antonio-maceo | 14 jun. 1845 – 7 dic. 1896 | Santiago de Cuba (Cuba) | 20.02, -75.82
+emilio-aguinaldo | 22 mar. 1869 – 6 feb. 1964 | Kawit, Cavite (Filipinas) | 14.44, 120.90
+jose-rizal | 19 jun. 1861 – 30 dic. 1896 | @Manila
+theodore-roosevelt | 27 oct. 1858 – 6 ene. 1919 | @Washington
+porfirio-diaz | 15 sep. 1830 – 2 jul. 1915 | @Mexico
+francisco-i-madero | 30 oct. 1873 – 22 feb. 1913 | @Mexico
+pancho-villa | 5 jun. 1878 – 20 jul. 1923 | Chihuahua (México) | 28.63, -106.07
+emiliano-zapata | 8 ago. 1879 – 10 abr. 1919 | Morelos (México) | 18.68, -99.10
+menelik-ii | 17 ago. 1844 – 12 dic. 1913 | @Adis
+taitu-betul | c. 1851 – 11 feb. 1918 | @Adis
+samori-toure | c. 1830 – 2 jun. 1900 | Bisandugu (Guinea) | 10.20, -8.73
+muhammad-ahmad-el-mahdi | 12 ago. 1844 – 22 jun. 1885 | @Omdurman
+charles-gordon | 28 ene. 1833 – 26 ene. 1885 | @Jartum
+horatio-kitchener | 24 jun. 1850 – 5 jun. 1916 | @Londres
+paul-kruger | 10 oct. 1825 – 14 jul. 1904 | @Pretoria
+francisco-jose-i | 18 ago. 1830 – 21 nov. 1916 | @Viena
+isabel-de-baviera | 24 dic. 1837 – 10 sep. 1898 | @Viena
+nicolas-ii | 18 may. 1868 – 17 jul. 1918 | @Petrogrado
+piotr-stolypin | 14 abr. 1862 – 18 sep. 1911 | @Petrogrado
+abdul-hamid-ii | 21 sep. 1842 – 10 feb. 1918 | @Estambul
+emperatriz-cixi | 29 nov. 1835 – 15 nov. 1908 | @Pekin
+puyi | 7 feb. 1906 – 17 oct. 1967 | @Pekin
+ito-hirobumi | 16 oct. 1841 – 26 oct. 1909 | @Tokio
+togo-heihachiro | 27 ene. 1848 – 30 may. 1934 | @Tokio
+gojong | 8 sep. 1852 – 21 ene. 1919 | @Seul
+chulalongkorn | 20 sep. 1853 – 23 oct. 1910 | @Bangkok
+geronimo | 16 jun. 1829 – 17 feb. 1909 | @Arizona
+toro-sentado | c. 1831 – 15 dic. 1890 | Dakota del Sur (Estados Unidos) | 45.50, -101.00
+caballo-loco | c. 1840 – 5 sep. 1877 | @GrandesLlanuras
+george-a-custer | 5 dic. 1839 – 25 jun. 1876 | Little Bighorn (Montana, Estados Unidos) | 45.57, -107.43
+alfred-dreyfus | 9 oct. 1859 – 12 jul. 1935 | @Paris
+emmeline-pankhurst | 15 jul. 1858 – 14 jun. 1928 | @Londres
+guillermo-ii-de-alemania | 27 ene. 1859 – 4 jun. 1941 | @Berlin
+alfred-von-tirpitz | 19 mar. 1849 – 6 mar. 1930 | @Berlin
+alfred-von-schlieffen | 28 feb. 1833 – 4 ene. 1913 | @Berlin
+bernhard-von-bulow | 3 may. 1849 – 28 oct. 1929 | @Berlin
+theobald-von-bethmann-hollweg | 29 nov. 1856 – 1 ene. 1921 | @Berlin
+friedrich-nietzsche | 15 oct. 1844 – 25 ago. 1900 | @Weimar
+max-weber | 21 abr. 1864 – 14 jun. 1920 | @Munich
+robert-koch | 11 dic. 1843 – 27 may. 1910 | @Berlin
+wilhelm-rontgen | 27 mar. 1845 – 10 feb. 1923 | Wurzburgo (Alemania) | 49.79, 9.95
+karl-benz | 25 nov. 1844 – 4 abr. 1929 | Mannheim (Alemania) | 49.49, 8.47
+isabel-de-baviera-sissi | 24 dic. 1837 – 10 sep. 1898 | @Viena
+rodolfo-de-habsburgo | 21 ago. 1858 – 30 ene. 1889 | @Viena
+francisco-fernando | 18 dic. 1863 – 28 jun. 1914 | @Sarajevo
+sigmund-freud | 6 may. 1856 – 23 sep. 1939 | @Viena
+gustav-klimt | 14 jul. 1862 – 6 feb. 1918 | @Viena
+alejandro-ii-de-rusia | 29 abr. 1818 – 13 mar. 1881 | @Petrogrado
+alejandro-iii | 10 mar. 1845 – 1 nov. 1894 | @Petrogrado
+serguei-witte | 29 jun. 1849 – 13 mar. 1915 | @Petrogrado
+grigori-rasputin | 21 ene. 1869 – 30 dic. 1916 | @Petrogrado
+lev-tolstoi | 9 sep. 1828 – 20 nov. 1910 | Yásnaia Poliana (Rusia) | 54.07, 37.52
+fiodor-dostoyevski | 11 nov. 1821 – 9 feb. 1881 | @Petrogrado
+anton-chejov | 29 ene. 1860 – 15 jul. 1904 | @Moscu
+piotr-chaikovski | 7 may. 1840 – 6 nov. 1893 | @Petrogrado
+dmitri-mendeleyev | 8 feb. 1834 – 2 feb. 1907 | @Petrogrado
+mijail-bakunin | 30 may. 1814 – 1 jul. 1876 | @Berna
+piotr-kropotkin | 9 dic. 1842 – 8 feb. 1921 | @Moscu
+eduardo-vii | 9 nov. 1841 – 6 may. 1910 | @Londres
+jorge-v | 3 jun. 1865 – 20 ene. 1936 | @Londres
+lord-salisbury | 3 feb. 1830 – 22 ago. 1903 | @Londres
+joseph-chamberlain | 8 jul. 1836 – 2 jul. 1914 | Birmingham (Reino Unido) | 52.49, -1.89
+david-lloyd-george | 17 ene. 1863 – 26 mar. 1945 | @Londres
+winston-churchill-joven | 30 nov. 1874 – 24 ene. 1965 | @Londres
+herbert-kitchener | 24 jun. 1850 – 5 jun. 1916 | @Londres
+henry-morton-stanley | 28 ene. 1841 – 10 may. 1904 | @Kinsasa
+david-livingstone | 19 mar. 1813 – 1 may. 1873 | Lago Bangweulu (Zambia) | -11.08, 29.75
+charles-stewart-parnell | 27 jun. 1846 – 6 oct. 1891 | @Dublin
+oscar-wilde | 16 oct. 1854 – 30 nov. 1900 | @Londres
+arthur-conan-doyle | 22 may. 1859 – 7 jul. 1930 | @Edimburgo
+georges-clemenceau | 28 sep. 1841 – 24 nov. 1929 | @Paris
+jean-jaures | 3 sep. 1859 – 31 jul. 1914 | @Paris
+emile-zola | 2 abr. 1840 – 29 sep. 1902 | @Paris
+louis-pasteur | 27 dic. 1822 – 28 sep. 1895 | @Paris
+marie-curie | 7 nov. 1867 – 4 jul. 1934 | @Paris
+gustave-eiffel | 15 dic. 1832 – 27 dic. 1923 | @Paris
+jules-verne | 8 feb. 1828 – 24 mar. 1905 | Amiens (Francia) | 49.89, 2.30
+claude-monet | 14 nov. 1840 – 5 dic. 1926 | Giverny (Francia) | 49.08, 1.53
+paul-gauguin | 7 jun. 1848 – 8 may. 1903 | @Papeete
+vincent-van-gogh | 30 mar. 1853 – 29 jul. 1890 | Arlés (Francia) | 43.68, 4.63
+leopoldo-ii-de-belgica | 9 abr. 1835 – 17 dic. 1909 | @Bruselas
+umberto-i | 14 mar. 1844 – 29 jul. 1900 | @Roma
+victor-manuel-iii | 11 nov. 1869 – 28 dic. 1947 | @Roma
+francesco-crispi | 4 oct. 1818 – 11 ago. 1901 | @Roma
+giovanni-giolitti | 27 oct. 1842 – 17 jul. 1928 | @Roma
+guglielmo-marconi | 25 abr. 1874 – 20 jul. 1937 | Bolonia (Italia) | 44.49, 11.34
+alfonso-xiii | 17 may. 1886 – 28 feb. 1941 | @Madrid
+maria-cristina-de-habsburgo | 21 jul. 1858 – 6 feb. 1929 | @Madrid
+andres-bonifacio | 30 nov. 1863 – 10 may. 1897 | @Manila
+maximo-gomez | 18 nov. 1836 – 17 jun. 1905 | @Habana
+julio-argentino-roca | 17 jul. 1843 – 19 oct. 1914 | @BsAs
+jose-balmaceda | 19 jul. 1840 – 19 sep. 1891 | @Santiago
+ruben-dario | 18 ene. 1867 – 6 feb. 1916 | León (Nicaragua) | 12.43, -86.88
+william-mckinley | 29 ene. 1843 – 14 sep. 1901 | @Washington
+woodrow-wilson | 28 dic. 1856 – 3 feb. 1924 | @Washington
+thomas-edison | 11 feb. 1847 – 18 oct. 1931 | Menlo Park (Nueva Jersey, Estados Unidos) | 40.56, -74.35
+alexander-graham-bell | 3 mar. 1847 – 2 ago. 1922 | @Boston
+nikola-tesla | 10 jul. 1856 – 7 ene. 1943 | @NuevaYork
+hermanos-wright | 1867 – 1948 | Kitty Hawk (Carolina del Norte, Estados Unidos) | 36.06, -75.71
+henry-ford | 30 jul. 1863 – 7 abr. 1947 | Detroit (Estados Unidos) | 42.33, -83.05
+andrew-carnegie | 25 nov. 1835 – 11 ago. 1919 | Pittsburgh (Estados Unidos) | 40.44, -79.99
+john-d-rockefeller | 8 jul. 1839 – 23 may. 1937 | Cleveland (Estados Unidos) | 41.50, -81.69
+j-p-morgan | 17 abr. 1837 – 31 mar. 1913 | @NuevaYork
+booker-t-washington | 5 abr. 1856 – 14 nov. 1915 | Tuskegee (Alabama, Estados Unidos) | 32.42, -85.69
+w-e-b-du-bois | 23 feb. 1868 – 27 ago. 1963 | @Atlanta
+george-armstrong-custer | 5 dic. 1839 – 25 jun. 1876 | Little Bighorn (Montana, Estados Unidos) | 45.57, -107.43
+enver-pacha | 22 nov. 1881 – 4 ago. 1922 | @Estambul
+talat-pacha | 1 sep. 1874 – 15 mar. 1921 | @Estambul
+cemal-pacha | 6 may. 1872 – 21 jul. 1922 | @Estambul
+mehmed-v | 2 nov. 1844 – 3 jul. 1918 | @Estambul
+muzaffar-al-din-shah | 23 mar. 1853 – 3 ene. 1907 | @Teheran
+abdur-rahman-khan | c. 1840 – 1 oct. 1901 | @Kabul
+ibn-saud | 15 ene. 1875 – 9 nov. 1953 | @Riad
+jedive-ismail | 31 dic. 1830 – 2 mar. 1895 | @Cairo
+ahmed-urabi | 31 mar. 1841 – 21 sep. 1911 | @Cairo
+abdullahi-ibn-muhammad | 1846 – 24 nov. 1899 | @Omdurman
+emperatriz-taytu | c. 1851 – 11 feb. 1918 | @Adis
+yohannes-iv | 11 jul. 1837 – 10 mar. 1889 | Mekele (Etiopía) | 13.50, 39.47
+rabih-az-zubayr | c. 1842 – 22 abr. 1900 | Dikwa (Nigeria) | 12.03, 13.92
+prempeh-i | c. 1870 – 12 may. 1931 | @Kumasi
+yaa-asantewaa | c. 1840 – 17 oct. 1921 | @Kumasi
+behanzin | 1845 – 10 dic. 1906 | @Abomey
+cetshwayo | c. 1826 – 8 feb. 1884 | @Zululandia
+lobengula | c. 1845 – 1894 | @Bulawayo
+louis-botha | 27 sep. 1862 – 27 ago. 1919 | @Pretoria
+jan-smuts | 24 may. 1870 – 11 sep. 1950 | @Pretoria
+bal-gangadhar-tilak | 23 jul. 1856 – 1 ago. 1920 | Pune (India) | 18.52, 73.86
+dadabhai-naoroji | 4 sep. 1825 – 30 jun. 1917 | @Bombay
+rabindranath-tagore | 7 may. 1861 – 7 ago. 1941 | @Calcuta
+lord-curzon | 11 ene. 1859 – 20 mar. 1925 | @Calcuta
+emperatriz-viuda-cixi | 29 nov. 1835 – 15 nov. 1908 | @Pekin
+emperador-guangxu | 14 ago. 1871 – 14 nov. 1908 | @Pekin
+li-hongzhang | 15 feb. 1823 – 7 nov. 1901 | @Pekin
+kang-youwei | 19 mar. 1858 – 31 mar. 1927 | @Pekin
+liang-qichao | 23 feb. 1873 – 19 ene. 1929 | @Pekin
+yuan-shikai | 16 sep. 1859 – 6 jun. 1916 | @Pekin
+okuma-shigenobu | 11 mar. 1838 – 10 ene. 1922 | @Tokio
+nogi-maresuke | 25 dic. 1849 – 13 sep. 1912 | @Tokio
+emperatriz-myeongseong | 19 oct. 1851 – 8 oct. 1895 | @Seul
+gojong-de-corea | 8 sep. 1852 – 21 ene. 1919 | @Seul
+ahn-jung-geun | 2 sep. 1879 – 26 mar. 1910 | Harbin (China) | 45.80, 126.53
+liliuokalani | 2 sep. 1838 – 11 nov. 1917 | @Honolulu
+kalakaua | 16 nov. 1836 – 20 ene. 1891 | @Honolulu
+phan-boi-chau | 26 dic. 1867 – 29 oct. 1940 | @Hue
+# acc
+conferencia-de-berlin | 15 nov. 1884 – 26 feb. 1885 | @Berlin
+guerra-anglo-zulu | 11 ene. 1879 – 4 jul. 1879 | @Zululandia
+guerra-de-los-boers | 1880 – 1902 | @Pretoria
+guerra-hispano-estadounidense | 21 abr. 1898 – 13 ago. 1898 | @Habana
+rebelion-de-los-boxers | 1899 – 7 sep. 1901 | @Pekin
+guerra-ruso-japonesa | 8 feb. 1904 – 5 sep. 1905 | Port Arthur, hoy Lüshunkou (China) | 38.81, 121.24
+guerra-del-pacifico | 5 abr. 1879 – 20 oct. 1883 | Antofagasta (Chile) | -23.65, -70.40
+primera-guerra-boer | 16 dic. 1880 – 23 mar. 1881 | @Pretoria
+guerra-mahdista | 1881 – 1899 | @Jartum
+guerra-chino-japonesa-de-1894 | 25 jul. 1894 – 17 abr. 1895 | @Pyongyang
+caso-dreyfus | 1894 – 1906 | @Paris
+guerra-de-independencia-cubana | 24 feb. 1895 – 1898 | @Habana
+revolucion-filipina | 1896 – 1898 | @Manila
+hundimiento-del-maine | 15 feb. 1898 | @Habana
+desastre-del-98 | 1898 | @Madrid
+incidente-de-fashoda | 18 sep. 1898 – 3 nov. 1898 | Fashoda, hoy Kodok (Sudán del Sur) | 9.89, 32.11
+guerra-filipino-estadounidense | 4 feb. 1899 – 1902 | @Manila
+segunda-guerra-boer | 11 oct. 1899 – 31 may. 1902 | @Pretoria
+genocidio-herero-y-nama | 1904 – 1908 | @Windhoek
+revolucion-rusa-de-1905 | 22 ene. 1905 – 1907 | @Petrogrado
+rebelion-maji-maji | 1905 – 1907 | Tanganica (Tanzania) | -8.50, 37.00
+revolucion-de-los-jovenes-turcos | 3 jul. 1908 – 24 jul. 1908 | @Salonica
+semana-tragica | 26 jul. 1909 – 2 ago. 1909 | @Barcelona
+guerra-de-melilla | 1909 | @Melilla
+revolucion-mexicana | 20 nov. 1910 – 1920 | @Mexico
+revolucion-de-xinhai | 10 oct. 1911 – 12 feb. 1912 | @Wuhan
+guerra-italo-turca | 29 sep. 1911 – 18 oct. 1912 | @Libia
+guerras-balcanicas | 8 oct. 1912 – 10 ago. 1913 | @Salonica
+crisis-marroquies | 1905 – 1911 | @Fez
+genocidio-del-congo | 1885 – 1908 | @Kinsasa
+canal-de-panama | 15 ago. 1914 | @Panama
+atentado-de-sarajevo | 28 jun. 1914 | @Sarajevo
+congreso-de-berlin-de-1878 | 13 jun. 1878 – 13 jul. 1878 | @Berlin
+reparto-de-africa | 1881 – 1914 |
+triple-alianza-de-1882 | 20 may. 1882 | @Viena
+entente-cordial | 8 abr. 1904 | @Londres
+triple-entente | 31 ago. 1907 | @Petrogrado
+crisis-de-marruecos-de-1905 | 31 mar. 1905 – 7 abr. 1906 | Tánger (Marruecos) | 35.76, -5.83
+crisis-de-agadir | 1 jul. 1911 – 4 nov. 1911 | Agadir (Marruecos) | 30.42, -9.60
+crisis-de-bosnia | 6 oct. 1908 – 1909 | @Sarajevo
+guerra-ruso-turca-de-1877-1878 | 24 abr. 1877 – 3 mar. 1878 | Plevna, hoy Pleven (Bulgaria) | 43.42, 24.61
+guerra-serbo-bulgara | 14 nov. 1885 – 28 nov. 1885 | Slivnitsa (Bulgaria) | 42.85, 23.04
+guerra-greco-turca-de-1897 | 18 abr. 1897 – 20 may. 1897 | Tesalia (Grecia) | 39.60, 22.40
+masacres-hamidianas | 1894 – 1896 | Anatolia oriental (Turquía) | 38.50, 40.50
+asesinato-de-alejandro-ii | 13 mar. 1881 | @Petrogrado
+domingo-sangriento | 22 ene. 1905 | @Petrogrado
+motin-del-acorazado-potemkin | 27 jun. 1905 – 8 jul. 1905 | Odesa (Ucrania) | 46.48, 30.72
+primera-guerra-sino-japonesa | 25 jul. 1894 – 17 abr. 1895 | @Pyongyang
+tratado-de-shimonoseki | 17 abr. 1895 | Shimonoseki (Japón) | 33.96, 130.94
+reforma-de-los-cien-dias | 11 jun. 1898 – 22 sep. 1898 | @Pekin
+revolucion-gapsin | 4 dic. 1884 – 7 dic. 1884 | @Seul
+rebelion-donghak | 1894 – 1895 | Jeolla (Corea del Sur) | 35.50, 127.00
+asesinato-de-la-emperatriz-myeongseong | 8 oct. 1895 | @Seul
+anexion-de-corea | 29 ago. 1910 | @Seul
+guerra-franco-china | ago. 1884 – abr. 1885 | Tonkín (Vietnam) | 21.00, 105.80
+campos-de-concentracion-britanicos-en-sudafrica | 1900 – 1902 | Transvaal (Sudáfrica) | -26.00, 28.50
+incidente-de-fachoda | 18 sep. 1898 – 3 nov. 1898 | Fashoda, hoy Kodok (Sudán del Sur) | 9.89, 32.11
+guerra-anglo-egipcia-de-1882 | jul. 1882 – sep. 1882 | Tel el-Kebir (Egipto) | 30.55, 31.80
+primera-guerra-italo-etiope | 1895 – 23 oct. 1896 | @Adua
+guerras-de-samori | 1882 – 1898 | Bisandugu (Guinea) | 10.20, -8.73
+guerra-anglo-ashanti | 1823 – 1900 | @Kumasi
+guerra-de-yaa-asantewaa | mar. 1900 – sep. 1900 | @Kumasi
+expedicion-punitiva-a-benin | feb. 1897 | Benín City (Nigeria) | 6.34, 5.63
+conquista-francesa-de-dahomey | 1890 – 1894 | @Abomey
+guerras-de-wassoulou | 1883 – 1898 | Bisandugu (Guinea) | 10.20, -8.73
+atrocidades-en-el-congo-de-leopoldo-ii | 1885 – 1908 | @Kinsasa
+guerra-anglo-zanzibariana | 27 ago. 1896 | @Zanzibar
+rebelion-matabele | 1896 – 1897 | @Bulawayo
+guerra-de-aceh | 1873 – 1904 | @Aceh
+separacion-de-panama | 3 nov. 1903 | @Panama
+construccion-del-canal-de-panama | 1904 – 15 ago. 1914 | @Panama
+guerra-civil-chilena-de-1891 | 7 ene. 1891 – 28 ago. 1891 | @Santiago
+conquista-del-desierto | 1878 – 1885 | Patagonia (Argentina) | -39.00, -67.50
+ocupacion-de-la-araucania | 1861 – 1883 | Araucanía (Chile) | -38.74, -72.60
+guerra-de-canudos | 1896 – 1897 | Canudos (Bahía, Brasil) | -9.90, -39.10
+abolicion-de-la-esclavitud-en-brasil | 13 may. 1888 | @Rio
+proclamacion-de-la-republica-de-brasil | 15 nov. 1889 | @Rio
+guerra-de-los-mil-dias | 17 oct. 1899 – 21 nov. 1902 | @Bogota
+masacre-de-wounded-knee | 29 dic. 1890 | Wounded Knee (Dakota del Sur, Estados Unidos) | 43.14, -102.36
+guerra-apache | 1849 – 1886 | @Arizona
+guerra-de-los-nez-perce | jun. 1877 – oct. 1877 | @Idaho
+derrocamiento-del-reino-de-hawai | 17 ene. 1893 | @Honolulu
+fiebre-del-oro-del-klondike | 1896 – 1899 | Dawson (Yukón, Canadá) | 64.06, -139.43
+edad-dorada-estadounidense | 1870 – 1900 | @NuevaYork
+era-progresista | 1896 – 1917 | @Washington
+asesinato-de-canovas | 8 ago. 1897 | Santa Águeda, Mondragón (España) | 43.06, -2.50
+exposicion-universal-de-paris-de-1889 | 6 may. 1889 – 31 oct. 1889 | @Paris
+juegos-olimpicos-de-1896 | 6 abr. 1896 – 15 abr. 1896 | @Atenas
+primer-vuelo-de-los-hermanos-wright | 17 dic. 1903 | Kitty Hawk (Carolina del Norte, Estados Unidos) | 36.06, -75.71
+hundimiento-del-titanic | 15 abr. 1912 | Atlántico norte | 41.73, -49.95
+segunda-revolucion-industrial | c. 1870 – 1914 |
+segunda-guerra-anglo-afgana | 1878 – 1880 | @Kabul
+expedicion-britanica-al-tibet | dic. 1903 – sep. 1904 | @Lhasa
+particion-de-bengala | 16 oct. 1905 – 1911 | @Calcuta
+fundacion-del-congreso-nacional-indio | 28 dic. 1885 | @Bombay
+revolucion-constitucional-persa | 1905 – 1911 | @Teheran
+huelga-de-haymarket | 4 may. 1886 | @Chicago
+fundacion-del-partido-laborista | 27 feb. 1900 | @Londres
+# din
+sajonia-coburgo-gotha | 1826 – hoy | @Londres
+dinastia-qing-final | 1861 – 12 feb. 1912 | @Pekin
+dinastia-qayar | 1789 – 1925 | @Teheran
+mano-negra | 1878 – 1883 | Jerez de la Frontera (España) | 36.69, -6.14
+segunda-internacional | 14 jul. 1889 – 1916 | @Paris
+compania-britanica-de-sudafrica | 1889 – 1965 | @Harare
+rough-riders | 1898 | Santiago de Cuba (Cuba) | 20.02, -75.82
+mambises | 1868 – 1898 | @Habana
+katipunan | 7 jul. 1892 – 1897 | @Manila
+triple-alianza | 20 may. 1882 – 1915 | @Viena
+comite-de-union-y-progreso | 1889 – 1926 | @Estambul
+cnt | 1 nov. 1910 – hoy | @Barcelona
+casa-de-hohenzollern-alemana | 1871 – 1918 | @Berlin
+casa-de-battenberg | 1851 – 1917 | Darmstadt (Alemania) | 49.87, 8.65
+casa-de-hesse | 1264 – 1918 | Darmstadt (Alemania) | 49.87, 8.65
+dinastia-petrovic-njegos | 1696 – 1918 | @Cetiña
+casa-de-hohenzollern-sigmaringen | 1866 – 1947 | @Bucarest
+dinastia-yi-tardia | 1864 – 1910 | @Seul
+casa-de-kalakaua | 1874 – 1893 | @Honolulu
+clan-krupp | 1811 – 1967 | Essen (Alemania) | 51.46, 7.01
+familia-rothschild | c. 1760 – hoy | @Francfort
+familia-rockefeller | 1870 – hoy | @NuevaYork
+familia-vanderbilt | c. 1810 – hoy | @NuevaYork
+familia-morgan | 1871 – hoy | @NuevaYork
+zaibatsu-mitsubishi | 1870 – 1946 | @Tokio
+zaibatsu-mitsui | 1876 – 1946 | @Tokio
+real-compania-del-niger | 1886 – 1900 | @Lagos
+compania-imperial-britanica-de-africa-oriental | 1888 – 1895 | Mombasa (Kenia) | -4.04, 39.67
+compania-alemana-de-africa-oriental | 1885 – 1920 | @DarEsSalaam
+force-publique | 1885 – 1960 | @Kinsasa
+tiradores-senegaleses | 1857 – 1960 | @Dakar
+gurjas | 1815 – hoy | @Katmandu
+ojrana | 1881 – 1917 | @Petrogrado
+narodnaya-volya | 1879 – 1887 | @Petrogrado
+mano-negra-serbia | 1911 – 1917 | @Belgrado
+joven-bosnia | c. 1904 – 1918 | @Sarajevo
+hermandad-republicana-irlandesa | 17 mar. 1858 – 1924 | @Dublin
+sinn-fein | 28 nov. 1905 – hoy | @Dublin
+partido-socialdemocrata-de-alemania | 1875 – hoy | @Berlin
+partido-obrero-socialdemocrata-de-rusia | 1898 – 1912 | @Minsk
+bolcheviques | 1903 – 1912 | @Londres
+mencheviques | 1903 – 1921 | @Londres
+partido-socialista-revolucionario | 1902 – 1921 | @Moscu
+ugt | 12 ago. 1888 – hoy | @Barcelona
+psoe | 2 may. 1879 – hoy | @Madrid
+fabianos | 4 ene. 1884 – hoy | @Londres
+liga-antiimperialista | 15 jun. 1898 – 1921 | @Boston
+liga-musulmana | 30 dic. 1906 – 1947 | @Dhaka
+tongmenghui | 20 ago. 1905 – 1912 | @Tokio
+sociedad-de-los-punos-justos-y-armoniosos | 1898 – 1901 | Shandong (China) | 36.40, 118.40
+partido-revolucionario-cubano | 10 abr. 1892 – 1898 | @NuevaYork
+sociedad-de-la-bandera-negra | 1857 – 1885 | Tonkín (Vietnam) | 22.00, 104.00
+comite-olimpico-internacional | 23 jun. 1894 – hoy | @Paris
+ejercito-de-salvacion | 2 jul. 1865 – hoy | @Londres
+scouts | 1907 – hoy | Isla de Brownsea (Reino Unido) | 50.69, -1.97
+premios-nobel | 10 dic. 1901 – hoy | @Estocolmo
+# ===== Guerra Fría (1945–1991) =====
+# civ (los «… en la Guerra Fría» van del fin de la guerra mundial a la caída de la URSS)
+estados-unidos-en-la-guerra-fria | 2 sep. 1945 – 26 dic. 1991 | @Washington
+union-sovietica | 30 dic. 1922 – 26 dic. 1991 | @Moscu
+china-popular | 1 oct. 1949 – hoy | @Pekin
+india-independiente | 15 ago. 1947 – hoy | @Delhi
+israel | 14 may. 1948 – hoy | @Jerusalen
+cuba-revolucionaria | 1 ene. 1959 – hoy | @Habana
+alemania-oriental | 7 oct. 1949 – 3 oct. 1990 | Berlín Este | 52.52, 13.41
+alemania-occidental | 23 may. 1949 – 3 oct. 1990 | @Bonn
+yugoslavia-socialista | 29 nov. 1945 – 27 abr. 1992 | @Belgrado
+corea-del-norte | 9 sep. 1948 – hoy | @Pyongyang
+corea-del-sur | 15 ago. 1948 – hoy | @Seul
+vietnam-del-norte | 2 sep. 1945 – 2 jul. 1976 | @Hanoi
+vietnam-del-sur | 26 oct. 1955 – 30 abr. 1975 | @Saigon
+taiwan | 7 dic. 1949 – hoy | @Taipei
+pakistan | 14 ago. 1947 – hoy | @Karachi
+iran-revolucionario | 11 feb. 1979 – hoy | @Teheran
+irak-de-sadam-husein | 16 jul. 1979 – 9 abr. 2003 | @Bagdad
+egipto-de-nasser | 23 jul. 1952 – 28 sep. 1970 | @Cairo
+sudafrica-del-apartheid | 1948 – 1994 | @Pretoria
+congo-independiente | 30 jun. 1960 – 27 oct. 1971 | @Kinsasa
+argelia-independiente | 5 jul. 1962 – hoy | @Argel
+chile-de-pinochet | 11 sep. 1973 – 11 mar. 1990 | @Santiago
+argentina-de-la-dictadura | 24 mar. 1976 – 10 dic. 1983 | @BsAs
+nicaragua-sandinista | 19 jul. 1979 – 25 abr. 1990 | @Managua
+kampuchea-democratica | 17 abr. 1975 – 7 ene. 1979 | @PhnomPenh
+japon-de-posguerra | 2 sep. 1945 – 1989 | @Tokio
+comunidad-economica-europea | 1 ene. 1958 – 1 nov. 1993 | @Bruselas
+austria-ocupada | 1945 – 27 jul. 1955 | @Viena
+polonia-comunista | 1947 – 1989 | @Varsovia
+checoslovaquia-comunista | 25 feb. 1948 – 29 dic. 1989 | @Praga
+hungria-comunista | 20 ago. 1949 – 23 oct. 1989 | @Budapest
+rumania-de-ceausescu | 1965 – 25 dic. 1989 | @Bucarest
+bulgaria-comunista | 15 sep. 1946 – 1990 | @Sofia
+albania-de-enver-hoxha | 1944 – 11 abr. 1985 | @Tirana
+yugoslavia-de-tito | 1945 – 4 may. 1980 | @Belgrado
+grecia-de-los-coroneles | 21 abr. 1967 – 24 jul. 1974 | @Atenas
+portugal-de-salazar | 1932 – 25 abr. 1974 | @Lisboa
+irlanda-republicana | 18 abr. 1949 – hoy | @Dublin
+turquia-de-la-guerra-fria | 1945 – 1991 | @Ankara
+jordania | 25 may. 1946 – hoy | @Aman
+siria-baazista | 8 mar. 1963 – 8 dic. 2024 | @Damasco
+irak-baazista | 17 jul. 1968 – 9 abr. 2003 | @Bagdad
+iran-del-sha | 16 sep. 1941 – 11 feb. 1979 | @Teheran
+republica-islamica-de-iran | 1 abr. 1979 – hoy | @Teheran
+libia-de-gadafi | 1 sep. 1969 – 20 oct. 2011 | @Trípoli
+tunez-de-burguiba | 20 mar. 1956 – 7 nov. 1987 | @Tunez
+marruecos-de-hassan-ii | 3 mar. 1961 – 23 jul. 1999 | @Rabat
+mauritania | 28 nov. 1960 – hoy | @Nuakchot
+sudan-independiente | 1 ene. 1956 – hoy | @Jartum
+etiopia-del-derg | 12 sep. 1974 – 28 may. 1991 | @Adis
+eritrea-en-guerra | 1961 – 24 may. 1991 | @Asmara
+somalia-de-siad-barre | 21 oct. 1969 – 26 ene. 1991 | @Mogadiscio
+kenia-independiente | 12 dic. 1963 – hoy | @Nairobi
+tanzania-de-nyerere | 26 abr. 1964 – 5 nov. 1985 | @DarEsSalaam
+uganda-de-idi-amin | 25 ene. 1971 – 11 abr. 1979 | @Kampala
+ruanda | 1 jul. 1962 – hoy | @Kigali
+burundi | 1 jul. 1962 – hoy | @Bujumbura
+zaire-de-mobutu | 27 oct. 1971 – 17 may. 1997 | @Kinsasa
+congo-brazzaville | 15 ago. 1960 – hoy | @Brazzaville
+gabon | 17 ago. 1960 – hoy | @Libreville
+camerun | 1 ene. 1960 – hoy | @Yaunde
+nigeria-independiente | 1 oct. 1960 – hoy | @Lagos
+biafra | 30 may. 1967 – 15 ene. 1970 | @Enugu
+ghana-de-nkrumah | 6 mar. 1957 – 24 feb. 1966 | @Accra
+costa-de-marfil | 7 ago. 1960 – hoy | @Abiyan
+senegal-de-senghor | 20 ago. 1960 – 31 dic. 1980 | @Dakar
+guinea-de-sekou-toure | 2 oct. 1958 – 26 mar. 1984 | @Conakri
+mali | 22 sep. 1960 – hoy | @Bamako
+burkina-faso-de-sankara | 4 ago. 1983 – 15 oct. 1987 | @Uagadugu
+niger | 3 ago. 1960 – hoy | @Niamey
+chad | 11 ago. 1960 – hoy | @Yamena
+republica-centroafricana-de-bokassa | 1 ene. 1966 – 20 sep. 1979 | @Bangui
+angola-independiente | 11 nov. 1975 – hoy | @Luanda
+mozambique-independiente | 25 jun. 1975 – hoy | @Maputo
+guinea-bisau | 24 sep. 1973 – hoy | @Bisau
+zambia | 24 oct. 1964 – hoy | @Lusaka
+malaui | 6 jul. 1964 – hoy | @Lilongwe
+rodesia-de-ian-smith | 11 nov. 1965 – 1 jun. 1979 | @Harare
+zimbabue | 18 abr. 1980 – hoy | @Harare
+botsuana | 30 sep. 1966 – hoy | @Gaborone
+namibia | 21 mar. 1990 – hoy | @Windhoek
+madagascar-independiente | 26 jun. 1960 – hoy | @Antananarivo
+banglades | 26 mar. 1971 – hoy | @Dhaka
+sri-lanka | 4 feb. 1948 – hoy | @Colombo
+birmania-de-ne-win | 2 mar. 1962 – 23 jul. 1988 | @Rangun
+tailandia-de-la-guerra-fria | 1945 – 1991 | @Bangkok
+laos-comunista | 2 dic. 1975 – hoy | @Vientian
+camboya-de-sihanouk | 9 nov. 1953 – 18 mar. 1970 | @PhnomPenh
+republica-khmer | 9 oct. 1970 – 17 abr. 1975 | @PhnomPenh
+malasia | 16 sep. 1963 – hoy | @KualaLumpur
+singapur | 9 ago. 1965 – hoy | @Singapur
+indonesia-de-sukarno | 17 ago. 1945 – 12 mar. 1967 | @Yakarta
+indonesia-de-suharto | 12 mar. 1967 – 21 may. 1998 | @Yakarta
+timor-oriental-ocupado | 7 dic. 1975 – 25 oct. 1999 | @Dili
+filipinas-de-marcos | 30 dic. 1965 – 25 feb. 1986 | @Manila
+hong-kong-britanico-tardio | 30 ago. 1945 – 1 jul. 1997 | @HongKong
+mongolia-comunista | 26 nov. 1924 – 1992 | @Ulan
+afganistan-comunista | 27 abr. 1978 – 28 abr. 1992 | @Kabul
+el-salvador-en-guerra | 15 oct. 1979 – 16 ene. 1992 | @SanSalvador
+guatemala-en-guerra | 13 nov. 1960 – 29 dic. 1996 | @Guatemala
+panama-de-torrijos | 11 oct. 1968 – 31 jul. 1981 | @Panama
+chile-de-allende | 3 nov. 1970 – 11 sep. 1973 | @Santiago
+argentina-de-la-junta-militar | 24 mar. 1976 – 10 dic. 1983 | @BsAs
+brasil-de-la-dictadura-militar | 1 abr. 1964 – 15 mar. 1985 | @Brasilia
+uruguay-de-la-dictadura | 27 jun. 1973 – 1 mar. 1985 | @Montevideo
+paraguay-de-stroessner | 15 ago. 1954 – 3 feb. 1989 | @Asuncion
+bolivia-revolucionaria | 9 abr. 1952 – 4 nov. 1964 | @LaPaz
+peru-de-velasco | 3 oct. 1968 – 29 ago. 1975 | @Lima
+haiti-de-duvalier | 22 oct. 1957 – 7 feb. 1986 | @PuertoPrincipe
+granada-revolucionaria | 13 mar. 1979 – 25 oct. 1983 | @SaintGeorges
+jamaica-independiente | 6 ago. 1962 – hoy | @Kingston
+trinidad-y-tobago | 31 ago. 1962 – hoy | @PuertoEspana
+canada-de-la-guerra-fria | 1945 – 1991 | @Ottawa
+australia-de-la-guerra-fria | 1945 – 1991 | @Canberra
+fiyi-independiente | 10 oct. 1970 – hoy | @Suva
+papua-nueva-guinea | 16 sep. 1975 – hoy | @PortMoresby
+samoa-independiente | 1 ene. 1962 – hoy | @Apia
+# ciu
+territorio-libre-de-trieste | 15 sep. 1947 – 26 oct. 1954 | @Trieste
+# per
+truman | 8 may. 1884 – 26 dic. 1972 | @Washington
+mao-zedong | 26 dic. 1893 – 9 sep. 1976 | @Pekin
+kennedy | 29 may. 1917 – 22 nov. 1963 | @Washington
+jrushchov | 15 abr. 1894 – 11 sep. 1971 | @Moscu
+gandhi | 2 oct. 1869 – 30 ene. 1948 | @Delhi
+ho-chi-minh | 19 may. 1890 – 2 sep. 1969 | @Hanoi
+reagan | 6 feb. 1911 – 5 jun. 2004 | @Washington
+gorbachov | 2 mar. 1931 – 30 ago. 2022 | @Moscu
+juan-carlos-i | 5 ene. 1938 – hoy | @Madrid
+adolfo-suarez | 25 sep. 1932 – 23 mar. 2014 | @Madrid
+luis-carrero-blanco | 4 mar. 1904 – 20 dic. 1973 | @Madrid
+leonid-brezhnev | 19 dic. 1906 – 10 nov. 1982 | @Moscu
+richard-nixon | 9 ene. 1913 – 22 abr. 1994 | @Washington
+lyndon-b-johnson | 27 ago. 1908 – 22 ene. 1973 | @Washington
+george-h-w-bush | 12 jun. 1924 – 30 nov. 2018 | @Washington
+margaret-thatcher | 13 oct. 1925 – 8 abr. 2013 | @Londres
+helmut-kohl | 3 abr. 1930 – 16 jun. 2017 | @Bonn
+konrad-adenauer | 5 ene. 1876 – 19 abr. 1967 | @Bonn
+willy-brandt | 18 dic. 1913 – 8 oct. 1992 | @Bonn
+juan-pablo-ii | 18 may. 1920 – 2 abr. 2005 | @Vaticano
+lech-waesa | 29 sep. 1943 – hoy | @Gdansk
+vaclav-havel | 5 oct. 1936 – 18 dic. 2011 | @Praga
+imre-nagy | 7 jun. 1896 – 16 jun. 1958 | @Budapest
+alexander-dubcek | 27 nov. 1921 – 7 nov. 1992 | @Praga
+nicolae-ceausescu | 26 ene. 1918 – 25 dic. 1989 | @Bucarest
+kim-il-sung | 15 abr. 1912 – 8 jul. 1994 | @Pyongyang
+vo-nguyen-giap | 25 ago. 1911 – 4 oct. 2013 | @Hanoi
+pol-pot | 19 may. 1925 – 15 abr. 1998 | @PhnomPenh
+deng-xiaoping | 22 ago. 1904 – 19 feb. 1997 | @Pekin
+zhou-enlai | 5 mar. 1898 – 8 ene. 1976 | @Pekin
+indira-gandhi | 19 nov. 1917 – 31 oct. 1984 | @Delhi
+david-ben-gurion | 16 oct. 1886 – 1 dic. 1973 | @Jerusalen
+golda-meir | 3 may. 1898 – 8 dic. 1978 | @Jerusalen
+moshe-dayan | 20 may. 1915 – 16 oct. 1981 | @TelAviv
+gamal-abdel-nasser | 15 ene. 1918 – 28 sep. 1970 | @Cairo
+anwar-el-sadat | 25 dic. 1918 – 6 oct. 1981 | @Cairo
+yasser-arafat | 24 ago. 1929 – 11 nov. 2004 | @Gaza
+ruhollah-jomeini | 1902 – 3 jun. 1989 | @Teheran
+sadam-husein | 28 abr. 1937 – 30 dic. 2006 | @Bagdad
+patrice-lumumba | 2 jul. 1925 – 17 ene. 1961 | @Kinsasa
+mobutu-sese-seko | 14 oct. 1930 – 7 sep. 1997 | @Kinsasa
+kwame-nkrumah | 21 sep. 1909 – 27 abr. 1972 | @Accra
+jomo-kenyatta | 1897 – 22 ago. 1978 | @Nairobi
+martin-luther-king | 15 ene. 1929 – 4 abr. 1968 | @Atlanta
+malcolm-x | 19 may. 1925 – 21 feb. 1965 | @NuevaYork
+fidel-castro | 13 ago. 1926 – 25 nov. 2016 | @Habana
+che-guevara | 14 jun. 1928 – 9 oct. 1967 | @Habana
+salvador-allende | 26 jun. 1908 – 11 sep. 1973 | @Santiago
+augusto-pinochet | 25 nov. 1915 – 10 dic. 2006 | @Santiago
+juan-domingo-peron | 8 oct. 1895 – 1 jul. 1974 | @BsAs
+eva-peron | 7 may. 1919 – 26 jul. 1952 | @BsAs
+leopoldo-galtieri | 15 jul. 1926 – 12 ene. 2003 | @BsAs
+yuri-gagarin | 9 mar. 1934 – 27 mar. 1968 | @Baikonur
+helmut-schmidt | 23 dic. 1918 – 10 nov. 2015 | @Bonn
+walter-ulbricht | 30 jun. 1893 – 1 ago. 1973 | Berlín Este | 52.52, 13.41
+erich-honecker | 25 ago. 1912 – 29 may. 1994 | Berlín Este | 52.52, 13.41
+clement-attlee | 3 ene. 1883 – 8 oct. 1967 | @Londres
+anthony-eden | 12 jun. 1897 – 14 ene. 1977 | @Londres
+harold-macmillan | 10 feb. 1894 – 29 dic. 1986 | @Londres
+harold-wilson | 11 mar. 1916 – 24 may. 1995 | @Londres
+charles-de-gaulle | 22 nov. 1890 – 9 nov. 1970 | @Paris
+georges-pompidou | 5 jul. 1911 – 2 abr. 1974 | @Paris
+francois-mitterrand | 26 oct. 1916 – 8 ene. 1996 | @Paris
+jean-monnet | 9 nov. 1888 – 16 mar. 1979 | @Paris
+robert-schuman | 29 jun. 1886 – 4 sep. 1963 | @Paris
+alcide-de-gasperi | 3 abr. 1881 – 19 ago. 1954 | @Roma
+aldo-moro | 23 sep. 1916 – 9 may. 1978 | @Roma
+juan-xxiii | 25 nov. 1881 – 3 jun. 1963 | @Vaticano
+felipe-gonzalez | 5 mar. 1942 – hoy | @Madrid
+santiago-carrillo | 18 ene. 1915 – 18 sep. 2012 | @Madrid
+antonio-de-oliveira-salazar | 28 abr. 1889 – 27 jul. 1970 | @Lisboa
+marcelo-caetano | 17 ago. 1906 – 26 oct. 1980 | @Lisboa
+mario-soares | 7 dic. 1924 – 7 ene. 2017 | @Lisboa
+andreas-papandreou | 5 feb. 1919 – 23 jun. 1996 | @Atenas
+nikita-jrushchov | 15 abr. 1894 – 11 sep. 1971 | @Moscu
+yuri-andropov | 15 jun. 1914 – 9 feb. 1984 | @Moscu
+mijail-gorbachov | 2 mar. 1931 – 30 ago. 2022 | @Moscu
+andrei-sajarov | 21 may. 1921 – 14 dic. 1989 | @Moscu
+aleksandr-solzhenitsyn | 11 dic. 1918 – 3 ago. 2008 | @Moscu
+serguei-koroliov | 12 ene. 1907 – 14 ene. 1966 | @Baikonur
+wojciech-jaruzelski | 6 jul. 1923 – 25 may. 2014 | @Varsovia
+janos-kadar | 26 may. 1912 – 6 jul. 1989 | @Budapest
+enver-hoxha | 16 oct. 1908 – 11 abr. 1985 | @Tirana
+john-f-kennedy | 29 may. 1917 – 22 nov. 1963 | @Washington
+robert-f-kennedy | 20 nov. 1925 – 6 jun. 1968 | @Washington
+gerald-ford | 14 jul. 1913 – 26 dic. 2006 | @Washington
+jimmy-carter | 1 oct. 1924 – 29 dic. 2024 | @Washington
+ronald-reagan | 6 feb. 1911 – 5 jun. 2004 | @Washington
+henry-kissinger | 27 may. 1923 – 29 nov. 2023 | @Washington
+joseph-mccarthy | 14 nov. 1908 – 2 may. 1957 | @Washington
+rosa-parks | 4 feb. 1913 – 24 oct. 2005 | @Montgomery
+neil-armstrong | 5 ago. 1930 – 25 ago. 2012 | @Houston
+raul-castro | 3 jun. 1931 – hoy | @Habana
+juan-peron | 8 oct. 1895 – 1 jul. 1974 | @BsAs
+jorge-rafael-videla | 2 ago. 1925 – 17 may. 2013 | @BsAs
+alfredo-stroessner | 3 nov. 1912 – 16 ago. 2006 | @Asuncion
+omar-torrijos | 13 feb. 1929 – 31 jul. 1981 | @Panama
+manuel-noriega | 11 feb. 1934 – 29 may. 2017 | @Panama
+daniel-ortega | 11 nov. 1945 – hoy | @Managua
+anastasio-somoza | 5 dic. 1925 – 17 sep. 1980 | @Managua
+oscar-romero | 15 ago. 1917 – 24 mar. 1980 | @SanSalvador
+francois-duvalier | 14 abr. 1907 – 21 abr. 1971 | @PuertoPrincipe
+jacobo-arbenz | 14 sep. 1913 – 27 ene. 1971 | @Guatemala
+getulio-vargas-tardio | 19 abr. 1882 – 24 ago. 1954 | @Rio
+juscelino-kubitschek | 12 sep. 1902 – 22 ago. 1976 | @Brasilia
+hosni-mubarak | 4 may. 1928 – 25 feb. 2020 | @Cairo
+menajem-beguin | 16 ago. 1913 – 9 mar. 1992 | @Jerusalen
+isaac-rabin | 1 mar. 1922 – 4 nov. 1995 | @TelAviv
+yasir-arafat | 24 ago. 1929 – 11 nov. 2004 | @Gaza
+hafez-al-asad | 6 oct. 1930 – 10 jun. 2000 | @Damasco
+mohammad-mosaddeq | 16 jun. 1882 – 5 mar. 1967 | @Teheran
+mohammad-reza-pahlavi | 26 oct. 1919 – 27 jul. 1980 | @Teheran
+muamar-el-gadafi | 7 jun. 1942 – 20 oct. 2011 | @Trípoli
+habib-burguiba | 3 ago. 1903 – 6 abr. 2000 | @Tunez
+ahmed-ben-bella | 25 dic. 1916 – 11 abr. 2012 | @Argel
+hasan-ii-de-marruecos | 9 jul. 1929 – 23 jul. 1999 | @Rabat
+mengistu-haile-mariam | 21 may. 1937 – hoy | @Adis
+julius-nyerere | 13 abr. 1922 – 14 oct. 1999 | @DarEsSalaam
+idi-amin | 1925 – 16 ago. 2003 | @Kampala
+leopold-senghor | 9 oct. 1906 – 20 dic. 2001 | @Dakar
+sekou-toure | 9 ene. 1922 – 26 mar. 1984 | @Conakri
+thomas-sankara | 21 dic. 1949 – 15 oct. 1987 | @Uagadugu
+amilcar-cabral | 12 sep. 1924 – 20 ene. 1973 | @Bisau
+agostinho-neto | 17 sep. 1922 – 10 sep. 1979 | @Luanda
+jonas-savimbi | 3 ago. 1934 – 22 feb. 2002 | @Luanda
+samora-machel | 29 sep. 1933 – 19 oct. 1986 | @Maputo
+robert-mugabe | 21 feb. 1924 – 6 sep. 2019 | @Harare
+ian-smith | 8 abr. 1919 – 20 nov. 2007 | @Harare
+desmond-tutu | 7 oct. 1931 – 26 dic. 2021 | @CiudadCabo
+steve-biko | 18 dic. 1946 – 12 sep. 1977 | @Pretoria
+hendrik-verwoerd | 8 sep. 1901 – 6 sep. 1966 | @Pretoria
+p-w-botha | 12 ene. 1916 – 31 oct. 2006 | @Pretoria
+rajiv-gandhi | 20 ago. 1944 – 21 may. 1991 | @Delhi
+zulfikar-ali-bhutto | 5 ene. 1928 – 4 abr. 1979 | @Islamabad
+benazir-bhutto | 21 jun. 1953 – 27 dic. 2007 | @Islamabad
+muhammad-zia-ul-haq | 12 ago. 1924 – 17 ago. 1988 | @Islamabad
+sheikh-mujibur-rahman | 17 mar. 1920 – 15 ago. 1975 | @Dhaka
+liu-shaoqi | 24 nov. 1898 – 12 nov. 1969 | @Pekin
+lin-biao | 5 dic. 1907 – 13 sep. 1971 | @Pekin
+jiang-qing | 19 mar. 1914 – 14 may. 1991 | @Pekin
+syngman-rhee | 26 mar. 1875 – 19 jul. 1965 | @Seul
+park-chung-hee | 14 nov. 1917 – 26 oct. 1979 | @Seul
+shigeru-yoshida | 22 sep. 1878 – 20 oct. 1967 | @Tokio
+ngo-inh-diem | 3 ene. 1901 – 2 nov. 1963 | @Saigon
+norodom-sihanouk | 31 oct. 1922 – 15 oct. 2012 | @PhnomPenh
+sukarno | 6 jun. 1901 – 21 jun. 1970 | @Yakarta
+suharto | 8 jun. 1921 – 27 ene. 2008 | @Yakarta
+ferdinand-marcos | 11 sep. 1917 – 28 sep. 1989 | @Manila
+corazon-aquino | 25 ene. 1933 – 1 ago. 2009 | @Manila
+lee-kuan-yew | 16 sep. 1923 – 23 mar. 2015 | @Singapur
+aung-san-suu-kyi | 19 jun. 1945 – hoy | @Rangun
+ahmad-shah-massoud | 2 sep. 1953 – 9 sep. 2001 | @Kabul
+dag-hammarskjold | 29 jul. 1905 – 18 sep. 1961 | @NuevaYork
+olof-palme | 30 ene. 1927 – 28 feb. 1986 | @Estocolmo
+# acc (sin las batallas del hilo del mapa de batallas)
+guerra-de-corea | 25 jun. 1950 – 27 jul. 1953 | Corea | 38.30, 127.00
+crisis-de-los-misiles | 16 oct. 1962 – 28 oct. 1962 | @Habana
+guerra-de-vietnam | 1 nov. 1955 – 30 abr. 1975 | @Saigon
+guerras-arabe-israelies | 15 may. 1948 – 1982 | @Jerusalen
+guerra-sovietica-de-afganistan | 24 dic. 1979 – 15 feb. 1989 | @Kabul
+caida-del-muro-de-berlin | 9 nov. 1989 | @Berlin
+plan-marshall | 3 abr. 1948 – 1952 | @Washington
+bloqueo-de-berlin | 24 jun. 1948 – 12 may. 1949 | @Berlin
+guerra-civil-china | 1927 – 7 dic. 1949 | @Nankin
+particion-de-la-india | 14 ago. 1947 – 15 ago. 1947 | @Delhi
+guerra-arabe-israeli-de-1948 | 15 may. 1948 – 20 jul. 1949 | @Jerusalen
+guerra-de-indochina | 19 dic. 1946 – 21 jul. 1954 | @Hanoi
+revolucion-hungara | 23 oct. 1956 – 10 nov. 1956 | @Budapest
+crisis-de-suez | 29 oct. 1956 – 7 nov. 1956 | Canal de Suez (Egipto) | 30.60, 32.33
+guerra-de-argelia | 1 nov. 1954 – 19 mar. 1962 | @Argel
+guerra-de-ifni | 23 oct. 1957 – 30 jun. 1958 | @Ifni
+gran-salto-adelante | 1958 – 1962 | @Pekin
+revolucion-cubana | 26 jul. 1953 – 1 ene. 1959 | @SierraMaestra
+invasion-de-bahia-de-cochinos | 17 abr. 1961 – 19 abr. 1961 | @PlayaGiron
+construccion-del-muro-de-berlin | 13 ago. 1961 | @Berlin
+descolonizacion-de-africa | 1951 – 1990 |
+movimiento-por-los-derechos-civiles | 1954 – 1968 | @Montgomery
+revolucion-cultural | 16 may. 1966 – 1976 | @Pekin
+guerra-de-los-seis-dias | 5 jun. 1967 – 10 jun. 1967 | Sinaí (Egipto) | 30.00, 33.80
+guerra-de-biafra | 6 jul. 1967 – 15 ene. 1970 | @Enugu
+primavera-de-praga | 5 ene. 1968 – 21 ago. 1968 | @Praga
+mayo-del-68 | may. 1968 – jun. 1968 | @Paris
+llegada-a-la-luna | 20 jul. 1969 | @CaboCanaveral
+golpe-de-estado-en-chile | 11 sep. 1973 | @Santiago
+guerra-del-yom-kipur | 6 oct. 1973 – 25 oct. 1973 | Altos del Golán | 33.00, 35.80
+revolucion-de-los-claveles | 25 abr. 1974 | @Lisboa
+marcha-verde | 6 nov. 1975 – 9 nov. 1975 | @ElAaiun
+transicion-espanola | 20 nov. 1975 – 1982 | @Madrid
+genocidio-camboyano | 17 abr. 1975 – 7 ene. 1979 | @PhnomPenh
+revolucion-irani | 7 ene. 1978 – 11 feb. 1979 | @Teheran
+guerra-iran-irak | 22 sep. 1980 – 20 ago. 1988 | Shatt al-Arab | 30.40, 48.20
+intento-de-golpe-del-23-f | 23 feb. 1981 – 24 feb. 1981 | @Madrid
+guerra-de-las-malvinas | 2 abr. 1982 – 14 jun. 1982 | @Malvinas
+accidente-de-chernobil | 26 abr. 1986 | @Chernobil
+protestas-de-tiananmen | 15 abr. 1989 – 4 jun. 1989 | @Pekin
+revoluciones-de-1989 | 1989 | @Berlin
+reunificacion-alemana | 3 oct. 1990 | @Berlin
+disolucion-de-la-union-sovietica | 26 dic. 1991 | @Moscu
+doctrina-truman | 12 mar. 1947 | @Washington
+puente-aereo-de-berlin | 26 jun. 1948 – 30 sep. 1949 | @Berlin
+fundacion-de-la-otan | 4 abr. 1949 | @Washington
+fundacion-de-la-onu | 24 oct. 1945 | @SanFrancisco
+declaracion-universal-de-los-derechos-humanos | 10 dic. 1948 | @Paris
+independencia-de-la-india | 15 ago. 1947 | @Delhi
+guerra-indo-pakistani-de-1947 | 22 oct. 1947 – 1 ene. 1949 | @Srinagar
+nakba | 1947 – 1949 |
+revolucion-china-de-1949 | 1 oct. 1949 | @Pekin
+masacre-de-my-lai | 16 mar. 1968 | @MyLai
+incidente-del-golfo-de-tonkin | 2 ago. 1964 – 4 ago. 1964 | @GolfoTonkin
+revolucion-hungara-de-1956 | 23 oct. 1956 – 10 nov. 1956 | @Budapest
+sputnik | 4 oct. 1957 | @Baikonur
+masacre-de-tlatelolco | 2 oct. 1968 | @Mexico
+ruptura-sino-sovietica | 1956 – 1966 |
+guerra-sino-india | 20 oct. 1962 – 21 nov. 1962 | Aksai Chin | 35.20, 79.50
+ano-de-africa | 1960 |
+crisis-del-congo | 30 jun. 1960 – 25 nov. 1965 | @Kinsasa
+guerra-de-yom-kipur | 6 oct. 1973 – 25 oct. 1973 | Altos del Golán | 33.00, 35.80
+crisis-del-petroleo-de-1973 | 17 oct. 1973 – mar. 1974 |
+acuerdos-de-camp-david | 17 sep. 1978 | @CampDavid
+crisis-de-los-rehenes-de-iran | 4 nov. 1979 – 20 ene. 1981 | @Teheran
+guerra-civil-libanesa | 13 abr. 1975 – 13 oct. 1990 | @Beirut
+septiembre-negro | sep. 1970 – jul. 1971 | @Aman
+masacre-de-munich | 5 sep. 1972 – 6 sep. 1972 | @Munich
+primera-intifada | 9 dic. 1987 – 13 sep. 1993 | @Gaza
+guerra-de-liberacion-de-banglades | 26 mar. 1971 – 16 dic. 1971 | @Dhaka
+asesinato-de-gandhi | 30 ene. 1948 | @Delhi
+emergencia-en-la-india | 25 jun. 1975 – 21 mar. 1977 | @Delhi
+desastre-de-bhopal | 3 dic. 1984 | @Bhopal
+guerra-sino-vietnamita | 17 feb. 1979 – 16 mar. 1979 | Lang Son (Vietnam) | 21.85, 106.76
+revolucion-del-poder-popular | 22 feb. 1986 – 25 feb. 1986 | @Manila
+levantamiento-de-gwangju | 18 may. 1980 – 27 may. 1980 | @Gwangju
+guerra-colonial-portuguesa | 4 feb. 1961 – 25 abr. 1974 | @Luanda
+guerra-civil-angolena | 11 nov. 1975 – 4 abr. 2002 | @Luanda
+guerra-civil-mozambiquena | 1977 – 4 oct. 1992 | @Maputo
+guerra-de-rodesia | 1964 – 21 dic. 1979 | @Harare
+masacre-de-sharpeville | 21 mar. 1960 | @Sharpeville
+levantamiento-de-soweto | 16 jun. 1976 | @Soweto
+guerra-de-ogaden | 13 jul. 1977 – 15 mar. 1978 | @Ogaden
+hambruna-etiope-de-1983-1985 | 1983 – 1985 | @Adis
+guerra-del-sahara-occidental | 1975 – 6 sep. 1991 | @ElAaiun
+golpe-de-estado-en-chile-de-1973 | 11 sep. 1973 | @Santiago
+operacion-condor | 25 nov. 1975 – 1983 | @Santiago
+guerra-sucia-argentina | 1974 – 1983 | @BsAs
+revolucion-sandinista | 1978 – 19 jul. 1979 | @Managua
+guerra-de-la-contra | 1981 – 1990 | @Managua
+guerra-civil-salvadorena | 15 oct. 1979 – 16 ene. 1992 | @SanSalvador
+guerra-civil-guatemalteca | 13 nov. 1960 – 29 dic. 1996 | @Guatemala
+golpe-de-estado-en-guatemala-de-1954 | 18 jun. 1954 – 27 jun. 1954 | @Guatemala
+invasion-de-granada | 25 oct. 1983 – 15 dic. 1983 | @SaintGeorges
+invasion-de-panama | 20 dic. 1989 – 31 ene. 1990 | @Panama
+asesinato-de-kennedy | 22 nov. 1963 | @Dallas
+marcha-sobre-washington | 28 ago. 1963 | @Washington
+escandalo-watergate | 17 jun. 1972 – 9 ago. 1974 | @Washington
+llegada-del-hombre-a-la-luna | 20 jul. 1969 | @CaboCanaveral
+carrera-espacial | 4 oct. 1957 – 17 jul. 1975 | @Baikonur
+desastre-de-chernobil | 26 abr. 1986 | @Chernobil
+solidaridad-en-polonia | 14 ago. 1980 – 1989 | @Gdansk
+revolucion-de-terciopelo | 17 nov. 1989 – 29 dic. 1989 | @Praga
+revolucion-rumana | 16 dic. 1989 – 27 dic. 1989 | @Bucarest
+golpe-de-agosto-de-1991 | 19 ago. 1991 – 22 ago. 1991 | @Moscu
+golpe-de-estado-del-23-f | 23 feb. 1981 – 24 feb. 1981 | @Madrid
+atentado-de-carrero-blanco | 20 dic. 1973 | @Madrid
+tratado-de-roma-de-1957 | 25 mar. 1957 | @Roma
+descolonizacion-de-asia | 1945 – 1975 |
+conferencia-de-bandung | 18 abr. 1955 – 24 abr. 1955 | @Bandung
+movimiento-de-paises-no-alineados | 1 sep. 1961 – hoy | @Belgrado
+crisis-de-los-euromisiles | 12 dic. 1979 – 8 dic. 1987 | @Bonn
+iniciativa-de-defensa-estrategica | 23 mar. 1983 – 1993 | @Washington
+# din
+otan | 4 abr. 1949 – hoy | @Bruselas
+pacto-de-varsovia | 14 may. 1955 – 1 jul. 1991 | @Varsovia
+naciones-unidas | 24 oct. 1945 – hoy | @NuevaYork
+cia | 18 sep. 1947 – hoy | @Langley
+kgb | 13 mar. 1954 – 3 dic. 1991 | @Moscu
+stasi | 8 feb. 1950 – 1990 | Berlín Este | 52.52, 13.41
+mosad | 13 dic. 1949 – hoy | @TelAviv
+eta | 31 jul. 1959 – 3 may. 2018 | @Bilbao
+olp | 28 may. 1964 – hoy | @Jerusalen
+viet-cong | 20 dic. 1960 – 1976 | @Saigon
+muyahidines-afganos | 1979 – 1992 | @Kabul
+brigadas-rojas | 1970 – 1988 | @Milan
+solidaridad | 17 sep. 1980 – hoy | @Gdansk
+consejo-de-seguridad-de-la-onu | 17 ene. 1946 – hoy | @NuevaYork
+unesco | 16 nov. 1945 – hoy | @Paris
+unicef | 11 dic. 1946 – hoy | @NuevaYork
+oms | 7 abr. 1948 – hoy | @Ginebra
+fmi | 27 dic. 1945 – hoy | @Washington
+banco-mundial | 27 dic. 1945 – hoy | @Washington
+gatt | 30 oct. 1947 – 1 ene. 1995 | @Ginebra
+ceca | 23 jul. 1952 – 23 jul. 2002 | @Bruselas
+euratom | 1 ene. 1958 – hoy | @Bruselas
+comecon | 25 ene. 1949 – 28 jun. 1991 | @Moscu
+opep | 14 sep. 1960 – hoy | @Viena
+liga-arabe | 22 mar. 1945 – hoy | @Cairo
+organizacion-para-la-unidad-africana | 25 may. 1963 – 9 jul. 2002 | @Adis
+asean | 8 ago. 1967 – hoy | @Yakarta
+oea | 30 abr. 1948 – hoy | @Washington
+mi6 | 1909 – hoy | @Londres
+securitate | 30 ago. 1948 – 30 dic. 1989 | @Bucarest
+savak | 1957 – 1979 | @Teheran
+dina | 14 jun. 1974 – 13 ago. 1977 | @Santiago
+guardia-revolucionaria-irani | 5 may. 1979 – hoy | @Teheran
+hezbola | 1982 – hoy | @Beirut
+fatah | 1959 – hoy | @Gaza
+hamas | 1987 – hoy | @Gaza
+al-qaeda-temprana | 11 ago. 1988 – 1996 | Peshawar (Pakistán) | 34.01, 71.58
+pathet-lao | 1950 – 1975 | @Vientian
+partido-baaz | 7 abr. 1947 – hoy | @Damasco
+frente-de-liberacion-nacional-argelino | 1 nov. 1954 – hoy | @Argel
+oas-francia | 1961 – 1962 | @Argel
+mau-mau | 1952 – 1960 | @Nairobi
+congreso-nacional-africano | 8 ene. 1912 – hoy | @Johannesburgo
+mpla | 1956 – hoy | @Luanda
+unita | 13 mar. 1966 – hoy | @Luanda
+frelimo | 25 jun. 1962 – hoy | @Maputo
+swapo | 19 abr. 1960 – hoy | @Windhoek
+zanu | 8 ago. 1963 – hoy | @Harare
+zapu | 17 dic. 1961 – hoy | @Harare
+frente-sandinista | 1961 – hoy | @Managua
+contras | 1981 – 1990 | @Tegucigalpa
+fmln | 10 oct. 1980 – hoy | @SanSalvador
+montoneros | 1970 – 1983 | @BsAs
+farc | 27 may. 1964 – 2017 | @Bogota
+eln | 4 jul. 1964 – hoy | @Bogota
+m-19 | 1974 – 1990 | @Bogota
+movimiento-26-de-julio | 1955 – 1962 | @Habana
+grapo | 1975 – 2007 | @Madrid
+ira-provisional | dic. 1969 – 28 jul. 2005 | @Belfast
+fuerza-voluntaria-del-ulster | 1966 – hoy | @Belfast
+fraccion-del-ejercito-rojo | 1970 – 20 abr. 1998 | @Berlin
+panteras-negras | 15 oct. 1966 – 1982 | Oakland (EE. UU.) | 37.80, -122.27
+nacion-del-islam | 4 jul. 1930 – hoy | @Chicago
+naacp | 12 feb. 1909 – hoy | @NuevaYork
+conferencia-sur-de-liderazgo-cristiano | 10 ene. 1957 – hoy | @Atlanta
+guardias-rojos | 1966 – 1968 | @Pekin
+banda-de-los-cuatro | 1966 – 6 oct. 1976 | @Pekin
+partido-comunista-de-vietnam | 3 feb. 1930 – hoy | @Hanoi
+partido-del-trabajo-de-corea | 1949 – hoy | @Pyongyang
+solidaridad-sindicato | 17 sep. 1980 – hoy | @Gdansk
+carta-77 | 1 ene. 1977 – 1992 | @Praga
+greenpeace | 15 sep. 1971 – hoy | Vancouver (Canadá) | 49.28, -123.12
+amnistia-internacional | 28 may. 1961 – hoy | @Londres
+medicos-sin-fronteras | 22 dic. 1971 – hoy | @Paris
+nasa | 1 oct. 1958 – hoy | @Washington
+programa-espacial-sovietico | 1955 – 26 dic. 1991 | @Baikonur
+clan-somoza | 1 ene. 1937 – 17 jul. 1979 | @Managua
+dinastia-kim | 9 sep. 1948 – hoy | @Pyongyang
+dinastia-duvalier | 22 oct. 1957 – 7 feb. 1986 | @PuertoPrincipe
+casa-de-borbon-espanola-restaurada | 22 nov. 1975 – hoy | @Madrid
+casa-de-grimaldi | 1297 – hoy | @Monaco
+dinastia-al-nahyan | 1793 – hoy | @AbuDabi
+dinastia-al-maktum | 1833 – hoy | @Dubai
+# ===== Mundo actual (1991–hoy) =====
+# civ (los «… contemporáneo» van del fin de la Guerra Fría a hoy)
+union-europea | 1 nov. 1993 – hoy | @Bruselas
+federacion-de-rusia | 25 dic. 1991 – hoy | @Moscu
+china-contemporanea | 1991 – hoy | @Pekin
+india-contemporanea | 1991 – hoy | @Delhi
+ucrania | 24 ago. 1991 – hoy | @Kiev
+afganistan-de-los-talibanes | 27 sep. 1996 – 13 nov. 2001 | @Kabul
+estado-islamico | 29 jun. 2014 – 23 mar. 2019 | @Raqqa
+siria | 1991 – hoy | @Damasco
+israel-y-palestina | 1991 – hoy | @Jerusalen
+sudafrica-posapartheid | 27 abr. 1994 – hoy | @Pretoria
+bosnia-y-herzegovina | 3 mar. 1992 – hoy | @Sarajevo
+kosovo | 17 feb. 2008 – hoy | @Pristina
+turquia-de-erdogan | 14 mar. 2003 – hoy | @Ankara
+arabia-saudi | 1991 – hoy | @Riad
+bielorrusia | 25 ago. 1991 – hoy | @Minsk
+moldavia | 27 ago. 1991 – hoy | @Chisinau
+transnistria | 2 sep. 1990 – hoy | @Tiraspol
+georgia | 9 abr. 1991 – hoy | @Tiflis
+abjasia | 1992 – hoy | @Sujumi
+osetia-del-sur | 1991 – hoy | @Tskhinvali
+armenia | 21 sep. 1991 – hoy | @Ereván
+azerbaiyan | 18 oct. 1991 – hoy | @Baku
+alto-karabaj-artsaj | 2 sep. 1991 – 1 ene. 2024 | @Stepanakert
+kazajistan | 16 dic. 1991 – hoy | @Astana
+uzbekistan | 31 ago. 1991 – hoy | @Tashkent
+turkmenistan | 27 oct. 1991 – hoy | @Asjabad
+kirguistan | 31 ago. 1991 – hoy | @Bishkek
+tayikistan | 9 sep. 1991 – hoy | @Dusambe
+estonia | 20 ago. 1991 – hoy | @Tallin
+letonia | 21 ago. 1991 – hoy | @Riga
+lituania | 11 mar. 1990 – hoy | @Vilna
+republica-checa | 1 ene. 1993 – hoy | @Praga
+eslovaquia | 1 ene. 1993 – hoy | @Bratislava
+eslovenia | 25 jun. 1991 – hoy | @Ljubljana
+croacia | 25 jun. 1991 – hoy | @Zagreb
+republica-srpska | 9 ene. 1992 – hoy | @BanjaLuka
+serbia-y-montenegro | 27 abr. 1992 – 5 jun. 2006 | @Belgrado
+serbia | 5 jun. 2006 – hoy | @Belgrado
+montenegro | 3 jun. 2006 – hoy | @Podgorica
+macedonia-del-norte | 8 sep. 1991 – hoy | @Skopie
+escocia-devolucionada | 1 jul. 1999 – hoy | @Edimburgo
+cataluna-contemporanea | 1991 – hoy | @Barcelona
+chechenia-de-ichkeria | 1 nov. 1991 – 2000 | @Grozni
+afganistan-taliban-1996-2001 | 27 sep. 1996 – 13 nov. 2001 | @Kabul
+republica-islamica-de-afganistan | 2004 – 15 ago. 2021 | @Kabul
+emirato-islamico-de-afganistan | 15 ago. 2021 – hoy | @Kabul
+irak-ocupado | 9 abr. 2003 – 18 dic. 2011 | @Bagdad
+kurdistan-iraqui | 1992 – hoy | @Erbil
+autoridad-nacional-palestina | 4 may. 1994 – hoy | @Ramala
+siria-de-bashar-al-asad | 17 jul. 2000 – 8 dic. 2024 | @Damasco
+libano-contemporaneo | 13 oct. 1990 – hoy | @Beirut
+emiratos-arabes-unidos | 2 dic. 1971 – hoy | @AbuDabi
+catar | 3 sep. 1971 – hoy | @Doha
+libia-posgadafista | 20 oct. 2011 – hoy | @Trípoli
+egipto-contemporaneo | 1991 – hoy | @Cairo
+sudan-del-sur | 9 jul. 2011 – hoy | @Juba
+somalilandia | 18 may. 1991 – hoy | @Hargeisa
+puntlandia | 1 ago. 1998 – hoy | @Garowe
+eritrea-independiente | 24 may. 1993 – hoy | @Asmara
+etiopia-federal | 1995 – hoy | @Adis
+ruanda-posgenocidio | 15 jul. 1994 – hoy | @Kigali
+republica-democratica-del-congo | 17 may. 1997 – hoy | @Kinsasa
+sudafrica-democratica | 27 abr. 1994 – hoy | @Pretoria
+zimbabue-de-mugabe | 18 abr. 1980 – 21 nov. 2017 | @Harare
+nigeria-contemporanea | 29 may. 1999 – hoy | @Abuja
+timor-oriental | 20 may. 2002 – hoy | @Dili
+corea-del-norte-de-los-kim | 9 sep. 1948 – hoy | @Pyongyang
+hong-kong-rae | 1 jul. 1997 – hoy | @HongKong
+macao-rae | 20 dic. 1999 – hoy | @Macao
+taiwan-democratico | 1996 – hoy | @Taipei
+pakistan-contemporaneo | 1991 – hoy | @Islamabad
+banglades-contemporaneo | 1991 – hoy | @Dhaka
+nepal-federal | 28 may. 2008 – hoy | @Katmandu
+bolivia-plurinacional | 18 mar. 2009 – hoy | @LaPaz
+ecuador-contemporaneo | 1991 – hoy | @Quito
+colombia-del-posconflicto | 24 nov. 2016 – hoy | @Bogota
+cuba-contemporanea | 1991 – hoy | @Habana
+nicaragua-contemporanea | 1991 – hoy | @Managua
+mexico-contemporaneo | 1991 – hoy | @Mexico
+brasil-contemporaneo | 1991 – hoy | @Brasilia
+argentina-contemporanea | 1991 – hoy | @BsAs
+estados-unidos-contemporaneo | 1991 – hoy | @Washington
+canada-contemporaneo | 1991 – hoy | @Ottawa
+australia-contemporanea | 1991 – hoy | @Canberra
+nueva-zelanda-contemporanea | 1991 – hoy | @Wellington
+groenlandia-autonoma | 21 jun. 2009 – hoy | @Nuuk
+# ciu
+monaco-contemporaneo | 1991 – hoy | @Monaco
+san-marino-contemporaneo | 1991 – hoy | @SanMarino
+ciudad-del-vaticano-contemporanea | 1991 – hoy | @Vaticano
+arabia-saudita-contemporanea | 1991 – hoy | @Riad
+# per (vivos comprobados contra la lista de fallecidos notables de 2026)
+nelson-mandela | 18 jul. 1918 – 5 dic. 2013 | @Pretoria
+angela-merkel | 17 jul. 1954 – hoy | @Berlin
+boris-yeltsin | 1 feb. 1931 – 23 abr. 2007 | @Moscu
+vladimir-putin | 7 oct. 1952 – hoy | @Moscu
+volodimir-zelenski | 25 ene. 1978 – hoy | @Kiev
+bill-clinton | 19 ago. 1946 – hoy | @Washington
+george-w-bush | 6 jul. 1946 – hoy | @Washington
+barack-obama | 4 ago. 1961 – hoy | @Washington
+donald-trump | 14 jun. 1946 – hoy | @Washington
+tony-blair | 6 may. 1953 – hoy | @Londres
+emmanuel-macron | 21 dic. 1977 – hoy | @Paris
+xi-jinping | 15 jun. 1953 – hoy | @Pekin
+osama-bin-laden | 10 mar. 1957 – 2 may. 2011 | @Kandahar
+slobodan-milosevic | 20 ago. 1941 – 11 mar. 2006 | @Belgrado
+radovan-karadzic | 19 jun. 1945 – hoy | @Sarajevo
+ratko-mladic | 12 mar. 1942 – 27 ago. 2026 | @Sarajevo
+hugo-chavez | 28 jul. 1954 – 5 mar. 2013 | @Caracas
+luiz-inacio-lula-da-silva | 27 oct. 1945 – hoy | @Brasilia
+felipe-vi | 30 ene. 1968 – hoy | @Madrid
+recep-tayyip-erdogan | 26 feb. 1954 – hoy | @Ankara
+benjamin-netanyahu | 21 oct. 1949 – hoy | @Jerusalen
+malala-yousafzai | 12 jul. 1997 – hoy | @Islamabad
+dmitri-medvedev | 14 sep. 1965 – hoy | @Moscu
+aleksei-navalni | 4 jun. 1976 – 16 feb. 2024 | @Moscu
+viktor-yanukovich | 9 jul. 1950 – hoy | @Kiev
+petro-poroshenko | 26 sep. 1965 – hoy | @Kiev
+aleksandr-lukashenko | 30 ago. 1954 – hoy | @Minsk
+nursultan-nazarbayev | 6 jul. 1940 – hoy | @Astana
+ramzan-kadirov | 5 oct. 1976 – hoy | @Grozni
+dzhojar-dudayev | 15 feb. 1944 – 21 abr. 1996 | @Grozni
+franjo-tuman | 14 may. 1922 – 10 dic. 1999 | @Zagreb
+alija-izetbegovic | 8 ago. 1925 – 19 oct. 2003 | @Sarajevo
+joe-biden | 20 nov. 1942 – hoy | @Washington
+hillary-clinton | 26 oct. 1947 – hoy | @Washington
+colin-powell | 5 abr. 1937 – 18 oct. 2021 | @Washington
+dick-cheney | 30 ene. 1941 – 3 nov. 2025 | @Washington
+gordon-brown | 20 feb. 1951 – hoy | @Londres
+david-cameron | 9 oct. 1966 – hoy | @Londres
+boris-johnson | 19 jun. 1964 – hoy | @Londres
+theresa-may | 1 oct. 1956 – hoy | @Londres
+gerhard-schroder | 7 abr. 1944 – hoy | @Berlin
+olaf-scholz | 14 jun. 1958 – hoy | @Berlin
+jacques-chirac | 29 nov. 1932 – 26 sep. 2019 | @Paris
+nicolas-sarkozy | 28 ene. 1955 – hoy | @Paris
+silvio-berlusconi | 29 sep. 1936 – 12 jun. 2023 | @Roma
+giorgia-meloni | 15 ene. 1977 – hoy | @Roma
+jose-maria-aznar | 25 feb. 1953 – hoy | @Madrid
+jose-luis-rodriguez-zapatero | 4 ago. 1960 – hoy | @Madrid
+mariano-rajoy | 27 mar. 1955 – hoy | @Madrid
+pedro-sanchez | 29 feb. 1972 – hoy | @Madrid
+papa-benedicto-xvi | 16 abr. 1927 – 31 dic. 2022 | @Vaticano
+papa-francisco | 17 dic. 1936 – 21 abr. 2025 | @Vaticano
+papa-leon-xiv | 14 sep. 1955 – hoy | @Vaticano
+jacques-delors | 20 jul. 1925 – 27 dic. 2023 | @Bruselas
+viktor-orban | 31 may. 1963 – hoy | @Budapest
+ariel-sharon | 26 feb. 1928 – 11 ene. 2014 | @Jerusalen
+mahmud-abbas | 15 nov. 1935 – hoy | @Ramala
+yahya-sinwar | 29 oct. 1962 – 16 oct. 2024 | @Gaza
+hasan-nasrala | 31 ago. 1960 – 27 sep. 2024 | @Beirut
+bashar-al-asad | 11 sep. 1965 – hoy | @Damasco
+abu-bakr-al-baghdadi | 28 jul. 1971 – 27 oct. 2019 | @Mosul
+ayman-al-zawahiri | 19 jun. 1951 – 31 jul. 2022 | @Kabul
+hamid-karzai | 24 dic. 1957 – hoy | @Kabul
+ali-jamenei | 19 abr. 1939 – 28 feb. 2026 | @Teheran
+mahmud-ahmadineyad | 28 oct. 1956 – hoy | @Teheran
+mohamed-morsi | 8 ago. 1951 – 17 jun. 2019 | @Cairo
+abdelfatah-al-sisi | 19 nov. 1954 – hoy | @Cairo
+mohamed-bouazizi | 29 mar. 1984 – 4 ene. 2011 | Sidi Bouzid (Túnez) | 35.04, 9.48
+mohamed-bin-salman | 31 ago. 1985 – hoy | @Riad
+thabo-mbeki | 18 jun. 1942 – hoy | @Pretoria
+paul-kagame | 23 oct. 1957 – hoy | @Kigali
+ellen-johnson-sirleaf | 29 oct. 1938 – hoy | @Monrovia
+kofi-annan | 8 abr. 1938 – 18 ago. 2018 | @NuevaYork
+omar-al-bashir | 1 ene. 1944 – hoy | @Jartum
+abiy-ahmed | 15 ago. 1976 – hoy | @Adis
+hu-jintao | 21 dic. 1942 – hoy | @Pekin
+jiang-zemin | 17 ago. 1926 – 30 nov. 2022 | @Pekin
+kim-jong-il | 16 feb. 1941 – 17 dic. 2011 | @Pyongyang
+shinzo-abe | 21 sep. 1954 – 8 jul. 2022 | @Tokio
+narendra-modi | 17 sep. 1950 – hoy | @Delhi
+manmohan-singh | 26 sep. 1932 – 26 dic. 2024 | @Delhi
+pervez-musharraf | 11 ago. 1943 – 5 feb. 2023 | @Islamabad
+imran-khan | 5 oct. 1952 – hoy | @Islamabad
+rodrigo-duterte | 28 mar. 1945 – hoy | @Manila
+nicolas-maduro | 23 nov. 1962 – hoy | @Caracas
+evo-morales | 26 oct. 1959 – hoy | @LaPaz
+rafael-correa | 6 abr. 1963 – hoy | @Quito
+jair-bolsonaro | 21 mar. 1955 – hoy | @Brasilia
+nestor-kirchner | 25 feb. 1950 – 27 oct. 2010 | @BsAs
+cristina-fernandez-de-kirchner | 19 feb. 1953 – hoy | @BsAs
+javier-milei | 22 oct. 1970 – hoy | @BsAs
+alvaro-uribe | 4 jul. 1952 – hoy | @Bogota
+juan-manuel-santos | 10 ago. 1951 – hoy | @Bogota
+andres-manuel-lopez-obrador | 13 nov. 1953 – hoy | @Mexico
+michelle-bachelet | 29 sep. 1951 – hoy | @Santiago
+gabriel-boric | 11 feb. 1986 – hoy | @Santiago
+pablo-escobar | 1 dic. 1949 – 2 dic. 1993 | @Medellin
+steve-jobs | 24 feb. 1955 – 5 oct. 2011 | @Cupertino
+bill-gates | 28 oct. 1955 – hoy | @Redmond
+mark-zuckerberg | 14 may. 1984 – hoy | @MenloPark
+elon-musk | 28 jun. 1971 – hoy | @Austin
+jeff-bezos | 12 ene. 1964 – hoy | @Seattle
+tim-berners-lee | 8 jun. 1955 – hoy | @Ginebra
+julian-assange | 3 jul. 1971 – hoy | @Londres
+edward-snowden | 21 jun. 1983 – hoy | @Moscu
+greta-thunberg | 3 ene. 2003 – hoy | @Estocolmo
+kim-jong-un | 8 ene. 1984 – hoy | @Pyongyang
+# acc (sin las batallas del hilo del mapa de batallas; las guerras abiertas cuyo estado en 2026 no se ha comprobado quedan pendientes)
+guerras-yugoslavas | 27 jun. 1991 – 2001 | @Sarajevo
+guerra-del-golfo | 2 ago. 1990 – 28 feb. 1991 | @Kuwait
+atentados-del-11-s | 11 sep. 2001 | @NuevaYork
+guerra-de-irak | 20 mar. 2003 – 18 dic. 2011 | @Bagdad
+genocidio-de-ruanda | 7 abr. 1994 – 15 jul. 1994 | @Kigali
+guerras-de-chechenia | 11 dic. 1994 – 16 abr. 2009 | @Grozni
+masacre-de-srebrenica | 11 jul. 1995 – 22 jul. 1995 | @Srebrenica
+guerras-del-congo | 24 oct. 1996 – 18 jul. 2003 | @Goma
+guerra-de-kosovo | 28 feb. 1998 – 11 jun. 1999 | @Pristina
+guerra-de-afganistan-de-2001-2021 | 7 oct. 2001 – 30 ago. 2021 | @Kabul
+atentados-del-11-m | 11 mar. 2004 | @Madrid
+crisis-financiera-de-2008 | 15 sep. 2008 – 2009 | @NuevaYork
+primavera-arabe | 17 dic. 2010 – 2012 | @Tunez
+guerra-civil-siria | 15 mar. 2011 – 8 dic. 2024 | @Damasco
+brexit | 23 jun. 2016 – 31 ene. 2020 | @Londres
+pandemia-de-covid-19 | 31 dic. 2019 – 5 may. 2023 | @Wuhan
+tratado-de-maastricht | 7 feb. 1992 | @Maastricht
+guerra-de-croacia | 31 mar. 1991 – 12 nov. 1995 | @Vukovar
+guerra-de-bosnia | 6 abr. 1992 – 14 dic. 1995 | @Sarajevo
+acuerdos-de-dayton | 21 nov. 1995 – 14 dic. 1995 | Dayton (EE. UU.) | 39.76, -84.19
+primera-guerra-de-chechenia | 11 dic. 1994 – 31 ago. 1996 | @Grozni
+segunda-guerra-de-chechenia | 26 ago. 1999 – 16 abr. 2009 | @Grozni
+primera-guerra-del-congo | 24 oct. 1996 – 17 may. 1997 | @Goma
+segunda-guerra-del-congo | 2 ago. 1998 – 18 jul. 2003 | @Kinsasa
+fin-del-apartheid | 2 feb. 1990 – 27 abr. 1994 | @Pretoria
+elecciones-sudafricanas-de-1994 | 26 abr. 1994 – 29 abr. 1994 | @Pretoria
+acuerdos-de-oslo | 13 sep. 1993 – 28 sep. 1995 | @Washington
+asesinato-de-isaac-rabin | 4 nov. 1995 | @TelAviv
+segunda-intifada | 28 sep. 2000 – 8 feb. 2005 | @Jerusalen
+guerra-civil-argelina | 26 dic. 1991 – 8 feb. 2002 | @Argel
+crisis-financiera-asiatica | 2 jul. 1997 – 1998 | @Bangkok
+devolucion-de-hong-kong | 1 jul. 1997 | @HongKong
+acuerdo-de-viernes-santo | 10 abr. 1998 | @Belfast
+atentados-del-11-de-septiembre | 11 sep. 2001 | @NuevaYork
+invasion-de-irak-de-2003 | 20 mar. 2003 – 1 may. 2003 | @Bagdad
+atentados-del-11-de-marzo-de-2004 | 11 mar. 2004 | @Madrid
+atentados-del-7-de-julio-de-2005 | 7 jul. 2005 | @Londres
+tsunami-del-oceano-indico-de-2004 | 26 dic. 2004 | @Aceh
+revolucion-naranja | 22 nov. 2004 – 23 ene. 2005 | @Kiev
+revolucion-de-las-rosas | 3 nov. 2003 – 23 nov. 2003 | @Tiflis
+guerra-ruso-georgiana | 7 ago. 2008 – 16 ago. 2008 | @Tskhinvali
+revolucion-tunecina | 17 dic. 2010 – 14 ene. 2011 | @Tunez
+revolucion-egipcia-de-2011 | 25 ene. 2011 – 11 feb. 2011 | @Tahrir
+guerra-civil-libia | 15 feb. 2011 – 23 oct. 2011 | @Trípoli
+euromaidan | 21 nov. 2013 – 22 feb. 2014 | @Kiev
+anexion-de-crimea-por-rusia | 20 feb. 2014 – 18 mar. 2014 | @Crimea
+guerra-del-dombas | 6 abr. 2014 – 24 feb. 2022 | @Donetsk
+referendum-de-independencia-de-escocia | 18 sep. 2014 | @Edimburgo
+proceso-independentista-catalan | 2012 – 2017 | @Barcelona
+crisis-migratoria-europea | 2015 – 2016 |
+atentados-de-paris-de-2015 | 13 nov. 2015 | @Paris
+asalto-al-capitolio-de-los-estados-unidos | 6 ene. 2021 | @Washington
+retirada-de-afganistan-de-2021 | 1 may. 2021 – 30 ago. 2021 | @Kabul
+guerra-de-nagorno-karabaj-de-2020 | 27 sep. 2020 – 10 nov. 2020 | @Stepanakert
+guerra-de-tigray | 3 nov. 2020 – 2 nov. 2022 | Mekele (Etiopía) | 13.50, 39.47
+golpe-de-estado-en-myanmar-de-2021 | 1 feb. 2021 | @Naypyidaw
+protestas-de-hong-kong | 15 mar. 2019 – 2020 | @HongKong
+acuerdo-de-paz-con-las-farc | 24 nov. 2016 | @Bogota
+guerra-contra-el-narcotrafico-en-mexico | 11 dic. 2006 – hoy | @Culiacan
+terremoto-de-haiti-de-2010 | 12 ene. 2010 | @PuertoPrincipe
+desastre-de-fukushima | 11 mar. 2011 | @Fukushima
+acuerdo-de-paris-sobre-el-clima | 12 dic. 2015 | @Paris
+nacimiento-de-internet-comercial | 1991 – 1995 |
+introduccion-del-euro | 1 ene. 1999 – 1 ene. 2002 | @Bruselas
+ampliacion-de-la-ue-de-2004 | 1 may. 2004 | @Bruselas
+movimiento-black-lives-matter | 2013 – hoy |
+movimiento-15-m | 15 may. 2011 – 2015 | @Madrid
+# din
+union-africana | 9 jul. 2002 – hoy | @Adis
+onu-en-el-siglo-xxi | 2001 – hoy | @NuevaYork
+al-qaeda | 11 ago. 1988 – hoy | @Kandahar
+talibanes | 1994 – hoy | @Kandahar
+grupo-wagner | 2014 – 2023 | @Moscu
+cascos-azules | 29 may. 1948 – hoy | @NuevaYork
+otan-en-el-siglo-xxi | 2001 – hoy | @Bruselas
+banco-central-europeo | 1 jun. 1998 – hoy | @Francfort
+omc | 1 ene. 1995 – hoy | @Ginebra
+g7 | 1975 – hoy |
+g20 | 26 sep. 1999 – hoy |
+brics | 16 jun. 2009 – hoy |
+mercosur | 26 mar. 1991 – hoy | @Montevideo
+organizacion-de-cooperacion-de-shanghai | 15 jun. 2001 – hoy | @Pekin
+comunidad-de-estados-independientes | 8 dic. 1991 – hoy | @Minsk
+corte-penal-internacional | 1 jul. 2002 – hoy | @LaHaya
+tribunal-penal-internacional-para-la-ex-yugoslavia | 25 may. 1993 – 31 dic. 2017 | @LaHaya
+boko-haram | 2002 – hoy | Maiduguri (Nigeria) | 11.85, 13.16
+al-shabab | 2006 – hoy | @Mogadiscio
+fuerzas-de-apoyo-rapido | 2013 – hoy | @Jartum
+yihad-islamica-palestina | 1981 – hoy | @Gaza
+cartel-de-medellin | 1976 – 1993 | @Medellin
+cartel-de-sinaloa | 1989 – hoy | @Culiacan
+ejercito-zapatista-de-liberacion-nacional | 17 nov. 1983 – hoy | @SanCristobal
+rusia-unida | 1 dic. 2001 – hoy | @Moscu
+partido-popular-europeo | 8 jul. 1976 – hoy | @Bruselas
+occupy-wall-street | 17 sep. 2011 – 15 nov. 2011 | @NuevaYork
+wikileaks | 4 oct. 2006 – hoy |
+anonymous | 2003 – hoy |
+google | 4 sep. 1998 – hoy | @MountainView
+apple | 1 abr. 1976 – hoy | @Cupertino
+microsoft | 4 abr. 1975 – hoy | @Redmond
+amazon | 5 jul. 1994 – hoy | @Seattle
+meta | 4 feb. 2004 – hoy | @MenloPark
+openai | 11 dic. 2015 – hoy | @SanFrancisco
+anthropic | 2021 – hoy | @SanFrancisco

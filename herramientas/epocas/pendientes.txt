@@ -1,0 +1,19 @@
+# Fichas de las épocas 12, 13, 16 y 17 que se han dejado SIN fecha a propósito (2026-12-22).
+# Motivo: no hay una fecha clara de inicio o de fin, o no se ha podido comprobar su estado en 2026.
+# Para fecharlas, añadir la línea en fechas.txt y volver a ejecutar fechar.py.
+#
+# Pueblos (no son Estados con fundación y fin; no tienen fechas claras):
+cheyenes, arapajos, kiowas, nez-perce, seminolas, apaches-chiricahuas, pueblo-tuareg, herero, nama, matabele, mashona, selk-nam, yaquis, pueblos-indigenas-contemporaneos, islas-del-pacifico-contemporaneas
+# Estados de inicio dudoso:
+reino-de-bora-bora, imperio-de-kazembe, nepal, sahara-occidental, bantustanes, rojava, franja-de-gaza, tunez-democratico, sahel-contemporaneo
+# Movimientos y grupos sin fecha de fundación única:
+sufragismo, sufragistas, anarquistas, sindicatos, askaris, shishi, movimiento-antiglobalizacion, carteles-mexicanos, ira (el antiguo), jemeres-rojos, renamo, tupamaros, sendero-luminoso, huties, cartel-de-cali
+# Familias y dinastías (¿desde cuándo cuenta una familia?):
+casa-imperial-de-japon, familia-kennedy, kennedy-familia, dinastia-al-thani, familia-al-asad, familia-bush, familia-clinton, familia-trump, familia-gandhi-nehru, familia-bhutto
+# Personajes con fecha de nacimiento dudosa o expedición sin ficha clara:
+lewis-y-clark, mula-omar, subcomandante-marcos, joaquin-el-chapo-guzman
+# Guerras y crisis abiertas: falta comprobar si siguen en 2026 o cuándo acabaron:
+guerra-de-ucrania, guerra-de-gaza, guerra-civil-yemeni, yemen-en-guerra, guerra-civil-sudanesa, guerra-entre-israel-e-iran, crisis-venezolana, venezuela-chavista, golpes-de-estado-en-el-sahel, mali-en-guerra, myanmar-contemporaneo, guerra-civil-chadiana
+# Procesos sin fechas claras:
+ascenso-del-estado-islamico, revolucion-digital, auge-de-la-inteligencia-artificial
+# Batallas: las fecha el hilo del mapa de batallas (herramientas/batallas/), no este script.
