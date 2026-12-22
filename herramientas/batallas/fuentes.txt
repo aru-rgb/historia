@@ -954,3 +954,450 @@ batalla-de-rach-gam-xoai-mut|Wikidata|Q1047091|Battle of Rạch Gầm-Xoài Mút
 batalla-de-rymnik|Wikidata|Q2234632|Battle of Rymnik|45.3917|27.0611|Seventh Russo-Turkish War
 batalla-del-isonzo-489|Wikidata|Q1281559|Battle of Isonzo|45.7697|13.3712|Ostrogothic conquest of Italy
 sitio-de-ravena-490-493|Wikidata|Q354560|Siege of Ravenna|44.4178|12.1994|Ostrogothic conquest of Italy
+asedio-arabe-de-constantinopla-674-678|Wikidata|Q399482|sitio de Constantinopla (674-678)|41.0122|28.9760|
+asedio-bulgaro-de-constantinopla-813|Wikidata|Q3181408|Sitio de Constantinopla (813)|41.0122|28.9760|
+asedio-de-alejandria-48-a-c|Wikidata|Q16208146|Sitio de Alejandría|31.2000|29.9167|
+asedio-de-amida|Wikidata|Q815110|sitio de Amida|37.9167|40.2167|
+asedio-de-amiso|Wikidata|Q3625438|sitio de Ámiso|41.2530|36.3332|
+asedio-de-aquilea-238|Wikidata|Q11794840|sitio de Aquilea|45.7667|13.3667|
+asedio-de-atenas-405-404-a-c|Wikidata|Q20434659|sitio de Atenas|37.9794|23.7161|
+asedio-de-atenas-por-sila|Wikidata|Q815117|sitio de Atenas (86 a. C.)|37.9794|23.7161|
+asedio-de-augustodunum|Wikidata|Q24897184|sitio de Augustodunum Haeduorum|46.9511|4.2986|
+asedio-de-avaricum|Wikidata|Q4087405|Asedio de Avárico|47.0836|2.3956|
+asedio-de-babilonia-de-650-648-a-c|Wikidata|Q71319220|sitio de Babilonia|32.5418|44.4316|
+asedio-de-bactra-208-206-a-c|Wikidata|Q7509836|sitio de Bactra|36.7581|66.8989|
+asedio-de-bagdad-812-813|Wikidata|Q7509846|sitio de Bagdad (812-813)|33.3500|44.4167|
+asedio-de-bizancio-193-196|Wikidata|Q61072709|sitio de Bizancio (195)|41.0153|28.9847|
+asedio-de-bizancio-340-a-c|Wikidata|Q16683515|sitio de Bizancio|41.0153|28.9847|
+asedio-de-caffa-1346|Wikidata|Q96506039|sitio de Caffa|45.0333|35.3667|
+asedio-de-caizhou|Wikidata|Q15692881|Asedio de Caizhou|32.9395|114.3622|
+asedio-de-chateau-gaillard|Wikidata|Q7509935|Asedio de Château Gaillard|49.2378|1.4033|
+asedio-de-chencang|Wikidata|Q2367642|Asedio de Chencang|34.3547|107.3791|
+asedio-de-cicico-73-a-c|Wikidata|Q972445|Batalla de Cícico|40.3998|27.7999|
+asedio-de-corfu-1537|Wikidata|Q12810411|sitio de Corfú (1537)|39.6239|19.8200|
+asedio-de-esparta-272-a-c|Wikidata|Q581393|sitio de Esparta|37.0819|22.4236|
+asedio-de-filipopolis-250|Wikidata|Q2334735|Batalla de Filipópolis|42.1500|24.7500|
+asedio-de-gamala|Wikidata|Q11794865|sitio de Gamala|32.9025|35.7407|
+asedio-de-gaza-332-a-c|Wikidata|Q815143|Sitio de Gaza|31.5167|34.4500|
+asedio-de-halicarnaso|Wikidata|Q28933|Sitio de Halicarnaso|37.0378|27.4242|
+asedio-de-harfleur|Wikidata|Q815148|Sitio de Harfleur|49.4942|0.1389|
+asedio-de-harran-609-a-c|Wikidata|Q55633156|Cerco de Harrán (609 a. C.)|36.8644|39.0328|
+asedio-de-jerusalen-37-a-c|Wikidata|Q11160826|Sitio de Jerusalén (37 a. C.)|31.7833|35.2167|
+asedio-de-jerusalen-70|Wikidata|Q844886|sitio de Jerusalén (70)|31.7781|35.2358|
+asedio-de-jerusalen-de-587-a-c|Wikidata|Q1290590|Sitio de Jerusalén (587 a. C.)|31.7833|35.2167|
+asedio-de-jotapata|Wikidata|Q2704829|sitio de Jotapata|32.8322|35.2775|
+asedio-de-kaifeng-1232|Wikidata|Q15473934|Siege of Kaifeng (1232)|34.7936|114.3403|
+asedio-de-la-meca-692|Wikidata|Q17019401|Asedio de La Meca|21.4167|39.8167|
+asedio-de-la-roca-sogdiana|Wikidata|Q1887690|Sitio de la Roca Sogdiana|40.4000|69.4000|
+asedio-de-laquis|Wikidata|Q1160074|Asedio de Laquis|31.5653|34.8492|
+asedio-de-lilibeo|Wikidata|Q2263273|sitio de Lilibea|37.8028|12.4292|
+asedio-de-lilibeo-por-pirro|Wikidata|Q7510190|sitio de Lilibea|37.8028|12.4292|
+asedio-de-lisboa-1384|Wikidata|Q7510200|Sitio de Lisboa (1384)|38.7167|-9.1667|
+asedio-de-maqueronte|Wikidata|Q17620934|sitio de Maqueronte|31.5669|35.6336|
+asedio-de-massilia-49-a-c|Wikidata|Q2127400|sitio de Massilia|43.2967|5.3764|
+asedio-de-mileto-334-a-c|Wikidata|Q4115121|Sitio de Mileto|37.5311|27.2756|
+asedio-de-montsegur|Wikidata|Q2750233|Sitio de Montsegur|42.8756|1.8325|
+asedio-de-motia|Wikidata|Q3502459|sitio de Motia|37.8683|12.4686|
+asedio-de-naxos-499-a-c|Wikidata|Q641164|sitio de Naxos|37.0833|25.4667|
+asedio-de-paris-845|Wikidata|Q3485986|Sitio de París (845)|48.8547|2.3475|
+asedio-de-paris-885-886|Wikidata|Q815192|Sitio de París (885-886)|48.8540|2.3470|
+asedio-de-pavia-569-572|Wikidata|Q7510296|sitio de Pavía (569-572)|45.1812|9.1539|
+asedio-de-rodas|Wikidata|Q648993|Sitio de Rodas|36.1667|28.0000|
+asedio-de-rodas-88-a-c|Wikidata|Q3625517|sitio de Rodas (88 a. C.)|36.1667|28.0000|
+asedio-de-sagunto|Wikidata|Q815210|sitio de Sagunto|39.6758|-0.2775|
+asedio-de-shkodra-1478-1479|Wikidata|Q7510403|sitio de Shkodër|42.0465|19.4935|
+asedio-de-siracusa-214-212-a-c|Wikidata|Q533090|Sitio de Siracusa|37.0833|15.2833|
+asedio-de-siracusa-397-a-c|Wikidata|Q2409157|Sitio de Siracusa|37.0692|15.2875|
+asedio-de-sirmio-580-582|Wikidata|Q7510408|sitio de Sirmio|44.9797|19.6097|
+asedio-de-thala|Wikidata|Q3822875|sitio de Thala|35.5667|8.6667|
+asedio-de-tiro-1124|Wikidata|Q51933216|sitio de Tiro (1124)|33.2667|35.2000|
+asedio-de-tiro-332-a-c|Wikidata|Q815233|sitio de Tiro (332 a. C.)|33.2708|35.1961|
+asedio-de-tiro-por-nabucodonosor|Wikidata|Q11794916|sitio de Tiro (586-573 a. C.)|33.2708|35.1961|
+asedio-de-uxellodunum|Wikidata|Q12950513|Asedio de Uxellodunum|44.9500|1.6800|
+asedio-de-veyes|Wikidata|Q540205|Sitio de Veyes|42.0239|12.4014|
+asedio-de-zara|Wikidata|Q604739|sitio de Zara|44.1142|15.2278|
+asedios-de-nisibis|Wikidata|Q3625505|sitio de Nísibis (337)|37.0833|41.2167|
+ataque-de-hamas-del-7-de-octubre|Wikidata|Q122976243|Operación Inundación de Al-Aqsa|31.3600|34.5100|
+batalla-de-abrito|Wikidata|Q1421082|Batalla de Abrito|43.5100|26.5400|
+batalla-de-accio|Wikidata|Q160387|batalla de Accio|38.9250|20.7250|
+batalla-de-adrianopolis|Wikidata|Q192473|batalla de Adrianópolis|41.8000|26.6000|
+batalla-de-adys|Wikidata|Q963839|Batalla de Adís|36.6085|10.1717|
+batalla-de-ager-falernus|Wikidata|Q999235|Batalla del Ager Falernus|41.1833|14.5500|
+batalla-de-agrigento-262-a-c|Wikidata|Q917376|Batalla de Agrigento|37.3167|13.5833|
+batalla-de-akroinon|Wikidata|Q128996|batalla de Akroinon|38.7500|30.5333|
+batalla-de-alalia|Wikidata|Q764673|Batalla de Alalia|42.1042|9.5527|
+batalla-de-alcazarquivir|Wikidata|Q1121532|batalla de Alcazarquivir|35.0167|-5.9000|
+batalla-de-anquialo-708|Wikidata|Q602880|Batalla de Anquialo|42.5500|27.6500|
+batalla-de-anquialo-763|Wikidata|Q966312|Batalla de Anquialo|42.5500|27.6500|
+batalla-de-antioquia|Wikidata|Q741098|sitio de Antioquía (1097-1098)|36.2022|36.1614|
+batalla-de-antioquia-de-218|Wikidata|Q2255524|batalla de Antioquía (218)|36.2000|36.1500|
+batalla-de-aquae-sextiae|Wikidata|Q774487|Batalla de Aquae Sextiae|43.5311|5.4539|
+batalla-de-aqueloo|Wikidata|Q658731|Batalla de Aqueloo|42.6431|27.6367|
+batalla-de-arausio|Wikidata|Q776215|Batalla de Arausio|44.1333|4.8000|
+batalla-de-argentovaria|Wikidata|Q767605|Batalla de Argentovaria|48.0817|7.3556|
+batalla-de-arles-458|Wikidata|Q4870331|batalla de Arelate|43.6770|4.6280|
+batalla-de-arretium|Wikidata|Q2292431|Batalla de Arretium|43.4630|11.8833|
+batalla-de-artaxata|Wikidata|Q647463|Batalla de Artaxata|39.9539|44.5506|
+batalla-de-asculo|Wikidata|Q756413|Batalla de Ásculo|41.2156|15.5578|
+batalla-de-atuatuca|Wikidata|Q2505574|Batalla de Aduatuca|50.7833|5.4667|
+batalla-de-baecula|Wikidata|Q728550|Batalla de Baecula|38.0070|-3.1190|
+batalla-de-barbalissos|Wikidata|Q2665461|batalla de Barbalissos|36.0610|37.8912|
+batalla-de-bet-horon-66|Wikidata|Q3496783|batalla de Beth Horón (66)|31.8858|35.1142|
+batalla-de-bibracte|Wikidata|Q635028|Batalla de Bibracte|46.9167|4.0333|
+batalla-de-bolnisi|Wikidata|Q16366324|batalla de Bolnisi|41.4500|44.5333|
+batalla-de-bovianum|Wikidata|Q1887733|batalla de Boviano|41.4833|14.4667|
+batalla-de-brunanburh|Wikidata|Q2246615|Batalla de Brunanburh|53.7964|-2.2573|
+batalla-de-busan-1592|Wikidata|Q497046|Sitio de Busán|35.1630|129.0529|
+batalla-de-cabira|Wikidata|Q604993|Batalla de Cabira|40.5833|36.9667|
+batalla-de-cadiz-1702|Wikidata|Q552225|batalla de Cádiz (1702)|36.5750|-6.3000|
+batalla-de-caer-caradoc|Wikidata|Q2521439|Batalla de Caer Caradoc|52.5531|-2.7728|
+batalla-de-callinicus|Wikidata|Q2347053|Batalla de Calicino|39.6321|22.4199|
+batalla-de-cananor|Wikidata|Q4337382|Asedio de Cannanore|11.8539|75.3717|
+batalla-de-cannas|Wikidata|Q179591|batalla de Cannas|41.3064|16.1325|
+batalla-de-canusium|Wikidata|Q778730|Batalla de Ásculo (209 a. C.)|41.2366|16.0660|
+batalla-de-carmona|Wikidata|Q4870658|Batalla de Carmona|37.4667|-5.6333|
+batalla-de-carras|Wikidata|Q205887|Batalla de Carras|36.8667|39.0333|
+batalla-de-cartagena-de-209-a-c|Wikidata|Q1591145|batalla de Cartago Nova (209 a. C.)|37.6000|-0.9825|
+batalla-de-casilino|Wikidata|Q1458166|Batalla de Casilino|41.0917|14.0567|
+batalla-de-cervera|Wikidata|Q4870698|batalla de Cervera (1000)|41.9000|-3.4667|
+batalla-de-cibalae|Wikidata|Q2530931|Batalla de Cibalae|45.2833|18.8000|
+batalla-de-cicico|Wikidata|Q524871|Batalla de Cícico|40.3800|27.8900|
+batalla-de-cicico-193|Wikidata|Q2408278|Batalla de Cícico|40.3800|27.8900|
+batalla-de-cinoscefalas|Wikidata|Q391087|Batalla de Cinoscéfalos|39.4167|22.5667|
+batalla-de-cinoscefalas-364-a-c|Wikidata|Q2334746|Batalla de Cinoscéfalos|39.3600|22.8300|
+batalla-de-cissa|Wikidata|Q1500211|batalla de Cissa|41.1157|1.2496|
+batalla-de-clastidium|Wikidata|Q675000|Batalla de Clastidio|45.0167|9.1333|
+batalla-de-corbie|Wikidata|Q3485864|segundo sitio de Corbie|49.9097|2.5081|
+batalla-de-corico|Wikidata|Q3636407|batalla de Córico|38.1000|26.6000|
+batalla-de-courtrai|Wikidata|Q44732|Batalla de Courtrai|50.8289|3.2758|
+batalla-de-covadonga|Wikidata|Q957186|batalla de Covadonga|43.2734|-4.9807|
+batalla-de-cremona-200-a-c|Wikidata|Q3491975|Batalla de Cremona|45.1333|10.0333|
+batalla-de-crisopolis|Wikidata|Q1264908|Batalla de Crisópolis|41.0150|29.0300|
+batalla-de-crotona-204-a-c|Wikidata|Q1474647|Batalla de Crotona|39.0833|17.1167|
+batalla-de-ctesifonte-363|Wikidata|Q767124|batalla de Ctesifonte (363)|33.1000|44.5833|
+batalla-de-danture|Wikidata|Q5027837|Campaign of Danture|7.2820|80.5409|
+batalla-de-dapur|Wikidata|Q1629242|asedio de Dapur|34.5578|36.5196|
+batalla-de-decimomannu|Wikidata|Q2095240|Batalla de Cornus|39.3100|8.9700|
+batalla-de-dertosa|Wikidata|Q1788933|Batalla de Dertosa|40.8000|0.5167|
+batalla-de-dirraquio|Wikidata|Q525325|Batalla de Dirraquio|41.3167|19.4500|
+batalla-de-dirraquio-1081|Wikidata|Q1987213|batalla de Dirraquio (1081)|41.3000|19.5000|
+batalla-de-djahy|Wikidata|Q844639|batalla de Djahy|32.7667|35.3333|
+batalla-de-dorilea|Wikidata|Q12428|Batalla de Dorilea|39.7767|30.5206|
+batalla-de-dorilea-1147|Wikidata|Q1678637|Batalla de Dorilea|39.7833|30.5167|
+batalla-de-drepano|Wikidata|Q590014|batalla de Drépano|38.0100|12.5050|
+batalla-de-dura-europos-165|Wikidata|Q134067676|batalla de Dura Europos|34.7470|40.7300|
+batalla-de-ecnomo|Wikidata|Q6881|batalla del Cabo Ecnomo|37.0500|13.9000|
+batalla-de-edesa|Wikidata|Q1165502|batalla de Edesa|37.1500|38.8000|
+batalla-de-elmina-1625|Wikidata|Q1140266|batalla de Elmina|5.0830|-1.3470|
+batalla-de-emesa|Wikidata|Q2530973|Batalla de Emesa|34.7200|36.7100|
+batalla-de-enofita|Wikidata|Q975376|Batalla de Enofita|38.3000|23.6333|
+batalla-de-escarfea|Wikidata|Q16933440|batalla de Escarfia|38.8000|22.5500|
+batalla-de-estrasburgo|Wikidata|Q1367199|Batalla de Estrasburgo|48.5987|7.6620|
+batalla-de-eurimedonte-190-a-c|Wikidata|Q3242126|batalla del Eurimedonte|36.8300|31.1731|
+batalla-de-fano|Wikidata|Q762600|Batalla de Fano|43.8333|13.0167|
+batalla-de-farsalia|Wikidata|Q203681|Batalla de Farsalia|39.3000|22.3833|
+batalla-de-filipos|Wikidata|Q335330|Batalla de Filipos|41.0131|24.2864|
+batalla-de-fucino|Wikidata|Q4871069|Batalla del Lago Fucino|41.9950|13.5472|
+batalla-de-fyrisvellir|Wikidata|Q2664985|Batalla de Fýrisvellir|59.8719|17.6142|
+batalla-de-gergovia|Wikidata|Q280868|Sitio de Gergovia|45.7083|3.1250|
+batalla-de-gibraltar-1309|Wikidata|Q981031|toma de Gibraltar (1309)|36.1377|-5.3454|
+batalla-de-gibraltar-1333|Wikidata|Q5476164|asedio de Gibraltar (1333)|36.1377|-5.3454|
+batalla-de-grumentum|Wikidata|Q1500202|batalla de Grumento|40.2839|15.8897|
+batalla-de-heraclea|Wikidata|Q744611|Batalla de Heraclea|40.2200|16.6697|
+batalla-de-herdonia|Wikidata|Q1362035|Batalla de Herdonia (212 a. C.)|41.3167|15.6333|
+batalla-de-hjorungavagr|Wikidata|Q1267571|Batalla de Hjörungavágr|62.3583|6.1000|
+batalla-de-idistaviso|Wikidata|Q630644|batalla de Idistaviso|52.1900|9.0207|
+batalla-de-ilipa|Wikidata|Q1055755|batalla de Ilipa|37.5183|-5.9783|
+batalla-de-iliturgi-196-a-c|Wikidata|Q21152928|Batalla de Iliturgi|37.9583|-3.8226|
+batalla-de-iliturgis|Wikidata|Q20008300|Asedio de Iliturgi|37.9683|-3.8089|
+batalla-de-immae|Wikidata|Q2273280|Batalla de Immae|36.2379|36.5695|
+batalla-de-insubria|Wikidata|Q2979703|Batalla del Po|45.4667|9.1667|
+batalla-de-issos-de-194|Wikidata|Q2170603|Batalla de Issos|36.8383|36.1644|
+batalla-de-jotin-1673|Wikidata|Q3636391|Batalla de Chocim (1673)|48.5000|26.5000|
+batalla-de-kahlenberg|Wikidata|Q200855|batalla de Kahlenberg|48.2350|16.3350|
+batalla-de-kinsale|Wikidata|Q491255|Batalla de Kinsale|51.7075|-8.5306|
+batalla-de-kleidion|Wikidata|Q584047|Batalla de Clidio|41.3667|23.0167|
+batalla-de-la-isla-terceira|Wikidata|Q3099190|batalla de la isla Terceira|38.6440|-27.6530|
+batalla-de-la-puerta-colina|Wikidata|Q1230563|Batalla de la Puerta Colina|41.9072|12.4986|
+batalla-de-la-trinchera|Wikidata|Q826083|Batalla de la Trinchera|24.4667|39.6000|
+batalla-de-las-aguas-azules|Wikidata|Q954356|batalla de las Aguas Azules|48.6583|30.7833|
+batalla-de-las-ardenas|Wikidata|Q151018|Batalla de las Ardenas|50.6243|6.1372|
+batalla-de-las-dunas-1639|Wikidata|Q675999|batalla de las Dunas (1639)|51.2000|1.5000|
+batalla-de-las-islas-egadas|Wikidata|Q1134649|Batalla de las Islas Egadas|37.9667|12.2000|
+batalla-de-las-islas-lipari|Wikidata|Q1432659|batalla de las islas Lípari|38.4725|14.9608|
+batalla-de-las-termopilas-191-a-c|Wikidata|Q783058|Batalla de las Termópilas|38.8000|22.5333|
+batalla-de-lauro|Wikidata|Q60524412|batalla de Laurón|39.1522|-0.4425|
+batalla-de-lautulae|Wikidata|Q684113|Batalla de Lautulae|41.2833|13.2500|
+batalla-de-lequeo|Wikidata|Q278903|Batalla de Lequeo|37.9341|22.8842|
+batalla-de-lilibeo-218-a-c|Wikidata|Q113317|Batalla de Lilibea|37.8000|12.4333|
+batalla-de-los-acantilados-rojos|Wikidata|Q830059|Batalla de los Acantilados Rojos|29.8697|113.6203|
+batalla-de-los-arenques|Wikidata|Q1314054|Batalla de los Arenques|48.0667|1.7333|
+batalla-de-los-campos-catalaunicos|Wikidata|Q139808|batalla de los Campos Cataláunicos|49.0000|4.5000|
+batalla-de-los-cuatro-dias|Wikidata|Q734934|Batalla de los Cuatro Días|51.4000|2.0000|
+batalla-de-los-grandes-campos|Wikidata|Q1353773|Batalla de los Grandes Campos|37.0579|10.0626|
+batalla-de-los-santos|Wikidata|Q1850800|batalla de los Santos|15.7833|-61.6000|
+batalla-de-lugdunum|Wikidata|Q653482|Batalla de Lugdunum|45.7597|4.8194|
+batalla-de-lutecia-52-a-c|Wikidata|Q1972070|Batalla de Lutecia|48.8500|2.3500|
+batalla-de-magnesia|Wikidata|Q917811|Batalla de Magnesia|38.6167|27.4333|
+batalla-de-manzikert|Wikidata|Q200032|batalla de Manzikert|39.1000|42.5900|
+batalla-de-mardia|Wikidata|Q1281436|Batalla de Mardia|41.9333|25.9000|
+batalla-de-mediolanum-268|Wikidata|Q55832300|sitio de Mediolano (268)|45.4629|9.1853|
+batalla-de-mediolanum-de-259|Wikidata|Q2309606|Batalla de Milán|45.4667|9.1667|
+batalla-de-micala|Wikidata|Q503982|Batalla de Mícala|37.6909|27.1574|
+batalla-de-midway|Wikidata|Q173034|Batalla de Midway|30.0000|-178.0000|
+batalla-de-mioneso|Wikidata|Q1288632|batalla de Mioneso|38.1772|26.7850|
+batalla-de-miriocefalo|Wikidata|Q730553|Batalla de Miriocéfalo|37.9107|31.9466|
+batalla-de-misiche|Wikidata|Q1583991|batalla de Misiche|33.3639|43.7972|
+batalla-de-mons-graupius|Wikidata|Q1127337|Batalla del monte Graupius|56.9167|-3.0000|
+batalla-de-mons-seleucus|Wikidata|Q1784785|batalla de Mons Seleucus|44.4598|5.7363|
+batalla-de-morbihan|Wikidata|Q2462109|Batalla del Golfo de Morbihan|47.5000|-2.8667|
+batalla-de-moscu|Wikidata|Q151290|Batalla de Moscú|55.7522|37.6322|
+batalla-de-mosul|Wikidata|Q27429856|batalla de Mosul (2016-2017)|36.3372|43.1358|
+batalla-de-mount-qi|Wikidata|Q4871804|Batalla de Mount Qi|33.3956|104.9189|
+batalla-de-munda|Wikidata|Q516760|batalla de Munda|37.5500|-4.8500|
+batalla-de-mursa|Wikidata|Q1424076|batalla de Mursa Major|45.5603|18.6703|
+batalla-de-muthul|Wikidata|Q2890816|Batalla de Mutul|36.2910|8.6749|
+batalla-de-mutina-193-a-c|Wikidata|Q3656049|Batalla de Mutina|44.6500|10.9333|
+batalla-de-mylae|Wikidata|Q277345|Batalla de Milas|38.2167|15.2333|
+batalla-de-naiso|Wikidata|Q929265|batalla de Naisso|43.3000|21.9000|
+batalla-de-nauloco|Wikidata|Q676692|batalla de Nauloco|38.2500|15.6500|
+batalla-de-neerwinden-1693|Wikidata|Q1767332|Batalla de Landen|50.7725|5.0350|
+batalla-de-nicea-193|Wikidata|Q2451436|Batalla de Nicea|40.4287|29.7187|
+batalla-de-nicopolis-48-a-c|Wikidata|Q2889520|batalla de Nicópolis|40.3000|37.8333|
+batalla-de-nisibis-de-217|Wikidata|Q2588587|batalla de Nísibis (217)|37.0667|41.2167|
+batalla-de-noreia|Wikidata|Q657620|Batalla de Noreya|46.7000|14.4333|
+batalla-de-notio|Wikidata|Q975123|Batalla de Notio|37.9928|26.8475|
+batalla-de-orcomeno-85-a-c|Wikidata|Q1509221|Batalla de Orcómenos|38.4800|22.9800|
+batalla-de-pabaiskas|Wikidata|Q1411508|Batalla de Pabaiskas|55.1658|24.7714|
+batalla-de-panormo|Wikidata|Q1476126|Batalla de Palermo|38.1167|13.3667|
+batalla-de-pelecano|Wikidata|Q964226|Batalla de Pelekanon|41.0100|29.1503|
+batalla-de-pelusio-343-a-c|Wikidata|Q20987758|batalla de Pelusium|31.0417|32.5450|
+batalla-de-pidna|Wikidata|Q504739|batalla de Pidna|40.2510|22.4736|
+batalla-de-placentia-271|Wikidata|Q1289843|batalla de Placentia|45.0500|9.7000|
+batalla-de-poetovio|Wikidata|Q389540|Batalla del Sava|46.4186|15.8714|
+batalla-de-poitiers|Wikidata|Q173077|Batalla de Poitiers|46.9876|0.5344|
+batalla-de-pollentia|Wikidata|Q762717|Batalla de Pollentia|44.7000|7.8500|
+batalla-de-praga-1757|Wikidata|Q7510328|Sitio de Praga|50.0833|14.4167|
+batalla-de-queronea-86-a-c|Wikidata|Q233352|Batalla de Queronea (86 a. C.)|38.5010|22.8640|
+batalla-de-rakvere|Wikidata|Q252698|Batalla de Rakvere|59.3500|26.3500|
+batalla-de-rande|Wikidata|Q311759|batalla de Rande|42.2750|-8.6750|
+batalla-de-raqqa|Wikidata|Q30140821|Batalla de Al Raqa (2017)|35.9500|39.0167|
+batalla-de-resaena|Wikidata|Q2243653|batalla de Resaena|36.8500|40.0667|
+batalla-de-roncesvalles|Wikidata|Q1233475|batalla de Roncesvalles|42.9894|-1.3339|
+batalla-de-ruspina|Wikidata|Q762458|Batalla de Ruspina|35.7667|10.8167|
+batalla-de-santarem-1184|Wikidata|Q7510376|sitio de Santarém (1184)|39.2369|-8.6850|
+batalla-de-sentino|Wikidata|Q635839|Batalla de Sentino|43.4158|12.8545|
+batalla-de-sentino-prologo-camerino|Wikidata|Q1799032|batalla de Camerino|43.1403|13.0689|
+batalla-de-silaro|Wikidata|Q1362014|batalla del Silaro|40.4816|14.9425|
+batalla-de-singara|Wikidata|Q2666515|asedio de Singara|36.3225|41.8642|
+batalla-de-siracusa-413-a-c|Wikidata|Q3636622|sitio de Siracusa|37.0833|15.2833|
+batalla-de-sucro|Wikidata|Q60524449|batalla del Río Sucro|39.1639|-0.2517|
+batalla-de-sulci|Wikidata|Q1886703|Batalla de Sulci|39.0667|8.4500|
+batalla-de-tapso|Wikidata|Q849653|Batalla de Tapso|35.6244|11.0478|
+batalla-de-tarain|Wikidata|Q2890128|segunda batalla de Tarain|29.7800|76.9400|
+batalla-de-telamon|Wikidata|Q175985|Batalla de Telamón|42.5550|11.1330|
+batalla-de-teutoburgo|Wikidata|Q87779|Batalla del bosque de Teutoburgo|52.4075|8.1258|
+batalla-de-tiatira|Wikidata|Q2479447|Batalla de Thyatira|38.9208|27.8361|
+batalla-de-tigranocerta|Wikidata|Q2299845|Batalla de Tigranocerta|38.1422|41.0014|
+batalla-de-timbra|Wikidata|Q890341|batalla de Timbrea|38.6667|27.8333|
+batalla-de-tindaris|Wikidata|Q1355206|Batalla de Tindaris|38.1456|15.0397|
+batalla-de-tunmen|Wikidata|Q5452540|Primera batalla de Tamao|22.3713|113.9782|
+batalla-de-turin-312|Wikidata|Q2364744|Batalla de Turín|45.0667|7.7000|
+batalla-de-tzirallum|Wikidata|Q1132306|Batalla de Tzirallum|41.1500|27.8000|
+batalla-de-varsovia-1656|Wikidata|Q426926|Batalla de Varsovia|52.2323|21.0084|
+batalla-de-varsovia-de-1920|Wikidata|Q821283|Batalla de Varsovia|52.3000|20.8167|
+batalla-de-vellica|Wikidata|Q4872660|batalla de Vellica|42.7436|-4.2867|
+batalla-de-vercelas|Wikidata|Q846491|Batalla de Vercelas|45.3167|8.4167|
+batalla-de-verona-403|Wikidata|Q1890225|Batalla de Verona (402)|45.4333|10.9833|
+batalla-de-vosges-ariovisto|Wikidata|Q1267513|Batalla de los Vosgos|47.7500|7.3333|
+batalla-de-yarmuk|Wikidata|Q194226|Batalla de Yarmuk|32.8142|35.9547|
+batalla-de-zama|Wikidata|Q200056|Batalla de Zama|36.2989|9.4492|
+batalla-de-zela|Wikidata|Q971507|Batalla de Zela|40.3000|35.8833|
+batalla-de-zela-67-a-c|Wikidata|Q2464364|Batalla de Zela|40.3000|35.8833|
+batalla-del-alia|Wikidata|Q655777|Batalla de Alia|42.0175|12.5200|
+batalla-del-bagradas-49-a-c|Wikidata|Q619030|Batalla del río Bagradas|36.8800|9.9650|
+batalla-del-cremera|Wikidata|Q2487876|batalla del Cremera|42.0288|12.4245|
+batalla-del-crimiso|Wikidata|Q1543543|batalla del Crimiso|37.9408|12.8375|
+batalla-del-delta|Wikidata|Q1036947|batalla del Delta|30.9000|31.1167|
+batalla-del-desfiladero|Wikidata|Q4872906|batalla del desfiladero|39.2939|66.9097|
+batalla-del-ebro-217-a-c|Wikidata|Q2286942|Batalla del río Ebro|40.7200|0.8631|
+batalla-del-embalse-de-chosin|Wikidata|Q277337|batalla de la reserva de Chosin|40.3700|127.2600|
+batalla-del-garellano|Wikidata|Q1443091|batalla del Garellano|41.2167|13.5667|
+batalla-del-gytheion|Wikidata|Q3774767|batalla de Gitión|36.7617|22.5661|
+batalla-del-helesponto|Wikidata|Q179455|Batalla del Helesponto|40.2000|26.4000|
+batalla-del-indo|Wikidata|Q3269760|batalla del Indo|33.7700|72.1800|
+batalla-del-lago-benacus|Wikidata|Q1267656|Batalla del lago Benaco|45.5806|10.6205|
+batalla-del-lago-buir|Wikidata|Q10297227|Batalla de Buyur Lake|48.1000|118.0000|
+batalla-del-lago-peipus|Wikidata|Q14689|Batalla del Lago Peipus|58.2333|27.5000|
+batalla-del-lago-regilo|Wikidata|Q1644792|batalla del Lago Regilo|41.8819|12.6972|
+batalla-del-lico|Wikidata|Q2707112|batalla del río Lico|40.3053|37.8306|
+batalla-del-mar-del-coral|Wikidata|Q207165|Batalla del Mar del Coral|-16.2667|162.3333|
+batalla-del-medway|Wikidata|Q617650|Batalla del río Medway|51.4400|0.7420|
+batalla-del-metauro|Wikidata|Q848056|Batalla del Metauro|43.7824|13.0145|
+batalla-del-puente-milvio|Wikidata|Q339321|batalla del Puente Milvio|41.9356|12.4669|
+batalla-del-rio-arar|Wikidata|Q1274566|Batalla del Arar|45.7275|4.8178|
+batalla-del-rio-frigido|Wikidata|Q836944|batalla del Frígido|45.8704|13.9362|
+batalla-del-rio-nhu-nguyet|Wikidata|Q10829781|Battle of Như Nguyệt River (1077)|21.2254|106.0308|
+batalla-del-sabis|Wikidata|Q1268733|Batalla del río Sambre|50.2333|3.4417|
+batalla-del-save|Wikidata|Q389540|Batalla del Sava|46.4186|15.8714|
+batalla-del-terek|Wikidata|Q2508958|batalla del río Térek|43.5833|47.4500|
+batalla-del-tesino|Wikidata|Q378957|Batalla del Tesino|45.2500|8.8667|
+batalla-del-trasimeno|Wikidata|Q207250|Batalla del Lago Trasimeno|43.1975|12.0850|
+batalla-del-trebia|Wikidata|Q271873|batalla del Trebia|44.9875|9.5675|
+batalla-del-utus|Wikidata|Q892169|batalla del Utus|43.6100|24.6800|
+batalla-del-vesubio-340-a-c|Wikidata|Q571269|batalla del Vesubio (339 a. C.)|40.8211|14.4261|
+caida-de-antioquia-1268|Wikidata|Q815112|sitio de Antioquía (1268)|36.2000|36.1500|
+caida-de-constantinopla|Wikidata|Q160077|Caída de Constantinopla|41.0300|28.9350|
+caida-de-isfahan|Wikidata|Q5913740|sitio de Isfahán (1722)|32.6447|51.6675|
+caida-de-kaifeng-1233|Wikidata|Q15473934|Siege of Kaifeng (1232)|34.7936|114.3403|
+caida-de-siracusa-878|Wikidata|Q815213|sitio de Siracusa|37.0692|15.2875|
+caida-de-tarnovo|Wikidata|Q3394064|Asedio de Tarnovo|43.0833|25.6500|
+caida-de-tenochtitlan|Wikidata|Q593267|sitio de Tenochtitlan|19.4350|-99.1314|
+caida-de-trebisonda|Wikidata|Q9366875|Caída de Trebisonda|41.0050|39.7300|
+cerco-de-zamora|Wikidata|Q5762529|Cerco de Zamora|41.5033|-5.7556|
+combate-de-los-treinta|Wikidata|Q2297338|Combate de los Treinta|47.9375|-2.4869|
+gran-asedio-de-gibraltar|Wikidata|Q815145|sitio de Gibraltar de 1779|36.1397|-5.3551|
+ofensiva-azeri-de-2023|Wikidata|Q122700456|ofensiva azerí sobre Artsaj de 2023|39.8333|46.7500|
+ofensiva-de-los-cien-dias|Wikidata|Q1130507|Ofensiva de los Cien Días|50.0000|3.0000|
+ofensiva-del-tet|Wikidata|Q82542|Ofensiva del Tet|11.0000|107.0000|
+operacion-estrella-azul|Wikidata|Q1987713|Operación Blue Star|31.6200|74.8769|
+operacion-torch|Wikidata|Q194132|Operación Torch|35.0850|-2.0290|
+primera-batalla-de-tarain|Wikidata|Q2890128|segunda batalla de Tarain|29.7800|76.9400|
+saqueo-de-agrigento-406-a-c|Wikidata|Q368257|sitio de Agrigento|37.3111|13.5765|
+saqueo-de-angkor-por-ayutthaya|Wikidata|Q24945556|Siege of Angkor|13.4333|103.8333|
+saqueo-de-bagdad-por-tamerlan|Wikidata|Q110425949|sitio de Bagdad (1401)|33.3475|44.3350|
+saqueo-de-barcelona-985|Wikidata|Q4110440|sitio de Barcelona (985)|41.4019|2.1667|
+saqueo-de-bujara-1220|Wikidata|Q110970851|sitio de Bujará|39.7778|64.4103|
+saqueo-de-corinto|Wikidata|Q587983|batalla de Corinto|37.9053|22.8802|
+saqueo-de-eretria|Wikidata|Q2525990|Sitio de Eretria|38.3928|23.7942|
+saqueo-de-isfahan-por-tamerlan|Wikidata|Q21905295|sitio de Isfahán (1387)|32.6447|51.6675|
+saqueo-de-jerusalen-1244|Wikidata|Q3849563|sitio de Jerusalén (1244)|31.7833|35.2167|
+saqueo-de-lugdunum|Wikidata|Q653482|Batalla de Lugdunum|45.7597|4.8194|
+saqueo-de-magdeburgo|Wikidata|Q698045|saqueo de Magdeburgo|52.1333|11.6167|
+saqueo-de-merv-1221|Wikidata|Q39081822|asedio de Merv|37.6628|62.1925|
+saqueo-de-milan-539|Wikidata|Q3625497|sitio de Milán (538-539)|45.4669|9.1900|
+saqueo-de-nishapur-1221|Wikidata|Q5961259|asedio de Nishapur (1221)|36.2133|58.7958|
+saqueo-de-roma-de-1527|Wikidata|Q465627|Saco de Roma|41.8333|12.5000|
+saqueo-de-roma-por-ricimero|Wikidata|Q60794019|sitio de Roma (472)|41.8931|12.4828|
+saqueo-de-samarcanda-1220|Wikidata|Q7510363|sitio de Samarcanda|39.6542|66.9597|
+saqueo-de-tesalonica|Wikidata|Q1109261|saqueo de Tesalónica (904)|40.6500|22.9000|
+saqueo-de-tesalonica-1185|Wikidata|Q2154485|saqueo de Tesalónica|40.6333|22.9500|
+saqueo-de-vladimir-1238|Wikidata|Q51108186|Asedio de Vladimir|56.1264|40.4042|
+saqueo-galo-de-roma|Wikidata|Q3460799|sitio de Roma (390 a. C.)|41.8931|12.4828|
+segunda-batalla-de-tarain|Wikidata|Q2890128|segunda batalla de Tarain|29.7800|76.9400|
+sitio-de-acre|Wikidata|Q815116|sitio de Acre (1189-1191)|32.9275|35.0817|
+sitio-de-aden-1513|Wikidata|Q55885827|sitio de Adén|12.7797|45.0492|
+sitio-de-alesia|Wikidata|Q131386|Batalla de Alesia|47.5372|4.5003|
+sitio-de-amberes-1584-1585|Wikidata|Q697823|Sitio de Amberes|51.2167|4.4000|
+sitio-de-antioquia|Wikidata|Q741098|sitio de Antioquía (1097-1098)|36.2022|36.1614|
+sitio-de-arcot|Wikidata|Q2887875|Asedio de Arcot|12.9000|79.3333|
+sitio-de-barcelona-1697|Wikidata|Q3485835|sitio de Barcelona (1697)|41.3833|2.1667|
+sitio-de-belgrado-1688|Wikidata|Q699902|sitio de Belgrado (1688)|44.8167|20.4667|
+sitio-de-bolduque|Wikidata|Q387040|Asedio de Bolduque|51.7000|5.3167|
+sitio-de-breda-1624-1625|Wikidata|Q431488|sitio de Breda (1625)|51.5833|4.7833|
+sitio-de-charleston-1780|Wikidata|Q3235083|Asedio de Charleston|32.7761|-79.9325|
+sitio-de-chittorgarh-1303|Wikidata|Q48724683|Siege of Chittorgarh|24.8863|74.6470|
+sitio-de-constantinopla-1394-1402|Wikidata|Q3485863|Sitio de Constantinopla (1394-1402)|41.0122|28.9760|
+sitio-de-constantinopla-1422|Wikidata|Q700886|sitio de Constantinopla (1422)|41.0122|28.9760|
+sitio-de-damieta-1218-1219|Wikidata|Q742693|sitio de Damieta (1218–1219)|31.4167|31.8167|
+sitio-de-derry|Wikidata|Q3776135|Asedio de Derry|54.9940|-7.3260|
+sitio-de-drogheda|Wikidata|Q815234|Primer asedio de Drogheda|53.7139|-6.3503|
+sitio-de-edesa|Wikidata|Q2083368|sitio de Edesa (1144)|37.1500|38.8000|
+sitio-de-eger-1552|Wikidata|Q3321519|Asedio de Eger|47.9039|20.3794|
+sitio-de-famagusta|Wikidata|Q1086625|asedio de Famagusta|35.1167|33.9500|
+sitio-de-florencia|Wikidata|Q981042|sitio de Florencia (1529-1530)|43.7714|11.2542|
+sitio-de-fuenterrabia|Wikidata|Q2888520|sitio de Fuenterrabía|43.3667|-1.8000|
+sitio-de-fushimi|Wikidata|Q3275284|Asedio de Fushimi|34.9395|135.7769|
+sitio-de-gerona|Wikidata|Q3101541|sitio de Gerona (1809)|41.9844|2.8211|
+sitio-de-gerona-1285|Wikidata|Q17605568|sitio de Gerona (1285)|41.9833|2.8167|
+sitio-de-gibraltar-1349-1350|Wikidata|Q5447551|asedio de Gibraltar (1349-50)|36.1377|-5.3454|
+sitio-de-gibraltar-1727|Wikidata|Q427982|Sitio de Gibraltar (1727)|36.1377|-5.3454|
+sitio-de-golconda|Wikidata|Q16931432|Siege of Golconda|17.3833|78.4042|
+sitio-de-haarlem|Wikidata|Q652271|asedio de Haarlem|52.3833|4.6333|
+sitio-de-hipona|Wikidata|Q7510087|sitio de Hipona Regio|36.9000|7.7667|
+sitio-de-jartum|Wikidata|Q815159|Asedio de Jartum|15.6100|32.5300|
+sitio-de-jasna-gora|Wikidata|Q815146|Asedio de Jasna Góra|50.8126|19.0974|
+sitio-de-jinju|Wikidata|Q14631695|Asedio de Jinju|35.1928|128.0847|
+sitio-de-kamakura-1333|Wikidata|Q7510143|Asedio de Kamakura|35.3158|139.5503|
+sitio-de-kandahar-1738|Wikidata|Q7510145|sitio de Kandahar (1737-1738)|31.6022|65.6589|
+sitio-de-kerak|Wikidata|Q815156|sitio del Kerak|31.1808|35.7014|
+sitio-de-koszeg|Wikidata|Q673641|Asedio de Güns|47.3881|16.5417|
+sitio-de-kozelsk|Wikidata|Q4329641|Asedio de Kozelsk|54.0333|35.7833|
+sitio-de-kruje-1450|Wikidata|Q73670|sitio de Krujë (1450)|41.5178|19.7978|
+sitio-de-kruje-1478|Wikidata|Q2348220|Asedio de Krujë|41.5167|19.8000|
+sitio-de-la-meca-de-683|Wikidata|Q3023525|Asedio de Mecca|21.4167|39.8167|
+sitio-de-la-rochelle-1573|Wikidata|Q650082|Sitio de La Rochelle|46.1594|-1.1514|
+sitio-de-la-rochelle-1627-1628|Wikidata|Q815170|asedio de La Rochela|46.1667|-1.1500|
+sitio-de-leiden|Wikidata|Q694619|Asedio de Leiden|52.1500|4.4833|
+sitio-de-leningrado|Wikidata|Q151860|Sitio de Leningrado|59.9303|30.3192|
+sitio-de-lille-1708|Wikidata|Q694492|Sitio de Lille|50.6319|3.0575|
+sitio-de-lisboa|Wikidata|Q815177|toma de Lisboa (1147)|38.7139|-9.1333|
+sitio-de-louisbourg-1745|Wikidata|Q1152894|Asedio de Louisbourg|45.9199|-59.9728|
+sitio-de-maastricht-1673|Wikidata|Q540121|Sitio de Maastricht|50.8500|5.6833|
+sitio-de-mafeking|Wikidata|Q2090584|Sitio de Mafeking|-25.8500|25.6330|
+sitio-de-malaga|Wikidata|Q5103591|toma de Málaga|36.7233|-4.4117|
+sitio-de-masada|Wikidata|Q3555020|sitio de Masada|31.3156|35.3536|
+sitio-de-namur-1695|Wikidata|Q577353|Asedio de Namur|50.4667|4.8667|
+sitio-de-napoles-1528|Wikidata|Q16529030|asedio de Nápoles (1528)|40.8333|14.2500|
+sitio-de-negroponte|Wikidata|Q3622772|batalla de Negroponte|38.4667|23.2667|
+sitio-de-neuss|Wikidata|Q506846|Asedio de Neuss|51.2003|6.6939|
+sitio-de-nicea|Wikidata|Q642117|Sitio de Nicea|40.4289|29.7194|
+sitio-de-nisibis-338|Wikidata|Q3625505|sitio de Nísibis (337)|37.0833|41.2167|
+sitio-de-niza-1543|Wikidata|Q815184|Sitio de Niza (1543)|43.7000|7.2667|
+sitio-de-numancia|Wikidata|Q815183|asedio de Numancia|41.8096|-2.4443|
+sitio-de-odawara-1590|Wikidata|Q2622890|Sitio de Odawara|35.2508|139.1536|
+sitio-de-oran-y-mazalquivir|Wikidata|Q7510593|sitio de Orán y Mazalquivir|35.6969|-0.6331|
+sitio-de-osaka|Wikidata|Q475780|Sitio de Osaka|34.6400|135.5200|
+sitio-de-ostende|Wikidata|Q646895|Sitio de Ostende|51.2170|2.9000|
+sitio-de-paris-1590|Wikidata|Q3485984|sitio de París (1590)|48.8566|2.3518|
+sitio-de-port-arthur|Wikidata|Q210800|Asedio de Port Arthur|38.7964|121.2361|
+sitio-de-ranthambore|Wikidata|Q7510337|Siege of Ranthambore|26.0206|76.4542|
+sitio-de-riazan|Wikidata|Q1981024|Sitio de Riazán|54.3971|40.4277|
+sitio-de-rodas-1444|Wikidata|Q48790246|Sitio de Rodas|36.1667|28.0000|
+sitio-de-rodas-de-1480|Wikidata|Q701067|Sitio de Rodas|36.1667|28.0000|
+sitio-de-rodas-de-1522|Wikidata|Q767935|Sitio de Rodas|36.1667|28.0000|
+sitio-de-roma-de-537|Wikidata|Q1834148|sitio de Roma (537-538)|41.9000|12.5000|
+sitio-de-ruan|Wikidata|Q815203|Sitio de Ruan|49.4431|1.1025|
+sitio-de-stralsund|Wikidata|Q2612839|Sitio de Stralsund|54.3000|13.0833|
+sitio-de-takamatsu|Wikidata|Q1046201|Asedio de Takamatsu|34.6930|133.8220|
+sitio-de-takatenjin|Wikidata|Q2275430|Asedio de Takatenjin|34.6983|138.0347|
+sitio-de-tesalonica-1422-1430|Wikidata|Q2426040|sitio de Tesalónica (1422-1430)|40.6375|22.9450|
+sitio-de-tiro-1187|Wikidata|Q2176345|sitio de Tiro (1187)|33.2667|35.2000|
+sitio-de-tolosa-1217-1218|Wikidata|Q3486042|Asedio de Toulouse (1217)|43.6053|1.4428|
+sitio-de-ueda|Wikidata|Q848897|Asedio de Ueda|36.4041|138.2440|
+sitio-de-ulsan|Wikidata|Q55632779|Second Siege of Ulsan|35.5500|129.3167|
+sitio-de-urgench|Wikidata|Q111181659|asedio de Gurganj|42.3200|59.1800|
+sitio-de-viena-de-1529|Wikidata|Q207576|sitio de Viena|48.2083|16.3731|
+sitio-de-zaragoza-de-1118|Wikidata|Q28501135|Toma de Zaragoza (1118)|41.6500|-0.8833|
+sitios-de-zaragoza|Wikidata|Q54913614|sitios de Zaragoza|41.6447|-0.8775|
+toma-de-alamut-1256|Wikidata|Q17586779|sitio de Alamut (1256)|36.4500|50.5833|
+toma-de-alejandria-641|Wikidata|Q815105|sitio de Alejandría (641)|31.2000|29.9167|
+toma-de-alepo-por-los-mongoles|Wikidata|Q7509797|sitio de Alepo (1260)|36.1981|37.1633|
+toma-de-buda-1541|Wikidata|Q604587|Asedio de Buda (1541)|47.4667|19.0500|
+toma-de-calais-1558|Wikidata|Q2701253|sitio de Calais|50.9636|1.8474|
+toma-de-calatayud-1120|Wikidata|Q132175295|sitio de Calatayud (1120)|41.3500|-1.6333|
+toma-de-cesarea-1265|Wikidata|Q5432147|caída de Cesarea|32.5000|34.9000|
+toma-de-cordoba-1236|Wikidata|Q12216248|conquista de Córdoba|37.8833|-4.7667|
+toma-de-ctesifonte-637|Wikidata|Q4118093|sitio de Ctesifonte|33.0936|44.5806|
+toma-de-cuenca|Wikidata|Q16189704|sitio de Cuenca (1177)|40.0667|-2.1500|
+toma-de-elmina-por-los-neerlandeses|Wikidata|Q4870964|batalla de Elmina|5.0824|-1.3475|
+toma-de-fidenas|Wikidata|Q3636427|batalla de Fidenas (426 a. C.)|41.9744|12.5133|
+toma-de-gibraltar-1704|Wikidata|Q694073|Toma de Gibraltar (1704)|36.1397|-5.3539|
+toma-de-granada|Wikidata|Q14150415|Toma de Granada|37.1781|-3.6008|
+toma-de-huesca|Wikidata|Q11949513|Asedio de Huesca (1096)|42.1356|-0.4167|
+toma-de-jaen|Wikidata|Q5708040|asedio de Jaén (1245-1246)|37.7697|-3.7889|
+toma-de-jerusalen-por-los-persas-614|Wikidata|Q2915236|sitio de Jerusalén (614 d. C.)|31.7833|35.2167|
+toma-de-jerusalen-por-pompeyo|Wikidata|Q3566991|Sitio de Jerusalén (63 a. C.)|31.7833|35.2167|
+toma-de-malaca-por-los-neerlandeses|Wikidata|Q4337398|sitio de Malaca|2.1925|102.2500|
+toma-de-menorca-1708|Wikidata|Q3133556|toma de Menorca (1708)|39.8650|4.3050|
+toma-de-olinto-por-filipo|Wikidata|Q133734377|sitio de Olinto (348 a. C.)|40.2960|23.3540|
+toma-de-ravena-540|Wikidata|Q3625516|sitio de Ravena|44.4178|12.1994|
+toma-de-santarem|Wikidata|Q5162445|conquista de Santarém|39.2369|-8.6850|
+toma-de-sardes-por-ciro|Wikidata|Q3436155|asedio de Sardes|38.4883|28.0403|
+toma-de-sevilla-1248|Wikidata|Q7510393|Reconquista de Sevilla|37.3597|-6.0278|
+toma-de-silves|Wikidata|Q111211644|sitio de Silves (1190)|37.1869|-8.4389|
+toma-de-smolensk-1514|Wikidata|Q4337446|sitio de Smolensk (1514)|54.7828|32.0453|
+toma-de-toledo-1085|Wikidata|Q18008716|Conquista de Toledo (1085)|39.8581|-4.0206|
+toma-de-tortosa|Wikidata|Q18008727|conquista de Tortosa|40.8000|0.5167|
+toma-de-tunez-1574|Wikidata|Q2664371|conquista de Túnez (1574)|36.8008|10.1800|
+toma-de-viena-por-matias-corvino|Wikidata|Q7510505|sitio de Viena (1485)|48.2083|16.3731|
