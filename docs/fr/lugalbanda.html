@@ -1,0 +1,109 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Ouverture">
+<span class="hb">Ouverture</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Fiche rapide</h2>
+<p class="sm-lead">Il est malade, il ne peut pas parler et ses frères le tiennent presque pour mort. Ils lui laissent de la nourriture, de l’encens et une hache dans une grotte de la montagne, et poursuivent leur route vers la guerre. Ainsi commence l’histoire de Lugalbanda, le héros qui ne gagne pas parce qu’il est fort, mais parce qu’il est gentil avec un oiseau.</p>
+<div class="box"><dl class="sm-ficha"><dt>Nom</dt><dd>Lugalbanda</dd><dt>Époque</dt><dd>Figure légendaire. La tradition le place entre Enmerkar et Gilgamesh</dd><dt>Fonction</dt><dd>Soldat dans les poèmes ; roi d’Uruk dans la Liste royale, qui l’appelle « berger »</dd><dt>Règne selon la Liste royale</dt><dd>1 200 ans</dd><dt>Épouse</dt><dd>La déesse Ninsun</dd><dt>Fils selon la tradition</dt><dd>Gilgamesh</dd><dt>Culte</dt><dd>Il fut vénéré comme un dieu dès le milieu du IIIe millénaire av. J.-C.</dd><dt>Preuve qu’il a régné</dt><dd>Aucune de son époque</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">En quelques mots</h2>
+<p>De Lugalbanda, nous connaissons deux poèmes sumériens, un fragment très ancien sur son amour avec Ninsun et de nombreuses offrandes en son honneur. Comme roi, il n’a laissé aucune trace. Comme dieu et comme personnage, en revanche, il eut une très longue vie. Les rois d’Ur l’appelèrent père, et dans l’épopée Gilgamesh se souvient de lui comme du sien.</p>
+<h2 data-es="Línea de su historia" id="linea-de-su-historia">Chronologie de son histoire</h2>
+<ol class="lt"><li><b>Temps légendaire</b>Campagne contre Aratta avec l’armée d’Enmerkar.</li><li><b>v. 2600 av. J.-C.</b>Son nom figure dans des listes de dieux, et un texte d’Abu Salabikh l’unit à Ninsun.</li><li><b>v. 2112 – 2004 av. J.-C.</b>Les rois d’Ur lui font des offrandes et se déclarent ses fils. On compose les poèmes.</li><li><b>v. 1800 av. J.-C.</b>Copies scolaires que nous lisons aujourd’hui.</li><li><b>XIXe siècle av. J.-C.</b>Sin-kashid d’Uruk lui construit un temple.</li></ol>
+</section>
+<section class="hoja" data-blk="Son monde">
+<span class="hb">Son monde</span>
+<h2 data-es="Entre Uruk y Aratta" id="entre-uruk-y-aratta">Entre Uruk et Aratta</h2>
+<p>Les deux poèmes se déroulent pendant la guerre d’<a href="#doc-enmerkar">Enmerkar</a> contre Aratta, une ville des montagnes que personne n’a localisée. Pour un homme de la plaine, la montagne était un autre monde : froid, obscur et habité par des êtres étranges.</p>
+<h2 data-es="Cómo lo sabemos" id="como-lo-sabemos">Comment nous le savons</h2>
+<ul><li><b>Les poèmes.</b> <i>Lugalbanda dans la grotte de la montagne</i> et <i>Lugalbanda et l’oiseau Anzu</i>. Nous les connaissons par des copies de vers 1800 av. J.-C. Un fragment de l’époque d’Ur montre qu’ils existaient déjà avant, dans une autre rédaction.</li><li><b>Les listes de dieux et d’offrandes.</b> Elles prouvent son culte.</li><li><b>La Liste royale.</b> Elle lui donne 1 200 ans de règne, un chiffre impossible.</li></ul>
+<div class="box"><h4>On en débat : fut-il un vrai roi ?</h4>
+<p>On a tenté de le situer dans les premiers siècles du IIIe millénaire, en combinant poèmes et archéologie. Le <i>Reallexikon der Assyriologie</i>, la grande encyclopédie de la spécialité, estime que les données ne le permettent pas. Les poèmes ne racontent même pas comment il arriva au trône.</p>
+</div>
+</section>
+<section class="hoja" data-blk="Sa vie">
+<span class="hb">Sa vie</span>
+<p class="nota">Cette partie résume les poèmes. Ce ne sont pas des faits avérés.</p>
+<h2 data-es="La cueva" id="la-cueva">La grotte</h2>
+<p>L’armée d’Uruk marche vers Aratta. Lugalbanda, le plus jeune d’un groupe de frères qui commandent les troupes, tombe malade. Ils ne peuvent ni le soigner ni le porter. Ils lui préparent une couche dans une grotte avec du pain, des dattes, du fromage, de la bière et ses armes. S’il meurt, ils prendront le corps au retour.</p>
+<p>Il passe des jours entre la fièvre et les larmes. Il prie le soleil quand il se couche, l’étoile du soir et la lune. Il demande de ne pas mourir seul dans une montagne qu’il ne connaît pas. Au lever du soleil, il se met debout.</p>
+<h2 data-es="El primer pan" id="el-primer-pan">Le premier pain</h2>
+<p>Seul et sans rien de chaud à manger, il frappe deux pierres jusqu’à ce que jaillisse une étincelle. Il ne sait pas faire de pain, dit le poème, et il en fait quand même, sur les braises. Ensuite, il chasse un taureau et des chèvres. En rêve, on lui ordonne de les offrir, et il invite les dieux à manger.</p>
+<p>La fin du poème, pleine d’étoiles et de démons, est très endommagée.</p>
+<h2 data-es="El pájaro" id="el-pajaro">L’oiseau</h2>
+<p>Dans le second poème, il est toujours perdu. Il trouve le nid de l’oiseau Anzu, gigantesque, avec un petit tout seul. Il pourrait le craindre. Au lieu de cela, il le nourrit, lui peint les yeux et décore le nid.</p>
+<figure class="ia est" id="foto-vaso-enmetena" style="--ar:0.6636"><details><summary aria-label="Agrandir l’image : Vase d’argent d’Enmetena" title="Agrandir l’image"><div class="ia-m"><img alt="Vase d’argent d’Enmetena" decoding="async" height="1100" loading="lazy" src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730"/></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Vase d’argent d’Enmetena" class="ia-zv" role="dialog"><div class="ia-m"><img alt="Vase d’argent d’Enmetena" decoding="async" height="1100" loading="lazy" src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730"/></div></div></details><figcaption><span class="ia-n">Figure 1.</span><b>Vase d’argent d’Enmetena</b>. L’oiseau Anzu, à tête de lion, gravé sur le vase d’argent d’Enmetena de Lagash. V. 2400 av. J.-C. Musée du Louvre.<span class="ia-av ia-av-no">Photographie réelle. Jastrow · Wikimedia Commons, domaine public.</span></figcaption></figure>
+<p>Quand les parents reviennent et que le petit ne répond pas, ils prennent peur. Puis ils voient le nid arrangé comme un temple. L’oiseau veut récompenser celui qui l’a fait. Il lui offre richesses et victoires, et Lugalbanda les refuse. Il demande à courir sans jamais se fatiguer.</p>
+<p>Avec ce don, il rejoint ses compagnons, qui le tenaient pour mort. Il ne leur explique pas comment, car Anzu lui a conseillé de se taire.</p>
+<h2 data-es="El mensaje" id="el-mensaje">Le message</h2>
+<p>Le siège d’Aratta se prolonge. Enmerkar a besoin que quelqu’un retourne à Uruk consulter Inanna. Personne ne se propose. Lugalbanda dit qu’il ira, et qu’il ira seul. Il franchit les sept montagnes en un jour.</p>
+<p>La déesse répond par une mission : couper un tamaris isolé, pêcher un poisson précis et l’offrir. Alors Aratta tombera, et Uruk devra emmener ses métallurgistes et ses tailleurs de pierre. Le poème s’achève là, sur une louange de Lugalbanda.</p>
+</section>
+<section class="hoja" data-blk="La personne">
+<span class="hb">La personne</span>
+<h2 data-es="Un héroe distinto" id="un-heroe-distinto">Un héros différent</h2>
+<p>Il ne tue pas de monstres. Il survit, observe, prend soin et sait demander. L’assyriologue Herman Vanstiphout réunit ses poèmes et ceux d’Enmerkar sous le nom de « matière d’Aratta », comme on parle de la matière de Bretagne pour le roi Arthur.</p>
+<h2 data-es="Ninsun" id="ninsun">Ninsun</h2>
+<p>Un texte d’Abu Salabikh, de vers 2600 av. J.-C., semble raconter la rencontre de Lugalbanda avec la déesse Ninsun. Il est incomplet et difficile à lire. Ce serait l’une des plus anciennes histoires d’amour conservées.</p>
+</section>
+<section class="hoja" data-blk="Sa trace">
+<span class="hb">Sa trace</span>
+<h2 data-es="Dios y antepasado" id="dios-y-antepasado">Dieu et ancêtre</h2>
+<p>Les rois de la IIIe dynastie d’Ur lui faisaient des offrandes. Ur-Nammu et <a href="#doc-shulgi">Shulgi</a> appelaient Lugalbanda et Ninsun leurs parents, et <a href="#doc-gilgamesh">Gilgamesh</a> leur frère. Au XIXe siècle av. J.-C., <a href="#doc-sin-kashid-de-uruk">Sin-kashid</a> construisit à Uruk un temple pour le couple et nomma l’une de ses filles prêtresse de Lugalbanda.</p>
+<h2 data-es="Mito y realidad" id="mito-y-realidad">Mythe et réalité</h2>
+<ul><li><b>« Il fut le père de Gilgamesh. »</b> Dans la tradition, oui. La Liste royale place pourtant entre les deux Dumuzid le pêcheur et donne à Gilgamesh un autre père.</li><li><b>« Il régna 1 200 ans. »</b> C’est un chiffre symbolique, comme d’autres de la Liste royale.</li><li><b>« Il conquit Aratta. »</b> Les poèmes s’arrêtent avant la conquête.</li></ul>
+</section>
+<section class="hoja" data-blk="Conclusion">
+<span class="hb">Conclusion</span>
+<h2 data-es="Legado" id="legado">Héritage</h2>
+<p>C’est l’un des premiers récits où un héros abandonné s’en sort par son ingéniosité et sa bonté. L’animal reconnaissant, le don qu’il faut garder secret et le petit frère que personne n’estime apparaîtront plus tard dans des contes de la moitié du monde. Il n’est pas nécessaire de supposer un héritage direct pour les reconnaître.</p>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">Où le voir aujourd’hui</h2>
+<p>Les tablettes sont réparties entre plusieurs collections, avec un groupe important au musée de l’Université de Pennsylvanie, à Philadelphie. La traduction complète en anglais est sur le site de l’Université d’Oxford (ETCSL).</p>
+<h2 data-es="Glosario" id="glosario">Glossaire</h2>
+<ul><li><b>Anzu :</b> oiseau mythique gigantesque, parfois représenté avec une tête de lion.</li><li><b>Aratta :</b> ville lointaine des poèmes sumériens.</li><li><b>Ninsun :</b> déesse liée aux vaches et à Uruk, épouse de Lugalbanda.</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Documents liés</h2>
+<p><a href="#doc-uruk">Uruk</a> · <a href="#doc-enmerkar">Enmerkar</a> · <a href="#doc-gilgamesh">Gilgamesh</a> · <a href="#doc-primera-dinastia-de-uruk">Première dynastie d’Uruk</a> · <a href="#doc-sumer">Civilisation sumérienne</a></p>
+<h2 data-es="Fuentes" id="fuentes">Sources</h2>
+<p><b>Consultées pour ce document</b></p>
+<ul><li><i>Lugalbanda dans la grotte de la montagne</i> (1.8.2.1), <i>Lugalbanda et l’oiseau Anzu</i> (1.8.2.2) et <i>Liste royale sumérienne</i> (2.1.1). The Electronic Text Corpus of Sumerian Literature, Université d’Oxford.</li><li>Wikipédia en anglais, « Lugalbanda », pour le culte et les opinions citées.</li></ul>
+<p><b>Citées à travers les précédentes</b></p>
+<ul><li><i>Reallexikon der Assyriologie</i>, vol. 7, « Lugalbanda ».</li><li>Jacobsen, T. « Lugalbanda and Ninsuna ». <i>Journal of Cuneiform Studies</i> 41, 1989.</li><li>Vanstiphout, H. <i>Epics of Sumerian Kings: The Matter of Aratta</i>. Society of Biblical Literature, 2003.</li></ul>
+</section>
