@@ -42,6 +42,10 @@ Acad la incluyó en su imperio y Ur nombró allí gobernadores. Las últimas tab
 ## Contar para vivir
 Más de cien tablillas anotan raciones de trabajadores. Hay decenas de mercaderes, constructores de barcas y artesanos. Los sellos que cerraban puertas y jarras dejaron un millar de impresiones en barro, con escenas de héroes y animales en lucha. En 2022 aparecieron otras 180.
 !fig sumer-25
+!fig sumer-59
+### Graneros bajo tierra
+En el tercio norte de la colina principal se concentran más de treinta silos redondos, hundidos en el suelo. Tienen entre 2 y 6,5 metros de diámetro. Erich Schmidt vació dos en 1931 y bajó hasta los 8 metros. Los muros eran de ladrillo cocido puesto en espiga, con betún por fuera, y el que se excavó hace poco estaba encalado por dentro.
+Tantos silos juntos hacen pensar en reservas de grano para toda la ciudad. Es la interpretación del equipo de Múnich, no un dato escrito en ninguna tablilla. Su fecha tampoco es segura: probablemente la época de las tablillas de Fara, quizá antes.
 ## Los primeros manuales
 Junto a las cuentas había textos de escuela: listas de dioses, de peces, de oficios, problemas de cálculo. Los sumerios aprendían a escribir copiando el mundo por orden.
 # Monumentos y cultura
@@ -76,6 +80,7 @@ Dos cosas salieron de Shuruppak hacia el futuro: una historia de barco y lluvia 
 ## Fuentes
 **Consultadas para este documento**
 - Cripps, E. L. «Messengers from Šuruppak». *Cuneiform Digital Library Journal* 2013:3.
+- Otto, A. y otros. Informe de las campañas en Fara. *Mitteilungen der Deutschen Orient-Gesellschaft* 156, 2024, pp. 77 – 96.
 - Martin, H. P. «Settlement Patterns at Shuruppak». *Iraq* 45, 1983 (resumen).
 - *Instrucciones de Shuruppag* (5.6.1), *El relato del Diluvio* (1.7.4) y *Lista real sumeria* (2.1.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 - Wikipedia en inglés, «Shuruppak», para las excavaciones y el número de tablillas y sellos.
