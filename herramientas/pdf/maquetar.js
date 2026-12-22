@@ -20,6 +20,8 @@ function montar({item, cat, epoca, portada, imagenes, web, fecha, fuente}) {
   d.querySelectorAll("figure").forEach(f => { if ($(".ia-gr", f)) f.classList.add("rej"); if ($(".ia-id", f) && $(".ia-p", f)) f.classList.add("num"); });
   // Rótulos dentro de las láminas: en papel la lámina mide 166 mm y hay que agrandarlos para que se lean.
   d.querySelectorAll("figure:not(.num) .ia-c .ia-r").forEach(x => x.setAttribute("font-size", +x.getAttribute("font-size") * (x.closest(".rej") ? 1.15 : 1.3)));
+  // Una foto vertical sin clase de tamaño ocuparía la página entera y se partiría en dos.
+  d.querySelectorAll("figure:not(.med):not(.est):not(.rej)").forEach(f => { if (parseFloat(f.style.getPropertyValue("--ar")) < 1.05) f.classList.add("med"); });
   d.querySelectorAll(".ia-id").forEach(l => l.style.gridTemplateRows = `repeat(${Math.ceil(l.children.length / 2)},auto)`);
   // Citas a figuras: enlaces dentro del libro. Enlaces a otros documentos: a la web.
   const porN = {}; d.querySelectorAll("figure[id]").forEach(f => { const n = $(".ia-n", f)?.textContent.match(/\d+/); if (n) porN[n[0]] = f.id; });
@@ -51,7 +53,7 @@ function montar({item, cat, epoca, portada, imagenes, web, fecha, fuente}) {
   lin(`${cat.n} · ${epoca.n}`); lin(`HISTORIA, biblioteca de historia universal. Edición en PDF del ${fecha}.`);
   if (hayIA) lin("Las ilustraciones marcadas con «IA» son reconstrucciones hechas con inteligencia artificial" + (portada?.ia ? ", también la de la portada" : "") + ". No son fotografías ni obras de la época. Su pie indica en qué se basan y qué partes son hipotéticas.");
   if (hayFotos) lin("El origen y la licencia de las fotografías, los mapas y los esquemas figuran en el pie de cada uno.");
-  const w = el("p"); w.innerHTML = "Versión en línea: "; const wa = el("a"); wa.href = `${web}#doc-${item.id}`; wa.textContent = wa.href.replace("https://", ""); w.append(wa); c.append(w);
+  const w = el("p"); w.innerHTML = "Versión en línea: "; const wa = el("a"); wa.href = `${web}#${item.enlace || "doc-" + item.id}`; wa.textContent = wa.href.replace("https://", ""); w.append(wa); c.append(w);
 
   const ind = el("nav", "indice", "<h1>Índice</h1>"), libro = el("main");
   const css = []; let parte = null, ultima = null, n = 0;
@@ -59,12 +61,16 @@ function montar({item, cat, epoca, portada, imagenes, web, fecha, fuente}) {
   const linea = (k, id, txt, col) => { const a = el("a", k, "<span></span><i></i><b></b>"); a.href = "#" + id; a.dataset.id = id; $("span", a).textContent = txt; if (col) a.style.setProperty("--hp", col); ind.append(a); };
   const secs = $$("section.hoja", d), bloques = secs.length ? secs : [el("section")];
   if (!secs.length) bloques[0].append(d);
+  // Los documentos breves no numeran sus partes: van seguidas, porque abrir página en cada una dejaría media vacía.
+  const seguido = secs.length > 0 && !secs.some(s => /^[IVXL]+\./.test(s.dataset.blk || ""));
   for (const s of bloques) {
     const blk = s.dataset.blk || "", hp = s.style.getPropertyValue("--hp").trim() || cat.d;
     if (!parte || blk !== ultima) {
-      ultima = blk; n++; parte = el("div", "parte"); parte.style.setProperty("--hp", hp); parte.style.page = "parte" + n; libro.append(parte);
+      ultima = blk; n++;
+      const nueva = !parte || !seguido;
+      if (nueva) { parte = el("div", seguido ? "parte seguida" : "parte"); parte.style.setProperty("--hp", hp); parte.style.page = "parte" + n; libro.append(parte); }
       const m = blk.match(/^([IVXL]+)\.\s*(.+)$/), nom = m ? m[2] : blk;
-      css.push(`@page parte${n}{@top-left{content:"HISTORIA";font:700 7.5pt Outfit;letter-spacing:.3em;color:#8F6716;vertical-align:bottom;padding-bottom:2.2mm;margin-bottom:6mm;border-bottom:.25mm solid #DCC68E}@top-center{content:"";margin-bottom:6mm;border-bottom:.25mm solid #DCC68E}@top-right{content:${cs(blk || item.t)};font:500 8pt Outfit;color:#5E574B;vertical-align:bottom;padding-bottom:2.2mm;margin-bottom:6mm;border-bottom:.25mm solid #DCC68E;white-space:nowrap}@bottom-left{content:${cs(item.t)};font:400 8pt Outfit;color:#5E574B;white-space:nowrap}@bottom-right{content:counter(page);font:700 9.5pt Outfit;color:${hp}}}`);
+      if (nueva) css.push(`@page parte${n}{@top-left{content:"HISTORIA";font:700 7.5pt Outfit;letter-spacing:.3em;color:#8F6716;vertical-align:bottom;padding-bottom:2.2mm;margin-bottom:6mm;border-bottom:.25mm solid #DCC68E}@top-center{content:"";margin-bottom:6mm;border-bottom:.25mm solid #DCC68E}@top-right{content:${cs(seguido ? cat.n : blk || item.t)};font:500 8pt Outfit;color:#5E574B;vertical-align:bottom;padding-bottom:2.2mm;margin-bottom:6mm;border-bottom:.25mm solid #DCC68E;white-space:nowrap}@bottom-left{content:${cs(item.t)};font:400 8pt Outfit;color:#5E574B;white-space:nowrap}@bottom-right{content:counter(page);font:700 9.5pt Outfit;color:${hp}}}`);
       if (blk) { const b = el("div", "banda", `${m ? `<small>Parte ${m[1]}</small>` : ""}<h1></h1>`), id = "libro-parte-" + n; $("h1", b).textContent = nom; b.id = id; parte.append(b); linea("p", id, blk, hp); }
     }
     s.querySelector(".hb")?.remove(); s.removeAttribute("style"); if (s.classList.contains("perg")) s.className = "perg"; else s.className = "";
