@@ -37,10 +37,10 @@ const di = (ok, t) => { console.log((ok ? "  bien  " : "  FALLA ") + t); if (!ok
   await p.locator(".tyd input[type=checkbox]").first().uncheck(); di((await ls(p, "historia-colecciones"))[0].docs.length === 0, "quitar la marca lo saca"); await p.locator(".tyd input[type=checkbox]").first().check();
   await p.keyboard.press("Escape"); di(await p.evaluate(() => document.activeElement.hasAttribute("data-colec")), "al cerrar vuelve al botón");
   await p.click("[data-docfav]");
-  await ir(p, "#lotuyo"); di((await p.locator(".ty-n b").allInnerTexts()).slice(0, 4).join() === "1,1,1,2", "el resumen cuenta bien"); await foto(p, "resumen");
+  await ir(p, "#lotuyo"); di((await p.locator(".ty-n b").allInnerTexts()).slice(0, 4).join() === "1,0,1,2", "el resumen cuenta bien"); await foto(p, "resumen");
   di(await p.locator(".nav .nddp a.on").count() === 1, "el menú marca «Tu espacio»");
-  await ir(p, "#lotuyo/historial"); di(/Terminado/.test(await tx(p, "#app")), "historial"); await foto(p, "historial");
-  await ir(p, "#lotuyo/progreso"); di(/1 \/ 1 · 100 %/.test(await tx(p, "#app")), "progreso de Sumeria"); await foto(p, "progreso");
+  await ir(p, "#lotuyo/historial"); di(/Llegaste al final/.test(await tx(p, "#app")), "historial"); await foto(p, "historial");
+  await ir(p, "#lotuyo/progreso"); await p.waitForSelector("#tyciv a"); di(/0 \/ \d+ · 0 %/.test(await tx(p, "#app")), "progreso de Sumeria: llegar al final sin leer no cuenta"); await foto(p, "progreso");
   await ir(p, "#lotuyo/colecciones"); await foto(p, "colecciones"); await p.locator(".ty-c a").first().click(); await p.waitForSelector("#tynombre");
   await p.fill("#tynombre input", "Batallas"); await p.click("#tynombre button >> nth=0"); di((await ls(p, "historia-colecciones"))[0].n === "Batallas", "cambia el nombre"); await foto(p, "coleccion");
   // copia: descargar, borrar todo, recuperar

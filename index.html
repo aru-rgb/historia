@@ -919,6 +919,8 @@ footer .frase .fat{font-style:italic;opacity:.85}
 <!-- hoja del documento, visor de imágenes y seguir leyendo -->
 <link rel="stylesheet" href="lector/lector.css">
 <script src="lector/lector.js"></script>
+<link rel="stylesheet" href="niveles/niveles.css">
+<script src="niveles/niveles.js"></script>
 <link rel="stylesheet" href="lotuyo/lotuyo.css">
 <script src="lotuyo/lotuyo.js"></script>
 <link rel="stylesheet" href="campana/campana.css">
@@ -934,6 +936,93 @@ footer .frase .fat{font-style:italic;opacity:.85}
    Las líneas sin traducción en un idioma se quedan en español. */
 const I18N_LANGS=[["es","Español"],["en","English"],["ca","Català"],["fr","Français"]];
 const I18N_T={
+/* niveles y experiencia */
+"Nivel y rangos":["Level and ranks","Nivell i rangs","Niveau et rangs"],
+"Plebeyo":["Plebeian","Plebeu","Plébéien"],
+"Ciudadano":["Citizen","Ciutadà","Citoyen"],
+"Artesano":["Artisan","Artesà","Artisan"],
+"Mercader":["Merchant","Mercader","Marchand"],
+"Escudero":["Squire","Escuder","Écuyer"],
+"Legionario":["Legionary","Legionari","Légionnaire"],
+"Centurión":["Centurion","Centurió","Centurion"],
+"Tribuno":["Tribune","Tribú","Tribun"],
+"Barón":["Baron","Baró","Baron"],
+"Conde":["Count","Comte","Comte"],
+"Marqués":["Marquess","Marquès","Marquis"],
+"Duque":["Duke","Duc","Duc"],
+"Senador":["Senator","Senador","Sénateur"],
+"Cónsul":["Consul","Cònsol","Consul"],
+"Procónsul":["Proconsul","Procònsol","Proconsul"],
+"Sátrapa":["Satrap","Sàtrapa","Satrape"],
+"Príncipe":["Prince","Príncep","Prince"],
+"Monarca":["Monarch","Monarca","Monarque"],
+"Emperador":["Emperor","Emperador","Empereur"],
+"Augusto":["Augustus","August","Auguste"],
+"Plata":["Silver","Plata","Argent"],
+"Oro":["Gold","Or","Or"],
+"Esmeralda":["Emerald","Maragda","Émeraude"],
+"Rubí":["Ruby","Robí","Rubis"],
+"Diamante":["Diamond","Diamant","Diamant"],
+"Práctica":["Practice","Pràctica","Entraînement libre"],
+"Experiencia":["Experience","Experiència","Expérience"],
+"Los aciertos dan experiencia y los errores la quitan. Si dejas la partida a medias, cuenta lo que hayas respondido.":["Correct answers give experience and mistakes take it away. If you leave the game halfway, what you have answered counts.","Els encerts donen experiència i els errors en treuen. Si deixes la partida a mitges, compta el que hagis respost.","Les bonnes réponses donnent de l’expérience et les erreurs en retirent. Si vous quittez la partie en cours, vos réponses comptent."],
+"Juegas sin ganar ni perder experiencia.":["You play without gaining or losing experience.","Jugues sense guanyar ni perdre experiència.","Vous jouez sans gagner ni perdre d’expérience."],
+"El entrenamiento es siempre práctica: no da ni quita experiencia.":["Training is always practice: it neither gives nor takes experience.","L’entrenament sempre és pràctica: ni dona ni treu experiència.","L’entraînement ne donne ni ne retire jamais d’expérience."],
+"Leído":["Read","Llegit","Lu"],
+"Llegaste al final":["You reached the end","Vas arribar al final","Vous êtes arrivé à la fin"],
+"Documentos leídos":["Documents read","Documents llegits","Documents lus"],
+"Documento leído":["Document read","Document llegit","Document lu"],
+"Al terminarlo:":["When you finish it:","En acabar-lo:","Une fois terminé :"],
+"Al completarla:":["When you complete it:","En completar-la:","Une fois terminée :"],
+"Ir a lo que falta":["Go to what is left","Ves al que falta","Aller à ce qui reste"],
+"Faltan":["You need","Falten","Il manque"],
+"para el siguiente rango:":["for the next rank:","per al rang següent:","pour le rang suivant :"],
+"Has alcanzado el rango más alto.":["You have reached the highest rank.","Has assolit el rang més alt.","Vous avez atteint le rang le plus élevé."],
+"Progreso hacia el siguiente rango":["Progress towards the next rank","Progrés cap al rang següent","Progression vers le rang suivant"],
+"Rango máximo alcanzado":["Highest rank reached","Rang màxim assolit","Rang maximal atteint"],
+"Ver los rangos y cómo se gana experiencia →":["See the ranks and how to earn experience →","Veure els rangs i com es guanya experiència →","Voir les rangs et comment gagner de l’expérience →"],
+"Experiencia de esta partida:":["Experience from this game:","Experiència d’aquesta partida:","Expérience de cette partie :"],
+"acierto repetido no suma: ya te dio experiencia hace menos de 7 días":["repeated correct answer doesn’t count: it already gave you experience less than 7 days ago","encert repetit no suma: ja et va donar experiència fa menys de 7 dies","bonne réponse répétée ne compte pas : elle vous a déjà donné de l’expérience il y a moins de 7 jours"],
+"aciertos repetidos no suman: ya te dieron experiencia hace menos de 7 días":["repeated correct answers don’t count: they already gave you experience less than 7 days ago","encerts repetits no sumen: ja et van donar experiència fa menys de 7 dies","bonnes réponses répétées ne comptent pas : elles vous ont déjà donné de l’expérience il y a moins de 7 jours"],
+"Partida perfecta":["Perfect game","Partida perfecta","Partie parfaite"],
+"Nunca bajas del mínimo de tu rango.":["You never drop below the minimum of your rank.","Mai no baixes del mínim del teu rang.","Vous ne descendez jamais sous le minimum de votre rang."],
+"Campaña ganada por primera vez":["Campaign won for the first time","Campanya guanyada per primera vegada","Campagne gagnée pour la première fois"],
+"Sin ninguna retirada":["With no retreats","Sense cap retirada","Sans aucune retraite"],
+"Partida sin terminar":["Unfinished game","Partida sense acabar","Partie inachevée"],
+"Nueva categoría:":["New category:","Nova categoria:","Nouvelle catégorie :"],
+"Has subido de nivel":["You have levelled up","Has pujat de nivell","Vous êtes monté de niveau"],
+"Antes:":["Before:","Abans:","Avant :"],
+"Continuar":["Continue","Continua","Continuer"],
+"Ver mis rangos":["See my ranks","Veure els meus rangs","Voir mes rangs"],
+"Civilización completada":["Civilisation completed","Civilització completada","Civilisation terminée"],
+"Partida en modo Puntuación":["Scored game","Partida en mode Puntuació","Partie en mode Score"],
+"Etapa de campaña":["Campaign stage","Etapa de campanya","Étape de campagne"],
+"Campaña sin ninguna retirada":["Campaign with no retreats","Campanya sense cap retirada","Campagne sans aucune retraite"],
+"Los rangos":["The ranks","Els rangs","Les rangs"],
+"Es una clasificación simbólica inspirada en distintas civilizaciones, no una equivalencia real entre cargos. Los escudos son diseños originales de HISTORIA.":["This is a symbolic ranking inspired by different civilisations, not a real equivalence between offices. The shields are original HISTORIA designs.","És una classificació simbòlica inspirada en diverses civilitzacions, no una equivalència real entre càrrecs. Els escuts són dissenys originals d’HISTORIA.","C’est un classement symbolique inspiré de différentes civilisations, et non une équivalence réelle entre fonctions. Les blasons sont des créations originales de HISTORIA."],
+"Tu rango":["Your rank","El teu rang","Votre rang"],
+"Conseguido":["Achieved","Aconseguit","Obtenu"],
+"Cómo se gana experiencia":["How to earn experience","Com es guanya experiència","Comment gagner de l’expérience"],
+"Lectura":["Reading","Lectura","Lecture"],
+"Leer un documento entero":["Read a whole document","Llegir un document sencer","Lire un document en entier"],
+"Leer un documento de una enciclopedia especializada":["Read a document from a specialised encyclopaedia","Llegir un document d’una enciclopèdia especialitzada","Lire un document d’une encyclopédie spécialisée"],
+"Leer todos los documentos de una civilización":["Read every document of a civilisation","Llegir tots els documents d’una civilització","Lire tous les documents d’une civilisation"],
+"Preguntas":["Questions","Preguntes","Questions"],
+"Acierto":["Correct","Encert","Bonne réponse"],
+"Error":["Mistake","Error","Erreur"],
+"Ganarla":["Win it","Guanyar-la","La gagner"],
+"Sin retiradas":["No retreats","Sense retirades","Sans retraite"],
+"Un documento cuenta como leído cuando has recorrido casi todo su texto con tiempo suficiente para leerlo. Abrirlo o bajar deprisa hasta el final no suma.":["A document counts as read when you have gone through almost all of its text with enough time to read it. Opening it or scrolling quickly to the end doesn’t count.","Un document compta com a llegit quan has recorregut gairebé tot el text amb prou temps per llegir-lo. Obrir-lo o baixar de pressa fins al final no suma.","Un document compte comme lu quand vous avez parcouru presque tout son texte avec assez de temps pour le lire. L’ouvrir ou défiler vite jusqu’à la fin ne compte pas."],
+"Cada documento, civilización y campaña da su recompensa una sola vez.":["Each document, civilisation and campaign gives its reward only once.","Cada document, civilització i campanya dona la recompensa una sola vegada.","Chaque document, civilisation et campagne ne donne sa récompense qu’une seule fois."],
+"Un acierto que ya te dio experiencia no vuelve a sumar hasta pasados 7 días.":["A correct answer that already gave you experience doesn’t count again until 7 days have passed.","Un encert que ja et va donar experiència no torna a sumar fins passats 7 dies.","Une bonne réponse qui vous a déjà donné de l’expérience ne compte de nouveau qu’après 7 jours."],
+"La partida perfecta pide al menos 10 preguntas, sin fallos y sin aciertos repetidos.":["A perfect game needs at least 10 questions, with no mistakes and no repeated correct answers.","La partida perfecta demana almenys 10 preguntes, sense errors i sense encerts repetits.","La partie parfaite exige au moins 10 questions, sans erreur ni bonne réponse répétée."],
+"Puedes perder experiencia al fallar, pero nunca bajas de rango.":["You can lose experience by making mistakes, but you never drop in rank.","Pots perdre experiència en fallar, però mai no baixes de rang.","Vous pouvez perdre de l’expérience en vous trompant, mais jamais de rang."],
+"En «¿Quién es?», la dificultad es la de cada territorio, y los de nivel Experto cuentan como Difícil.":["In “Who is it?”, the difficulty is that of each territory, and Expert ones count as Hard.","A «Qui és?», la dificultat és la de cada territori, i els de nivell Expert compten com a Difícil.","Dans « Qui est-ce ? », la difficulté est celle de chaque territoire, et ceux de niveau Expert comptent comme Difficile."],
+"Últimos movimientos":["Latest changes","Últims moviments","Derniers mouvements"],
+"Todavía no has ganado experiencia. Lee un documento o juega una partida en modo Puntuación.":["You haven’t earned any experience yet. Read a document or play a scored game.","Encara no has guanyat experiència. Llegeix un document o juga una partida en mode Puntuació.","Vous n’avez pas encore gagné d’expérience. Lisez un document ou jouez une partie en mode Score."],
+"Animaciones":["Animations","Animacions","Animations"],
+"Mostrar animaciones al subir de rango":["Show animations when moving up a rank","Mostra animacions en pujar de rang","Afficher des animations en changeant de rang"],
+"Aún no hay cuentas: tu nivel y tu experiencia se guardan solo en este navegador.":["There are no accounts yet: your level and experience are saved only in this browser.","Encara no hi ha comptes: el teu nivell i la teva experiència només es desen en aquest navegador.","Il n’y a pas encore de comptes : votre niveau et votre expérience sont enregistrés uniquement dans ce navigateur."],
 /* juego Campaña */
 "Dificultad":["Difficulty","Dificultat","Difficulté"],
 "Etapa":["Stage","Etapa","Étape"],
@@ -943,7 +1032,7 @@ const I18N_T={
 "Tipo":["Type","Tipus","Type"],
 "← Volver":["← Back","← Torna","← Retour"],
 "Ver toda la campaña":["See the whole campaign","Veure tota la campanya","Voir toute la campagne"],
-"La categoría depende solo del número de batallas. La insignia dorada se consigue al ganar una campaña sin ninguna retirada. Todavía no hay cuentas: la partida se guarda solo en este navegador y no da experiencia ni sube de nivel.":["The category depends only on the number of battles. The gold badge is earned by winning a campaign with no retreats. There are no accounts yet: the game is saved only in this browser and gives no experience or levels.","La categoria depèn només del nombre de batalles. La insígnia daurada s’aconsegueix en guanyar una campanya sense cap retirada. Encara no hi ha comptes: la partida només es desa en aquest navegador i no dona experiència ni puja de nivell.","La catégorie dépend uniquement du nombre de batailles. L’insigne doré s’obtient en gagnant une campagne sans aucune retraite. Il n’y a pas encore de comptes : la partie est enregistrée uniquement dans ce navigateur et ne donne ni expérience ni niveau."],
+"La categoría depende solo del número de batallas. La insignia dorada se consigue al ganar una campaña sin ninguna retirada.":["The category depends only on the number of battles. The gold badge is earned by winning a campaign with no retreats.","La categoria depèn només del nombre de batalles. La insígnia daurada s’aconsegueix en guanyar una campanya sense cap retirada.","La catégorie dépend uniquement du nombre de batailles. L’insigne doré s’obtient en gagnant une campagne sans aucune retraite."],
 "Has superado todas las batallas sin ninguna retirada. La insignia dorada es tuya.":["You have passed every battle with no retreats. The gold badge is yours.","Has superat totes les batalles sense cap retirada. La insígnia daurada és teva.","Vous avez franchi toutes les batailles sans aucune retraite. L’insigne doré est à vous."],
 "Has superado todas las batallas. Sin ninguna retirada conseguirías la insignia dorada.":["You have passed every battle. With no retreats you would earn the gold badge.","Has superat totes les batalles. Sense cap retirada aconseguiries la insígnia daurada.","Vous avez franchi toutes les batailles. Sans aucune retraite, vous obtiendriez l’insigne doré."],
 "Puedes volver a empezarla cuando quieras.":["You can start it again whenever you like.","Pots tornar a començar-la quan vulguis.","Vous pouvez la recommencer quand vous voulez."],
@@ -989,7 +1078,7 @@ const I18N_T={
 "Hechos principales, detalles de la campaña y contexto.":["Main events, details of the campaign and context.","Fets principals, detalls de la campanya i context.","Faits principaux, détails de la campagne et contexte."],
 "Nombres secundarios, cifras, fuentes y debates.":["Lesser names, figures, sources and debates.","Noms secundaris, xifres, fonts i debats.","Noms secondaires, chiffres, sources et débats."],
 "Empezar la campaña →":["Start the campaign →","Comença la campanya →","Commencer la campagne →"],
-"Todavía no hay cuentas: la partida se guarda solo en este navegador y no da experiencia ni sube de nivel.":["There are no accounts yet: the game is saved only in this browser and gives no experience or levels.","Encara no hi ha comptes: la partida només es desa en aquest navegador i no dona experiència ni puja de nivell.","Il n’y a pas encore de comptes : la partie est enregistrée uniquement dans ce navigateur et ne donne ni expérience ni niveau."],
+"Todavía no hay cuentas: la partida y la experiencia se guardan solo en este navegador.":["There are no accounts yet: your game and experience are saved only in this browser.","Encara no hi ha comptes: la partida i l’experiència només es desen en aquest navegador.","Il n’y a pas encore de comptes : la partie et l’expérience sont enregistrées uniquement dans ce navigateur."],
 "Lo que pasó en la historia":["What happened in history","El que va passar a la història","Ce qui s’est passé dans l’histoire"],
 "Ver la ficha de este hecho →":["See the entry for this event →","Veure la fitxa d’aquest fet →","Voir la fiche de cet événement →"],
 "← Volver a la partida":["← Back to the game","← Torna a la partida","← Retour à la partie"],
@@ -1795,12 +1884,12 @@ const I18N_T={
 "Escribe un nombre.":["Enter a name.","Escriu un nom.","Saisissez un nom."],"Ya tienes una colección con ese nombre.":["You already have a collection with that name.","Ja tens una col·lecció amb aquest nom.","Vous avez déjà une collection portant ce nom."],"Has llegado al máximo de colecciones.":["You have reached the maximum number of collections.","Has arribat al màxim de col·leccions.","Vous avez atteint le nombre maximal de collections."],"El navegador no deja guardar datos.":["The browser doesn’t allow saving data.","El navegador no deixa desar dades.","Le navigateur ne permet pas d’enregistrer des données."],
 "← Todas las colecciones":["← All collections","← Totes les col·leccions","← Toutes les collections"],"Cambiar el nombre":["Rename","Canvia el nom","Renommer"],"Eliminar la colección":["Delete the collection","Elimina la col·lecció","Supprimer la collection"],"¿Seguro? Eliminar":["Sure? Delete","Segur? Elimina","Sûr ? Supprimer"],"Guardado":["Saved","Desat","Enregistré"],"Quitar de la colección":["Remove from the collection","Treu de la col·lecció","Retirer de la collection"],
 "Esta colección está vacía. Abre un documento o una ficha y pulsa «Guardar en una colección».":["This collection is empty. Open a document or an entry and click “Save to a collection”.","Aquesta col·lecció és buida. Obre un document o una fitxa i prem «Desa en una col·lecció».","Cette collection est vide. Ouvrez un document ou une fiche et cliquez sur « Enregistrer dans une collection »."],
-"Cuántos documentos publicados de cada civilización has leído hasta el final. Al publicarse más, se suman aquí.":["How many published documents of each civilisation you have read to the end. As more are published, they are added here.","Quants documents publicats de cada civilització has llegit fins al final. Quan se’n publiquin més, s’afegiran aquí.","Combien de documents publiés de chaque civilisation vous avez lus jusqu’au bout. Les prochains s’ajouteront ici."],
+"Cuántos documentos publicados de cada civilización has leído enteros. Al publicarse más, se suman aquí.":["How many published documents of each civilisation you have read in full. As more are published, they are added here.","Quants documents publicats de cada civilització has llegit sencers. Quan se’n publiquin més, s’afegiran aquí.","Combien de documents publiés de chaque civilisation vous avez lus jusqu’au bout. Les prochains s’ajouteront ici."],
 "Ver cuánto hay escrito de la colección →":["See how much of the collection is written →","Veure quant hi ha escrit de la col·lecció →","Voir ce qui est écrit de la collection →"],
 "Aún no hay cuentas. Tu historial, tus favoritos y tus colecciones se guardan solo en este navegador y nadie más los ve. Si borras los datos del navegador, se pierden.":["There are no accounts yet. Your history, favourites and collections are saved only in this browser and nobody else sees them. If you clear your browser data, they are lost.","Encara no hi ha comptes. El teu historial, els preferits i les col·leccions es desen només en aquest navegador i ningú més els veu. Si esborres les dades del navegador, es perden.","Il n’y a pas encore de comptes. Votre historique, vos favoris et vos collections sont enregistrés uniquement dans ce navigateur et personne d’autre ne les voit. Si vous effacez les données du navigateur, ils sont perdus."],
 "Copia de seguridad":["Backup","Còpia de seguretat","Sauvegarde"],"Descarga un archivo con todo lo tuyo. Sirve para recuperarlo o para llevarlo a otro ordenador o al móvil.":["Download a file with everything of yours. Use it to restore it or take it to another computer or your phone.","Descarrega un fitxer amb tot el que és teu. Serveix per recuperar-ho o per portar-ho a un altre ordinador o al mòbil.","Téléchargez un fichier avec toutes vos données, pour les récupérer ou les emporter sur un autre ordinateur ou sur votre téléphone."],"Descargar mi copia":["Download my backup","Descarrega la meva còpia","Télécharger ma sauvegarde"],
 "Recuperar una copia":["Restore a backup","Recupera una còpia","Récupérer une sauvegarde"],"Lo del archivo se suma a lo que ya tienes aquí. No se borra nada.":["What’s in the file is added to what you already have here. Nothing is deleted.","El que hi ha al fitxer se suma al que ja tens aquí. No s’esborra res.","Le contenu du fichier s’ajoute à ce que vous avez déjà ici. Rien n’est effacé."],"Elegir el archivo":["Choose the file","Tria el fitxer","Choisir le fichier"],
-"Borrar todo":["Delete everything","Esborra-ho tot","Tout effacer"],"Elimina de este navegador el historial, los favoritos, las colecciones, las campañas y los récords de los juegos. No se puede deshacer.":["Removes the history, favourites, collections and game records from this browser. This can’t be undone.","Elimina d’aquest navegador l’historial, els preferits, les col·leccions i els rècords dels jocs. No es pot desfer.","Supprime de ce navigateur l’historique, les favoris, les collections et les records des jeux. Action irréversible."],"Borrar todo lo mío":["Delete all my data","Esborra tot el meu","Effacer toutes mes données"],"¿Seguro? Borrar todo":["Sure? Delete everything","Segur? Esborra-ho tot","Sûr ? Tout effacer"],
+"Borrar todo":["Delete everything","Esborra-ho tot","Tout effacer"],"Elimina de este navegador el historial, los favoritos, las colecciones, las campañas, los récords de los juegos, el nivel y la experiencia. No se puede deshacer.":["Removes the history, favourites, collections, campaigns, game records, level and experience from this browser. This can’t be undone.","Elimina d’aquest navegador l’historial, els preferits, les col·leccions, les campanyes, els rècords dels jocs, el nivell i l’experiència. No es pot desfer.","Supprime de ce navigateur l’historique, les favoris, les collections, les campagnes, les records des jeux, le niveau et l’expérience. Action irréversible."],"Borrar todo lo mío":["Delete all my data","Esborra tot el meu","Effacer toutes mes données"],"¿Seguro? Borrar todo":["Sure? Delete everything","Segur? Esborra-ho tot","Sûr ? Tout effacer"],
 "Copia recuperada.":["Backup restored.","Còpia recuperada.","Sauvegarde récupérée."],"Ese archivo no es una copia de HISTORIA.":["That file is not a HISTORIA backup.","Aquest fitxer no és una còpia d’HISTORIA.","Ce fichier n’est pas une sauvegarde d’HISTORIA."],"Se ha borrado todo.":["Everything has been deleted.","S’ha esborrat tot.","Tout a été effacé."],
 /* Favoritos */
 "Todavía no has guardado nada.":["You haven’t saved anything yet.","Encara no has desat res.","Vous n’avez encore rien enregistré."],
@@ -2286,7 +2375,7 @@ async function doc(id){
   <h2 class="sec" style="font-size:26px;margin-top:40px">También en ${esc(e.n)}</h2><div class="rel">${rel.map(r=>`<a href="#doc-${r.id}"><span class="dot" style="display:inline-block;background:${CATS[r.c].c};margin-right:6px"></span>${esc(r.t)}</a>`).join("")}</div>`;
   const body=document.getElementById("body");
   if(it.s===2){
-    try{const r=await fetch(docUrl(it.id));if(!r.ok)throw 0;body.innerHTML=await r.text();tintDoc(body,C);smart(body);Lector.abrir(it.id,body,{ancla:!!anc});setupPdf(it);if(anc){const t=[...body.querySelectorAll("h2,h3")].find(x=>mslug(x.dataset.es||x.textContent)===anc);if(t){setTimeout(()=>{Lector.ir(t,false);t.classList.add("flash")},80);setTimeout(()=>Lector.ir(t),900)}}}
+    try{const r=await fetch(docUrl(it.id));if(!r.ok)throw 0;body.innerHTML=await r.text();tintDoc(body,C);smart(body);Lector.abrir(it.id,body,{ancla:!!anc});Niveles.lectura(it,body,byId);setupPdf(it);if(anc){const t=[...body.querySelectorAll("h2,h3")].find(x=>mslug(x.dataset.es||x.textContent)===anc);if(t){setTimeout(()=>{Lector.ir(t,false);t.classList.add("flash")},80);setTimeout(()=>Lector.ir(t),900)}}}
     catch(_){body.innerHTML=`<div class="soon"><h2>No se ha podido cargar</h2><p>Vuelve a intentarlo en un momento.</p></div>`}
   } else {
     body.innerHTML=`<div class="soon"><h2>${it.s===1?"En preparación":"Próximamente"}</h2><p>Este documento aún no está escrito. Forma parte de la época <b>${esc(e.n)}</b>, en el apartado <b>${C.n}</b>.</p></div>`;
@@ -2704,7 +2793,7 @@ const qcore=s=>qnorm(s).split(" ").filter(w=>w&&!QSTOP.has(w)).join(" ");
 const qlev=(a,b)=>{const m=a.length,n=b.length;if(Math.abs(m-n)>3)return 9;let p=[...Array(n+1).keys()];for(let i=1;i<=m;i++){const c=[i];for(let j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]};
 const qyr=y=>y<0?`${(-y).toLocaleString("es-ES")} a. C.`:`${y}`;
 const qage=y=>QAGES.find(a=>y>=a[2]&&y<a[3]);
-const qcfg=()=>{let c={};try{c=JSON.parse(localStorage.getItem(QEC)||"{}")}catch(_){}return Object.assign({m:"clasico",d:2,ep:[],zo:[],r:"opc"},c)};
+const qcfg=()=>{let c={};try{c=JSON.parse(localStorage.getItem(QEC)||"{}")}catch(_){}return Object.assign({m:"clasico",d:2,ep:[],zo:[],r:"opc",xp:1},c)};
 const qsaveCfg=c=>{try{localStorage.setItem(QEC,JSON.stringify(c))}catch(_){}};
 const qrec=()=>{try{return JSON.parse(localStorage.getItem(QEK)||"{}")}catch(_){return{}}};
 const qsaveRec=(m,score)=>{const R=qrec();R.tot=(R.tot||0)+score;R.p=(R.p||0)+1;const k="b_"+m,nw=score>(R[k]||0);if(nw)R[k]=score;try{localStorage.setItem(QEK,JSON.stringify(R))}catch(_){}return nw};
@@ -2765,6 +2854,7 @@ function qconfig(){
   <div class="qe-blk"><h3>Época histórica <small>puedes elegir varias</small></h3><div class="qe-chips" id="qep"><button class="qe-chip${c.ep.length?"":" on"}" data-ep="">Todas las épocas</button>${QAGES.map(([k,n])=>`<button class="qe-chip${c.ep.includes(k)?" on":""}" data-ep="${k}">${n}</button>`).join("")}</div></div>
   <div class="qe-blk"><h3>Zona geográfica <small>puedes elegir varias</small></h3><div class="qe-chips" id="qzo"><button class="qe-chip${c.zo.length?"":" on"}" data-zo="">Todo el mundo</button>${QZON.map(([k,n])=>`<button class="qe-chip${c.zo.includes(k)?" on":""}" data-zo="${k}">${n}</button>`).join("")}</div></div>
   <div class="qe-blk"><h3>Cómo responder</h3><div class="qe-chips" id="qresp"><button class="qe-chip${c.r==="opc"?" on":""}" data-r="opc">Elegir entre opciones</button><button class="qe-chip${c.r==="esc"?" on":""}" data-r="esc">Escribir el nombre</button></div></div>
+  <div class="qe-blk"><h3>Experiencia</h3><div class="qe-chips" id="qxp"><button class="qe-chip" data-x="1">Puntuación</button><button class="qe-chip" data-x="0">Práctica</button></div><p class="qe-note" id="qxn"></p></div>
   <div class="qe-sum"><div><small>Configuración seleccionada</small><b id="qsum"></b><span id="qcnt"></span></div><div class="qe-go"><button class="qe-btn sec" id="qazar">Al azar en general</button><button class="qe-btn" id="qplay">Jugar →</button></div></div></div>
   <p class="qe-src">Fronteras: <a href="https://github.com/aourednik/historical-basemaps" target="_blank" rel="noopener">historical-basemaps</a> (A. Ourednik y colaboradores, GPL-3.0), simplificadas. Son aproximadas, sobre todo en la Antigüedad.</p></div>`;
   const paint=()=>{app.querySelectorAll(".qe-mode").forEach(b=>b.classList.toggle("on",b.dataset.m===c.m));
@@ -2772,6 +2862,8 @@ function qconfig(){
     app.querySelectorAll("#qep .qe-chip").forEach(b=>b.classList.toggle("on",b.dataset.ep?c.ep.includes(b.dataset.ep):!c.ep.length));
     app.querySelectorAll("#qzo .qe-chip").forEach(b=>b.classList.toggle("on",b.dataset.zo?c.zo.includes(b.dataset.zo):!c.zo.length));
     app.querySelectorAll("#qresp .qe-chip").forEach(b=>{b.classList.toggle("on",(c.m==="experto"?"esc":c.r)===b.dataset.r);b.disabled=c.m==="experto"});
+    app.querySelectorAll("#qxp .qe-chip").forEach(b=>{const on=(c.m==="entreno"?0:c.xp)==b.dataset.x;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);b.disabled=c.m==="entreno"});
+    document.getElementById("qxn").textContent=c.m==="entreno"?"El entrenamiento es siempre práctica: no da ni quita experiencia.":c.xp?"Los aciertos dan experiencia y los errores la quitan. Si dejas la partida a medias, cuenta lo que hayas respondido.":"Juegas sin ganar ni perder experiencia.";
     document.getElementById("qdn").textContent=c.d?QDIF.find(d=>d[0]===c.d)[2]:"";
     const{P,w}=qpool(c),n=P.length;document.getElementById("qsum").textContent=qdesc(c);
     document.getElementById("qcnt").textContent=n?`${n} territorios disponibles${w?". "+w:""}`:"No hay territorios con esta combinación: prueba otra época o zona.";
@@ -2782,6 +2874,7 @@ function qconfig(){
   app.querySelectorAll("#qep .qe-chip").forEach(b=>b.onclick=()=>{c.ep=tog(c.ep,b.dataset.ep,QAGES.length);paint()});
   app.querySelectorAll("#qzo .qe-chip").forEach(b=>b.onclick=()=>{c.zo=tog(c.zo,b.dataset.zo,QZON.length);paint()});
   app.querySelectorAll("#qresp .qe-chip").forEach(b=>b.onclick=()=>{c.r=b.dataset.r;paint()});
+  app.querySelectorAll("#qxp .qe-chip").forEach(b=>b.onclick=()=>{c.xp=+b.dataset.x;paint()});
   document.getElementById("qplay").onclick=()=>qplay(c);
   document.getElementById("qazar").onclick=()=>qplay(Object.assign({},c,{d:0,ep:[],zo:[],azar:1}));
   paint();
@@ -2833,7 +2926,7 @@ function qMap(cv,o){
 async function qplay(c){
   const{P}=qpool(c);if(!P.length)return qconfig();
   const M=c.m,write=M==="experto"||c.r==="esc",N=M==="clasico"||M==="experto"?10:1e9;
-  let r=0,pts=0,ok=0,lives=3,t0=0,tEnd=M==="crono"?0:null,hist=[],busy=false,cur=null,timer=null;const used=[];
+  let r=0,pts=0,ok=0,lives=3,t0=0,tEnd=M==="crono"?0:null,hist=[],busy=false,cur=null,timer=null;const used=[],XPJ=M!=="entreno"&&c.xp?Niveles.partida("quienes"):null;
   document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-gh"><a class="qe-back" href="#juegos/quienes" id="qback">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div><div class="qe-sc" id="qsc"></div></section>
   <div class="qe-play"><div class="qe-mapw"><canvas id="qcv"></canvas><div class="qe-zm"><button id="qzi" title="Acercar">+</button><button id="qzo2" title="Alejar">−</button></div><div class="qe-yr" id="qyr"></div><div class="qe-load" id="qld">Cargando mapa…</div></div>
   <div class="qe-side"><h2 class="qe-q">¿Quién es el territorio <em>resaltado</em>?</h2><p class="qe-sub" id="qsub"></p><div id="qans"></div><div class="qe-exp" id="qx" hidden></div><div class="qe-row" id="qnr" hidden><button class="qe-btn" id="qnx">Siguiente →</button>${M==="entreno"?'<button class="qe-btn sec" id="qfin">Terminar</button>':""}</div></div></div></div>`;
@@ -2843,11 +2936,11 @@ async function qplay(c){
   const sc=()=>{const L=[];if(M==="clasico"||M==="experto")L.push(["Mapa",`${Math.min(r,N)}/${N}`]);if(M==="superv")L.push(["Vidas",`<i class="qe-lives">${"♥".repeat(lives)}<i style="opacity:.25">${"♥".repeat(3-lives)}</i></i>`]);
     if(M==="crono")L.push(["Tiempo",`${Math.max(0,Math.ceil((tEnd-performance.now())/1000))} s`]);L.push(["Aciertos",`${ok}${M==="entreno"?"/"+r:""}`]);if(M!=="entreno")L.push(["Puntos",pts.toLocaleString("es-ES"),"pt"]);
     document.getElementById("qsc").innerHTML=L.map(([l,v,k])=>`<span class="${k||""}">${l} <b>${v}</b></span>`).join("")};
-  const finish=()=>{clearInterval(timer);if(M==="entreno")return qconfig();const nw=qsaveRec(M,pts),R=qrec();
-    document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-gh"><a class="qe-back" href="#juegos/quienes" id="qback2">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div></section><div class="qe-end"><div class="big">${pts.toLocaleString("es-ES")}<small> puntos</small></div>${nw?'<div class="nr">¡Nuevo récord!</div>':""}<h2>${ok} acierto${ok===1?"":"s"} de ${hist.length}</h2><p>Récord en ${esc(QMOD.find(m=>m[0]===M)[1])}: <b>${(R["b_"+M]||0).toLocaleString("es-ES")}</b> · Puntos acumulados: <b>${(R.tot||0).toLocaleString("es-ES")}</b></p><div class="qe-row" style="justify-content:center"><button class="qe-btn" id="qag">Jugar otra vez</button><button class="qe-btn sec" id="qcf">Cambiar configuración</button></div>
+  const finish=()=>{clearInterval(timer);if(M==="entreno")return qconfig();const nw=qsaveRec(M,pts),R=qrec(),xpr=XPJ&&XPJ.fin(true);
+    document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-gh"><a class="qe-back" href="#juegos/quienes" id="qback2">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div></section><div class="qe-end"><div class="big">${pts.toLocaleString("es-ES")}<small> puntos</small></div>${nw?'<div class="nr">¡Nuevo récord!</div>':""}<h2>${ok} acierto${ok===1?"":"s"} de ${hist.length}</h2><p>Récord en ${esc(QMOD.find(m=>m[0]===M)[1])}: <b>${(R["b_"+M]||0).toLocaleString("es-ES")}</b> · Puntos acumulados: <b>${(R.tot||0).toLocaleString("es-ES")}</b></p>${XPJ?Niveles.resultado(xpr):""}<div class="qe-row" style="justify-content:center"><button class="qe-btn" id="qag">Jugar otra vez</button><button class="qe-btn sec" id="qcf">Cambiar configuración</button></div>
     <ol class="qe-hist">${hist.map(h=>`<li class="${h.ok?"ok":"ko"}"><b>${esc(h.n)}</b><span>mapa del año ${esc(qyr(h.y))}</span>${h.ok?"":h.g?`<small>Respondiste: ${esc(h.g)}</small>`:"<small>Sin respuesta</small>"}</li>`).join("")}</ol></div></div>`;
     document.getElementById("qag").onclick=()=>qplay(c);document.getElementById("qback2").onclick=e=>{e.preventDefault();qconfig()};document.getElementById("qcf").onclick=qconfig;window.scrollTo({top:0,behavior:"smooth"})};
-  const pick=()=>{let x,t=0;do{x=P[Math.floor(Math.random()*P.length)];t++}while(used.includes(x.e.i)&&t<80);used.push(x.e.i);if(used.length>Math.min(40,P.length-1))used.shift();const s=x.s[Math.floor(Math.random()*x.s.length)];return{e:qen(x.e.i,QE.Y[s]),s}};
+  const pick=()=>{let x,t=0;/* en modo Puntuación salen antes los territorios que aún pueden sumar */const nue=XPJ?P.filter(x=>!XPJ.repetida(x.e.i)&&!used.includes(x.e.i)):[],Q=nue.length?nue:P;do{x=Q[Math.floor(Math.random()*Q.length)];t++}while(used.includes(x.e.i)&&t<80);used.push(x.e.i);if(used.length>Math.min(40,P.length-1))used.shift();const s=x.s[Math.floor(Math.random()*x.s.length)];return{e:qen(x.e.i,QE.Y[s]),s}};
   const next=async()=>{if(busy)return;if(M==="crono"&&tEnd&&performance.now()>=tEnd)return finish();if(r>=N||(M==="superv"&&lives<=0))return finish();
     busy=true;r++;ex.hidden=true;nr.hidden=true;ans.innerHTML="";document.getElementById("qld").hidden=false;
     let q=pick(),snap;try{snap=await qsnap(q.s)}catch(_){document.getElementById("qld").textContent="No se pudo cargar el mapa.";return}
@@ -2868,14 +2961,14 @@ async function qplay(c){
   const match=(g,e)=>{const n=qnorm(g);if(!n)return false;const C=qcore(g);return[e.n,...e.a,...(e.en||[])].some(a=>{const an=qnorm(a),ac=qcore(a);if(n===an||(C&&C===ac))return true;const L=Math.max(ac.length,1);return C.length>=4&&qlev(C,ac)<=(L>=10?2:L>=6?1:0)})};
   const answer=(g,btn)=>{if(!cur||busy||!nr.hidden)return;const e=cur.e,good=match(g,e),secs=(performance.now()-t0)/1000;
     let s=0;if(good){ok++;s=Math.round(100*QMUL[e.t]*(write?2:1)+(M!=="entreno"?Math.max(0,50-Math.floor(secs*5)):0));if(M!=="entreno")pts+=s}else if(M==="superv")lives--;
-    hist.push({n:e.n,y:cur.y,ok:good,g});map.reveal(e.n,good);
+    hist.push({n:e.n,y:cur.y,ok:good,g});if(XPJ)XPJ.responde(e.i,e.t,good);map.reveal(e.n,good);
     ans.querySelectorAll(".qe-opt").forEach(b=>{b.disabled=true;b.classList.add(b.dataset.n===e.n?"ok":b===btn?"ko":"dim")});ans.querySelectorAll("input,#qok,#qsk").forEach(x=>x.disabled=true);
     const pub=JGdoc(e);ex.hidden=false;
     ex.innerHTML=`<b class="${good?"ok":"ko"}">${good?(M==="entreno"?"¡Correcto!":`¡Correcto! +${s} puntos`):g?"No es esa.":"Era…"}</b> <b>${esc(e.n)}</b> · mapa del año ${esc(qyr(cur.y))}<br><span class="qe-dl">Dificultad: ${esc(QDIF[e.t-1][1])}</span>${e.a.length?`<br><small>También llamado: ${esc(e.a.slice(0,4).join(", "))}</small>`:""}${pub?` <a href="#doc-${pub}" target="_blank" rel="noopener">Leer su documento →</a>`:""}`;
     nr.hidden=false;const nb=document.getElementById("qnx");nb.focus({preventScroll:true});nb.textContent=(r>=N||(M==="superv"&&lives<=0)||(M==="crono"&&performance.now()>=tEnd))?"Ver resultado →":"Siguiente →";sc();
     if(M==="crono"&&good)setTimeout(()=>{if(!nr.hidden&&document.getElementById("qnx"))next()},900)};
   document.getElementById("qnx").onclick=next;const fin=document.getElementById("qfin");if(fin)fin.onclick=finish;
-  document.getElementById("qback").onclick=e=>{e.preventDefault();clearInterval(timer);qconfig()};
+  document.getElementById("qback").onclick=e=>{e.preventDefault();clearInterval(timer);if(XPJ)XPJ.fin(false);qconfig()};
   next();
 }
 const jshQ=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};

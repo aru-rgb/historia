@@ -15,7 +15,7 @@ const CLAVE = "historia-campanas", leer = n => JSON.parse(fs.readFileSync(path.j
 (async () => {
   await new Promise(r => srv.listen(0, r)); const base = `http://localhost:${srv.address().port}/`, b = await chromium.launch();
   const vigila = p => p.on("pageerror", e => mal.push("error de la página: " + e.message));
-  const abrir = async (o = {}) => { const cx = await b.newContext({viewport: {width: 1366, height: 850}, locale: "es-ES", ...o}), p = await cx.newPage(); vigila(p); return p; };
+  const abrir = async (o = {}) => { const cx = await b.newContext({viewport: {width: 1366, height: 850}, locale: "es-ES", ...o}), p = await cx.newPage(); vigila(p); await p.addLocatorHandler(p.locator(".nv-as[open]"), () => p.click(".nv-as [data-cerrar]")); return p; };
   const ir = async (p, h, s) => { await p.goto("about:blank"); await p.goto(base + h); await p.waitForSelector(s); };
   const foto = async (p, n, o) => { if (salida) { await p.waitForTimeout(500); await p.screenshot({path: path.join(salida, n + ".png"), ...o}); } };
   const dat = (p, id) => p.evaluate(([k, id]) => (JSON.parse(localStorage.getItem(k)) || {})[id], [CLAVE, id]);
