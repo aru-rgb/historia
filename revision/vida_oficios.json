@@ -100,5 +100,25 @@
   "coste_usd": 0.0789,
   "fecha": "2026-12-22T15:27:05Z",
   "kb": 678.1
+ },
+ "taller-de-armas-de-cobre": {
+  "estado": "pendiente",
+  "titulo": "Un taller de armas de cobre y bronce",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/vida-oficios/taller-de-armas-de-cobre.webp",
+  "mini": "img/vida-oficios/taller-de-armas-de-cobre-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "cercana",
+  "prompt_sha": "143688525ad6d4e0",
+  "coste_usd": 0.081,
+  "fecha": "2026-12-22T15:28:05Z",
+  "kb": 687.8
  }
 }

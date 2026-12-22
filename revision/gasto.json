@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 9.0791,
-   "imagenes": 128
+   "usd": 9.1601,
+   "imagenes": 129
   }
  },
  "historial": [
@@ -2644,6 +2644,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3233
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-22T15:28:05Z",
+   "perfil": "vida_oficios",
+   "id": "taller-de-armas-de-cobre",
+   "usd": 0.081,
+   "usage": {
+    "input_tokens": 1140,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 1140
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3651
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
