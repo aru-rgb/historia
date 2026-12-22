@@ -57,3 +57,11 @@ Cambiados en `ficha.json` y en `docs/sumer.html`.
 |---|---|---|---|
 | 4.2 | *Amargi* aparece por primera vez en las reformas de Urukagina | Ya la había usado Enmetena décadas antes | Inscripciones de Enmetena (RIME 1.09.05) |
 | 6.7 | De Umma solo se conoce la versión de Lugalzagesi | Se añade el vaso del Museo Británico con la frontera descrita desde Umma | Museo Británico, 1989,0516.1 |
+
+## 22-12-2026 · La muerte de Ur-Nammu
+
+Cambiado en `ficha.json` y en `docs/sumer.html`.
+
+| Apartado | Decía | Dice ahora | Fuente |
+|---|---|---|---|
+| 4.5 | Un poema posterior cuenta que murió en una batalla | El poema llora su muerte y su entierro; la muerte en combate es una interpretación de un texto dañado | *La muerte de Ur-Namma*, ETCSL 2.4.1.1 |
