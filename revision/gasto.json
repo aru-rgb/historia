@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 9.9364,
-   "imagenes": 142
+   "usd": 10.0175,
+   "imagenes": 143
   }
  },
  "historial": [
@@ -2966,6 +2966,29 @@
      "text_tokens": 0
     },
     "total_tokens": 2228
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": true,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-22T15:45:17Z",
+   "perfil": "rel_rituales",
+   "id": "procesion-de-nanna-en-barca",
+   "usd": 0.0811,
+   "usage": {
+    "input_tokens": 1146,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 1146
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3657
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
