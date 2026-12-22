@@ -140,5 +140,25 @@
   "coste_usd": 0.048,
   "fecha": "2026-12-22T15:32:36Z",
   "kb": 578.8
+ },
+ "partida-hacia-marhashi": {
+  "estado": "pendiente",
+  "titulo": "Una hija de Shulgi parte hacia Marhashi",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/esc-politica/partida-hacia-marhashi.webp",
+  "mini": "img/esc-politica/partida-hacia-marhashi-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "tres-cuartos",
+  "prompt_sha": "b352c8cdcb0bd2f7",
+  "coste_usd": 0.0479,
+  "fecha": "2026-12-22T15:33:24Z",
+  "kb": 574.1
  }
 }
