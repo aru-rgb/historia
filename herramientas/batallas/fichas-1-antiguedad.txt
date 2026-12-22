@@ -9,7 +9,7 @@ batalla-de-ur-sargon|Conquistas de Sargón de Acad|Acad|Sargón|Ur||1|Se conoce 
 batalla-de-terqa-ebla-contra-mari|Guerra entre Ebla y Mari|Ebla|Ibbi-Sipish|Mari|Hidar|1|
 toma-de-mari-y-ebla-por-sargon|Conquistas de Sargón de Acad|Acad|Sargón|Mari + Ebla||1|Sargón afirma que Dagan le entregó la región. Se discute si la destrucción de Ebla fue obra suya, de Naram-Sin o de Mari.
 batalla-de-abidos-tebas-contra-heracleopolis|Guerra entre Tebas y Heracleópolis|Tebas (Egipto)||Heracleópolis||0|
-caida-de-ur|Caída de la Tercera Dinastía de Ur|Elam + Shimashki|Kindattu|Ur|Ibbi-Sin|1|
+caida-de-ur|Caída de la Tercera Dinastía de Ur|Elam + Shimashki|Kindattu|Ur|Ibbi-Sin|1|La cuentan dos lamentos sumerios compuestos después, en los que la ciudad cae por decisión de los dioses.
 captura-de-ibbi-sin|Caída de la Tercera Dinastía de Ur|Elam + Shimashki|Kindattu|Ur|Ibbi-Sin|1|=caida-de-ur
 saqueo-de-ur-por-los-elamitas-y-shimashki|Caída de la Tercera Dinastía de Ur|Elam + Shimashki|Kindattu|Ur|Ibbi-Sin|1|=caida-de-ur
 invasion-elamita-de-ur|Caída de la Tercera Dinastía de Ur|Elam + Shimashki|Kindattu|Ur|Ibbi-Sin|1|=caida-de-ur
