@@ -1,0 +1,28 @@
+# Niveles, rangos y experiencia
+
+Puntos 20 a 25 del plan (prioridad 6). `niveles.js` tiene las reglas, el guardado y las pantallas; se ve en `#lotuyo/nivel`.
+
+**Se guarda en el navegador**, porque las cuentas están aplazadas. Quien sepa tocar los datos del navegador puede cambiar su experiencia. Es aceptable mientras no dé acceso a nada; el punto 29 (validarlo en servidor) sigue pendiente.
+
+## Cómo funciona
+
+- Todo movimiento pasa por `aplicar(clave, xp, …)`. La clave dice de dónde sale y nunca suma dos veces.
+- El nivel no se guarda: sale de la experiencia, que nunca baja del mínimo del rango.
+- **Lectura**: el texto se divide en párrafos. Cada segundo cuentan como leídas, como mucho, 400 palabras por minuto de lo que está a la vista. Se da por leído al 90 %. No cuentan glosario, relacionados ni fuentes.
+- **Juegos**: lo respondido se guarda al momento; salir o recargar cuenta lo respondido. Un acierto no vuelve a sumar hasta pasados 7 días. Partida perfecta: 10 aciertos nuevos o más, sin fallos.
+- **Campaña**: la experiencia de las preguntas se suma al cerrar cada etapa. El premio, una vez; el de no sufrir retiradas, otra vez aparte.
+- **Civilización completa**: solo las que tienen lista en `civilizaciones.json`.
+
+## Al publicar un documento
+
+Añadir su id a su civilización en `civilizaciones.json`. `node herramientas/niveles/comprobar_niveles.js` avisa si falta alguno.
+Los documentos de las enciclopedias dan 35: al abrirlos, llamar a `Niveles.lectura(it, body, byId, "especializado")`.
+
+## Escudos
+
+`escudos/{96,256,512}/<nivel>.webp`, versión 3 aprobada por Adrià. Originales y taller en la carpeta del proyecto, `escudos-rango/`.
+El 21 (fundador) no se sube a este repositorio, que es público: lo dará el servidor.
+
+## Decidido aquí, sin confirmar por Adrià
+
+400 palabras por minuto y 90 %; 7 días entre aciertos repetidos; Experto cuenta como Difícil; dejar una partida cuenta lo respondido; una etapa de campaña sin fallos no es «partida perfecta».

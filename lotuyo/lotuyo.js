@@ -1,9 +1,9 @@
 /* «Lo tuyo» (#lotuyo): resumen, historial de lectura, colecciones, progreso y datos. Punto 19 del plan.
    Sin cuentas todavía: todo está en este navegador y pasa por Datos. Cuando haya servidor, solo cambia Datos
-   (servidor/LEEME.md dice a qué tabla va cada cosa). Las campañas las guarda y comprueba campana/campana.js. Nivel, escudo, logros y objetivos llegan con las prioridades 6 y 7. */
+   (servidor/LEEME.md dice a qué tabla va cada cosa). Las campañas las guarda y comprueba campana/campana.js, y el nivel y la experiencia, niveles/niveles.js. Logros y objetivos llegan con la prioridad 7. */
 (function () {
 "use strict";
-const CLAVES = {favoritos: "historia-favoritos", colecciones: "historia-colecciones", lecturas: "historia-lectura", historial: "historia-historial", juego: "historia-quienes", campanas: "historia-campanas"};
+const CLAVES = {favoritos: "historia-favoritos", colecciones: "historia-colecciones", lecturas: "historia-lectura", historial: "historia-historial", juego: "historia-quienes", campanas: "historia-campanas", xp: "historia-xp", xplectura: "historia-xp-lectura"};
 const LIM = {colecciones: 100, docs: 1000, nombre: 60}, ID = /^[a-z0-9][a-z0-9-]{0,119}$/, MB = 2e6;
 const T = s => window.i18nT ? window.i18nT(s) : s;
 const esObj = x => !!x && typeof x === "object" && !Array.isArray(x);
@@ -22,7 +22,7 @@ const Datos = {
     Object.entries(n.historial).forEach(([id, h]) => { H[id] = juntar(H[id], h); });
     Object.entries(n.juego).forEach(([k, v]) => { J[k] = Math.max(J[k] || 0, v); });
     n.colecciones.forEach(x => { const y = C.find(c => c.id === x.id); if (y) y.docs = [...new Set([...y.docs, ...x.docs])].slice(0, LIM.docs); else if (C.length < LIM.colecciones) C.push(x); });
-    return [["favoritos", [...new Set([...this.leer("favoritos"), ...n.favoritos])]], ["lecturas", L], ["historial", H], ["juego", J], ["colecciones", C], ["campanas", window.Campana.unir(this.leer("campanas"), n.campanas)]].map(([k, v]) => this.poner(k, v)).every(Boolean);
+    return [["favoritos", [...new Set([...this.leer("favoritos"), ...n.favoritos])]], ["lecturas", L], ["historial", H], ["juego", J], ["colecciones", C], ["campanas", window.Campana.unir(this.leer("campanas"), n.campanas)], ["xp", window.Niveles.unir(this.leer("xp"), n.xp)], ["xplectura", window.Niveles.unirLect(this.leer("xplectura"), n.xplectura)]].map(([k, v]) => this.poner(k, v)).every(Boolean);
   },
 };
 const juntar = (a, b) => !a ? b : {a: Math.min(a.a, b.a), t: Math.max(a.t, b.t), m: Math.max(a.m, b.m), ...(a.fin || b.fin ? {fin: Math.min(a.fin || Infinity, b.fin || Infinity)} : {})};
@@ -32,7 +32,7 @@ function limpiar(d) {
   const mapa = (o, f) => { const r = {}; if (esObj(o)) Object.entries(o).forEach(([id, v]) => { const x = ID.test(id) && esObj(v) ? f(v) : null; if (x) r[id] = x; }); return r; };
   const juego = {}; if (esObj(d.juego)) Object.entries(d.juego).forEach(([k, v]) => { if (/^(tot|p|b_[a-z]{1,20})$/.test(k) && num(v, 0, 1e9) !== null) juego[k] = num(v, 0, 1e9); });
   return {
-    favoritos: ids(d.favoritos), juego, campanas: window.Campana.limpiar(d.campanas),
+    favoritos: ids(d.favoritos), juego, campanas: window.Campana.limpiar(d.campanas), xp: window.Niveles.limpiar(d.xp), xplectura: window.Niveles.limpiarLect(d.xplectura),
     lecturas: mapa(d.lecturas, m => { const i = num(m.i, 0, 9999), f = num(m.f, 0, 1), p = num(m.p, 0, 100), t = fecha(m.t); return [i, f, p, t].includes(null) ? null : {i, s: String(m.s || "").slice(0, 60), n: String(m.n || "").slice(0, 200), f, p, t}; }),
     historial: mapa(d.historial, h => { const a = fecha(h.a), t = fecha(h.t), m = num(h.m, 0, 100), fin = fecha(h.fin); return [a, t, m].includes(null) ? null : {a, t, m, ...(fin ? {fin} : {})}; }),
     colecciones: (Array.isArray(d.colecciones) ? d.colecciones : []).filter(c => esObj(c) && ID.test(c.id) && typeof c.n === "string" && c.n.trim()).slice(0, LIM.colecciones).map(c => ({id: c.id, n: c.n.trim().slice(0, LIM.nombre), t: fecha(c.t) || ahora, docs: ids(c.docs).slice(0, LIM.docs)})),
@@ -77,10 +77,10 @@ function ventana(doc) {
 document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-colec]"); if (b) { origen = b; ventana(b.dataset.colec); } });
 
 /* ---------- Página ---------- */
-const SEC = [["", "Resumen"], ["historial", "Historial"], ["colecciones", "Colecciones"], ["progreso", "Mi progreso"], ["datos", "Tus datos"]];
+const SEC = [["", "Resumen"], ["nivel", "Nivel y rangos"], ["historial", "Historial"], ["colecciones", "Colecciones"], ["progreso", "Mi progreso"], ["datos", "Tus datos"]];
 function pagina(h, X) {
   const {app, esc, byId, CATS, D} = X, [, sec = "", sub = ""] = h.split("/"), act = SEC.some(s => s[0] === sec) ? sec : "";
-  const H = Datos.leer("historial"), leidos = Object.entries(H).filter(([id, m]) => byId[id] && esObj(m)).sort((a, b) => b[1].t - a[1].t), fin = new Set(leidos.filter(x => x[1].fin).map(x => x[0]));
+  const H = Datos.leer("historial"), leidos = Object.entries(H).filter(([id, m]) => byId[id] && esObj(m)).sort((a, b) => b[1].t - a[1].t), fin = new Set(leidos.filter(x => x[1].fin).map(x => x[0])), leido = window.Niveles.leidos(), nLeidos = D.items.filter(x => leido(x.id)).length;
   const idioma = document.documentElement.lang || "es", dia = t => new Date(t).toLocaleDateString(idioma, {day: "numeric", month: "long", year: "numeric"});
   const n = v => v.toLocaleString(idioma);
   const fila = (id, der, quitar = "") => { const x = byId[id], C = CATS[x.c]; return `<div class="favrow${quitar ? "" : " sin"}"><a class="bitem${x.s === 2 ? " pub" : ""}" href="#doc-${id}" style="--c:${C.c}"><span class="ct">${esc(C.n)}</span><b>${esc(x.t)}</b><small>${esc(D.epochs[x.e].n)}</small><span class="bst">${der || (x.s === 2 ? "Leer →" : "Ver ficha →")}</span></a>${quitar}</div>`; };
@@ -89,13 +89,14 @@ function pagina(h, X) {
   const V = {
     ""() {
       const F = Datos.leer("favoritos").filter(id => byId[id]), C = Col.todas(), J = Datos.leer("juego");
-      const casillas = [[leidos.length, "Documentos empezados", "#lotuyo/historial"], [fin.size, "Documentos terminados", "#lotuyo/historial"], [F.length, "Favoritos", "#favoritos"], [C.length, "Colecciones", "#lotuyo/colecciones"], [J.p || 0, "Partidas jugadas", "#juegos"], [J.tot || 0, "Puntos en los juegos", "#juegos"]];
-      return `<div class="ty-n">${casillas.map(([v, t, a]) => `<a href="${a}"><b data-noi18n>${n(v)}</b><span>${t}</span></a>`).join("")}</div>
+      const casillas = [[leidos.length, "Documentos empezados", "#lotuyo/historial"], [nLeidos, "Documentos leídos", "#lotuyo/historial"], [F.length, "Favoritos", "#favoritos"], [C.length, "Colecciones", "#lotuyo/colecciones"], [J.p || 0, "Partidas jugadas", "#juegos"], [J.tot || 0, "Puntos en los juegos", "#juegos"]];
+      return `${window.Niveles.tarjeta(true)}<div class="ty-n">${casillas.map(([v, t, a]) => `<a href="${a}"><b data-noi18n>${n(v)}</b><span>${t}</span></a>`).join("")}</div>
       ${window.Lector.seguir(byId, CATS, esc) || (leidos.length ? "" : nada('Empieza a leer un documento y aquí verás por dónde vas. <a href="#doc-sumer">Leer la civilización sumeria →</a>'))}
       ${F.length ? `<h2 class="ty-h">Últimos favoritos</h2><div class="bres">${F.slice(-4).reverse().map(id => fila(id)).join("")}</div>${F.length > 4 ? `<p><a class="ty-m" href="#favoritos">Ver todos los favoritos →</a></p>` : ""}` : ""}`;
     },
+    nivel: () => window.Niveles.pagina(byId),
     historial() {
-      return leidos.length ? `<div class="bres">${leidos.map(([id, m]) => fila(id, m.fin ? "Terminado" : `<span data-noi18n>${Math.max(1, Math.round(m.m))} %</span>`) + `<p class="ty-d"><span>Última lectura:</span> <span data-noi18n>${esc(dia(m.t))}</span></p>`).join("")}</div>`
+      return leidos.length ? `<div class="bres">${leidos.map(([id, m]) => fila(id, leido(id) ? "Leído" : fin.has(id) ? "Llegaste al final" : `<span data-noi18n>${Math.max(1, Math.round(m.m))} %</span>`) + `<p class="ty-d"><span>Última lectura:</span> <span data-noi18n>${esc(dia(m.t))}</span></p>`).join("")}</div>`
         : nada("Todavía no has leído ningún documento. Los que abras y leas aparecerán aquí con su fecha.");
     },
     colecciones() {
@@ -107,15 +108,13 @@ function pagina(h, X) {
     },
     progreso() {
       // solo cuentan los documentos publicados: el porcentaje no baja por lo que aún no está escrito
-      const civ = D.items.filter(x => x.c === "civ" && x.s === 2).map(x => [x, [...new Set([x.id, ...(x.r || [])])].filter(id => byId[id] && byId[id].s === 2)]);
-      return `<p class="bsub">Cuántos documentos publicados de cada civilización has leído hasta el final. Al publicarse más, se suman aquí.</p><div class="sg">${civ.map(([x, L]) => { const v = L.filter(id => fin.has(id)).length, p = Math.round(v * 100 / L.length);
-        return `<a href="#doc-${x.id}" style="--c:${CATS.civ.c}"><b>${esc(x.t)}</b><span><span data-noi18n>${v} / ${L.length} · ${p} %</span></span><div class="bar"><i style="width:${p}%;background:${CATS.civ.c}"></i></div></a>`; }).join("")}</div><p><a class="ty-m" href="#progreso">Ver cuánto hay escrito de la colección →</a></p><h2 class="ty-h">Campañas</h2><div class="sg" id="tycamp"></div>`;
+      return `<p class="bsub">Cuántos documentos publicados de cada civilización has leído enteros. Al publicarse más, se suman aquí.</p><div class="sg" id="tyciv"></div><p><a class="ty-m" href="#progreso">Ver cuánto hay escrito de la colección →</a></p><h2 class="ty-h">Campañas</h2><div class="sg" id="tycamp"></div>`;
     },
     datos() {
       return `<p class="bsub">Aún no hay cuentas. Tu historial, tus favoritos y tus colecciones se guardan solo en este navegador y nadie más los ve. Si borras los datos del navegador, se pierden.</p>
       <div class="ty-b"><h2 class="ty-h">Copia de seguridad</h2><p>Descarga un archivo con todo lo tuyo. Sirve para recuperarlo o para llevarlo a otro ordenador o al móvil.</p><button class="btn" id="tycopia">Descargar mi copia</button></div>
       <div class="ty-b"><h2 class="ty-h">Recuperar una copia</h2><p>Lo del archivo se suma a lo que ya tienes aquí. No se borra nada.</p><button class="btn ghost" id="tysube">Elegir el archivo</button><input type="file" id="tyarch" accept=".json,application/json" hidden></div>
-      <div class="ty-b"><h2 class="ty-h">Borrar todo</h2><p>Elimina de este navegador el historial, los favoritos, las colecciones, las campañas y los récords de los juegos. No se puede deshacer.</p><button class="btn ghost ty-r" id="tyborra" data-dos="¿Seguro? Borrar todo">Borrar todo lo mío</button></div><p class="ty-ok" role="status"></p>`;
+      <div class="ty-b"><h2 class="ty-h">Borrar todo</h2><p>Elimina de este navegador el historial, los favoritos, las colecciones, las campañas, los récords de los juegos, el nivel y la experiencia. No se puede deshacer.</p><button class="btn ghost ty-r" id="tyborra" data-dos="¿Seguro? Borrar todo">Borrar todo lo mío</button></div><p class="ty-ok" role="status"></p>`;
     },
   };
   app.innerHTML = `<section class="bsq ty"><h1 class="sec">Lo tuyo</h1><div class="ty-t" role="navigation" aria-label="Lo tuyo">${SEC.map(([k, t]) => `<a href="#lotuyo${k ? "/" + k : ""}"${k === act ? ' class="on" aria-current="page"' : ""}>${t}</a>`).join("")}</div>${V[act]()}</section>`;
@@ -127,6 +126,9 @@ function pagina(h, X) {
     if (!v) return aviso(".ty-mal", "Escribe un nombre."); if (Col.todas().some(c => c.id !== sub && c.n.toLowerCase() === v.toLowerCase())) return aviso(".ty-mal", "Ya tienes una colección con ese nombre.");
     Col.cambiar(sub, c => { c.n = v; }); aviso(".ty-mal", ""); const b = nom.querySelector("button"), t = b.textContent; b.textContent = T("Guardado"); setTimeout(() => { b.textContent = t; }, 1500); };
   const cam = $("#tycamp"); if (cam) window.Campana.resumen(esc).then(t => { cam.innerHTML = t; }).catch(() => cam.previousElementSibling.remove());
+  const civ = $("#tyciv"); if (civ) window.Niveles.civs().then(lista => { civ.innerHTML = D.items.filter(x => x.c === "civ" && x.s === 2).map(x => { const L = window.Niveles.docsDe(x, lista, byId), v = L.filter(leido).length, p = Math.floor(v * 100 / L.length);
+    return `<a href="#doc-${x.id}" style="--c:${CATS.civ.c}"><b>${esc(x.t)}</b><span><span data-noi18n>${v} / ${L.length} · ${p} %</span></span><div class="bar"><i style="width:${p}%;background:${CATS.civ.c}"></i></div>${lista[x.id] ? '<span><span>Al completarla:</span> <span data-noi18n>+500 XP</span></span>' : ""}</a>`; }).join(""); });
+  if (act === "nivel") window.Niveles.activar(app);
   dos($("#tyfuera"), () => { Col.quitar(sub); location.hash = "#lotuyo/colecciones"; });
   app.querySelectorAll("[data-fuera]").forEach(b => { b.onclick = () => { Col.alternar(sub, b.dataset.fuera); otra(); }; });
   if (act !== "datos") return;

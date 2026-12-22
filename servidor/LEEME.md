@@ -28,6 +28,7 @@ Está hecho para Supabase (opción recomendada). La web sigue en GitHub Pages; e
 | `historia-lectura`, `historia-historial` | `lecturas` |
 | `historia-quienes` | No se traslada: los puntos no se pueden comprobar |
 | `historia-campanas` | No se traslada: una partida jugada sin servidor no se puede comprobar. Las campañas con recompensa se jugarán en el servidor, que elegirá las preguntas y guardará cada respuesta |
+| `historia-xp`, `historia-xp-lectura` | Por decidir. Lo ganado sin servidor no se puede comprobar: lo prudente es empezar de cero |
 
 ## Al elegir el servicio
 
@@ -40,4 +41,4 @@ Está hecho para Supabase (opción recomendada). La web sigue en GitHub Pages; e
 
 ## Fuera de aquí
 
-La experiencia, los niveles y el rango del fundador (prioridad 6) irán en una migración aparte: un registro de movimientos que solo escriban funciones del servidor, con una clave única por recompensa. No añadir nivel ni rango a `perfiles`.
+La experiencia, los niveles y el rango del fundador (prioridad 6) irán en una migración aparte: un registro de movimientos que solo escriban funciones del servidor, con una clave única por recompensa. No añadir nivel ni rango a `perfiles`. Las reglas ya están escritas y probadas en el navegador: `niveles/LEEME.md`.
