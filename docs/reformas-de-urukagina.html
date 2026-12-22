@@ -1,0 +1,111 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Apertura">
+<span class="hb">Apertura</span>
+<h2 id="ficha-rapida">Ficha rápida</h2>
+<p class="sm-lead">Desde tiempos remotos, dice el texto, las cosas andaban así: un jefe se llevaba las barcas, otro los asnos, y enterrar a un padre costaba una fortuna en pan y cerveza. Alguien lo escribió en un cono de arcilla. Es la denuncia de abusos más antigua que conservamos, y la firmó un rey.</p>
+<div class="box"><dl class="sm-ficha"><dt>Fecha</dt><dd>c. 2350 a. C.</dd><dt>Lugar</dt><dd>Estado de Lagash; los textos se hallaron en Girsu</dd><dt>Promotor</dt><dd>Urukagina, también leído Uruinimgina o Irikagina</dd><dt>Forma</dt><dd>Conos, vasijas y una tablilla ovalada</dd><dt>Versiones</dt><dd>Al menos cinco, en unos catorce ejemplares fragmentarios</dd><dt>Temas</dt><dd>Tasas, entierros, tierras de los dioses, deudas, protección de los débiles</dd><dt>Naturaleza</dt><dd>Inscripción real, no código de leyes</dd><dt>Aplicación</dt><dd>Solo comprobada en parte</dd></dl></div>
+<p class="nota">Este documento analiza el texto. La vida del rey está en <a href="#doc-urukagina">Urukagina</a>.</p>
+<h2 id="en-pocas-palabras">En pocas palabras</h2>
+<p>El texto tiene una estructura sencilla. Primero, cómo eran las cosas. Después, lo que el rey cambió. Al final, una promesa: nadie entregará el huérfano ni la viuda al poderoso. Durante un siglo se leyó como una revolución social, y después como simple propaganda. Las tablillas de cuentas permiten hoy una respuesta más interesante: algo sí cambió.</p>
+<h2 id="linea-del-tiempo">Línea del tiempo</h2>
+<ol class="lt"><li><b>c. 2400 a. C.</b>Enmetena proclama una liberación de deudas.</li><li><b>c. 2355 a. C.</b>Gobiernan Enentarzi y su hijo Lugalanda.</li><li><b>c. 2350 a. C.</b>Urukagina llega al poder y publica sus medidas.</li><li><b>c. 2340 a. C.</b>Lugalzagesi saquea Lagash.</li><li><b>1877 – 1900</b>Los conos salen a la luz en Tello.</li><li><b>2025</b>Se publican tres fragmentos nuevos.</li></ol>
+</section>
+<section class="hoja" data-blk="Antes">
+<span class="hb">Antes</span>
+<h2 id="casas-demasiado-grandes">Casas demasiado grandes</h2>
+<p>La economía de Lagash giraba en torno a grandes casas: la del gobernante, la de su esposa, las de sus hijos y las de los dioses. Los límites entre ellas se habían borrado. Según el texto, los bueyes de los templos labraban los huertos de cebollas y pepinos del gobernante.</p>
+<h2 id="inspectores-hasta-el-mar">Inspectores hasta el mar</h2>
+<p>Había una cadena de personas con derecho a cobrar: por el ganado, por la pesca, por un divorcio, por un funeral. El texto dice que llegaban desde la frontera hasta el mar. Quien no podía pagar se endeudaba, y quien no podía devolver la deuda acababa trabajando para otro o perdiendo a sus hijos.</p>
+</section>
+<section class="hoja" data-blk="Protagonistas">
+<span class="hb">Protagonistas</span>
+<h2 id="los-que-aparecen-en-el-cono">Los que aparecen en el cono</h2>
+<ul><li><b>El rey,</b> que habla en nombre de Ningirsu.</li><li><b>Los jefes</b> de los barqueros, de los pastores y de las pesquerías.</li><li><b>El oficiante de los entierros</b> y las mujeres que lloran a los muertos.</li><li><b>El inferior,</b> que no se atreve a decir que no a un vecino poderoso.</li><li><b>La madre pobre,</b> en cuyo huerto entra un administrador a llevarse la fruta.</li></ul>
+<figure class="ia " id="foto-cono-urukagina" style="--ar:1.3205"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: El texto de las reformas, copiado de un cono de arcilla"><div class="ia-m"><img src="img/fotos/cono-de-urukagina-copia.jpg" width="1100" height="833" loading="lazy" decoding="async" alt="El texto de las reformas, copiado de un cono de arcilla"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="El texto de las reformas, copiado de un cono de arcilla"><div class="ia-m"><img src="img/fotos/cono-de-urukagina-copia.jpg" width="1100" height="833" loading="lazy" decoding="async" alt="El texto de las reformas, copiado de un cono de arcilla"></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>El texto de las reformas, copiado de un cono de arcilla</b>. Copia de un cono con las reformas de Urukagina, publicada por el equipo de Ernest de Sarzec. El texto da la vuelta a la superficie del cono. Original en el Museo del Louvre, AO 3149.<span class="ia-av ia-av-no">Dibujo de la publicación de la excavación. Ernest de Sarzec · Wikimedia Commons, dominio público.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="Lo que pasó">
+<span class="hb">Lo que pasó</span>
+<h2 id="las-cosas-de-antes-las-cosas-de-despues">Las cosas de antes, las cosas de después</h2>
+<table class="sm-tab"><thead><tr><th>Asunto</th><th>Lo que se denuncia</th><th>Lo que se ordena</th></tr></thead><tbody><tr><td>Barcas, asnos, ovejas, pesca</td><td>Los jefes se los quedaban</td><td>Se aparta a esos jefes</td></tr><tr><td>Ovejas y corderos</td><td>Se exigía plata en su lugar</td><td>Se retira a los cobradores</td></tr><tr><td>Entierro corriente</td><td>7 jarras de cerveza y 420 panes para el oficiante</td><td>3 jarras y 80 panes</td></tr><tr><td>Divorcio</td><td>Pago al gobernante y a su visir</td><td>Se suprime</td></tr><tr><td>Tierras de los dioses</td><td>En manos de la familia gobernante</td><td>A nombre de Ningirsu, Baba y Shulshagana</td></tr><tr><td>Venta forzada</td><td>El poderoso presionaba al débil</td><td>El dueño puede negarse sin que lo castiguen</td></tr><tr><td>Presos</td><td>Encerrados por deudas, medidas falsas, robo o muerte</td><td>Se vacían las cárceles</td></tr></tbody></table>
+<h2 id="la-frase-final">La frase final</h2>
+<p>Urukagina dice haber acordado con Ningirsu que no entregaría la viuda y el huérfano al poderoso. No explica cómo lo haría. Pero convierte la protección del débil en una obligación del rey ante un dios.</p>
+<h2 id="la-libertad-amargi">La libertad, <i>amargi</i></h2>
+<p>La palabra significa «vuelta a la madre». Se usaba cuando una persona recuperaba su libertad tras una servidumbre por deudas. Enmetena la había empleado medio siglo antes. No equivale a nuestra idea de libertad política.</p>
+<h2 id="lo-que-dice-de-las-mujeres">Lo que dice de las mujeres</h2>
+<p>Una versión contiene unas líneas difíciles. Hablan de mujeres «de antes» que tomaban dos hombres, y dicen que eso se ha acabado. Otras parecen castigar a la mujer que hable mal a un hombre.</p>
+<div class="box"><h4>Se discute: ¿había poliandria?</h4>
+<p>Se ha entendido como prueba de que antes una mujer podía tener dos maridos. Otros piensan en segundas nupcias o en divorcios sin formalizar por no poder pagarlos. También se duda de una palabra que puede significar «crimen» o «servidumbre por deudas». <b>No es una base segura para reconstruir la vida de las mujeres sumerias.</b> Sí recuerda que el texto no era justo con todos.</p>
+</div>
+</section>
+<section class="hoja" data-blk="Después">
+<span class="hb">Después</span>
+<h2 id="se-cumplio">¿Se cumplió?</h2>
+<p>Aquí está lo mejor de la historia, porque se puede comprobar.</p>
+<ul><li><b>Las tierras de los dioses.</b> La «casa de la mujer» pasó a llamarse «casa de Baba», pero la reina siguió dirigiéndola. Cambió sobre todo el nombre.</li><li><b>Los inspectores.</b> En 2025, Ingo Schrakamp y Gábor Zólyomi compararon el texto con los archivos y encontraron que el cargo de <i>mashkim</i> desaparece, como afirma el rey. Lo presentan como la primera prueba de que una de las medidas se aplicó.</li></ul>
+<div class="box"><h4>Cómo ha cambiado la lectura</h4>
+<p><b>Hacia 1920,</b> Anton Deimel vio a un rey que devolvía la tierra a los templos.</p>
+<p><b>A mediados del siglo XX,</b> unos lo creyeron líder del pueblo y otros, instrumento de los sacerdotes.</p>
+<p><b>Manuel Molina (1995)</b> lo situó ante la amenaza de Umma y el problema de las deudas.</p>
+<p><b>Los estudios de 2025</b> consideran «reformas» un nombre poco exacto. Hablan de reajuste y dan más peso a la justicia social y a la reciprocidad.</p>
+</div>
+<h2 id="un-final-rapido">Un final rápido</h2>
+<p>Pocos años más tarde, <a href="#doc-lugalzagesi">Lugalzagesi</a> de Umma saqueó el país. No sabemos qué quedó de las medidas. Quedaron los conos, enterrados o caídos entre las ruinas.</p>
+</section>
+<section class="hoja" data-blk="Cierre">
+<span class="hb">Cierre</span>
+<h2 id="mito-y-realidad">Mito y realidad</h2>
+<ul><li><b>«Es el primer código de leyes.»</b> No enumera delitos y penas de forma ordenada. El primero conservado es el de <a href="#doc-codigo-de-ur-nammu">Ur-Nammu</a>.</li><li><b>«Inventó la palabra libertad.»</b> Enmetena la usó antes.</li><li><b>«Bajó todos los impuestos.»</b> Eliminó o redujo cobros concretos. El sistema de raciones y trabajos siguió.</li><li><b>«Todo era propaganda.»</b> Al menos una medida dejó huella en los archivos.</li></ul>
+<h2 id="donde-verlo-hoy">Dónde verlo hoy</h2>
+<ul><li><b>Museo del Louvre, París:</b> conos AO 3278 y AO 3149.</li><li><b>Museos Arqueológicos de Estambul:</b> tablilla ovalada (ES 1717).</li></ul>
+<h2 id="legado">Legado</h2>
+<p>El rey que protege a la viuda y al huérfano aparecerá en Gudea, en Ur-Nammu y en Hammurabi, y la misma fórmula resuena en la Biblia. No se puede trazar una línea directa desde estos conos. Sí decir que, hacia el 2350 a. C., alguien ya sabía que el poder debía justificarse.</p>
+<h2 id="glosario">Glosario</h2>
+<ul><li><b>Amargi:</b> liberación de deudas o de servidumbre.</li><li><b>Casa de la mujer (<i>é-mí</i>):</b> gran propiedad dirigida por la esposa del gobernante.</li><li><b>Cono:</b> pieza de arcilla con texto, usada para conmemorar obras y decisiones.</li><li><b>Mashkim:</b> funcionario encargado de supervisar.</li></ul>
+<h2 id="documentos-relacionados">Documentos relacionados</h2>
+<p><a href="#doc-urukagina">Urukagina</a> · <a href="#doc-primera-dinastia-de-lagash">Primera dinastía de Lagash</a> · <a href="#doc-girsu">Girsu</a> · <a href="#doc-codigo-de-ur-nammu">Código de Ur-Nammu</a> · <a href="#doc-lagash">Lagash</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<h2 id="fuentes">Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Molina, M. «Las “Reformas” de Urukagina». Universidad de Murcia, 1995.</li><li>Maiocchi, M., Husain, F. y Rey, S. «Three New IriKAgina “Reform” Fragments from Girsu». <i>Archiv Orientální</i> 93, 2025, pp. 469-484.</li><li>Schrakamp, I. y Zólyomi, G. «Reevaluating the So-called “Reforms of Urukagina” (2)». <i>Altorientalische Forschungen</i> 52, 2025 (resumen).</li><li>Kunderewicz, C. «Reformy Urukaginy, władcy Lagasza». <i>Czasopismo Prawno-Historyczne</i> XVI, 1964.</li><li>Texto de las reformas: CDLI, P431154 (RIME 1.09.09.01).</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Deimel, A. Estudios sobre la economía del templo sumerio, 1920 y 1931.</li><li>Steinkeller, P. «Urukagina's Rise to Power», 2022.</li></ul>
+</section>

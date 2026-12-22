@@ -1,0 +1,97 @@
+resumen: El texto de hacia el 2350 a. C. que denuncia abusos de poder y promete proteger a la viuda y al huérfano.
+relacionados: sumer urukagina lagash girsu lugalanda primera-dinastia-de-lagash entemena codigo-de-ur-nammu ningirsu-dios-de-lagash guerra-entre-lagash-y-umma
+---
+# Apertura
+## Ficha rápida
+!entrada Desde tiempos remotos, dice el texto, las cosas andaban así: un jefe se llevaba las barcas, otro los asnos, y enterrar a un padre costaba una fortuna en pan y cerveza. Alguien lo escribió en un cono de arcilla. Es la denuncia de abusos más antigua que conservamos, y la firmó un rey.
+: Fecha = c. 2350 a. C.
+: Lugar = Estado de Lagash; los textos se hallaron en Girsu
+: Promotor = Urukagina, también leído Uruinimgina o Irikagina
+: Forma = Conos, vasijas y una tablilla ovalada
+: Versiones = Al menos cinco, en unos catorce ejemplares fragmentarios
+: Temas = Tasas, entierros, tierras de los dioses, deudas, protección de los débiles
+: Naturaleza = Inscripción real, no código de leyes
+: Aplicación = Solo comprobada en parte
+!nota Este documento analiza el texto. La vida del rey está en [Urukagina](urukagina).
+## En pocas palabras
+El texto tiene una estructura sencilla. Primero, cómo eran las cosas. Después, lo que el rey cambió. Al final, una promesa: nadie entregará el huérfano ni la viuda al poderoso. Durante un siglo se leyó como una revolución social, y después como simple propaganda. Las tablillas de cuentas permiten hoy una respuesta más interesante: algo sí cambió.
+## Línea del tiempo
+> c. 2400 a. C. = Enmetena proclama una liberación de deudas.
+> c. 2355 a. C. = Gobiernan Enentarzi y su hijo Lugalanda.
+> c. 2350 a. C. = Urukagina llega al poder y publica sus medidas.
+> c. 2340 a. C. = Lugalzagesi saquea Lagash.
+> 1877 – 1900 = Los conos salen a la luz en Tello.
+> 2025 = Se publican tres fragmentos nuevos.
+# Antes
+## Casas demasiado grandes
+La economía de Lagash giraba en torno a grandes casas: la del gobernante, la de su esposa, las de sus hijos y las de los dioses. Los límites entre ellas se habían borrado. Según el texto, los bueyes de los templos labraban los huertos de cebollas y pepinos del gobernante.
+## Inspectores hasta el mar
+Había una cadena de personas con derecho a cobrar: por el ganado, por la pesca, por un divorcio, por un funeral. El texto dice que llegaban desde la frontera hasta el mar. Quien no podía pagar se endeudaba, y quien no podía devolver la deuda acababa trabajando para otro o perdiendo a sus hijos.
+# Protagonistas
+## Los que aparecen en el cono
+- **El rey,** que habla en nombre de Ningirsu.
+- **Los jefes** de los barqueros, de los pastores y de las pesquerías.
+- **El oficiante de los entierros** y las mujeres que lloran a los muertos.
+- **El inferior,** que no se atreve a decir que no a un vecino poderoso.
+- **La madre pobre,** en cuyo huerto entra un administrador a llevarse la fruta.
+!fig foto-cono-urukagina
+# Lo que pasó
+## Las cosas de antes, las cosas de después
+| Asunto | Lo que se denuncia | Lo que se ordena |
+| Barcas, asnos, ovejas, pesca | Los jefes se los quedaban | Se aparta a esos jefes |
+| Ovejas y corderos | Se exigía plata en su lugar | Se retira a los cobradores |
+| Entierro corriente | 7 jarras de cerveza y 420 panes para el oficiante | 3 jarras y 80 panes |
+| Divorcio | Pago al gobernante y a su visir | Se suprime |
+| Tierras de los dioses | En manos de la familia gobernante | A nombre de Ningirsu, Baba y Shulshagana |
+| Venta forzada | El poderoso presionaba al débil | El dueño puede negarse sin que lo castiguen |
+| Presos | Encerrados por deudas, medidas falsas, robo o muerte | Se vacían las cárceles |
+## La frase final
+Urukagina dice haber acordado con Ningirsu que no entregaría la viuda y el huérfano al poderoso. No explica cómo lo haría. Pero convierte la protección del débil en una obligación del rey ante un dios.
+## La libertad, *amargi*
+La palabra significa «vuelta a la madre». Se usaba cuando una persona recuperaba su libertad tras una servidumbre por deudas. Enmetena la había empleado medio siglo antes. No equivale a nuestra idea de libertad política.
+## Lo que dice de las mujeres
+Una versión contiene unas líneas difíciles. Hablan de mujeres «de antes» que tomaban dos hombres, y dicen que eso se ha acabado. Otras parecen castigar a la mujer que hable mal a un hombre.
+!caja Se discute: ¿había poliandria?
+Se ha entendido como prueba de que antes una mujer podía tener dos maridos. Otros piensan en segundas nupcias o en divorcios sin formalizar por no poder pagarlos. También se duda de una palabra que puede significar «crimen» o «servidumbre por deudas». **No es una base segura para reconstruir la vida de las mujeres sumerias.** Sí recuerda que el texto no era justo con todos.
+!fin
+# Después
+## ¿Se cumplió?
+Aquí está lo mejor de la historia, porque se puede comprobar.
+- **Las tierras de los dioses.** La «casa de la mujer» pasó a llamarse «casa de Baba», pero la reina siguió dirigiéndola. Cambió sobre todo el nombre.
+- **Los inspectores.** En 2025, Ingo Schrakamp y Gábor Zólyomi compararon el texto con los archivos y encontraron que el cargo de *mashkim* desaparece, como afirma el rey. Lo presentan como la primera prueba de que una de las medidas se aplicó.
+!caja Cómo ha cambiado la lectura
+**Hacia 1920,** Anton Deimel vio a un rey que devolvía la tierra a los templos.
+**A mediados del siglo XX,** unos lo creyeron líder del pueblo y otros, instrumento de los sacerdotes.
+**Manuel Molina (1995)** lo situó ante la amenaza de Umma y el problema de las deudas.
+**Los estudios de 2025** consideran «reformas» un nombre poco exacto. Hablan de reajuste y dan más peso a la justicia social y a la reciprocidad.
+!fin
+## Un final rápido
+Pocos años más tarde, [Lugalzagesi](lugalzagesi) de Umma saqueó el país. No sabemos qué quedó de las medidas. Quedaron los conos, enterrados o caídos entre las ruinas.
+# Cierre
+## Mito y realidad
+- **«Es el primer código de leyes.»** No enumera delitos y penas de forma ordenada. El primero conservado es el de [Ur-Nammu](codigo-de-ur-nammu).
+- **«Inventó la palabra libertad.»** Enmetena la usó antes.
+- **«Bajó todos los impuestos.»** Eliminó o redujo cobros concretos. El sistema de raciones y trabajos siguió.
+- **«Todo era propaganda.»** Al menos una medida dejó huella en los archivos.
+## Dónde verlo hoy
+- **Museo del Louvre, París:** conos AO 3278 y AO 3149.
+- **Museos Arqueológicos de Estambul:** tablilla ovalada (ES 1717).
+## Legado
+El rey que protege a la viuda y al huérfano aparecerá en Gudea, en Ur-Nammu y en Hammurabi, y la misma fórmula resuena en la Biblia. No se puede trazar una línea directa desde estos conos. Sí decir que, hacia el 2350 a. C., alguien ya sabía que el poder debía justificarse.
+## Glosario
+- **Amargi:** liberación de deudas o de servidumbre.
+- **Casa de la mujer (*é-mí*):** gran propiedad dirigida por la esposa del gobernante.
+- **Cono:** pieza de arcilla con texto, usada para conmemorar obras y decisiones.
+- **Mashkim:** funcionario encargado de supervisar.
+## Documentos relacionados
+[Urukagina](urukagina) · [Primera dinastía de Lagash](primera-dinastia-de-lagash) · [Girsu](girsu) · [Código de Ur-Nammu](codigo-de-ur-nammu) · [Lagash](lagash) · [Civilización sumeria](sumer)
+## Fuentes
+**Consultadas para este documento**
+- Molina, M. «Las “Reformas” de Urukagina». Universidad de Murcia, 1995.
+- Maiocchi, M., Husain, F. y Rey, S. «Three New IriKAgina “Reform” Fragments from Girsu». *Archiv Orientální* 93, 2025, pp. 469-484.
+- Schrakamp, I. y Zólyomi, G. «Reevaluating the So-called “Reforms of Urukagina” (2)». *Altorientalische Forschungen* 52, 2025 (resumen).
+- Kunderewicz, C. «Reformy Urukaginy, władcy Lagasza». *Czasopismo Prawno-Historyczne* XVI, 1964.
+- Texto de las reformas: CDLI, P431154 (RIME 1.09.09.01).
+**Citadas a través de las anteriores**
+- Deimel, A. Estudios sobre la economía del templo sumerio, 1920 y 1931.
+- Steinkeller, P. «Urukagina's Rise to Power», 2022.
