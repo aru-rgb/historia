@@ -921,6 +921,8 @@ footer .frase .fat{font-style:italic;opacity:.85}
 <script src="lector/lector.js"></script>
 <link rel="stylesheet" href="lotuyo/lotuyo.css">
 <script src="lotuyo/lotuyo.js"></script>
+<link rel="stylesheet" href="campana/campana.css">
+<script src="campana/campana.js"></script>
 <script src="viajes/viajes.js"></script>
 </head>
 <body>
@@ -932,6 +934,84 @@ footer .frase .fat{font-style:italic;opacity:.85}
    Las líneas sin traducción en un idioma se quedan en español. */
 const I18N_LANGS=[["es","Español"],["en","English"],["ca","Català"],["fr","Français"]];
 const I18N_T={
+/* juego Campaña */
+"Dificultad":["Difficulty","Dificultat","Difficulté"],
+"Etapa":["Stage","Etapa","Étape"],
+"Siguiente etapa":["Next stage","Etapa següent","Étape suivante"],
+"Vuelves a la etapa":["You go back to stage","Tornes a l’etapa","Vous revenez à l’étape"],
+"No lo sé":["I don’t know","No ho sé","Je ne sais pas"],
+"Tipo":["Type","Tipus","Type"],
+"← Volver":["← Back","← Torna","← Retour"],
+"Ver toda la campaña":["See the whole campaign","Veure tota la campanya","Voir toute la campagne"],
+"La categoría depende solo del número de batallas. La insignia dorada se consigue al ganar una campaña sin ninguna retirada. Todavía no hay cuentas: la partida se guarda solo en este navegador y no da experiencia ni sube de nivel.":["The category depends only on the number of battles. The gold badge is earned by winning a campaign with no retreats. There are no accounts yet: the game is saved only in this browser and gives no experience or levels.","La categoria depèn només del nombre de batalles. La insígnia daurada s’aconsegueix en guanyar una campanya sense cap retirada. Encara no hi ha comptes: la partida només es desa en aquest navegador i no dona experiència ni puja de nivell.","La catégorie dépend uniquement du nombre de batailles. L’insigne doré s’obtient en gagnant une campagne sans aucune retraite. Il n’y a pas encore de comptes : la partie est enregistrée uniquement dans ce navigateur et ne donne ni expérience ni niveau."],
+"Has superado todas las batallas sin ninguna retirada. La insignia dorada es tuya.":["You have passed every battle with no retreats. The gold badge is yours.","Has superat totes les batalles sense cap retirada. La insígnia daurada és teva.","Vous avez franchi toutes les batailles sans aucune retraite. L’insigne doré est à vous."],
+"Has superado todas las batallas. Sin ninguna retirada conseguirías la insignia dorada.":["You have passed every battle. With no retreats you would earn the gold badge.","Has superat totes les batalles. Sense cap retirada aconseguiries la insígnia daurada.","Vous avez franchi toutes les batailles. Sans aucune retraite, vous obtiendriez l’insigne doré."],
+"Puedes volver a empezarla cuando quieras.":["You can start it again whenever you like.","Pots tornar a començar-la quan vulguis.","Vous pouvez la recommencer quand vous voulez."],
+"Has sufrido tres retiradas. Las preguntas cambiarán en el próximo intento.":["You have suffered three retreats. The questions will change on your next attempt.","Has patit tres retirades. Les preguntes canviaran en el pròxim intent.","Vous avez subi trois retraites. Les questions changeront à la prochaine tentative."],
+"Campaña":["Campaign","Campanya","Campagne"],
+"Juego de batallas":["Battle game","Joc de batalles","Jeu de batailles"],
+"Elige una campaña militar histórica y recórrela batalla a batalla. En cada una respondes 10 preguntas: si sabes suficiente avanzas y, si no, retrocedes.":["Choose a historical military campaign and follow it battle by battle. At each one you answer 10 questions: know enough and you advance; if not, you fall back.","Tria una campanya militar històrica i recorre-la batalla a batalla. A cada una respons 10 preguntes: si en saps prou avances i, si no, retrocedeixes.","Choisissez une campagne militaire historique et parcourez-la bataille par bataille. À chacune, vous répondez à 10 questions : si vous en savez assez, vous avancez ; sinon, vous reculez."],
+"Recorre una campaña militar batalla a batalla. En cada una respondes 10 preguntas de historia: con 7 aciertos avanzas y con menos retrocedes.":["Follow a military campaign battle by battle. At each one you answer 10 history questions: 7 correct answers and you advance, fewer and you fall back.","Recorre una campanya militar batalla a batalla. A cada una respons 10 preguntes d’història: amb 7 encerts avances i amb menys retrocedeixes.","Parcourez une campagne militaire bataille par bataille. À chacune, vous répondez à 10 questions d’histoire : avec 7 bonnes réponses vous avancez, avec moins vous reculez."],
+"Ganadas":["Won","Guanyades","Gagnées"],
+"Tienes una en curso":["You have one in progress","En tens una en curs","Vous en avez une en cours"],
+"Teniente":["Lieutenant","Tinent","Lieutenant"],
+"Capitán":["Captain","Capità","Capitaine"],
+"Coronel":["Colonel","Coronel","Colonel"],
+"Gran General":["Grand General","Gran General","Grand Général"],
+"3–5 batallas":["3–5 battles","3–5 batalles","3–5 batailles"],
+"6–10 batallas":["6–10 battles","6–10 batalles","6–10 batailles"],
+"11–20 batallas":["11–20 battles","11–20 batalles","11–20 batailles"],
+"21 batallas o más":["21 battles or more","21 batalles o més","21 batailles ou plus"],
+"Categorías":["Categories","Categories","Catégories"],
+"campaña disponible":["campaign available","campanya disponible","campagne disponible"],
+"campañas disponibles":["campaigns available","campanyes disponibles","campagnes disponibles"],
+"Aún sin campañas":["No campaigns yet","Encara sense campanyes","Pas encore de campagnes"],
+"En curso":["In progress","En curs","En cours"],
+"Ganada":["Won","Guanyada","Gagnée"],
+"Ganada sin retiradas":["Won without retreats","Guanyada sense retirades","Gagnée sans retraite"],
+"Sin ganar todavía":["Not won yet","Encara sense guanyar","Pas encore gagnée"],
+"Sin empezar":["Not started","Sense començar","Pas commencée"],
+"← Todas las campañas":["← All campaigns","← Totes les campanyes","← Toutes les campagnes"],
+"Superadas":["Passed","Superades","Franchies"],
+"Retiradas":["Retreats","Retirades","Retraites"],
+"Quedan":["Left","En queden","Restantes"],
+"Puntuación":["Score","Puntuació","Score"],
+"Superada":["Passed","Superada","Franchie"],
+"Actual":["Current","Actual","Actuelle"],
+"Lugar no exacto":["Place not exact","Lloc no exacte","Lieu inexact"],
+"Antes de empezar":["Before you start","Abans de començar","Avant de commencer"],
+"Leer el documento para prepararte →":["Read the document to prepare →","Llegeix el document per preparar-te →","Lire le document pour vous préparer →"],
+"Cada batalla son 10 preguntas. Necesitas 7 aciertos para avanzar.":["Each battle has 10 questions. You need 7 correct answers to advance.","Cada batalla són 10 preguntes. Necessites 7 encerts per avançar.","Chaque bataille compte 10 questions. Il faut 7 bonnes réponses pour avancer."],
+"Con menos de 7 retrocedes a la batalla anterior.":["With fewer than 7 you fall back to the previous battle.","Amb menys de 7 retrocedeixes a la batalla anterior.","Avec moins de 7, vous reculez à la bataille précédente."],
+"Si fallas en la primera, cuenta una retirada. Con tres retiradas pierdes la campaña.":["If you fail at the first one, it counts as a retreat. Three retreats and you lose the campaign.","Si falles a la primera, compta una retirada. Amb tres retirades perds la campanya.","Si vous échouez à la première, cela compte comme une retraite. À trois retraites, vous perdez la campagne."],
+"No se puede cambiar una vez empezada la campaña.":["It can’t be changed once the campaign has started.","No es pot canviar un cop començada la campanya.","Impossible d’en changer une fois la campagne commencée."],
+"Los hechos y personajes principales.":["The main events and figures.","Els fets i personatges principals.","Les principaux faits et personnages."],
+"Hechos principales, detalles de la campaña y contexto.":["Main events, details of the campaign and context.","Fets principals, detalls de la campanya i context.","Faits principaux, détails de la campagne et contexte."],
+"Nombres secundarios, cifras, fuentes y debates.":["Lesser names, figures, sources and debates.","Noms secundaris, xifres, fonts i debats.","Noms secondaires, chiffres, sources et débats."],
+"Empezar la campaña →":["Start the campaign →","Comença la campanya →","Commencer la campagne →"],
+"Todavía no hay cuentas: la partida se guarda solo en este navegador y no da experiencia ni sube de nivel.":["There are no accounts yet: the game is saved only in this browser and gives no experience or levels.","Encara no hi ha comptes: la partida només es desa en aquest navegador i no dona experiència ni puja de nivell.","Il n’y a pas encore de comptes : la partie est enregistrée uniquement dans ce navigateur et ne donne ni expérience ni niveau."],
+"Lo que pasó en la historia":["What happened in history","El que va passar a la història","Ce qui s’est passé dans l’histoire"],
+"Ver la ficha de este hecho →":["See the entry for this event →","Veure la fitxa d’aquest fet →","Voir la fiche de cet événement →"],
+"← Volver a la partida":["← Back to the game","← Torna a la partida","← Retour à la partie"],
+"Has superado la etapa":["You have passed the stage","Has superat l’etapa","Vous avez franchi l’étape"],
+"No llegas a 7: retrocedes una batalla":["Fewer than 7: you fall back one battle","No arribes a 7: retrocedeixes una batalla","Moins de 7 : vous reculez d’une bataille"],
+"No llegas a 7: una retirada":["Fewer than 7: one retreat","No arribes a 7: una retirada","Moins de 7 : une retraite"],
+"aciertos en":["correct in","encerts a","bonnes réponses à"],
+"Es solo una regla del juego. No cambia lo que ocurrió.":["This is only a rule of the game. It doesn’t change what happened.","Només és una regla del joc. No canvia el que va passar.","Ce n’est qu’une règle du jeu. Cela ne change pas ce qui s’est passé."],
+"Responder las 10 preguntas →":["Answer the 10 questions →","Respon les 10 preguntes →","Répondre aux 10 questions →"],
+"Puedes salir cuando quieras: seguirás en la misma pregunta.":["You can leave whenever you like: you’ll continue at the same question.","Pots sortir quan vulguis: continuaràs a la mateixa pregunta.","Vous pouvez partir quand vous voulez : vous reprendrez à la même question."],
+"Abandonar la campaña":["Abandon the campaign","Abandona la campanya","Abandonner la campagne"],
+"¿Seguro? Contará como perdida":["Sure? It will count as lost","Segur? Comptarà com a perduda","Sûr ? Elle comptera comme perdue"],
+"No es correcto":["Not correct","No és correcte","Incorrect"],
+"Sin respuesta":["No answer","Sense resposta","Sans réponse"],
+"Ver el resultado →":["See the result →","Veure el resultat →","Voir le résultat →"],
+"Campaña perfecta":["Perfect campaign","Campanya perfecta","Campagne parfaite"],
+"Campaña ganada":["Campaign won","Campanya guanyada","Campagne gagnée"],
+"Campaña perdida":["Campaign lost","Campanya perduda","Campagne perdue"],
+"Campaña abandonada":["Campaign abandoned","Campanya abandonada","Campagne abandonnée"],
+"Elegir otra campaña":["Choose another campaign","Tria una altra campanya","Choisir une autre campagne"],
+"Etapas jugadas":["Stages played","Etapes jugades","Étapes jouées"],
+"Las preguntas y los textos históricos están solo en español.":["The questions and historical texts are only in Spanish.","Les preguntes i els textos històrics només són en castellà.","Les questions et les textes historiques sont uniquement en espagnol."],
 /* Línea del tiempo: temas (2026-12-22) */
 "Tema":["Theme","Tema","Thème"],"Todos los temas":["All themes","Tots els temes","Tous les thèmes"],
 "Guerras y batallas":["Wars and battles","Guerres i batalles","Guerres et batailles"],"Tratados y acuerdos":["Treaties and agreements","Tractats i acords","Traités et accords"],
@@ -1714,7 +1794,7 @@ const I18N_T={
 "Aún no hay cuentas. Tu historial, tus favoritos y tus colecciones se guardan solo en este navegador y nadie más los ve. Si borras los datos del navegador, se pierden.":["There are no accounts yet. Your history, favourites and collections are saved only in this browser and nobody else sees them. If you clear your browser data, they are lost.","Encara no hi ha comptes. El teu historial, els preferits i les col·leccions es desen només en aquest navegador i ningú més els veu. Si esborres les dades del navegador, es perden.","Il n’y a pas encore de comptes. Votre historique, vos favoris et vos collections sont enregistrés uniquement dans ce navigateur et personne d’autre ne les voit. Si vous effacez les données du navigateur, ils sont perdus."],
 "Copia de seguridad":["Backup","Còpia de seguretat","Sauvegarde"],"Descarga un archivo con todo lo tuyo. Sirve para recuperarlo o para llevarlo a otro ordenador o al móvil.":["Download a file with everything of yours. Use it to restore it or take it to another computer or your phone.","Descarrega un fitxer amb tot el que és teu. Serveix per recuperar-ho o per portar-ho a un altre ordinador o al mòbil.","Téléchargez un fichier avec toutes vos données, pour les récupérer ou les emporter sur un autre ordinateur ou sur votre téléphone."],"Descargar mi copia":["Download my backup","Descarrega la meva còpia","Télécharger ma sauvegarde"],
 "Recuperar una copia":["Restore a backup","Recupera una còpia","Récupérer une sauvegarde"],"Lo del archivo se suma a lo que ya tienes aquí. No se borra nada.":["What’s in the file is added to what you already have here. Nothing is deleted.","El que hi ha al fitxer se suma al que ja tens aquí. No s’esborra res.","Le contenu du fichier s’ajoute à ce que vous avez déjà ici. Rien n’est effacé."],"Elegir el archivo":["Choose the file","Tria el fitxer","Choisir le fichier"],
-"Borrar todo":["Delete everything","Esborra-ho tot","Tout effacer"],"Elimina de este navegador el historial, los favoritos, las colecciones y los récords de los juegos. No se puede deshacer.":["Removes the history, favourites, collections and game records from this browser. This can’t be undone.","Elimina d’aquest navegador l’historial, els preferits, les col·leccions i els rècords dels jocs. No es pot desfer.","Supprime de ce navigateur l’historique, les favoris, les collections et les records des jeux. Action irréversible."],"Borrar todo lo mío":["Delete all my data","Esborra tot el meu","Effacer toutes mes données"],"¿Seguro? Borrar todo":["Sure? Delete everything","Segur? Esborra-ho tot","Sûr ? Tout effacer"],
+"Borrar todo":["Delete everything","Esborra-ho tot","Tout effacer"],"Elimina de este navegador el historial, los favoritos, las colecciones, las campañas y los récords de los juegos. No se puede deshacer.":["Removes the history, favourites, collections and game records from this browser. This can’t be undone.","Elimina d’aquest navegador l’historial, els preferits, les col·leccions i els rècords dels jocs. No es pot desfer.","Supprime de ce navigateur l’historique, les favoris, les collections et les records des jeux. Action irréversible."],"Borrar todo lo mío":["Delete all my data","Esborra tot el meu","Effacer toutes mes données"],"¿Seguro? Borrar todo":["Sure? Delete everything","Segur? Esborra-ho tot","Sûr ? Tout effacer"],
 "Copia recuperada.":["Backup restored.","Còpia recuperada.","Sauvegarde récupérée."],"Ese archivo no es una copia de HISTORIA.":["That file is not a HISTORIA backup.","Aquest fitxer no és una còpia d’HISTORIA.","Ce fichier n’est pas une sauvegarde d’HISTORIA."],"Se ha borrado todo.":["Everything has been deleted.","S’ha esborrat tot.","Tout a été effacé."],
 /* Favoritos */
 "Todavía no has guardado nada.":["You haven’t saved anything yet.","Encara no has desat res.","Vous n’avez encore rien enregistré."],
@@ -2650,7 +2730,12 @@ function jgHome(){
     <div class="jgc-bd"><div class="jgc-k">Juego de mapas</div><h2>¿Quién es?</h2><p>En el mapa se ilumina el territorio de un reino, imperio o civilización en un año concreto, sin nombres. Fíjate en sus fronteras y adivina quién es.</p>
       <div class="jgc-modes">${QMOD.map(([k,n,d,i])=>`<span title="${esc(d)}">${qic(i,15)}${n}</span>`).join("")}</div>
       <div class="jgc-st"><span>Puntos <b>${(R.tot||0).toLocaleString("es-ES")}</b></span><span>Partidas <b>${R.p||0}</b></span>${best?`<span>Mejor récord <b>${best.toLocaleString("es-ES")}</b></span>`:""}</div>
-      <span class="jgc-go">Entrar en el juego →</span></div></a></div>
+      <span class="jgc-go">Entrar en el juego →</span></div></a>
+  <a class="jgcard" href="#juegos/campana"><span class="jgc-c tl"></span><span class="jgc-c tr"></span><span class="jgc-c bl"></span><span class="jgc-c br"></span>
+    <div class="jgc-map" id="jgcp"><canvas></canvas><div class="jgc-yr">Cargando el mapa…</div></div>
+    <div class="jgc-bd"><div class="jgc-k">Juego de batallas</div><h2>Campaña</h2><p>Elige una campaña militar histórica y recórrela batalla a batalla. En cada una respondes 10 preguntas: si sabes suficiente avanzas y, si no, retrocedes.</p>
+      <div class="jgc-modes">${Object.values(Campana.CATEGORIAS).map(c=>`<span title="${c.b}">${c.n}</span>`).join("")}</div>
+      <div class="jgc-st"></div><span class="jgc-go">Entrar en el juego →</span></div></a></div>
   <p class="jgh-more">Irán llegando más juegos.</p></div>`;
   const cv=document.getElementById("jgcv"),yrEl=document.getElementById("jgyr"),mapEl=cv.parentNode;let m=null,tm=null;
   const live=()=>document.body.contains(cv);
@@ -2659,9 +2744,10 @@ function jgHome(){
     let snap;try{snap=await qsnap(sn)}catch(_){tm=setTimeout(one,1500);return}if(!live())return;const f=snap.f.find(x=>x.e===e.i);if(!f){tm=setTimeout(one,200);return}
     mapEl.classList.add("fade");await new Promise(r=>setTimeout(r,m?350:0));if(!live())return;if(!m)m=qMap(cv);m.show(snap,f,2.4);
     yrEl.innerHTML=`Mapa del año <b>${esc(qyr(snap.y))}</b>`;mapEl.classList.remove("fade");tm=setTimeout(one,5200)};
-  one()}
-async function juegos(sub){
+  one();Campana.portada({qMap,esc},document.getElementById("jgcp"))}
+async function juegos(sub,arg){
   if(!sub)return jgHome();
+  if(sub==="campana")return Campana.pagina({app,esc,qMap},arg);
   if(!QE){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">Cargando los mapas…</p>';try{await qload()}catch(_){app.innerHTML='<p style="padding:80px 0">No se pudieron cargar los mapas del juego.</p>';return}}
   if(!location.hash.startsWith("#juegos"))return;qconfig()}
 function qconfig(){
@@ -2695,12 +2781,12 @@ function qconfig(){
   paint();
 }
 /* mapa: base del mundo + fronteras del año + territorio resaltado */
-/* o (opcional, geopolítica): pinta(ctx,toS,path) dibuja en lugar del territorio del juego; toca(lon,lat,x,y) recibe los toques. */
+/* o (opcional, geopolítica): pinta(ctx,toS,path) dibuja en lugar del territorio del juego; toca(lon,lat,x,y) recibe los toques; kmax cambia el acercamiento máximo. */
 function qMap(cv,o){
   const ctx=cv.getContext("2d"),T={},base=new Image();base.src="tiles/base.jpg";base.onload=()=>draw();
-  const V={k:1,cx:.5,cy:.45};let W=0,H=0,dpr=1,F=null,tgt=null,lab=null,fill="rgba(245,196,81,.55)",stroke="#F5C451";
+  const V={k:1,cx:.5,cy:.45};const KM=o&&o.kmax||60;let W=0,H=0,dpr=1,F=null,tgt=null,lab=null,fill="rgba(245,196,81,.55)",stroke="#F5C451";
   const ww=()=>W*V.k*Math.max(1,2*H/W);
-  const clamp=()=>{const w=ww(),h=w/2;V.k=Math.max(1,Math.min(60,V.k));const hx=W/2/w,hy=H/2/h;V.cx=hx>=.5?.5:Math.max(hx,Math.min(1-hx,V.cx));V.cy=hy>=.5?.5:Math.max(hy,Math.min(1-hy,V.cy))};
+  const clamp=()=>{const w=ww(),h=w/2;V.k=Math.max(1,Math.min(KM,V.k));const hx=W/2/w,hy=H/2/h;V.cx=hx>=.5?.5:Math.max(hx,Math.min(1-hx,V.cx));V.cy=hy>=.5?.5:Math.max(hy,Math.min(1-hy,V.cy))};
   const toS=(lon,lat)=>{const w=ww();return[((lon+180)/360-V.cx)*w+W/2,((90-lat)/180-V.cy)*w/2+H/2]};
   const toW=(sx,sy)=>{const w=ww();return[(sx-W/2)/w+V.cx,(sy-H/2)/(w/2)+V.cy]};
   const tile=(n,x,y)=>{const key=n+"/"+x+"_"+y;if(!T[key]){const im=new Image();im.onload=()=>{im.ok=1;draw()};im.src=`tiles/${n}/${x}_${y}.webp`;T[key]=im}return T[key]};
@@ -2729,7 +2815,7 @@ function qMap(cv,o){
   cv.addEventListener("wheel",e=>{e.preventDefault();const r=cv.getBoundingClientRect();zoomAt(Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
   addEventListener("resize",size);size();
   return{zoomAt,draw,size,
-    fit([l1,l2,t1,t2]){const b=Math.max(1,2*H/W);V.k=Math.max(1,Math.min(60,360/(b*(l2-l1)),360*H/(W*b*(t1-t2))));V.cx=((l1+l2)/2+180)/360;V.cy=(90-(t1+t2)/2)/180;clamp();draw()},
+    fit([l1,l2,t1,t2]){const b=Math.max(1,2*H/W);V.k=Math.max(1,Math.min(KM,360/(b*(l2-l1)),360*H/(W*b*(t1-t2))));V.cx=((l1+l2)/2+180)/360;V.cy=(90-(t1+t2)/2)/180;clamp();draw()},
     vista(){const[a,b]=toW(0,0),[c,d]=toW(W,H);return[a*360-180,c*360-180,90-b*180,90-d*180]},
     show(snap,f,ctxF){F=snap;tgt=f;lab=null;fill="rgba(245,196,81,.55)";stroke="#F5C451";
       let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9,A=0,cx=0,cy=0;f.r.forEach(r=>{let a=0;for(let i=0;i<r.length;i+=2){const x=r[i],y=r[i+1];x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);const j=(i+2)%r.length;a+=x*r[j+1]-r[j]*y}a=Math.abs(a);A+=a;let sx=0,sy=0;for(let i=0;i<r.length;i+=2){sx+=r[i];sy+=r[i+1]}cx+=a*sx/(r.length/2);cy+=a*sy/(r.length/2)});
@@ -2997,7 +3083,7 @@ function route(){
   app.classList.toggle("wide",h.startsWith("epoca-"));
   if(h.startsWith("epoca-"))epoch(parseInt(h.slice(6),10)-1);
   else if(h.startsWith("doc-"))doc(h.slice(4));
-  else if(h==="biblioteca"){location.replace("#epocas");return}else if(h.startsWith("buscar"))buscar(decodeURIComponent(h.slice(7)));else if(h==="mapa/batallas"||h.startsWith("mapa/batallas/"))batallas(h.split("/")[2]);else if(h==="mapa"||h.startsWith("mapa/")){const q=h.split("/");mapa(q[1],q[2]!==undefined?parseInt(q[2],10):null)}else if(h==="linea"||h.startsWith("linea/"))linea(h.split("/")[1]);else if(h==="arboles"||h.startsWith("arboles/"))arboles(h.split("/")[1]);else if(h==="enciclopedias")enciclopedias();else if(h==="militar"||h.startsWith("militar/"))enciclopedia("militar",h.split("/")[1]);else if(h==="politica/atlas"||h.startsWith("politica/atlas/"))geopolitica(h.split("/")[2],h.split("/")[3]);else if(h==="politica"||h.startsWith("politica/"))enciclopedia("politica",h.split("/")[1]);else if(h==="juegos"||h.startsWith("juegos/"))juegos(h.split("/")[1]);
+  else if(h==="biblioteca"){location.replace("#epocas");return}else if(h.startsWith("buscar"))buscar(decodeURIComponent(h.slice(7)));else if(h==="mapa/batallas"||h.startsWith("mapa/batallas/"))batallas(h.split("/")[2]);else if(h==="mapa"||h.startsWith("mapa/")){const q=h.split("/");mapa(q[1],q[2]!==undefined?parseInt(q[2],10):null)}else if(h==="linea"||h.startsWith("linea/"))linea(h.split("/")[1]);else if(h==="arboles"||h.startsWith("arboles/"))arboles(h.split("/")[1]);else if(h==="enciclopedias")enciclopedias();else if(h==="militar"||h.startsWith("militar/"))enciclopedia("militar",h.split("/")[1]);else if(h==="politica/atlas"||h.startsWith("politica/atlas/"))geopolitica(h.split("/")[2],h.split("/")[3]);else if(h==="politica"||h.startsWith("politica/"))enciclopedia("politica",h.split("/")[1]);else if(h==="juegos"||h.startsWith("juegos/"))juegos(h.split("/")[1],h.split("/")[2]);
   else if(h==="viajes"||h.startsWith("viaje/")){if(window.viajeRoute)viajeRoute(h,{app,esc,D,byId})}
   else if(h==="lotuyo"||h.startsWith("lotuyo/"))LoTuyo.pagina(h,{app,esc,byId,CATS,D});
   else if(h==="favoritos")favoritos();else if(h==="azar"){const P=PUB();location.replace("#doc-"+P[Math.floor(Math.random()*P.length)].id);return}
