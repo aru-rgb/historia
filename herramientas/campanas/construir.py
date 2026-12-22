@@ -34,7 +34,7 @@ def pregunta(linea, donde, prefijo):
 
 
 def leer(archivo, catalogo, batallas):
-    c = {"fuentes": {}, "lugares": [], "paso": [], "crono": [], "comun": [], "etapas": []}
+    c = {"fuentes": {}, "lugares": [], "rotulos": [], "paso": [], "crono": [], "comun": [], "etapas": []}
     zona, actual = "cabecera", None
     for n, linea in enumerate(archivo.read_text(encoding="utf-8").splitlines(), 1):
         linea, donde = linea.strip(), f"{archivo.name}:{n}"
@@ -72,11 +72,16 @@ def leer(archivo, catalogo, batallas):
                 c["zona"] = [*map(float, a.split()), b.strip()]
             elif k == "paso":
                 c["paso"].append(v)
+            elif k == "rotulo":
+                a, nombre, clase = (x.strip() for x in v.split(" | "))
+                if clase not in ("mar", "region", "rio"):
+                    mal(donde, f"clase de rótulo desconocida: {clase}")
+                c["rotulos"].append([*map(float, a.split()), nombre, clase])
             else:
                 c[k] = v
 
     nom = archivo.stem
-    for k in ("id", "titulo", "corto", "fechas", "resumen", "desde", "encuadre", "ruta", "notamapa"):
+    for k in ("id", "titulo", "corto", "fechas", "resumen", "desde", "encuadre", "carta", "ruta", "notamapa"):
         if not c.get(k):
             mal(nom, f"falta «{k}»")
     if c.get("id") != nom:
@@ -142,6 +147,10 @@ def leer(archivo, catalogo, batallas):
                 mal(nom, f"paso mal escrito: {p}")
     c["marcha"], c["ruta"] = c["ruta"] == "marcha", ruta or [e["g"] for e in c["etapas"] if "g" in e]
     c["encuadre"] = [*map(float, c["encuadre"].split())]
+    caja = [*map(float, c.pop("carta").split(" | ")[0].split())]
+    carta = SALIDA / f"carta-{nom}.json"
+    if not carta.exists() or json.loads(carta.read_text(encoding="utf-8"))["caja"] != caja:
+        mal(nom, "falta la carta o es de otra zona: ejecuta construir_carta.py")
     for k in ("civ", "doc"):
         if c.get(k) and c[k] not in catalogo:
             mal(nom, f"«{c[k]}» no existe en el catálogo")

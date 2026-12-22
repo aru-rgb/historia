@@ -6,6 +6,18 @@ fechas: 334 – 330 a. C.
 resumen: Del Helesponto a Persépolis: ocho batallas y asedios que acabaron con el imperio de Darío III.
 desde: Sigues la marcha del ejército de Alejandro. Las fuentes principales, como Arriano, escribieron siglos después y a partir de autores cercanos a él.
 encuadre: 21 56.5 27.5 43
+carta: 4 76 8 56 | 0.02 | 5
+rotulo: 34.2 25.5 | Mar Mediterráneo | mar
+rotulo: 43.4 34.5 | Mar Negro | mar
+rotulo: 39 51.2 | Mar Caspio | mar
+rotulo: 27.3 51.3 | Golfo Pérsico | mar
+rotulo: 24.5 36.4 | Mar Rojo | mar
+rotulo: 40.9 21.6 | MACEDONIA | region
+rotulo: 39.2 34.6 | ASIA MENOR | region
+rotulo: 27.4 29.2 | EGIPTO | region
+rotulo: 34 41 | MESOPOTAMIA | region
+rotulo: 32.8 54 | PERSIA | region
+rotulo: 35.3 49.6 | MEDIA | region
 ruta: marcha
 notamapa: El recorrido une con líneas rectas los lugares por los que pasó el ejército según Arriano. No es el camino exacto. No se marca Tápsaco, el paso del Éufrates, porque se discute dónde estaba. Los ríos y las costas del fondo son los actuales.
 paso: 40.76 22.52 | Pela

@@ -24,8 +24,9 @@
 .cp-et button i{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;border:2px solid #7d8898;font:700 12px Outfit,sans-serif;color:#fff}
 .cp-et .ya button{color:#bfe9d5}.cp-et .ya i{background:#1C8F63;border-color:#4FD29B}.cp-et .ac button{color:#FFE3A0;border-color:rgba(245,196,81,.55)}.cp-et .ac button i{background:var(--gold);border-color:#FFF3CF;color:#0B121B}.cp-et .sel button{border-color:#fff}
 .cp-et li.tot{position:absolute;left:0;right:0;bottom:0;height:4px;min-width:0;border-radius:9px;background:rgba(255,255,255,.1);overflow:hidden}.cp-et li.tot i{display:block;height:100%;background:#4FD29B;transition:width .4s}
-.cp-le{position:absolute;left:12px;bottom:12px;display:flex;flex-wrap:wrap;gap:4px 14px;padding:7px 12px;border-radius:10px;background:rgba(6,10,16,.82);font-size:12.5px;color:#d9d2c3;pointer-events:none}
-.cp-le span{display:inline-flex;align-items:center;gap:6px}.cp-le i{width:11px;height:11px;border-radius:50%;background:#1B2638;border:2px solid #9AA7BA}.cp-le .ya{background:#1C8F63;border-color:#4FD29B}.cp-le .ac{background:var(--gold);border-color:#FFF3CF}.cp-le .ap{background:none;border:1px dashed #fff}
+.cp-le{position:absolute;left:16px;bottom:16px;display:flex;flex-wrap:wrap;gap:4px 14px;padding:7px 12px;border:1px solid #6B4F2E;border-radius:4px;background:#F4EAD2;font-size:12.5px;color:#43301C;pointer-events:none}
+.cp-le span{display:inline-flex;align-items:center;gap:6px}.cp-le i{width:12px;height:12px;box-sizing:border-box;border-radius:50%;background:#F7EFDB;border:2px solid #43301C}.cp-le .ya{background:#3E6B45;border-width:1px}.cp-le .ac{background:#A5341C;border-width:1px}.cp-le .ap{background:none;border:1px dashed #43301C}
+.cp .qe-mapw,#jgcp{background:#EFE3C6}.cp .qe-zm{right:16px;top:16px}.cp .qe-zm button{border-color:#6B4F2E;border-radius:4px;background:#F4EAD2;color:#43301C}.cp .qe-zm button:hover{background:#fff8e6}
 .cp-nm{font-size:12.5px;color:var(--mute);margin:8px 2px 16px;max-width:900px}
 .qestage.cp .qe-play{grid-template-columns:minmax(0,1fr) 420px}.qestage.cp .qe-mapw canvas{height:calc(100vh - 330px);min-height:400px}
 .cp .qe-side{font-size:15px;line-height:1.55;color:#ddd5c4}.cp .qe-side p{margin:0 0 12px}.cp .qe-side h2{color:var(--ink);outline-offset:6px}.cp .qe-side h2:focus,.cp-u b:focus{outline:none}
@@ -49,4 +50,4 @@
 /* tarjeta en la portada de Juegos: dos juegos, uno debajo de otro */
 .jgh-grid{gap:26px}
 .cp .qe-side .cp-re{margin-top:12px}.cp .qe-note{margin-bottom:0}.qestage .cp-ti h1{font-size:32px}
-@media(max-width:980px){.cp-le{position:static;border-radius:0}.qestage .cp-ti h1{font-size:25px}}
+@media(max-width:980px){.cp-le{position:static;border-width:1px 0 0;border-radius:0}.qestage .cp-ti h1{font-size:25px}}
