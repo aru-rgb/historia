@@ -1,0 +1,3 @@
+# Los PDF son para usuarios registrados y este repositorio es público: se guardan fuera (herramientas/pdf/LEEME.md).
+*.pdf
+__pycache__/

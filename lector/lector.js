@@ -222,7 +222,7 @@ function abrir(id, body, {ancla = false} = {}) {
     const r = body.getBoundingClientRect(); return Math.max(0, Math.min(1, -r.top / Math.max(1, r.height - innerHeight))) * 100;
   };
   const apuntar = () => {
-    if (!activo || !body.isConnected || body.closest(".printing")) return;
+    if (!activo || !body.isConnected) return;
     const p = leido(), y = alturas(); let i = 0; y.forEach((v, k) => { if (v <= 24) i = k; });
     if (p < .3) return;                                     // sigue al principio: no hay nada que recordar
     const sig = i + 1 < y.length ? y[i + 1] : final(), f = Math.max(0, Math.min(1, -y[i] / Math.max(1, sig - y[i])));

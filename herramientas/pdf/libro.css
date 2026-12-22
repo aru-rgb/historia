@@ -1,0 +1,125 @@
+/* Libro en A4 de los documentos de HISTORIA. Sustituye al CSS de la web: aquí no se carga index.html.
+   --cat, --cat-o y --cat-c son los colores del apartado (los pone maquetar.js desde CATS de index.html);
+   --hp es el color de la parte. */
+/* A4 en píxeles enteros (210 × 297 mm con menos de 0,1 mm de diferencia): con milímetros, la caja de texto mide
+   944,88 px y cada página enseña al pie una raya de la siguiente. Caja de texto: 628 × 944 px. */
+@page{size:794px 1123px;margin:96px 83px 83px}
+@page portada{margin:0}
+@page limpia{margin:96px 83px 83px}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{margin:0;color:#1C1B19;font:400 10.3pt/1.58 Inter,sans-serif;font-variant-ligatures:common-ligatures}
+/* Con menos de 1,26 la letra sobresale de su línea y un título que abre página se repite, oculto, en la anterior. */
+h1,h2,h3,h4{font-family:Outfit,Inter,sans-serif;margin:0;line-height:1.28;break-after:avoid;break-inside:avoid;text-wrap:balance}
+a{color:inherit;text-decoration:none}
+
+/* Portada */
+.portada{page:portada;position:relative;width:794px;height:1123px;overflow:hidden;background:radial-gradient(circle at 18% 8%,color-mix(in srgb,var(--cat) 55%,#0B121B) 0,#0B121B 62%);color:#fff;text-align:center;break-after:page}
+.portada .marco{position:absolute;inset:11mm;border:.7mm solid #F5C451}
+.portada .marco::before{content:"";position:absolute;inset:1.6mm;border:.25mm solid #F5C451}
+.portada .esq{position:absolute;width:9mm;height:9mm;background:#0B121B;border:.7mm solid #F5C451;transform:rotate(45deg)}
+.portada .esq::after{content:"";position:absolute;inset:1.7mm;background:#F5C451}
+.portada .e1{left:7.5mm;top:7.5mm}.portada .e2{right:7.5mm;top:7.5mm}.portada .e3{left:7.5mm;bottom:7.5mm}.portada .e4{right:7.5mm;bottom:7.5mm}
+.portada .dentro{position:absolute;inset:26mm 25mm 24mm;display:flex;flex-direction:column;align-items:center}
+.portada .lema{font:700 17pt Outfit,Inter,sans-serif;letter-spacing:.42em;margin-right:-.42em;color:#F5C451}
+.portada .apartado{font:500 9.5pt Outfit,Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;margin-top:3mm;color:#E9E3D5}
+.portada .vista{width:100%;height:98mm;margin-top:13mm;border:.5mm solid #F5C451;outline:.2mm solid #F5C451;outline-offset:1.4mm;background-size:cover;background-position:center}
+.portada .emblema{width:42mm;height:42mm;margin:30mm 0 26mm;border-radius:50%;border:.7mm solid #F5C451;background:var(--cat);display:flex;align-items:center;justify-content:center}
+.portada .emblema svg{width:23mm;height:23mm}
+.portada .titulo{font:800 38pt/1.08 Outfit,Inter,sans-serif;margin-top:15mm;text-wrap:balance}
+.portada .titulo.largo{font-size:29pt}
+.portada .filo{width:34mm;height:.6mm;background:#F5C451;margin:7mm 0}
+.portada .frase{font:400 13pt/1.45 Outfit,Inter,sans-serif;color:#F3EEE4;max-width:125mm;text-wrap:balance}
+.portada .fechas{margin-top:auto;font:600 13pt Outfit,Inter,sans-serif;color:#F5C451}
+.portada .lugar{font:400 10pt Outfit,Inter,sans-serif;color:#E9E3D5;margin-top:1.5mm}
+
+/* Créditos e índice */
+.creditos{page:limpia;break-after:page;height:936px;display:flex;flex-direction:column;justify-content:flex-end;font-size:9.2pt;line-height:1.55;color:#4A4339}
+.creditos b.t{font:700 15pt Outfit,Inter,sans-serif;color:var(--cat-o);display:block;margin-bottom:1mm}
+.creditos p{margin:0 0 3mm;max-width:135mm}
+.indice{page:limpia;break-after:page}
+.indice h1{padding-top:2mm;font-size:25pt;color:#1C1B19;border-bottom:.5mm solid #F5C451;padding-bottom:3mm;margin-bottom:5mm}
+.indice a{display:flex;align-items:baseline;gap:2mm;break-inside:avoid}
+.indice a i{flex:1;border-bottom:.25mm dotted #A79D88;transform:translateY(-.8mm)}
+.indice a b{font-weight:500;font-variant-numeric:tabular-nums;min-width:8mm;text-align:right}
+.indice .p{font:700 11pt Outfit,Inter,sans-serif;color:var(--hp);margin-top:4.2mm;margin-bottom:.8mm;break-after:avoid}
+.indice .s{font-size:9.6pt;line-height:1.62;padding-left:6mm;color:#2E2B26}
+.indice .s span{white-space:nowrap}
+.indice h2{font-size:14pt;margin:9mm 0 3mm;color:#1C1B19;border-bottom:.35mm solid #F5C451}
+.indice .figs{columns:2;column-gap:8mm}
+.indice .figs a{font-size:7.7pt;line-height:1.32;margin-bottom:.5mm;gap:1mm}.indice .figs a span{max-width:69mm}.indice .figs a em{font-style:normal;color:#7A6048}.indice .figs a b{min-width:6mm}
+
+/* Partes */
+.parte{break-before:page}
+.banda{background:var(--hp);color:#fff;padding:8mm 9mm 7mm;margin:0 0 7mm;border-bottom:1.1mm solid #F5C451;break-inside:avoid;break-after:avoid}
+.banda small{display:block;font:600 8.5pt Outfit,Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase;opacity:.9;margin-bottom:1.5mm}
+.banda h1{font-weight:800;font-size:25pt}
+h2{font-size:17.5pt;font-weight:700;color:var(--hp);margin:9mm 0 3.5mm;padding-bottom:1.6mm;border-bottom:.35mm solid #F5C451}
+.banda+section h2:first-child{margin-top:0}
+h3{font-size:12.8pt;font-weight:700;margin:5.8mm 0 1.6mm;color:#1C1B19}
+h4{font-size:11pt;font-weight:700;margin:4mm 0 .8mm;color:var(--hp)}
+h2+h3{margin-top:3mm}
+p{margin:0 0 3.1mm;orphans:3;widows:3;hyphens:auto;text-align:justify}
+ul,ol{margin:0 0 3.4mm;padding-left:5.5mm}li{margin-bottom:1.3mm;orphans:2;widows:2}
+.sm-lead,.lead{font-size:11.8pt;line-height:1.52;text-align:left}
+.nota{font-size:9.2pt;line-height:1.5;color:#5E574B;border-left:.7mm solid var(--hp);padding:.4mm 0 .4mm 4mm;text-align:left}
+.subblk{font:800 10pt Outfit,Inter,sans-serif;letter-spacing:.3em;color:var(--hp);text-align:center;margin:10mm 0 2mm;break-after:avoid}
+.perg{--tinta:#3B2A17}.perg p{color:#33240F;font-size:10.8pt;line-height:1.64}.perg p b{color:#5A3510}
+.perg>p:not(.sm-lead):not(.nota) b:first-child{font-family:Outfit,Inter,sans-serif;font-weight:700}
+
+/* Fichas, tablas y cuadros */
+.box{border:.25mm solid #DDD5C4;border-top:.8mm solid var(--hp);padding:4mm 5mm;margin:4.5mm 0 5.5mm;break-inside:avoid;background:#FCFAF5}
+.box.larga{break-inside:auto}
+.box h4:first-child{margin-top:0}.box>:last-child{margin-bottom:0}
+.sm-ficha{display:grid;grid-template-columns:31mm 1fr;gap:1.4mm 5mm;margin:0;font-size:8.9pt;line-height:1.42}
+.sm-ficha dt{font:600 8pt/1.4 Outfit,Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--hp);padding-top:.5mm}
+.sm-ficha dd{margin:0}.sm-ficha dt,.sm-ficha dd{break-inside:avoid}
+.sm-tab,table{width:100%;border-collapse:collapse;font-size:8.8pt;line-height:1.42;margin:4mm 0 5.5mm}
+th{background:#0B121B;color:#fff;font:600 8.6pt/1.35 Outfit,Inter,sans-serif;text-align:left;padding:2mm 2.6mm}
+td{padding:1.9mm 2.6mm;border-bottom:.2mm solid #DDD5C4;vertical-align:top}
+tbody tr:nth-child(even) td{background:#FAF7F0}
+thead{display:table-header-group}tr{break-inside:avoid}thead{break-after:avoid}
+table.corta{break-inside:avoid}
+/* Ni una fila sola al pie ni una fila sola en la página siguiente. */
+tbody tr:first-child,tbody tr:nth-last-child(2){break-after:avoid}
+.sm-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm;margin:4mm 0 5.5mm;break-inside:avoid}
+.sm-sum div{border:.25mm solid #E3D7B8;border-top:.8mm solid #F5C451;padding:3.4mm}
+.sm-sum b{display:block;font:800 14pt Outfit,Inter,sans-serif;color:#8F6716}.sm-sum span{font-size:8.8pt;line-height:1.4;display:block;margin-top:1mm}
+.sm-myth{display:grid;grid-template-columns:1fr 1fr;border:.25mm solid #DDD5C4;border-bottom:0;margin:4mm 0 5.5mm;font-size:9.2pt;line-height:1.45}
+.sm-myth div{padding:2.4mm 3mm;border-bottom:.25mm solid #DDD5C4;break-inside:avoid}
+.sm-myth .m{color:#8E2517}.sm-myth .r{color:#155E3E;border-left:.25mm solid #DDD5C4}
+.sm-myth .m::before{content:"Mito. ";font-weight:700}.sm-myth .r::before{content:"Realidad. ";font-weight:700}
+.sm-quote{border-left:1mm solid #F5C451;background:#FCFAF5;padding:3mm 5mm;margin:4mm 0;font-style:italic;break-inside:avoid}
+.sm-quote cite{display:block;font-style:normal;font-size:8.6pt;color:#5E574B;margin-top:1.5mm}
+.sm-links{margin:0 0 3.4mm;line-height:1.7}.sm-links a{color:var(--cat-o)}
+.sm-links a:not(:last-child)::after{content:" · ";color:#8B8270}
+.sm-src{font-size:9.2pt;line-height:1.45}.sm-src li{margin-bottom:1mm;break-inside:avoid}
+
+/* Figuras */
+figure{margin:5mm auto 6mm;break-inside:avoid;width:calc(100%*var(--esc,1))}
+/* Retratos y piezas verticales: el alto manda, para que quepan con texto en la misma página. */
+figure.med{width:calc(min(64%,126mm*var(--ar,1))*var(--esc,1))}figure.med.rej{width:calc(min(74%,150mm*var(--ar,1))*var(--esc,1))}figure.est{width:calc(max(30%,126mm*var(--ar,1))*var(--esc,1))}
+figure .ia-m,figure .ia-l{position:relative}
+figure img{display:block;width:100%;height:auto}
+figure svg{display:block;width:100%;height:auto}
+figure .ia-c{position:absolute;inset:0;width:100%;height:100%;font-family:Outfit,Inter,sans-serif}
+figure .ia-p,figure .ia-fila,figure .ia-lupa,.ia-sr{display:none}
+figure.num .ia-c{display:none}
+figure.num .ia-p{display:block;position:absolute;transform:translate(-50%,-50%);width:4.6mm;height:4.6mm;border-radius:50%;background:#FFF8E8;border:.3mm solid #3E2C1E;color:#2A1C10;font:700 7.6pt/3.9mm Outfit,Inter,sans-serif;text-align:center}
+figcaption{font-size:8.5pt;line-height:1.45;color:#4A4339;margin-top:2.2mm}
+figure:not(.med):not(.est) figcaption{width:calc(100%/var(--esc,1));margin-left:calc((100% - 100%/var(--esc,1))/2)}
+figcaption b{color:#1C1B19}.ia-n{font-weight:600;color:#7A6048;margin-right:1mm}
+.ia-fu,.ia-av,.ia-ri{display:block;margin-top:.6mm;font-size:7.8pt;color:#6B5F4C}.ia-ri{color:#8E3426}
+.ia-av:not(.ia-av-no)::before{content:"IA";display:inline-block;margin-right:1.2mm;padding:0 1mm;border:.2mm solid currentColor;border-radius:.6mm;font-size:6.6pt;font-weight:600}
+.ia-id{display:grid;grid-template-columns:1fr 1fr;grid-auto-flow:column;column-gap:6mm;margin:2.5mm 0 0;padding:0;list-style:none;counter-reset:id;font-size:8.3pt;line-height:1.4}
+.ia-id li{counter-increment:id;position:relative;padding-left:6mm;margin-bottom:1mm;break-inside:avoid}
+.ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:4.2mm;height:4.2mm;border-radius:50%;border:.25mm solid #3E2C1E;font:700 6.8pt/3.6mm Outfit,Inter,sans-serif;text-align:center}
+.ia-tr{font-size:8.6pt;line-height:1.45;margin:2mm 0 0}
+.ia-ref,.junto{white-space:nowrap}
+
+.apretada p,.apretada li{font-size:calc(10.3pt*var(--k));line-height:calc(1.58*var(--k))}
+.perg.apretada p{font-size:calc(10.8pt*var(--k));line-height:calc(1.64*var(--k))}
+.apretada table{font-size:calc(8.8pt*var(--k))}.apretada td{padding-block:calc(1.9mm - (1 - var(--k))*12mm)}
+
+/* Solo mientras maquetar.js mide: cada parte se reparte en columnas del tamaño exacto de la página. */
+body.medir .parte{width:628px;height:944px;columns:628px;column-gap:72px;column-fill:auto;break-before:auto;margin-bottom:20mm}
