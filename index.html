@@ -689,6 +689,16 @@ a.encc:hover,a.encc:focus-visible{transform:translateY(-4px);border-color:var(--
 .geoel>button::before{content:"";width:11px;height:11px;margin-top:5px;border-radius:3px;background:var(--c)}.geoel b{font:600 15.5px/1.3 Outfit,sans-serif}.geoel small{grid-column:2;display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;color:var(--mute)}
 .geoel>button:hover b,.geoel.on b{color:var(--gold)}.geoel .d{display:none;padding:0 0 12px 22px}.geoel.on .d{display:block}.geoel .d a{margin-right:12px;font-size:13.5px}
 .geob{padding:9px 16px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--gold);font:600 14px Outfit,sans-serif;cursor:pointer}.geob:hover{border-color:var(--gold)}
+/* mapa de batallas */
+.mhd.msw{max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}.mhd.msw h1{margin:0}
+.bat .mbar{margin-bottom:10px}.bat .btx{flex:1 1 200px;display:flex}.bat .btx input{flex:1;min-width:0;width:100%;box-sizing:border-box;border:1px solid rgba(245,196,81,.16);background:rgba(255,255,255,.035);color:var(--ink);padding:10px 16px;border-radius:999px;font:500 14.5px Inter,sans-serif}.bat .btx input:focus{outline:2px solid var(--gold);outline-offset:1px}.bat .mbar .geob{border-radius:999px}
+.bat .geog{height:calc(100vh - 312px)}@media(max-width:980px){.bat .qe-mapw{scroll-margin-top:12px}}.geoley i.bp-e,.geoley i.bp-a,.geoley i.bp-d{width:12px;height:12px;box-sizing:border-box;border-radius:50%;border:2px solid #fff;background:#F0613E}.geoley i.bp-a{border:2px dashed #FF9B80;background:none}.geoley i.bp-d{border:2.5px dotted #FF9B80;background:none}
+.btl{display:block;width:100%;padding:10px 0;border:0;border-top:1px solid rgba(255,255,255,.09);background:none;color:var(--ink);text-align:left;cursor:pointer}.btl b{font:600 15.5px/1.3 Outfit,sans-serif}.btl:hover b,.btl:focus-visible b{color:var(--gold)}.btl small{display:flex;flex-wrap:wrap;gap:2px 12px;margin-top:3px;font-size:12.5px;color:var(--mute)}#btm{margin-top:12px}#btm[hidden]{display:none}
+.btb{display:grid;grid-template-columns:1fr auto;gap:3px 10px;padding:10px 12px;margin-bottom:8px;border:1px solid rgba(255,255,255,.12);border-radius:12px;font-size:14px}.btb.g{border-color:rgba(245,196,81,.6)}.btb b{font:600 15.5px/1.3 Outfit,sans-serif}.btb em{font:600 12.5px Outfit,sans-serif;color:var(--gold)}.btb small{grid-column:1/-1;font-size:13px;color:#cfc6b2}
+.btw{padding:0;border:0;background:none;color:var(--gold);font:inherit;text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.btt .r{position:relative;height:54px}.bth{position:absolute;left:8px;right:8px;top:0;height:32px;display:flex;align-items:flex-end;gap:1px}.bth i{flex:1;background:rgba(255,255,255,.16);border-radius:2px 2px 0 0}.bth i.on{background:rgba(240,97,62,.8)}
+.geot.btt input{position:absolute;left:0;bottom:-3px;width:100%;height:26px;appearance:none;-webkit-appearance:none;background:none;pointer-events:none}.btt input::-webkit-slider-runnable-track{height:3px;background:rgba(255,255,255,.2)}.btt input::-moz-range-track{height:3px;background:rgba(255,255,255,.2)}
+.btt input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:20px;height:20px;margin-top:-9px;border-radius:50%;background:var(--gold);border:3px solid #0B121B;box-shadow:0 0 0 1px var(--gold);cursor:pointer}.btt input::-moz-range-thumb{pointer-events:auto;width:16px;height:16px;border-radius:50%;background:var(--gold);border:3px solid #0B121B;cursor:pointer}
 .geoq{display:grid;grid-template-columns:auto 1fr;gap:5px 12px;margin:10px 0;font-size:13.5px}.geoq dt{color:var(--gold);white-space:nowrap}.geoq dd{margin:0}
 .geot{display:flex;align-items:center;gap:10px;margin-top:12px;padding:10px 16px;border:1px solid rgba(245,196,81,.35);border-radius:14px;background:rgba(10,16,28,.78)}
 .geot button{flex:none;display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);border-radius:50%;background:none;color:var(--gold);cursor:pointer}.geot button:hover{border-color:var(--gold)}.geot button:disabled{opacity:.35;cursor:default}
@@ -933,6 +943,51 @@ const I18N_T={
 /* Enciclopedias y apartados pendientes (2026-12-22) */
 "Enciclopedias":["Encyclopedias","Enciclopèdies","Encyclopédies"],
 "Todas las enciclopedias":["All encyclopedias","Totes les enciclopèdies","Toutes les encyclopédies"],
+"Mapa de batallas":["Map of battles","Mapa de batalles","Carte des batailles"],
+"Todo el catálogo":["Whole catalogue","Tot el catàleg","Tout le catalogue"],
+"Batallas":["Battles","Batalles","Batailles"],
+"batalla":["battle","batalla","bataille"],
+"batallas":["battles","batalles","batailles"],
+"Buscar batalla, lugar o mando":["Search battle, place or commander","Cerca batalla, lloc o comandament","Chercher une bataille, un lieu ou un chef"],
+"Civilización o bando":["Civilisation or side","Civilització o bàndol","Civilisation ou camp"],
+"Guerra o campaña":["War or campaign","Guerra o campanya","Guerre ou campagne"],
+"Todas las zonas":["All regions","Totes les zones","Toutes les régions"],
+"Quitar filtros":["Clear filters","Treu els filtres","Effacer les filtres"],
+"Lugar exacto":["Exact location","Lloc exacte","Lieu exact"],
+"Lugar aproximado":["Approximate location","Lloc aproximat","Lieu approximatif"],
+"Lugar discutido":["Disputed location","Lloc discutit","Lieu discuté"],
+"Sin marcador en el mapa":["Not marked on the map","Sense marcador al mapa","Sans repère sur la carte"],
+"Sin marcador en el mapa:":["Not marked on the map:","Sense marcador al mapa:","Sans repère sur la carte :"],
+"El lugar está identificado y las fuentes coinciden. No indica los límites del campo de batalla.":["The place is identified and the sources agree. It does not show the limits of the battlefield.","El lloc està identificat i les fonts coincideixen. No indica els límits del camp de batalla.","Le lieu est identifié et les sources concordent. Il n’indique pas les limites du champ de bataille."],
+"Se conoce la zona, pero no el punto exacto o falta una segunda fuente que lo confirme.":["The area is known, but not the exact spot, or a second source is still needed.","Es coneix la zona, però no el punt exacte, o falta una segona font que ho confirmi.","La zone est connue, mais pas le point exact, ou il manque une seconde source."],
+"Los historiadores proponen lugares distintos.":["Historians propose different locations.","Els historiadors proposen llocs diferents.","Les historiens proposent des lieux différents."],
+"No se conoce el lugar o no se puede señalar en un solo punto.":["The place is unknown or cannot be shown as a single point.","No es coneix el lloc o no es pot assenyalar en un sol punt.","Le lieu est inconnu ou ne peut pas être indiqué par un seul point."],
+"Sin una segunda fuente que confirme el punto.":["No second source confirms this spot.","Sense una segona font que confirmi el punt.","Aucune seconde source ne confirme ce point."],
+"Se libraron en el mismo lugar o muy cerca.":["They were fought in the same place or very close by.","Es van lliurar al mateix lloc o molt a prop.","Elles se sont déroulées au même endroit ou tout près."],
+"Toca un marcador o elige una de la lista.":["Tap a marker or choose one from the list.","Toca un marcador o tria’n una de la llista.","Touchez un repère ou choisissez-en une dans la liste."],
+"Ninguna batalla cumple estos filtros.":["No battle matches these filters.","Cap batalla compleix aquests filtres.","Aucune bataille ne correspond à ces filtres."],
+"Faltan batallas: solo se pueden filtrar por bando o guerra las que ya tienen ese dato contrastado.":["Some battles are missing: only those with this information can be filtered by side or war.","Hi falten batalles: només es poden filtrar per bàndol o guerra les que ja tenen aquesta dada.","Il manque des batailles : seules celles dont cette donnée est renseignée peuvent être filtrées par camp ou par guerre."],
+"Lugares y guerras contrastados con Wikidata y la base CDB90, ambas de dominio público (CC0).":["Places and wars checked against Wikidata and the CDB90 database, both public domain (CC0).","Llocs i guerres contrastats amb Wikidata i la base CDB90, totes dues de domini públic (CC0).","Lieux et guerres vérifiés avec Wikidata et la base CDB90, toutes deux du domaine public (CC0)."],
+"Los datos se siguen completando.":["The data is still being completed.","Les dades es continuen completant.","Les données sont encore en cours de saisie."],
+"← Todas las batallas":["← All battles","← Totes les batalles","← Toutes les batailles"],
+"← Batallas de este lugar":["← Battles in this place","← Batalles d’aquest lloc","← Batailles de ce lieu"],
+"Documentos":["Documents","Documents","Documents"],
+"Bandos":["Sides","Bàndols","Camps"],
+"Victoria":["Victory","Victòria","Victoire"],
+"Mandos:":["Commanders:","Comandaments:","Chefs :"],
+"Sin identificar":["Unidentified","Sense identificar","Non identifié"],
+"Lugar desconocido":["Unknown location","Lloc desconegut","Lieu inconnu"],
+"Sin vencedor claro.":["No clear winner.","Sense un vencedor clar.","Pas de vainqueur clair."],
+"No consta quién venció.":["The winner is not recorded.","No consta qui va vèncer.","Le vainqueur n’est pas connu."],
+"Qué se sabe":["What is known","Què se’n sap","Ce que l’on sait"],
+"Bandos, mandos y resultado pendientes de contrastar.":["Sides, commanders and result still to be checked.","Bàndols, comandaments i resultat pendents de contrastar.","Camps, chefs et résultat encore à vérifier."],
+"Bandos, mandos y resultado: redacción propia, pendiente de citar fuente a fuente.":["Sides, commanders and result: written by HISTORIA, individual sources still to be cited.","Bàndols, comandaments i resultat: redacció pròpia, pendent de citar font per font.","Camps, chefs et résultat : rédaction propre, sources à citer une par une."],
+"Documento general →":["General document →","Document general →","Document général →"],
+"Documento militar →":["Military document →","Document militar →","Document militaire →"],
+"También figura en el catálogo como:":["Also in the catalogue as:","També figura al catàleg com a:","Figure aussi au catalogue sous :"],
+"Fuente del lugar:":["Source of the location:","Font del lloc:","Source du lieu :"],
+"catálogo de HISTORIA":["HISTORIA catalogue","catàleg d’HISTORIA","catalogue d’HISTORIA"],
+"Ver en el mapa de batallas →":["See on the map of battles →","Veure al mapa de batalles →","Voir sur la carte des batailles →"],
 "Mapa histórico":["Historical map","Mapa històric","Carte historique"],
 "Museo virtual":["Virtual museum","Museu virtual","Musée virtuel"],
 "Exploraciones y expediciones":["Explorations and expeditions","Exploracions i expedicions","Explorations et expéditions"],
@@ -2113,6 +2168,7 @@ async function doc(id){
     catch(_){body.innerHTML=`<div class="soon"><h2>No se ha podido cargar</h2><p>Vuelve a intentarlo en un momento.</p></div>`}
   } else {
     body.innerHTML=`<div class="soon"><h2>${it.s===1?"En preparación":"Próximamente"}</h2><p>Este documento aún no está escrito. Forma parte de la época <b>${esc(e.n)}</b>, en el apartado <b>${C.n}</b>.</p></div>`;
+    if(it.c==="acc")esBatalla(id).then(k=>{if(k&&body.isConnected)body.querySelector(".soon").insertAdjacentHTML("beforeend",`<p><a href="#mapa/batallas/${k}">Ver en el mapa de batallas →</a></p>`)});
   }
 }
 function smart(body){
@@ -2175,7 +2231,7 @@ function mapa(zz,ze){
   const ALL=D.items.filter(x=>x.g);const SHOW=x=>MF[x.c]||(MEP>=0&&!Object.values(MF).some(Boolean));let MF={civ:0,ciu:0,per:0,acc:0,din:0,rel:0},MPEND=1,MEP=-1;const LV=[2048,4096,8192,16384,32768,65536],KMAX=64;
   const V={mundo:[-180,180,85,-60],oriente:[18,72,44,18]};const ZZ=ZONAS[zz]&&ZONAS[zz].v?zz:null;if(ZZ)V["z"+ZZ]=ZONAS[ZZ].v;const ZE=ZZ&&D.epochs[ze]?ze:null;
   const ZOPT=Object.entries(ZONAS).filter(([z,Z])=>Z.v).map(([z,Z])=>`<option value="z${z}">${esc(Z.n)}</option>`).join("");V.oriente=V.oriente;Object.entries(ZONAS).forEach(([z,Z])=>{if(Z.v)V["z"+z]=Z.v});
-  app.innerHTML=`<div class="mstage"><div class="mhd"><h1>Dónde ocurrió</h1>${ZE!==null?`<a class="zback" href="#epoca-${ZE+1}">← Volver a ${esc(D.epochs[ZE].n)}</a>`:""}</div><div class="mbar"><label class="mgrp"><span class="mlab">Zona</span><select id="mzona" aria-label="Zona"><option value="mundo">Mundo entero</option><option value="oriente">Oriente Próximo y Mediterráneo</option>${ZOPT}</select></label><label class="mgrp"><span class="mlab">Época</span><select id="mep" aria-label="Época"><option value="-1">Todas las épocas</option>${D.epochs.map((e,i)=>ALL.some(x=>x.e===i)?`<option value="${i}">${esc(e.n)}</option>`:"").join("")}</select></label><div class="mgrp mgrow" id="mdd" data-multi data-ph="Elige apartados"><span class="mlab">Apartados</span><div class="fb-ps" id="mddp"><button type="button" class="fb-p" data-all data-mall="1" style="--c:#F5C451"><i></i>Todos</button>${["civ","ciu","per","acc","din","rel"].map(c=>`<button type="button" class="fb-p" data-mc="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div></div><div class="mwrap"><div class="mapw" id="mapw"><div class="mapi" id="mapi"><img class="nb" src="tiles/base.jpg" alt="Mapamundi"></div><div class="mtl" id="mtl"></div><div class="mpts" id="mpts"></div><canvas class="mcv" id="mcv"></canvas><div class="mtip" id="mtip"></div></div><span class="mcount" id="mcount"></span><p class="mcred">Mapa base: Natural Earth (dominio público). Ubicaciones aproximadas del centro de cada civilización.</p></div></div><div id="mrel"></div>`;
+  app.innerHTML=`<div class="mstage"><div class="mhd msw"><h1>Dónde ocurrió</h1>${mapaSw(0)}${ZE!==null?`<a class="zback" href="#epoca-${ZE+1}">← Volver a ${esc(D.epochs[ZE].n)}</a>`:""}</div><div class="mbar"><label class="mgrp"><span class="mlab">Zona</span><select id="mzona" aria-label="Zona"><option value="mundo">Mundo entero</option><option value="oriente">Oriente Próximo y Mediterráneo</option>${ZOPT}</select></label><label class="mgrp"><span class="mlab">Época</span><select id="mep" aria-label="Época"><option value="-1">Todas las épocas</option>${D.epochs.map((e,i)=>ALL.some(x=>x.e===i)?`<option value="${i}">${esc(e.n)}</option>`:"").join("")}</select></label><div class="mgrp mgrow" id="mdd" data-multi data-ph="Elige apartados"><span class="mlab">Apartados</span><div class="fb-ps" id="mddp"><button type="button" class="fb-p" data-all data-mall="1" style="--c:#F5C451"><i></i>Todos</button>${["civ","ciu","per","acc","din","rel"].map(c=>`<button type="button" class="fb-p" data-mc="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div></div></div><div class="mwrap"><div class="mapw" id="mapw"><div class="mapi" id="mapi"><img class="nb" src="tiles/base.jpg" alt="Mapamundi"></div><div class="mtl" id="mtl"></div><div class="mpts" id="mpts"></div><canvas class="mcv" id="mcv"></canvas><div class="mtip" id="mtip"></div></div><span class="mcount" id="mcount"></span><p class="mcred">Mapa base: Natural Earth (dominio público). Ubicaciones aproximadas del centro de cada civilización.</p></div></div><div id="mrel"></div>`;
   {const st=app.querySelector(".mstage"),m=document.getElementById("mapw");if(st&&m){const mb=st.querySelector(".mbar"),cl=mb&&typeof fddInit==="function"?mb.cloneNode(true):null;if(cl){mb.replaceWith(cl);try{fddInit(cl)}catch(_){}}const set=av=>st.style.setProperty("--mw",Math.round(Math.max(320,Math.min(document.documentElement.clientWidth-32,av*2)))+"px");const mn=app.closest("main")||app,below=Math.max(8,mn.getBoundingClientRect().bottom-m.getBoundingClientRect().bottom);set(innerHeight-(m.getBoundingClientRect().top+scrollY)-below-2);if(cl)cl.replaceWith(mb)}}
   {document.getElementById("mzona").onchange=e=>set(e.target.value)}
   const mw=document.getElementById("mapw"),mi=document.getElementById("mapi");let k=1,tx=0,ty=0,drag=null,moved=0;
@@ -2689,6 +2745,94 @@ function JGdoc(e){const ns=[e.n,...e.a,...(e.en||[])].map(qnorm);const d=PUB().f
    · El mundo reutiliza los mapas de «¿Quién es?» (quienes/). Todas sus fronteras son aproximadas; los nombres que no corresponden a
      la fecha se corrigen en quienes/index.json, igual que en el juego, y «mundo.mas» añade los años en que un territorio sale tan
      pequeño que el juego no lo usa. Cómo añadir un caso: herramientas/enciclopedias/LEEME.md */
+/* Mapa de batallas (#mapa/batallas y #mapa/batallas/<id>). Datos: batallas.json, que se descarga solo al
+   abrirlo y genera herramientas/batallas/construir.py. Fecha, lugar y época salen del catálogo. */
+let BAT=null;const BATS={f:null};
+async function batallas(arg){
+  if(!BAT){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">Cargando mapa…</p>';
+    try{const r=await fetch("batallas.json",{cache:"no-cache"});if(!r.ok)throw 0;const B=await r.json(),R={};
+      B.L=Object.entries(B.batallas).filter(([id])=>byId[id]).map(([id,b])=>{const it=byId[id],o={id,it,b,y0:Math.floor(it.y[0]),y1:Math.floor(it.y[1]),p:b.p,g:b.g,w:b.w===undefined?"":B.guerras[b.w],l:(b.b||[]).map(s=>({c:s[0].map(i=>B.civs[i]),m:s[1]}))};
+        o.c=o.l.flatMap(s=>s.c);o.k=batK([it.t,it.lu,o.w,...o.c,...o.l.flatMap(s=>s.m)].join(" "));(b.o||[]).forEach(a=>R[a]=id);return o}).sort((a,b)=>a.y0-b.y0||a.it.t.localeCompare(b.it.t,"es"));
+      B.rep=R;B.I=Object.fromEntries(B.L.map(o=>[o.id,o]));BAT=B}
+    catch(_){app.innerHTML='<p style="padding:80px 0">No se pudo cargar el mapa.</p>';return}
+    if(!location.hash.startsWith("#mapa/batallas"))return}
+  document.body.classList.add("nofoot");
+  const PASO=100,Y0=Math.floor(BAT.L[0].y0/PASO)*PASO,NS=Math.ceil((BAT.L[BAT.L.length-1].y0+1-Y0)/PASO);
+  const F=BATS.f||(BATS.f={q:"",e:"",c:"",z:"",w:"",a:0,b:NS});
+  const cuenta=f=>{const m={};BAT.L.forEach(o=>new Set(f(o)).forEach(k=>{if(k!=="")m[k]=(m[k]||0)+1}));return m},NE=cuenta(o=>[o.it.e]),NZ=cuenta(o=>[o.it.z]),NC=cuenta(o=>o.c),NW=cuenta(o=>[o.w]);
+  const lista=(m,id)=>`<datalist id="${id}">${Object.keys(m).sort((a,b)=>a.localeCompare(b,"es")).map(k=>`<option value="${esc(k)}">${m[k]}</option>`).join("")}</datalist>`;
+  app.innerHTML=`<div class="tlstage geo bat"><header class="geohd"><h1>Mapa de batallas</h1>${mapaSw(1)}</header>
+  <div class="mbar"><div class="mgrp btx"><input type="search" id="btq" placeholder="Buscar batalla, lugar o mando" aria-label="Buscar batalla, lugar o mando"></div>
+  <label class="mgrp"><span class="mlab">Época</span><select id="bte" aria-label="Época"><option value="">Todas las épocas</option>${D.epochs.map((e,i)=>NE[i]?`<option value="${i}">${esc(e.n)}</option>`:"").join("")}</select></label>
+  <label class="mgrp"><span class="mlab">Zona</span><select id="btz" aria-label="Zona"><option value="">Todas las zonas</option>${Object.entries(ZONAS).map(([z,Z])=>NZ[z]?`<option value="${z}">${esc(Z.n)}</option>`:"").join("")}</select></label>
+  <div class="mgrp btx"><input type="search" id="btc" list="btcl" placeholder="Civilización o bando" aria-label="Civilización o bando">${lista(NC,"btcl")}</div>
+  <div class="mgrp btx"><input type="search" id="btw" list="btwl" placeholder="Guerra o campaña" aria-label="Guerra o campaña">${lista(NW,"btwl")}</div>
+  <button type="button" class="geob" id="btx">Quitar filtros</button></div>
+  <div class="geog"><div class="qe-mapw"><canvas id="btcv" role="img" aria-label="Mapa de batallas"></canvas><div class="qe-zm"><button type="button" id="btzi" title="Acercar" aria-label="Acercar">+</button><button type="button" id="btzo" title="Alejar" aria-label="Alejar">−</button><button type="button" id="btzt" title="Ver todo" aria-label="Ver todo">⟲</button></div>
+  <div class="geoley"><span><i class="bp-e"></i>Lugar exacto</span><span><i class="bp-a"></i>Aproximado</span><span><i class="bp-d"></i>Discutido</span></div></div><aside class="geop" id="btp" aria-live="polite"></aside></div>
+  <div class="geot btt"><b id="btf"></b><div class="r"><div class="bth" id="bth" aria-hidden="true"></div><input type="range" id="bta" min="0" max="${NS-1}" step="1" aria-label="Desde"><input type="range" id="btb" min="1" max="${NS}" step="1" aria-label="Hasta"></div></div></div>`;
+  const $=id=>document.getElementById(id),cv=$("btcv"),pan=$("btp"),PR={e:["Lugar exacto","El lugar está identificado y las fuentes coinciden. No indica los límites del campo de batalla."],a:["Lugar aproximado","Se conoce la zona, pero no el punto exacto o falta una segunda fuente que lo confirme."],d:["Lugar discutido","Los historiadores proponen lugares distintos."],n:["Sin marcador en el mapa","No se conoce el lugar o no se puede señalar en un solo punto."]};
+  const lim=()=>[Y0+F.a*PASO,Y0+F.b*PASO],fecha=y=>qyr(y===0?1:y);
+  let V=[],G=[],sel=null,grupo=null,n=0,toS=null,obs=null;
+  const alguno=(L,q,M)=>M[q]?L.includes(q):L.some(v=>batK(v).includes(batK(q)));
+  const pasa=(o,sinT)=>{const[a,b]=lim(),q=batK(F.q);return(F.e===""||o.it.e===+F.e)&&(!F.z||o.it.z===F.z)&&(!F.c||alguno(o.c,F.c,NC))&&(!F.w||alguno([o.w],F.w,NW))&&(!q||q.split(" ").every(p=>o.k.includes(p)))&&(sinT||o.y1>=a&&o.y0<b)};
+  const radio=n=>n<2?9:13+Math.min(15,Math.log2(n)*2.1);
+  const agrupa=(W,H)=>{ /* rejilla fija al mapa y después se unen los grupos cuyos círculos se taparían */
+    const R=44,[ox,oy]=toS(-180,90),C=new Map();V.forEach(o=>{if(!o.g||o===sel)return;const[x,y]=toS(o.g[1],o.g[0]);if(x<-90||y<-90||x>W+90||y>H+90)return;const k=Math.floor((x-ox)/R)+"_"+Math.floor((y-oy)/R);let c=C.get(k);if(!c)C.set(k,c={x:0,y:0,L:[]});c.x+=x;c.y+=y;c.L.push(o)});
+    const S=[...C.values()].map(c=>({x:c.x/c.L.length,y:c.y/c.L.length,L:c.L})).sort((a,b)=>b.L.length-a.L.length),out=[];
+    S.forEach(c=>{const n=c.L.length,m=out.find(d=>Math.hypot(d.x-c.x,d.y-c.y)<(radio(d.L.length)+radio(n))*.92);if(!m){out.push(c);return}const t=m.L.length;m.x=(m.x*t+c.x*n)/(t+n);m.y=(m.y*t+c.y*n)/(t+n);m.L=m.L.concat(c.L)});if(sel&&sel.g){const[x,y]=toS(sel.g[1],sel.g[0]);out.push({x,y,L:[sel]})}return out};
+  const M=qMap(cv,{pinta(ctx,ts,path,{W,H}){toS=ts;G=agrupa(W,H).filter(c=>c.x>-30&&c.x<W+30&&c.y>-30&&c.y<H+30);const B=[],uno=[];
+      const punto=(x,y,o,on)=>{ctx.beginPath();ctx.arc(x,y,on?10:7,0,7);ctx.fillStyle=o.p==="e"?(on?"#F5C451":"#F0613E"):on?"#0B121B":"rgba(11,18,27,.75)";ctx.fill();ctx.setLineDash(o.p==="a"?[4,2.6]:o.p==="d"?[1.5,3]:[]);ctx.lineWidth=o.p==="e"?1.8:2.4;ctx.strokeStyle=o.p==="e"?"#fff":on?"#F5C451":"#FF9B80";ctx.stroke();ctx.setLineDash([])};
+      G.forEach(c=>{const s=c.L.length;if(s===1){punto(c.x,c.y,c.L[0],c.L[0]===sel);uno.push(c);B.push([c.x-9,c.y-9,c.x+9,c.y+9]);return}
+        const r=c.r=radio(s);ctx.beginPath();ctx.arc(c.x,c.y,r+4,0,7);ctx.fillStyle="rgba(240,97,62,.28)";ctx.fill();ctx.beginPath();ctx.arc(c.x,c.y,r,0,7);ctx.fillStyle="rgba(150,45,24,.94)";ctx.fill();ctx.lineWidth=1.4;ctx.strokeStyle="rgba(255,255,255,.75)";ctx.stroke();
+        ctx.fillStyle="#fff";ctx.font="700 13px Outfit,sans-serif";ctx.textAlign="center";ctx.fillText(s,c.x,c.y+4.5);ctx.textAlign="left";B.push([c.x-r,c.y-r,c.x+r,c.y+r])});
+      if(uno.length<60)uno.sort((a,b)=>(b.L[0]===sel)-(a.L[0]===sel)).forEach(c=>{const t=c.L[0].it.t;ctx.font="600 12.5px Outfit,sans-serif";const w=ctx.measureText(t).width;for(const x of[c.x+13,c.x-13-w]){const b=[x-3,c.y-9,x+w+3,c.y+8];if(B.some(d=>b[0]<d[2]&&b[2]>d[0]&&b[1]<d[3]&&b[3]>d[1]))continue;B.push(b);ctx.lineJoin="round";ctx.lineWidth=3.5;ctx.strokeStyle="rgba(6,10,16,.9)";ctx.strokeText(t,x,c.y+4);ctx.fillStyle=c.L[0]===sel?"#F5C451":"#fff";ctx.fillText(t,x,c.y+4);break}})},
+    toca(lon,lat,x,y){let m=null,bd=1e9;G.forEach(c=>{const d=Math.hypot(c.x-x,c.y-y);if(d<(c.r||9)+8&&d<bd){bd=d;m=c}});if(!m)return;
+      if(m.L.length===1){elige(m.L[0]);return}
+      const X=m.L.map(o=>o.g[1]),Y=m.L.map(o=>o.g[0]),dx=Math.max(...X)-Math.min(...X),dy=Math.max(...Y)-Math.min(...Y),s=M.vista();
+      if(Math.max(dx,dy)<.02||s[1]-s[0]<1.2*Math.max(1,2*cv.clientHeight/cv.clientWidth)*360/60*1.02&&Math.max(dx,dy)<.12){sel=null;grupo=m.L;url();panel();M.draw();return}
+      encuadra(m.L)}});
+  const encuadra=L=>{const P=L.filter(o=>o.g);if(!P.length){M.draw();return}const X=P.map(o=>o.g[1]),Y=P.map(o=>o.g[0]),x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y),a=Math.max(.05,(x1-x0)*.12),b=Math.max(.05,(y1-y0)*.12);M.fit([x0-a,x1+a,y1+b,y0-b])};
+  const url=()=>history.replaceState(null,"","#mapa/batallas"+(sel?"/"+sel.id:""));
+  const elige=(o,mover)=>{sel=o;url();panel();if(mover&&o.g)M.fit([o.g[1]-5,o.g[1]+5,o.g[0]+3,o.g[0]-3]);else M.draw()};
+  const fila=o=>`<button type="button" class="btl" data-b="${o.id}"><b>${esc(o.it.t)}</b><small><span>${esc(o.it.f)}</span>${o.w?`<span>${esc(o.w)}</span>`:""}${o.g?"":"<span>Sin marcador en el mapa</span>"}</small></button>`;
+  const mas=()=>{const L=grupo||V,c=$("btli");if(!c)return;c.insertAdjacentHTML("beforeend",L.slice(n,n+60).map(fila).join(""));n+=60;const m=$("btm");m.hidden=n>=L.length};
+  const panel=()=>{if(obs)obs.disconnect();pan.scrollTop=0;if(sel){ficha();return}
+    const L=grupo||V,s=L.filter(o=>!o.g).length;n=0;
+    pan.innerHTML=`${grupo?'<button type="button" class="geob" id="btv">← Todas las batallas</button>':""}<h2><span>${L.length.toLocaleString("es-ES")}</span> <span>${pl(L.length,"batalla","batallas")}</span></h2>${grupo?'<p>Se libraron en el mismo lugar o muy cerca.</p>':L.length?"<p>Toca un marcador o elige una de la lista.</p>":"<p>Ninguna batalla cumple estos filtros.</p>"}${s?`<p class="n"><span>Sin marcador en el mapa:</span> ${s}</p>`:""}${F.c||F.w?'<p class="n">Faltan batallas: solo se pueden filtrar por bando o guerra las que ya tienen ese dato contrastado.</p>':""}<div id="btli"></div><button type="button" class="geob" id="btm">Mostrar más</button><p class="n" style="margin-top:14px"><span>Lugares y guerras contrastados con Wikidata y la base CDB90, ambas de dominio público (CC0).</span> <span>Los datos se siguen completando.</span></p>`;
+    mas();$("btm").onclick=mas;if("IntersectionObserver" in window){obs=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)&&innerWidth>980)mas()},{root:pan,rootMargin:"200px"});obs.observe($("btm"))}
+    const v=$("btv");if(v)v.onclick=()=>{grupo=null;panel()}};
+  const ficha=()=>{const o=sel,it=o.it,[t,x]=PR[o.p],bando=(s,i)=>s&&(s.c.length||s.m.length)?`<div class="btb${o.b.r===i?" g":""}"><b>${s.c.map(esc).join(", ")||"<span>Sin identificar</span>"}</b>${o.b.r===i?"<em>Victoria</em>":""}${s.m.length?`<small><span>Mandos:</span> ${s.m.map(esc).join(", ")}</small>`:""}</div>`:"",f=o.b.f;
+    pan.innerHTML=`<button type="button" class="geob" id="btv">${grupo?"← Batallas de este lugar":"← Todas las batallas"}</button><div class="f" style="margin-top:14px">${esc(it.f)}</div><h2>${esc(it.t)}</h2><p><span>${esc(it.lu||"Lugar desconocido")}</span> · <span>${esc(D.epochs[it.e].n)}</span></p>
+    ${o.w?`<h3>Guerra o campaña</h3><p><button type="button" class="btw" id="btgw">${esc(o.w)}</button></p>`:""}
+    ${o.c.length?`<h3>Bandos</h3>${o.l.map((s,i)=>bando(s,i+1)).join("")}${o.b.r===0?"<p>Sin vencedor claro.</p>":o.b.r?"":"<p>No consta quién venció.</p>"}`:""}
+    ${o.b.n?`<h3>Qué se sabe</h3><p>${esc(o.b.n)}</p>`:""}
+    ${o.c.length||o.b.n?"":'<p class="n">Bandos, mandos y resultado pendientes de contrastar.</p>'}
+    <h3>${t}</h3><p>${esc(o.b.l||x)}</p>
+    <h3>Documentos</h3><p id="btd"><a href="#doc-${o.id}">Documento general →</a></p>
+    ${o.b.o?`<p class="n"><span>También figura en el catálogo como:</span> ${o.b.o.map(a=>esc(byId[a].t)).join(", ")}</p>`:""}
+    <p class="n"><span>Fuente del lugar:</span> ${f?(f[0]==="Wikidata"?`<a href="https://www.wikidata.org/wiki/${f[1]}" target="_blank" rel="noopener">Wikidata</a>`:"CDB90"):"<span>catálogo de HISTORIA</span>"}</p>${o.c.length?'<p class="n">Bandos, mandos y resultado: redacción propia, pendiente de citar fuente a fuente.</p>':""}`;
+    $("btv").onclick=()=>{sel=null;url();panel();M.draw()};const w=$("btgw");if(w)w.onclick=()=>{limpia();F.w=o.w;sel=grupo=null;url();pone();filtra(1)};
+    fetch("militar.json").then(r=>r.json()).then(m=>{const d=(m.docs||[]).find(d=>[].concat(d.ref||[]).includes(o.id));if(d&&sel===o&&$("btd"))$("btd").insertAdjacentHTML("beforeend",`<br><a href="#militar/${d.id}">Documento militar →</a>`)}).catch(()=>{})};
+  const barras=()=>{const h=Array(NS).fill(0);BAT.L.forEach(o=>{if(pasa(o,1))h[Math.min(NS-1,Math.floor((o.y0-Y0)/PASO))]++});const m=Math.max(1,...h);$("bth").innerHTML=h.map((v,i)=>`<i class="${i>=F.a&&i<F.b?"on":""}" style="height:${v?Math.max(8,Math.sqrt(v/m)*100):0}%"></i>`).join("");
+    const[a,b]=lim();$("btf").innerHTML=F.a===0&&F.b===NS?"Toda la historia":`${fecha(a)} – ${F.b===NS?"hoy":fecha(b)}`};
+  const filtra=enc=>{V=BAT.L.filter(o=>pasa(o));grupo=null;if(sel&&!V.includes(sel)){sel=null;url()}barras();panel();enc?encuadra(V):M.draw()};
+  const pone=()=>{$("btq").value=F.q;$("bte").value=F.e;$("btz").value=F.z;$("btc").value=F.c;$("btw").value=F.w;$("bta").value=F.a;$("btb").value=F.b};
+  const limpia=()=>Object.assign(F,{q:"",e:"",c:"",z:"",w:"",a:0,b:NS});
+  let tq=0;const tecla=(id,k)=>$(id).oninput=()=>{clearTimeout(tq);tq=setTimeout(()=>{if(!cv.isConnected)return;F[k]=$(id).value.trim();sel=null;url();filtra(!!F[k])},260)};
+  tecla("btq","q");tecla("btc","c");tecla("btw","w");
+  $("bte").onchange=e=>{F.e=e.target.value;sel=null;url();filtra(1)};$("btz").onchange=e=>{F.z=e.target.value;sel=null;url();filtra(1)};
+  $("bta").oninput=e=>{F.a=Math.min(+e.target.value,F.b-1);e.target.value=F.a;filtra()};$("btb").oninput=e=>{F.b=Math.max(+e.target.value,F.a+1);e.target.value=F.b;filtra()};
+  $("btx").onclick=()=>{limpia();sel=null;url();pone();filtra(1)};
+  $("btzi").onclick=()=>M.zoomAt(1.6);$("btzo").onclick=()=>M.zoomAt(1/1.6);$("btzt").onclick=()=>M.fit([-180,180,85,-60]);
+  pan.addEventListener("click",e=>{const b=e.target.closest("[data-b]");if(b){elige(BAT.I[b.dataset.b],1);if(innerWidth<=980)cv.closest(".qe-mapw").scrollIntoView({block:"start"})}});
+  const id=BAT.rep[arg]||arg,ini=BAT.I[id];if(ini&&!pasa(ini))limpia();
+  requestAnimationFrame(()=>{if(!cv.isConnected)return;M.size();pone();filtra();if(ini)elige(ini,1);else encuadra(V)});
+}
+/* id con el que una ficha figura en el mapa de batallas, o null */
+let BATID=null;const esBatalla=id=>(BATID=BATID||fetch("batallas.json",{cache:"no-cache"}).then(r=>r.json()).then(b=>{const m={};Object.entries(b.batallas).forEach(([k,v])=>{m[k]=k;(v.o||[]).forEach(a=>m[a]=k)});return m}).catch(()=>({}))).then(m=>m[id]||null);
+const batK=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+const mapaSw=b=>`<nav class="geosw" aria-label="Mapa"><a href="#mapa"${b?"":' class="on" aria-current="page"'}>Todo el catálogo</a><a href="#mapa/batallas"${b?' class="on" aria-current="page"':""}>Batallas</a></nav>`;
 let GEO=null;const GEOS={cap:null,play:0};
 async function geopolitica(cual,arg){
   if(!GEO){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">Cargando mapa…</p>';
@@ -2802,7 +2946,7 @@ function route(){
   app.classList.toggle("wide",h.startsWith("epoca-"));
   if(h.startsWith("epoca-"))epoch(parseInt(h.slice(6),10)-1);
   else if(h.startsWith("doc-"))doc(h.slice(4));
-  else if(h==="biblioteca"){location.replace("#epocas");return}else if(h.startsWith("buscar"))buscar(decodeURIComponent(h.slice(7)));else if(h==="mapa"||h.startsWith("mapa/")){const q=h.split("/");mapa(q[1],q[2]!==undefined?parseInt(q[2],10):null)}else if(h==="linea"||h.startsWith("linea/"))linea(h.split("/")[1]);else if(h==="arboles"||h.startsWith("arboles/"))arboles(h.split("/")[1]);else if(h==="enciclopedias")enciclopedias();else if(h==="militar"||h.startsWith("militar/"))enciclopedia("militar",h.split("/")[1]);else if(h==="politica/atlas"||h.startsWith("politica/atlas/"))geopolitica(h.split("/")[2],h.split("/")[3]);else if(h==="politica"||h.startsWith("politica/"))enciclopedia("politica",h.split("/")[1]);else if(h==="juegos"||h.startsWith("juegos/"))juegos(h.split("/")[1]);
+  else if(h==="biblioteca"){location.replace("#epocas");return}else if(h.startsWith("buscar"))buscar(decodeURIComponent(h.slice(7)));else if(h==="mapa/batallas"||h.startsWith("mapa/batallas/"))batallas(h.split("/")[2]);else if(h==="mapa"||h.startsWith("mapa/")){const q=h.split("/");mapa(q[1],q[2]!==undefined?parseInt(q[2],10):null)}else if(h==="linea"||h.startsWith("linea/"))linea(h.split("/")[1]);else if(h==="arboles"||h.startsWith("arboles/"))arboles(h.split("/")[1]);else if(h==="enciclopedias")enciclopedias();else if(h==="militar"||h.startsWith("militar/"))enciclopedia("militar",h.split("/")[1]);else if(h==="politica/atlas"||h.startsWith("politica/atlas/"))geopolitica(h.split("/")[2],h.split("/")[3]);else if(h==="politica"||h.startsWith("politica/"))enciclopedia("politica",h.split("/")[1]);else if(h==="juegos"||h.startsWith("juegos/"))juegos(h.split("/")[1]);
   else if(h==="viajes"||h.startsWith("viaje/")){if(window.viajeRoute)viajeRoute(h,{app,esc,D,byId})}
   else if(h==="favoritos")favoritos();else if(h==="azar"){const P=PUB();location.replace("#doc-"+P[Math.floor(Math.random()*P.length)].id);return}
   else{home(h);window.scrollTo(0,0);setOn(h);return}

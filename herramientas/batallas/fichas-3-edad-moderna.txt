@@ -1,0 +1,200 @@
+# id | guerra o campaña | bando 1 | mandos 1 | bando 2 | mandos 2 | vence | nota
+batalla-de-fornovo|Guerras de Italia|Liga de Venecia|Francisco II Gonzaga|Francia|Carlos VIII|0|
+batalla-de-cerinola|Guerra de Nápoles (1501-1504)|España|Gonzalo Fernández de Córdoba|Francia|Duque de Nemours|1|
+batalla-del-garellano|Guerra de Nápoles (1501-1504)|España|Gonzalo Fernández de Córdoba|Francia|Marqués de Saluzzo|1|
+batalla-de-agnadello|Guerra de la Liga de Cambrai|Francia|Luis XII|Venecia|Bartolomeo d'Alviano|1|
+batalla-de-ravena-1512|Guerra de la Liga de Cambrai|Francia|Gastón de Foix|España + Papado|Ramón de Cardona + Pedro Navarro|1|
+batalla-de-ravena-de-1512|Guerra de la Liga de Cambrai|Francia|Gastón de Foix|España + Papado|Ramón de Cardona + Pedro Navarro|1|=batalla-de-ravena-1512
+batalla-de-novara-1513|Guerra de la Liga de Cambrai|Confederación Suiza + Milán||Francia|Louis de La Trémoille|1|
+batalla-de-flodden|Guerra de la Liga de Cambrai|Inglaterra|Conde de Surrey|Escocia|Jacobo IV|1|
+batalla-de-chaldiran|Guerras otomano-safávidas|Imperio otomano|Selim I|Persia safávida|Ismail I|1|
+batalla-de-orsha|Guerras entre Lituania y Moscovia|Lituania + Polonia|Konstanty Ostrogski|Moscovia|Iván Cheliadnin|1|
+batalla-de-marignano|Guerra de la Liga de Cambrai|Francia + Venecia|Francisco I|Confederación Suiza||1|
+batalla-de-marj-dabiq|Guerra otomano-mameluca (1516-1517)|Imperio otomano|Selim I|Sultanato mameluco|Qansuh al-Ghawri|1|
+batalla-de-otumba|Conquista de México|España + Tlaxcala|Hernán Cortés|Imperio mexica||1|
+caida-de-tenochtitlan|Conquista de México|España + Tlaxcala|Hernán Cortés|Imperio mexica|Cuauhtémoc|1|
+batalla-de-mactan|Expedición de Magallanes y Elcano|Mactán|Lapulapu|España|Fernando de Magallanes|1|
+batalla-de-villalar|Guerra de las Comunidades de Castilla|Carlos V||Comuneros|Juan de Padilla + Juan Bravo + Francisco Maldonado|1|
+toma-de-belgrado-1521|Guerras otomano-húngaras|Imperio otomano|Solimán el Magnífico|Hungría||1|
+batalla-de-pavia|Guerra italiana de 1521-1526|España + Sacro Imperio|Carlos de Lannoy + Marqués de Pescara|Francia|Francisco I|1|
+batalla-de-panipat-de-1526|Conquista mogola de la India|Mogoles|Babur|Sultanato de Delhi|Ibrahim Lodi|1|
+batalla-de-mohacs|Guerras otomano-húngaras|Imperio otomano|Solimán el Magnífico|Hungría|Luis II de Hungría|1|
+batalla-de-khanwa|Conquista mogola de la India|Mogoles|Babur|Confederación rajput|Rana Sanga|1|
+saqueo-de-roma-de-1527|Guerra de la Liga de Cognac|Sacro Imperio + España|Carlos III de Borbón|Papado|Clemente VII|1|
+batalla-de-kappel|Segunda guerra de Kappel|Cantones católicos||Zúrich|Ulrico Zuinglio|1|
+batalla-de-cajamarca|Conquista del Imperio inca|España|Francisco Pizarro|Imperio inca|Atahualpa|1|
+batalla-de-las-salinas|Guerras civiles entre los conquistadores del Perú|Pizarristas|Hernando Pizarro|Almagristas|Rodrigo Orgóñez|1|
+batalla-de-preveza|Guerra otomano-veneciana (1537-1540)|Imperio otomano|Jeireddín Barbarroja|Venecia + España + Papado + Génova|Andrea Doria|1|
+batalla-de-solway-moss|Guerras entre Inglaterra y Escocia|Inglaterra|Thomas Wharton|Escocia|Oliver Sinclair|1|
+batalla-de-ceresole|Guerra italiana de 1542-1546|Francia|Conde de Enghien|España + Sacro Imperio|Marqués del Vasto|1|
+batalla-de-muhlberg|Guerra de Esmalcalda|Sacro Imperio + España|Carlos V + Duque de Alba|Liga de Esmalcalda|Juan Federico I de Sajonia|1|
+batalla-de-pinkie|Guerras entre Inglaterra y Escocia|Inglaterra|Duque de Somerset|Escocia|Conde de Arran|1|
+batalla-de-kawanakajima|Guerras del periodo Sengoku|Uesugi|Uesugi Kenshin|Takeda|Takeda Shingen|0|
+batallas-de-kawanakajima|Guerras del periodo Sengoku|Uesugi|Uesugi Kenshin|Takeda|Takeda Shingen|0|=batalla-de-kawanakajima
+batalla-de-panipat-de-1556|Restauración mogola|Mogoles|Bairam Khan + Akbar|Hemu|Hemu|1|
+batalla-de-san-quintin|Guerra italiana de 1551-1559|España|Manuel Filiberto de Saboya|Francia|Anne de Montmorency|1|
+batalla-de-gravelinas|Guerra italiana de 1551-1559|España|Conde de Egmont|Francia|Paul de Thermes|1|
+batalla-de-okehazama|Guerras del periodo Sengoku|Oda|Oda Nobunaga|Imagawa|Imagawa Yoshimoto|1|
+batalla-de-djerba|Guerras entre España y el Imperio otomano|Imperio otomano|Pialí Bajá + Dragut|España + Papado + Génova|Duque de Medinaceli|1|
+batalla-de-los-gelves-1560|Guerras entre España y el Imperio otomano|Imperio otomano|Pialí Bajá + Dragut|España + Papado + Génova|Duque de Medinaceli|1|=batalla-de-djerba
+batalla-de-dreux|Guerras de religión de Francia|Católicos franceses|Anne de Montmorency + Francisco de Guisa|Hugonotes|Luis I de Condé + Gaspard de Coligny|1|
+batalla-de-talikota|Guerras entre Vijayanagara y los sultanatos del Decán|Sultanatos del Decán||Vijayanagara|Rama Raya|1|
+gran-sitio-de-malta|Guerras entre España y el Imperio otomano|Orden de San Juan + España|Jean de la Valette|Imperio otomano|Mustafá Bajá + Pialí Bajá + Dragut|1|
+sitio-de-szigetvar|Guerras otomano-habsburgo|Imperio otomano|Solimán el Magnífico|Hungría + Croacia|Nicolás Zrinski|1|
+sitio-de-chittorgarh|Guerras mogol-rajput|Mogoles|Akbar|Mewar|Jaimal Rathore|1|
+batalla-de-heiligerlee|Guerra de los Ochenta Años|Rebeldes neerlandeses|Luis de Nassau + Adolfo de Nassau|España|Conde de Aremberg|1|
+batalla-de-jemmingen|Guerra de los Ochenta Años|España|Duque de Alba|Rebeldes neerlandeses|Luis de Nassau|1|
+batalla-de-langside|Guerra civil escocesa|Partidarios de Jacobo VI|Conde de Moray|Partidarios de María Estuardo|Conde de Argyll|1|
+batalla-de-san-juan-de-ulua|Rivalidad entre España e Inglaterra|España||Inglaterra|John Hawkins + Francis Drake|1|
+batalla-de-moncontour|Guerras de religión de Francia|Católicos franceses|Enrique III de Francia|Hugonotes|Gaspard de Coligny|1|
+batalla-de-anegawa|Guerras del periodo Sengoku|Oda + Tokugawa|Oda Nobunaga + Tokugawa Ieyasu|Azai + Asakura|Azai Nagamasa|1|
+batalla-de-lepanto|Guerra de Chipre|Liga Santa|Juan de Austria|Imperio otomano|Alí Bajá|1|
+toma-de-brielle|Guerra de los Ochenta Años|Mendigos del mar|Guillermo de la Marck|España||1|
+batalla-de-mikatagahara|Guerras del periodo Sengoku|Takeda|Takeda Shingen|Tokugawa|Tokugawa Ieyasu|1|
+batalla-de-nagashino|Guerras del periodo Sengoku|Oda + Tokugawa|Oda Nobunaga + Tokugawa Ieyasu|Takeda|Takeda Katsuyori|1|
+batalla-de-gembloux|Guerra de los Ochenta Años|España|Juan de Austria + Alejandro Farnesio|Provincias rebeldes de los Países Bajos||1|
+batalla-de-alcazarquivir|Intervención portuguesa en Marruecos|Marruecos|Abd al-Malik I|Portugal|Sebastián I|1|
+batalla-de-yamazaki|Guerras del periodo Sengoku|Toyotomi|Toyotomi Hideyoshi|Akechi|Akechi Mitsuhide|1|
+ataque-de-drake-a-santo-domingo|Guerra anglo-española (1585-1604)|Inglaterra|Francis Drake|España||1|
+ataque-de-drake-a-cartagena|Guerra anglo-española (1585-1604)|Inglaterra|Francis Drake|España||1|
+batalla-de-zutphen|Guerra de los Ochenta Años|España||Provincias Unidas + Inglaterra|Conde de Leicester|1|
+batalla-de-arques|Guerras de religión de Francia|Enrique IV de Francia|Enrique IV de Francia|Liga Católica|Duque de Mayenne|1|
+batalla-de-okpo|Guerra Imjin|Joseon|Yi Sun-sin|Japón|Todo Takatora|1|
+batalla-de-chungju|Guerra Imjin|Japón|Konishi Yukinaga|Joseon|Sin Rip|1|
+batalla-de-hansan|Guerra Imjin|Joseon|Yi Sun-sin|Japón|Wakizaka Yasuharu|1|
+batalla-de-hansando|Guerra Imjin|Joseon|Yi Sun-sin|Japón|Wakizaka Yasuharu|1|=batalla-de-hansan
+batalla-de-sisak|Guerras otomano-habsburgo|Habsburgo||Imperio otomano|Hasan Bajá Predojević|1|
+sitio-de-pionyang-1593|Guerra Imjin|Dinastía Ming + Joseon|Li Rusong|Japón|Konishi Yukinaga|1|
+batalla-de-myeongnyang|Guerra Imjin|Joseon|Yi Sun-sin|Japón|Kurushima Michifusa|1|
+batalla-de-noryang|Guerra Imjin|Joseon + Dinastía Ming|Yi Sun-sin + Chen Lin|Japón|Shimazu Yoshihiro|1|
+batalla-de-nieuwpoort|Guerra de los Ochenta Años|Provincias Unidas|Mauricio de Nassau|España|Alberto de Austria|1|
+batalla-de-las-dunas-1600|Guerra de los Ochenta Años|Provincias Unidas|Mauricio de Nassau|España|Alberto de Austria|1|=batalla-de-nieuwpoort
+batalla-de-sekigahara|Campaña de Sekigahara|Tokugawa|Tokugawa Ieyasu|Ejército del Oeste|Ishida Mitsunari|1|
+batalla-de-kircholm|Guerra polaco-sueca (1600-1611)|Polonia-Lituania|Jan Karol Chodkiewicz|Suecia|Carlos IX de Suecia|1|
+batalla-de-swally|Rivalidad anglo-portuguesa en la India|Inglaterra|Thomas Best|Portugal||1|
+batalla-de-sarhu|Ascenso de los manchúes|Jin Posterior|Nurhaci|Dinastía Ming + Joseon|Yang Hao|1|
+batalla-de-la-montana-blanca|Guerra de los Treinta Años|Sacro Imperio + Liga Católica|Conde de Tilly + Conde de Bucquoy|Bohemia|Cristián I de Anhalt-Bernburg|1|
+batalla-de-wimpfen|Guerra de los Treinta Años|Liga Católica + España|Conde de Tilly + Gonzalo Fernández de Córdoba y Cardona|Baden-Durlach|Jorge Federico de Baden-Durlach|1|
+batalla-del-puente-de-dessau|Guerra de los Treinta Años|Sacro Imperio|Albrecht von Wallenstein|Protestantes alemanes|Ernst von Mansfeld|1|
+batalla-de-lutter|Guerra de los Treinta Años|Liga Católica|Conde de Tilly|Dinamarca|Cristián IV|1|
+captura-de-la-flota-de-la-plata-en-matanzas|Guerra de los Ochenta Años|Provincias Unidas|Piet Hein|España|Juan de Benavides|1|
+batalla-de-breitenfeld|Guerra de los Treinta Años|Suecia + Sajonia|Gustavo II Adolfo|Sacro Imperio + Liga Católica|Conde de Tilly|1|
+batalla-de-rain|Guerra de los Treinta Años|Suecia|Gustavo II Adolfo|Sacro Imperio + Liga Católica|Conde de Tilly|1|
+batalla-de-alte-veste|Guerra de los Treinta Años|Sacro Imperio|Albrecht von Wallenstein|Suecia|Gustavo II Adolfo|1|
+batalla-de-lutzen|Guerra de los Treinta Años|Suecia|Gustavo II Adolfo + Bernardo de Sajonia-Weimar|Sacro Imperio|Albrecht von Wallenstein|1|Gustavo Adolfo murió en el combate.
+batalla-de-nordlingen|Guerra de los Treinta Años|España + Sacro Imperio|Fernando de Austria + Fernando III|Suecia + Protestantes alemanes|Gustaf Horn + Bernardo de Sajonia-Weimar|1|
+batalla-de-wittstock|Guerra de los Treinta Años|Suecia|Johan Banér|Sacro Imperio + Sajonia|Melchior von Hatzfeldt + Juan Jorge I de Sajonia|1|
+batalla-de-rheinfelden|Guerra de los Treinta Años|Francia + Protestantes alemanes|Bernardo de Sajonia-Weimar|Sacro Imperio|Johann von Werth|1|
+sitio-de-breisach|Guerra de los Treinta Años|Francia + Protestantes alemanes|Bernardo de Sajonia-Weimar|Sacro Imperio||1|
+batalla-de-breitenfeld-1642|Guerra de los Treinta Años|Suecia|Lennart Torstensson|Sacro Imperio|Leopoldo Guillermo de Austria|1|
+batalla-de-edgehill|Guerra civil inglesa|Realistas ingleses|Carlos I de Inglaterra|Parlamento inglés|Conde de Essex|0|Suele considerarse indecisa.
+batalla-de-rocroi|Guerra de los Treinta Años|Francia|El Gran Condé|España|Francisco de Melo|1|
+batalla-de-tuttlingen|Guerra de los Treinta Años|Sacro Imperio + Baviera|Franz von Mercy|Francia|Josias von Rantzau|1|
+batalla-de-friburgo-1644|Guerra de los Treinta Años|Francia|El Gran Condé + Vizconde de Turenne|Baviera|Franz von Mercy|1|
+batalla-de-marston-moor|Guerra civil inglesa|Parlamento inglés + Escocia|Conde de Manchester + Conde de Leven + Thomas Fairfax|Realistas ingleses|Ruperto del Rin|1|
+batalla-de-tippermuir|Guerra civil escocesa (1644-1645)|Realistas escoceses|Marqués de Montrose|Covenanters|Lord Elcho|1|
+batalla-de-inverlochy-1645|Guerra civil escocesa (1644-1645)|Realistas escoceses|Marqués de Montrose|Covenanters|Marqués de Argyll|1|
+batalla-de-herbsthausen|Guerra de los Treinta Años|Baviera|Franz von Mercy + Johann von Werth|Francia|Vizconde de Turenne|1|
+batalla-de-jankau|Guerra de los Treinta Años|Suecia|Lennart Torstensson|Sacro Imperio|Melchior von Hatzfeldt|1|
+batalla-de-naseby|Guerra civil inglesa|Parlamento inglés|Thomas Fairfax + Oliver Cromwell|Realistas ingleses|Carlos I de Inglaterra|1|
+batalla-de-nordlingen-1645|Guerra de los Treinta Años|Francia|El Gran Condé|Baviera + Sacro Imperio|Franz von Mercy + Johann von Werth|1|
+batalla-de-benburb|Guerras confederadas de Irlanda|Irlanda confederada|Owen Roe O'Neill|Escocia + Inglaterra|Robert Monro|1|
+batalla-de-lens|Guerra franco-española (1635-1659)|Francia|El Gran Condé|España|Leopoldo Guillermo de Austria|1|
+batalla-de-preston-1648|Segunda guerra civil inglesa|Parlamento inglés|Oliver Cromwell|Realistas ingleses + Escocia|Duque de Hamilton|1|
+batalla-de-zhovti-vody|Rebelión de Jmelnitski|Cosacos + Kanato de Crimea|Bogdán Jmelnitski|Polonia-Lituania|Stefan Potocki|1|
+batalla-de-dunbar|Tercera guerra civil inglesa|Parlamento inglés|Oliver Cromwell|Escocia|David Leslie|1|
+batalla-de-worcester|Tercera guerra civil inglesa|Parlamento inglés|Oliver Cromwell|Realistas ingleses + Escocia|Carlos II de Inglaterra|1|
+batalla-del-faubourg-saint-antoine|La Fronda|Francia|Vizconde de Turenne|Frondistas|El Gran Condé|1|
+batalla-de-scheveningen|Primera guerra anglo-neerlandesa|Inglaterra|George Monck|Provincias Unidas|Maarten Tromp|1|Los dos bandos se atribuyeron la victoria.
+batalla-de-las-dunas-1658|Guerra franco-española (1635-1659)|Francia + Inglaterra|Vizconde de Turenne|España|Juan José de Austria + El Gran Condé|1|
+batalla-de-khajwa|Guerra de sucesión mogol|Aurangzeb|Aurangzeb|Shah Shuja|Shah Shuja|1|
+asedio-de-fort-zeelandia|Conquista de Taiwán por Koxinga|Leales a los Ming|Koxinga|Compañía Neerlandesa de las Indias Orientales|Frederick Coyett|1|
+batalla-de-san-gotardo|Guerra austro-turca (1663-1664)|Sacro Imperio + Francia|Raimondo Montecuccoli|Imperio otomano|Köprülü Fazıl Ahmed|1|
+batalla-de-montes-claros|Guerra de restauración portuguesa|Portugal|Marqués de Marialva + Federico de Schomberg|España|Marqués de Caracena|1|
+incursion-en-el-medway|Segunda guerra anglo-neerlandesa|Provincias Unidas|Michiel de Ruyter + Cornelis de Witt|Inglaterra||1|
+guerra-de-candia-caida-de-candia|Guerra de Candia|Imperio otomano|Köprülü Fazıl Ahmed|Venecia|Francesco Morosini|1|
+batalla-de-solebay|Tercera guerra anglo-neerlandesa|Provincias Unidas|Michiel de Ruyter|Inglaterra + Francia|Duque de York|0|
+batalla-de-seneffe|Guerra franco-neerlandesa|Francia|El Gran Condé|Provincias Unidas + Sacro Imperio + España|Guillermo III de Orange|0|CDB90 da la victoria a Francia, pero suele considerarse indecisa.
+batalla-de-turckheim|Guerra franco-neerlandesa|Francia|Vizconde de Turenne|Sacro Imperio + Brandeburgo|Duque de Bournonville|1|
+batalla-de-fehrbellin|Guerra de Escania|Brandeburgo|Federico Guillermo I de Brandeburgo|Suecia|Waldemar von Wrangel|1|
+sitio-de-viena-1683|Gran Guerra Turca|Sacro Imperio + Polonia-Lituania|Juan III Sobieski + Carlos V de Lorena + Ernst Rüdiger von Starhemberg|Imperio otomano|Kara Mustafá|1|
+batalla-de-kahlenberg|Gran Guerra Turca|Sacro Imperio + Polonia-Lituania|Juan III Sobieski + Carlos V de Lorena|Imperio otomano|Kara Mustafá|1|
+batalla-de-sedgemoor|Rebelión de Monmouth|Inglaterra|Conde de Feversham|Rebeldes de Monmouth|Duque de Monmouth|1|
+batalla-de-killiecrankie|Levantamiento jacobita de 1689|Jacobitas|Vizconde de Dundee|Gobierno de Escocia|Hugh Mackay|1|
+batalla-de-fleurus-1690|Guerra de los Nueve Años|Francia|Duque de Luxemburgo|Gran Alianza|Príncipe de Waldeck|1|
+batalla-de-beachy-head|Guerra de los Nueve Años|Francia|Conde de Tourville|Inglaterra + Provincias Unidas|Conde de Torrington|1|
+batalla-del-boyne|Guerra guillermita en Irlanda|Guillermitas|Guillermo III de Orange|Jacobitas + Francia|Jacobo II de Inglaterra|1|
+batalla-de-aughrim|Guerra guillermita en Irlanda|Guillermitas|Godert de Ginkel|Jacobitas + Francia|Marqués de Saint-Ruth|1|
+batalla-de-la-hogue|Guerra de los Nueve Años|Inglaterra + Provincias Unidas|Edward Russell + George Rooke|Francia|Conde de Tourville|1|
+batalla-de-steenkerque|Guerra de los Nueve Años|Francia|Duque de Luxemburgo|Gran Alianza|Guillermo III de Orange|1|
+batalla-de-zenta|Gran Guerra Turca|Sacro Imperio|Eugenio de Saboya|Imperio otomano|Mustafá II|1|
+batalla-de-narva|Gran Guerra del Norte|Suecia|Carlos XII|Rusia|Carlos Eugenio de Croÿ|1|
+batalla-de-schellenberg|Guerra de sucesión española|Gran Alianza|Duque de Marlborough + Luis Guillermo de Baden-Baden|Baviera + Francia|Conde de Arco|1|
+batalla-de-blenheim|Guerra de sucesión española|Gran Alianza|Duque de Marlborough + Eugenio de Saboya|Francia + Baviera|Duque de Tallard + Maximiliano II Manuel de Baviera|1|
+batalla-de-velez-malaga|Guerra de sucesión española|Inglaterra + Provincias Unidas|George Rooke|Francia + España|Conde de Toulouse|0|
+batalla-de-ramillies|Guerra de sucesión española|Gran Alianza|Duque de Marlborough|Francia + Baviera|Duque de Villeroy + Maximiliano II Manuel de Baviera|1|
+batalla-de-turin-1706|Guerra de sucesión española|Saboya + Sacro Imperio|Víctor Amadeo II + Eugenio de Saboya|Francia|Duque de Orleans + Ferdinand de Marsin|1|
+batalla-de-almansa|Guerra de sucesión española|Francia + España|Duque de Berwick|Gran Bretaña + Portugal + Provincias Unidas|Conde de Galway|1|
+batalla-de-oudenaarde|Guerra de sucesión española|Gran Alianza|Duque de Marlborough + Eugenio de Saboya|Francia|Duque de Vendôme + Luis de Borgoña|1|
+batalla-de-oudenarde|Guerra de sucesión española|Gran Alianza|Duque de Marlborough + Eugenio de Saboya|Francia|Duque de Vendôme + Luis de Borgoña|1|=batalla-de-oudenaarde
+batalla-de-malplaquet|Guerra de sucesión española|Gran Alianza|Duque de Marlborough + Eugenio de Saboya|Francia|Duque de Villars + Duque de Boufflers|1|Victoria aliada con pérdidas mucho mayores que las francesas.
+batalla-de-poltava|Gran Guerra del Norte|Rusia|Pedro I de Rusia|Suecia|Carlos XII|1|
+batalla-de-denain|Guerra de sucesión española|Francia|Duque de Villars|Gran Alianza|Eugenio de Saboya|1|
+batalla-de-gangut|Gran Guerra del Norte|Rusia|Fiódor Apraxin|Suecia|Nils Ehrenskiöld|1|
+batalla-de-sheriffmuir|Levantamiento jacobita de 1715|Gran Bretaña|Duque de Argyll|Jacobitas|Conde de Mar|0|
+batalla-de-petrovaradin|Guerra austro-turca (1716-1718)|Sacro Imperio|Eugenio de Saboya|Imperio otomano|Damat Alí Bajá|1|
+batalla-de-bitonto|Guerra de sucesión polaca|España|Duque de Montemar|Sacro Imperio||1|
+guerra-de-sucesion-polaca-sitio-de-danzig|Guerra de sucesión polaca|Rusia + Sajonia|Burkhard Christoph von Münnich|Partidarios de Estanislao I + Francia|Estanislao I Leszczyński|1|
+batalla-de-karnal|Invasión de la India por Nader Shah|Persia afsárida|Nader Shah|Mogoles|Muhammad Shah|1|
+batalla-de-mollwitz|Guerra de sucesión austriaca|Prusia|Federico II el Grande|Austria|Wilhelm Reinhard von Neipperg|1|
+sitio-de-cartagena-de-indias|Guerra del Asiento|España|Blas de Lezo + Sebastián de Eslava|Gran Bretaña|Edward Vernon + Thomas Wentworth|1|
+batalla-de-colachel|Guerra entre Travancore y los neerlandeses|Travancore|Marthanda Varma|Compañía Neerlandesa de las Indias Orientales|Eustachius De Lannoy|1|
+batalla-de-chotusitz|Guerra de sucesión austriaca|Prusia|Federico II el Grande|Austria|Carlos Alejandro de Lorena|1|
+batalla-de-dettingen|Guerra de sucesión austriaca|Gran Bretaña + Hannover + Austria|Jorge II|Francia|Duque de Noailles|1|
+batalla-de-tolon-1744|Guerra de sucesión austriaca|España + Francia|Juan José Navarro + La Bruyère de Court|Gran Bretaña|Thomas Mathews|0|
+batalla-de-toulon-1744|Guerra de sucesión austriaca|España + Francia|Juan José Navarro + La Bruyère de Court|Gran Bretaña|Thomas Mathews|0|=batalla-de-tolon-1744
+batalla-de-fontenoy|Guerra de sucesión austriaca|Francia|Mauricio de Sajonia|Gran Bretaña + Provincias Unidas + Austria + Hannover|Duque de Cumberland|1|
+batalla-de-hohenfriedberg|Guerra de sucesión austriaca|Prusia|Federico II el Grande|Austria + Sajonia|Carlos Alejandro de Lorena|1|
+batalla-de-prestonpans|Levantamiento jacobita de 1745|Jacobitas|Carlos Eduardo Estuardo|Gran Bretaña|John Cope|1|
+batalla-de-kesselsdorf|Guerra de sucesión austriaca|Prusia|Leopoldo I de Anhalt-Dessau|Sajonia|Federico Augusto Rutowski|1|
+batalla-de-falkirk-muir|Levantamiento jacobita de 1745|Jacobitas|Carlos Eduardo Estuardo|Gran Bretaña|Henry Hawley|1|
+batalla-de-culloden|Levantamiento jacobita de 1745|Gran Bretaña|Duque de Cumberland|Jacobitas|Carlos Eduardo Estuardo|1|
+batalla-de-rocoux|Guerra de sucesión austriaca|Francia|Mauricio de Sajonia|Austria + Gran Bretaña + Provincias Unidas|Carlos Alejandro de Lorena|1|
+batalla-de-fort-necessity|Guerra franco-india|Francia|Louis Coulon de Villiers|Gran Bretaña|George Washington|1|
+batalla-de-monongahela|Guerra franco-india|Francia + Pueblos nativos aliados|Daniel de Beaujeu|Gran Bretaña|Edward Braddock|1|
+batalla-de-lobositz|Guerra de los Siete Años|Prusia|Federico II el Grande|Austria|Maximilian Ulysses Browne|1|
+batalla-de-kolin|Guerra de los Siete Años|Austria|Leopold Joseph von Daun|Prusia|Federico II el Grande|1|
+batalla-de-plassey|Guerra de los Siete Años|Compañía Británica de las Indias Orientales|Robert Clive|Bengala + Francia|Siraj ud-Daulah|1|
+batalla-de-rossbach|Guerra de los Siete Años|Prusia|Federico II el Grande|Francia + Sacro Imperio|Príncipe de Soubise + José Federico de Sajonia-Hildburghausen|1|
+batalla-de-leuthen|Guerra de los Siete Años|Prusia|Federico II el Grande|Austria|Carlos Alejandro de Lorena|1|
+batalla-de-carillon|Guerra franco-india|Francia|Marqués de Montcalm|Gran Bretaña|James Abercrombie|1|
+sitio-de-louisbourg-1758|Guerra franco-india|Gran Bretaña|Jeffery Amherst + Edward Boscawen|Francia|Augustin de Drucour|1|
+batalla-de-zorndorf|Guerra de los Siete Años|Prusia|Federico II el Grande|Rusia|William Fermor|0|CDB90 da la victoria a Prusia, pero suele considerarse indecisa.
+batalla-de-hochkirch|Guerra de los Siete Años|Austria|Leopold Joseph von Daun|Prusia|Federico II el Grande|1|
+batalla-de-minden|Guerra de los Siete Años|Gran Bretaña + Hannover|Fernando de Brunswick|Francia|Marqués de Contades|1|
+batalla-de-kunersdorf|Guerra de los Siete Años|Rusia + Austria|Piotr Saltykov + Ernst Gideon von Laudon|Prusia|Federico II el Grande|1|
+batalla-de-las-llanuras-de-abraham|Guerra franco-india|Gran Bretaña|James Wolfe|Francia|Marqués de Montcalm|1|
+batalla-de-la-bahia-de-quiberon|Guerra de los Siete Años|Gran Bretaña|Edward Hawke|Francia|Conde de Conflans|1|
+batalla-de-wandiwash|Guerra de los Siete Años|Gran Bretaña|Eyre Coote|Francia|Conde de Lally|1|
+batalla-de-torgau|Guerra de los Siete Años|Prusia|Federico II el Grande + Hans Joachim von Zieten|Austria|Leopold Joseph von Daun|1|
+sitio-de-pondicherry-1761|Guerra de los Siete Años|Gran Bretaña|Eyre Coote|Francia|Conde de Lally|1|
+batalla-de-panipat-de-1761|Guerra afgano-maratha|Imperio durrani|Ahmad Shah Durrani|Confederación maratha|Sadashivrao Bhau|1|
+tercera-batalla-de-panipat|Guerra afgano-maratha|Imperio durrani|Ahmad Shah Durrani|Confederación maratha|Sadashivrao Bhau|1|=batalla-de-panipat-de-1761
+toma-de-la-habana|Guerra de los Siete Años|Gran Bretaña|Conde de Albemarle + George Pocock|España|Juan de Prado|1|
+toma-de-manila-por-los-britanicos|Guerra de los Siete Años|Gran Bretaña|William Draper + Samuel Cornish|España|Manuel Antonio Rojo|1|
+batalla-de-buxar|Guerra de Bengala|Compañía Británica de las Indias Orientales|Hector Munro|Bengala + Awadh + Mogoles|Mir Qasim + Shuja-ud-Daula|1|
+batalla-de-chesme|Guerra ruso-turca (1768-1774)|Rusia|Alexéi Orlov|Imperio otomano||1|
+batallas-de-lexington-y-concord|Guerra de Independencia de Estados Unidos|Estados Unidos||Gran Bretaña|Francis Smith|1|
+batalla-de-bunker-hill|Guerra de Independencia de Estados Unidos|Gran Bretaña|William Howe|Estados Unidos|William Prescott + Israel Putnam|1|
+batalla-de-long-island|Guerra de Independencia de Estados Unidos|Gran Bretaña|William Howe|Estados Unidos|George Washington|1|
+batalla-de-trenton|Guerra de Independencia de Estados Unidos|Estados Unidos|George Washington|Hesse-Kassel|Johann Rall|1|
+batalla-de-brandywine|Guerra de Independencia de Estados Unidos|Gran Bretaña|William Howe|Estados Unidos|George Washington|1|
+batalla-de-saratoga|Guerra de Independencia de Estados Unidos|Estados Unidos|Horatio Gates|Gran Bretaña|John Burgoyne|1|
+batalla-de-monmouth|Guerra de Independencia de Estados Unidos|Estados Unidos|George Washington|Gran Bretaña|Henry Clinton|0|
+batalla-de-camden|Guerra de Independencia de Estados Unidos|Gran Bretaña|Charles Cornwallis|Estados Unidos|Horatio Gates|1|
+batalla-de-kings-mountain|Guerra de Independencia de Estados Unidos|Estados Unidos||Leales a la Corona británica|Patrick Ferguson|1|
+batalla-de-cowpens|Guerra de Independencia de Estados Unidos|Estados Unidos|Daniel Morgan|Gran Bretaña|Banastre Tarleton|1|
+batalla-de-guilford-courthouse|Guerra de Independencia de Estados Unidos|Gran Bretaña|Charles Cornwallis|Estados Unidos|Nathanael Greene|1|
+batalla-de-yorktown|Guerra de Independencia de Estados Unidos|Estados Unidos + Francia|George Washington + Conde de Rochambeau|Gran Bretaña|Charles Cornwallis|1|
+batalla-de-rach-gam-xoai-mut|Guerras siamo-vietnamitas|Tây Sơn|Nguyễn Huệ|Siam + Señores Nguyễn|Nguyễn Ánh|1|
+batalla-de-rymnik|Guerra ruso-turca (1787-1792)|Rusia + Austria|Aleksandr Suvórov + Josías de Coburgo|Imperio otomano||1|
