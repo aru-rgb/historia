@@ -1,0 +1,92 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Obertura">
+<span class="hb">Obertura</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Fitxa ràpida</h2>
+<p class="sm-lead">Un cop l’any, el summe sacerdot de Babilònia treia la corona al rei, li donava una bufetada i li estirava les orelles. Si li saltaven les llàgrimes, era bon senyal. Mil vuit-cents anys abans, a Ur, la festa del mateix nom era molt diferent.</p>
+<div class="box"><dl class="sm-ficha"><dt>Nom sumeri</dt><dd><i>Akiti</i></dd><dt>Nom accadi</dt><dd><i>Akitu</i></dd><dt>Llocs</dt><dd>Ur, Nippur, Uruk, Babilònia, Aixur, Harran i altres</dd><dt>Primeres notícies</dt><dd>Mitjan III mil·lenni aC</dd><dt>A Ur</dt><dd>Dues vegades l’any: primer i setè mes</dd><dt>A Babilònia</dt><dd>Primer mes, Nisannu, a la primavera; fins a dotze dies</dd><dt>Element comú</dt><dd>Un déu surt del seu temple cap a una casa fora de la ciutat i torna</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">En poques paraules</h2>
+<p>L’akitu no va ser una sola festa. A l’Ur del segle XXI aC marcava la collita i la sembra, i el protagonista era Nanna. A la Babilònia del I mil·lenni aC era l’Any Nou de Marduk, amb pregàries secretes, una gran processó i la renovació del poder del rei. Entre totes dues hi ha un fil: el déu surt i torna, i tot torna a començar.</p>
+<h2 data-es="Línea del tiempo" id="linea-del-tiempo">Línia del temps</h2>
+<ol class="lt"><li><b>III mil·lenni aC</b>Primeres mencions a Sumer.</li><li><b>2112 – 2004 aC</b>Dos <i>akiti</i> l’any a Ur, amb el rei present.</li><li><b>I mil·lenni aC</b>Gran festa de Marduk a Babilònia i versions a Assíria.</li><li><b>555 – 540 aC</b>No se celebra durant anys per l’absència de Nabònides.</li><li><b>Segles III – II aC</b>Es copien les tauletes rituals que millor la descriuen.</li></ol>
+</section>
+<section class="hoja" data-blk="La festa a Ur">
+<span class="hb">La festa a Ur</span>
+<h2 data-es="Cosecha y siembra" id="cosecha-y-siembra">Collita i sembra</h2>
+<p>La primera se celebrava en els set dies inicials del primer mes, cap a l’abril, quan se segava. La segona, al setè, cap a l’octubre, quan se sembrava, i durava onze o dotze dies. Totes dues queien a prop dels equinoccis.</p>
+<h2 data-es="Nanna en barca" id="nanna-en-barca">Nanna en barca</h2>
+<p><a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a> deixava el seu temple i navegava pel canal fins a Gaeix, fora de la ciutat, on hi havia la casa de l’<i>akiti</i>. El rei l’acompanyava amb la seva guàrdia. A la festa de la sembra traçava el primer solc.</p>
+<figure class="ia" data-diseno="07 A · Arquitectura · ciudad" id="sumer-29" style="--ar:1.7778"><details><summary aria-label="Amplia la imatge: Ur en temps de la III dinastia" title="Amplia la imatge"><div class="ia-m"><div class="ia-l"><img alt="Ur en temps de la III dinastia" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-29-1600.webp" srcset="img/civ/sumer/sumer-29-640.webp 640w, img/civ/sumer/sumer-29-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Ur en temps de la III dinastia" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-29-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Ur en temps de la III dinastia</b>. La ciutat d’Ur a l’època de la III dinastia, amb el zigurat i el port.<span class="ia-fu">Fonts: Woolley, Ur Excavations; plànol de la ciutat a la III dinastia d’Ur.</span><span class="ia-av">Reconstrucció generada amb IA a partir de troballes i fonts de l’època.</span></figcaption></figure>
+<figure class="ia" id="sumer-74" style="--ar:1.7778"><details><summary aria-label="Amplia la imatge: Nanna viatja en barca" title="Amplia la imatge"><div class="ia-m"><div class="ia-l"><img alt="Nanna viatja en barca" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-74-1600.webp" srcset="img/civ/sumer/sumer-74-640.webp 640w, img/civ/sumer/sumer-74-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Nanna viatja en barca" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-74-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Nanna viatja en barca</b>. L’estàtua de Nanna viatja en barca durant la festa de l’akitu, cap al 2045 aC.<span class="ia-fu">Fonts: Sallaberger, «Kulturelle Kohärenz durch Prestige», sobre les festes d’Ur; «El viatge de Nanna a Nippur» (ETCSL 1.5.1).</span><span class="ia-av">Reconstrucció generada amb IA: l’essencial està documentat; alguns detalls són hipotètics.</span></figcaption></figure>
+<h2 data-es="Comer juntos" id="comer-juntos">Menjar junts</h2>
+<p>Les províncies enviaven animals i aliments. L’assiriòleg Walther Sallaberger ha estudiat els registres d’aquestes festes. Per a una altra gran celebració d’Ur, la del desè mes, un document suma més d’1,4 milions de litres de cervesa i pa. Calcula que n’hi hauria per a unes 60.000 persones durant sis dies.</p>
+<p class="nota">És un càlcul a partir de racions, no un recompte d’assistents. Tot i així, mostra que les festes alimentaven i unien un regne sencer.</p>
+</section>
+<section class="hoja" data-blk="La festa a Babilònia">
+<span class="hb">La festa a Babilònia</span>
+<h2 data-es="Día a día" id="dia-a-dia">Dia a dia</h2>
+<table class="sm-tab"><thead><tr><th>Dies</th><th>Què s’hi feia, segons les tauletes rituals</th></tr></thead><tbody><tr><td>1 – 4</td><td>Oracions del summe sacerdot a l’alba; lectura de l’<i>Enuma Elish</i> a Marduk</td></tr><tr><td>5</td><td>Purificació del temple; el rei lliura les seves insígnies, és bufetejat i declara que no ha faltat als seus deures</td></tr><tr><td>6 – 7</td><td>Arriben els déus d’altres ciutats</td></tr><tr><td>8 – 11</td><td>Els déus fixen els destins; processó a la casa de l’<i>akitu</i> i tornada</td></tr><tr><td>12</td><td>Els déus tornen a les seves ciutats</td></tr></tbody></table>
+<p class="nota">Les tauletes conservades cobreixen bé els dies 2 a 5 i són d’època hel·lenística. La resta es reconstrueix amb altres fonts i no tots els especialistes ordenen igual els dies.</p>
+<h2 data-es="La bofetada" id="la-bofetada">La bufetada</h2>
+<div class="box"><h4>Es discuteix</h4>
+<p><b>Humiliació o examen?</b> Molts l’entenen com una renovació: el rei deixa de ser-ho un moment i recupera el càrrec.</p>
+<p><b>Era antiga?</b> Només la descriuen textos tardans. S’ha proposat que reflecteixi l’època en què Babilònia tenia reis estrangers, i que els sacerdots els recordessin així les seves obligacions amb Marduk.</p>
+</div>
+</section>
+<section class="hoja" data-blk="Tancament">
+<span class="hb">Tancament</span>
+<h2 data-es="Mito y realidad" id="mito-y-realidad">Mite i realitat</h2>
+<ul><li><b>«Marduk moria i ressuscitava.»</b> Es va creure per un text assiri mal interpretat. Avui s’entén com a propaganda contra Babilònia.</li><li><b>«Se celebra igual des de fa 6.000 anys.»</b> L’Akitu actual de les comunitats assíries, l’1 d’abril, és una recuperació moderna que s’inspira en l’antic.</li></ul>
+<h2 data-es="Lo que no sabemos" id="lo-que-no-sabemos">El que no sabem</h2>
+<ul><li>El significat de la paraula <i>akiti</i>.</li><li>Què es feia dins la casa de l’<i>akitu</i>.</li></ul>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">On veure-ho avui</h2>
+<ul><li><b>Museus Estatals de Berlín:</b> la Porta d’Ixtar i la via de les processons. El Museu de Pèrgam està en obres; convé consultar-ho abans d’anar-hi.</li></ul>
+<h2 data-es="Glosario" id="glosario">Glossari</h2>
+<ul><li><b>Equinocci:</b> data en què el dia i la nit duren el mateix.</li><li><b>Nisannu:</b> primer mes babilònic, entre març i abril.</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Documents relacionats</h2>
+<p><a href="#doc-religion-sumeria">Religió sumèria</a> · <a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a> · <a href="#doc-ur">Ur</a> · <a href="#doc-iii-dinastia-de-ur">III dinastia d’Ur</a> · <a href="#doc-sumer">Civilització sumèria</a></p>
+<h2 data-es="Fuentes" id="fuentes">Fonts</h2>
+<p><b>Consultades per a aquest document</b></p>
+<ul><li>Sallaberger, W. «Kulturelle Kohärenz durch Prestige: Die Feste der mesopotamischen Königsstadt Ur», pp. 9 – 28. Universitat de Munic.</li><li>Viquipèdia en anglès, «Akitu», per a la festa babilònica.</li></ul>
+<p><b>Citades a través de les anteriors</b></p>
+<ul><li>Bidmead, J. <i>The Akītu Festival</i>, 2004.</li><li>Cohen, M. E. <i>The Cultic Calendars of the Ancient Near East</i>, 1993.</li></ul>
+</section>

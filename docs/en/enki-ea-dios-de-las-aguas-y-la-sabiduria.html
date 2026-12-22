@@ -1,0 +1,102 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"AI";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Opening">
+<span class="hb">Opening</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Quick facts</h2>
+<p class="sm-lead">When the gods got into trouble, they went down to talk to Enki. He lived in the water beneath the earth, drank more than he should and almost always had an idea.</p>
+<div class="box"><dl class="sm-ficha"><dt>Sumerian name</dt><dd>Enki; also Nudimmud</dd><dt>Akkadian name</dt><dd>Ea</dd><dt>Domain</dt><dd>Fresh groundwater, wisdom, magic and crafts</dd><dt>City</dt><dd>Eridu</dd><dt>Temple</dt><dd>E-abzu, “house of the abzu”, or E-engura</dd><dt>Mother or father</dt><dd>Namma, or An</dd><dt>Wife</dt><dd>Damgalnuna; in Akkadian, Damkina</dd><dt>Minister</dt><dd>Isimud, the two-faced</dd><dt>Symbols</dt><dd>Streams of water with fish, the goat-fish, the turtle</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">In a few words</h2>
+<p>Enki ruled the <i>abzu</i>, the deep water from which wells and springs rise. Life on a dry plain depends on it, and on Enki depended practical intelligence, incantations and crafts. In the myths he creates human beings, organises the world and saves whomever he can. He also deceives, gets drunk and commits abuses.</p>
+<h2 data-es="Cómo lo sabemos" id="como-lo-sabemos">How we know</h2>
+<p>He appears in texts from Fara, around 2600 BC. The long works about him survive in copies from c. 1800 BC. The name Ea is documented in the 24th century BC. It is not clear when the two gods merged.</p>
+<h2 data-es="Línea del tiempo" id="linea-del-tiempo">Timeline</h2>
+<ol class="lt"><li><b>c. 2600 BC</b>First certain written mentions.</li><li><b>24th century BC</b>The name Ea appears.</li><li><b>c. 2300 BC</b>The seal of the scribe Adda shows him with water and fish.</li><li><b>c. 2100 – 2000 BC</b>The kings of Ur build at Eridu.</li><li><b>c. 1800 BC</b>The schools copy his myths.</li><li><b>3rd century BC</b>Berossus presents him in Greek under the name of Cronus.</li></ol>
+</section>
+<section class="hoja" data-blk="The god">
+<span class="hb">The god</span>
+<h2 data-es="Agua dulce bajo los pies" id="agua-dulce-bajo-los-pies">Fresh water beneath the feet</h2>
+<p>The Sumerians found water when they dug and when they saw springs rise. They imagined a freshwater sea beneath everything, the <i>abzu</i>. It was neither the salt sea nor a hell. It was a reserve, a secret and fertile place.</p>
+<figure class="ia med" data-diseno="12 A · Religión · dioses" id="sumer-38" style="--ar:0.6667"><details><summary aria-label="Enlarge image: Enki (Ea), god of fresh water and wisdom" title="Enlarge image"><div class="ia-m"><div class="ia-l"><img alt="Enki (Ea), god of fresh water and wisdom" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) 100vw, 480px" src="img/civ/sumer/sumer-38-1600.webp" srcset="img/civ/sumer/sumer-38-640.webp 640w, img/civ/sumer/sumer-38-1600.webp 1280w" width="1280"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Enki (Ea), god of fresh water and wisdom" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1920" loading="lazy" src="img/civ/sumer/sumer-38-1600.webp" width="1280"/></div></div></div></details><figcaption><span class="ia-n">Figure 1.</span><b>Enki (Ea), god of fresh water and wisdom</b>. Enki, god of fresh water and wisdom.<span class="ia-fu">Sources: Seal of Adda (British Museum); hymns to Enki (ETCSL).</span><span class="ia-av">Reconstruction generated with AI from finds and sources of the period.</span></figcaption></figure>
+<h2 data-es="Sabio, no perfecto" id="sabio-no-perfecto">Wise, not perfect</h2>
+<p>His intelligence is that of someone who fixes things: he looks for an ambiguous word, makes a helper, finds a way out without quite disobeying. That is why exorcists, diviners and craftspeople invoked him.</p>
+</section>
+<section class="hoja" data-blk="The stories">
+<span class="hb">The stories</span>
+<h2 data-es="Crear personas" id="crear-personas">Creating people</h2>
+<p>In <i>Enki and Ninmah</i>, the lesser gods can take no more of the canals. Enki devises making people out of clay. After the feast, Ninmah challenges him: she will make beings with different bodies and he must find a place for them. Enki manages it with almost all. A barren woman goes to the queen’s household; a man who cannot bend his hands serves the king; another, whose eyes are always open, receives music.</p>
+<p class="nota">It is an ancient text and harsh in some passages, but it raises something remarkable: that every person should receive bread and a role.</p>
+<h2 data-es="Poner orden" id="poner-orden">Setting things in order</h2>
+<p>In <i>Enki and the world order</i> he travels the land by boat. He blesses Sumer, Ur and distant lands, fills the Tigris with water and hands out offices: the canals to one, grain to another, justice to <a href="#doc-utu-shamash-dios-del-sol-y-la-justicia">Utu</a>. At the end Inanna protests: what about her?</p>
+<h2 data-es="Dilmun" id="dilmun">Dilmun</h2>
+<p>In <a href="#doc-enki-y-ninhursag-mito-de-dilmun"><i>Enki and Ninhursag</i></a> he brings fresh water to Dilmun and turns it into a port. Then he couples with his own offspring, eats some forbidden plants and falls ill. Ninhursag, who had cursed him, ends up healing him.</p>
+<h2 data-es="Perder los poderes" id="perder-los-poderes">Losing the powers</h2>
+<p>In <a href="#doc-inanna-y-enki"><i>Inanna and Enki</i></a> the goddess visits him and they drink beer. Drunk, he gives her the <i>me</i>, the powers of civilised life: kingship, writing, crafts, music and also plunder. By the time his head clears, the boat is on its way to Uruk.</p>
+<h2 data-es="Avisar" id="avisar">Giving warning</h2>
+<p>In the flood story, the gods have sworn to warn no one. In the Sumerian poem, a voice speaks to Ziusudra through a wall. The Babylonian tradition tells the trick clearly: Ea does not tell a person, he tells the wall.</p>
+</section>
+<section class="hoja" data-blk="The cult">
+<span class="hb">The cult</span>
+<h2 data-es="Eridu" id="eridu">Eridu</h2>
+<p><a href="#doc-eridu">Eridu</a> was, according to Sumerian tradition, the first city with kingship. Archaeologists found there a series of superimposed temples that begins in the 6th millennium BC. In the ancient levels there were remains of fish offerings, very fitting for this god.</p>
+<p class="nota">It is tempting to call all those buildings “temple of Enki”. There is no writing to confirm it for the oldest ones.</p>
+<figure class="ia" data-diseno="08 C · Paisajes · habitado" id="sumer-04" style="--ar:1.7778"><details><summary aria-label="Enlarge image: A village of the Ubaid period (Eridu, c. 5000 BC)" title="Enlarge image"><div class="ia-m"><div class="ia-l"><img alt="A village of the Ubaid period (Eridu, c. 5000 BC)" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-04-1600.webp" srcset="img/civ/sumer/sumer-04-640.webp 640w, img/civ/sumer/sumer-04-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="A village of the Ubaid period (Eridu, c. 5000 BC)" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-04-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figure 2.</span><b>A village of the Ubaid period (Eridu, c. 5000 BC)</b>. A village of the Ubaid period beside the marshes of Eridu, a thousand years before the first cities.<span class="ia-fu">Sources: Excavations at Eridu (Safar, Mustafa and Lloyd, 1981) and Tell el-Oueili.</span><span class="ia-av">Reconstruction generated with AI from finds and sources of the period.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="Closing">
+<span class="hb">Closing</span>
+<h2 data-es="De Enki a Ea" id="de-enki-a-ea">From Enki to Ea</h2>
+<p>Under the name Ea he remained one of the great gods of Babylonia and Assyria. There he was made the father of Marduk, which gave the god of Babylon a very respectable origin.</p>
+<h2 data-es="Mito y realidad" id="mito-y-realidad">Myth and reality</h2>
+<ul><li><b>“He was a fish-man.”</b> The figures in fish cloaks on Assyrian reliefs are sages, not Ea. It was a mistake of the early archaeologists.</li><li><b>“Enki was good and Enlil bad.”</b> In some poems he helps humanity. In others he is an abuser or a cheat.</li></ul>
+<h2 data-es="Lo que no sabemos" id="lo-que-no-sabemos">What we do not know</h2>
+<ul><li>What exactly his name means; it is usually translated as “lord of the earth”.</li><li>How and when he merged with Ea.</li></ul>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">Where to see it today</h2>
+<ul><li><b>British Museum, London:</b> the Seal of Adda.</li><li><b>Iraq Museum, Baghdad:</b> finds from Eridu.</li></ul>
+<h2 data-es="Glosario" id="glosario">Glossary</h2>
+<ul><li><b><i>Abzu</i>:</b> fresh groundwater; also, the shrine of Enki.</li><li><b><i>Me</i>:</b> powers or norms of civilised life.</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Related documents</h2>
+<p><a href="#doc-religion-sumeria">Sumerian religion</a> · <a href="#doc-eridu">Eridu</a> · <a href="#doc-ninhursag-la-diosa-madre">Ninhursag</a> · <a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a> · <a href="#doc-sumer">Sumerian civilisation</a></p>
+<h2 data-es="Fuentes" id="fuentes">Sources</h2>
+<p><b>Consulted for this document</b></p>
+<ul><li>Horry, R. “Enki/Ea (god)”. <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>The Electronic Text Corpus of Sumerian Literature, University of Oxford: <i>Enki and Ninhursaga</i> (1.1.1), <i>Enki and Ninmah</i> (1.1.2), <i>Enki and the world order</i> (1.1.3), <i>Inana and Enki</i> (1.3.1) and <i>The flood story</i> (1.7.4).</li></ul>
+<p><b>Cited through the above</b></p>
+<ul><li>Black, J. and Green, A. <i>Gods, Demons and Symbols of Ancient Mesopotamia</i>, 1998.</li></ul>
+</section>

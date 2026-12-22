@@ -1,0 +1,93 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"AI";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Opening">
+<span class="hb">Opening</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Quick facts</h2>
+<p class="sm-lead">“The people moan.” The line comes back again and again, like a drumbeat. This poem does not tell who won. It tells what it feels like to lose your home.</p>
+<div class="box"><dl class="sm-ficha"><dt>Modern title</dt><dd><i>Lament for the Destruction of Ur</i></dd><dt>Language</dt><dd>Sumerian, with parts in <i>emesal</i></dd><dt>Length</dt><dd>More than 430 lines in 11 songs</dd><dt>Copies</dt><dd>Mostly from c. 1900 – 1700 BC</dd><dt>Author</dt><dd>Unknown</dd><dt>Main voice</dt><dd>Ningal, wife of Nanna</dd><dt>Event remembered</dt><dd>The fall of Ur, 2004 BC</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">In a few words</h2>
+<p>The gods abandon their temples. Ningal begs An and Enlil to spare Ur, and they do not change their word. A storm sweeps everything away. The goddess weeps like a neighbour who has lost her home. The poem ends by asking that the city become what it once was and that that day never return.</p>
+</section>
+<section class="hoja" data-blk="The poem">
+<span class="hb">The poem</span>
+<h2 data-es="Los establos vacíos" id="los-establos-vacios">The empty stables</h2>
+<p>Each god leaves his or her “sheepfold”, and the wind enters it. The list begins with Enlil in Nippur and goes through the whole land.</p>
+<h2 data-es="Una diosa que suplica" id="una-diosa-que-suplica">A goddess who pleads</h2>
+<p>Ningal says that she tried. She wept before An, she threw herself at Enlil’s feet: “Let my city not be destroyed”. An did not change his word. Enlil did not answer yes.</p>
+<h2 data-es="La tormenta" id="la-tormenta">The storm</h2>
+<p>Enlil calls up a burning wind. The Elamite army is not named as the main actor: the weapon is the storm. At dawn the dead lie at the gates where people used to stroll, and in the squares where they danced.</p>
+<figure class="ia" data-diseno="09 D · Escenas · crisis" id="sumer-52" style="--ar:1.7778"><details><summary aria-label="Enlarge image: Ur after its fall (2004 BC)" title="Enlarge image"><div class="ia-m"><div class="ia-l"><img alt="Ur after its fall (2004 BC)" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-52-1600.webp" srcset="img/civ/sumer/sumer-52-640.webp 640w, img/civ/sumer/sumer-52-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Ur after its fall (2004 BC)" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-52-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figure 1.</span><b>Ur after its fall (2004 BC)</b>. The fall of Ur to the Elamites (2004 BC).<span class="ia-fu">Sources: “Lament for Ur” (ETCSL 2.2.2); royal letters of Ibbi-Sin.</span><span class="ia-av">Reconstruction generated with AI: the essentials are documented; some details are hypothetical.</span></figcaption></figure>
+<h2 data-es="El destierro" id="el-destierro">Exile</h2>
+<p>“I am one whose city has been destroyed”, says Ningal. She is in a strange house and speaks of her breast and her hair as women do at a funeral.</p>
+<h2 data-es="La súplica" id="la-suplica">The plea</h2>
+<p>The poet’s voice asks the goddess to return like an ox to its stable. At the end it turns to <a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a>: may the restored city shine before him.</p>
+</section>
+<section class="hoja" data-blk="Understanding it">
+<span class="hb">Understanding it</span>
+<h2 data-es="Un género" id="un-genero">A genre</h2>
+<p>Several laments for cities survive: Ur, Sumer and Ur, Nippur, Eridu and Uruk. They were written when the kings of Isin wanted to present themselves as those who were rebuilding the land.</p>
+<div class="box"><h4>Debated: what were they for?</h4>
+<p>One explanation links them to the repair of temples: before touching the sacred walls, the god had to be soothed with tears. <b>It fits with later ritual songs</b>, but no text says that this poem was recited in that way.</p>
+</div>
+<figure class="ia" id="sumer-76" style="--ar:1.7778"><details><summary aria-label="Enlarge image: Lament singers" title="Enlarge image"><div class="ia-m"><div class="ia-l"><img alt="Lament singers" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-76-1600.webp" srcset="img/civ/sumer/sumer-76-640.webp 640w, img/civ/sumer/sumer-76-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Lament singers" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-76-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figure 2.</span><b>Lament singers</b>. Lament singers (gala) before the gate of a temple, around 2000 BC.<span class="ia-fu">Sources: Studies by U. Gabbay on gala songs, cited through Wikipedia, “Balag”; “Lament for the Destruction of Ur” (ETCSL 2.2.2).</span><span class="ia-av">Reconstruction generated with AI: the essentials are documented; some details are hypothetical.</span></figcaption></figure>
+<p class="nota">In the scene the singers use a lyre with a bull’s head. The texts speak of an instrument called <i>balag</i>, and it is debated whether it was a stringed instrument or a drum.</p>
+<h2 data-es="Historia y poesía" id="historia-y-poesia">History and poetry</h2>
+<p>The fall was real. It is told in <a href="#doc-caida-de-ur">Fall of Ur</a>. The poem gives no political causes and does not blame the inhabitants. The gods have decided and no one knows why.</p>
+</section>
+<section class="hoja" data-blk="Closing">
+<span class="hb">Closing</span>
+<h2 data-es="Mito y realidad" id="mito-y-realidad">Myth and reality</h2>
+<ul><li><b>“Ur never rose again.”</b> It recovered within a few decades and remained inhabited for about another fifteen hundred years.</li><li><b>“It was written by an eyewitness.”</b> The author may have lived close to the events, but there is no way of knowing.</li></ul>
+<h2 data-es="Lo que no sabemos" id="lo-que-no-sabemos">What we do not know</h2>
+<ul><li>Who composed it.</li><li>What music it was sung to. The songs carry notes that we cannot interpret.</li></ul>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">Where to see it today</h2>
+<ul><li><b>Penn Museum, Philadelphia, Istanbul Archaeological Museums and Louvre Museum:</b> tablets of the poem.</li></ul>
+<h2 data-es="Glosario" id="glosario">Glossary</h2>
+<ul><li><b><i>Emesal</i>:</b> variety of Sumerian used in laments and in the speech of goddesses.</li><li><b><i>Kirugu</i>:</b> each of the parts of a lament.</li><li><b>Ningal:</b> wife of Nanna and lady of Ur.</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Related documents</h2>
+<p><a href="#doc-caida-de-ur">Fall of Ur</a> · <a href="#doc-lamento-por-sumer-y-ur">Lament for Sumer and Ur</a> · <a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a> · <a href="#doc-ur">Ur</a> · <a href="#doc-sumer">Sumerian civilisation</a></p>
+<h2 data-es="Fuentes" id="fuentes">Sources</h2>
+<p><b>Consulted for this document</b></p>
+<ul><li><i>The lament for Urim</i> (2.2.2). The Electronic Text Corpus of Sumerian Literature, University of Oxford.</li><li>Stone, A. “Enlil/Ellil (god)” and “Nanna/Suen/Sin (god)”. <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>English Wikipedia, “Balag”, for the singers’ instrument.</li></ul>
+<p><b>Cited through the general document</b></p>
+<ul><li>Kramer, S. N. <i>Lamentation over the Destruction of Ur</i>, 1940.</li><li>Samet, N. <i>The Lamentation over the Destruction of Ur</i>, 2014.</li></ul>
+</section>
