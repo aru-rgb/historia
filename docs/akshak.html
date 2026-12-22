@@ -1,0 +1,104 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Apertura">
+<span class="hb">Apertura</span>
+<h2 id="ficha-rapida">Ficha rápida</h2>
+<p class="sm-lead">Sabemos cómo se llamaban sus reyes. Sabemos que uno, Zuzu, tuvo que huir hasta sus propias murallas. Sabemos con quién comerciaba. Lo que no sabemos es dónde está. Akshak es una de las grandes ciudades perdidas de Mesopotamia.</p>
+<div class="box"><dl class="sm-ficha"><dt>Nombre antiguo</dt><dd>Akshak</dd><dt>Nombre actual</dt><dd>Desconocido</dd><dt>Situación probable</dt><dd>Junto al Tigris, en la zona de Bagdad y la desembocadura del Diyala</dd><dt>Vida</dt><dd>Documentada desde c. 2500 a. C.</dd><dt>Reyes</dt><dd>Zuzu; en la Lista real, Unzi, Undalulu, Urur, Puzur-Nirah, Ishu-Il y Shu-Suen</dd><dt>Apogeo</dt><dd>c. 2500 – 2350 a. C.</dd><dt>Excavaciones</dt><dd>Ninguna segura</dd><dt>Se le recuerda por</dt><dd>Su guerra con Eannatum y su breve dinastía</dd></dl></div>
+<h2 id="en-pocas-palabras">En pocas palabras</h2>
+<p>Akshak fue una ciudad poderosa del extremo norte, vecina y rival de Kish. Atacó Lagash y fue derrotada por Eannatum. La Lista real le concede el dominio de Sumer durante unos cien años. Después aparece cada vez menos en los textos, quizá porque cambió de nombre.</p>
+<h2 id="linea-del-tiempo">Línea del tiempo</h2>
+<ol class="lt"><li><b>c. 2450 a. C.</b>Zuzu de Akshak ataca Lagash y es vencido por Eannatum.</li><li><b>c. 2400 a. C.</b>Época en que la tradición sitúa su dinastía.</li><li><b>c. 2340 a. C.</b>Entra en la órbita de Lugalzagesi y después de Acad.</li><li><b>c. 2200 a. C.</b>Una batalla contra Elam en Akshak da nombre a un año de Shar-kali-sharri.</li><li><b>Siglo XIX a. C.</b>Últimas menciones conocidas.</li></ol>
+</section>
+<section class="hoja" data-blk="El lugar">
+<span class="hb">El lugar</span>
+<h2 id="una-ciudad-sin-mapa">Una ciudad sin mapa</h2>
+<div class="box"><h4>Se discute: ¿dónde estaba?</h4>
+<p><b>Cerca de Opis.</b> En listas y textos, el nombre de Akshak se relaciona con el de Upi, la Opis de los griegos. Podrían ser la misma ciudad o dos vecinas.</p>
+<p><b>Tell Omar</b> fue el primer candidato. Las excavaciones mostraron allí la ciudad helenística de Seleucia.</p>
+<p><b>Tulul Mujaili y otros montículos</b> entre Bagdad y el Diyala se han propuesto después. Michael Astour la situó al sur de la actual Bagdad, sobre el Tigris.</p>
+<p><b>No hay ninguna inscripción hallada en el sitio</b> que cierre el debate.</p>
+</div>
+<p class="nota">El punto del mapa de HISTORIA es orientativo por este motivo.</p>
+<h2 id="como-lo-sabemos">Cómo lo sabemos</h2>
+<p>Por inscripciones de sus enemigos, por la Lista real, por textos administrativos de otras ciudades y por tablillas de Ebla, en Siria, que la mencionan. Todavía no tenemos la voz de la propia Akshak.</p>
+</section>
+<section class="hoja" data-blk="Su historia">
+<span class="hb">Su historia</span>
+<h2 id="la-derrota-de-zuzu">La derrota de Zuzu</h2>
+<p><a href="#doc-eannatum-de-lagash">Eannatum</a> de Lagash cuenta que el rey de Akshak se levantó contra él. Lo rechazó y lo persiguió desde un lugar de su territorio, el Antasurra, hasta la misma Akshak. También dice haber vencido a Kish y a Mari. Es la versión del ganador, pero indica que Akshak podía enviar un ejército a doscientos kilómetros.</p>
+<figure class="ia" id="sumer-18" data-diseno="05 B · Unidades · formación" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Falange de Lagash"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-18-1600.webp" srcset="img/civ/sumer/sumer-18-640.webp 640w, img/civ/sumer/sumer-18-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Falange de Lagash. La falange de Lagash en formación cerrada."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Falange de Lagash"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-18-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Falange de Lagash</b>. La infantería de Lagash, enemiga de Akshak, en formación cerrada.<span class="ia-fu">Fuentes: Estela de los Buitres (Louvre).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h2 id="seis-reyes-en-una-lista">Seis reyes en una lista</h2>
+<table class="sm-tab"><thead><tr><th>Rey</th><th>Años según la Lista real</th></tr></thead><tbody><tr><td>Unzi</td><td>30</td></tr><tr><td>Undalulu</td><td>6 o 12</td></tr><tr><td>Urur</td><td>6</td></tr><tr><td>Puzur-Nirah</td><td>20</td></tr><tr><td>Ishu-Il</td><td>24</td></tr><tr><td>Shu-Suen</td><td>7 o 24</td></tr></tbody></table>
+<p>Las cifras cambian de una copia a otra. Son mucho más verosímiles que las de los primeros reyes, pero casi ninguno está confirmado por documentos de su época. En unas versiones, la dinastía va antes de <a href="#doc-kubaba">Kubaba</a>; en otras, después.</p>
+<p>La Crónica Weidner, muy posterior, sitúa en tiempos de Puzur-Nirah la historia de los pescadores que llevan su pescado al dios Marduk.</p>
+<h2 id="bajo-acad">Bajo Acad</h2>
+<p>Dejó de ser independiente con Lugalzagesi o con Sargón. En el reinado de Shar-kali-sharri, los elamitas llegaron hasta su zona y hubo una batalla. Luego su nombre se va borrando.</p>
+</section>
+<section class="hoja" data-blk="Vivir en la ciudad">
+<span class="hb">Vivir en la ciudad</span>
+<h2 id="lo-que-se-puede-suponer">Lo que se puede suponer</h2>
+<p>Una ciudad en ese punto controlaba el paso entre el Tigris, el Diyala y las rutas hacia Irán. Allí debieron de cruzarse hablantes de sumerio y de acadio. Más allá de eso, cualquier descripción de sus calles o sus templos sería inventada.</p>
+</section>
+<section class="hoja" data-blk="Monumentos y cultura">
+<span class="hb">Monumentos y cultura</span>
+<h2 id="un-vacio-honrado">Un vacío honrado</h2>
+<p>No hay ningún edificio, escultura o archivo que se pueda atribuir con certeza a Akshak. Algunos objetos comprados en el mercado de antigüedades podrían venir de allí. Sin saber dónde se encontraron, no se puede demostrar.</p>
+</section>
+<section class="hoja" data-blk="Cierre">
+<span class="hb">Cierre</span>
+<h2 id="mito-y-realidad">Mito y realidad</h2>
+<ul><li><b>«Akshak gobernó Sumer un siglo.»</b> Es la idea de la Lista real, que coloca en fila ciudades que convivían.</li><li><b>«Está bajo Bagdad.»</b> Es una posibilidad. Buena parte de esa zona está construida o cubierta por sedimentos.</li></ul>
+<h2 id="donde-verlo-hoy">Dónde verlo hoy</h2>
+<ul><li><b>Museo del Louvre, París:</b> inscripciones de Eannatum que mencionan a Zuzu.</li><li><b>Museo Ashmolean, Oxford:</b> el Prisma de Weld-Blundell, con la lista de sus reyes.</li></ul>
+<h2 id="legado">Legado</h2>
+<p>Akshak recuerda que el mapa de la Antigüedad sigue incompleto. Hay ciudades enteras esperando a que alguien encuentre un ladrillo con su nombre.</p>
+<h2 id="glosario">Glosario</h2>
+<ul><li><b>Diyala:</b> afluente oriental del Tigris.</li><li><b>Opis o Upi:</b> ciudad babilónica junto al Tigris, escenario de una batalla en el 539 a. C.</li></ul>
+<h2 id="documentos-relacionados">Documentos relacionados</h2>
+<p><a href="#doc-dinastia-de-akshak">Dinastía de Akshak</a> · <a href="#doc-eannatum-de-lagash">Eannatum</a> · <a href="#doc-kish">Kish</a> · <a href="#doc-kubaba">Kubaba</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<h2 id="fuentes">Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Lista real sumeria</i> (2.1.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés, «Akshak» y «Kubaba», para las propuestas de localización y las menciones en los textos.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Astour, M. C. Estudio sobre la localización de Akshak.</li><li>Frayne, D. <i>Presargonic Period (2700–2350 BC)</i>. RIME 1, 2008.</li></ul>
+</section>
