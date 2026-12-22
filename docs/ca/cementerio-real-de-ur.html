@@ -1,0 +1,110 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Obertura">
+<span class="hb">Obertura</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Fitxa ràpida</h2>
+<p class="sm-lead">Setanta-quatre persones esteses en files, gairebé totes dones, amb cintes d’or o de plata als cabells. Una tenia la seva cinta de plata encara enrotllada. Woolley va imaginar que no havia tingut temps de posar-se-la. El Cementiri Reial d’Ur és la troballa més brillant de Sumer. També és la més incòmoda.</p>
+<div class="box"><dl class="sm-ficha"><dt>Lloc</dt><dd>Ur, avui Tell al-Muqayyar, Iraq</dd><dt>Ús</dt><dd>Almenys tres segles de mitjan III mil·lenni. Les tombes reials són de c. 2600 – 2450 aC</dd><dt>Tombes excavades</dt><dd>Unes 2.000</dd><dt>Tombes anomenades reials</dt><dd>16</dd><dt>Excavació</dt><dd>1922 – 1934, Museu Britànic i Universitat de Pennsilvània</dd><dt>Director</dt><dd>Leonard Woolley</dd><dt>Troballes cèlebres</dt><dd>Joies de Puabi, Estendard d’Ur, lires, moltó davant de l’arbust, casc de Meskalamdug</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">En poques paraules</h2>
+<p>Al costat del recinte sagrat d’Ur s’hi va enterrar durant segles gent de tota condició. En unes poques tombes, el difunt ocupava una cambra de pedra o maó i al seu voltant hi jeien servidors, músiques, soldats i animals de tir. El costum va durar poc, potser un segle. No sabem per què va començar ni per què es va abandonar.</p>
+<h2 data-es="Línea del tiempo" id="linea-del-tiempo">Línia del temps</h2>
+<ol class="lt"><li><b>c. 2600 aC</b>Primeres tombes reials, com la PG 1236.</li><li><b>c. 2550 aC</b>Tombes de l’època de Meskalamdug, Puabi i Mesannepada, segons l’atribució més seguida.</li><li><b>c. 2450 aC</b>Ja no es fan enterraments amb desenes de servidors. El cementiri se segueix usant.</li><li><b>1922</b>Una rasa de prova topa amb grans d’or. Woolley decideix esperar.</li><li><b>1926</b>Comença l’excavació del cementiri.</li><li><b>1934</b>Acaba l’excavació i es publica l’estudi principal.</li><li><b>2009</b>L’Iraq recupera el control del jaciment, que havia quedat dins d’una base militar.</li><li><b>2011</b>Una anàlisi de cranis revela cops mortals.</li></ol>
+</section>
+<section class="hoja" data-blk="Abans">
+<span class="hb">Abans</span>
+<h2 data-es="Un cementerio corriente" id="un-cementerio-corriente">Un cementiri corrent</h2>
+<p>La majoria de les tombes eren fosses per a una persona, embolcallada en una estora o en un taüt, amb els seus objectes i una mica de menjar. Es van cavar unes sobre les altres durant generacions. Hi havia rics i pobres. El més extraordinari va aparèixer enmig d’aquest paisatge.</p>
+<h2 data-es="La paciencia de Woolley" id="la-paciencia-de-woolley">La paciència de Woolley</h2>
+<p>A la primera campanya, els obrers no tenien experiència i algunes peces d’or acabaven en mans de joiers. <a href="#doc-ur">Ur</a> mereixia una cosa millor. Woolley va deixar tancada la «rasa de l’or» quatre anys, fins a tenir un equip capaç. Poques decisions han salvat tanta informació.</p>
+</section>
+<section class="hoja" data-blk="Protagonistes">
+<span class="hb">Protagonistes</span>
+<h2 data-es="Los difuntos principales" id="los-difuntos-principales">Els difunts principals</h2>
+<table class="sm-tab"><thead><tr><th>Tomba</th><th>Què s’hi va trobar</th><th>A qui s’atribueix</th></tr></thead><tbody><tr><td>PG 1236</td><td>L’estructura més gran, saquejada</td><td>Un rei anomenat Aja-Anzu, per un segell. Hipòtesi</td></tr><tr><td>PG 779</td><td>L’Estendard d’Ur</td><td>El rei Ur-Pabilsag. Hipòtesi</td></tr><tr><td>PG 789</td><td>La «tomba del rei», amb desenes de servidors i una lira</td><td><a href="#doc-meskalamdug">Meskalamdug</a>, segons Julian Reade. Hipòtesi</td></tr><tr><td>PG 800</td><td>Una cambra intacta amb un tocat d’or</td><td><a href="#doc-puabi">Puabi</a>. Segura, pel seu segell</td></tr><tr><td>PG 1237</td><td>La «gran fossa de la mort», amb 74 persones</td><td><a href="#doc-mesannepada">Mesannepada</a>, segons Reade. Hipòtesi</td></tr><tr><td>PG 755</td><td>Casc d’or, sense servidors</td><td>Un Meskalamdug, rei o príncep</td></tr></tbody></table>
+<p class="nota">Només la tomba de Puabi s’atribueix amb seguretat. Les altres porten un «potser».</p>
+<h2 data-es="Los otros" id="los-otros">Els altres</h2>
+<p>Els servidors no tenen nom. Theya Molleson en va estudiar els ossos i va trobar marques d’esforç físic repetit. No eren cortesans ociosos: havien treballat.</p>
+</section>
+<section class="hoja" data-blk="El que va passar">
+<span class="hb">El que va passar</span>
+<h2 data-es="Cómo era un entierro real" id="como-era-un-entierro-real">Com era un enterrament reial</h2>
+<figure class="ia" data-diseno="12 G · Religión · funerarias" id="sumer-47" style="--ar:1.7778"><details><summary aria-label="Amplia la imatge: L’enterrament de la reina Puabi a Ur" title="Amplia la imatge"><div class="ia-m"><div class="ia-l"><img alt="L’enterrament de la reina Puabi a Ur" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-47-1600.webp" srcset="img/civ/sumer/sumer-47-640.webp 640w, img/civ/sumer/sumer-47-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="L’enterrament de la reina Puabi a Ur" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-47-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>L’enterrament de la reina Puabi a Ur</b>. L’enterrament de la reina Puabi al Cementiri Reial d’Ur.<span class="ia-fu">Fonts: Tomba PG 800 de Puabi, Cementiri Reial d’Ur (Woolley, Ur Excavations II, 1934).</span><span class="ia-av">Reconstrucció generada amb IA: l’essencial està documentat; alguns detalls són hipotètics.</span></figcaption></figure>
+<p>S’obria una gran fossa amb una rampa. Al fons s’hi construïa una cambra per al difunt, vestit amb les seves joies, sobre estores de canya. Es tancava. Després entraven per la rampa els acompanyants: guàrdies amb casc al costat de l’entrada, conductors amb els seus carros i animals, dones amb tocats i músiques amb les seves lires. Quedaven col·locats en ordre i tot es cobria de terra. En alguns casos hi va haver àpats i ofrenes entre un pas i l’altre.</p>
+<h2 data-es="¿Cómo murieron?" id="como-murieron">Com van morir?</h2>
+<table class="sm-tab"><thead><tr><th>Idea</th><th>En què es basa</th><th>Problema</th></tr></thead><tbody><tr><td>Verí pres amb calma</td><td>Hi havia bols al costat dels cossos i els tocats eren al seu lloc</td><td>No s’ha trobat cap verí</td></tr><tr><td>Cop al cap</td><td>Dos cranis examinats amb escàner mostren ferides mortals</td><td>Són dos entre centenars de persones</td></tr><tr><td>Cossos preparats abans</td><td>Senyals de calor i restes de mercuri, que retarden la descomposició</td><td>No sabem si es va fer amb tots</td></tr></tbody></table>
+<p>L’estudi dels cranis, publicat el 2011 per Aubrey Baadsgaard i altres investigadors del Museu Penn, proposa una seqüència: els van matar, van tractar els cossos, els van vestir i els van col·locar en files. L’escena tranquil·la que va veure Woolley seria una posada en escena.</p>
+<div class="box"><h4>Van voler morir?</h4>
+<p>No hi ha manera de saber-ho. Una persona pot acceptar una mort per fe, per por o perquè no té elecció. Els ossos diuen com va morir, no què pensava.</p>
+</div>
+<h2 data-es="¿Por qué se hizo?" id="por-que-se-hizo">Per què es va fer?</h2>
+<p>S’han proposat diverses raons: servir el difunt en el més enllà, mostrar el poder d’una família nova que necessitava impressionar o complir un ritual relacionat amb el déu de la Lluna. També s’ha pensat en substituts del rei, sacrificats per allunyar un mal presagi. Cap text de l’època no ho explica.</p>
+</section>
+<section class="hoja" data-blk="Després">
+<span class="hb">Després</span>
+<h2 data-es="Lo que salió de la tierra" id="lo-que-salio-de-la-tierra">El que va sortir de la terra</h2>
+<figure class="ia" id="foto-estandarte-guerra" style="--ar:2.2869"><details><summary aria-label="Amplia la imatge: L’Estendard d’Ur, cara de la guerra" title="Amplia la imatge"><div class="ia-m"><img alt="L’Estendard d’Ur, cara de la guerra" decoding="async" height="481" loading="lazy" src="img/fotos/standard-of-ur-war.jpg" width="1100"/></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="L’Estendard d’Ur, cara de la guerra" class="ia-zv" role="dialog"><div class="ia-m"><img alt="L’Estendard d’Ur, cara de la guerra" decoding="async" height="481" loading="lazy" src="img/fotos/standard-of-ur-war.jpg" width="1100"/></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>L’Estendard d’Ur, cara de la guerra</b>. A baix, carros sobre els caiguts; al mig, infanteria i presoners; a dalt, el governant. Museu Britànic.<span class="ia-av ia-av-no">Fotografia real. Wikimedia Commons, domini públic.</span></figcaption></figure>
+<ul><li><b>L’Estendard,</b> una caixa amb escenes de guerra i banquet, de funció desconeguda.</li><li><b>Les lires,</b> amb caps de toro d’or i barba de lapislàtzuli. La fusta havia desaparegut. Woolley va omplir de guix el buit que havia deixat i en va salvar la forma.</li><li><b>Els dos moltons davant de l’arbust,</b> que en realitat són cabres.</li><li><b>El punyal d’or</b> amb mànec de lapislàtzuli.</li></ul>
+<figure class="ia med" data-diseno="04 A · Armas · objeto" id="sumer-15" style="--ar:0.6667"><details><summary aria-label="Amplia la imatge: Punyal d’or d’Ur i la seva beina" title="Amplia la imatge"><div class="ia-m"><div class="ia-l"><img alt="Punyal d’or d’Ur i la seva beina" decoding="async" height="1920" loading="lazy" sizes="(max-width: 760px) 100vw, 480px" src="img/civ/sumer/sumer-15-1600.webp" srcset="img/civ/sumer/sumer-15-640.webp 640w, img/civ/sumer/sumer-15-1600.webp 1280w" width="1280"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Punyal d’or d’Ur i la seva beina" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1920" loading="lazy" src="img/civ/sumer/sumer-15-1600.webp" width="1280"/></div></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>Punyal d’or d’Ur i la seva beina</b>. El punyal d’or i lapislàtzuli del Cementiri Reial d’Ur.<span class="ia-fu">Fonts: Punyal d’or de la tomba PG 580, Cementiri Reial d’Ur (Museu de l’Iraq).</span><span class="ia-av">Reconstrucció generada amb IA a partir de troballes i fonts de l’època.</span></figcaption></figure>
+<p>Els materials venien de lluny: lapislàtzuli de l’actual Afganistan i cornalina de l’Indus. Les tombes són també un mapa del comerç del seu temps.</p>
+<h2 data-es="El final de la costumbre" id="el-final-de-la-costumbre">El final del costum</h2>
+<p>Cap al 2450 aC ja no hi ha enterraments així a Ur. No s’hi coneixen més fosses amb desenes de servidors.</p>
+</section>
+<section class="hoja" data-blk="Tancament">
+<span class="hb">Tancament</span>
+<h2 data-es="Mito y realidad" id="mito-y-realidad">Mite i realitat</h2>
+<ul><li><b>«Les setze són tombes de reis.»</b> «Reials» és el nom que els va donar Woolley. En la majoria no se sap qui hi havia.</li><li><b>«Els sumeris sacrificaven persones als enterraments.»</b> Es coneix sobretot aquí i durant poc temps. No va ser un costum general.</li><li><b>«Woolley va trobar el Diluvi al costat de les tombes.»</b> Va trobar una capa de llim d’una inundació local, molt anterior.</li></ul>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">On veure-ho avui</h2>
+<ul><li><b>Museu Britànic, Londres:</b> l’Estendard, una lira i un dels moltons.</li><li><b>Museu Penn, Filadèlfia:</b> joies de Puabi, una lira i l’altre moltó.</li><li><b>Museu de l’Iraq, Bagdad:</b> el casc de Meskalamdug, el punyal i una altra lira.</li><li><b>Tell al-Muqayyar, Iraq:</b> les fosses i les tombes de maó posteriors.</li></ul>
+<h2 data-es="Lo que no sabemos" id="lo-que-no-sabemos">El que no sabem</h2>
+<ul><li>Qui eren els servidors i si van acceptar el seu destí.</li><li>Per què el costum va començar i va acabar tan de pressa.</li><li>A qui pertanyien diverses de les tombes principals.</li></ul>
+<h2 data-es="Legado" id="legado">Llegat</h2>
+<p>El cementiri va demostrar que Sumer havia estat tan rica i tan complexa com Egipte. I obliga a mirar dues coses alhora: la bellesa dels objectes i les vides que va costar enterrar-los.</p>
+<h2 data-es="Glosario" id="glosario">Glossari</h2>
+<ul><li><b>Cornalina:</b> pedra semipreciosa vermellosa.</li><li><b>Fossa de la mort:</b> nom que va donar Woolley a l’espai on jeien els servidors.</li><li><b>PG:</b> sigles en anglès de «tomba privada».</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Documents relacionats</h2>
+<p><a href="#doc-ur">Ur</a> · <a href="#doc-puabi">Puabi</a> · <a href="#doc-meskalamdug">Meskalamdug</a> · <a href="#doc-mesannepada">Mesannepada</a> · <a href="#doc-sumer">Civilització sumèria</a></p>
+<h2 data-es="Fuentes" id="fuentes">Fonts</h2>
+<p><b>Consultades per a aquest document</b></p>
+<ul><li>Baadsgaard, A., Monge, J., Cox, S. i Zettler, R. L. «Human sacrifice and intentional corpse preservation in the Royal Cemetery of Ur». <i>Antiquity</i>, 2011, resum.</li><li>Museu Penn. Nota sobre l’escàner de dos cranis de les tombes reials, 2007.</li><li>«Iraq’s Ancient Past: Rediscovering Ur’s Royal Cemetery». <i>Almanac</i>, Universitat de Pennsilvània, 2009.</li><li>Vidale, M. «PG 1237, Royal Cemetery of Ur: Patterns in Death». <i>Cambridge Archaeological Journal</i> 21/3, 2011.</li><li>Horne, L. «Ur and Its Treasures». <i>Expedition</i> 40/2, Museu Penn, 1998.</li><li>Article sobre els sacrificis d’Ur en una revista d’estudiants de la Universitat de la Colúmbia Britànica, per a les teories de Marchesi i els estudis de Molleson.</li><li>Viquipèdia en anglès, «Royal Cemetery at Ur».</li></ul>
+<p><b>Citades a través de les anteriors</b></p>
+<ul><li>Woolley, C. L. <i>Ur Excavations II: The Royal Cemetery</i>, 1934.</li><li>Marchesi, G. Estudi sobre qui va ser enterrat a les tombes reials d’Ur, 2004.</li><li>Reade, J. Estudis sobre l’atribució de les tombes.</li></ul>
+</section>
