@@ -89,82 +89,28 @@ begin
 end $$;
 
 -- ---------- Lo tuyo ----------
+-- Todo lo personal (favoritos, colecciones, lecturas, experiencia, logros, campañas) en una sola copia por usuario: la misma que descarga
+-- «Tus datos» (lotuyo/lotuyo.js). La escribe el navegador, así que es orientativa: nada de lo que diga puede dar permisos (punto 29).
+create table public.progreso (
+  usuario uuid primary key references public.perfiles (id) on delete cascade,
+  datos jsonb not null check (jsonb_typeof(datos) = 'object' and octet_length(datos::text) <= 2000000),
+  version int not null default 1, actualizado timestamptz not null default now());
+
+-- Guarda solo si nadie ha guardado antes desde otro dispositivo; si no, el navegador vuelve a leer, junta y repite. Devuelve la versión nueva.
+create function public.guardar_progreso(p_datos jsonb, p_version int) returns int language plpgsql security definer set search_path = '' as $$
+declare nueva int;
+begin
+  if not public.es_registrado() then raise exception 'sin-permiso' using errcode = '42501'; end if;
+  if p_version = 0 then
+    insert into public.progreso (usuario, datos) values (auth.uid(), p_datos) on conflict do nothing returning version into nueva;
+  else
+    update public.progreso set datos = p_datos, version = version + 1, actualizado = now() where usuario = auth.uid() and version = p_version returning version into nueva;
+  end if;
+  if nueva is null then raise exception 'otra-version' using errcode = 'P0001'; end if;
+  return nueva;
+end $$;
+
 create domain public.doc_id as text check (value ~ '^[a-z0-9][a-z0-9-]{0,119}$');   -- id de catalog.json o de una enciclopedia
-
-create table public.favoritos (
-  usuario uuid not null default auth.uid() references public.perfiles (id) on delete cascade,
-  doc public.doc_id not null, creado timestamptz not null default now(), primary key (usuario, doc));
-
-create table public.colecciones (
-  usuario uuid not null default auth.uid() references public.perfiles (id) on delete cascade,
-  id text not null check (id ~ '^[a-z0-9][a-z0-9-]{0,39}$'),       -- lo pone el navegador, para sumar dos veces lo mismo sin repetirlo
-  nombre text not null check (nombre = btrim(nombre) and char_length(nombre) between 1 and 60),
-  creado timestamptz not null default now(), primary key (usuario, id));
-
-create table public.coleccion_docs (
-  usuario uuid not null default auth.uid(), coleccion text not null, doc public.doc_id not null, creado timestamptz not null default now(),
-  primary key (usuario, coleccion, doc), foreign key (usuario, coleccion) references public.colecciones (usuario, id) on delete cascade);
-
--- Por dónde va cada lectura y su historial. Lo dice el navegador: vale para seguir leyendo, nunca para dar experiencia.
-create table public.lecturas (
-  usuario uuid not null default auth.uid() references public.perfiles (id) on delete cascade, doc public.doc_id not null,
-  titulo_n int not null check (titulo_n between 0 and 9999), titulo_id text not null check (char_length(titulo_id) <= 60), titulo text not null check (char_length(titulo) <= 200),
-  parte real not null check (parte between 0 and 1), pct real not null check (pct between 0 and 100),
-  pct_max real not null check (pct_max between 0 and 100), primera timestamptz not null, ultima timestamptz not null, terminada timestamptz,
-  primary key (usuario, doc));
-create index lecturas_recientes on public.lecturas (usuario, ultima desc);
-
--- Tope por usuario, para que nadie llene la base de datos
-create function privado.tope() returns trigger language plpgsql security definer set search_path = '' as $$
-declare n bigint;
-begin
-  perform pg_advisory_xact_lock(hashtextextended(tg_table_name || new.usuario::text, 0));      -- dos peticiones a la vez no lo saltan
-  execute format('select count(*) from public.%I where usuario = $1', tg_table_name) into n using new.usuario;
-  if n > tg_argv[0]::bigint then raise exception 'tope-%', tg_table_name using errcode = '54000'; end if;
-  return null;
-end $$;
-create trigger tope after insert on public.favoritos for each row execute function privado.tope(5000);
-create trigger tope after insert on public.colecciones for each row execute function privado.tope(100);
-create trigger tope after insert on public.coleccion_docs for each row execute function privado.tope(10000);
-create trigger tope after insert on public.lecturas for each row execute function privado.tope(10000);
-
--- Guarda una marca de lectura. Una más antigua (otro dispositivo sin conexión) no pisa la nueva, pero sí cuenta para el historial.
-create function public.guardar_lectura(p_doc text, p_marca jsonb, p_historial jsonb default null) returns void language plpgsql security definer set search_path = '' as $$
-declare yo uuid := auth.uid();
-  t timestamptz := least(now(), to_timestamp((p_marca ->> 't')::float8 / 1000)); p real := (p_marca ->> 'p')::real;
-  a timestamptz := least(t, to_timestamp((p_historial ->> 'a')::float8 / 1000)); m real := greatest(p, (p_historial ->> 'm')::real);
-  f timestamptz := least(now(), to_timestamp((p_historial ->> 'fin')::float8 / 1000));
-begin
-  if not public.es_registrado() then raise exception 'sin-permiso' using errcode = '42501'; end if;
-  if (p_historial ->> 'fin') is null then f := case when m >= 97 then t end; end if;
-  insert into public.lecturas as l values (yo, p_doc, (p_marca ->> 'i')::int, p_marca ->> 's', p_marca ->> 'n', (p_marca ->> 'f')::real, p, m, a, t, f)
-  on conflict (usuario, doc) do update set
-    titulo_n = case when excluded.ultima >= l.ultima then excluded.titulo_n else l.titulo_n end,
-    titulo_id = case when excluded.ultima >= l.ultima then excluded.titulo_id else l.titulo_id end,
-    titulo = case when excluded.ultima >= l.ultima then excluded.titulo else l.titulo end,
-    parte = case when excluded.ultima >= l.ultima then excluded.parte else l.parte end,
-    pct = case when excluded.ultima >= l.ultima then excluded.pct else l.pct end,
-    pct_max = greatest(l.pct_max, excluded.pct_max), primera = least(l.primera, excluded.primera), ultima = greatest(l.ultima, excluded.ultima),
-    terminada = least(l.terminada, excluded.terminada);
-end $$;
-
--- Primera vez que se entra desde un navegador: suma lo que había en él. Es la misma copia que descarga «Tus datos»
--- (lotuyo/lotuyo.js). No borra nada y repetirla no duplica. Los puntos de los juegos no se traen: no se pueden comprobar.
-create function public.sumar_copia(p jsonb) returns void language plpgsql security definer set search_path = '' as $$
-declare yo uuid := auth.uid(); c jsonb; k text; v jsonb; cid text; nom text;
-begin
-  if not public.es_registrado() then raise exception 'sin-permiso' using errcode = '42501'; end if;
-  if pg_column_size(p) > 2000000 or p ->> 'historia' is distinct from '1' then raise exception 'copia-no-valida' using errcode = '22023'; end if;
-  insert into public.favoritos (usuario, doc) select yo, x from jsonb_array_elements_text(coalesce(p #> '{datos,favoritos}', '[]')) x on conflict do nothing;
-  for c in select * from jsonb_array_elements(coalesce(p #> '{datos,colecciones}', '[]')) loop
-    cid := c ->> 'id'; nom := btrim(c ->> 'n');
-    insert into public.colecciones (usuario, id, nombre) values (yo, cid, nom) on conflict do nothing;
-    insert into public.coleccion_docs (usuario, coleccion, doc) select yo, cid, x from jsonb_array_elements_text(coalesce(c -> 'docs', '[]')) x on conflict do nothing;
-  end loop;
-  for k, v in select * from jsonb_each(coalesce(p #> '{datos,lecturas}', '{}')) loop
-    perform public.guardar_lectura(k, v, p #> array['datos', 'historial', k]);
-  end loop;
-end $$;
 
 -- ---------- Contenido reservado ----------
 -- Qué existe es público (nombre, portada y descripción salen en la web). El texto y el PDF están en el almacén privado «reservado».
@@ -181,30 +127,18 @@ create policy "reservado: solo registrados y solo lo publicado" on storage.objec
 
 -- ---------- Permisos ----------
 alter table public.perfiles enable row level security;
-alter table public.favoritos enable row level security;
-alter table public.colecciones enable row level security;
-alter table public.coleccion_docs enable row level security;
-alter table public.lecturas enable row level security;
+alter table public.progreso enable row level security;
 alter table public.documentos enable row level security;
 
 create policy "el suyo" on public.perfiles for select to authenticated using (id = (select auth.uid()));
-create policy "los suyos" on public.favoritos for all to authenticated using (usuario = (select auth.uid())) with check (usuario = (select auth.uid()) and (select public.es_registrado()));
-create policy "las suyas" on public.colecciones for all to authenticated using (usuario = (select auth.uid())) with check (usuario = (select auth.uid()) and (select public.es_registrado()));
-create policy "los suyos" on public.coleccion_docs for all to authenticated using (usuario = (select auth.uid())) with check (usuario = (select auth.uid()) and (select public.es_registrado()));
-create policy "ver las suyas" on public.lecturas for select to authenticated using (usuario = (select auth.uid()));
-create policy "borrar las suyas" on public.lecturas for delete to authenticated using (usuario = (select auth.uid()));
+create policy "el suyo" on public.progreso for select to authenticated using (usuario = (select auth.uid()));
 create policy "lo publicado" on public.documentos for select to anon, authenticated using (publicado);
 
-revoke all on public.perfiles, public.favoritos, public.colecciones, public.coleccion_docs, public.lecturas, public.documentos from public, anon, authenticated;
-grant select on public.perfiles to authenticated;
-grant select, delete on public.favoritos, public.colecciones, public.coleccion_docs, public.lecturas to authenticated;
-grant insert (doc) on public.favoritos to authenticated;
-grant insert (id, nombre), update (nombre) on public.colecciones to authenticated;
-grant insert (coleccion, doc) on public.coleccion_docs to authenticated;
+revoke all on public.perfiles, public.progreso, public.documentos from public, anon, authenticated;
+grant select on public.perfiles, public.progreso to authenticated;
 grant select on public.documentos to anon, authenticated;
 
 revoke all on all functions in schema public, privado from public, anon, authenticated;
-grant execute on function public.es_registrado(), public.completar_registro(text, text), public.cambiar_avatar(text), public.eliminar_mi_cuenta(),
-  public.guardar_lectura(text, jsonb, jsonb), public.sumar_copia(jsonb) to authenticated;
+grant execute on function public.es_registrado(), public.completar_registro(text, text), public.cambiar_avatar(text), public.eliminar_mi_cuenta(), public.guardar_progreso(jsonb, int) to authenticated;
 
 commit;

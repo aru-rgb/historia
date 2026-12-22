@@ -13,4 +13,6 @@
 .acd .ac-p{margin:14px 0 0;text-align:center;font-size:14.5px}.acd .ac-p button{padding:6px 2px;background:none;border:0;color:var(--gold);font:600 14.5px Inter,sans-serif;text-decoration:underline;cursor:pointer}
 .nav .ac-b{height:48px;padding:0 18px;white-space:nowrap;background:var(--gold);color:#0B121B;border:0;border-radius:999px;font:600 14px Inter,sans-serif;cursor:pointer}
 .nav .ac-b svg{display:none}
+.nav .ac-b span{display:inline-block;max-width:130px;overflow:hidden;text-overflow:ellipsis;vertical-align:middle}
 @media(max-width:820px){.nav .ac-b{display:grid;place-items:center;width:42px;height:42px;padding:0}.nav .ac-b svg{display:block}.nav .ac-b span{display:none}.nav .ntools{gap:6px}.nav .logo{letter-spacing:.06em}}
+.acd .ac-n{margin:14px 0 0;font-size:14px;text-align:center}

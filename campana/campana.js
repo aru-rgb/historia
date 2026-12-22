@@ -196,7 +196,7 @@ async function indice(X) {
   app.innerHTML = `<div class="tlstage qestage cp"><section class="qe-hd"><a class="qe-back" href="#juegos">← Todos los juegos</a><div class="qe-k">Juego</div><h1>Campaña</h1><p>Recorre una campaña militar batalla a batalla. En cada una respondes 10 preguntas de historia: con 7 aciertos avanzas y con menos retrocedes.</p></section>
   <div class="cp-g">${I.map(c => { const x = S[c.id] || {act: null, res: {}}, A = x.act, v = A && !A.fin ? A.e : x.res.g ? c.n : 0; return `<a class="cp-c" href="#juegos/campana/${c.id}" style="--cc:${CAT[c.cat].c}">${insignia(c.cat, x.res.per, 76)}<div><span class="cp-k">${CAT[c.cat].n} <i>·</i> <span>${c.n} batallas</span></span><h2>${esc(c.titulo)}</h2><p class="cp-f">${esc(c.fechas)}</p><p>${esc(c.resumen)}</p><div class="cp-b" aria-hidden="true"><i style="width:${v * 100 / c.n}%"></i></div><span class="cp-s"><b>${estado(x)}</b>${A && !A.fin ? ` · <span data-noi18n>${v} / ${c.n}</span>` : ""}</span></div></a>`; }).join("")}</div>
   <h2 class="cp-h">Categorías</h2><div class="cp-cat">${Object.entries(CAT).map(([k, C]) => { const n = I.filter(c => c.cat === k).length; return `<div style="--cc:${C.c}">${insignia(k, false, 48)}<div><b>${C.n}</b><span>${C.b}</span><small>${n ? `<span data-noi18n>${n}</span> <span>${n === 1 ? "campaña disponible" : "campañas disponibles"}</span>` : "Aún sin campañas"}</small></div></div>`; }).join("")}</div>
-  <p class="cp-n">La categoría depende solo del número de batallas. La insignia dorada se consigue al ganar una campaña sin ninguna retirada.</p><p class="cp-n">${AVISO}</p></div>`;
+  <p class="cp-n">La categoría depende solo del número de batallas. La insignia dorada se consigue al ganar una campaña sin ninguna retirada.</p><p class="cp-n">${window.Cuenta.nota(AVISO)}</p></div>`;
 }
 
 async function jugar(X, id) {
@@ -258,7 +258,7 @@ async function jugar(X, id) {
     pan.innerHTML = `<h2 class="qe-q">Antes de empezar</h2><p>${esc(c.resumen)}</p><p class="cp-p">${esc(c.desde)}</p>${c.doc ? `<p class="cp-l"><a href="#doc-${c.doc}">Leer el documento para prepararte →</a></p>` : ""}
     <ul class="cp-re"><li>Cada batalla son 10 preguntas. Necesitas 7 aciertos para avanzar.</li><li>Con menos de 7 retrocedes a la batalla anterior.</li><li>Si fallas en la primera, cuenta una retirada. Con tres retiradas pierdes la campaña.</li></ul>
     <h3 class="cp-h3">Dificultad</h3><div class="qe-chips" role="group" aria-label="Dificultad">${Object.entries(DIF).map(([k, d]) => `<button type="button" class="qe-chip" data-d="${k}">${d.n}</button>`).join("")}</div><p class="qe-note" id="cpdt"></p><p class="qe-note">No se puede cambiar una vez empezada la campaña.</p>${document.documentElement.lang !== "es" ? '<p class="qe-note">Las preguntas y los textos históricos están solo en español.</p>' : ""}
-    <div class="qe-row"><button type="button" class="qe-btn" id="cpgo">Empezar la campaña →</button></div><p class="cp-p">${AVISO}</p>`;
+    <div class="qe-row"><button type="button" class="qe-btn" id="cpgo">Empezar la campaña →</button></div><p class="cp-p">${window.Cuenta.nota(AVISO)}</p>`;
     const p = () => { pan.querySelectorAll("[data-d]").forEach(b => { const on = +b.dataset.d === dif; b.classList.toggle("on", on); b.setAttribute("aria-pressed", on); }); $("cpdt").textContent = T(DIF[dif].t); };
     pan.querySelectorAll("[data-d]").forEach(b => { b.onclick = () => { dif = +b.dataset.d; p(); }; }); p();
     $("cpgo").onclick = () => { Datos.cambiar(id, y => { if (viva(y.act)) return false; Reglas.empezar(y, dif); }); pinta(); foco("h2"); };
@@ -308,7 +308,7 @@ async function jugar(X, id) {
     const A = x.act, g = A.fin === "g", oro = g && !A.ret;
     pan.innerHTML = `<div class="cp-fi">${insignia(c.cat, oro, 104)}<h2>${g ? oro ? "Campaña perfecta" : "Campaña ganada" : A.dejada ? "Campaña abandonada" : "Campaña perdida"}</h2><p>${g ? oro ? "Has superado todas las batallas sin ninguna retirada. La insignia dorada es tuya." : "Has superado todas las batallas. Sin ninguna retirada conseguirías la insignia dorada." : A.dejada ? "Puedes volver a empezarla cuando quieras." : "Has sufrido tres retiradas. Las preguntas cambiarán en el próximo intento."}</p>
     <div class="qe-st"><span>Puntuación <b data-noi18n>${A.pts}</b></span><span>Etapas jugadas <b data-noi18n>${A.int}</b></span><span>Retiradas <b data-noi18n>${A.ret}</b></span></div></div>${verXp()}${A.ult ? historia(c.etapas[A.ult.e]) : ""}
-    <div class="qe-row"><button type="button" class="qe-btn" id="cpot">Jugar otra vez</button><a class="qe-btn sec" href="#juegos/campana">Elegir otra campaña</a></div>${c.doc ? `<p class="cp-l"><a href="#doc-${c.doc}">Leer el documento →</a></p>` : ""}<p class="cp-p">${AVISO}</p>`;
+    <div class="qe-row"><button type="button" class="qe-btn" id="cpot">Jugar otra vez</button><a class="qe-btn sec" href="#juegos/campana">Elegir otra campaña</a></div>${c.doc ? `<p class="cp-l"><a href="#doc-${c.doc}">Leer el documento →</a></p>` : ""}<p class="cp-p">${window.Cuenta.nota(AVISO)}</p>`;
     $("cpot").onclick = () => { Datos.cambiar(id, y => { if (!y.act || !y.act.fin) return false; dif = y.act.d; y.act = null; }); exp = null; pinta(); foco("h2"); };
   }
   // otra pestaña con la misma campaña: se sigue desde lo último guardado
