@@ -820,20 +820,10 @@ footer .frase .fat{font-style:italic;opacity:.85}
 @media (min-width:1100px) and (max-width:1320px){.nav .lang .nddb .lgi{display:none}}
 @media(max-width:420px){.nav .lang .lgi{display:none}.nav .lang .nddb{padding:0 9px}}
 /* === fin selector de idioma === */
-
-/* Documento con su propio desplazamiento en ordenador (2026-12-18): recuadro con la proporción de un A4 y,
-   como el índice lateral, el texto se mueve dentro con su propia barra;
-   el texto se mueve dentro de su recuadro y los botones de abajo quedan siempre a mano. */
-@media (min-width:821px){
-  .doc .page{position:relative;z-index:2;display:flex;flex-direction:column;aspect-ratio:210/297;min-height:0;overflow:hidden;align-self:start}
-  .doc .page .hd{flex:none}
-  .doc .page:has(.ia details[open]){z-index:2000}
-  .doc .page .bd{position:relative;flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--gold) transparent;max-width:none}
-  .doc .page .bd h2,.doc .page .bd h3{scroll-margin-top:12px}
-  .doc.printing .page{position:static;max-height:none;display:block;aspect-ratio:auto;overflow:visible}
-  .doc.printing .page .bd{overflow:visible}
-}
 </style>
+<!-- hoja del documento, visor de imágenes y seguir leyendo -->
+<link rel="stylesheet" href="lector/lector.css">
+<script src="lector/lector.js"></script>
 <script src="viajes/viajes.js"></script>
 </head>
 <body>
@@ -1172,6 +1162,13 @@ const I18N_T={
 "Cargando el viaje…":["Loading the journey…","Carregant el viatge…","Chargement du voyage…"],
 "Un día en una ciudad de Sumer":["A day in a Sumerian city","Un dia en una ciutat de Sumer","Une journée dans une cité de Sumer"],
 "Desciende desde el cielo de Mesopotamia hasta las calles, los patios y las casas de adobe de una ciudad sumeria.":["Descend from the skies of Mesopotamia into the streets, courtyards and mud-brick houses of a Sumerian city.","Descendeix des del cel de Mesopotàmia fins als carrers, els patis i les cases de tova d’una ciutat sumèria.","Descendez du ciel de Mésopotamie jusqu’aux rues, aux cours et aux maisons de brique crue d’une cité sumérienne."],
+/* Lector: visor de imágenes y seguir leyendo (2026-12-22) */
+"Seguir leyendo":["Keep reading","Continua llegint","Poursuivre la lecture"],
+"Lo dejaste en":["You left off at","Ho vas deixar a","Vous vous êtes arrêté à"],
+"Continuar leyendo":["Continue reading","Continua llegint","Reprendre la lecture"],
+"Empezar de nuevo":["Start over","Torna a començar","Recommencer"],
+"Cerrar":["Close","Tanca","Fermer"],
+"Ampliar imagen":["Enlarge image","Amplia la imatge","Agrandir l’image"],
 /* Juegos (portada), línea (época) y épocas (Adrià 2026-12-16) */
 "Elige un juego":["Choose a game","Tria un joc","Choisissez un jeu"],
 "Juegos para repasar la historia jugando. Pulsa la viñeta para entrar.":["Games to review history while playing. Click the panel to enter.","Jocs per repassar la història jugant. Prem la vinyeta per entrar-hi.","Des jeux pour réviser l’histoire en jouant. Cliquez sur la vignette pour entrer."],
@@ -1345,7 +1342,7 @@ function home(mode){
   const HERO=`<section class="portada" id="sec-inicio"><div class="pimg" aria-hidden="true"></div><div class="pimg" aria-hidden="true"></div><div class="pin"><div class="k">Biblioteca de historia universal</div><h1>Toda la historia de la humanidad, <span class="grad">época a época</span></h1><p>Civilizaciones, personajes, batallas y dinastías desde las primeras ciudades sumerias hasta hoy, explicadas desde cero y conectadas entre sí.</p></div><div class="pcred">Ilustraciones de la portada creadas con IA</div></section>`;
   const STATS=`<div class="stats"><div><b>${(D.ages||[]).length}</b>edades</div><div><b>${D.epochs.length}</b>épocas</div><div><b>${all.tot}</b>documentos previstos</div><div><b>${all.done}</b>publicados</div></div>`;
   document.body.classList.toggle("eshome",mode!=="epocas"&&mode!=="progreso");
-  if(mode==="progreso"){app.innerHTML=`<section class="blk" id="sec-progreso"><h2 class="sec" id="progreso">La colección por apartados</h2>${STATS}<div class="grid4" style="margin-top:28px">${cats}</div></section>`;return}
+  if(mode==="progreso"){app.innerHTML=`<section class="blk" id="sec-progreso">${Lector.seguir(byId,CATS,esc)}<h2 class="sec" id="progreso">La colección por apartados</h2>${STATS}<div class="grid4" style="margin-top:28px">${cats}</div></section>`;return}
   if(mode!=="epocas"){app.innerHTML=HERO;portadaPase();return}
   epTour(AG);return;
   const info=document.getElementById("tlinfo"),orb=document.getElementById("orb"),eps2=[...orb.querySelectorAll(".ep")],N=eps2.length,step=2*Math.PI/N;
@@ -1571,7 +1568,7 @@ async function doc(id){
   <h2 class="sec" style="font-size:26px;margin-top:40px">También en ${esc(e.n)}</h2><div class="rel">${rel.map(r=>`<a href="#doc-${r.id}"><span class="dot" style="display:inline-block;background:${CATS[r.c].c};margin-right:6px"></span>${esc(r.t)}</a>`).join("")}</div>`;
   const body=document.getElementById("body");
   if(it.s===2){
-    try{const r=await fetch(docUrl(it.id));if(!r.ok)throw 0;body.innerHTML=await r.text();tintDoc(body,C);smart(body);setupPdf(it);if(anc){const t=[...body.querySelectorAll("h2,h3")].find(x=>mslug(x.dataset.es||x.textContent)===anc);if(t){setTimeout(()=>{t.scrollIntoView({block:"start"});t.classList.add("flash")},80);setTimeout(()=>t.scrollIntoView({block:"start",behavior:"smooth"}),900)}}}
+    try{const r=await fetch(docUrl(it.id));if(!r.ok)throw 0;body.innerHTML=await r.text();tintDoc(body,C);smart(body);Lector.abrir(it.id,body,{ancla:!!anc});setupPdf(it);if(anc){const t=[...body.querySelectorAll("h2,h3")].find(x=>mslug(x.dataset.es||x.textContent)===anc);if(t){setTimeout(()=>{Lector.ir(t,false);t.classList.add("flash")},80);setTimeout(()=>Lector.ir(t),900)}}}
     catch(_){body.innerHTML=`<div class="soon"><h2>No se ha podido cargar</h2><p>Vuelve a intentarlo en un momento.</p></div>`}
   } else {
     body.innerHTML=`<div class="soon"><h2>${it.s===1?"En preparación":"Próximamente"}</h2><p>Este documento aún no está escrito. Forma parte de la época <b>${esc(e.n)}</b>, en el apartado <b>${C.n}</b>.</p></div>`;
@@ -1587,11 +1584,11 @@ function smart(body){
   subs.forEach(x=>{if(x.tagName==="H2"){p++;x.id="sec"+p;const b=x.closest("[data-blk]");if(b&&b.dataset.blk!==last){last=b.dataset.blk;h+=`<div class="tg" style="color:${b.dataset.c||"#F5C451"}">${esc(last)}</div>`}h+=`<a data-i="${p}">${esc(x.textContent)}</a>`}
     else if(p>=0&&!x.closest(".box")){x.id="sub"+k;h+=`<a class="s" data-p="${p}" data-k="${k}">${esc(x.textContent)}</a>`;k++}});
   toc.innerHTML=h;toc.hidden=false;
-  toc.onclick=e=>{const a=e.target.closest("a[data-i],a[data-k]");if(a)document.getElementById(a.dataset.k!==undefined?"sub"+a.dataset.k:"sec"+a.dataset.i).scrollIntoView({behavior:"smooth",block:"start"})};
+  toc.onclick=e=>{const a=e.target.closest("a[data-i],a[data-k]");if(a)Lector.ir(document.getElementById(a.dataset.k!==undefined?"sub"+a.dataset.k:"sec"+a.dataset.i))};
   const ls=[...toc.querySelectorAll("a[data-i]")],ss=[...toc.querySelectorAll("a.s")],bar=document.getElementById("tocbar");
-  const own=()=>body.scrollHeight>body.clientHeight+4&&getComputedStyle(body).overflowY==="auto";
+  const own=()=>Lector.propio(body);
   const on=()=>{if(!document.body.contains(toc)){removeEventListener("scroll",on);body.removeEventListener("scroll",on);return}
-    const lim=own()?body.getBoundingClientRect().top+40:150;
+    const lim=own()?Lector.linea(body)+40:150;
     let c=0;hs.forEach((x,i)=>{if(x.getBoundingClientRect().top<lim)c=i});
     ls.forEach((a,i)=>a.classList.toggle("on",i===c));
     let cs=-1;ss.forEach(a=>{const v=+a.dataset.p===c;a.classList.toggle("vis",v);if(v&&document.getElementById("sub"+a.dataset.k).getBoundingClientRect().top<lim)cs=+a.dataset.k});

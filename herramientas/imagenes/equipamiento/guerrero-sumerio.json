@@ -1,0 +1,109 @@
+{
+  "_nota": "Diseño C. punto: lugar exacto del elemento en la imagen (x, y en proporción 0–1). lado: izq o der. y: altura del rótulo (0–1). Sirve igual para grabar los rótulos con anotar.py o para pintarlos en la web. Puntos ajustados el 17-12-2026 a la imagen validada (referencias/guerreros-validada-guerrero-sumerio.webp).",
+  "titulo": "Guerrero sumerio",
+  "imagen": "img/guerreros/guerrero-sumerio.webp",
+  "elementos": [
+    {
+      "id": "punta-lanza",
+      "nombre": "Punta de lanza de cobre",
+      "lado": "izq",
+      "y": 0.085,
+      "punto": [
+        0.233,
+        0.067
+      ]
+    },
+    {
+      "id": "cinturon",
+      "nombre": "Cinturón",
+      "lado": "izq",
+      "y": 0.36,
+      "punto": [
+        0.417,
+        0.392
+      ]
+    },
+    {
+      "id": "punal",
+      "nombre": "Puñal de cobre",
+      "lado": "izq",
+      "y": 0.475,
+      "punto": [
+        0.54,
+        0.45
+      ],
+      "corte": "Puñal\nde cobre"
+    },
+    {
+      "id": "asta",
+      "nombre": "Asta de madera",
+      "lado": "izq",
+      "y": 0.77,
+      "punto": [
+        0.258,
+        0.78
+      ]
+    },
+    {
+      "id": "casco",
+      "nombre": "Casco de cobre sobre gorro acolchado",
+      "lado": "der",
+      "y": 0.055,
+      "punto": [
+        0.53,
+        0.035
+      ]
+    },
+    {
+      "id": "barboquejo",
+      "nombre": "Barboquejo de cuero",
+      "lado": "der",
+      "y": 0.16,
+      "punto": [
+        0.505,
+        0.152
+      ]
+    },
+    {
+      "id": "capa",
+      "nombre": "Capa de fieltro con discos de cobre",
+      "lado": "der",
+      "y": 0.3,
+      "punto": [
+        0.78,
+        0.37
+      ]
+    },
+    {
+      "id": "falda",
+      "nombre": "Falda «kaunakes» de lana",
+      "lado": "der",
+      "y": 0.77,
+      "punto": [
+        0.64,
+        0.765
+      ]
+    },
+    {
+      "id": "pies",
+      "nombre": "Descalzo",
+      "lado": "der",
+      "y": 0.865,
+      "punto": [
+        0.64,
+        0.925
+      ]
+    }
+  ],
+  "estilo": {
+    "columna_izq": [
+      0.015,
+      0.18
+    ],
+    "columna_der": [
+      0.81,
+      0.985
+    ],
+    "tamano": 0.017
+  }
+}
