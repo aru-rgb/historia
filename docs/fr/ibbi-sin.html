@@ -1,0 +1,103 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Ouverture">
+<span class="hb">Ouverture</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Fiche rapide</h2>
+<p class="sm-lead">Le poème le laisse seul dans son palais, en pleurs. Dehors, c’est la faim, et les portes de la ville ne résistent plus. Pendant des siècles, les devins de Mésopotamie utiliseraient son nom comme signe de désastre. Mais avant d’être un présage, Ibbi-Sin fut un roi qui essaya pendant vingt-quatre ans.</p>
+<div class="box"><dl class="sm-ficha"><dt>Nom</dt><dd>Ibbi-Sin ou Ibbi-Suen, « le dieu Lune l’a appelé »</dd><dt>Époque</dt><dd>v. 2028 – 2004 av. J.-C.</dd><dt>Fonction</dt><dd>Roi d’Ur</dd><dt>Père</dt><dd>Shu-Sin selon la Liste royale ; discuté</dd><dt>Règne</dt><dd>Vingt-quatre ans</dd><dt>Rival</dt><dd>Ishbi-Erra, son fonctionnaire, puis roi d’Isin</dd><dt>Fin</dt><dd>Prisonnier en Élam, où il mourut à une date inconnue</dd><dt>On s’en souvient pour</dt><dd>Être le dernier roi du dernier grand État sumérien</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">En quelques mots</h2>
+<p>Il monta sur le trône d’un royaume qui paraissait solide. En deux ou trois ans, les provinces commencèrent à manquer à leurs obligations. Le grain renchérit. Un homme de confiance, envoyé l’acheter, le garda, ainsi que la ville d’Isin. Ibbi-Sin conserva Ur longtemps, à l’abri des murailles, jusqu’à l’arrivée d’Iran des armées d’Élam et de Shimashki.</p>
+<h2 data-es="Línea de su vida" id="linea-de-su-vida">Chronologie de sa vie</h2>
+<ol class="lt"><li><b>v. 2028 av. J.-C.</b>Il monte sur le trône.</li><li><b>Ans 2 – 3</b>Les archives de Puzrish-Dagan s’arrêtent. Suse est perdue.</li><li><b>An 5</b>Une fille épouse le gouverneur de Zabshali.</li><li><b>An 6</b>Grandes murailles à Nippur et à Ur.</li><li><b>Ans 6 – 8</b>Les prix du grain s’envolent.</li><li><b>À partir de l’an 8 environ</b>Ishbi-Erra agit pour son compte à Isin.</li><li><b>Ans 9 et 14</b>Campagnes en Iran, selon les noms d’année.</li><li><b>2004 av. J.-C.</b>Ur est prise et lui, capturé.</li></ol>
+</section>
+<section class="hoja" data-blk="Son monde">
+<span class="hb">Son monde</span>
+<h2 data-es="Una máquina que necesitaba a todos" id="una-maquina-que-necesitaba-a-todos">Une machine qui avait besoin de tous</h2>
+<p>Le royaume fonctionnait parce que chaque province contribuait à son tour. Ur consommait bien plus qu’elle ne produisait. Si deux ou trois régions faisaient défaut en même temps, le grain n’arrivait ni à la capitale, ni aux soldats, ni aux ateliers.</p>
+<h2 data-es="Cómo lo sabemos" id="como-lo-sabemos">Comment nous le savons</h2>
+<ul><li><b>Les noms d’année et les tablettes d’Ur</b> sont des documents de son temps.</li><li><b>Le silence des archives</b> dit quand chaque province est partie.</li><li><b>Les lettres échangées avec Ishbi-Erra</b> sont célèbres, mais on les connaît par des copies scolaires.</li></ul>
+<div class="box"><h4>Les lettres sont-elles authentiques ?</h4>
+<p>William Hallo soutint qu’elles copient des originaux. Fabienne Huber les jugea entièrement inventées. Piotr Michalowski pense que presque toutes celles qui parlent de la chute le sont, avec une exception possible, la lettre sur le grain. Ce document les utilise comme un récit ancien, non comme une preuve.</p>
+</div>
+</section>
+<section class="hoja" data-blk="Sa vie">
+<span class="hb">Sa vie</span>
+<h2 data-es="El silencio de las provincias" id="el-silencio-de-las-provincias">Le silence des provinces</h2>
+<p>Les textes de Puzrish-Dagan s’arrêtent dans sa deuxième ou troisième année. Eshnunna et Suse cessèrent très tôt de le reconnaître. Umma, Girsu et Nippur abandonnèrent peu à peu ses dates dans les années suivantes.</p>
+<h2 data-es="El grano" id="el-grano">Le grain</h2>
+<figure class="ia" data-diseno="13 A · Inventos · invento" id="sumer-35" style="--ar:1.5000"><details><summary aria-label="Agrandir l’image : Balance à plateaux et poids de pierre en forme de canard" title="Agrandir l’image"><div class="ia-m"><div class="ia-l"><img alt="Balance à plateaux et poids de pierre en forme de canard" decoding="async" height="1280" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-35-1600.webp" srcset="img/civ/sumer/sumer-35-640.webp 640w, img/civ/sumer/sumer-35-1600.webp 1600w" width="1920"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Balance à plateaux et poids de pierre en forme de canard" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1280" loading="lazy" src="img/civ/sumer/sumer-35-1920.webp" width="1920"/></div></div></div></details><figcaption><span class="ia-n">Figure 1.</span><b>Balance à plateaux et poids de pierre en forme de canard</b>. Balance et poids. Dans les pires années, un sicle d’argent n’achetait que très peu d’orge.<span class="ia-fu">Sources : Poids en forme de canard d’Ur et de Larsa ; balances conservées ; Powell, « Masse und Gewichte » (RlA).</span><span class="ia-av">Reconstitution générée par IA à partir de découvertes et de sources de l’époque.</span></figcaption></figure>
+<p>Dans une lettre, <a href="#doc-ishbi-erra">Ishbi-Erra</a> explique au roi qu’il a acheté 72 000 <i>gur</i> de grain pour 20 talents d’argent, mais que les Amorrites coupent les routes. Il demande 600 barques et la charge de défendre Isin et Nippur. C’est une demande raisonnable et, vue depuis la fin, une menace.</p>
+<p>Les comptes d’Ur confirment qu’il y eut disette. Le prix de l’orge fut multiplié, selon les calculs, par quinze à soixante, et une partie des rations fut payée en dattes et autres produits.</p>
+<h2 data-es="Resistir" id="resistir">Résister</h2>
+<p>Ibbi-Sin renforça les murailles, maria une fille en Iran et envoya des troupes à Huhnuri et à Suse. Les noms de ses années continuent d’annoncer des victoires. Mais Ishbi-Erra comptait déjà les années de son propre règne.</p>
+<h2 data-es="La captura" id="la-captura">La capture</h2>
+<p>En 2004 av. J.-C., la ville tomba. L’histoire de l’attaque est dans <a href="#doc-invasion-elamita-de-ur">Invasion élamite d’Ur</a>. Le roi fut emmené en Élam. Nous ignorons combien de temps il y vécut.</p>
+<figure class="ia" data-diseno="09 D · Escenas · crisis" id="sumer-52" style="--ar:1.7778"><details><summary aria-label="Agrandir l’image : Ur après sa chute (2004 av. J.-C.)" title="Agrandir l’image"><div class="ia-m"><div class="ia-l"><img alt="Ur après sa chute (2004 av. J.-C.)" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-52-1600.webp" srcset="img/civ/sumer/sumer-52-640.webp 640w, img/civ/sumer/sumer-52-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Ur après sa chute (2004 av. J.-C.)" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-52-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figure 2.</span><b>Ur après sa chute (2004 av. J.-C.)</b>. La chute d’Ur devant les Élamites (2004 av. J.-C.).<span class="ia-fu">Sources : « Lamentation sur Ur » (ETCSL 2.2.2) ; lettres royales d’Ibbi-Sin.</span><span class="ia-av">Reconstitution générée par IA : l’essentiel est documenté ; certains détails sont hypothétiques.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="La personne">
+<span class="hb">La personne</span>
+<h2 data-es="Un rostro borroso" id="un-rostro-borroso">Un visage flou</h2>
+<p>Il ne reste pas d’hymnes qui le fassent parler comme Shulgi, ni de statue sûre. Dans les lettres, il apparaît crédule, furieux et toujours en retard. Mais ces lettres étaient copiées par les sujets de ceux qui l’avaient remplacé. Un roi qui tient plus de quinze ans dans une capitale sans royaume n’a pas l’air d’un incapable.</p>
+</section>
+<section class="hoja" data-blk="Sa trace">
+<span class="hb">Sa trace</span>
+<h2 data-es="El rey de los malos presagios" id="el-rey-de-los-malos-presagios">Le roi des mauvais présages</h2>
+<p>Dans les manuels des devins, certaines marques sur le foie d’un mouton s’appelaient « présage d’Ibbi-Sin, celui de la catastrophe ». Il était devenu un avertissement.</p>
+<h2 data-es="Mito y realidad" id="mito-y-realidad">Mythe et réalité</h2>
+<ul><li><b>« Il perdit le royaume par maladresse. »</b> Il hérita d’un système très fragile et de plusieurs ennemis à la fois.</li><li><b>« Les Amorrites le vainquirent. »</b> Ils contribuèrent au désordre, mais ceux qui prirent Ur furent l’Élam et Shimashki.</li></ul>
+</section>
+<section class="hoja" data-blk="Conclusion">
+<span class="hb">Conclusion</span>
+<h2 data-es="Legado" id="legado">Héritage</h2>
+<p>La lamentation sur Sumer et Ur met dans la bouche d’Enlil une phrase dure : à Ur fut donnée la royauté, mais non un règne éternel. C’était l’explication officielle des nouveaux rois d’Isin. C’est aussi l’une des premières réflexions écrites sur la fin des États.</p>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">Où le voir aujourd’hui</h2>
+<ul><li><b>Ur, Irak :</b> la ville qu’il défendit.</li><li><b>Penn Museum, Philadelphie, et British Museum, Londres :</b> tablettes d’Ur datées de son règne.</li></ul>
+<h2 data-es="Glosario" id="glosario">Glossaire</h2>
+<ul><li><b>Gur :</b> mesure de capacité, environ 300 litres à cette époque.</li><li><b>Talent :</b> unité de poids, environ 30 kilos.</li><li><b>Shimashki :</b> pays des hautes terres d’Iran, alliés de l’Élam.</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Documents liés</h2>
+<p><a href="#doc-iii-dinastia-de-ur">IIIe dynastie d’Ur</a> · <a href="#doc-shu-sin">Shu-Sin</a> · <a href="#doc-caida-de-ur">Chute d’Ur</a> · <a href="#doc-invasion-elamita-de-ur">Invasion élamite d’Ur</a> · <a href="#doc-ishbi-erra">Ishbi-Erra</a> · <a href="#doc-sumer">Civilisation sumérienne</a></p>
+<h2 data-es="Fuentes" id="fuentes">Sources</h2>
+<p><b>Consultées pour ce document</b></p>
+<ul><li><i>Lettre d’Ishbi-Erra à Ibbi-Suen</i> (3.1.17) et <i>Lamentation sur Sumer et Ur</i> (2.2.3). The Electronic Text Corpus of Sumerian Literature, Université d’Oxford.</li><li>Salmanowicz, K. Compte rendu de P. Michalowski, <i>The Correspondence of the Kings of Ur</i> (2011).</li><li>Aytan, O. A. « Population Pressure, Climate Change and Grain Famine in the Process of Destruction of Third Dynasty of Ur ». <i>Gaziantep University Journal of Social Sciences</i> 23, 2024.</li><li>Wikipédia en anglais, « Ibbi-Sin », « Ishbi-Erra » et « Correspondence of the Kings of Ur ».</li></ul>
+<p><b>Citées à travers les précédentes</b></p>
+<ul><li>Jacobsen, T. « The Reign of Ibbī-Suen ». <i>Journal of Cuneiform Studies</i> 7, 1953.</li><li>Gomi, T. Études sur les prix de l’orge à Ur, 1980 et 1984.</li></ul>
+</section>
