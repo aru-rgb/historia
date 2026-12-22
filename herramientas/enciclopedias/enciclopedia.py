@@ -1,10 +1,12 @@
-"""Enciclopedia Militar: crea el borrador de un documento con la plantilla de su categoría y
-comprueba militar.json. Las categorías y las plantillas están en militar.json. Uso en LEEME.md."""
+"""Enciclopedias Militar y Política: crea el borrador de un documento con la plantilla de su categoría y
+comprueba los datos. Las categorías y las plantillas están en militar.json y politica.json; el mapa de
+geopolítica, en geopolitica.json. Uso en LEEME.md."""
 import argparse, html, json, os, re, sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ZONAS = set('EOFCIASPNMUG')
 OBLIGATORIOS = ('id', 'k', 't', 'x', 'civ', 'y', 'f')
+ENCICLOPEDIAS = {'militar': ('mil', 15), 'politica': ('pol', 12)}  # prefijo de los ids y número de categorías
 
 
 def leer(nombre):
@@ -36,13 +38,57 @@ def nuevo(datos, args):
     print(f'{args.salida}: {len(partes) - 1} apartados')
 
 
-def comprobar(datos, _args):
-    fallos = []
+def puntos(g):
+    """Todos los puntos [lon, lat] de la geometría de un elemento."""
+    series = [g.get('a', []), g.get('l', [])] + g.get('ls', [])
+    pares = [s[i:i + 2] for s in series for i in range(0, len(s), 2)]
+    return pares + g.get('ps', []) + ([g['p']] if 'p' in g else [])
+
+
+def comprobar_mapa():
+    geo = leer('geopolitica.json')
+    ids = {x['id'] for x in leer('catalog.json')['items']}
+    capas = {c['k'] for c in geo['capas']}
+    precision = {p['k'] for p in geo['precision']}
+    fallos = [] if len(capas) == 12 else [f'Mapa: tiene que haber 12 capas y hay {len(capas)}']
+    for caso in geo['casos']:
+        vistos = set()
+        pasos = [p['y'] for p in caso['pasos']]
+        for antes, despues in zip(pasos, pasos[1:]):
+            if antes[1] != despues[0]:
+                fallos.append(f"Mapa {caso['id']}: hueco entre las etapas {antes} y {despues}")
+        for e in caso['el']:
+            quien = f"Mapa {caso['id']}, {e['id']}"
+            if e['id'] in vistos:
+                fallos.append(f'{quien}: id repetido')
+            vistos.add(e['id'])
+            if not e['k'] or not set(e['k']) <= capas:
+                fallos.append(f'{quien}: capa desconocida')
+            if e['p'] not in precision:
+                fallos.append(f'{quien}: precisión desconocida')
+            if (e['p'] == 'desc') == ('g' in e):
+                fallos.append(f'{quien}: lo desconocido no lleva geometría, y todo lo demás sí')
+            if not e.get('fu'):
+                fallos.append(f'{quien}: falta la fuente')
+            if e['y'][0] > e['y'][1] or e['y'][1] < pasos[0][0] or e['y'][0] > pasos[-1][1]:
+                fallos.append(f'{quien}: años fuera de las etapas')
+            for r in e.get('r', []):
+                if r not in ids:
+                    fallos.append(f'{quien}: «{r}» no está en catalog.json')
+            for q in puntos(e.get('g', {})):
+                if len(q) != 2 or not (-180 <= q[0] <= 180 and -90 <= q[1] <= 90):
+                    fallos.append(f'{quien}: coordenada imposible {q} (se escribe [longitud, latitud])')
+    return fallos
+
+
+def comprobar(datos, args):
+    prefijo, total = ENCICLOPEDIAS[args.enciclopedia]
+    fallos = comprobar_mapa() if args.enciclopedia == 'politica' else []
     catalogo = leer('catalog.json')
     ids = {x['id'] for x in catalogo['items']}
     claves = [c['k'] for c in datos['cats']]
-    if len(claves) != 15 or len(set(claves)) != 15:
-        fallos.append(f'Tiene que haber 15 categorías distintas y hay {len(set(claves))}')
+    if len(claves) != total or len(set(claves)) != total:
+        fallos.append(f'Tiene que haber {total} categorías distintas y hay {len(set(claves))}')
     for c in datos['cats']:
         if not os.path.exists(os.path.join(RAIZ, c['im'])):
             fallos.append(f"{c['k']}: falta la imagen {c['im']}")
@@ -59,8 +105,8 @@ def comprobar(datos, _args):
         if quien in vistos or quien in ids:
             fallos.append(f'{quien}: el id ya se usa')
         vistos.add(quien)
-        if not re.fullmatch(r'mil-[a-z0-9-]+', quien):
-            fallos.append(f'{quien}: el id debe empezar por mil- y llevar solo minúsculas, números y guiones')
+        if not re.fullmatch(prefijo + r'-[a-z0-9-]+', quien):
+            fallos.append(f'{quien}: el id debe empezar por {prefijo}- y llevar solo minúsculas, números y guiones')
         if d['k'] not in claves:
             fallos.append(f"{quien}: categoría desconocida «{d['k']}»")
         for r in d['civ'] + d.get('ref', []):
@@ -78,12 +124,13 @@ def comprobar(datos, _args):
 
 
 p = argparse.ArgumentParser(description=__doc__)
+p.add_argument('enciclopedia', choices=ENCICLOPEDIAS)
 s = p.add_subparsers(dest='orden', required=True)
 n = s.add_parser('nuevo', help='crea el borrador de un documento')
 n.add_argument('categoria')
 n.add_argument('titulo')
 n.add_argument('salida', help='archivo .html fuera del repositorio')
 n.set_defaults(f=nuevo)
-s.add_parser('comprobar', help='revisa militar.json').set_defaults(f=comprobar)
+s.add_parser('comprobar', help='revisa los datos').set_defaults(f=comprobar)
 a = p.parse_args()
-a.f(leer('militar.json'), a)
+a.f(leer(a.enciclopedia + '.json'), a)

@@ -1,0 +1,493 @@
+{
+ "v": 1,
+ "comun": {
+  "ini": [
+   [
+    "En pocas palabras",
+    "Resumen de cinco o seis líneas para quien no sabe nada del tema."
+   ],
+   [
+    "Cómo lo sabemos",
+    "Fuentes escritas, imágenes y arqueología, con sus límites y su parcialidad."
+   ]
+  ],
+  "fin": [
+   [
+    "Cronología",
+    "Fechas principales, con su grado de seguridad."
+   ],
+   [
+    "Lo que no sabemos",
+    "Dudas abiertas e hipótesis, con el autor de cada una."
+   ],
+   [
+    "Documentos relacionados",
+    "Fichas del catálogo por su id. No repetir lo que ya cuenta el documento de Épocas: enlazarlo."
+   ],
+   [
+    "Bibliografía y fuentes",
+    "Ediciones de textos, excavaciones, estudios y museos usados."
+   ]
+  ]
+ },
+ "cats": [
+  {
+   "k": "sistemas",
+   "n": "Sistemas de gobierno",
+   "x": "Quién manda, con qué poderes y con qué límites: monarquías, repúblicas, imperios y otras formas de poder.",
+   "im": "img/politica/sistemas.webp",
+   "f": [
+    "Estado",
+    "Periodo",
+    "Forma de gobierno",
+    "Nombre que se daba",
+    "Quién decide"
+   ],
+   "p": [
+    [
+     "Origen del sistema",
+     "De dónde sale esta forma de gobierno y a cuál sustituye."
+    ],
+    [
+     "Quién gobierna",
+     "Títulos con su nombre original y lo que significaban en su época. Evitar etiquetas modernas; si se usa una, explicar en qué se parece y en qué no."
+    ],
+    [
+     "Cómo se reparte el poder",
+     "Rey, templo, consejo, asamblea, ejército o tribunales, según lo que documenten las fuentes."
+    ],
+    [
+     "Límites y controles",
+     "Qué podía frenar al gobernante, en la norma y en la práctica."
+    ],
+    [
+     "Quién quedaba fuera",
+     "Grupos sin voz política y cómo influían, si se sabe."
+    ],
+    [
+     "Cambios en el tiempo",
+     "Reformas, crisis y final del sistema."
+    ]
+   ]
+  },
+  {
+   "k": "geopolitica",
+   "n": "Geopolítica",
+   "x": "Cómo el territorio, los recursos y los vecinos condicionan la política de cada estado.",
+   "im": "img/politica/geopolitica.webp",
+   "f": [
+    "Región",
+    "Periodo",
+    "Potencias",
+    "Recursos en juego",
+    "Rutas principales"
+   ],
+   "p": [
+    [
+     "El escenario",
+     "Relieve, agua, climas y accesos, con su mapa."
+    ],
+    [
+     "Los actores",
+     "Estados y pueblos con capacidad de decidir y sus intereses."
+    ],
+    [
+     "Recursos y rutas",
+     "Qué faltaba, qué sobraba y por dónde circulaba."
+    ],
+    [
+     "Equilibrio de poder",
+     "Quién dominaba, quién le hacía contrapeso y cómo cambió. Una entrada por etapa."
+    ],
+    [
+     "Zonas de influencia",
+     "Control directo, tributo, alianza y simple influencia, sin confundirlos."
+    ],
+    [
+     "Consecuencias",
+     "Qué cambió a largo plazo."
+    ]
+   ]
+  },
+  {
+   "k": "fronteras",
+   "n": "Fronteras y territorios",
+   "x": "Cómo se fijaban los límites, quién los discutía y cómo fueron cambiando sobre el mapa.",
+   "im": "img/politica/fronteras.webp",
+   "f": [
+    "Territorio",
+    "Periodo",
+    "Tipo de límite",
+    "Partes en disputa",
+    "Precisión del trazado"
+   ],
+   "p": [
+    [
+     "Qué era una frontera",
+     "Qué entendía por límite aquella sociedad: una línea, una franja, un canal o una red de ciudades."
+    ],
+    [
+     "Trazado y señales",
+     "Mojones, ríos, murallas o documentos. Indicar si el trazado es documentado, aproximado, discutido o desconocido."
+    ],
+    [
+     "Evolución",
+     "Cambios por etapas, con un mapa para cada una."
+    ],
+    [
+     "Disputas",
+     "Reclamaciones de cada parte, con sus argumentos y sus fuentes."
+    ],
+    [
+     "Vivir en la frontera",
+     "Población, comercio, guarniciones y paso, si hay datos."
+    ]
+   ]
+  },
+  {
+   "k": "diplomacia",
+   "n": "Diplomacia",
+   "x": "Embajadas, cartas, regalos y matrimonios: cómo negociaban los estados entre sí.",
+   "im": "img/politica/diplomacia.webp",
+   "f": [
+    "Estados",
+    "Periodo",
+    "Lengua de trato",
+    "Enviados",
+    "Documentos conservados"
+   ],
+   "p": [
+    [
+     "Contexto",
+     "Qué intereses acercaban o enfrentaban a las partes."
+    ],
+    [
+     "Enviados y protocolo",
+     "Quién negociaba, con qué rango, regalos y garantías."
+    ],
+    [
+     "Los documentos",
+     "Cartas, sellos o inscripciones conservados, con cita y procedencia."
+    ],
+    [
+     "La negociación",
+     "Desarrollo conocido. No reconstruir conversaciones que no constan."
+    ],
+    [
+     "Resultados",
+     "Qué se logró y cuánto duró."
+    ]
+   ]
+  },
+  {
+   "k": "tratados",
+   "n": "Tratados y alianzas",
+   "x": "Pactos de paz, de ayuda y de comercio: qué se acordó, quién lo cumplió y quién no.",
+   "im": "img/politica/tratados.webp",
+   "f": [
+    "Partes",
+    "Fecha",
+    "Tipo de pacto",
+    "Garantías",
+    "Texto conservado"
+   ],
+   "p": [
+    [
+     "Antecedentes",
+     "La guerra o el interés que llevó al pacto."
+    ],
+    [
+     "Qué se acordó",
+     "Cláusulas principales, con cita de la edición usada."
+    ],
+    [
+     "Juramentos y garantías",
+     "Dioses, rehenes, matrimonios, multas o firmas."
+    ],
+    [
+     "Cambios en el mapa",
+     "Territorios cedidos, repartidos o reconocidos."
+    ],
+    [
+     "Cumplimiento y ruptura",
+     "Qué pasó después y según quién."
+    ]
+   ]
+  },
+  {
+   "k": "ideologias",
+   "n": "Ideologías políticas",
+   "x": "Las ideas con las que se justificó o se discutió el poder, explicadas en su época.",
+   "im": "img/politica/ideologias.webp",
+   "f": [
+    "Nombre",
+    "Época y lugar",
+    "Autores o textos",
+    "A quién se dirige",
+    "Influencia"
+   ],
+   "p": [
+    [
+     "Contexto",
+     "Problemas a los que respondía."
+    ],
+    [
+     "Ideas principales",
+     "Expuestas con neutralidad y con los textos delante."
+    ],
+    [
+     "Autores y textos",
+     "Quién las formuló y qué se conserva."
+    ],
+    [
+     "En la práctica",
+     "Quién las aplicó, con qué cambios y con qué resultados."
+    ],
+    [
+     "Críticas y rivales",
+     "Objeciones de su tiempo y posteriores."
+    ],
+    [
+     "Usos posteriores",
+     "Cómo se reinterpretó. Separar la idea original de sus usos."
+    ]
+   ]
+  },
+  {
+   "k": "instituciones",
+   "n": "Instituciones políticas",
+   "x": "Asambleas, senados, consejos, cortes y magistraturas: cómo funcionaban por dentro.",
+   "im": "img/politica/instituciones.webp",
+   "f": [
+    "Nombre original",
+    "Estado",
+    "Creación y final",
+    "Miembros",
+    "Sede"
+   ],
+   "p": [
+    [
+     "Origen",
+     "Cuándo aparece en las fuentes y para qué."
+    ],
+    [
+     "Composición y acceso",
+     "Quién entraba, cómo y por cuánto tiempo."
+    ],
+    [
+     "Funciones",
+     "Qué decidía y qué solo aconsejaba."
+    ],
+    [
+     "Cómo funcionaba",
+     "Reuniones, votaciones, archivos y personal."
+    ],
+    [
+     "Relación con otros poderes",
+     "Alianzas y choques con el gobernante, el templo o el ejército."
+    ],
+    [
+     "Evolución y final",
+     "Cambios, pérdida de poder y herencia."
+    ]
+   ]
+  },
+  {
+   "k": "leyes",
+   "n": "Leyes y constituciones",
+   "x": "Las normas que ordenaron cada sociedad, qué decían y hasta qué punto se cumplían.",
+   "im": "img/politica/leyes.webp",
+   "f": [
+    "Título",
+    "Fecha",
+    "Autoridad",
+    "Soporte",
+    "Lengua",
+    "Estado de conservación"
+   ],
+   "p": [
+    [
+     "Contexto",
+     "Quién la promulgó y qué quería resolver."
+    ],
+    [
+     "El texto",
+     "Estructura, extensión, copias y ediciones."
+    ],
+    [
+     "Qué regulaba",
+     "Temas y ejemplos citados, con la edición de la que salen."
+    ],
+    [
+     "Desigualdad ante la ley",
+     "Diferencias según el grupo social, el sexo o la condición."
+    ],
+    [
+     "Aplicación real",
+     "Juicios y documentos que muestran si se aplicaba."
+    ],
+    [
+     "Influencia",
+     "Relación demostrada con leyes posteriores."
+    ]
+   ]
+  },
+  {
+   "k": "administracion",
+   "n": "Administración territorial",
+   "x": "Provincias, gobernadores, impuestos y archivos: cómo se gobierna un territorio a distancia.",
+   "im": "img/politica/administracion.webp",
+   "f": [
+    "Estado",
+    "Periodo",
+    "División",
+    "Cargos",
+    "Ingresos"
+   ],
+   "p": [
+    [
+     "División del territorio",
+     "Provincias, distritos o ciudades, con su mapa."
+    ],
+    [
+     "Gobernadores y funcionarios",
+     "Cargos con su nombre original, nombramiento y control."
+    ],
+    [
+     "Impuestos y trabajo",
+     "Qué se pagaba, quién lo cobraba y a dónde iba."
+    ],
+    [
+     "Comunicación y archivo",
+     "Caminos, mensajeros, escribas y registros."
+    ],
+    [
+     "Centro y periferia",
+     "Diferencias entre el núcleo y los territorios sometidos."
+    ],
+    [
+     "Balance",
+     "Qué funcionó, qué falló y qué se heredó."
+    ]
+   ]
+  },
+  {
+   "k": "revoluciones",
+   "n": "Revoluciones y cambios de poder",
+   "x": "Rebeliones, golpes, reformas y caídas: cuándo y por qué cambió quien mandaba.",
+   "im": "img/politica/revoluciones.webp",
+   "f": [
+    "Lugar",
+    "Fechas",
+    "Bandos",
+    "Detonante",
+    "Resultado"
+   ],
+   "p": [
+    [
+     "La situación anterior",
+     "Tensiones sociales, económicas y políticas."
+    ],
+    [
+     "Causas",
+     "Separar las causas documentadas de las explicaciones posteriores."
+    ],
+    [
+     "Los protagonistas",
+     "Grupos y dirigentes, con sus objetivos."
+    ],
+    [
+     "Desarrollo",
+     "Cronología de los hechos."
+    ],
+    [
+     "El nuevo poder",
+     "Qué cambió de verdad y qué siguió igual."
+    ],
+    [
+     "Consecuencias e interpretaciones",
+     "Efectos y debate entre historiadores."
+    ]
+   ]
+  },
+  {
+   "k": "sucesion",
+   "n": "Sucesión y legitimidad",
+   "x": "Con qué derecho se gobernaba y qué pasaba cuando moría el gobernante.",
+   "im": "img/politica/sucesion.webp",
+   "f": [
+    "Dinastía o cargo",
+    "Periodo",
+    "Regla de sucesión",
+    "Fuente de legitimidad",
+    "Crisis conocidas"
+   ],
+   "p": [
+    [
+     "Con qué derecho se gobernaba",
+     "Dioses, linaje, elección, conquista o ley, según los textos."
+    ],
+    [
+     "La regla y la práctica",
+     "Qué decía la norma y qué ocurrió."
+    ],
+    [
+     "Ceremonias y símbolos",
+     "Coronación, títulos, insignias y monumentos."
+    ],
+    [
+     "La lista de gobernantes",
+     "Orden de reinado. No confundir sucesión con parentesco."
+    ],
+    [
+     "Crisis y usurpaciones",
+     "Casos documentados y cómo se justificaron."
+    ],
+    [
+     "Propaganda",
+     "Relatos creados para legitimar y cómo reconocerlos."
+    ]
+   ]
+  },
+  {
+   "k": "expansionismo",
+   "n": "Expansionismo y colonialismo",
+   "x": "Conquistas, colonias e imperios: cómo se extendieron y qué supuso para quienes los sufrieron.",
+   "im": "img/politica/expansionismo.webp",
+   "f": [
+    "Potencia",
+    "Periodo",
+    "Territorios",
+    "Tipo de dominio",
+    "Final"
+   ],
+   "p": [
+    [
+     "Motivos",
+     "Los que declaraban y los que se deducen."
+    ],
+    [
+     "Fases de la expansión",
+     "Etapas con su mapa y la precisión de cada límite."
+    ],
+    [
+     "Formas de dominio",
+     "Conquista, colonia, protectorado, tributo o influencia."
+    ],
+    [
+     "La población sometida",
+     "Resistencia, violencia, colaboración y cambios de vida, con sus propias fuentes cuando existan."
+    ],
+    [
+     "Economía del dominio",
+     "Recursos, trabajo y comercio."
+    ],
+    [
+     "Retirada y herencia",
+     "Cómo acabó y qué dejó."
+    ]
+   ]
+  }
+ ],
+ "docs": []
+}
