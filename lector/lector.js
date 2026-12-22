@@ -203,8 +203,19 @@ const Marcas = {
   leer() { try { return JSON.parse(localStorage.getItem(this.K) || "{}") || {}; } catch (_) { return {}; } },
   escribir(m) { try { localStorage.setItem(this.K, JSON.stringify(m)); } catch (_) {} },
   de(id) { return this.leer()[id] || null; },
-  poner(id, d) { const m = this.leer(); if (d) m[id] = d; else delete m[id]; this.escribir(m); },
+  poner(id, d) { const m = this.leer(); if (d) { m[id] = d; historial(id, d); } else delete m[id]; this.escribir(m); },
 };
+/* Historial de «Lo tuyo»: a diferencia de la marca, no se borra al empezar de nuevo.
+   {id: {a: primera lectura, t: última, m: % más lejano, fin: cuándo se llegó al final}}. Llegar al final no prueba que se haya leído:
+   sirve para el progreso personal, no para dar experiencia (eso lo decidirá el servidor, puntos 23 y 29) */
+const HIST = "historia-historial";
+function historial(id, d) {
+  try {
+    const H = JSON.parse(localStorage.getItem(HIST) || "{}") || {}, h = H[id] || {a: d.t, m: 0};
+    h.t = d.t; h.m = Math.max(h.m, d.p); if (d.p >= FIN && !h.fin) h.fin = d.t;
+    H[id] = h; localStorage.setItem(HIST, JSON.stringify(H));
+  } catch (_) {}
+}
 const SEGUIR = "historia-lectura-seguir", FIN = 97;
 const lema = t => String(t).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 60);
 let soltar = null;
