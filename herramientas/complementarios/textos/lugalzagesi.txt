@@ -1,0 +1,99 @@
+resumen: De gobernante de Umma a rey de Uruk: reunió Sumer por primera vez y lo perdió ante Sargón.
+relacionados: sumer umma uruk guerra-entre-lagash-y-umma urukagina saqueo-de-lagash-por-lugalzagesi batalla-de-uruk-sargon-contra-lugalzagesi sargon-de-acad tercera-dinastia-de-uruk nippur nisaba-diosa-de-la-escritura imperio-acadio
+---
+# Apertura
+## Ficha rápida
+!entrada Dijo que Enlil le había dado todas las tierras, desde el mar de abajo hasta el mar de arriba. Una generación después, según los textos de su vencedor, entró en la ciudad santa de Nippur con un cepo al cuello. Entre esos dos momentos, Lugalzagesi reunió por primera vez bajo un solo rey buena parte de Sumer.
+: Nombre = Lugalzagesi, también escrito Lugal-zage-si
+: Época = c. 2350 – 2334 a. C. en el documento general; otras cronologías lo sitúan hacia 2324 – 2300 a. C.
+: Duración = La Lista real sumeria le da 25 años (34 en alguna copia)
+: Cargos = Gobernante de Umma y rey de Uruk; «rey del País»
+: Padre = U'u, o Ukush, gobernante de Umma
+: Diosa personal = Nisaba, diosa del grano y de la escritura
+: Vencedor = Sargón de Acad
+: Se le recuerda por = La primera unificación conocida de Sumer
+## En pocas palabras
+Heredó el gobierno de Umma y una guerra antigua con Lagash. Llegó a ser rey de Uruk, la ciudad de más prestigio del sur, y desde allí extendió su autoridad sobre Ur, Larsa y otras ciudades. Derrotó a Lagash y saqueó sus templos. En sus inscripciones se presenta como el rey elegido por el dios supremo para dar paz a todos los países. Sargón de Acad lo venció y construyó, sobre lo que él había reunido, el primer imperio.
+## Línea de su vida
+> Fecha desconocida = Sucede a su padre en Umma.
+> c. 2350 a. C. = Es ya rey de Uruk y presiona a Urukagina de Lagash.
+> c. 2340 a. C. = Sus fuerzas saquean los santuarios del territorio de Lagash.
+> Después = Dedica en Nippur decenas de vasos de piedra al dios Enlil.
+> c. 2334 a. C. = Sargón de Acad toma Uruk y lo hace prisionero.
+# Su mundo
+## El final de las ciudades solas
+A mediados del siglo XXIV a. C., las ciudades sumerias llevaban siglos compitiendo. Algunas habían empezado a agruparse. Un rey de Uruk, Enshakushana, se había llamado «señor de Sumer». Las ciudades del norte, en torno a Kish, formaban otro bloque. Varios historiadores llaman a este momento «protoimperial»: todavía no hay un imperio, pero la ciudad independiente empieza a quedarse pequeña.
+Umma era una pieza menor en ese tablero, conocida sobre todo por su pleito con Lagash. Su gobernante cambió la escala del juego al sumarle Uruk.
+## Cómo lo sabemos
+| Fuente | Qué aporta | Problema |
+| Inscripción de los vasos de Nippur | Sus títulos y su idea de la realeza | Es propaganda dirigida a un dios |
+| Tablilla del saqueo de Lagash | Los templos que destruyó | La escribe el enemigo |
+| Vaso de la frontera (Museo Británico) | La versión de Umma sobre sus límites | Está incompleto; la atribución a él es probable |
+| Inscripciones de Sargón | Su derrota | Las conocemos por copias posteriores y las dicta el vencedor |
+| Lista real sumeria | Lo cuenta como único rey de la III dinastía de Uruk | Redactada siglos después |
+!fig sumer-mapa-da
+# Su vida
+## De Umma a Uruk
+En la inscripción de Nippur se declara hijo del gobernante de Umma. No explica cómo llegó a reinar en Uruk. Pudo ser por conquista, por matrimonio o por acuerdo. Manuel Molina señala que tenía lazos, quizá familiares, con la casa real de Uruk. Es una pista, no una prueba.
+El cambio de título lo dice todo. En Umma, un gobernante era *ensi*, administrador de la ciudad de su dios. En Uruk fue *lugal*, rey, y se llamó además «rey del País». «El País» (*kalam*) era como los sumerios llamaban a la tierra que compartían.
+## La guerra con Lagash
+Empezó a hostigar a [Urukagina](urukagina) poco después de que este subiera al poder. Según Aage Westenholz, Urukagina intentó una salida diplomática en su tercer año, con ofrendas en Nippur, y la guerra abierta duró unos cuatro años más. Terminó con una incursión sobre santuarios mal defendidos.
+La tablilla de Lagash describe el resultado: templos incendiados, estatuas derribadas, plata y lapislázuli robados, campos de cebada arrancados. Es la descripción de un saqueo, no la de una ocupación ordenada. El relato completo está en [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma).
+## Rey de todos los países
+Su gran texto está grabado en fragmentos de más de sesenta vasos de piedra ofrecidos a Enlil en su templo de Nippur. Copiado una y otra vez, dice en esencia:
+- Enlil, rey de todas las tierras, le dio la realeza del País y puso los países a sus pies.
+- Desde el mar Inferior, por el Tigris y el Éufrates, hasta el mar Superior, el dios le abrió los caminos.
+- Bajo su gobierno, las tierras descansaban en paz y el pueblo regaba con alegría.
+- Uruk, Ur, Larsa, Umma, Zabala y otras ciudades prosperaron.
+- Pide a Enlil que An interceda por él, que alargue su vida y que el buen destino no cambie.
+!fig foto-vaso-lugalzagesi
+!caja Se discute: ¿llegó hasta el Mediterráneo?
+**Lo que dice el texto.** Que los caminos quedaron abiertos de un mar a otro. El Inferior es el golfo; el Superior suele identificarse con el Mediterráneo.
+**Lo que se puede aceptar.** Una red de contactos o alianzas río arriba. Georges Roux pensaba en pactos con grupos semitas como los de Mari.
+**Lo que no hay.** Ninguna prueba de gobernadores o guarniciones suyas en Siria. Las ciudades que nombra como prósperas están todas en el sur.
+!fin
+Marvin Powell sugirió que la autoridad de Lugalzagesi pudo apoyarse más en la diplomacia que en la conquista, y que los vasos podrían ser ofrendas de ciudades aliadas. J. N. Postgate observó otra cosa: Lagash, la ciudad cuya destrucción conocemos mejor, no aparece en la lista.
+## La derrota
+En el norte había surgido un rival, [Sargón](sargon-de-acad), rey de Acad. Sus inscripciones cuentan que conquistó Uruk, derribó sus murallas, capturó a Lugalzagesi en combate y lo condujo en un cepo hasta la puerta de Enlil. El lugar no es casual: era el mismo templo donde Lugalzagesi había ofrecido sus vasos. El dios que daba la realeza veía llegar encadenado al rey anterior.
+!fig sumer-08
+No sabemos qué fue de él después. Que muriera ejecutado es posible, pero ninguna fuente de la época lo dice.
+# La persona
+## Entre sacerdote y rey
+Se atribuye una larga serie de títulos religiosos: sacerdote del dios An, profeta de Nisaba, mirado con favor por Enlil, visir del dios Luna, comandante del dios Sol. Muchos corresponden al dios de una ciudad que dominaba. Puestos en fila, son casi un mapa político: cada ciudad recibe a su rey a través de su propio dios.
+Que su protectora fuera Nisaba tiene un punto irónico. Era la diosa del grano y de la escritura, y en Lagash usaron la escritura, precisamente, para pedirle que lo castigara por haber arrancado el grano.
+## ¿Tenemos su retrato?
+Seguro, ninguno. Una estela acadia del Louvre muestra a un prisionero de gran tamaño que asoma de una red y recibe un golpe de maza. Se ha propuesto que sea Lugalzagesi por su tamaño, pero no hay ningún nombre que lo confirme.
+!fig foto-prisionero
+# Su huella
+## Luces y sombras
+| A su favor | En su contra |
+| Reunió ciudades que llevaban siglos enfrentadas | Su unión dependía de él y cayó de golpe |
+| Formuló la idea de un rey para todo el País | Exageró su alcance |
+| Buscó legitimidad en Nippur, respetando a cada ciudad | Saqueó los templos de Lagash, un sacrilegio también para los sumerios |
+## Mito y realidad
+- **«Fue un emperador.»** Tuvo una hegemonía sobre ciudades que conservaron sus instituciones. No conocemos una administración común.
+- **«Era un bárbaro.»** Esa imagen procede del texto de Lagash. Era un gobernante sumerio con un lenguaje religioso muy cuidado.
+- **«Fue el primero en unir Sumer.»** Es el primero bien documentado. Una tradición posterior atribuye algo parecido a [Lugal-Anne-mundu](lugal-anne-mundu) de Adab, con pruebas muy débiles.
+# Cierre
+## Legado
+Sargón destruyó su poder y heredó sus ideas. La realeza que concede Enlil en Nippur, el título de alcance general, el dominio de mar a mar: todo eso está en los vasos de Lugalzagesi antes de aparecer en las inscripciones de Acad. Siglos después, los reyes de Ur se llamarían «reyes de Sumer y Acad», que es otra forma de responder a la misma pregunta: cómo gobernar muchas ciudades a la vez.
+## Dónde verlo hoy
+- **Museo Británico, Londres:** vaso de arcilla con la frontera de Umma, procedente de Jokha (1989,0516.1).
+- **Museo del Louvre, París:** la tablilla del saqueo de Lagash (AO 4162).
+- **Nippur (Nuffar), Irak:** el recinto de Enlil, donde se hallaron los fragmentos de sus vasos.
+## Glosario
+- **Ensi / lugal:** gobernante de una ciudad en nombre de su dios / rey.
+- **Enlil:** dios que otorgaba la realeza. Su templo, el Ekur, estaba en Nippur.
+- **Hegemonía:** predominio sobre otras ciudades sin anexionarlas del todo.
+- **Mar Inferior y mar Superior:** el golfo Pérsico y, probablemente, el Mediterráneo.
+## Documentos relacionados
+[Umma](umma) · [Uruk](uruk) · [Urukagina](urukagina) · [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma) · [Batalla de Uruk](batalla-de-uruk-sargon-contra-lugalzagesi) · [Sargón de Acad](sargon-de-acad) · [Civilización sumeria](sumer)
+## Fuentes
+**Consultadas para este documento**
+- Zólyomi, G. *The vase inscription of Lugal-zagesi and the history of his reign*. Material de seminario, CEU, 2013. Reúne los textos y extractos de Westenholz (1977), Powell (1978), Roux (1980), Postgate (1992), Kuhrt (1995) y Van De Mieroop (2004), citados aquí a través de él.
+- Cooper, J. S. *Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict*. Undena, 1983.
+- Molina, M. «Las “Reformas” de Urukagina». Universidad de Murcia, 1995.
+- Sallaberger, W. y Schrakamp, I. (eds.). *History & Philology*. ARCANE 3. Brepols, 2015.
+- Inscripción de los vasos: CDLI, RIME 1.14.20.01.
+- Museo Británico, ficha del vaso 1989,0516.1.
+- Wikipedia en inglés, «Lugal-zage-si», para la estela acadia y la Lista real.
