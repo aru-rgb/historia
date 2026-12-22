@@ -1,0 +1,98 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Obertura">
+<span class="hb">Obertura</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Fitxa ràpida</h2>
+<p class="sm-lead">El seu nom és la paraula «cel». Està per damunt de tots, i potser per això gairebé mai no baixa. Els reis juraven per ell, els déus li demanaven permís, i del seu rostre no tenim ni un sol retrat segur.</p>
+<div class="box"><dl class="sm-ficha"><dt>Nom sumeri</dt><dd>An</dd><dt>Nom accadi</dt><dd>Anu</dd><dt>Significat</dt><dd>«Cel»</dd><dt>Àmbit</dt><dd>El cel, l’autoritat suprema i la paternitat dels déus</dd><dt>Ciutat</dt><dd>Uruk; també Der</dd><dt>Esposa</dt><dd>Uraix o Ki en textos sumeris; Antu en els accadis</dd><dt>Símbol</dt><dd>Una corona amb banyes sobre un tron</dd><dt>Animal</dt><dd>El toro</dd><dt>Imatge</dt><dd>Cap representació humana segura</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">En poques paraules</h2>
+<p>An pertany a la generació més antiga dels déus. Reparteix càrrecs, concedeix la reialesa i pren decisions que no es poden canviar. Amb el temps va compartir aquest poder amb Enlil, i molt després Marduk va ocupar el primer lloc. Mai no va perdre el respecte. Sí que va perdre protagonisme, si és que mai en va tenir.</p>
+<h2 data-es="Cómo lo sabemos" id="como-lo-sabemos">Com ho sabem</h2>
+<p>El signe cuneïforme del seu nom és una estrella que també significa «déu». Per això és difícil saber si un text antic parla d’ell, del cel o d’un altre déu. Les primeres mencions clares són de mitjan III mil·lenni aC.</p>
+<h2 data-es="Línea del tiempo" id="linea-del-tiempo">Línia del temps</h2>
+<ol class="lt"><li><b>c. 2600 aC</b>Encapçala les llistes de déus de Fara.</li><li><b>c. 2550 aC</b>Mesannepada d’Ur porta el seu nom: «jove escollit per An».</li><li><b>c. 2340 aC</b>Lugalzagesi i Sargon es presenten com els seus sacerdots.</li><li><b>Segle XXII aC</b>Gudea li dedica un temple a Lagaix.</li><li><b>c. 2100 aC</b>Ur-Nammu li fa un jardí i una capella a Ur.</li><li><b>Segles V – II aC</b>Gran renaixement del seu culte a Uruk.</li></ol>
+</section>
+<section class="hoja" data-blk="El déu">
+<span class="hb">El déu</span>
+<h2 data-es="Padre de casi todos" id="padre-de-casi-todos">Pare de gairebé tots</h2>
+<p>Se li atribueixen com a fills Enlil, Enki, Nanna i, en alguns textos, Inanna. També van sortir d’ell éssers terribles, com la dimònia Lamaixtu. El seu propi origen no va preocupar els autors més antics. Un poema babilònic posterior li va donar pares: Anxar i Kixar.</p>
+<h2 data-es="Una palabra que no se discute" id="una-palabra-que-no-se-discute">Una paraula que no es discuteix</h2>
+<p>Als himnes, el que diu An queda fixat. Els déus que ascendeixen reben el «poder d’Anu». Quan els déus babilonis enalteixen Marduk, li diuen: «La teva paraula és Anu». Era el model de tota autoritat.</p>
+<div class="box"><h4>Per què apareix tan poc?</h4>
+<p>La investigadora Kathryn Stevens assenyala que des del II mil·lenni aC el seu nom és en molts textos, però gairebé mai al centre. Sempre va semblar llunyà als afers humans. No s’ha de confondre aquesta distància amb l’oblit.</p>
+</div>
+</section>
+<section class="hoja" data-blk="Les seves històries">
+<span class="hb">Les seves històries</span>
+<h2 data-es="El reparto del mundo" id="el-reparto-del-mundo">El repartiment del món</h2>
+<p>Al principi de <i>Gilgamesh, Enkidu i el món inferior</i>, An s’emporta el cel i Enlil la terra.</p>
+<h2 data-es="El toro del cielo" id="el-toro-del-cielo">El toro del cel</h2>
+<p>Inanna, enfadada amb <a href="#doc-gilgamesh">Gilgamesh</a>, demana al seu pare el toro del cel per castigar-lo. An sap que és perillós i acaba cedint. És una de les poques escenes en què el veiem dubtar.</p>
+<figure class="ia" data-diseno="12 E · Religión · mitos" id="sumer-48" style="--ar:1.7778"><details><summary aria-label="Amplia la imatge: Gilgamesh i Enkidu contra Humbaba" title="Amplia la imatge"><div class="ia-m"><div class="ia-l"><img alt="Gilgamesh i Enkidu contra Humbaba" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-48-1600.webp" srcset="img/civ/sumer/sumer-48-640.webp 640w, img/civ/sumer/sumer-48-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Gilgamesh i Enkidu contra Humbaba" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-48-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Gilgamesh i Enkidu contra Humbaba</b>. Gilgamesh i Enkidu en una altra de les seves aventures, contra Humbaba.<span class="ia-fu">Fonts: «Gilgamesh i Huwawa», versió sumèria (ETCSL 1.8.1.5).</span><span class="ia-av">Representació d’un relat mitològic, generada amb IA: no mostra fets històrics.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="El seu culte">
+<span class="hb">El seu culte</span>
+<h2 data-es="Uruk" id="uruk">Uruk</h2>
+<p>An i Inanna compartien <a href="#doc-uruk">Uruk</a>. La gran terrassa de l’oest de la ciutat es coneix com a «zigurat d’Anu», i al damunt hi va haver el Temple Blanc.</p>
+<figure class="ia" data-diseno="07 B · Arquitectura · edificio" id="sumer-05" style="--ar:1.5000"><details><summary aria-label="Amplia la imatge: El Temple Blanc d’Uruk" title="Amplia la imatge"><div class="ia-m"><div class="ia-l"><img alt="El Temple Blanc d’Uruk" decoding="async" height="1280" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-05-1600.webp" srcset="img/civ/sumer/sumer-05-640.webp 640w, img/civ/sumer/sumer-05-1600.webp 1600w" width="1920"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="El Temple Blanc d’Uruk" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1280" loading="lazy" src="img/civ/sumer/sumer-05-1920.webp" width="1920"/></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>El Temple Blanc d’Uruk</b>. El Temple Blanc sobre la gran terrassa d’Uruk, un dels primers edificis monumentals.<span class="ia-fu">Fonts: Excavacions alemanyes d’Uruk (Heinrich; Eichmann, Uruk. Architektur I, 2007).</span><span class="ia-av">Reconstrucció generada amb IA a partir de troballes i fonts de l’època.</span></figcaption></figure>
+<p class="nota">El nom «zigurat d’Anu» és modern. Se li va posar per comparació amb el culte posterior de la ciutat. No hi ha cap text del IV mil·lenni aC que confirmi a quin déu pertanyia el Temple Blanc.</p>
+<h2 data-es="El regreso" id="el-regreso">El retorn</h2>
+<p>En època persa i selèucida, gairebé dos mil anys després de Sumer, els sacerdots d’Uruk van aixecar per a An i Antu un santuari enorme, el Reix. Els textos rituals hi descriuen les seves festes i la seva estàtua.</p>
+</section>
+<section class="hoja" data-blk="Tancament">
+<span class="hb">Tancament</span>
+<h2 data-es="Mito y realidad" id="mito-y-realidad">Mite i realitat</h2>
+<ul><li><b>«Era el déu principal de Sumer.»</b> Era el de més rang. Qui donava la reialesa i manava a la pràctica era Enlil.</li><li><b>«Va crear l’univers.»</b> Alguns textos l’hi atribueixen, sol o amb altres déus. No és l’única versió.</li></ul>
+<h2 data-es="Lo que no sabemos" id="lo-que-no-sabemos">El que no sabem</h2>
+<ul><li>Si va ser un déu molt adorat en època prehistòrica.</li><li>Quin déu es venerava al Temple Blanc.</li><li>Quin aspecte li donaven les seves estàtues.</li></ul>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">On veure-ho avui</h2>
+<ul><li><b>Museu Britànic, Londres:</b> l’estela assíria de Xamxi-Adad V, amb la corona de banyes que el representa.</li><li><b>Jaciment d’Uruk, Iraq:</b> la terrassa del Temple Blanc.</li></ul>
+<h2 data-es="Glosario" id="glosario">Glossari</h2>
+<ul><li><b>Determinatiu diví:</b> signe que es posa davant del nom d’un déu. El d’An no el porta, perquè és el mateix signe.</li><li><b>Reix:</b> gran santuari d’An i Antu a l’Uruk tardana.</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Documents relacionats</h2>
+<p><a href="#doc-religion-sumeria">Religió sumèria</a> · <a href="#doc-enlil-senor-del-viento">Enlil</a> · <a href="#doc-uruk">Uruk</a> · <a href="#doc-los-anunnaki-el-panteon-mesopotamico">Els Anunnaki</a> · <a href="#doc-sumer">Civilització sumèria</a></p>
+<h2 data-es="Fuentes" id="fuentes">Fonts</h2>
+<p><b>Consultades per a aquest document</b></p>
+<ul><li>Stevens, K. «An/Anu (god)». <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>The Electronic Text Corpus of Sumerian Literature, Universitat d’Oxford: <i>Gilgamesh, Enkidu i el món inferior</i> (1.8.1.4).</li></ul>
+<p><b>Citades a través de les anteriors</b></p>
+<ul><li>Beaulieu, P.-A. <i>The Pantheon of Uruk during the Neo-Babylonian Period</i>, 2003.</li><li>Horowitz, W. <i>Mesopotamian Cosmic Geography</i>, 2001.</li></ul>
+</section>
