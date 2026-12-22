@@ -1,0 +1,161 @@
+{
+  "_nota": "Nombres de la lámina de alimentación (diseño D de vida cotidiana). Se rellenan sobre la imagen ya generada: punto = lugar exacto (x, y en proporción 0–1); lado = izq o der; y = altura del rótulo. punto null = aún sin marcar (no se dibuja). hipotetico: true → línea discontinua y leyenda. El mismo archivo sirve para la web.",
+  "titulo": "Alimentos y utensilios de Mesopotamia (periodo paleobabilónico)",
+  "imagen": "img/vida-alimentacion/cocina-paleobabilonica.webp",
+  "estilo": {
+    "columna_izq": [
+      0.02,
+      0.17
+    ],
+    "columna_der": [
+      0.83,
+      0.98
+    ],
+    "tamano": 0.0115
+  },
+  "elementos": [
+    {
+      "id": "cerveza",
+      "nombre": "Jarra de cerveza de cebada con cañas para beber",
+      "lado": "izq",
+      "y": 0.25,
+      "punto": [
+        0.2449,
+        0.3869
+      ]
+    },
+    {
+      "id": "pan",
+      "nombre": "Panes planos de cebada",
+      "lado": "izq",
+      "y": 0.06,
+      "punto": [
+        0.39,
+        0.3066
+      ],
+      "en": [
+        0.39,
+        0.2
+      ],
+      "punto_linea": [
+        0.39,
+        0.29
+      ]
+    },
+    {
+      "id": "datiles",
+      "nombre": "Dátiles",
+      "lado": "der",
+      "y": 0.06,
+      "punto": [
+        0.5039,
+        0.3229
+      ],
+      "en": [
+        0.504,
+        0.2
+      ],
+      "punto_linea": [
+        0.504,
+        0.29
+      ]
+    },
+    {
+      "id": "verduras",
+      "nombre": "Puerros, ajos y cebollas",
+      "lado": "der",
+      "y": 0.2,
+      "punto": [
+        0.649,
+        0.3869
+      ],
+      "en": [
+        0.625,
+        0.15
+      ],
+      "punto_linea": [
+        0.622,
+        0.225
+      ]
+    },
+    {
+      "id": "legumbres",
+      "nombre": "Lentejas y garbanzos",
+      "lado": "der",
+      "y": 0.32,
+      "punto": [
+        0.741,
+        0.312
+      ]
+    },
+    {
+      "id": "guiso",
+      "nombre": "Guiso de cordero con puerros (tablillas de Yale)",
+      "lado": "izq",
+      "y": 0.62,
+      "punto": [
+        0.273,
+        0.61
+      ]
+    },
+    {
+      "id": "pescado",
+      "nombre": "Pescado de río seco",
+      "lado": "izq",
+      "y": 0.9,
+      "punto": [
+        0.39,
+        0.7488
+      ],
+      "en": [
+        0.405,
+        0.825
+      ],
+      "punto_linea": [
+        0.392,
+        0.75
+      ]
+    },
+    {
+      "id": "aceite",
+      "nombre": "Aceite de sésamo y jarabe de dátil",
+      "lado": "der",
+      "y": 0.96,
+      "punto": [
+        0.5179,
+        0.7114
+      ],
+      "en": [
+        0.52,
+        0.84
+      ],
+      "corte": "Aceite de sésamo\ny jarabe de dátil"
+    },
+    {
+      "id": "especias",
+      "nombre": "Comino y cilantro",
+      "lado": "der",
+      "y": 0.84,
+      "punto": [
+        0.6061,
+        0.6849
+      ],
+      "en": [
+        0.606,
+        0.77
+      ]
+    },
+    {
+      "id": "molino",
+      "nombre": "Molino de mano de basalto con cebada",
+      "lado": "der",
+      "y": 0.6,
+      "punto": [
+        0.765,
+        0.64
+      ]
+    }
+  ],
+  "medidas": [],
+  "_ajuste_margenes": "Lámina reducida al 78 % y centrada sin regenerar (ajustar_margenes.py); puntos transformados."
+}

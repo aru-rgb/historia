@@ -1,0 +1,1359 @@
+{
+  "_nota": "Variantes web por recurso (preparar_web.py). Las rutas son relativas a almacenamiento.base_url.",
+  "base_url": "img/civ/",
+  "base_url_externo": null,
+  "recursos": {
+    "sumer-01": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-01-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 716.3,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-01-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 362.3,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-01-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 49.4,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-02": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-02-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 604.0,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-02-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 292.3,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-02-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 40.6,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-03": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-03-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 679.9,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-03-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 341.4,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-03-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 43.5,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-04": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-04-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 760.3,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-04-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 386.5,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-04-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 50.6,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-05": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-05-1920.webp",
+          "ancho": 1920,
+          "alto": 1280,
+          "kb": 460.8,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-05-1600.webp",
+          "ancho": 1600,
+          "alto": 1067,
+          "kb": 223.7,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-05-640.webp",
+          "ancho": 640,
+          "alto": 427,
+          "kb": 26.9,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1920,
+      "alto": 1280
+    },
+    "sumer-06": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-06-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 795.3,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-06-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 403.8,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-06-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 57.4,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-07": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-07-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 770.5,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-07-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 400.8,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-07-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 61.6,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-08": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-08-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 578.3,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-08-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 307.7,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-08-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 52.6,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-09": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-09-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 721.6,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-09-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 373.4,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-09-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 57.1,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-10": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-10-1600.webp",
+          "ancho": 1280,
+          "alto": 1920,
+          "kb": 427.4,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-10-640.webp",
+          "ancho": 640,
+          "alto": 960,
+          "kb": 103.9,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1280,
+      "alto": 1920
+    },
+    "sumer-11": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-11-1600.webp",
+          "ancho": 1280,
+          "alto": 1920,
+          "kb": 412.7,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-11-640.webp",
+          "ancho": 640,
+          "alto": 960,
+          "kb": 86.1,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1280,
+      "alto": 1920
+    },
+    "sumer-12": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-12-1600.webp",
+          "ancho": 1280,
+          "alto": 1920,
+          "kb": 433.1,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-12-640.webp",
+          "ancho": 640,
+          "alto": 960,
+          "kb": 96.4,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1280,
+      "alto": 1920
+    },
+    "sumer-13": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-13-1600.webp",
+          "ancho": 1280,
+          "alto": 1920,
+          "kb": 295.3,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-13-640.webp",
+          "ancho": 640,
+          "alto": 960,
+          "kb": 58.7,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1280,
+      "alto": 1920
+    },
+    "sumer-14": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-14-1600.webp",
+          "ancho": 1280,
+          "alto": 1920,
+          "kb": 295.3,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-14-640.webp",
+          "ancho": 640,
+          "alto": 960,
+          "kb": 58.7,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1280,
+      "alto": 1920
+    },
+    "sumer-15": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-15-1600.webp",
+          "ancho": 1280,
+          "alto": 1920,
+          "kb": 166.5,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-15-640.webp",
+          "ancho": 640,
+          "alto": 960,
+          "kb": 36.5,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1280,
+      "alto": 1920
+    },
+    "sumer-16": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-16-1600.webp",
+          "ancho": 1536,
+          "alto": 1536,
+          "kb": 155.5,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-16-640.webp",
+          "ancho": 640,
+          "alto": 640,
+          "kb": 19.8,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1536,
+      "alto": 1536
+    },
+    "sumer-17": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-17-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 399.8,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-17-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 194.7,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-17-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 31.9,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-18": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-18-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 625.8,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-18-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 316.7,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-18-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 52.1,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-19": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-19-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 726.1,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-19-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 364.0,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-19-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 56.2,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-20": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-20-1920.webp",
+          "ancho": 1920,
+          "alto": 1280,
+          "kb": 327.1,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-20-1600.webp",
+          "ancho": 1600,
+          "alto": 1067,
+          "kb": 171.2,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-20-640.webp",
+          "ancho": 640,
+          "alto": 427,
+          "kb": 25.7,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1920,
+      "alto": 1280
+    },
+    "sumer-21": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-21-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 493.0,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-21-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 262.2,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-21-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 46.8,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-22": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-22-1920.webp",
+          "ancho": 1920,
+          "alto": 1280,
+          "kb": 267.0,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-22-1600.webp",
+          "ancho": 1600,
+          "alto": 1067,
+          "kb": 136.1,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-22-640.webp",
+          "ancho": 640,
+          "alto": 427,
+          "kb": 20.3,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1920,
+      "alto": 1280
+    },
+    "sumer-23": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-23-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 566.7,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-23-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 296.9,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-23-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 48.2,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-24": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-24-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 735.5,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-24-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 361.1,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-24-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 56.6,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-25": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-25-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 321.5,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-25-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 149.8,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-25-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 23.4,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-26": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-26-1600.webp",
+          "ancho": 1280,
+          "alto": 1920,
+          "kb": 342.3,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-26-640.webp",
+          "ancho": 640,
+          "alto": 960,
+          "kb": 75.1,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1280,
+      "alto": 1920
+    },
+    "sumer-27": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-27-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 677.2,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-27-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 334.8,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-27-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 49.8,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-28": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-28-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 543.8,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-28-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 273.9,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-28-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 47.5,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-29": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-29-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 967.0,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-29-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 485.9,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-29-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 64.4,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-30": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-30-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 725.0,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-30-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 360.9,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-30-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 48.8,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-31": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-31-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 612.2,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-31-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 284.5,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-31-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 39.8,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-32": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-32-1920.webp",
+          "ancho": 1920,
+          "alto": 1280,
+          "kb": 256.8,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-32-1600.webp",
+          "ancho": 1600,
+          "alto": 1067,
+          "kb": 127.1,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-32-640.webp",
+          "ancho": 640,
+          "alto": 427,
+          "kb": 19.0,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1920,
+      "alto": 1280
+    },
+    "sumer-33": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-33-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 634.5,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-33-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 328.8,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-33-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 52.2,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-34": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-34-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 769.4,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-34-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 398.4,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-34-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 58.5,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-35": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-35-1920.webp",
+          "ancho": 1920,
+          "alto": 1280,
+          "kb": 285.6,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-35-1600.webp",
+          "ancho": 1600,
+          "alto": 1067,
+          "kb": 134.2,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-35-640.webp",
+          "ancho": 640,
+          "alto": 427,
+          "kb": 21.2,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1920,
+      "alto": 1280
+    },
+    "sumer-36": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-36-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 689.0,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-36-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 351.8,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-36-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 51.7,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-37": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-37-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 459.3,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-37-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 223.2,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-37-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 35.8,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-38": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-38-1600.webp",
+          "ancho": 1280,
+          "alto": 1920,
+          "kb": 337.5,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-38-640.webp",
+          "ancho": 640,
+          "alto": 960,
+          "kb": 74.1,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1280,
+      "alto": 1920
+    },
+    "sumer-39": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-39-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 473.4,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-39-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 234.6,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-39-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 37.4,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-40": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-40-1600.webp",
+          "ancho": 1280,
+          "alto": 1920,
+          "kb": 224.4,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-40-640.webp",
+          "ancho": 640,
+          "alto": 960,
+          "kb": 53.2,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1280,
+      "alto": 1920
+    },
+    "sumer-41": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-41-1920.webp",
+          "ancho": 1920,
+          "alto": 1280,
+          "kb": 352.1,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-41-1600.webp",
+          "ancho": 1600,
+          "alto": 1067,
+          "kb": 179.8,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-41-640.webp",
+          "ancho": 640,
+          "alto": 427,
+          "kb": 27.1,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1920,
+      "alto": 1280
+    },
+    "sumer-42": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-42-1600.webp",
+          "ancho": 1280,
+          "alto": 1920,
+          "kb": 420.2,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-42-640.webp",
+          "ancho": 640,
+          "alto": 960,
+          "kb": 92.9,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1280,
+      "alto": 1920
+    },
+    "sumer-43": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-43-1600.webp",
+          "ancho": 1600,
+          "alto": 1067,
+          "kb": 195.6,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-43-640.webp",
+          "ancho": 640,
+          "alto": 427,
+          "kb": 22.3,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1920,
+      "alto": 1280
+    },
+    "sumer-44": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-44-1920.webp",
+          "ancho": 1920,
+          "alto": 1280,
+          "kb": 509.8,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-44-1600.webp",
+          "ancho": 1600,
+          "alto": 1067,
+          "kb": 276.9,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-44-640.webp",
+          "ancho": 640,
+          "alto": 427,
+          "kb": 34.3,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1920,
+      "alto": 1280
+    },
+    "sumer-45": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-45-1920.webp",
+          "ancho": 1920,
+          "alto": 1280,
+          "kb": 323.1,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-45-1600.webp",
+          "ancho": 1600,
+          "alto": 1067,
+          "kb": 154.4,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-45-640.webp",
+          "ancho": 640,
+          "alto": 427,
+          "kb": 18.8,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1920,
+      "alto": 1280
+    },
+    "sumer-46": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-46-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 336.9,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-46-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 159.9,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-46-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 23.6,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-47": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-47-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 594.8,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-47-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 309.2,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-47-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 50.1,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-48": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-48-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 777.1,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-48-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 401.2,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-48-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 59.8,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-49": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-49-1600.webp",
+          "ancho": 1536,
+          "alto": 1536,
+          "kb": 179.7,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-49-640.webp",
+          "ancho": 640,
+          "alto": 640,
+          "kb": 24.4,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 1536,
+      "alto": 1536
+    },
+    "sumer-50": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-50-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 518.6,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-50-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 266.5,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-50-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 46.9,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-51": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-51-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 199.2,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-51-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 83.5,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-51-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 11.8,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    },
+    "sumer-52": {
+      "variantes": [
+        {
+          "archivo": "sumer/sumer-52-2048.webp",
+          "ancho": 2048,
+          "alto": 1152,
+          "kb": 646.2,
+          "almacen": "repo",
+          "solo_ampliar": true
+        },
+        {
+          "archivo": "sumer/sumer-52-1600.webp",
+          "ancho": 1600,
+          "alto": 900,
+          "kb": 315.3,
+          "almacen": "repo"
+        },
+        {
+          "archivo": "sumer/sumer-52-640.webp",
+          "ancho": 640,
+          "alto": 360,
+          "kb": 40.8,
+          "almacen": "repo"
+        }
+      ],
+      "ancho": 2048,
+      "alto": 1152
+    }
+  }
+}

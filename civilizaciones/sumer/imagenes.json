@@ -1,0 +1,3240 @@
+{
+  "_nota": "Plan visual de la civilización: un recurso por imagen. Lo completa y comprueba herramientas/civilizaciones/planificar.py (diseño, estado, imagen reutilizada, capa de código, coste). Los campos de texto van por idioma para poder traducirlos.",
+  "civ": "sumer",
+  "recursos": [
+    {
+      "id": "sumer-01",
+      "apartado": "territorio-y-geografia",
+      "subapartado": null,
+      "orden": 1,
+      "perfil": "pais_natural",
+      "ficha": "baja-mesopotamia",
+      "descripcion": {
+        "es": "Las marismas y los campos de la Baja Mesopotamia, entre el Tigris y el Éufrates."
+      },
+      "diseno": "08 A · Paisajes · natural",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Marismas de la Baja Mesopotamia"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0465,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-01.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Adams, R. McC., Heartland of Cities (1981); estudios geoarqueológicos de la Baja Mesopotamia."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-01.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-01.prompt.txt",
+        "prompt_sha": "3d5729d55b4e62e0",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0465,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0465,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "territorio-y-geografia",
+        "dos-rios-caprichosos"
+      ]
+    },
+    {
+      "id": "sumer-02",
+      "apartado": "territorio-y-geografia",
+      "subapartado": null,
+      "orden": 2,
+      "perfil": "pais_aereo",
+      "ficha": "baja-mesopotamia",
+      "descripcion": {
+        "es": "Vista aérea de la llanura aluvial: ciudades, canales, campos y marismas hasta el golfo."
+      },
+      "diseno": "08 B · Paisajes · aéreo",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El territorio de Sumer desde el aire"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0471,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-02.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Adams, Heartland of Cities (1981); prospecciones de Ur, Uruk y Eridu."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-02.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-02.prompt.txt",
+        "prompt_sha": "7a5adaa39078c04d",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0471,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0471,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "pais_aereo__baja-mesopotamia.png"
+        }
+      },
+      "apartado_anterior": [
+        "territorio-y-geografia",
+        "un-pais-pequeno"
+      ]
+    },
+    {
+      "id": "sumer-03",
+      "apartado": "clima-y-recursos",
+      "subapartado": null,
+      "orden": 3,
+      "perfil": "pais_habitado",
+      "ficha": "baja-mesopotamia",
+      "descripcion": {
+        "es": "La siega de la cebada junto a un canal de riego, con pastores, aldeas y barcas de juncos."
+      },
+      "diseno": "08 C · Paisajes · habitado",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Campos y marismas de Sumer"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.048,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-03.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "«Instrucciones del agricultor» (ETCSL 5.6.3); Postgate, Early Mesopotamia (1992)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-03.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-03.prompt.txt",
+        "prompt_sha": "8204b7c4dfafd6fc",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.048,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.048,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "pais_habitado__baja-mesopotamia.png"
+        }
+      },
+      "apartado_anterior": [
+        "territorio-y-geografia",
+        "hacer-un-campo"
+      ]
+    },
+    {
+      "id": "sumer-04",
+      "apartado": "origenes-y-nacimiento-del-estado",
+      "subapartado": null,
+      "orden": 4,
+      "perfil": "pais_habitado",
+      "ficha": "aldea-de-el-obeid",
+      "descripcion": {
+        "es": "Una aldea de la época de El Obeid junto a las marismas de Eridu, mil años antes de las primeras ciudades."
+      },
+      "diseno": "08 C · Paisajes · habitado",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0927,
+        "generaciones": 2,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-04.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Excavaciones de Eridu (Safar, Mustafa y Lloyd, 1981) y Tell el-Oueili."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-04.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-04.prompt.txt",
+        "prompt_sha": "58d6c97d4b77a1a9",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0927,
+        "generaciones": 2,
+        "coste_imagen_definitiva_usd": 0.0468,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "pais_habitado__aldea-de-el-obeid.png"
+        }
+      },
+      "apartado_anterior": [
+        "origenes-del-pueblo",
+        "antes-de-las-ciudades"
+      ]
+    },
+    {
+      "id": "sumer-05",
+      "apartado": "formacion",
+      "subapartado": null,
+      "orden": 5,
+      "perfil": "arq_edificio",
+      "ficha": "templo-blanco-de-uruk",
+      "descripcion": {
+        "es": "El Templo Blanco sobre la gran terraza de Uruk, uno de los primeros edificios monumentales."
+      },
+      "diseno": "07 B · Arquitectura · edificio",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El Templo Blanco de Uruk"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.1079,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-05.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280"
+      },
+      "fuentes": {
+        "es": "Excavaciones alemanas de Uruk (Heinrich; Eichmann, Uruk. Architektur I, 2007)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-05.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-05.prompt.txt",
+        "prompt_sha": "2668fa822a62d1bd",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "1920x1280"
+        },
+        "coste_usd": 0.1079,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.1079,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "arq_edificio__templo-blanco-de-uruk.png"
+        }
+      },
+      "apartado_anterior": [
+        "historia-por-etapas",
+        "1-uruk-y-la-revolucion-urbana-c-4000-3100-a-c"
+      ]
+    },
+    {
+      "id": "sumer-06",
+      "apartado": "formacion",
+      "subapartado": null,
+      "orden": 7,
+      "perfil": "esc_transformacion",
+      "ficha": "fundacion-de-habuba-kabira",
+      "descripcion": {
+        "es": "Colonos de Uruk fundan Habuba Kabira junto al Éufrates sirio: la expansión de Uruk."
+      },
+      "diseno": "09 C · Escenas · transformaciones",
+      "tipo": "ia",
+      "titulo": {
+        "es": "La fundación de Habuba Kabira, colonia de Uruk"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0793,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-06.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Excavaciones de Habuba Kabira (Strommenger); Algaze, The Uruk World System (1993)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-06.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-06.prompt.txt",
+        "prompt_sha": "e59ac455d525516b",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0793,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0793,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "esc_transformacion__fundacion-de-habuba-kabira.png"
+        }
+      },
+      "apartado_anterior": [
+        "historia-por-etapas",
+        "1-uruk-y-la-revolucion-urbana-c-4000-3100-a-c"
+      ]
+    },
+    {
+      "id": "sumer-07",
+      "apartado": "primeras-etapas-y-consolidacion",
+      "subapartado": null,
+      "orden": 8,
+      "perfil": "esc_acontecimiento",
+      "ficha": "victoria-de-eannatum",
+      "descripcion": {
+        "es": "Eannatum de Lagash vence a Umma en la guerra por el Gu-edena (Estela de los Buitres)."
+      },
+      "diseno": "09 A · Escenas · acontecimiento",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Victoria de Eannatum de Lagash sobre Umma"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.2098,
+        "generaciones": 3,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-07.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Estela de los Buitres (Louvre); inscripciones de Eannatum (RIME 1)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-07.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-07.prompt.txt",
+        "prompt_sha": "40ea0aca25d3e886",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.2098,
+        "generaciones": 3,
+        "coste_imagen_definitiva_usd": 0.0819,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "historia-por-etapas",
+        "3-dinastico-arcaico-c-2900-2334-a-c"
+      ]
+    },
+    {
+      "id": "sumer-08",
+      "apartado": "apogeo-y-maxima-expansion",
+      "subapartado": null,
+      "orden": 10,
+      "perfil": "esc_acontecimiento",
+      "ficha": "sargon-y-lugalzagesi",
+      "descripcion": {
+        "es": "Sargón de Acad lleva cautivo a Lugalzagesi de Uruk ante la puerta de Enlil en Nippur."
+      },
+      "diseno": "09 A · Escenas · acontecimiento",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Sargón de Acad lleva cautivo a Lugalzagesi a Nippur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0793,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-08.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Inscripciones de Sargón de Acad, copias de Nippur (RIME 2)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-08.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-08.prompt.txt",
+        "prompt_sha": "4f019ece819d6c26",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0793,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0793,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "esc_acontecimiento__sargon-y-lugalzagesi.png"
+        }
+      },
+      "apartado_anterior": [
+        "historia-por-etapas",
+        "4-bajo-acad-2334-c-2154-a-c"
+      ]
+    },
+    {
+      "id": "sumer-09",
+      "apartado": "etapas-finales",
+      "subapartado": null,
+      "orden": 13,
+      "perfil": "esc_acontecimiento",
+      "ficha": "ur-nammu-construye-el-zigurat",
+      "descripcion": {
+        "es": "Ur-Nammu dirige la construcción del gran zigurat de Ur."
+      },
+      "diseno": "09 A · Escenas · acontecimiento",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Ur-Nammu construye el zigurat de Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0804,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "coherencia_con": "sumer-12",
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-09.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Estela atribuida a Ur-Nammu (Penn Museum); figuras de fundación; Woolley, Ur Excavations V (1939)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-09.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-09.prompt.txt",
+        "prompt_sha": "c4d5436ca51b050d",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0804,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0804,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "esc_acontecimiento__ur-nammu-construye-el-zigurat.png"
+        }
+      },
+      "apartado_anterior": [
+        "historia-por-etapas",
+        "5-el-renacimiento-sumerio-y-la-iii-dinastia-de-ur-2112-2004-a-c"
+      ]
+    },
+    {
+      "id": "sumer-10",
+      "apartado": "formacion",
+      "subapartado": null,
+      "orden": 6,
+      "perfil": "gobernantes",
+      "ficha": "rey-sacerdote-de-uruk",
+      "descripcion": {
+        "es": "El gobernante de Uruk hacia el 3300 a. C., llamado hoy «rey-sacerdote»: no conocemos su nombre."
+      },
+      "diseno": "02 · Gobernantes",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El «rey-sacerdote» de Uruk"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0548,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-10.webp",
+        "calidad": "high",
+        "tamano": "1280x1920"
+      },
+      "fuentes": {
+        "es": "Estatuilla del «rey-sacerdote» (Louvre); Estela de la caza del león y Vaso de Warka (Museo de Irak)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-10.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-10.prompt.txt",
+        "prompt_sha": "14547f2697fc7eb2",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "1280x1920"
+        },
+        "coste_usd": 0.0548,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0548,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "gobernantes__rey-sacerdote-de-uruk.png"
+        }
+      },
+      "apartado_anterior": [
+        "gobernantes-principales",
+        "quien-mandaba-en-una-ciudad-sumeria"
+      ]
+    },
+    {
+      "id": "sumer-11",
+      "apartado": "crisis-y-periodos-intermedios",
+      "subapartado": null,
+      "orden": 11,
+      "perfil": "gobernantes",
+      "ficha": "gudea-de-lagash",
+      "descripcion": {
+        "es": "Gudea, gobernante de Lagash, según sus estatuas de diorita."
+      },
+      "diseno": "02 · Gobernantes",
+      "tipo": "ia",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.055,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "titulo": {
+        "es": "Gudea, gobernante de Lagash"
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-11.webp",
+        "calidad": "high",
+        "tamano": "1280x1920"
+      },
+      "fuentes": {
+        "es": "Estatuas de Gudea (Louvre); cilindros de Gudea."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-11.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-11.prompt.txt",
+        "prompt_sha": "d3d7d5d1939e4c09",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "1280x1920"
+        },
+        "coste_usd": 0.055,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.055,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "gobernantes-principales",
+        "algunas-figuras-de-cerca"
+      ]
+    },
+    {
+      "id": "sumer-12",
+      "apartado": "etapas-finales",
+      "subapartado": null,
+      "orden": 12,
+      "perfil": "gobernantes",
+      "ficha": "ur-nammu",
+      "descripcion": {
+        "es": "Ur-Nammu, fundador de la III dinastía de Ur."
+      },
+      "diseno": "02 · Gobernantes",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Ur-Nammu, rey de Ur"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0548,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-12.webp",
+        "calidad": "high",
+        "tamano": "1280x1920"
+      },
+      "fuentes": {
+        "es": "Estela atribuida a Ur-Nammu (Penn Museum); sellos e inscripciones de la III dinastía de Ur."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-12.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-12.prompt.txt",
+        "prompt_sha": "f11ab6ead1846d07",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "1280x1920"
+        },
+        "coste_usd": 0.0548,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0548,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "gobernantes__ur-nammu.png"
+        }
+      },
+      "apartado_anterior": [
+        "gobernantes-principales",
+        "algunas-figuras-de-cerca"
+      ]
+    },
+    {
+      "id": "sumer-13",
+      "apartado": "el-guerrero",
+      "subapartado": null,
+      "orden": 32,
+      "perfil": "guerreros",
+      "ficha": "guerrero-sumerio",
+      "descripcion": {
+        "es": "Un lancero sumerio del Dinástico Arcaico, según el Estandarte de Ur y la Estela de los Buitres."
+      },
+      "diseno": "01 · Guerreros",
+      "tipo": "ia",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.2467,
+        "generaciones": 2,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "titulo": {
+        "es": "Lancero sumerio"
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-13.webp",
+        "calidad": "high",
+        "tamano": "1280x1920"
+      },
+      "fuentes": {
+        "es": "Estandarte de Ur (British Museum); Estela de los Buitres (Louvre); Cementerio Real de Ur."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-13.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-13.prompt.txt",
+        "prompt_sha": "6f48a2ea93251ba4",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "1280x1920"
+        },
+        "coste_usd": 0.2467,
+        "generaciones": 2,
+        "coste_imagen_definitiva_usd": 0.0667,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
+    },
+    {
+      "id": "sumer-14",
+      "apartado": "el-guerrero",
+      "subapartado": null,
+      "orden": 33,
+      "perfil": "equipamiento",
+      "ficha": "guerrero-sumerio",
+      "descripcion": {
+        "es": "El equipo del lancero, pieza a pieza."
+      },
+      "imagen_base": "guerreros/guerrero-sumerio",
+      "diseno": "04 C · Armas · sobre el guerrero",
+      "tipo": "codigo",
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/equipamiento/guerrero-sumerio.json",
+        "existe": true
+      },
+      "coste": {
+        "pagado_usd": 0,
+        "generaciones": 0,
+        "calidad": null,
+        "estimado_usd": 0.0
+      },
+      "titulo": {
+        "es": "El equipo del lancero sumerio"
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-14.webp",
+        "calidad": null,
+        "tamano": null
+      },
+      "fuentes": {
+        "es": "Estandarte de Ur (British Museum); Estela de los Buitres (Louvre); Cementerio Real de Ur."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-14.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": null,
+        "prompt_sha": null,
+        "parametros": {
+          "codigo": "anotar.py",
+          "datos": "herramientas/imagenes/equipamiento/guerrero-sumerio.json",
+          "base": "sumer-13"
+        },
+        "coste_usd": 0,
+        "generaciones": 0,
+        "coste_imagen_definitiva_usd": 0.0,
+        "original": {
+          "nota": "Solo código sobre sumer-13."
+        }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
+    },
+    {
+      "id": "sumer-15",
+      "apartado": "armas-y-equipo",
+      "subapartado": null,
+      "orden": 34,
+      "perfil": "armas",
+      "ficha": "punal-de-oro-de-ur",
+      "descripcion": {
+        "es": "El puñal de oro y lapislázuli del Cementerio Real de Ur."
+      },
+      "diseno": "04 A · Armas · objeto",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Puñal de oro de Ur y su vaina"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.067,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-15.webp",
+        "calidad": "high",
+        "tamano": "1280x1920"
+      },
+      "fuentes": {
+        "es": "Puñal de oro de la tumba PG 580, Cementerio Real de Ur (Museo de Irak)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-15.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-15.prompt.txt",
+        "prompt_sha": "136dd5aa448c3f53",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "1280x1920"
+        },
+        "coste_usd": 0.067,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.067,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
+    },
+    {
+      "id": "sumer-16",
+      "apartado": "armas-y-equipo",
+      "subapartado": null,
+      "orden": 35,
+      "perfil": "armas",
+      "ficha": "casco-sumerio-de-cobre",
+      "descripcion": {
+        "es": "Casco de cobre de los soldados del Cementerio Real de Ur."
+      },
+      "diseno": "04 A · Armas · objeto",
+      "tipo": "ia",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0911,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "titulo": {
+        "es": "Casco sumerio de cobre"
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-16.webp",
+        "calidad": "high",
+        "tamano": "1536x1536"
+      },
+      "fuentes": {
+        "es": "Cascos de cobre del Cementerio Real de Ur (Woolley, Ur Excavations II, 1934)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-16.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-16.prompt.txt",
+        "prompt_sha": "b37d29e3ee9dfb14",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "1536x1536"
+        },
+        "coste_usd": 0.0911,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0911,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "armas__casco-sumerio-de-cobre.png"
+        }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
+    },
+    {
+      "id": "sumer-17",
+      "apartado": "organizacion-y-unidades",
+      "subapartado": null,
+      "orden": 31,
+      "perfil": "unidades",
+      "ficha": "ejercito-sumerio",
+      "descripcion": {
+        "es": "Los tipos de soldado del ejército sumerio, a la misma escala."
+      },
+      "diseno": "05 A · Unidades · comparación",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Ejército sumerio (Dinástico Arcaico III)"
+      },
+      "aviso_ia": true,
+      "rotulos": [
+        "Lancero con capa",
+        "Infante de falange",
+        "Soldado de carro",
+        "Rey en campaña"
+      ],
+      "coste": {
+        "pagado_usd": 0.3408,
+        "generaciones": 4,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-17.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Estandarte de Ur (British Museum); Estela de los Buitres (Louvre)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-17.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-17.prompt.txt",
+        "prompt_sha": "046039e1001d85c1",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.3408,
+        "generaciones": 4,
+        "coste_imagen_definitiva_usd": 0.094,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ],
+      "rotulos_x": [
+        0.15,
+        0.385,
+        0.612,
+        0.88
+      ]
+    },
+    {
+      "id": "sumer-18",
+      "apartado": "tactica-logistica-y-fortalezas",
+      "subapartado": null,
+      "orden": 39,
+      "perfil": "formacion",
+      "ficha": "falange-de-lagash",
+      "descripcion": {
+        "es": "La falange de Lagash en formación cerrada."
+      },
+      "diseno": "05 B · Unidades · formación",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Falange de Lagash"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0796,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "coherencia_con": "sumer-07",
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-18.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Estela de los Buitres (Louvre)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-18.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-18.prompt.txt",
+        "prompt_sha": "4f75b70e70ae1214",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0796,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0796,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "formacion__falange-de-lagash.png"
+        }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
+    },
+    {
+      "id": "sumer-19",
+      "apartado": "campanas-y-batallas-principales",
+      "subapartado": null,
+      "orden": 40,
+      "perfil": "bat_primera_linea",
+      "ficha": "lagash-contra-umma",
+      "descripcion": {
+        "es": "El choque de las falanges de Lagash y Umma."
+      },
+      "diseno": "10 B · Batallas · primera línea",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Lagash contra Umma: el choque de las falanges"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0811,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "coherencia_con": "sumer-07",
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-19.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Estela de los Buitres (Louvre); inscripciones de Eannatum (RIME 1)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-19.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-19.prompt.txt",
+        "prompt_sha": "7c1de0c9d6deb8fb",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0811,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0811,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "bat_primera_linea__lagash-contra-umma.png"
+        }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
+    },
+    {
+      "id": "sumer-20",
+      "apartado": "el-arma-estrella",
+      "subapartado": null,
+      "orden": 36,
+      "perfil": "vehiculos",
+      "ficha": "carro-de-guerra-sumerio",
+      "descripcion": {
+        "es": "El carro de guerra sumerio de cuatro ruedas macizas."
+      },
+      "diseno": "06 A · Vehículos · vehículo",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Carro de guerra sumerio"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.1769,
+        "generaciones": 2,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-20.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280"
+      },
+      "fuentes": {
+        "es": "Estandarte de Ur; ruedas macizas de Kish y Susa; Littauer y Crouwel, Wheeled Vehicles (1979)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-20.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-20.prompt.txt",
+        "prompt_sha": "4899087d3ac3d512",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "1920x1280"
+        },
+        "coste_usd": 0.1769,
+        "generaciones": 2,
+        "coste_imagen_definitiva_usd": 0.1092,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
+    },
+    {
+      "id": "sumer-21",
+      "apartado": "el-arma-estrella",
+      "subapartado": null,
+      "orden": 37,
+      "perfil": "vehiculos_uso",
+      "ficha": "carro-de-guerra-sumerio",
+      "descripcion": {
+        "es": "El carro en combate, tirado por cuatro onagros híbridos."
+      },
+      "diseno": "06 B · Vehículos · en uso",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Carro de guerra sumerio en combate"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0793,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-21.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Estandarte de Ur, cara de la guerra (British Museum)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-21.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-21.prompt.txt",
+        "prompt_sha": "b43d0105c4f8deca",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0793,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0793,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "vehiculos_uso__carro-de-guerra-sumerio.png"
+        }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
+    },
+    {
+      "id": "sumer-22",
+      "apartado": "el-arma-estrella",
+      "subapartado": null,
+      "orden": 38,
+      "perfil": "despiece",
+      "ficha": "carro-de-guerra-sumerio",
+      "descripcion": {
+        "es": "Las piezas del carro, separadas."
+      },
+      "diseno": "06 C · Vehículos · despiece",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Despiece del carro de guerra sumerio"
+      },
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/despiece/carro-de-guerra-sumerio.json",
+        "existe": true
+      },
+      "coste": {
+        "pagado_usd": 0.1084,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-22.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280"
+      },
+      "fuentes": {
+        "es": "Estandarte de Ur; ruedas macizas de Kish y Susa; Littauer y Crouwel, Wheeled Vehicles (1979)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-22.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-22.prompt.txt",
+        "prompt_sha": "bd6fbcbb824a8407",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "1920x1280"
+        },
+        "coste_usd": 0.1084,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.1084,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "despiece__carro-de-guerra-sumerio.png"
+        }
+      },
+      "apartado_anterior": [
+        "ejercito-y-guerras",
+        "como-se-combatia"
+      ]
+    },
+    {
+      "id": "sumer-23",
+      "apartado": "enemigos-y-aliados",
+      "subapartado": null,
+      "orden": 41,
+      "perfil": "esc_politica",
+      "ficha": "juramento-de-umma",
+      "descripcion": {
+        "es": "El gobernante de Umma jura ante los dioses respetar la frontera con Lagash."
+      },
+      "diseno": "09 B · Escenas · política",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El juramento de Umma ante Eannatum"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0481,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "coherencia_con": "sumer-07",
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-23.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Estela de los Buitres (Louvre): juramento de Umma."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-23.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-23.prompt.txt",
+        "prompt_sha": "ad68f4f5d54e50a9",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0481,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0481,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "esc_politica__juramento-de-umma.png"
+        }
+      },
+      "apartado_anterior": [
+        "relaciones-con-otros-pueblos",
+        null
+      ]
+    },
+    {
+      "id": "sumer-24",
+      "apartado": "economia",
+      "subapartado": null,
+      "orden": 15,
+      "perfil": "vida_comercio",
+      "ficha": "puerto-de-ur-cobre-de-dilmun",
+      "descripcion": {
+        "es": "El cobre llegado de Dilmun se descarga en el puerto de Ur."
+      },
+      "diseno": "11 C · Vida cotidiana · comercio",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El cobre de Dilmun llega al puerto de Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.047,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-24.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Textos de comercio de Ur con Dilmun (Oppenheim, 1954); excavaciones de Bahréin."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-24.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-24.prompt.txt",
+        "prompt_sha": "a6982486a61259fd",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.047,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.047,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "relaciones-con-otros-pueblos",
+        "la-ruta-del-golfo"
+      ]
+    },
+    {
+      "id": "sumer-25",
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 24,
+      "perfil": "inv_fabricacion",
+      "ficha": "tablilla-de-arcilla",
+      "descripcion": {
+        "es": "Cómo se hacía y se escribía una tablilla de arcilla."
+      },
+      "diseno": "13 E · Inventos · fabricación",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Cómo se hacía una tablilla de arcilla"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "rotulos": [
+        "1 · Preparar la arcilla",
+        "2 · Dar forma",
+        "3 · Cortar el cálamo",
+        "4 · Escribir",
+        "5 · Secar y archivar"
+      ],
+      "coste": {
+        "pagado_usd": 0.0912,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-25.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Tablillas conservadas; textos escolares de la edubba; Robson, Mathematics in Ancient Iraq (2008)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-25.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-25.prompt.txt",
+        "prompt_sha": "15dfcd4a496aaf4b",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0912,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0912,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "inv_fabricacion__tablilla-de-arcilla.png"
+        }
+      },
+      "apartado_anterior": [
+        "gobierno-administracion-y-leyes",
+        "los-escribas-columna-vertebral-del-estado"
+      ],
+      "rotulos_x": [
+        0.105,
+        0.2925,
+        0.465,
+        0.66,
+        0.878
+      ]
+    },
+    {
+      "id": "sumer-26",
+      "apartado": "sociedad",
+      "subapartado": null,
+      "orden": 18,
+      "perfil": "poblacion",
+      "ficha": "sumer",
+      "descripcion": {
+        "es": "Seis personas de distintas clases sociales de Sumer."
+      },
+      "aviso_rigor": {
+        "es": "La vestimenta cubre el torso más que en las fuentes: en el arte sumerio muchos hombres aparecen con el torso descubierto y la dama noble con el hombro derecho descubierto."
+      },
+      "diseno": "03 · Población civil",
+      "tipo": "ia",
+      "aviso_ia": true,
+      "rotulos": [
+        "Rey",
+        "Sacerdote",
+        "Dama noble",
+        "Escriba",
+        "Campesino",
+        "Mujer del pueblo"
+      ],
+      "coste": {
+        "pagado_usd": 0.1103,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "titulo": {
+        "es": "Las clases sociales de Sumer"
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-26.webp",
+        "calidad": "xhigh",
+        "tamano": "1280x1920"
+      },
+      "fuentes": {
+        "es": "Estandarte de Ur (British Museum); estatuas votivas de Tell Asmar y Mari."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-26.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-26.prompt.txt",
+        "prompt_sha": "1e165413091bc92e",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "1280x1920"
+        },
+        "coste_usd": 0.1103,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.1103,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "sociedad",
+        "libres-dependientes-y-esclavos"
+      ]
+    },
+    {
+      "id": "sumer-27",
+      "apartado": "sociedad",
+      "subapartado": null,
+      "orden": 19,
+      "perfil": "vida_familiar",
+      "ficha": "casa-de-ur-manana",
+      "descripcion": {
+        "es": "Una mañana en una casa de Ur."
+      },
+      "diseno": "11 A · Vida cotidiana · familia",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Una mañana en una casa de Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0473,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "aviso_rigor": {
+        "es": "Basada en casas y textos escolares de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer."
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-27.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Casas paleobabilónicas de Ur (Woolley y Mallowan, Ur Excavations VII, 1976)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-27.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-27.prompt.txt",
+        "prompt_sha": "05de0fab0ab889e3",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0473,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0473,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "vida_familiar__casa-de-ur-manana.png"
+        }
+      },
+      "apartado_anterior": [
+        "sociedad",
+        "la-familia"
+      ]
+    },
+    {
+      "id": "sumer-28",
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 25,
+      "perfil": "inv_ciencia",
+      "ficha": "matematicas-en-la-escuela-de-ur",
+      "descripcion": {
+        "es": "Alumnos copiando tablas de multiplicar en la escuela de escribas (edubba) de Ur."
+      },
+      "diseno": "13 F · Inventos · ciencia",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Matemáticas en una escuela de escribas de Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0478,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "aviso_rigor": {
+        "es": "Basada en las escuelas y tablillas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la escuela sumeria."
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-28.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Tablillas matemáticas paleobabilónicas (YBC 7289, Plimpton 322); Robson (2008)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-28.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-28.prompt.txt",
+        "prompt_sha": "72e8c365b712f9e4",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0478,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0478,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "inv_ciencia__matematicas-en-la-escuela-de-ur.png"
+        }
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        "un-dia-en-la-escuela"
+      ]
+    },
+    {
+      "id": "sumer-29",
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 28,
+      "perfil": "arq_ciudad",
+      "ficha": "ur-iii",
+      "descripcion": {
+        "es": "La ciudad de Ur en la época de la III dinastía, con el zigurat y el puerto."
+      },
+      "diseno": "07 A · Arquitectura · ciudad",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Ur en tiempos de la III dinastía"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0474,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-29.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Woolley, Ur Excavations; plano de la ciudad en la III dinastía de Ur."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-29.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-29.prompt.txt",
+        "prompt_sha": "34420ef871af9a63",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0474,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0474,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        "la-ciudad"
+      ]
+    },
+    {
+      "id": "sumer-30",
+      "apartado": "sociedad",
+      "subapartado": null,
+      "orden": 20,
+      "perfil": "arq_calle",
+      "ficha": "calle-de-ur-paleobabilonica",
+      "descripcion": {
+        "es": "Una calle del barrio residencial de Ur."
+      },
+      "aviso_rigor": {
+        "es": "Basada en el barrio excavado por Woolley, de época paleobabilónica (c. 1900–1750 a. C.), poco después del fin de Sumer."
+      },
+      "diseno": "07 E · Arquitectura · a pie de calle",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Una calle de Ur (periodo paleobabilónico)"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0468,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-30.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Woolley y Mallowan, Ur Excavations VII (1976), barrio AH."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-30.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-30.prompt.txt",
+        "prompt_sha": "34550c1700eb6a52",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0468,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0468,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "arq_calle__calle-de-ur-paleobabilonica.png"
+        }
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        "la-ciudad"
+      ]
+    },
+    {
+      "id": "sumer-31",
+      "apartado": "sociedad",
+      "subapartado": null,
+      "orden": 21,
+      "perfil": "arq_interior",
+      "ficha": "casa-de-ur-paleobabilonica",
+      "descripcion": {
+        "es": "El patio de una casa de Ur."
+      },
+      "aviso_rigor": {
+        "es": "Basada en casas excavadas de época paleobabilónica (c. 1900–1750 a. C.), herederas de la tradición sumeria."
+      },
+      "diseno": "07 D · Arquitectura · interior",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Patio de una casa de Ur (periodo paleobabilónico)"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0471,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-31.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Woolley y Mallowan, Ur Excavations VII (1976), barrio AH."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-31.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-31.prompt.txt",
+        "prompt_sha": "b823e7f563ba38f9",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0471,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0471,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "arq_interior__casa-de-ur-paleobabilonica.png"
+        }
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        "la-ciudad"
+      ]
+    },
+    {
+      "id": "sumer-32",
+      "apartado": "sociedad",
+      "subapartado": null,
+      "orden": 22,
+      "perfil": "vida_alimentacion",
+      "ficha": "cocina-paleobabilonica",
+      "descripcion": {
+        "es": "Alimentos, bebidas y utensilios de Mesopotamia."
+      },
+      "aviso_rigor": {
+        "es": "Las recetas conservadas (tablillas de Yale) son paleobabilónicas, c. 1750 a. C., posteriores a Sumer."
+      },
+      "diseno": "11 D · Vida cotidiana · alimentación",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Alimentos y utensilios de Mesopotamia (periodo paleobabilónico)"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/vida_alimentacion/cocina-paleobabilonica.json",
+        "existe": true
+      },
+      "coste": {
+        "pagado_usd": 0.1081,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "ajuste_imagen": {
+        "archivo": "revision/img/vida-alimentacion/cocina-paleobabilonica-margenes.webp",
+        "nota": "Contenido reducido al 78 % y centrado sobre el mismo pergamino, sin regenerar, para dejar sitio a los rótulos."
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-32-margenes.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280"
+      },
+      "fuentes": {
+        "es": "Tablillas culinarias de Yale (c. 1750 a. C.); Bottéro, The Oldest Cuisine in the World (2004)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-32.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-32.prompt.txt",
+        "prompt_sha": "1b89a0d8c09157ef",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "1920x1280"
+        },
+        "coste_usd": 0.1081,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.1081,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "vida_alimentacion__cocina-paleobabilonica.png"
+        },
+        "archivo_web": "definitivas/sumer/sumer-32-margenes.webp"
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        null
+      ]
+    },
+    {
+      "id": "sumer-33",
+      "apartado": "sociedad",
+      "subapartado": null,
+      "orden": 23,
+      "perfil": "vida_ocio",
+      "ficha": "banquete-de-ur",
+      "descripcion": {
+        "es": "Un banquete con música de lira, como en el Estandarte de Ur."
+      },
+      "diseno": "11 E · Vida cotidiana · ocio",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Un banquete en Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0457,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-33.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Estandarte de Ur, cara de la paz (British Museum); liras y Juego Real de Ur."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-33.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-33.prompt.txt",
+        "prompt_sha": "49092d8ccbfa4032",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0457,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0457,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "vida_ocio__banquete-de-ur.png"
+        }
+      },
+      "apartado_anterior": [
+        "vida-cotidiana",
+        null
+      ]
+    },
+    {
+      "id": "sumer-34",
+      "apartado": "economia",
+      "subapartado": null,
+      "orden": 14,
+      "perfil": "vida_agricultura",
+      "ficha": "lecheria-de-tell-al-ubaid",
+      "descripcion": {
+        "es": "Ordeño y elaboración de productos lácteos, como en el friso de Tell al-Ubaid."
+      },
+      "diseno": "11 F · Vida cotidiana · agricultura",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Ordeño y elaboración de lácteos en Sumer"
+      },
+      "documentacion": "documentado",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0479,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "aviso_rigor": {
+        "es": "Ropa de trabajo completa: en el friso de Tell al-Ubaid los trabajadores llevan solo falda."
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-34.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Friso de la lechería de Tell al-Ubaid (Museo de Irak y British Museum)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-34.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-34.prompt.txt",
+        "prompt_sha": "2a48fc03dbfa1b5e",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0479,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0479,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "vida_agricultura__lecheria-de-tell-al-ubaid.png"
+        }
+      },
+      "apartado_anterior": [
+        "economia",
+        null
+      ]
+    },
+    {
+      "id": "sumer-35",
+      "apartado": "economia",
+      "subapartado": null,
+      "orden": 16,
+      "perfil": "inv_individual",
+      "ficha": "balanza-y-pesas-de-pato",
+      "descripcion": {
+        "es": "Balanza y pesas en forma de pato: así se pesaba la plata."
+      },
+      "diseno": "13 A · Inventos · invento",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Balanza de platillos y pesas de piedra en forma de pato"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0667,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-35.webp",
+        "calidad": "high",
+        "tamano": "1920x1280"
+      },
+      "fuentes": {
+        "es": "Pesas en forma de pato de Ur y Larsa; balanzas conservadas; Powell, «Masse und Gewichte» (RlA)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-35.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-35.prompt.txt",
+        "prompt_sha": "3f7c182fc1e1b357",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "1920x1280"
+        },
+        "coste_usd": 0.0667,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0667,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "inv_individual__balanza-y-pesas-de-pato.png"
+        }
+      },
+      "apartado_anterior": [
+        "economia",
+        "prestamos-e-intereses"
+      ]
+    },
+    {
+      "id": "sumer-36",
+      "apartado": "economia",
+      "subapartado": null,
+      "orden": 17,
+      "perfil": "vida_oficios",
+      "ficha": "taller-textil-ur-iii",
+      "descripcion": {
+        "es": "Tejedoras en un taller de lana de la III dinastía de Ur."
+      },
+      "diseno": "11 B · Vida cotidiana · oficios",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Un taller textil de la III dinastía de Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.08,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-36.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Archivos textiles de la III dinastía de Ur (Guabba, Ur); Waetzoldt (1972)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-36.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-36.prompt.txt",
+        "prompt_sha": "cd230c49af91ff6b",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.08,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.08,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "vida_oficios__taller-textil-ur-iii.png"
+        }
+      },
+      "apartado_anterior": [
+        "economia",
+        "la-lana-el-gran-negocio"
+      ]
+    },
+    {
+      "id": "sumer-37",
+      "apartado": "religion-y-mitologia",
+      "subapartado": null,
+      "orden": 43,
+      "perfil": "rel_panteon",
+      "ficha": "panteon-acadio",
+      "descripcion": {
+        "es": "Cuatro grandes dioses de Mesopotamia y sus atributos."
+      },
+      "diseno": "12 B · Religión · panteón",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Dioses de Mesopotamia en la época acadia"
+      },
+      "aviso_ia": true,
+      "rotulos": [
+        "Enki · aguas dulces y sabiduría",
+        "Utu · sol y justicia",
+        "Inanna · amor y guerra",
+        "Nanna · luna"
+      ],
+      "coste": {
+        "pagado_usd": 0.0581,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-37.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Sellos cilíndricos acadios (British Museum; Oriental Institute de Chicago)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-37.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-37.prompt.txt",
+        "prompt_sha": "a96a0e7b46b3f9cc",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0581,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0581,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "rel_panteon__panteon-acadio.png"
+        }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        null
+      ],
+      "rotulos_x": [
+        0.13,
+        0.375,
+        0.63,
+        0.873
+      ]
+    },
+    {
+      "id": "sumer-38",
+      "apartado": "religion-y-mitologia",
+      "subapartado": null,
+      "orden": 45,
+      "perfil": "rel_dioses",
+      "ficha": "enki",
+      "descripcion": {
+        "es": "Enki, dios de las aguas dulces y la sabiduría."
+      },
+      "diseno": "12 A · Religión · dioses",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Enki (Ea), dios de las aguas dulces y la sabiduría"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.1747,
+        "generaciones": 2,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-38.webp",
+        "calidad": "xhigh",
+        "tamano": "1280x1920"
+      },
+      "fuentes": {
+        "es": "Sello de Adda (British Museum); himnos a Enki (ETCSL)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-38.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-38.prompt.txt",
+        "prompt_sha": "b47ed56463294be2",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "1280x1920"
+        },
+        "coste_usd": 0.1747,
+        "generaciones": 2,
+        "coste_imagen_definitiva_usd": 0.108,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        null
+      ]
+    },
+    {
+      "id": "sumer-39",
+      "apartado": "religion-y-mitologia",
+      "subapartado": null,
+      "orden": 46,
+      "perfil": "rel_rituales",
+      "ficha": "libacion-de-ur-nammu",
+      "descripcion": {
+        "es": "Ur-Nammu ofrece una libación ante el dios luna Nanna."
+      },
+      "diseno": "12 C · Religión · rituales",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Libación de Ur-Nammu ante Nanna"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0805,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "coherencia_con": "sumer-12",
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-39.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Estela atribuida a Ur-Nammu (Penn Museum)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-39.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-39.prompt.txt",
+        "prompt_sha": "291a0acff3774f01",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0805,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0805,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "rel_rituales__libacion-de-ur-nammu.png"
+        }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        "como-era-un-templo-sumerio"
+      ]
+    },
+    {
+      "id": "sumer-40",
+      "apartado": "personajes-importantes",
+      "subapartado": null,
+      "orden": 42,
+      "perfil": "rel_sacerdotes",
+      "ficha": "enheduanna",
+      "descripcion": {
+        "es": "Enheduanna, gran sacerdotisa de Nanna en Ur y autora de himnos."
+      },
+      "diseno": "12 D · Religión · sacerdotes",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Enheduanna, gran sacerdotisa de Nanna en Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0665,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-40.webp",
+        "calidad": "high",
+        "tamano": "1280x1920"
+      },
+      "fuentes": {
+        "es": "Disco de Enheduanna (Penn Museum); himnos de Enheduanna (ETCSL)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-40.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-40.prompt.txt",
+        "prompt_sha": "76b21288372c2c56",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "1280x1920"
+        },
+        "coste_usd": 0.0665,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0665,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "rel_sacerdotes__enheduanna.png"
+        }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        "como-era-un-templo-sumerio"
+      ]
+    },
+    {
+      "id": "sumer-41",
+      "apartado": "religion-y-mitologia",
+      "subapartado": null,
+      "orden": 47,
+      "perfil": "rel_objetos",
+      "ficha": "objetos-religiosos-sumerios",
+      "descripcion": {
+        "es": "Objetos religiosos de Sumer: estatuas de orantes, figuras de fundación, sellos y símbolos."
+      },
+      "diseno": "12 F · Religión · objetos",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Objetos religiosos de Sumer"
+      },
+      "documentacion": "documentado",
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/rel_objetos/objetos-religiosos-sumerios.json",
+        "existe": true
+      },
+      "coste": {
+        "pagado_usd": 0.0674,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-41.webp",
+        "calidad": "high",
+        "tamano": "1920x1280"
+      },
+      "fuentes": {
+        "es": "Estatuas de Tell Asmar; figuras de fundación de Ur-Nammu; vaso de Gudea (Louvre); sellos acadios."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-41.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-41.prompt.txt",
+        "prompt_sha": "622b72a87c700d96",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "1920x1280"
+        },
+        "coste_usd": 0.0674,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0674,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "rel_objetos__objetos-religiosos-sumerios.png"
+        }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        "como-era-un-templo-sumerio"
+      ]
+    },
+    {
+      "id": "sumer-42",
+      "apartado": "religion-y-mitologia",
+      "subapartado": null,
+      "orden": 48,
+      "perfil": "rel_dioses",
+      "ficha": "inanna",
+      "descripcion": {
+        "es": "Inanna, diosa del amor y de la guerra."
+      },
+      "diseno": "12 A · Religión · dioses",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Inanna (Ishtar), diosa del amor y de la guerra"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.1073,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-42.webp",
+        "calidad": "xhigh",
+        "tamano": "1280x1920"
+      },
+      "fuentes": {
+        "es": "Sello de Ishtar (Oriental Institute de Chicago)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-42.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-42.prompt.txt",
+        "prompt_sha": "17ebe14129786457",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "1280x1920"
+        },
+        "coste_usd": 0.1073,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.1073,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "rel_dioses__inanna.png"
+        }
+      },
+      "apartado_anterior": [
+        "religion-y-mitologia",
+        "el-descenso-de-inanna"
+      ]
+    },
+    {
+      "id": "sumer-43",
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 26,
+      "perfil": "inv_escritura",
+      "ficha": "ladrillo-de-ur-namma",
+      "descripcion": {
+        "es": "Ladrillo con la inscripción de Ur-Nammu para el templo de Nanna."
+      },
+      "aviso_rigor": {
+        "es": "Los signos se reproducen con la tipografía cuneiforme estándar de Unicode: el texto es el auténtico, pero la forma de cada signo no copia exactamente la del ladrillo."
+      },
+      "diseno": "13 G · Inventos · escritura",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Ladrillo inscrito de Ur-Namma"
+      },
+      "documentacion": "documentado",
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "inscripcion",
+        "datos": "herramientas/imagenes/inv_escritura/ladrillo-de-ur-namma.json",
+        "existe": true
+      },
+      "coste": {
+        "pagado_usd": 0.108,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-43.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280"
+      },
+      "fuentes": {
+        "es": "Frayne, RIME 3/2.1.1.4; ladrillos BM 90009 (British Museum) y del Penn Museum."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-43.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-43.prompt.txt",
+        "prompt_sha": "5c7fa8138fff402a",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "1920x1280"
+        },
+        "coste_usd": 0.108,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.108,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "inv_escritura__ladrillo-de-ur-namma.png"
+        }
+      },
+      "apartado_anterior": [
+        "lengua-y-escritura",
+        "como-funcionaba-el-cuneiforme"
+      ]
+    },
+    {
+      "id": "sumer-44",
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 27,
+      "perfil": "arq_edificio",
+      "ficha": "zigurat-de-ur",
+      "descripcion": {
+        "es": "El zigurat de Ur reconstruido."
+      },
+      "diseno": "07 B · Arquitectura · edificio",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Zigurat de Ur"
+      },
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.1086,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-44.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280"
+      },
+      "fuentes": {
+        "es": "Woolley, Ur Excavations V: The Ziggurat and its Surroundings (1939)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-44.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-44.prompt.txt",
+        "prompt_sha": "3d936657ea601417",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "1920x1280"
+        },
+        "coste_usd": 0.1086,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.1086,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "arq_edificio__zigurat-de-ur.png"
+        }
+      },
+      "apartado_anterior": [
+        "arte-y-arquitectura",
+        "el-zigurat-de-ur-por-dentro"
+      ]
+    },
+    {
+      "id": "sumer-45",
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 29,
+      "perfil": "arq_seccion",
+      "ficha": "zigurat-de-ur",
+      "descripcion": {
+        "es": "Sección del zigurat: núcleo de adobe y revestimiento de ladrillo cocido."
+      },
+      "diseno": "07 C · Arquitectura · sección",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Sección del zigurat de Ur"
+      },
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/arq_seccion/zigurat-de-ur.json",
+        "existe": true
+      },
+      "coste": {
+        "pagado_usd": 0.219,
+        "generaciones": 2,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "ajuste_imagen": {
+        "archivo": "revision/img/arq-seccion/zigurat-de-ur-margenes.webp",
+        "nota": "Contenido reducido al 80 % y centrado sobre el mismo pergamino, sin regenerar, para dejar sitio a los rótulos."
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-45-margenes.webp",
+        "calidad": "xhigh",
+        "tamano": "1920x1280"
+      },
+      "fuentes": {
+        "es": "Woolley, Ur Excavations V: The Ziggurat and its Surroundings (1939)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-45.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-45.prompt.txt",
+        "prompt_sha": "c80083182728f42a",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "1920x1280"
+        },
+        "coste_usd": 0.219,
+        "generaciones": 2,
+        "coste_imagen_definitiva_usd": 0.1099,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "arq_seccion__zigurat-de-ur.png"
+        },
+        "archivo_web": "definitivas/sumer/sumer-45-margenes.webp"
+      },
+      "apartado_anterior": [
+        "arte-y-arquitectura",
+        "el-zigurat-de-ur-por-dentro"
+      ]
+    },
+    {
+      "id": "sumer-46",
+      "apartado": "cultura",
+      "subapartado": null,
+      "orden": 30,
+      "perfil": "inv_fabricacion",
+      "ficha": "ladrillo-de-barro",
+      "descripcion": {
+        "es": "Cómo se hacía un ladrillo en Mesopotamia."
+      },
+      "diseno": "13 E · Inventos · fabricación",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Cómo se hacía un ladrillo en Mesopotamia"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "rotulos": [
+        "1 · Mezclar barro y paja",
+        "2 · Moldear",
+        "3 · Secar al sol",
+        "4 · Cocer en el horno",
+        "5 · Colocar con betún"
+      ],
+      "coste": {
+        "pagado_usd": 0.091,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-46.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Ladrillos y hornos excavados; Moorey, Ancient Mesopotamian Materials and Industries (1994)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-46.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-46.prompt.txt",
+        "prompt_sha": "9cc301adc66811da",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.091,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.091,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "inv_fabricacion__ladrillo-de-barro.png"
+        }
+      },
+      "apartado_anterior": [
+        "arte-y-arquitectura",
+        null
+      ],
+      "rotulos_x": [
+        0.105,
+        0.3,
+        0.49,
+        0.68,
+        0.885
+      ]
+    },
+    {
+      "id": "sumer-47",
+      "apartado": "primeras-etapas-y-consolidacion",
+      "subapartado": null,
+      "orden": 9,
+      "perfil": "rel_funerarias",
+      "ficha": "entierro-de-puabi",
+      "descripcion": {
+        "es": "El entierro de la reina Puabi en el Cementerio Real de Ur."
+      },
+      "diseno": "12 G · Religión · funerarias",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El entierro de la reina Puabi en Ur"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.079,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-47.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Tumba PG 800 de Puabi, Cementerio Real de Ur (Woolley, Ur Excavations II, 1934)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-47.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-47.prompt.txt",
+        "prompt_sha": "0b1ee090ee2a081b",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.079,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.079,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "rel_funerarias__entierro-de-puabi.png"
+        }
+      },
+      "apartado_anterior": [
+        "arte-y-arquitectura",
+        "el-cementerio-real-de-ur"
+      ]
+    },
+    {
+      "id": "sumer-48",
+      "apartado": "religion-y-mitologia",
+      "subapartado": null,
+      "orden": 44,
+      "perfil": "rel_mitos",
+      "ficha": "gilgamesh-y-humbaba",
+      "descripcion": {
+        "es": "Gilgamesh y Enkidu contra Humbaba en el Bosque de los Cedros."
+      },
+      "diseno": "12 E · Religión · mitos",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Gilgamesh y Enkidu contra Humbaba"
+      },
+      "documentacion": "mito",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0783,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-48.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "«Gilgamesh y Huwawa», versión sumeria (ETCSL 1.8.1.5)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-48.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-48.prompt.txt",
+        "prompt_sha": "533d178c316d5cab",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0783,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0783,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "rel_mitos__gilgamesh-y-humbaba.png"
+        }
+      },
+      "apartado_anterior": [
+        "literatura-ciencia-y-tecnica",
+        "gilgamesh-en-sumerio"
+      ]
+    },
+    {
+      "id": "sumer-49",
+      "apartado": "inventos-y-aportaciones",
+      "subapartado": null,
+      "orden": 49,
+      "perfil": "inv_despiece",
+      "ficha": "torno-de-alfarero",
+      "descripcion": {
+        "es": "El torno de alfarero mesopotámico, pieza a pieza."
+      },
+      "diseno": "13 C · Inventos · despiece",
+      "tipo": "ia+codigo",
+      "titulo": {
+        "es": "Despiece del torno de alfarero mesopotámico"
+      },
+      "documentacion": "hipotetico",
+      "aviso_ia": true,
+      "capa_codigo": {
+        "tipo": "anotaciones",
+        "datos": "herramientas/imagenes/inv_despiece/torno-de-alfarero.json",
+        "existe": true
+      },
+      "coste": {
+        "pagado_usd": 0.0908,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-49.webp",
+        "calidad": "high",
+        "tamano": "1536x1536"
+      },
+      "fuentes": {
+        "es": "Tornos y cerámica excavados; Moorey (1994)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-49.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-49.prompt.txt",
+        "prompt_sha": "865f8ac615bf5602",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "1536x1536"
+        },
+        "coste_usd": 0.0908,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0908,
+        "original": {
+          "nota": "Generada antes de guardar los PNG originales: su máxima calidad conservada es el WebP al 90 % de definitivas/sumer/."
+        }
+      },
+      "apartado_anterior": [
+        "literatura-ciencia-y-tecnica",
+        null
+      ]
+    },
+    {
+      "id": "sumer-50",
+      "apartado": "inventos-y-aportaciones",
+      "subapartado": null,
+      "orden": 50,
+      "perfil": "inv_uso",
+      "ficha": "torno-de-alfarero",
+      "descripcion": {
+        "es": "Un alfarero trabajando con el torno."
+      },
+      "diseno": "13 B · Inventos · en uso",
+      "tipo": "ia",
+      "titulo": {
+        "es": "El torno de alfarero en Mesopotamia"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.047,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-50.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Tornos y cerámica excavados; Moorey (1994)."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-50.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-50.prompt.txt",
+        "prompt_sha": "5bbb02e8ef0657fc",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.047,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.047,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "inv_uso__torno-de-alfarero.png"
+        }
+      },
+      "apartado_anterior": [
+        "literatura-ciencia-y-tecnica",
+        null
+      ]
+    },
+    {
+      "id": "sumer-51",
+      "apartado": "inventos-y-aportaciones",
+      "subapartado": null,
+      "orden": 51,
+      "perfil": "inv_evolucion",
+      "ficha": "hoces-de-mesopotamia",
+      "descripcion": {
+        "es": "De la hoz de sílex a la de hierro."
+      },
+      "diseno": "13 D · Inventos · evolución",
+      "tipo": "ia",
+      "titulo": {
+        "es": "De la hoz de sílex a la de hierro en Mesopotamia"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "rotulos": [
+        "Hoz de láminas de sílex · Neolítico, c. 7000 a. C.",
+        "Hoz de arcilla cocida · El Obeid, c. 5000 a. C.",
+        "Hoz de cobre · III milenio a. C.",
+        "Hoz de hierro · Época neoasiria, c. 800 a. C."
+      ],
+      "coste": {
+        "pagado_usd": 0.0583,
+        "generaciones": 1,
+        "calidad": "high",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-51.webp",
+        "calidad": "high",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "Hoces de Jarmo y Ali Kosh, hoces de arcilla de El Obeid y hoces de metal conservadas."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-51.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-51.prompt.txt",
+        "prompt_sha": "9e52e1d482d15661",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "high",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0583,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0583,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "inv_evolucion__hoces-de-mesopotamia.png"
+        }
+      },
+      "apartado_anterior": [
+        "literatura-ciencia-y-tecnica",
+        null
+      ]
+    },
+    {
+      "id": "sumer-52",
+      "apartado": "decadencia-y-caida",
+      "subapartado": null,
+      "orden": 52,
+      "perfil": "esc_crisis",
+      "ficha": "caida-de-ur",
+      "descripcion": {
+        "es": "La caída de Ur ante los elamitas (2004 a. C.)."
+      },
+      "diseno": "09 D · Escenas · crisis",
+      "tipo": "ia",
+      "titulo": {
+        "es": "Ur después de su caída (2004 a. C.)"
+      },
+      "documentacion": "mixto",
+      "aviso_ia": true,
+      "coste": {
+        "pagado_usd": 0.0824,
+        "generaciones": 1,
+        "calidad": "xhigh",
+        "estimado_usd": 0.0
+      },
+      "estado": "definitiva",
+      "imagen": {
+        "rama": "imagenes-revision",
+        "archivo": "definitivas/sumer/sumer-52.webp",
+        "calidad": "xhigh",
+        "tamano": "2048x1152"
+      },
+      "fuentes": {
+        "es": "«Lamentación por Ur» (ETCSL 2.2.2); cartas reales de Ibbi-Sin."
+      },
+      "definitiva": {
+        "estado": "definitiva",
+        "fecha": "2026-12-18",
+        "aprobacion": "Aprobada por el usuario como definitiva el 18-12-2026.",
+        "archivo": "definitivas/sumer/sumer-52.webp",
+        "rama": "imagenes-revision",
+        "prompt_exacto": "herramientas/imagenes/validados/civ/sumer/sumer-52.prompt.txt",
+        "prompt_sha": "7a055d4831474e96",
+        "parametros": {
+          "modelo": "gpt-image-2.6-sunburst",
+          "calidad": "xhigh",
+          "complejidad": "high",
+          "tamano": "2048x1152"
+        },
+        "coste_usd": 0.0824,
+        "generaciones": 1,
+        "coste_imagen_definitiva_usd": 0.0824,
+        "original": {
+          "publicacion": "originales-sumer",
+          "archivo": "esc_crisis__caida-de-ur.png"
+        }
+      },
+      "apartado_anterior": [
+        "decadencia-y-fin",
+        "desaparecieron-los-sumerios"
+      ]
+    }
+  ],
+  "resumen": {
+    "recursos": 52,
+    "por_estado": {
+      "definitiva": 52
+    },
+    "con_ia": 51,
+    "solo_codigo": 1,
+    "pagado_usd": 4.6248,
+    "pendiente_estimado_usd": 0,
+    "pendiente_con_regeneraciones_usd": 0.0,
+    "total_previsto_usd": 4.6248,
+    "tope_civilizacion_usd": 7.0
+  },
+  "_nota_coherencia": "«coherencia_con»: el recurso muestra a la misma persona que otro (Ur-Nammu: sumer-12; Eannatum: sumer-07). Su descripción es la misma en todas las fichas; al aprobar la imagen de referencia se puede añadir como COHERENCIA en la ficha."
+}
