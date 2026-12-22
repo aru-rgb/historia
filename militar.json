@@ -1,1 +1,626 @@
-{"v":1,"docs":[],"e":[],"b":[],"g":[]}
+{
+ "v": 2,
+ "comun": {
+  "ini": [
+   [
+    "En pocas palabras",
+    "Resumen de cinco o seis líneas para quien no sabe nada del tema."
+   ],
+   [
+    "Cómo lo sabemos",
+    "Fuentes escritas, imágenes y arqueología, con sus límites y su parcialidad."
+   ]
+  ],
+  "fin": [
+   [
+    "Lo que no sabemos",
+    "Dudas abiertas e hipótesis, con el autor de cada una."
+   ],
+   [
+    "Documentos relacionados",
+    "Fichas del catálogo por su id. No repetir lo que ya cuenta el documento de Épocas: enlazarlo."
+   ],
+   [
+    "Bibliografía y fuentes",
+    "Ediciones de textos, excavaciones, estudios y museos usados."
+   ]
+  ]
+ },
+ "cats": [
+  {
+   "k": "ejercitos",
+   "n": "Ejércitos",
+   "x": "Las fuerzas armadas de cada estado: de qué se componían, quién las mandaba y cómo cambiaron.",
+   "im": "img/militar/ejercitos.webp",
+   "f": [
+    "Estado",
+    "Periodo",
+    "Mando supremo",
+    "Componentes",
+    "Tamaño documentado"
+   ],
+   "p": [
+    [
+     "Evolución por etapas",
+     "Cómo cambió el ejército de una etapa a otra y por qué. Una entrada por etapa documentada."
+    ],
+    [
+     "Composición",
+     "Tipos de tropa y su proporción, solo si las fuentes la dan."
+    ],
+    [
+     "Mando y relación con el poder",
+     "Quién decide la guerra, quién dirige la campaña y qué papel tienen el rey, el templo o la asamblea."
+    ],
+    [
+     "Efectivos",
+     "Cifras con su fuente. Separar recuentos administrativos de cifras de propaganda."
+    ],
+    [
+     "El ejército en campaña",
+     "Cuándo se movilizaba, cuánto duraba el servicio y cómo se movía."
+    ],
+    [
+     "Balance",
+     "Puntos fuertes, límites y herencia posterior."
+    ]
+   ]
+  },
+  {
+   "k": "unidades",
+   "n": "Unidades y órdenes militares",
+   "x": "Cuerpos, guardias, regimientos y órdenes con identidad propia, desde su formación hasta su final.",
+   "im": "img/militar/unidades.webp",
+   "f": [
+    "Nombre original",
+    "Estado",
+    "Creación y disolución",
+    "Tipo",
+    "Efectivos",
+    "Sede"
+   ],
+   "p": [
+    [
+     "Origen y creación",
+     "Cuándo, por quién y para qué se formó."
+    ],
+    [
+     "Estructura interna",
+     "Subdivisiones y mandos con su nombre original."
+    ],
+    [
+     "Ingreso y vida en la unidad",
+     "Requisitos, disciplina, votos o reglas."
+    ],
+    [
+     "Equipo y distintivos",
+     "Armas, vestimenta, estandartes y emblemas documentados."
+    ],
+    [
+     "Historial de servicio",
+     "Campañas en las que consta su presencia, con enlace a cada una."
+    ],
+    [
+     "Final y memoria",
+     "Disolución, continuidad y uso posterior del nombre."
+    ]
+   ]
+  },
+  {
+   "k": "guerreros",
+   "n": "Guerreros",
+   "x": "El combatiente visto de cerca: quién era, cómo iba equipado y cómo vivía y luchaba.",
+   "im": "img/militar/guerreros.webp",
+   "f": [
+    "Nombre original",
+    "Cultura",
+    "Periodo",
+    "Tipo de combatiente",
+    "Arma principal"
+   ],
+   "p": [
+    [
+     "Quién era",
+     "Origen social, edad, condición libre o dependiente."
+    ],
+    [
+     "Lámina del equipo",
+     "Imagen con cada pieza numerada y la fuente de cada una."
+    ],
+    [
+     "Cómo combatía",
+     "Su papel dentro de la formación."
+    ],
+    [
+     "Vida en campaña",
+     "Marcha, comida, paga, botín y heridas."
+    ],
+    [
+     "Honor, religión y muerte",
+     "Creencias, ritos y enterramientos con armas."
+    ],
+    [
+     "Imagen y realidad",
+     "Qué muestra el arte oficial y qué confirma la arqueología."
+    ]
+   ]
+  },
+  {
+   "k": "armamento",
+   "n": "Armamento",
+   "x": "Armas de mano, arrojadizas y de fuego: materiales, fabricación, uso y evolución.",
+   "im": "img/militar/armamento.webp",
+   "f": [
+    "Tipo",
+    "Nombre original",
+    "Material",
+    "Dimensiones",
+    "Hallazgo de referencia",
+    "Museo"
+   ],
+   "p": [
+    [
+     "Descripción y partes",
+     "Pieza a pieza, con dibujo o foto señalada."
+    ],
+    [
+     "Materiales y fabricación",
+     "De dónde venía el material y cómo se trabajaba."
+    ],
+    [
+     "Uso en combate",
+     "Quién la llevaba y para qué, distinguiendo uso real y ceremonial."
+    ],
+    [
+     "Tipos y evolución",
+     "Variantes ordenadas en el tiempo."
+    ],
+    [
+     "Piezas conservadas",
+     "Hallazgos concretos con número de inventario, si se conoce."
+    ],
+    [
+     "Eficacia",
+     "Solo con ensayos, heridas documentadas o fuentes."
+    ]
+   ]
+  },
+  {
+   "k": "armaduras",
+   "n": "Armaduras y equipamiento",
+   "x": "Cascos, escudos, corazas y todo lo que el combatiente llevaba encima.",
+   "im": "img/militar/armaduras.webp",
+   "f": [
+    "Tipo",
+    "Nombre original",
+    "Material",
+    "Peso",
+    "Hallazgo de referencia",
+    "Museo"
+   ],
+   "p": [
+    [
+     "Descripción y partes",
+     "Pieza a pieza, con dibujo o foto señalada."
+    ],
+    [
+     "Materiales y fabricación",
+     "Origen del material, técnica y taller."
+    ],
+    [
+     "Qué protegía",
+     "Zonas cubiertas, movilidad y límites."
+    ],
+    [
+     "Quién la llevaba",
+     "Rango, coste y diferencias dentro de la misma tropa."
+    ],
+    [
+     "Tipos y evolución",
+     "Variantes ordenadas en el tiempo."
+    ],
+    [
+     "Piezas conservadas",
+     "Hallazgos concretos con número de inventario, si se conoce."
+    ]
+   ]
+  },
+  {
+   "k": "caballeria",
+   "n": "Caballería y carros de guerra",
+   "x": "Jinetes, carros y animales de guerra: cría, equipo, tripulación y empleo.",
+   "im": "img/militar/caballeria.webp",
+   "f": [
+    "Tipo",
+    "Animal",
+    "Tripulación",
+    "Periodo",
+    "Estado"
+   ],
+   "p": [
+    [
+     "El animal",
+     "Especie, cría, coste y cuidados."
+    ],
+    [
+     "El vehículo o la montura",
+     "Partes del carro, o silla, bocado y arreos, con lámina."
+    ],
+    [
+     "La tripulación o el jinete",
+     "Quiénes eran y cómo se repartían las funciones."
+    ],
+    [
+     "Empleo en combate",
+     "Qué está documentado y qué se discute."
+    ],
+    [
+     "Prestigio y ceremonia",
+     "Uso real, funerario y religioso."
+    ],
+    [
+     "Evolución y relevo",
+     "Qué lo sustituyó y por qué."
+    ]
+   ]
+  },
+  {
+   "k": "navales",
+   "n": "Fuerzas navales",
+   "x": "Flotas, barcos de guerra, tripulaciones, puertos y combate en el agua.",
+   "im": "img/militar/navales.webp",
+   "f": [
+    "Estado",
+    "Periodo",
+    "Tipos de barco",
+    "Bases",
+    "Mando"
+   ],
+   "p": [
+    [
+     "Por qué una flota",
+     "Geografía, comercio y rivales que la hicieron necesaria."
+    ],
+    [
+     "Los barcos",
+     "Tipos, medidas y construcción, con restos conservados."
+    ],
+    [
+     "Tripulaciones y mando",
+     "Remeros, marineros, infantes y oficiales."
+    ],
+    [
+     "Puertos y arsenales",
+     "Bases, astilleros y abastecimiento."
+    ],
+    [
+     "Combate en el agua",
+     "Tácticas y armas documentadas."
+    ],
+    [
+     "Campañas navales",
+     "Enlace a cada batalla en su propio documento."
+    ]
+   ]
+  },
+  {
+   "k": "tacticas",
+   "n": "Tácticas y formaciones",
+   "x": "Cómo se colocaban y movían las tropas, y qué sabemos de verdad de cada formación.",
+   "im": "img/militar/tacticas.webp",
+   "f": [
+    "Nombre",
+    "Estado",
+    "Periodo",
+    "Tropa",
+    "Fuente principal"
+   ],
+   "p": [
+    [
+     "En qué consistía",
+     "Explicación desde cero, con esquema."
+    ],
+    [
+     "Orden y colocación",
+     "Filas, distancias y puestos. Si es una deducción, decirlo en el esquema."
+    ],
+    [
+     "Qué exigía",
+     "Entrenamiento, equipo y terreno."
+    ],
+    [
+     "Cómo se usó",
+     "Casos documentados, con enlace a sus batallas."
+    ],
+    [
+     "Ventajas y debilidades",
+     "Frente a qué rivales funcionaba y frente a cuáles no."
+    ],
+    [
+     "Origen e influencia",
+     "Precedentes y continuidad, sin forzar parentescos."
+    ]
+   ]
+  },
+  {
+   "k": "fortificaciones",
+   "n": "Fortificaciones y asedios",
+   "x": "Murallas, fortalezas y fronteras, y las formas de atacarlas y defenderlas.",
+   "im": "img/militar/fortificaciones.webp",
+   "f": [
+    "Lugar",
+    "Construcción",
+    "Promotor",
+    "Dimensiones",
+    "Estado actual"
+   ],
+   "p": [
+    [
+     "El lugar",
+     "Situación y razón estratégica, con mapa."
+    ],
+    [
+     "La obra",
+     "Planta, materiales, puertas y torres, con plano."
+    ],
+    [
+     "Construcción",
+     "Mano de obra, plazos y coste, si constan."
+    ],
+    [
+     "Guarnición y defensa",
+     "Quién la defendía y cómo."
+    ],
+    [
+     "Asedios",
+     "Ataques documentados: medios, duración y desenlace."
+    ],
+    [
+     "Restos y excavaciones",
+     "Qué queda, quién lo excavó y qué se ve hoy."
+    ]
+   ]
+  },
+  {
+   "k": "batallas",
+   "n": "Batallas y guerras",
+   "x": "Conflictos explicados de principio a fin: causas, fuerzas, desarrollo y consecuencias.",
+   "im": "img/militar/batallas.webp",
+   "f": [
+    "Fecha",
+    "Lugar",
+    "Precisión del lugar",
+    "Bandos",
+    "Mandos",
+    "Fuerzas",
+    "Resultado"
+   ],
+   "p": [
+    [
+     "Causas",
+     "Origen del conflicto y detonante."
+    ],
+    [
+     "Bandos y mandos",
+     "Quiénes eran y qué buscaba cada uno."
+    ],
+    [
+     "Fuerzas",
+     "Efectivos según cada fuente, con su grado de fiabilidad."
+    ],
+    [
+     "Desarrollo",
+     "Por fases y con mapa. Si no se conocen los movimientos, mostrar solo la situación de cada fase."
+    ],
+    [
+     "Desenlace y bajas",
+     "Resultado y pérdidas, señalando las cifras de propaganda."
+    ],
+    [
+     "Consecuencias",
+     "A corto y a largo plazo."
+    ],
+    [
+     "Versiones enfrentadas",
+     "Qué dice cada bando y qué confirma la arqueología."
+    ]
+   ]
+  },
+  {
+   "k": "generales",
+   "n": "Generales y estrategas",
+   "x": "Quienes dirigieron la guerra, vistos por sus campañas y su forma de mandar.",
+   "im": "img/militar/generales.webp",
+   "f": [
+    "Nombre original",
+    "Cargo",
+    "Estado",
+    "Periodo",
+    "Campañas principales"
+   ],
+   "p": [
+    [
+     "Formación y acceso al mando",
+     "Solo su carrera militar; la biografía completa está en Épocas."
+    ],
+    [
+     "Campañas",
+     "Orden cronológico, con enlace a cada conflicto."
+    ],
+    [
+     "Forma de mandar",
+     "Decisiones documentadas, sin atribuir intenciones sin fuente."
+    ],
+    [
+     "Reformas militares",
+     "Cambios que introdujo en el ejército."
+    ],
+    [
+     "Derrotas y límites",
+     "Errores, fracasos y críticas."
+    ],
+    [
+     "Propaganda y realidad",
+     "Qué dijo de sí mismo y qué puede comprobarse."
+    ]
+   ]
+  },
+  {
+   "k": "rangos",
+   "n": "Rangos y organización militar",
+   "x": "Grados, cadena de mando y división de las tropas, con sus nombres originales.",
+   "im": "img/militar/rangos.webp",
+   "f": [
+    "Estado",
+    "Periodo",
+    "Mando supremo",
+    "Unidad básica",
+    "Fuente principal"
+   ],
+   "p": [
+    [
+     "Cadena de mando",
+     "Organigrama con los nombres originales."
+    ],
+    [
+     "Los grados uno a uno",
+     "Tabla: título, función y equivalencia aproximada."
+    ],
+    [
+     "Unidades y tamaños",
+     "Tamaño teórico y real, si se conocen ambos."
+    ],
+    [
+     "Ascensos y recompensas",
+     "Mérito, nacimiento o favor; tierras, paga y honores."
+    ],
+    [
+     "Distintivos",
+     "Insignias e indumentaria documentadas."
+    ],
+    [
+     "Cambios en el tiempo",
+     "Reformas y diferencias entre provincias."
+    ]
+   ]
+  },
+  {
+   "k": "reclutamiento",
+   "n": "Reclutamiento y entrenamiento",
+   "x": "Quién iba a la guerra, por qué, cuánto tiempo y cómo se preparaba.",
+   "im": "img/militar/reclutamiento.webp",
+   "f": [
+    "Estado",
+    "Periodo",
+    "Sistema",
+    "Duración del servicio",
+    "Quién quedaba exento"
+   ],
+   "p": [
+    [
+     "Quién combatía",
+     "Obligación, voluntarios, mercenarios y dependientes."
+    ],
+    [
+     "Cómo se movilizaba",
+     "Censo, listas, convocatoria y reunión de la tropa."
+    ],
+    [
+     "Entrenamiento",
+     "Instrucción documentada. Si solo se deduce de las imágenes, decirlo."
+    ],
+    [
+     "Paga, raciones y botín",
+     "Qué recibía el soldado."
+    ],
+    [
+     "Disciplina y deserción",
+     "Normas, castigos y casos conocidos."
+    ],
+    [
+     "Efectos en la sociedad",
+     "Campos sin brazos, familias, veteranos."
+    ]
+   ]
+  },
+  {
+   "k": "logistica",
+   "n": "Logística militar",
+   "x": "Víveres, transporte, caminos y almacenes: lo que mantenía en marcha a un ejército.",
+   "im": "img/militar/logistica.webp",
+   "f": [
+    "Estado",
+    "Periodo",
+    "Transporte",
+    "Ración diaria",
+    "Fuente principal"
+   ],
+   "p": [
+    [
+     "Abastecimiento",
+     "Raciones y su origen, con cantidades documentadas."
+    ],
+    [
+     "Transporte",
+     "Animales, carros, barcos y porteadores."
+    ],
+    [
+     "Caminos y almacenes",
+     "Red de rutas, estaciones y depósitos, con mapa."
+    ],
+    [
+     "Equipo y reparación",
+     "Arsenales, talleres y reposición de armas."
+    ],
+    [
+     "Heridos y sanidad",
+     "Atención médica documentada."
+    ],
+    [
+     "Límites de una campaña",
+     "Distancia, estación del año y coste."
+    ]
+   ]
+  },
+  {
+   "k": "tecnologia",
+   "n": "Tecnología e ingeniería militar",
+   "x": "Inventos, máquinas, metales y obras que cambiaron la forma de hacer la guerra.",
+   "im": "img/militar/tecnologia.webp",
+   "f": [
+    "Tipo",
+    "Primera prueba conocida",
+    "Lugar",
+    "Materiales",
+    "Uso"
+   ],
+   "p": [
+    [
+     "El problema que resolvía",
+     "Qué se hacía antes y por qué no bastaba."
+    ],
+    [
+     "Cómo funcionaba",
+     "Explicación desde cero, con esquema o despiece."
+    ],
+    [
+     "Materiales y fabricación",
+     "Metales, madera, talleres y especialistas."
+    ],
+    [
+     "Aparición y difusión",
+     "Primeras pruebas y rutas de difusión, con sus dudas."
+    ],
+    [
+     "Efecto en la guerra",
+     "Qué cambió de verdad, sin exagerarlo."
+    ],
+    [
+     "Piezas y restos",
+     "Hallazgos y reconstrucciones modernas."
+    ]
+   ]
+  }
+ ],
+ "docs": []
+}
