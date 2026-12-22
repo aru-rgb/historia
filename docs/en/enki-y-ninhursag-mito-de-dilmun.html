@@ -1,0 +1,90 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"AI";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Opening">
+<span class="hb">Opening</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Quick facts</h2>
+<p class="sm-lead">In Dilmun the raven did not croak and the lion did not kill. No one said “my eyes hurt” or “I am an old woman”. Nor was there any water. That is where the trouble begins.</p>
+<div class="box"><dl class="sm-ficha"><dt>Modern title</dt><dd>Enki and Ninhursag, or the Dilmun myth</dd><dt>Language</dt><dd>Sumerian</dd><dt>Length</dt><dd>About 280 lines</dd><dt>Copies</dt><dd>From c. 1900 – 1700 BC</dd><dt>Author</dt><dd>Unknown</dd><dt>Setting</dt><dd>Dilmun, around present-day Bahrain</dd><dt>Main characters</dt><dd>Enki, Ninhursag, their descendants and a fox</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">In a few words</h2>
+<p>Enki brings fresh water to Dilmun and the land flourishes. Then he couples with Ninhursag and with one generation after another of their female descendants. The goddess steps in and makes eight plants grow, and he eats them. She curses him and Enki falls ill. A fox persuades her to come back. Ninhursag heals the god part by part, and from each pain a deity is born.</p>
+</section>
+<section class="hoja" data-blk="The story">
+<span class="hb">The story</span>
+<h2 data-es="Un país puro y seco" id="un-pais-puro-y-seco">A pure, dry land</h2>
+<p>The goddess of Dilmun complains: what use is a city without a canal? Enki promises water. When the sun rises, it springs from the earth. Dilmun fills with grain and becomes a storehouse of the sea trade.</p>
+<figure class="ia" data-diseno="11 C · Vida cotidiana · comercio" id="sumer-24" style="--ar:1.7778"><details><summary aria-label="Enlarge image: Copper from Dilmun reaches the port of Ur" title="Enlarge image"><div class="ia-m"><div class="ia-l"><img alt="Copper from Dilmun reaches the port of Ur" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-24-1600.webp" srcset="img/civ/sumer/sumer-24-640.webp 640w, img/civ/sumer/sumer-24-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Copper from Dilmun reaches the port of Ur" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-24-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figure 1.</span><b>Copper from Dilmun reaches the port of Ur</b>. Copper from Dilmun is unloaded in the port of Ur.<span class="ia-fu">Sources: Texts on trade between Ur and Dilmun (Oppenheim, 1954); excavations in Bahrain.</span><span class="ia-av">Reconstruction generated with AI: the essentials are documented; some details are hypothetical.</span></figcaption></figure>
+<h2 data-es="Las hijas" id="las-hijas">The daughters</h2>
+<p>With Ninhursag, Enki fathers Ninsar; with her, Ninkura; then Ninimma and Uttu, the weaver. The pregnancies last nine days instead of nine months. Uttu has been warned by the goddess, but he deceives her with cucumbers, apples and grapes. She cries out, and Ninhursag comes to her aid.</p>
+<p class="nota">The poem speaks of incest and abuse. It does not present them as an example: they are the cause of Enki’s illness.</p>
+<h2 data-es="Las ocho plantas" id="las-ocho-plantas">The eight plants</h2>
+<p>From the seed she removes from Uttu’s body, Ninhursag makes eight plants grow. Enki tastes them all to “know their heart” and fix their destiny. The goddess curses him and leaves.</p>
+<h2 data-es="El zorro y la curación" id="el-zorro-y-la-curacion">The fox and the healing</h2>
+<p>The gods sit down in the dust. A fox asks what it will get if it brings her. When she returns, Ninhursag seats Enki beside her and asks him: “My brother, what hurts you?”.</p>
+<table class="sm-tab"><thead><tr><th>What hurts</th><th>Who is born</th></tr></thead><tbody><tr><td>The head</td><td>Ab-u</td></tr><tr><td>The hair</td><td>Ninsikila</td></tr><tr><td>The nose</td><td>Ningiriudu</td></tr><tr><td>The mouth</td><td>Ninkasi, goddess of beer</td></tr><tr><td>The throat</td><td>Nazi</td></tr><tr><td>The arm</td><td>Azimua</td></tr><tr><td>The rib</td><td>Ninti</td></tr><tr><td>The side</td><td>Ensag, lord of Dilmun</td></tr></tbody></table>
+<p>The names play on the name of each part of the body. The wordplay is lost in translation.</p>
+</section>
+<section class="hoja" data-blk="Dilmun, the real one">
+<span class="hb">Dilmun, the real one</span>
+<h2 data-es="Un socio comercial" id="un-socio-comercial">A trading partner</h2>
+<p><a href="#doc-dilmun">Dilmun</a> existed. Its ships brought copper and other goods to Sumer. The poem turns a port known to merchants into a sacred land.</p>
+</section>
+<section class="hoja" data-blk="Closing">
+<span class="hb">Closing</span>
+<h2 data-es="¿El jardín del Edén?" id="el-jardin-del-eden">The Garden of Eden?</h2>
+<div class="box"><h4>Debated</h4>
+<p>In 1945 Samuel Noah Kramer compared this poem with Genesis: a pure place, plants that should not be eaten, a curse, a rib. In Sumerian, <i>ti</i> means both “rib” and “life”, and Ninti may be either.</p>
+<p><b>The similarities are real. Dependence has not been proved</b>, and the differences are many: there is no human couple, no prohibition, no expulsion.</p>
+</div>
+<h2 data-es="Lo que no sabemos" id="lo-que-no-sabemos">What we do not know</h2>
+<ul><li>What occasion it was composed for.</li><li>Whether the table of plants and gods had a medical use.</li></ul>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">Where to see it today</h2>
+<ul><li><b>Penn Museum, Philadelphia:</b> the main tablet, from Nippur.</li><li><b>Louvre Museum, Paris:</b> another copy.</li><li><b>Qal’at al-Bahrain, Bahrain:</b> the capital of Dilmun, a World Heritage Site.</li></ul>
+<h2 data-es="Glosario" id="glosario">Glossary</h2>
+<ul><li><b>Uttu:</b> goddess of weaving, sometimes imagined as a spider.</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Related documents</h2>
+<p><a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a> · <a href="#doc-ninhursag-la-diosa-madre">Ninhursag</a> · <a href="#doc-dilmun">Dilmun</a> · <a href="#doc-religion-sumeria">Sumerian religion</a> · <a href="#doc-sumer">Sumerian civilisation</a></p>
+<h2 data-es="Fuentes" id="fuentes">Sources</h2>
+<p><b>Consulted for this document</b></p>
+<ul><li><i>Enki and Ninhursaga</i> (1.1.1). The Electronic Text Corpus of Sumerian Literature, University of Oxford.</li><li>Horry, R. “Enki/Ea (god)”, and Brisch, N. “Mother Goddess”. <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li></ul>
+<p><b>Cited through the general document</b></p>
+<ul><li>Kramer, S. N. <i>Enki and Ninhursag: A Sumerian “Paradise” Myth</i>, 1945.</li></ul>
+</section>
