@@ -1,0 +1,336 @@
+# Lugares adicionales para fechar.py (alias | nombre | lat, lon)
+Lisboa | Lisboa (Portugal) | 38.72, -9.14
+Bruselas | Bruselas (Bélgica) | 50.85, 4.35
+Amsterdam | Ámsterdam (Países Bajos) | 52.37, 4.90
+LaHaya | La Haya (Países Bajos) | 52.08, 4.30
+Estocolmo | Estocolmo (Suecia) | 59.33, 18.07
+Copenhague | Copenhague (Dinamarca) | 55.68, 12.57
+Atenas | Atenas (Grecia) | 37.98, 23.73
+Estambul | Estambul (Turquía) | 41.01, 28.98
+Napoles | Nápoles (Italia) | 40.85, 14.27
+Turin | Turín (Italia) | 45.07, 7.69
+Milan | Milán (Italia) | 45.46, 9.19
+Florencia | Florencia (Italia) | 43.77, 11.26
+Venecia | Venecia (Italia) | 45.44, 12.33
+Berna | Berna (Suiza) | 46.95, 7.45
+Dresde | Dresde (Alemania) | 51.05, 13.74
+Stuttgart | Stuttgart (Alemania) | 48.78, 9.18
+Hannover | Hannover (Alemania) | 52.37, 9.73
+Kassel | Kassel (Alemania) | 51.31, 9.48
+Francfort | Fráncfort del Meno (Alemania) | 50.11, 8.68
+Hamburgo | Hamburgo (Alemania) | 53.55, 9.99
+Bonn | Bonn (Alemania) | 50.73, 7.10
+Edimburgo | Edimburgo (Reino Unido) | 55.95, -3.19
+Manchester | Mánchester (Reino Unido) | 53.48, -2.24
+Kiev | Kiev (Ucrania) | 50.45, 30.52
+Minsk | Minsk (Bielorrusia) | 53.90, 27.57
+Riga | Riga (Letonia) | 56.95, 24.11
+Vilna | Vilna (Lituania) | 54.69, 25.28
+Tallin | Tallin (Estonia) | 59.44, 24.75
+Ljubljana | Liubliana (Eslovenia) | 46.06, 14.51
+Sarajevo | Sarajevo (Bosnia y Herzegovina) | 43.86, 18.41
+Tirana | Tirana (Albania) | 41.33, 19.82
+Bratislava | Bratislava (Eslovaquia) | 48.15, 17.11
+Chisinau | Chisináu (Moldavia) | 47.01, 28.86
+Tiflis | Tiflis (Georgia) | 41.72, 44.79
+Ereván | Ereván (Armenia) | 40.18, 44.51
+Baku | Bakú (Azerbaiyán) | 40.41, 49.87
+Damasco | Damasco (Siria) | 33.51, 36.29
+Beirut | Beirut (Líbano) | 33.89, 35.50
+TelAviv | Tel Aviv (Israel) | 32.09, 34.78
+Gaza | Gaza (Palestina) | 31.50, 34.47
+Kuwait | Kuwait (Kuwait) | 29.38, 47.99
+Sana | Saná (Yemen) | 15.37, 44.19
+Mascate | Mascate (Omán) | 23.59, 58.41
+Doha | Doha (Catar) | 25.29, 51.53
+AbuDabi | Abu Dabi (Emiratos Árabes Unidos) | 24.45, 54.38
+Isfahan | Isfahán (Irán) | 32.65, 51.67
+Islamabad | Islamabad (Pakistán) | 33.69, 73.06
+Karachi | Karachi (Pakistán) | 24.86, 67.01
+Lahore | Lahore (Pakistán) | 31.55, 74.34
+Calcuta | Calcuta (India) | 22.57, 88.36
+Bombay | Bombay (India) | 19.08, 72.88
+Madras | Chennai, antigua Madrás (India) | 13.08, 80.27
+Srinagar | Srinagar (India) | 34.08, 74.80
+Katmandu | Katmandú (Nepal) | 27.72, 85.32
+Dhaka | Daca (Bangladés) | 23.81, 90.41
+Colombo | Colombo (Sri Lanka) | 6.93, 79.86
+Hue | Hue (Vietnam) | 16.46, 107.59
+Hanoi | Hanói (Vietnam) | 21.03, 105.85
+Saigon | Ciudad Ho Chi Minh, antigua Saigón (Vietnam) | 10.82, 106.63
+PhnomPenh | Nom Pen (Camboya) | 11.56, 104.92
+Vientian | Vientián (Laos) | 17.97, 102.63
+Yakarta | Yakarta (Indonesia) | -6.21, 106.85
+KualaLumpur | Kuala Lumpur (Malasia) | 3.14, 101.69
+Singapur | Singapur | 1.35, 103.82
+HongKong | Hong Kong (China) | 22.32, 114.17
+Taipei | Taipéi (Taiwán) | 25.03, 121.57
+Seul | Seúl (Corea del Sur) | 37.57, 126.98
+Pyongyang | Pionyang (Corea del Norte) | 39.04, 125.76
+Kioto | Kioto (Japón) | 35.01, 135.77
+Kagoshima | Kagoshima (Japón) | 31.60, 130.56
+Edo | Tokio, antigua Edo (Japón) | 35.68, 139.76
+Canton | Cantón (China) | 23.13, 113.26
+Lhasa | Lhasa (China) | 29.65, 91.13
+Tashkent | Taskent (Uzbekistán) | 41.30, 69.24
+Almaty | Almaty (Kazajistán) | 43.24, 76.95
+Astana | Astaná (Kazajistán) | 51.17, 71.45
+Honolulu | Honolulu (Hawái) | 21.31, -157.86
+Papeete | Papeete (Tahití) | -17.54, -149.57
+Nukualofa | Nukualofa (Tonga) | -21.14, -175.20
+BoraBora | Bora Bora (Polinesia Francesa) | -16.50, -151.74
+Wellington | Wellington (Nueva Zelanda) | -41.29, 174.78
+Auckland | Auckland (Nueva Zelanda) | -36.85, 174.76
+Sidney | Sídney (Australia) | -33.87, 151.21
+Melbourne | Melbourne (Australia) | -37.81, 144.96
+Canberra | Canberra (Australia) | -35.28, 149.13
+CiudadCabo | Ciudad del Cabo (Sudáfrica) | -33.92, 18.42
+Pretoria | Pretoria (Sudáfrica) | -25.75, 28.19
+Johannesburgo | Johannesburgo (Sudáfrica) | -26.20, 28.05
+Pietermaritzburg | Pietermaritzburg (Sudáfrica) | -29.60, 30.38
+Bloemfontein | Bloemfontein (Sudáfrica) | -29.12, 26.21
+Zululandia | Zululandia, KwaZulu-Natal (Sudáfrica) | -28.30, 31.40
+Maseru | Maseru (Lesoto) | -29.31, 27.48
+Mbabane | Mbabane (Esuatini) | -26.31, 31.14
+Bulawayo | Bulawayo (Zimbabue) | -20.15, 28.58
+Harare | Harare (Zimbabue) | -17.83, 31.05
+Lusaka | Lusaka (Zambia) | -15.39, 28.32
+Maputo | Maputo (Mozambique) | -25.97, 32.57
+Luanda | Luanda (Angola) | -8.84, 13.23
+Kinsasa | Kinsasa (R. D. del Congo) | -4.32, 15.31
+Nairobi | Nairobi (Kenia) | -1.29, 36.82
+Kampala | Kampala (Uganda) | 0.35, 32.58
+DarEsSalaam | Dar es-Salam (Tanzania) | -6.79, 39.21
+Zanzibar | Zanzíbar (Tanzania) | -6.16, 39.20
+Kigali | Kigali (Ruanda) | -1.95, 30.06
+Mogadiscio | Mogadiscio (Somalia) | 2.05, 45.32
+Jartum | Jartum (Sudán) | 15.50, 32.56
+Omdurman | Omdurmán (Sudán) | 15.64, 32.48
+Gondar | Gondar (Etiopía) | 12.61, 37.47
+Magdala | Magdala (Etiopía) | 11.36, 39.21
+Adua | Adua (Etiopía) | 14.17, 38.90
+Asmara | Asmara (Eritrea) | 15.32, 38.93
+Trípoli | Trípoli (Libia) | 32.89, 13.19
+Tunez | Túnez (Túnez) | 36.81, 10.18
+Argel | Argel (Argelia) | 36.75, 3.06
+Rabat | Rabat (Marruecos) | 34.02, -6.84
+Fez | Fez (Marruecos) | 34.03, -5.00
+Tetuan | Tetuán (Marruecos) | 35.57, -5.37
+Dakar | Dakar (Senegal) | 14.72, -17.47
+Monrovia | Monrovia (Liberia) | 6.30, -10.80
+Freetown | Freetown (Sierra Leona) | 8.48, -13.23
+Accra | Acra (Ghana) | 5.60, -0.19
+Kumasi | Kumasi (Ghana) | 6.69, -1.62
+Lagos | Lagos (Nigeria) | 6.52, 3.38
+Abuja | Abuya (Nigeria) | 9.08, 7.40
+Sokoto | Sokoto (Nigeria) | 13.06, 5.24
+Kukawa | Kukawa, antigua capital de Bornu (Nigeria) | 12.93, 13.57
+Hamdallahi | Hamdallahi, Massina (Malí) | 14.37, -4.06
+Segu | Segú (Malí) | 13.43, -6.26
+Bamako | Bamako (Malí) | 12.64, -8.00
+Tombuctu | Tombuctú (Malí) | 16.77, -3.01
+Abomey | Abomey (Benín) | 7.18, 1.99
+Antananarivo | Antananarivo (Madagascar) | -18.88, 47.51
+Mongu | Mongu, Barotselandia (Zambia) | -15.25, 23.13
+Kazembe | Mwansabombwe, corte del Kazembe (Zambia) | -9.82, 28.75
+Manjacaze | Manjacaze, Imperio de Gaza (Mozambique) | -24.71, 33.88
+PuertoPrincipe | Puerto Príncipe (Haití) | 18.54, -72.34
+CaboHaitiano | Cabo Haitiano (Haití) | 19.76, -72.20
+Kingston | Kingston (Jamaica) | 17.97, -76.79
+SanJuan | San Juan (Puerto Rico) | 18.47, -66.11
+Guatemala | Ciudad de Guatemala (Guatemala) | 14.63, -90.51
+Managua | Managua (Nicaragua) | 12.11, -86.24
+SanSalvador | San Salvador (El Salvador) | 13.69, -89.22
+Tegucigalpa | Tegucigalpa (Honduras) | 14.07, -87.19
+SanJose | San José (Costa Rica) | 9.93, -84.08
+Panama | Panamá (Panamá) | 8.98, -79.52
+Merida | Mérida (México) | 20.97, -89.62
+Puebla | Puebla (México) | 19.04, -98.21
+Veracruz | Veracruz (México) | 19.17, -96.13
+Bogota | Bogotá (Colombia) | 4.71, -74.07
+Caracas | Caracas (Venezuela) | 10.49, -66.88
+Quito | Quito (Ecuador) | -0.18, -78.47
+Lima | Lima (Perú) | -12.05, -77.04
+LaPaz | La Paz (Bolivia) | -16.50, -68.15
+Sucre | Sucre (Bolivia) | -19.05, -65.26
+Santiago | Santiago (Chile) | -33.45, -70.67
+Asuncion | Asunción (Paraguay) | -25.26, -57.58
+Montevideo | Montevideo (Uruguay) | -34.90, -56.16
+Brasilia | Brasilia (Brasil) | -15.79, -47.88
+SaoPaulo | São Paulo (Brasil) | -23.55, -46.63
+Austin | Austin (Texas, Estados Unidos) | 30.27, -97.74
+SanAntonio | San Antonio (Texas, Estados Unidos) | 29.43, -98.49
+Sacramento | Sacramento (California, Estados Unidos) | 38.58, -121.49
+SanFrancisco | San Francisco (Estados Unidos) | 37.77, -122.42
+LosAngeles | Los Ángeles (Estados Unidos) | 34.05, -118.24
+Chicago | Chicago (Estados Unidos) | 41.88, -87.63
+Boston | Boston (Estados Unidos) | 42.36, -71.06
+Filadelfia | Filadelfia (Estados Unidos) | 39.95, -75.17
+Richmond | Richmond (Virginia, Estados Unidos) | 37.54, -77.44
+Atlanta | Atlanta (Estados Unidos) | 33.75, -84.39
+NuevaOrleans | Nueva Orleans (Estados Unidos) | 29.95, -90.07
+Ottawa | Ottawa (Canadá) | 45.42, -75.70
+Montreal | Montreal (Canadá) | 45.50, -73.57
+Toronto | Toronto (Canadá) | 43.65, -79.38
+GrandesLlanuras | Grandes Llanuras (Estados Unidos) | 41.00, -101.00
+Oklahoma | Oklahoma (Estados Unidos) | 35.47, -97.52
+Florida | Florida (Estados Unidos) | 28.00, -81.70
+Arizona | Arizona (Estados Unidos) | 32.00, -109.80
+Idaho | Valle de Wallowa, Oregón (Estados Unidos) | 45.40, -117.30
+Georgia | Georgia (Estados Unidos) | 34.25, -84.50
+Bruselas2 | Bruselas (Bélgica) | 50.85, 4.35
+Salonica | Salónica (Grecia) | 40.64, 22.94
+Nauplia | Nauplia (Grecia) | 37.57, 22.80
+Kragujevac | Kragujevac (Serbia) | 44.01, 20.92
+Iasi | Iași (Rumanía) | 47.16, 27.59
+Varsovia2 | Varsovia (Polonia) | 52.23, 21.01
+Danzig | Gdansk, antigua Danzig (Polonia) | 54.35, 18.65
+Lubeck | Lübeck (Alemania) | 53.87, 10.69
+Jerusalen2 | Jerusalén | 31.78, 35.22
+Ginebra2 | Ginebra (Suiza) | 46.20, 6.14
+Salt Lake | Salt Lake City (Utah, Estados Unidos) | 40.76, -111.89
+SaltLake | Salt Lake City (Utah, Estados Unidos) | 40.76, -111.89
+Cadiz | Cádiz (España) | 36.53, -6.29
+Zaragoza | Zaragoza (España) | 41.65, -0.88
+Sevilla | Sevilla (España) | 37.39, -5.98
+Pamplona | Pamplona (España) | 42.81, -1.64
+Bilbao | Bilbao (España) | 43.26, -2.93
+Versalles | Versalles (Francia) | 48.80, 2.13
+Ajaccio | Ajaccio (Córcega, Francia) | 41.92, 8.74
+Bayona | Bayona (Francia) | 43.49, -1.47
+Ciudad del Vaticano | Ciudad del Vaticano | 41.90, 12.45
+Vaticano | Ciudad del Vaticano | 41.90, 12.45
+Kronstadt | Kronstadt (Rusia) | 59.99, 29.77
+Sebastopol | Sebastopol (Crimea) | 44.62, 33.53
+Grozni | Grozni (Chechenia, Rusia) | 43.32, 45.69
+Daguestan | Daguestán (Rusia) | 42.98, 47.50
+Pristina | Pristina (Kosovo) | 42.66, 21.17
+Skopie | Skopie (Macedonia del Norte) | 42.00, 21.43
+Podgorica | Podgorica (Montenegro) | 42.44, 19.26
+Cetiña | Cetiña (Montenegro) | 42.39, 18.92
+Kandahar | Kandahar (Afganistán) | 31.63, 65.71
+Herat | Herat (Afganistán) | 34.35, 62.20
+Bagdad2 | Bagdad (Irak) | 33.31, 44.37
+Mosul | Mosul (Irak) | 36.34, 43.13
+Raqqa | Raqqa (Siria) | 35.95, 39.01
+Alepo | Alepo (Siria) | 36.20, 37.16
+Benghazi | Bengasi (Libia) | 32.12, 20.09
+Mogadiscio2 | Mogadiscio (Somalia) | 2.05, 45.32
+Kandy | Kandy (Sri Lanka) | 7.29, 80.63
+Mandalay | Mandalay (Birmania) | 21.97, 96.08
+Naypyidaw | Naipyidó (Birmania) | 19.76, 96.08
+Dili | Dili (Timor Oriental) | -8.56, 125.57
+Ulan2 | Ulán Bator (Mongolia) | 47.92, 106.92
+Bishkek | Biskek (Kirguistán) | 42.87, 74.59
+Dusambe | Dusambé (Tayikistán) | 38.56, 68.79
+Asjabad | Asjabad (Turkmenistán) | 37.95, 58.38
+Grozny | Grozni (Chechenia, Rusia) | 43.32, 45.69
+Caracas2 | Caracas (Venezuela) | 10.49, -66.88
+Managua2 | Managua (Nicaragua) | 12.11, -86.24
+SierraMaestra | Sierra Maestra (Cuba) | 20.00, -76.80
+PlayaGiron | Bahía de Cochinos (Cuba) | 22.07, -81.17
+Malvinas | Islas Malvinas | -51.70, -59.50
+Seattle | Seattle (Estados Unidos) | 47.61, -122.33
+Dallas | Dallas (Estados Unidos) | 32.78, -96.80
+Memphis | Memphis (Estados Unidos) | 35.15, -90.05
+Montgomery | Montgomery (Alabama, Estados Unidos) | 32.38, -86.30
+Selma | Selma (Alabama, Estados Unidos) | 32.41, -87.02
+CaboCanaveral | Cabo Cañaveral (Estados Unidos) | 28.39, -80.60
+Houston | Houston (Estados Unidos) | 29.76, -95.37
+Baikonur | Baikonur (Kazajistán) | 45.92, 63.34
+Chernobil | Chernóbil (Ucrania) | 51.39, 30.10
+Fukushima | Fukushima (Japón) | 37.42, 141.03
+Estrasburgo | Estrasburgo (Francia) | 48.57, 7.75
+Maastricht | Maastricht (Países Bajos) | 50.85, 5.69
+Davos | Davos (Suiza) | 46.80, 9.84
+Kioto2 | Kioto (Japón) | 35.01, 135.77
+Rio2 | Río de Janeiro (Brasil) | -22.91, -43.17
+Wuhan | Wuhan (China) | 30.59, 114.31
+Mumbai | Bombay (India) | 19.08, 72.88
+Bali | Bali (Indonesia) | -8.65, 115.22
+Aceh | Banda Aceh (Indonesia) | 5.55, 95.32
+Puerto Principe | Puerto Príncipe (Haití) | 18.54, -72.34
+Kiev2 | Kiev (Ucrania) | 50.45, 30.52
+Mariupol | Mariúpol (Ucrania) | 47.10, 37.55
+Crimea | Crimea | 45.00, 34.10
+Donetsk | Donetsk (Ucrania) | 48.02, 37.80
+Lugansk | Lugansk (Ucrania) | 48.57, 39.32
+Tskhinvali | Tsjinvali (Osetia del Sur) | 42.23, 43.97
+Stepanakert | Stepanakert (Nagorno Karabaj) | 39.82, 46.75
+Srebrenica | Srebrenica (Bosnia y Herzegovina) | 44.10, 19.30
+Vukovar | Vukovar (Croacia) | 45.35, 19.00
+Faluya | Faluya (Irak) | 33.35, 43.78
+Alepo2 | Alepo (Siria) | 36.20, 37.16
+Homs | Homs (Siria) | 34.73, 36.71
+Sirte | Sirte (Libia) | 31.21, 16.59
+Tahrir | Plaza Tahrir, El Cairo (Egipto) | 30.04, 31.24
+Tunez2 | Túnez (Túnez) | 36.81, 10.18
+Juba | Yuba (Sudán del Sur) | 4.86, 31.57
+Darfur | Darfur (Sudán) | 13.50, 24.00
+Goma | Goma (R. D. del Congo) | -1.68, 29.22
+Abiyan | Abiyán (Costa de Marfil) | 5.36, -4.01
+Bamako2 | Bamako (Malí) | 12.64, -8.00
+Niamey | Niamey (Níger) | 13.51, 2.11
+Uagadugú | Uagadugú (Burkina Faso) | 12.37, -1.52
+Uagadugu | Uagadugú (Burkina Faso) | 12.37, -1.52
+Yamena | Yamena (Chad) | 12.13, 15.06
+Bangui | Bangui (Rep. Centroafricana) | 4.39, 18.56
+Brazzaville | Brazzaville (Congo) | -4.26, 15.24
+Yaunde | Yaundé (Camerún) | 3.85, 11.50
+Conakri | Conakri (Guinea) | 9.64, -13.58
+Bisau | Bisáu (Guinea-Bisáu) | 11.86, -15.60
+Windhoek | Windhoek (Namibia) | -22.56, 17.08
+Gaborone | Gaborone (Botsuana) | -24.63, 25.92
+Lilongüe | Lilongüe (Malaui) | -13.96, 33.79
+Lilongwe | Lilongüe (Malaui) | -13.96, 33.79
+Yibuti | Yibuti | 11.59, 43.15
+Mogadiscio3 | Mogadiscio (Somalia) | 2.05, 45.32
+Nuakchot | Nuakchot (Mauritania) | 18.08, -15.98
+Libreville | Libreville (Gabón) | 0.39, 9.45
+Suva | Suva (Fiyi) | -18.14, 178.44
+Apia | Apia (Samoa) | -13.83, -171.76
+PortMoresby | Port Moresby (Papúa Nueva Guinea) | -9.44, 147.18
+PuertoEspana | Puerto España (Trinidad y Tobago) | 10.66, -61.51
+SaintGeorges | Saint George's (Granada) | 12.05, -61.75
+Belfast | Belfast (Reino Unido) | 54.60, -5.93
+Trieste | Trieste | 45.65, 13.78
+ElAaiun | El Aaiún (Sáhara Occidental) | 27.15, -13.20
+Langley | Langley (Virginia, EE. UU.) | 38.95, -77.15
+Enugu | Enugu (Nigeria) | 6.44, 7.50
+Leipzig | Leipzig (Alemania) | 51.34, 12.37
+Gdansk | Gdansk (Polonia) | 54.35, 18.65
+Monaco | Mónaco | 43.73, 7.42
+Dubai | Dubái (Emiratos Árabes Unidos) | 25.20, 55.27
+Bhopal | Bhopal (India) | 23.26, 77.41
+Gwangju | Gwangju (Corea del Sur) | 35.16, 126.85
+Sharpeville | Sharpeville (Sudáfrica) | -26.69, 27.87
+Soweto | Soweto (Sudáfrica) | -26.27, 27.86
+Ifni | Sidi Ifni (Marruecos) | 29.38, -10.17
+Ogaden | Ogaden (Etiopía) | 7.00, 44.00
+Bandung | Bandung (Indonesia) | -6.91, 107.61
+CampDavid | Camp David (Maryland, EE. UU.) | 39.65, -77.46
+GolfoTonkin | Golfo de Tonkín | 19.50, 107.50
+MyLai | My Lai (Vietnam) | 15.18, 108.87
+Lome | Lomé (Togo) | 6.13, 1.22
+Malabo | Malabo (Guinea Ecuatorial) | 3.75, 8.78
+Bujumbura | Bujumbura (Burundi) | -3.38, 29.36
+Hargeisa | Hargeisa (Somalilandia) | 9.56, 44.06
+Garowe | Garowe (Puntlandia) | 8.41, 48.48
+Sujumi | Sujumi (Abjasia) | 43.00, 41.02
+Tiraspol | Tiraspol (Transnistria) | 46.84, 29.63
+BanjaLuka | Banja Luka (Bosnia y Herzegovina) | 44.77, 17.19
+Erbil | Erbil (Irak) | 36.19, 44.01
+Qamishli | Qamishli (Siria) | 37.05, 41.22
+Ramala | Ramala (Cisjordania) | 31.90, 35.20
+Macao | Macao | 22.20, 113.55
+Nuuk | Nuuk (Groenlandia) | 64.18, -51.72
+SanMarino | San Marino | 43.94, 12.45
+Sanaa | Saná (Yemen) | 15.37, 44.19
+Medellin | Medellín (Colombia) | 6.25, -75.56
+Cali | Cali (Colombia) | 3.45, -76.53
+Culiacan | Culiacán (México) | 24.80, -107.39
+SanCristobal | San Cristóbal de las Casas (México) | 16.74, -92.64
+Cupertino | Cupertino (EE. UU.) | 37.32, -122.03
+Redmond | Redmond (EE. UU.) | 47.67, -122.12
+MenloPark | Menlo Park (EE. UU.) | 37.45, -122.18
+MountainView | Mountain View (EE. UU.) | 37.39, -122.08
