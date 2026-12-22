@@ -1,0 +1,113 @@
+resumen: Una de las mayores ciudades sumerias, cabeza de un estado de tres ciudades unidas por un canal.
+relacionados: sumer girsu nina umma primera-dinastia-de-lagash segunda-dinastia-de-lagash ur-nanshe eannatum-de-lagash entemena urukagina gudea-de-lagash guerra-entre-lagash-y-umma estela-de-los-buitres reformas-de-urukagina reconstruccion-del-eninnu-por-gudea ningirsu-dios-de-lagash
+---
+# Apertura
+## Ficha rápida
+!entrada Lagash fue a la vez una ciudad y un país. La ciudad, inmensa, se extendía por la llanura junto a las marismas. El país reunía otras dos ciudades y un puerto a lo largo de un canal. Ningún otro estado sumerio anterior a Acad nos ha dejado tantas inscripciones de sus gobernantes.
+: Nombre antiguo = Lagash
+: Nombre actual = Tell al-Hiba, provincia de Dhi Qar, sur de Irak
+: Tamaño = Unas 500 hectáreas de ruinas
+: Población = Entre 60.000 y 120.000 habitantes a finales del III milenio, según una estimación basada en densidades medias. No es un recuento
+: El estado = Girsu (Tello), capital religiosa y política; Lagash; Nigin (Zurghul), y el puerto de Guabba
+: Dios principal = Ningirsu, con templo mayor en Girsu
+: Gobierno = Un *ensi*, administrador en nombre del dios; algunos se llamaron *lugal*, rey
+: Apogeo = c. 2500 – 2340 a. C. (primera dinastía) y siglo XXII a. C. (segunda dinastía, con Gudea)
+: Final = Ocupación pequeña después del 2000 a. C.
+: Estado actual = Montículos arqueológicos en excavación
+## En pocas palabras
+Hacia el 2900 a. C., donde antes hubo agua y marisma, crecía ya una gran ciudad. Cuatro siglos después era una de las más extensas de Mesopotamia, con barrios amurallados, hornos y talleres por todas partes. Sus gobernantes pelearon durante generaciones con la vecina Umma, encargaron la Estela de los Buitres y escribieron sobre justicia y deudas. Tras el dominio de Acad, el país de Lagash vivió una segunda edad de oro con Gudea. La ciudad misma, en cambio, fue vaciándose mientras Girsu ocupaba el centro.
+!caja Lagash, Girsu y una confusión de cien años
+Los primeros excavadores encontraron en Tello tantas inscripciones de los «gobernantes de Lagash» que creyeron estar en Lagash. Estaban en Girsu. La ciudad de Lagash se identificó con al-Hiba a mediados del siglo XX, después de la prospección de Thorkild Jacobsen y Fuad Safar en 1953. Todavía se encuentran libros y museos que mezclan las dos.
+!fin
+## Línea del tiempo
+> Mediados del IV milenio a. C. = La zona es aún agua, marisma y delta.
+> c. 2900 a. C. = Lagash es ya una ciudad grande.
+> c. 2700 a. C. = Una taberna o comedor público funciona en un barrio corriente.
+> c. 2500 a. C. = Ur-Nanshe funda la primera dinastía y dice haber construido la muralla.
+> c. 2450 a. C. = Eannatum vence a Umma.
+> c. 2340 a. C. = Lugalzagesi de Umma saquea los santuarios.
+> 2334 – 2154 a. C. = Dominio de Acad.
+> Siglo XXII a. C. = Segunda dinastía; Gudea reconstruye el Eninnu en Girsu.
+> 2112 – 2004 a. C. = Provincia de la III dinastía de Ur.
+> 1887 = Primera excavación, de Robert Koldewey.
+> 2019 – hoy = Proyecto Arqueológico de Lagash.
+# El lugar
+## Entre el río y la marisma
+Lagash estaba en el sureste de Sumer, cerca de la cabecera del golfo Pérsico, que entonces penetraba más hacia el norte. El suelo sobre el que se levantó era joven. Hasta mediados del IV milenio a. C. la zona estaba en gran parte bajo el agua, y pasó de costa a estuario, delta y, por fin, llanura de río.
+Ese entorno le dio tres despensas: los campos de regadío, los huertos de las orillas y las marismas, con peces, aves y cañas. Y le dio barcos. Por el agua llegaba la madera de Dilmun, el actual Baréin.
+!fig sumer-mapa-da
+## Tres ciudades y un canal
+El estado de Lagash funcionaba como una cadena de ciudades a lo largo de una vía de agua, el «canal que va a Nigin».
+| Ciudad | Yacimiento actual | Papel | Divinidad |
+| [Girsu](girsu) | Tello | Capital religiosa y política; archivos | Ningirsu |
+| Lagash | Tell al-Hiba | La más extensa; talleres | Ningirsu, Inanna y Gatumdug tenían allí templos |
+| [Nigin](nina) | Zurghul | Gran santuario del sur | Nanshe |
+| Guabba | Sin identificar con seguridad | Puerto, al final del canal | Ninmar |
+Las grandes fiestas recorrían el país: las procesiones salían en barca de una ciudad a otra. El canal era a la vez calle, acequia y camino sagrado.
+## Una ciudad hecha de barrios
+La vieja idea de la ciudad sumeria es un templo en el centro y casas alrededor. Lagash no encaja del todo. Las fotografías con dron y la magnetometría, que detecta muros y hornos sin excavar, muestran cientos de hectáreas densamente construidas y divididas en sectores con sus propios muros. Los dos grandes templos conocidos estaban en los bordes, no en el centro.
+La muralla exterior tenía unos 10 metros de ancho, con contrafuertes de unos 6 metros cada 20 y una puerta con torres.
+!caja Se discute: ¿islas en la marisma?
+**La propuesta.** En 2022, Emily Hammer interpretó las imágenes de dron como una ciudad de varios núcleos sobre terrenos elevados, separados por agua: una ciudad de marisma.
+**La respuesta.** En 2023, el equipo que excava el yacimiento, dirigido por Holly Pittman, contestó que faltan datos geológicos y fechas para sostenerlo, y corrigió su lectura de la cronología y del antiguo paisaje.
+**Lo aceptado por ambas partes.** Lagash era muy grande, estaba compartimentada y vivía en estrecho contacto con el agua.
+!fin
+## Cómo lo sabemos
+- **1887.** Robert Koldewey excava durante seis semanas.
+- **1968 – 1976 y 1990.** Misión del Museo Metropolitano y la Universidad de Nueva York, con Vaughn Crawford y Donald Hansen. Encuentra los templos Ibgal y Bagara y un complejo administrativo.
+- **Desde 2019.** Proyecto de Lagash, dirigido por Holly Pittman, del Museo Penn, con las universidades de Cambridge y Pisa. Se concentra en los barrios y en la gente corriente.
+Hay una ventaja y un inconveniente. Como la ciudad apenas se reocupó, los niveles del III milenio están cerca de la superficie. Pero la mayor parte de los textos sobre Lagash no proceden de aquí, sino de Girsu.
+# Su historia
+## Antes de los reyes (c. 2900 – 2500 a. C.)
+Las excavaciones han sacado a la luz un gran edificio del Dinástico Arcaico I, rodeado por un muro curvo. No hay textos que digan quién mandaba. Los primeros gobernantes de los que queda algún nombre son figuras sueltas, como Lugal-sha-engur, contemporáneo del rey Mesalim de Kish.
+## La primera dinastía (c. 2500 – 2340 a. C.)
+Con [Ur-Nanshe](ur-nanshe) empieza una serie continua de nueve gobernantes. Él construye templos, canales y murallas. Su nieto [Eannatum](eannatum-de-lagash) derrota a Umma. [Enmetena](entemena) rehace la frontera y pacta con Uruk. El último, [Urukagina](urukagina), se hace famoso por corregir abusos y cae ante [Lugalzagesi](lugalzagesi). Su historia está en [Primera dinastía de Lagash](primera-dinastia-de-lagash).
+!fig foto-ur-nanshe
+## Bajo Acad y la segunda dinastía
+Sargón incorporó Lagash a su imperio, y sus sucesores la gobernaron por medio de *ensi* propios. Cuando el imperio se deshizo, el país recuperó la autonomía. La segunda dinastía gobernó desde Girsu. Su figura central es [Gudea](gudea-de-lagash), que construyó mucho más de lo que combatió.
+## Provincia de Ur y final
+La III dinastía de Ur convirtió el país en una provincia, una de las más ricas de su reino. Allí residió en algún momento el gran visir, el segundo cargo del estado. En los años de [Ibbi-Sin](ibbi-sin), las tablillas de Girsu dejan de fecharse con los nombres de año del rey de Ur: el lazo se había roto.
+Después quedaron asentamientos modestos. No hay noticia de una destrucción final. La ciudad que había competido con Uruk y Ur se apagó despacio.
+# Vivir en la ciudad
+## Barrios de artesanos
+En Lagash la industria no estaba encerrada en un recinto. Hay hornos en muchos puntos y restos de trabajo de cerámica, metal y piedra. El equipo de excavación considera verosímil que hubiera alrededor de un centenar de hornos, aunque avisa de que es un cálculo especulativo.
+Eso sugiere barrios capaces de producir y organizarse por sí mismos, además de lo que mandaran el palacio y el templo.
+## La taberna de hace 4.700 años
+En 2022 apareció, a poca profundidad, una sala con bancos, un horno, una especie de nevera de barro que enfriaba por evaporación y muchos cuencos, algunos con restos de comida. Los arqueólogos la interpretan como una taberna o comedor público. Es un hallazgo raro porque habla de personas que no eran reyes, sacerdotes ni esclavos: gente que salía a comer.
+## Quién mandaba
+El gobernante administraba la ciudad en nombre de Ningirsu. A su lado estaban los administradores de los templos, los jefes de cuadrillas y los escribas. La esposa del gobernante dirigía su propia casa, con tierras y talleres; el archivo de esa institución, hallado en Girsu, es una de las mejores ventanas a la economía del III milenio a. C.
+# Monumentos y cultura
+## El Ibgal de Inanna
+Estaba en el borde suroeste. Lo rodeaba un muro ovalado de unos 130 metros de largo, con patio, almacenes y el santuario sobre una plataforma. Ur-Nanshe se atribuye su construcción; los depósitos de fundación hallados son de tiempos de Eannatum.
+## El Bagara de Ningirsu
+Se levantaba al oeste. Junto a él se excavaron edificios que quizá sirvieron de cocina y de cervecería. Si es así, tenemos la parte práctica del culto: a los dioses se les servía de comer y beber cada día.
+## Un taller de palabras e imágenes
+Pocas ciudades sumerias inventaron tantas maneras de contar el poder: el relieve del rey albañil con la cesta de ladrillos, la estela con el dios y la falange, el cono que resume una guerra, la lista de abusos corregidos, el vaso de plata de Enmetena. Casi todo se encontró en Girsu, y casi todo lo encargó un «gobernante de Lagash».
+!fig foto-vaso-enmetena
+# Cierre
+## Mito y realidad
+- **«Lagash y Girsu son lo mismo.»** Son dos ciudades separadas por unos 25 kilómetros, dentro del mismo estado.
+- **«Era una ciudad de templos.»** También de talleres, cocinas y comedores.
+- **«Umma la borró del mapa.»** El saqueo fue grave, pero el país siguió habitado y resurgió dos siglos después.
+## Dónde verlo hoy
+- **Tell al-Hiba y Tello, Irak:** los yacimientos.
+- **Museo del Louvre, París:** la mayor colección de obras del estado de Lagash, casi todas de Girsu.
+- **Museo de Irak, Bagdad:** la estatua de Enmetena, robada en 2003 y devuelta en 2010.
+## Legado
+Lagash obliga a matizar dos ideas. La primera, que una ciudad antigua crece siempre alrededor de un único centro. La segunda, que de los sumerios solo podemos conocer a los poderosos. Lo que se está excavando ahora mismo son sus calles.
+## Glosario
+- **Dinástico Arcaico:** época de las ciudades-estado, c. 2900 – 2334 a. C.
+- **Magnetometría:** técnica que mide pequeñas variaciones del campo magnético para detectar muros, zanjas y hornos enterrados.
+- **Tell:** colina formada por las ruinas de siglos de casas de adobe.
+## Documentos relacionados
+[Girsu](girsu) · [Umma](umma) · [Primera dinastía de Lagash](primera-dinastia-de-lagash) · [Segunda dinastía de Lagash](segunda-dinastia-de-lagash) · [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma) · [Ningirsu](ningirsu-dios-de-lagash) · [Civilización sumeria](sumer)
+## Fuentes
+**Consultadas para este documento**
+- McMahon, A., Pittman, H., al-Rawi, Z., Ashby, D., Burge, K., Goodman, R., Hammer, E. y Pizzimenti, S. «Dense urbanism and economic multi-centrism at third-millennium BC Lagash». *Antiquity*, 2023.
+- Pittman, H. «Back to Lagash». *Expedition* 65 (1), Museo Penn, 2023.
+- Pittman, H. et al. «Response to Emily Hammer's article: “Multi-centric, Marsh-based urbanism at the early Mesopotamian city of Lagash”». *Journal of Anthropological Archaeology* 71, 2023 (resumen).
+- Cooper, J. S. *Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict*. Undena, 1983.
+- Wikipedia en inglés, «Lagash» y «Girsu», para la historia de las excavaciones y las medidas del Ibgal.
+**Citadas a través de las anteriores**
+- Hammer, E. «Multi-centric, Marsh-based urbanism at the early Mesopotamian city of Lagash (Tell al Hiba, Iraq)». *Journal of Anthropological Archaeology*, 2022.
+- Hansen, D. P. «Royal Building Activity at Sumerian Lagash in the Early Dynastic Period», 1992.

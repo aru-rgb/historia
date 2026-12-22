@@ -489,5 +489,5 @@
    ]
   }
  ],
- "docs": []
+ "docs": [{"id": "pol-frontera-lagash-umma", "k": "fronteras", "t": "La frontera entre Lagash y Umma", "x": "Una frontera medida con cuerda, marcada con piedras y canales, y discutida durante generaciones.", "civ": ["sumer"], "y": [-2550, -2340], "f": "c. 2550 – 2340 a. C.", "ref": ["guerra-entre-lagash-y-umma", "lagash", "umma"]}]
 }

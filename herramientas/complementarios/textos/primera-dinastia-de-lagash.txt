@@ -1,0 +1,104 @@
+resumen: Nueve gobernantes en siglo y medio: la dinastía sumeria mejor documentada antes de Acad.
+relacionados: sumer lagash girsu ur-nanshe akurgal eannatum-de-lagash enannatum-i entemena enannatum-ii enentarzi lugalanda urukagina guerra-entre-lagash-y-umma reformas-de-urukagina segunda-dinastia-de-lagash ningirsu-dios-de-lagash
+---
+# Apertura
+## Ficha rápida
+!entrada La Lista real sumeria, que presume de enumerar a todos los reyes del país, no menciona a ninguno de ellos. Y sin embargo son los gobernantes sumerios anteriores a Acad que mejor conocemos, porque se ocuparon de escribir su propia historia.
+: Época = c. 2500 – 2340 a. C.; según Sallaberger y Schrakamp, c. 2475 – 2300, con unos 30 años de margen
+: Sede = Girsu y Lagash, en el sur del actual Irak
+: Fundador = Ur-Nanshe
+: Último gobernante = Urukagina
+: Número de gobernantes = Nueve
+: Títulos = *Ensi* (gobernante en nombre del dios) y, a veces, *lugal* (rey)
+: Emblema = El águila con cabeza de león sobre dos leones, imagen del ave Anzu
+: Dios de la dinastía = Ningirsu; el protector personal de la familia era Shul-utul
+: Vencida por = Lugalzagesi de Umma
+## En pocas palabras
+Un hombre sin antepasados reales conocidos, Ur-Nanshe, se hizo con el poder y llenó el país de templos. Sus descendientes gobernaron durante cinco generaciones, pelearon con Umma y firmaron con Uruk el primer pacto de hermandad entre reyes que se conserva. Después el poder salió de la familia: lo tomó un administrador del templo, lo heredó su hijo y, por último, llegó a un hombre de origen incierto, Urukagina, con quien todo terminó.
+## Línea del tiempo
+> c. 2500 a. C. = Ur-Nanshe funda la dinastía.
+> c. 2470 a. C. = Akurgal. Umma entra en el Gu-edena.
+> c. 2450 a. C. = Eannatum vence a Umma y a otras ciudades.
+> c. 2425 a. C. = Enannatum I. La guerra se reabre.
+> c. 2400 a. C. = Enmetena derrota a Ur-Lumma y pacta con Uruk.
+> c. 2380 a. C. = Enannatum II, último de la familia.
+> c. 2370 a. C. = Enentarzi, antes administrador del templo de Ningirsu.
+> c. 2365 a. C. = Lugalanda, su hijo.
+> c. 2350 – 2340 a. C. = Urukagina. Fin de la independencia.
+!nota Las fechas de cada reinado son aproximadas. Solo se conoce con precisión la duración de algunos reinados, no los años absolutos.
+# Orígenes
+## El hijo de Gunidu
+[Ur-Nanshe](ur-nanshe) se presenta como «hijo de Gunidu», sin dar ningún título a su padre. En una cultura en la que un rey hijo de rey lo dice siempre, ese silencio es significativo. Piotr Steinkeller ha llegado a llamarlo posible usurpador. No era necesariamente un advenedizo: puede que viniera de una familia importante de la zona de Nigin. Su nombre significa «servidor de Nanshe», la diosa de esa ciudad.
+!fig foto-ur-nanshe
+En el relieve más famoso de la dinastía aparece dos veces. Arriba lleva sobre la cabeza la cesta de ladrillos con la que se inicia la obra de un templo. Abajo preside un banquete. Alrededor están sus hijos, cada uno con su nombre escrito en la falda. Es un retrato de familia y un programa político: un rey que construye y una descendencia que asegura el futuro.
+## Cómo lo sabemos
+Por cientos de inscripciones en ladrillos, estatuas, clavos de fundación, conos y vasos, encontradas sobre todo en Girsu desde 1877. Para los tres últimos gobernantes hay además un archivo administrativo, el de la casa de la reina.
+!caja ¿Por qué no están en la Lista real?
+La Lista real sumeria presenta la realeza como algo que pasa de una ciudad a otra, y Lagash no aparece. Siglos después, un escriba compuso una «Lista de los gobernantes de Lagash» con reinados fabulosos. Los estudiosos la consideran una parodia o una réplica literaria, sin valor para la cronología.
+!fin
+# Organización
+## Los nueve gobernantes
+| Gobernante | Parentesco | Fecha aprox. | Lo esencial |
+| [Ur-Nanshe](ur-nanshe) | Hijo de Gunidu | c. 2500 | Templos, canales y murallas; madera traída en barcos de Dilmun |
+| [Akurgal](akurgal) | Hijo de Ur-Nanshe | c. 2470 | Pierde terreno ante Umma |
+| [Eannatum](eannatum-de-lagash) | Hijo de Akurgal | c. 2450 | Estela de los Buitres; «rey de Kish» |
+| [Enannatum I](enannatum-i) | Hermano de Eannatum | c. 2425 | Lucha contra Ur-Lumma |
+| [Enmetena](entemena) | Hijo de Enannatum I | c. 2400 | Historia de la frontera; pacto con Uruk; al menos 19 años |
+| [Enannatum II](enannatum-ii) | Hijo de Enmetena | c. 2380 | Reinado breve |
+| [Enentarzi](enentarzi) | Sin parentesco conocido | c. 2370 | Antes, administrador del templo de Ningirsu |
+| [Lugalanda](lugalanda) | Hijo de Enentarzi | c. 2365 | Algo más de seis años |
+| [Urukagina](urukagina) | No lo dice | c. 2350 – 2340 | «Reformas»; derrota final |
+Las relaciones familiares, con lo documentado y lo dudoso separados, están en el [árbol de la I dinastía de Lagash](arboles/lagash1).
+## ¿Una dinastía o tres familias?
+Llamarla «dinastía» es cómodo, pero algo engañoso. La familia de Ur-Nanshe reina seis veces. Enentarzi y Lugalanda son otra familia. Urukagina es un caso aparte. Los propios gobernantes parecen haber cuidado la continuidad: Urukagina siguió haciendo ofrendas a los antepasados de Lugalanda.
+## El gobernante y el dios
+En teoría, el dueño del país era Ningirsu. El *ensi* administraba sus campos, su ejército y sus canales. En la práctica, el gobernante disponía de una enorme casa propia. La relación entre lo del dios y lo del rey fue un problema constante, y es el fondo de los textos de Urukagina.
+## La casa de la reina
+Las esposas de los últimos gobernantes, Baranamtara y Shasha, dirigieron una institución con campos, rebaños, pesca y talleres. Baranamtara intercambió regalos con la esposa del gobernante de Adab y envió lana y plata a Dilmun, de donde llegaba el cobre. Es uno de los mejores ejemplos de poder económico femenino del III milenio a. C.
+# Su historia
+## Construir un país (Ur-Nanshe)
+Ur-Nanshe levantó o rehízo una veintena de edificios, abrió canales, encargó estatuas de dioses y reconstruyó la muralla de Lagash. Repartió las obras entre Girsu, Lagash, Nigin y el puerto de Guabba. No era solo devoción: cada templo cosía un trozo del territorio. Sus barcos de Dilmun cargados de madera son una de las menciones escritas más antiguas de aquel comercio.
+## La generación de la guerra (Akurgal y Eannatum)
+Umma ocupó el Gu-edena y Eannatum lo recuperó. Después combatió en todas direcciones. Durante unos años, Lagash fue probablemente la ciudad más temida del sur. Su historia está en [Eannatum de Lagash](eannatum-de-lagash).
+## Defender lo ganado (Enannatum I y Enmetena)
+Umma volvió a romper la frontera. Enmetena la restableció y mandó escribir la historia completa del pleito, contada en [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma). También buscó amigos: en unos clavos de arcilla dejó constancia de que él y [Lugal-kinishe-dudu](lugal-kinishe-dudu) de Uruk «establecieron hermandad».
+!fig foto-vaso-enmetena
+De su época es, además, la primera aparición de *amargi*, «vuelta a la madre»: Enmetena declara haber devuelto los hijos a sus madres y cancelado intereses, y dice haber liberado a gentes de Uruk, Larsa y Bad-Tibira.
+## El poder cambia de manos (Enentarzi y Lugalanda)
+No sabemos cómo terminó la familia de Ur-Nanshe. Enentarzi administraba el templo de Ningirsu cuando pasó a gobernar. En una carta conservada se informa de una incursión de seiscientos elamitas que fue rechazada. Su hijo Lugalanda y Baranamtara acumularon tierras, según se deduce de sus archivos.
+## El último (Urukagina)
+Denunció abusos, cambió títulos y propietarios sobre el papel y resistió a Lugalzagesi unos diez años. Está contado en su [biografía](urukagina).
+# Mente y cultura
+## Una manera de contar
+La dinastía fue añadiendo géneros. Ur-Nanshe hace listas de obras. Eannatum combina imagen y relato. Enmetena escribe historia para defender un derecho. Urukagina describe la vida diaria de su ciudad para criticarla. En siglo y medio, la inscripción real pasó de una línea en un ladrillo a un texto capaz de argumentar.
+## El águila de Lagash
+El emblema aparece en la Estela de los Buitres, en el vaso de plata de Enmetena y en placas votivas. Es Anzu, un ave divina con cabeza de león, que clava las garras en dos animales. En el mundo sumerio representaba la fuerza de la tormenta, y con ella la de Ningirsu.
+# Cierre
+## El final
+Lugalzagesi saqueó los santuarios del territorio hacia el 2340 a. C. Poco después, Sargón conquistó todo el sur. Lagash tuvo gobernantes sometidos a Acad y, al caer el imperio, una segunda dinastía, la de [Gudea](gudea-de-lagash). No hay prueba de que descendiera de la primera.
+## Mito y realidad
+- **«Todos eran de la misma sangre.»** Los tres últimos no pertenecían, que sepamos, a la familia del fundador.
+- **«Eran reyes-sacerdotes.»** Gobernaban en nombre de un dios, pero el templo tenía sus propios administradores.
+- **«El mejor conocido es el más importante.»** Sabemos mucho de Lagash porque se excavó Girsu. Umma, Uruk o Adab pudieron pesar tanto o más.
+## Dónde verlo hoy
+- **Museo del Louvre, París:** relieves de Ur-Nanshe, Estela de los Buitres, vaso y cono de Enmetena, conos de Urukagina.
+- **Museo de Irak, Bagdad:** estatua de Enmetena.
+- **Tello y al-Hiba, Irak:** los yacimientos.
+## Glosario
+- **Anzu:** ave mítica con cabeza de león.
+- **Clavo de fundación:** objeto inscrito que se enterraba bajo un edificio.
+- **Ensi:** gobernante de una ciudad en nombre de su dios.
+- **Gu-edena:** llanura disputada con Umma.
+## Documentos relacionados
+[Lagash](lagash) · [Girsu](girsu) · [Eannatum de Lagash](eannatum-de-lagash) · [Urukagina](urukagina) · [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma) · [Segunda dinastía de Lagash](segunda-dinastia-de-lagash) · [Civilización sumeria](sumer)
+## Fuentes
+**Consultadas para este documento**
+- Cooper, J. S. *Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict*. Undena, 1983.
+- Sallaberger, W. y Schrakamp, I. (eds.). *History & Philology*. ARCANE 3. Brepols, 2015.
+- Molina, M. «Las “Reformas” de Urukagina». Universidad de Murcia, 1995.
+- *Key to Umbria*, «First Dynasty of Lagash I: Ur-Nanshe», que resume los estudios de Steinkeller, Pomponio y Rey citados abajo.
+- Wikipedia en inglés, «Ur-Nanshe», «Entemena», «Enentarzi», «Lugalanda» y «Baranamtarra».
+**Citadas a través de las anteriores**
+- Frayne, D. *Presargonic Period (2700–2350 BC)*. RIME 1. University of Toronto Press, 2008.
+- Steinkeller, P. Estudios de 2019 y 2024 sobre los orígenes de Ur-Nanshe.
+- Thureau-Dangin, F. «Une incursion élamite en territoire sumérien». *Revue d'Assyriologie* 6, 1907.

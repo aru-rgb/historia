@@ -48,3 +48,12 @@ Lagash (al-Hiba) estaba a unos 46,03° E en cinco figuras, al oeste de Girsu. Su
 | Guerra de Lagash y Umma | Punto en las cuatro fases, encuadre más amplio y extremos de la línea a Uruk y de la flecha de Lugalzagesi. También Nigin en los datos (31,377° N, 46,496° E), que no se dibuja |
 
 Ninguna imagen se ha regenerado. Coste: 0 USD.
+
+## 22-12-2026 · Dos datos sobre Lagash y Umma
+
+Cambiados en `ficha.json` y en `docs/sumer.html`.
+
+| Apartado | Decía | Dice ahora | Fuente |
+|---|---|---|---|
+| 4.2 | *Amargi* aparece por primera vez en las reformas de Urukagina | Ya la había usado Enmetena décadas antes | Inscripciones de Enmetena (RIME 1.09.05) |
+| 6.7 | De Umma solo se conoce la versión de Lugalzagesi | Se añade el vaso del Museo Británico con la frontera descrita desde Umma | Museo Británico, 1989,0516.1 |
