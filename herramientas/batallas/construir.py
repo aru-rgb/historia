@@ -63,7 +63,7 @@ def leer(errores):
         "no": {l.strip() for _, l in lineas("no-son-batallas.txt")},
         "repetidas": dict(l.strip().split("=") for _, l in lineas("repetidas.txt")),
         "guerras": dict(l.split("=", 1) for _, l in lineas("guerras.txt")),
-        "coordenadas": {}, "fuentes": {}, "lugares": {}, "articulos": {}, "referencias": {},
+        "coordenadas": {}, "fuentes": {}, "lugares": {}, "articulos": {},
     }
     for _, l in lineas("coordenadas.txt"):
         i, la, lo = l.split("|")
@@ -83,12 +83,6 @@ def leer(errores):
             errores.append(f"articulos.txt:{n}: línea mal formada")
             continue
         datos["articulos"][c[0]] = c
-    for n, l in lineas("referencias.txt"):
-        i, _, obras = l.partition("|")
-        if not obras.strip():
-            errores.append(f"referencias.txt:{n}: línea mal formada")
-            continue
-        datos["referencias"][i] = [o.strip() for o in obras.split(" ; ")]
     datos["de_wikipedia"] = {l.split("|")[0] for _, l in lineas("fichas-5-wikipedia.txt")}
     for i, c in fichas.items():
         if c[7].startswith("="):
@@ -142,7 +136,7 @@ def construir():
     ids = [x["id"] for x in catalogo["items"]
            if x["id"] not in datos["no"]
            and (x["id"] in fichas or (x["c"] == "acc" and TITULO.search(x["t"])))]
-    for origen in ("fichas", "repetidas", "coordenadas", "fuentes", "lugares", "articulos", "referencias"):
+    for origen in ("fichas", "repetidas", "coordenadas", "fuentes", "lugares", "articulos"):
         errores += [f"{origen}: no existe la ficha {i}" for i in datos[origen] if i not in items]
     errores += [f"no-son-batallas: no existe la ficha {i}" for i in datos["no"] if i not in items]
     errores += [f"repetidas: {a} apunta a {b}, que no vale" for a, b in repetidas.items()
@@ -200,8 +194,6 @@ def construir():
                 b["a"] = 1
             if articulo[4]:
                 b["t"] = articulo[4]
-        if i in datos["referencias"]:
-            b["q"] = datos["referencias"][i]
         if nota:
             b["l"] = nota
         if fuente:

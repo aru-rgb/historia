@@ -302,33 +302,5 @@
  "expansion-de-uruk": {
   "paginas": 11,
   "mb": 1.0
- },
- "enheduanna": {
-  "paginas": 10,
-  "mb": 1.1
- },
- "puabi": {
-  "paginas": 10,
-  "mb": 1.2
- },
- "meskalamdug": {
-  "paginas": 9,
-  "mb": 0.6
- },
- "cementerio-real-de-ur": {
-  "paginas": 11,
-  "mb": 1.0
- },
- "ishbi-erra": {
-  "paginas": 11,
-  "mb": 1.5
- },
- "ziusudra": {
-  "paginas": 9,
-  "mb": 0.9
- },
- "codigo-de-ur-nammu": {
-  "paginas": 10,
-  "mb": 1.1
  }
 }

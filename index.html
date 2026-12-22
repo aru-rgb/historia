@@ -243,6 +243,7 @@ a.ezban:hover>.zth img{transform:scale(1.04)}.ezban>.zth img{transition:transfor
 #pdfav{border:1px solid var(--gold);background:#0E1726;color:var(--ink);padding:0;width:min(460px,calc(100vw - 32px))}#pdfav::backdrop{background:rgba(5,9,15,.72)}
 #pdfav>div{padding:28px 28px 26px}#pdfav h2{font-size:24px;color:#fff;margin:0 0 14px}#pdfav p{margin:0 0 14px;color:var(--soft)}#pdfav .d{color:var(--gold);font-weight:600}#pdfav .btn{margin-top:6px}
 .rel{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.rel a{padding:6px 12px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}.rel a:hover{border-color:var(--gold)}
+#docrel .rel{margin-top:0}.relciv{margin:6px 0 0;color:var(--mute);font-size:16px}#docrel .prep{color:#BDB6A7}#docrel .rel i{font-style:normal;font-size:12px;color:#9A9384}
 .motto{font:italic 500 clamp(17px,2vw,22px)/1.5 Outfit,sans-serif;color:#F3ECDD;max-width:760px;margin:0 auto;text-shadow:0 2px 12px rgba(0,0,0,.8)}
 footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:72px;padding:28px max(4vw,16px);color:var(--mute);font-size:14px;text-align:center}
 .msg{font-size:14px;color:var(--soft);margin-top:10px;min-height:20px}
@@ -698,7 +699,6 @@ a.encc:hover,a.encc:focus-visible{transform:translateY(-4px);border-color:var(--
 .bat .mbar{margin-bottom:10px}.bat .btx{flex:1 1 200px;display:flex}.bat .btx input{flex:1;min-width:0;width:100%;box-sizing:border-box;border:1px solid rgba(245,196,81,.16);background:rgba(255,255,255,.035);color:var(--ink);padding:10px 16px;border-radius:999px;font:500 14.5px Inter,sans-serif}.bat .btx input:focus{outline:2px solid var(--gold);outline-offset:1px}.bat .mbar .geob{border-radius:999px}
 .bat .geog{height:calc(100vh - 312px)}@media(max-width:980px){.bat .qe-mapw{scroll-margin-top:12px}}.geoley i.bp-e,.geoley i.bp-a,.geoley i.bp-d{width:12px;height:12px;box-sizing:border-box;border-radius:50%;border:2px solid #fff;background:#F0613E}.geoley i.bp-a{border:2px dashed #FF9B80;background:none}.geoley i.bp-d{border:2.5px dotted #FF9B80;background:none}
 .btl{display:block;width:100%;padding:10px 0;border:0;border-top:1px solid rgba(255,255,255,.09);background:none;color:var(--ink);text-align:left;cursor:pointer}.btl b{font:600 15.5px/1.3 Outfit,sans-serif}.btl:hover b,.btl:focus-visible b{color:var(--gold)}.btl small{display:flex;flex-wrap:wrap;gap:2px 12px;margin-top:3px;font-size:12.5px;color:var(--mute)}#btm{margin-top:12px}#btm[hidden]{display:none}
-.btfu{margin:0;padding-left:18px;font-size:14px;line-height:1.5}.btfu li{margin-bottom:6px;overflow-wrap:anywhere}
 .btb{display:grid;grid-template-columns:1fr auto;gap:3px 10px;padding:10px 12px;margin-bottom:8px;border:1px solid rgba(255,255,255,.12);border-radius:12px;font-size:14px}.btb.g{border-color:rgba(245,196,81,.6)}.btb b{font:600 15.5px/1.3 Outfit,sans-serif}.btb em{font:600 12.5px Outfit,sans-serif;color:var(--gold)}.btb small{grid-column:1/-1;font-size:13px;color:#cfc6b2}
 .btw{padding:0;border:0;background:none;color:var(--gold);font:inherit;text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 .btt .r{position:relative;height:54px}.bth{position:absolute;left:8px;right:8px;top:0;height:32px;display:flex;align-items:flex-end;gap:1px}.bth i{flex:1;background:rgba(255,255,255,.16);border-radius:2px 2px 0 0}.bth i.on{background:rgba(240,97,62,.8)}
@@ -1134,6 +1134,36 @@ const I18N_T={
 "Has superado todas las batallas. Sin ninguna retirada conseguirías la insignia dorada.":["You have passed every battle. With no retreats you would earn the gold badge.","Has superat totes les batalles. Sense cap retirada aconseguiries la insígnia daurada.","Vous avez franchi toutes les batailles. Sans aucune retraite, vous obtiendriez l’insigne doré."],
 "Puedes volver a empezarla cuando quieras.":["You can start it again whenever you like.","Pots tornar a començar-la quan vulguis.","Vous pouvez la recommencer quand vous voulez."],
 "Has sufrido tres retiradas. Las preguntas cambiarán en el próximo intento.":["You have suffered three retreats. The questions will change on your next attempt.","Has patit tres retirades. Les preguntes canviaran en el pròxim intent.","Vous avez subi trois retraites. Les questions changeront à la prochaine tentative."],
+"en preparación":["in preparation","en preparació","en préparation"],
+"I dinastía de Lagash":["First Dynasty of Lagash","I dinastia de Lagaix","Ire dynastie de Lagash"],
+"II dinastía de Lagash":["Second Dynasty of Lagash","II dinastia de Lagaix","IIe dynastie de Lagash"],
+"Reyes de la III dinastía de Ur":["Kings of the Third Dynasty of Ur","Reis de la III dinastia d’Ur","Rois de la IIIe dynastie d’Ur"],
+"Batalla entre Mesilim y la frontera de Lagash y Umma":["Mesilim and the border between Lagash and Umma","Mesilim i la frontera entre Lagaix i Umma","Mesilim et la frontière entre Lagash et Umma"],
+"Batalla de Ur (Sargón)":["Battle of Ur (Sargon)","Batalla d’Ur (Sargon)","Bataille d’Ur (Sargon)"],
+"La frontera de Lagash y Umma":["The border of Lagash and Umma","La frontera de Lagaix i Umma","La frontière de Lagash et Umma"],
+"La falange de Lagash":["The phalanx of Lagash","La falange de Lagaix","La phalange de Lagash"],
+"Los ejércitos de las ciudades sumerias":["The armies of the Sumerian cities","Els exèrcits de les ciutats sumèries","Les armées des cités sumériennes"],
+"El ejército de la III dinastía de Ur":["The army of the Third Dynasty of Ur","L’exèrcit de la III dinastia d’Ur","L’armée de la IIIe dynastie d’Ur"],
+"El lancero sumerio":["The Sumerian spearman","El llancer sumeri","Le lancier sumérien"],
+"Las armas de Sumer":["The weapons of Sumer","Les armes de Sumer","Les armes de Sumer"],
+"Cascos, escudos y capas sumerios":["Sumerian helmets, shields and cloaks","Cascos, escuts i capes sumeris","Casques, boucliers et capes sumériens"],
+"El carro de guerra sumerio":["The Sumerian war wagon","El carro de guerra sumeri","Le char de guerre sumérien"],
+"Las murallas de Sumer":["The walls of Sumer","Les muralles de Sumer","Les murailles de Sumer"],
+"Los mandos militares de Ur III":["The military commanders of Ur III","Els comandaments militars d’Ur III","Les chefs militaires d’Ur III"],
+"El reclutamiento en Ur III":["Recruitment in Ur III","El reclutament a Ur III","Le recrutement à Ur III"],
+"La logística del ejército de Ur":["The logistics of the army of Ur","La logística de l’exèrcit d’Ur","La logistique de l’armée d’Ur"],
+"La frontera entre Lagash y Umma":["The border between Lagash and Umma","La frontera entre Lagaix i Umma","La frontière entre Lagash et Umma"],
+"El gobierno de la ciudad-estado sumeria":["The government of the Sumerian city-state","El govern de la ciutat estat sumèria","Le gouvernement de la cité-État sumérienne"],
+"La geopolítica de las ciudades sumerias":["The geopolitics of the Sumerian cities","La geopolítica de les ciutats sumèries","La géopolitique des cités sumériennes"],
+"La diplomacia de los reyes de Ur":["The diplomacy of the kings of Ur","La diplomàcia dels reis d’Ur","La diplomatie des rois d’Ur"],
+"El pacto de hermandad entre Lagash y Uruk":["The pact of brotherhood between Lagash and Uruk","El pacte de germanor entre Lagaix i Uruk","Le pacte de fraternité entre Lagash et Uruk"],
+"La casa de Bau en Girsu":["The household of Bau in Girsu","La casa de Bau a Girsu","La maison de Bau à Girsu"],
+"Las leyes de Ur-Nammu":["The laws of Ur-Nammu","Les lleis d’Ur-Nammu","Les lois d’Ur-Nammu"],
+"La administración del reino de Ur":["The administration of the kingdom of Ur","L’administració del regne d’Ur","L’administration du royaume d’Ur"],
+"La Lista real y el derecho a reinar":["The King List and the right to rule","La Llista reial i el dret a regnar","La Liste royale et le droit de régner"],
+"La expansión de la III dinastía de Ur":["The expansion of the Third Dynasty of Ur","L’expansió de la III dinastia d’Ur","L’expansion de la IIIe dynastie d’Ur"],
+"Todo lo relacionado":["Everything related","Tot el que hi està relacionat","Tout ce qui s’y rapporte"],
+"Mapa de batallas":["Map of battles","Mapa de batalles","Carte des batailles"],
 "Campaña":["Campaign","Campanya","Campagne"],
 "Juego de batallas":["Battle game","Joc de batalles","Jeu de batailles"],
 "Elige una campaña militar histórica y recórrela batalla a batalla. En cada una respondes 10 preguntas: si sabes suficiente avanzas y, si no, retrocedes.":["Choose a historical military campaign and follow it battle by battle. At each one you answer 10 questions: know enough and you advance; if not, you fall back.","Tria una campanya militar històrica i recorre-la batalla a batalla. A cada una respons 10 preguntes: si en saps prou avances i, si no, retrocedeixes.","Choisissez une campagne militaire historique et parcourez-la bataille par bataille. À chacune, vous répondez à 10 questions : si vous en savez assez, vous avancez ; sinon, vous reculez."],
@@ -1262,7 +1292,6 @@ const I18N_T={
 "La fuente lo cuenta de otro modo:":["The source tells it differently:","La font ho explica d'una altra manera:","La source le raconte autrement :"],
 "Fuente de bandos, mandos y resultado:":["Source for sides, commanders and result:","Font de bàndols, comandaments i resultat:","Source des camps, chefs et résultat :"],
 "Bandos, mandos y resultado: redacción propia, cotejada con":["Sides, commanders and result: written by HISTORIA, checked against","Bàndols, comandaments i resultat: redacció pròpia, contrastada amb","Camps, chefs et résultat : rédaction propre, comparée avec"],
-"Fuentes consultadas":["Sources consulted","Fonts consultades","Sources consultées"],
 "Más información:":["More information:","Més informació:","Plus d'informations :"],
 "Bandos, mandos y resultados contrastados con Wikipedia (CC BY-SA): cada ficha enlaza su artículo.":["Sides, commanders and results checked against Wikipedia (CC BY-SA): each entry links to its article.","Bàndols, comandaments i resultats contrastats amb Wikipedia (CC BY-SA): cada fitxa enllaça el seu article.","Camps, chefs et résultats vérifiés avec Wikipédia (CC BY-SA) : chaque fiche renvoie à son article."],
 "Bandos, mandos y resultado: redacción propia, pendiente de citar fuente a fuente.":["Sides, commanders and result: written by HISTORIA, individual sources still to be cited.","Bàndols, comandaments i resultat: redacció pròpia, pendent de citar font per font.","Camps, chefs et résultat : rédaction propre, sources à citer une par une."],
@@ -2463,6 +2492,36 @@ function epResumen(e){
 function mixW(h,k){const n=parseInt(h.slice(1),16),r=n>>16,g=n>>8&255,b=n&255,f=v=>Math.round(v+(255-v)*k).toString(16).padStart(2,"0");return "#"+f(r)+f(g)+f(b)}
 function tintDoc(body,C){body.querySelectorAll("section.hoja").forEach((h,i)=>{h.dataset.c=C.c;h.style.setProperty("--hc",C.d);h.style.setProperty("--h",HOJAS[i%HOJAS.length])})}
 const HOJAS=["#FBF7EC","#EDF4FB","#F3EEFA","#ECF7F0","#FCF0EA","#F1F1EC"];
+/* Bloque «Todo lo relacionado» bajo cada documento: todo lo de su civilización, por temas. La civilización sale de
+   niveles/civilizaciones.json y, si no está ahí, de los relacionados («r») del catálogo. Sin civilización conocida
+   queda el bloque de la época («otros»). */
+const relDot=c=>`<span class="dot" style="display:inline-block;background:${c};margin-right:6px"></span>`;
+const relA=r=>`<a href="#doc-${r.id}">${relDot(CATS[r.c].c)}${esc(r.t)}</a>`;
+const relJ=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null);
+async function docRel(it,otros){
+  const box=document.getElementById("docrel"),M=await relJ("niveles/civilizaciones.json")||{};if(!box.isConnected)return;
+  const civs=D.items.filter(x=>x.c==="civ"&&(M[x.id]||x.r)),tiene=x=>x.id===it.id||(M[x.id]||[]).includes(it.id)||(x.r||[]).includes(it.id);
+  const civ=civs.find(x=>x.id===it.id)||civs.find(x=>(M[x.id]||[]).includes(it.id))||civs.find(tiene);
+  if(!civ){box.innerHTML=otros;return}
+  const ids=new Set([civ.id,...(M[civ.id]||[]),...(civ.r||[])]),L=[...ids].map(i=>byId[i]).filter(Boolean),año=x=>x.y?x.y[0]:0;
+  const grupo=(n,c,X)=>X.length?`<div class="mrg"><h3><span class="dot" style="background:${c}"></span><span>${esc(n)}</span> <small>${X.length}</small></h3><div class="rel">${X.join("")}</div></div>`:"";
+  const enlace=(h,t,c,prep)=>`<a href="${h}"${prep?' class="prep"':""}>${relDot(c)}<span>${esc(t)}</span>${prep?" <i>en preparación</i>":""}</a>`;
+  box.innerHTML=`<h2 class="sec" style="font-size:26px;margin-top:40px">Todo lo relacionado</h2><p class="relciv">${esc(civ.t)}</p>${["civ","ciu","per","acc","din","rel"].map(c=>grupo(CATS[c].n,CATS[c].c,L.filter(x=>x.c===c&&x.id!==it.id).sort((a,b)=>año(a)-año(b)).map(x=>enlace("#doc-"+x.id,x.t,CATS[c].c,x.s!==2)))).join("")}<div id="docrelx"></div>`;
+  /* Lo que vive fuera de los documentos se pide al acercarse al final de la página: el archivo de batallas es grande. */
+  const extra=async()=>{
+    const [B,mil,pol,geo,cam]=await Promise.all(["batallas.json","militar.json","politica.json","geopolitica.json","campanas/indice.json"].map(relJ)),x=document.getElementById("docrelx");if(!x||!box.contains(x))return;
+    /* Una batalla es de la civilización si ya es uno de sus documentos o si lucha una de sus ciudades mientras existía. */
+    const ciu=new Set(L.filter(y=>y.c==="ciu").map(y=>y.tes||y.t)),enÉpoca=b=>b.y&&civ.y&&b.y[0]>=civ.y[0]&&b.y[0]<=civ.y[1];
+    const bat=B?Object.entries(B.batallas).filter(([k,b])=>byId[k]&&([k,...(b.o||[])].some(i=>ids.has(i))||(enÉpoca(byId[k])&&(b.b||[]).some(l=>(l[0]||[]).some(i=>ciu.has(B.civs[i])))))).map(([k])=>byId[k]).sort((a,b)=>año(a)-año(b)):[];
+    const docs=(j,h,c)=>(j?j.docs:[]).filter(d=>d.civ.includes(civ.id)).map(d=>enlace(`#${h}/${d.k}`,d.t,c,true)),R="#F0613E",G="#F5C451",A="#3B7BF0";
+    x.innerHTML=grupo("Árboles genealógicos","#22B37A",ARB.filter(T=>T.civ===civ.id).map(T=>enlace("#arboles/"+T.id,T.n,"#22B37A")))
+      +grupo("Mapa de batallas",R,bat.map(b=>enlace("#mapa/batallas/"+b.id,b.t,R)))
+      +grupo("Militar",R,docs(mil,"militar",R))
+      +grupo("Política y Geopolítica",A,[...(geo?geo.casos:[]).filter(c=>c.civ===civ.id).map(c=>enlace("#politica/atlas/"+c.id,"Geopolítica interactiva",A)),...docs(pol,"politica",A)])
+      +grupo("Campaña",G,(cam||[]).filter(c=>(c.civ||[]).includes(civ.id)).map(c=>enlace("#juegos/campana/"+c.id,c.titulo,G)));
+  };
+  const o=new IntersectionObserver(E=>{if(E.some(e=>e.isIntersecting)){o.disconnect();extra()}},{rootMargin:"1200px"});o.observe(document.getElementById("docrelx"));
+}
 async function doc(id){
   let anc=null;[id,anc]=id.split("@");const it=byId[id];if(!it)return home();
   const C=CATS[it.c],e=D.epochs[it.e];
@@ -2470,7 +2529,8 @@ async function doc(id){
   app.innerHTML=`<div class="doc" style="--cc:${C.c};--cd:${C.d}"><div class="side"><div class="cover"><div><div><div class="lab">HISTORIA</div><div style="font-size:12px;color:#fff;opacity:.8;margin-top:6px">${C.n.toUpperCase()}</div></div><div class="chip" id="cvchip" style="background:${C.c};width:64px;height:64px">${icon(it.c,34)}</div><div><h1>${esc(it.t)}</h1><div class="ln"></div></div><div><div class="lab">${esc(e.n.toUpperCase())}</div><div style="font-size:13px;color:#fff;opacity:.8;margin-top:4px">${it.f?esc(it.f):"Época: "+esc(e.d)}</div></div></div></div><nav class="toc" id="toc" hidden aria-label="Índice"></nav></div>
   <article class="page"><div class="hd"><span>${esc(it.t)}</span><span>${esc(e.n)} · ${C.n}</span></div><div class="bd" id="body"><p style="color:#6B655A">Cargando…</p></div></article></div>
   <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><a class="btn ghost" href="#epoca-${it.e+1}">← Volver a ${esc(e.n)}</a><button class="btn ghost docfav${favGet().has(it.id)?" on":""}" data-docfav="${it.id}">${STAR}${favGet().has(it.id)?"En favoritos":"Añadir a favoritos"}</button><button class="btn ghost" data-colec="${it.id}">Guardar en una colección</button><button class="btn" id="pdf" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Descargar PDF</span></button></div>
-  <h2 class="sec" style="font-size:26px;margin-top:40px">También en ${esc(e.n)}</h2><div class="rel">${rel.map(r=>`<a href="#doc-${r.id}"><span class="dot" style="display:inline-block;background:${CATS[r.c].c};margin-right:6px"></span>${esc(r.t)}</a>`).join("")}</div>`;
+  <div id="docrel"></div>`;
+  docRel(it,`<h2 class="sec" style="font-size:26px;margin-top:40px">También en ${esc(e.n)}</h2><div class="rel">${rel.map(relA).join("")}</div>`);
   const body=document.getElementById("body");
   if(it.s===2){
     try{const r=await fetch(docUrl(it.id));if(!r.ok)throw 0;body.innerHTML=await r.text();tintDoc(body,C);smart(body);Lector.abrir(it.id,body,{ancla:!!anc});Niveles.lectura(it,body,byId);setupPdf(it);if(anc){const t=[...body.querySelectorAll("h2,h3")].find(x=>mslug(x.dataset.es||x.textContent)===anc);if(t){setTimeout(()=>{Lector.ir(t,false);t.classList.add("flash")},80);setTimeout(()=>Lector.ir(t),900)}}}
@@ -3150,7 +3210,7 @@ async function batallas(arg){
     <h3>${t}</h3><p>${esc(o.b.l||x)}</p>
     <h3>Documentos</h3><p id="btd"><a href="#doc-${o.id}">Documento general →</a></p>
     ${o.b.o?`<p class="n"><span>También figura en el catálogo como:</span> ${o.b.o.map(a=>esc(byId[a].t)).join(", ")}</p>`:""}
-    <p class="n"><span>Fuente del lugar:</span> ${f?(f[0]==="Wikidata"?`<a href="https://www.wikidata.org/wiki/${f[1]}" target="_blank" rel="noopener">Wikidata</a>`:"CDB90"):"<span>catálogo de HISTORIA</span>"}</p>${o.b.s?`<p class="n"><span>${o.b.a?"Fuente de bandos, mandos y resultado:":o.c.length?"Bandos, mandos y resultado: redacción propia, cotejada con":"Más información:"}</span> <a href="https://${o.b.s[0]}.wikipedia.org/wiki/${encodeURIComponent(o.b.s[1].replace(/ /g,"_"))}" target="_blank" rel="noopener">Wikipedia, «${esc(o.b.s[1])}»</a></p>`:o.c.length&&!o.b.q?'<p class="n">Bandos, mandos y resultado: redacción propia, pendiente de citar fuente a fuente.</p>':""}${o.b.q?`<h3>Fuentes consultadas</h3><ul class="btfu">${o.b.q.map(t=>`<li>${esc(t)}</li>`).join("")}</ul>`:""}`;
+    <p class="n"><span>Fuente del lugar:</span> ${f?(f[0]==="Wikidata"?`<a href="https://www.wikidata.org/wiki/${f[1]}" target="_blank" rel="noopener">Wikidata</a>`:"CDB90"):"<span>catálogo de HISTORIA</span>"}</p>${o.b.s?`<p class="n"><span>${o.b.a?"Fuente de bandos, mandos y resultado:":o.c.length?"Bandos, mandos y resultado: redacción propia, cotejada con":"Más información:"}</span> <a href="https://${o.b.s[0]}.wikipedia.org/wiki/${encodeURIComponent(o.b.s[1].replace(/ /g,"_"))}" target="_blank" rel="noopener">Wikipedia, «${esc(o.b.s[1])}»</a></p>`:o.c.length?'<p class="n">Bandos, mandos y resultado: redacción propia, pendiente de citar fuente a fuente.</p>':""}`;
     $("btv").onclick=()=>{sel=null;url();panel();M.draw()};const w=$("btgw");if(w)w.onclick=()=>{limpia();F.w=o.w;sel=grupo=null;url();pone();filtra(1)};
     fetch("militar.json").then(r=>r.json()).then(m=>{const d=(m.docs||[]).find(d=>[].concat(d.ref||[]).includes(o.id));if(d&&sel===o&&$("btd"))$("btd").insertAdjacentHTML("beforeend",`<br><a href="#militar/${d.id}">Documento militar →</a>`)}).catch(()=>{})};
   const barras=()=>{const h=Array(NS).fill(0);BAT.L.forEach(o=>{if(pasa(o,1))h[Math.min(NS-1,Math.floor((o.y0-Y0)/PASO))]++});const m=Math.max(1,...h);$("bth").innerHTML=h.map((v,i)=>`<i class="${i>=F.a&&i<F.b?"on":""}" style="height:${v?Math.max(8,Math.sqrt(v/m)*100):0}%"></i>`).join("");
