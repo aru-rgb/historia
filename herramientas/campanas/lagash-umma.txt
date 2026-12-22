@@ -8,6 +8,11 @@ desde: Sigues la guerra desde Lagash, porque casi todos los textos que se conser
 civ: sumer
 doc: guerra-entre-lagash-y-umma
 encuadre: 45.2 47.0 31.1 32.0
+carta: 42.5 50 28.5 34.5 | 0.003 | 12
+rotulo: 31.95 45.55 | SUMER | region
+rotulo: 31.36 45.95 | Éufrates (cauce actual) | rio
+rotulo: 31.25 46.52 | Gharraf (cauce actual) | rio
+rotulo: 31.98 46.56 | Tigris (cauce actual) | rio
 ruta: orden
 notamapa: No se ha localizado ningún campo de batalla. La zona sombreada es la llanura disputada, de contorno desconocido. El recorrido solo une las etapas en orden: no es una marcha. Los ríos del fondo son los actuales: los antiguos seguían otro curso.
 zona: 31.61 46.03 0.13 | Gu-edena (zona aproximada)

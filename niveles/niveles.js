@@ -248,7 +248,7 @@ function pagina(byId) {
   <ul class="nv-n"><li>Un documento cuenta como leído cuando has recorrido casi todo su texto con tiempo suficiente para leerlo. Abrirlo o bajar deprisa hasta el final no suma.</li><li>Cada documento, civilización y campaña da su recompensa una sola vez.</li><li>Un acierto que ya te dio experiencia no vuelve a sumar hasta pasados 7 días.</li><li>La partida perfecta pide al menos 10 preguntas, sin fallos y sin aciertos repetidos.</li><li>Puedes perder experiencia al fallar, pero nunca bajas de rango.</li><li>En «¿Quién es?», la dificultad es la de cada territorio, y los de nivel Experto cuentan como Difícil.</li></ul>
   <h2 class="ty-h">Últimos movimientos</h2>${d.h.length ? `<ol class="nv-m">${d.h.slice(-30).reverse().map(m => `<li><b class="${m[1] < 0 ? "no" : "si"}" data-noi18n>${signo(m[1])} XP</b><span><span>${MOTIVO[m[3]]}</span> · ${que(m)}</span><time data-noi18n>${esc(new Date(m[2]).toLocaleDateString(idioma, {day: "numeric", month: "short", year: "numeric"}))}</time></li>`).join("")}</ol>` : '<div class="favempty"><p>Todavía no has ganado experiencia. Lee un documento o juega una partida en modo Puntuación.</p></div>'}
   <h2 class="ty-h">Animaciones</h2><label class="nv-a"><input type="checkbox" id="nvan"${d.sin ? "" : " checked"}><span>Mostrar animaciones al subir de rango</span></label>
-  <p class="bsub">Aún no hay cuentas: tu nivel y tu experiencia se guardan solo en este navegador.</p>`;
+  <p class="bsub">${window.Cuenta.nota("Aún no hay cuentas: tu nivel y tu experiencia se guardan solo en este navegador.")}</p>`;
 }
 function activar(app) { const c = app.querySelector("#nvan"); if (c) c.onchange = () => { const d = Datos.leer(); if (c.checked) delete d.sin; else d.sin = 1; Datos.poner(d); }; }
 

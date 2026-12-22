@@ -923,6 +923,7 @@ footer .frase .fat{font-style:italic;opacity:.85}
 <script src="niveles/niveles.js"></script>
 <link rel="stylesheet" href="logros/logros.css">
 <script src="logros/logros.js"></script>
+<script src="cuenta/cuenta.js"></script>
 <link rel="stylesheet" href="lotuyo/lotuyo.css">
 <script src="lotuyo/lotuyo.js"></script>
 <link rel="stylesheet" href="campana/campana.css">
@@ -2508,6 +2509,7 @@ async function setupPdf(it){
   try{PDFS||=await fetch("docs/pdf.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{})}catch(_){PDFS=null;return}
   const b=document.getElementById("pdf"),f=PDFS[it.id];if(!b||!f||!location.hash.startsWith("#doc-"+it.id))return;
   b.hidden=false;b.setAttribute("aria-haspopup","dialog");b.onclick=()=>pdfAviso(f);
+  if(Cuenta.activa)Cuenta.pdf(it.id).then(d=>{b.onclick=d}).catch(()=>{});
 }
 function pdfAviso(f){
   let d=document.getElementById("pdfav");
@@ -2975,12 +2977,15 @@ function qconfig(){
   paint();
 }
 /* mapa: base del mundo + fronteras del año + territorio resaltado */
-/* o (opcional, geopolítica): pinta(ctx,toS,path) dibuja en lugar del territorio del juego; toca(lon,lat,x,y) recibe los toques; kmax cambia el acercamiento máximo. */
+/* o (opcional, geopolítica): pinta(ctx,toS,path) dibuja en lugar del territorio del juego; toca(lon,lat,x,y) recibe los toques; kmax cambia el acercamiento máximo.
+   fondo(ctx,toS,{W,H,dpr}) sustituye al velo oscuro; relieve:false no dibuja las imágenes del terreno; caja [lon1,lon2,lat1,lat2] limita la vista. */
 function qMap(cv,o){
   const ctx=cv.getContext("2d"),T={},base=new Image();base.src="tiles/base.jpg";base.onload=()=>draw();
   const V={k:1,cx:.5,cy:.45};const KM=o&&o.kmax||60;let W=0,H=0,dpr=1,F=null,tgt=null,lab=null,fill="rgba(245,196,81,.55)",stroke="#F5C451";
   const ww=()=>W*V.k*Math.max(1,2*H/W);
-  const clamp=()=>{const w=ww(),h=w/2;V.k=Math.max(1,Math.min(KM,V.k));const hx=W/2/w,hy=H/2/h;V.cx=hx>=.5?.5:Math.max(hx,Math.min(1-hx,V.cx));V.cy=hy>=.5?.5:Math.max(hy,Math.min(1-hy,V.cy))};
+  const clamp=()=>{const C=o&&o.caja,b=Math.max(1,2*H/W);V.k=Math.max(1,C?360/(b*(C[1]-C[0])):1,C?360*H/(W*b*(C[3]-C[2])):1,Math.min(KM,V.k));const w=ww(),h=w/2,hx=W/2/w,hy=H/2/h;
+    if(C){V.cx=Math.max((C[0]+180)/360+hx,Math.min((C[1]+180)/360-hx,V.cx));V.cy=Math.max((90-C[3])/180+hy,Math.min((90-C[2])/180-hy,V.cy));return}
+    V.cx=hx>=.5?.5:Math.max(hx,Math.min(1-hx,V.cx));V.cy=hy>=.5?.5:Math.max(hy,Math.min(1-hy,V.cy))};
   const toS=(lon,lat)=>{const w=ww();return[((lon+180)/360-V.cx)*w+W/2,((90-lat)/180-V.cy)*w/2+H/2]};
   const toW=(sx,sy)=>{const w=ww();return[(sx-W/2)/w+V.cx,(sy-H/2)/(w/2)+V.cy]};
   const tile=(n,x,y)=>{const key=n+"/"+x+"_"+y;if(!T[key]){const im=new Image();im.onload=()=>{im.ok=1;draw()};im.src=`tiles/${n}/${x}_${y}.webp`;T[key]=im}return T[key]};
@@ -2988,12 +2993,13 @@ function qMap(cv,o){
   function draw(){
     ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle="#0a1420";ctx.fillRect(0,0,W,H);
     const w=ww(),h=w/2,[ox,oy]=toS(-180,90);
-    if(base.complete&&base.naturalWidth)ctx.drawImage(base,ox,oy,w,h);
-    if(w*dpr>2300){const n=Math.min(3,Math.max(1,Math.ceil(Math.log2(w*dpr/2048)))),cols=2**(n+1),rows=2**n,tw=w/cols;
+    const rel=!o||o.relieve!==false;
+    if(rel&&base.complete&&base.naturalWidth)ctx.drawImage(base,ox,oy,w,h);
+    if(rel&&w*dpr>2300){const n=Math.min(3,Math.max(1,Math.ceil(Math.log2(w*dpr/2048)))),cols=2**(n+1),rows=2**n,tw=w/cols;
       for(let x=0;x<cols;x++)for(let y=0;y<rows;y++){const sx=ox+x*tw,sy=oy+y*tw;if(sx>W||sy>H||sx+tw<0||sy+tw<0)continue;const im=tile(n,x,y);if(im.ok)ctx.drawImage(im,sx,sy,tw+.5,tw+.5)}}
-    if(o&&w*dpr>32768){const n=w*dpr>46000?5:4,cols=n===5?32:16,tw=w/cols;
+    if(o&&rel&&w*dpr>32768){const n=w*dpr>46000?5:4,cols=n===5?32:16,tw=w/cols;
       for(let x=Math.max(0,Math.floor(-ox/tw));x<cols&&ox+x*tw<W;x++)for(let y=Math.max(0,Math.floor(-oy/tw));y<cols/2&&oy+y*tw<H;y++){if(!TILAV[n].has(x+"_"+y))continue;const im=tile(n+"b",x,y);if(im.ok)ctx.drawImage(im,ox+x*tw,oy+y*tw,tw+.5,tw+.5)}}
-    ctx.fillStyle=o?"rgba(8,14,24,.5)":"rgba(8,14,24,.38)";ctx.fillRect(0,0,W,H);
+    if(o&&o.fondo)o.fondo(ctx,toS,{W,H,dpr});else{ctx.fillStyle=o?"rgba(8,14,24,.5)":"rgba(8,14,24,.38)";ctx.fillRect(0,0,W,H)}
     if(o){o.pinta(ctx,toS,path,{W,H,dpr});return}
     if(F){ctx.lineJoin="round";ctx.strokeStyle="rgba(255,255,255,.5)";ctx.lineWidth=.8;ctx.fillStyle="rgba(255,255,255,.07)";
       F.f.forEach(f=>{if(f===tgt)return;path(f.r);ctx.fill();ctx.stroke()});
