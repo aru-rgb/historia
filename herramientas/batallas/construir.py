@@ -23,6 +23,7 @@ TITULO = re.compile(
     r"saqueo|toma de|captura de|asalto|desembarco|bombardeo|ofensiva|operación|ataque|caída de|emboscada|"
     r"desastre|cerco|carga|incursión|levantamiento del sitio|defensa de)\b", re.I)
 PRECISION = {"exacta": "e", "aproximada": "a", "discutida": "d", "ninguna": "n"}
+DIA = re.compile(r"^\d{1,2} [a-z]{3}\w*\.? (?:de )?(\d{1,4})( a\. C\.)?$")
 KM_ACUERDO = 10  # dos fuentes a menos de esta distancia se consideran de acuerdo
 
 
@@ -62,7 +63,7 @@ def leer(errores):
         "no": {l.strip() for _, l in lineas("no-son-batallas.txt")},
         "repetidas": dict(l.strip().split("=") for _, l in lineas("repetidas.txt")),
         "guerras": dict(l.split("=", 1) for _, l in lineas("guerras.txt")),
-        "coordenadas": {}, "fuentes": {}, "lugares": {},
+        "coordenadas": {}, "fuentes": {}, "lugares": {}, "articulos": {},
     }
     for _, l in lineas("coordenadas.txt"):
         i, la, lo = l.split("|")
@@ -76,6 +77,13 @@ def leer(errores):
             errores.append(f"lugares-revisados.txt:{n}: línea mal formada")
             continue
         datos["lugares"][c[0]] = c
+    for n, l in lineas("articulos.txt"):
+        c = l.split("|")
+        if len(c) != 5 or c[1] not in ("es", "en") or not c[2]:
+            errores.append(f"articulos.txt:{n}: línea mal formada")
+            continue
+        datos["articulos"][c[0]] = c
+    datos["de_wikipedia"] = {l.split("|")[0] for _, l in lineas("fichas-5-wikipedia.txt")}
     for i, c in fichas.items():
         if c[7].startswith("="):
             datos["repetidas"][i] = c[7][1:]
@@ -120,10 +128,15 @@ def construir():
         catalogo = json.load(f)
     items = {x["id"]: x for x in catalogo["items"]}
     fichas, repetidas = datos["fichas"], datos["repetidas"]
+    # «9 ago. 378» se había leído como el año 9: el año es el último número.
+    for x in catalogo["items"]:
+        m = DIA.match(x.get("f") or "")
+        if m and x.get("y") and abs(x["y"][0]) <= 31:
+            x["y"] = [int(m[1]) * (-1 if m[2] else 1)] * 2
     ids = [x["id"] for x in catalogo["items"]
            if x["id"] not in datos["no"]
            and (x["id"] in fichas or (x["c"] == "acc" and TITULO.search(x["t"])))]
-    for origen in ("fichas", "repetidas", "coordenadas", "fuentes", "lugares"):
+    for origen in ("fichas", "repetidas", "coordenadas", "fuentes", "lugares", "articulos"):
         errores += [f"{origen}: no existe la ficha {i}" for i in datos[origen] if i not in items]
     errores += [f"no-son-batallas: no existe la ficha {i}" for i in datos["no"] if i not in items]
     errores += [f"repetidas: {a} apunta a {b}, que no vale" for a, b in repetidas.items()
@@ -164,7 +177,8 @@ def construir():
         b = {"p": precision}
         if g:
             b["g"] = x["g"]
-        guerra = c[1] if c else datos["guerras"].get(fuente["w"], "") if fuente else ""
+        articulo = datos["articulos"].get(i)
+        guerra = (c and c[1] or fuente and datos["guerras"].get(fuente["w"], "") or articulo and articulo[3])
         if guerra:
             b["w"] = indice(guerra, guerras, n_guerra)
         if c:
@@ -173,6 +187,13 @@ def construir():
                 b["r"] = int(c[6])
             if c[7]:
                 b["n"] = c[7]
+        if articulo:
+            # s: artículo de Wikipedia; a: los bandos salen de él (si no, la ficha es propia y está cotejada)
+            b["s"] = articulo[1:3]
+            if i in datos["de_wikipedia"]:
+                b["a"] = 1
+            if articulo[4]:
+                b["t"] = articulo[4]
         if nota:
             b["l"] = nota
         if fuente:
@@ -207,6 +228,7 @@ def main():
     cuenta = collections.Counter(v["p"] for v in b.values())
     print(f"{len(b)} batallas: {cuenta['e']} exactas, {cuenta['a']} aproximadas, {cuenta['d']} discutidas, "
           f"{cuenta['n']} sin marcador")
+    print(f"con artículo de Wikipedia {sum('s' in v for v in b.values())}")
     print(f"con bandos {sum('b' in v for v in b.values())}, con guerra {sum('w' in v for v in b.values())}, "
           f"con segunda fuente {sum('f' in v for v in b.values())}; {len(mapa['guerras'])} guerras, "
           f"{len(mapa['civs'])} bandos")

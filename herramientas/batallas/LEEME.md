@@ -14,6 +14,8 @@ el catálogo de `main` y vuelve a ejecutarlo.
 | Archivo | Qué contiene |
 |---|---|
 | `fichas-*.txt` | Guerra, bandos, mandos, vencedor y nota de cada batalla, escritos a mano. En la contemporánea, también fecha y lugar de las que no los tenían. |
+| `fichas-5-wikipedia.txt` | Lo mismo, sacado de la ficha del artículo de Wikipedia y revisado a mano (vencedores, emparejamientos y nombres). |
+| `articulos.txt` | Artículo de Wikipedia de cada batalla, su guerra y, si no hay vencedor claro o no coincide con nuestra ficha, el resultado que da. |
 | `repetidas.txt` | Fichas del catálogo que son la misma batalla. No se borran: se muestra una sola vez. |
 | `no-son-batallas.txt` | Fichas cuyo título parece de batalla y no lo es. |
 | `coordenadas.txt` | Coordenadas con las que se escribió cada ficha. |
@@ -42,7 +44,8 @@ más de 1,5 km y algunas más de 200 km. Aquí se recuperan los puntos originale
 
 ## Qué falta
 
-- Bandos, mandos y resultado de las fichas sin línea en `fichas-*.txt`, y la fuente concreta de cada una de las que sí la tienen:
-  están redactadas a partir de conocimiento general, y en unas 380 los bandos se compararon con Wikidata o CDB90.
-- Fuentes útiles que el entorno bloqueaba: Wikidata, Wikipedia y el Historical Conflict Event Dataset (CC0, doi:10.7910/DVN/6ZFC0V),
-  que da vencedor y vencido de miles de batallas.
+- Bandos, mandos y resultado de las batallas sin línea en `fichas-*.txt`, y la guerra de las que no la tienen.
+- Un artículo o libro de referencia para las fichas propias que no aparecen en `articulos.txt`. Las que sí aparecen se compararon con él:
+  si el resultado no coincide, la ficha lo dice.
+- Wikipedia es una fuente secundaria: para el documento de cada batalla hay que acudir a la bibliografía de su artículo.
+- El Historical Conflict Event Dataset (CC0, doi:10.7910/DVN/6ZFC0V) serviría para comprobar vencedores; Dataverse no respondía.
