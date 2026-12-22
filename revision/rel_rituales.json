@@ -80,5 +80,25 @@
   "coste_usd": 0.0811,
   "fecha": "2026-12-22T15:35:55Z",
   "kb": 481.4
+ },
+ "cantores-de-lamentos": {
+  "estado": "pendiente",
+  "titulo": "Cantores de lamentos",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/rel-rituales/cantores-de-lamentos.webp",
+  "mini": "img/rel-rituales/cantores-de-lamentos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "natural",
+  "prompt_sha": "35a60215c61e3fc5",
+  "coste_usd": 0.0793,
+  "fecha": "2026-12-22T15:36:46Z",
+  "kb": 545.7
  }
 }

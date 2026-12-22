@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 9.7313,
-   "imagenes": 139
+   "usd": 9.8106,
+   "imagenes": 140
   }
  },
  "historial": [
@@ -2897,6 +2897,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3672
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-22T15:36:46Z",
+   "perfil": "rel_rituales",
+   "id": "cantores-de-lamentos",
+   "usd": 0.0793,
+   "usage": {
+    "input_tokens": 801,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 801
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3312
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
