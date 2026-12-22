@@ -19,6 +19,28 @@ ESTILO = """
 """
 
 
+AVISO_IA = {
+    'mixto': 'Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.',
+    'hipotetico': 'Reconstrucción hipotética generada con IA, basada en indicios indirectos.',
+    None: 'Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.',
+}
+
+
+def figura_ia(fid, f, civ):
+    """Imagen de IA propia de los complementarios, con el mismo marcado que las del documento general."""
+    t, base = html.escape(f['titulo']), f'img/civ/{civ}/{fid}'
+    medidas = f'width="{f["ancho"]}" height="{f["alto"]}" loading="lazy" decoding="async"'
+    return (f'<figure class="ia" id="{fid}" style="--ar:{f["ancho"] / f["alto"]:.4f}"><details>'
+            f'<summary title="Ampliar imagen" aria-label="Ampliar imagen: {t}"><div class="ia-m"><div class="ia-l">'
+            f'<img src="{base}-1600.webp" srcset="{base}-640.webp 640w, {base}-1600.webp 1600w" '
+            f'sizes="(max-width: 960px) 100vw, 960px" {medidas} alt="{t}. {html.escape(f["pie"])}"></div></div>'
+            f'<span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="{t}">'
+            f'<div class="ia-m"><div class="ia-l"><img src="{base}-2048.webp" {medidas} alt=""></div></div></div></details>'
+            f'<figcaption><span class="ia-n">Figura 0.</span><b>{t}</b>. {html.escape(f["pie"])}'
+            f'<span class="ia-fu">Fuentes: {html.escape(f["fuentes"])}</span>'
+            f'<span class="ia-av">{AVISO_IA[f.get("documentacion")]}</span></figcaption></figure>')
+
+
 def leer(ruta):
     with open(ruta, encoding='utf-8') as f:
         return f.read()
@@ -30,8 +52,9 @@ def slug(t):
 
 
 class Documento:
-    def __init__(self, texto, catalogo, fotos, civ):
+    def __init__(self, texto, catalogo, fotos, civ, ia, imagenes=RAIZ):
         self.catalogo, self.fotos, self.fallos = catalogo, fotos, []
+        self.ia, self.civ, self.imagenes = ia, civ, imagenes
         self.datos, cuerpo = {}, texto
         cab, sep, resto = texto.partition('\n---\n')
         if sep:
@@ -84,7 +107,13 @@ class Documento:
                     f'aria-label="{t}"><div class="ia-m">{img}</div></div></details><figcaption><span class="ia-n">Figura {n}.'
                     f'</span><b>{t}</b>. {self.linea(pie or f["pie"])}<span class="ia-av ia-av-no">{html.escape(f["credito"])}'
                     f'</span></figcaption></figure>')
-        m = re.search(rf'<figure class="ia[^>]*id="{re.escape(fid)}".*?</figure>', self.origen, re.S)
+        origen = self.origen
+        if fid in self.ia:
+            origen = figura_ia(fid, self.ia[fid], self.civ)
+            for ancho in (640, 1600, 2048):
+                if not any(os.path.exists(os.path.join(r, f'img/civ/{self.civ}/{fid}-{ancho}.webp')) for r in (RAIZ, self.imagenes)):
+                    self.fallos.append(f'falta la imagen {fid}-{ancho}.webp')
+        m = re.search(rf'<figure class="ia[^>]*id="{re.escape(fid)}".*?</figure>', origen, re.S)
         if not m:
             self.fallos.append(f'no existe la figura {fid}')
             return ''
@@ -185,15 +214,18 @@ def main():
     ap.add_argument('--comprobar', action='store_true')
     ap.add_argument('--texto')
     ap.add_argument('--salida')
+    ap.add_argument('--figuras', help='JSON con las imágenes de los textos reservados; sus archivos van en img/ junto a él')
     a = ap.parse_args()
     ruta_cat = os.path.join(RAIZ, 'catalog.json')
     datos = json.loads(leer(ruta_cat))
     catalogo = {x['id']: x for x in datos['items']}
     fotos = json.loads(leer(os.path.join(AQUI, 'fotos.json')))
+    ia = json.loads(leer(os.path.join(AQUI, 'figuras_ia.json')))
     if a.texto:
         if not a.salida or os.path.realpath(a.salida).startswith(os.path.realpath(RAIZ) + os.sep):
             sys.exit('Los textos reservados se guardan fuera del repositorio, que es público: indica --salida.')
-        d = Documento(leer(a.texto), catalogo, fotos, a.civ)
+        reservadas = json.loads(leer(a.figuras)) if a.figuras else {}
+        d = Documento(leer(a.texto), catalogo, fotos, a.civ, {**ia, **reservadas}, os.path.dirname(a.figuras or a.texto))
         if d.fallos:
             sys.exit('\n'.join(d.fallos))
         with open(a.salida, 'w', encoding='utf-8') as f:
@@ -205,7 +237,7 @@ def main():
     for i in ids:
         if i not in catalogo:
             sys.exit(f'{i} no está en catalog.json')
-        d = Documento(leer(os.path.join(AQUI, 'textos', i + '.txt')), catalogo, fotos, a.civ)
+        d = Documento(leer(os.path.join(AQUI, 'textos', i + '.txt')), catalogo, fotos, a.civ, ia)
         ficha = catalogo[i]
         nuevo = dict(ficha, s=2)
         if 'resumen' in d.datos:

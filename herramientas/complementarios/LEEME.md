@@ -32,6 +32,7 @@ relacionados: sumer girsu umma
 | `!nota texto` | Nota |
 | `!caja Título` … `!fin` | Recuadro |
 | `!fig id [pie]` | Figura de Sumeria (`sumer-07`) o foto de `fotos.json` (`foto-gudea-b`) |
+| `!fig sumer-53` | Imagen de IA propia de estos documentos, descrita en `figuras_ia.json` |
 | `{fig id}` | Mención a una figura |
 | `**negrita**`, `*cursiva*` | |
 | `[texto](id)` | Enlace a otro documento; `arboles/lagash1` lleva a un árbol |
@@ -50,5 +51,7 @@ Los militares y políticos no se suben a este repositorio, que es público. Se m
 ```
 python3 herramientas/complementarios/construir.py --texto /ruta/privada/x.txt --salida /ruta/privada/x.html
 ```
+
+Si llevan imágenes propias, añade `--figuras /ruta/privada/figuras_ia.json`; los archivos van en `img/` junto a ese JSON.
 
 En ese modo se niega a escribir dentro del repositorio.
