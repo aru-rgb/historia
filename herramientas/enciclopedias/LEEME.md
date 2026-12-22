@@ -42,7 +42,7 @@ Si añades textos nuevos a la interfaz, ponlos también en `I18N_T` (index.html)
 `#politica/atlas` sale de `geopolitica.json`. Hay dos vistas:
 
 - **Casos** (`casos`), una civilización por etapas. Sumeria es el primero. `pasos` son las etapas, seguidas y sin huecos, con su encuadre `v` ([oeste, este, norte, sur]). `ciu` son las ciudades localizadas. `el` son los elementos.
-- **Mundo entero**: usa los 50 mapas de `quienes/`. Todas sus fronteras son aproximadas. `mundo.nombres` corrige los nombres que la fuente pone en fechas que no les tocan: `null` lo deja sin nombre y un texto lo cambia. Revísalo si se rehacen esos mapas.
+- **Mundo entero**: usa los 50 mapas de `quienes/`. Todas sus fronteras son aproximadas. Los nombres que la fuente pone en fechas que no les tocan se corrigen en `herramientas/quienes/correcciones.json`, con su motivo y su fuente (`null` lo deja sin nombre; un texto pone el de entonces). Después, `python3 herramientas/quienes/corregir_nombres.py` lo pasa al juego y a este mapa. Repítelo si se rehacen esos mapas.
 
 Cada elemento lleva `k` (capas en las que sale), `y` (años), `x` (una o dos frases), `fu` (fuente), `r` (fichas del catálogo) y `p`, la precisión del trazado:
 
