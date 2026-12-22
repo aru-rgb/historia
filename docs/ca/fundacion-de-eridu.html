@@ -1,0 +1,106 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Obertura">
+<span class="hb">Obertura</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Fitxa ràpida</h2>
+<p class="sm-lead">Tot cabia en una habitació de menys de tres metres de costat. Algú la va aixecar sobre sorra neta, amb maons fets a mà. Quan es va fer malbé, no la van enderrocar per oblidar-la: la van omplir i en van construir una altra a sobre. I una altra. I una altra, durant dos mil anys.</p>
+<div class="box"><dl class="sm-ficha"><dt>Data</dt><dd>c. 5400 aC; dates aproximades i en revisió</dd><dt>Lloc</dt><dd>Tell Abu Shahrain, Iraq</dd><dt>Protagonistes</dt><dd>Comunitats de la cultura d’El Obeid</dd><dt>Resultat</dt><dd>Un assentament estable i un edifici renovat durant mil·lennis</dd><dt>Excavadors</dt><dd>Fuad Safar i Seton Lloyd, 1946 – 1949</dd><dt>En la tradició</dt><dd>Primera ciutat on va baixar la reialesa</dd><dt>Documents escrits</dt><dd>Cap de l’època</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">En poques paraules</h2>
+<p>Ningú no va fundar Eridu en un dia. Unes famílies es van instal·lar en un lloc elevat entre aigües i van construir un petit edifici diferent de les cases. Els seus descendents el van refer una vegada i una altra, més gran i sobre una plataforma més alta. Mil cinc-cents anys abans de l’escriptura ja hi havia allà un centre que reunia molta gent.</p>
+<p class="nota">Això va passar a la prehistòria. No hi ha noms ni relats d’aleshores. Els textos sobre Eridu són de tres mil anys després.</p>
+<h2 data-es="Línea del tiempo" id="linea-del-tiempo">Línia del temps</h2>
+<ol class="lt"><li><b>c. 5400 aC</b>Primers murs sobre sorra.</li><li><b>c. 5300 – 5000 aC</b>Habitació quadrada d’uns 2,8 metres (nivell XVII).</li><li><b>c. 5000 – 4500 aC</b>Edifici d’uns 7 per 8 metres (nivell XV).</li><li><b>c. 4500 – 4000 aC</b>Primera plataforma (nivell XI); edifici de 18 per 11 metres (nivell VIII).</li><li><b>c. 4000 – 3800 aC</b>Edifici d’uns 22 per 9 metres (nivell VI).</li><li><b>c. 3800 – 3200 aC</b>Només queden les grans terrasses dels nivells V a I.</li></ol>
+</section>
+<section class="hoja" data-blk="Abans">
+<span class="hb">Abans</span>
+<h2 data-es="Un sur casi vacío" id="un-sur-casi-vacio">Un sud gairebé buit</h2>
+<p>Els primers agricultors vivien més al nord, on plovia prou. Al sud, la pluja no permetia cultivar sense reg. A canvi hi havia peixos, ocells, canyes i sòls molt fèrtils vora l’aigua. Els poblats més antics del sud poden estar enterrats sota metres de llim, així que Eridu és el principi que coneixem, no necessàriament el primer.</p>
+<figure class="ia" data-diseno="08 A · Paisajes · natural" id="sumer-01" style="--ar:1.7778"><details><summary aria-label="Amplia la imatge: Aiguamolls de la Baixa Mesopotàmia" title="Amplia la imatge"><div class="ia-m"><div class="ia-l"><img alt="Aiguamolls de la Baixa Mesopotàmia" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-01-1600.webp" srcset="img/civ/sumer/sumer-01-640.webp 640w, img/civ/sumer/sumer-01-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Aiguamolls de la Baixa Mesopotàmia" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-01-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Aiguamolls de la Baixa Mesopotàmia</b>. Els aiguamolls i els camps de la Baixa Mesopotàmia, entre el Tigris i l’Eufrates.<span class="ia-fu">Fonts: Adams, R. McC., Heartland of Cities (1981); estudis geoarqueològics de la Baixa Mesopotàmia.</span><span class="ia-av">Reconstrucció generada amb IA a partir de troballes i fonts de l’època.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="Protagonistes">
+<span class="hb">Protagonistes</span>
+<h2 data-es="Gente sin nombre" id="gente-sin-nombre">Gent sense nom</h2>
+<p>Coneixem les seves mans per la ceràmica, pintada amb línies i dibuixos foscos. Pescaven, criaven animals i cultivaven ordi. No tenien metall corrent ni escriptura. No sabem quina llengua parlaven, ni si se’ls pot anomenar sumeris.</p>
+</section>
+<section class="hoja" data-blk="El que va passar">
+<span class="hb">El que va passar</span>
+<h2 data-es="El primer cuarto" id="el-primer-cuarto">La primera cambra</h2>
+<p>Els nivells més baixos, XIX i XVIII, amb prou feines conserven restes de murs. Al XVII i al XVI ja hi apareix una habitació quadrada, amb un buit a la paret i un petit pedestal. No sembla una casa normal.</p>
+<h2 data-es="Dieciocho pisos de tiempo" id="dieciocho-pisos-de-tiempo">Divuit pisos de temps</h2>
+<table class="sm-tab"><thead><tr><th>Nivell</th><th>Data aproximada</th><th>Mida</th></tr></thead><tbody><tr><td>XVII</td><td>5300 – 5000 aC</td><td>2,8 × 2,8 m</td></tr><tr><td>XVI</td><td>5300 – 4500 aC</td><td>3,5 × 3,5 m</td></tr><tr><td>XV</td><td>5000 – 4500 aC</td><td>7,3 × 8,4 m</td></tr><tr><td>XI</td><td>4500 – 4000 aC</td><td>4,5 × 12,6 m</td></tr><tr><td>VIII</td><td>4500 – 4000 aC</td><td>18 × 11 m</td></tr><tr><td>VI</td><td>4000 – 3800 aC</td><td>22 × 9 m</td></tr></tbody></table>
+<p>Els murs es van fer més llargs i es van decorar amb entrants i sortints. En els nivells tardans hi ha un espai central allargat amb habitacions als costats. La mateixa planta tindran després els temples d’Uruk.</p>
+<figure class="ia" data-diseno="08 C · Paisajes · habitado" id="sumer-04" style="--ar:1.7778"><details><summary aria-label="Amplia la imatge: Un llogaret de l’època d’El Obeid (Eridu, c. 5000 aC)" title="Amplia la imatge"><div class="ia-m"><div class="ia-l"><img alt="Un llogaret de l’època d’El Obeid (Eridu, c. 5000 aC)" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-04-1600.webp" srcset="img/civ/sumer/sumer-04-640.webp 640w, img/civ/sumer/sumer-04-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Un llogaret de l’època d’El Obeid (Eridu, c. 5000 aC)" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-04-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Un llogaret de l’època d’El Obeid (Eridu, c. 5000 aC)</b>. Un llogaret de l’època d’El Obeid vora els aiguamolls d’Eridu, mil anys abans de les primeres ciutats.<span class="ia-fu">Fonts: Excavacions d’Eridu (Safar, Mustafa i Lloyd, 1981) i Tell el-Oueili.</span><span class="ia-av">Reconstrucció generada amb IA a partir de troballes i fonts de l’època.</span></figcaption></figure>
+<h2 data-es="Fuego y peces" id="fuego-y-peces">Foc i peixos</h2>
+<p>Sobre una de les plataformes de l’interior van quedar senyals de foc i moltes espines de peix. És un dels detalls més vius del jaciment, i un dels més discutits.</p>
+<div class="box"><h4>Es discuteix: eren temples?</h4>
+<p><b>Safar i Lloyd</b> van creure que sí. Hi van veure altars, taules d’ofrenes i una tradició que porta fins al temple d’Enki.</p>
+<p><b>Olivier Aurenche i Jean-Daniel Forest</b> van proposar una altra cosa: la plataforma seria una taula on es reunien els notables, i les espines, les restes dels seus àpats. Jean-Louis Huot va parlar de cases d’hostes o de reunió.</p>
+<p><b>Marcella Frangipane</b> recorda que els objectes de culte van poder ser de materials que no es conserven.</p>
+<p><b>El que no es discuteix</b> és que era un edifici especial, mantingut per la comunitat al mateix lloc durant segles.</p>
+</div>
+<figure class="ia" id="sumer-58" style="--ar:1.5000"><details><summary aria-label="Amplia la imatge: El gran edifici d’Eridu al final d’El Obeid" title="Amplia la imatge"><div class="ia-m"><div class="ia-l"><img alt="El gran edifici d’Eridu al final d’El Obeid" decoding="async" height="1280" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-58-1600.webp" srcset="img/civ/sumer/sumer-58-640.webp 640w, img/civ/sumer/sumer-58-1600.webp 1600w" width="1920"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="El gran edifici d’Eridu al final d’El Obeid" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1280" loading="lazy" src="img/civ/sumer/sumer-58-2048.webp" width="1920"/></div></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>El gran edifici d’Eridu al final d’El Obeid</b>. L’edifici dels nivells VII i VI d’Eridu, cap al 4000 aC.<span class="ia-fu">Fonts: Safar, Mustafa i Lloyd, Eridu (1981), citat a través d’altres estudis; Quenet i altres, «Archaeological Mission at Eridu: The 2022 Campaign» (Iraq 87, 2025).</span><span class="ia-av">Reconstrucció generada amb IA a partir de troballes i fonts de l’època.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="Després">
+<span class="hb">Després</span>
+<h2 data-es="De la aldea a la terraza" id="de-la-aldea-a-la-terraza">Del llogaret a la terrassa</h2>
+<p>Al final d’El Obeid, l’edifici dominava un poblat gran, amb un cementiri d’unes mil tombes. A l’època d’Uruk, les construccions antigues van quedar tancades dins d’una terrassa enorme. Tres mil anys després de la primera cambra, els reis d’Ur hi van posar a sobre un zigurat.</p>
+<h2 data-es="Cómo lo recordaron" id="como-lo-recordaron">Com ho van recordar</h2>
+<p>Un relat sumeri, molt trencat, explica que els déus van crear les ciutats i les van repartir. La primera, Eridu, va ser per a Nudimmud, un altre nom d’Enki. La Llista reial comença amb la mateixa ciutat i amb el seu rei Alulim. Cap sumeri no havia excavat sota el temple. Però sabien que res al seu país no era més vell.</p>
+</section>
+<section class="hoja" data-blk="Tancament">
+<span class="hb">Tancament</span>
+<h2 data-es="Mito y realidad" id="mito-y-realidad">Mite i realitat</h2>
+<ul><li><b>«Eridu va néixer ja com a ciutat.»</b> Va ser un llogaret durant molt de temps. La vida urbana va arribar després.</li><li><b>«Hi ha un temple dins d’un altre des del primer dia.»</b> Hi ha edificis superposats. Que els més antics fossin temples és una interpretació.</li><li><b>«Les dates són segures.»</b> Depenen de la ceràmica i de poques datacions. L’equip que excava des de 2022 està revisant també els nivells alts.</li></ul>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">On veure-ho avui</h2>
+<ul><li><b>Tell Abu Shahrain, Iraq:</b> el monticle. El sondeig profund no és a la vista.</li><li><b>Museu de l’Iraq, Bagdad:</b> ceràmica i objectes dels nivells d’El Obeid.</li></ul>
+<h2 data-es="Legado" id="legado">Llegat</h2>
+<p>Mantenir un lloc durant cent generacions, sense escriptura ni reis coneguts, exigeix acords i memòria. Abans que muralles o palaus, les ciutats del sud van tenir això: un lloc al qual tothom sentia que pertanyia.</p>
+<h2 data-es="Glosario" id="glosario">Glossari</h2>
+<ul><li><b>El Obeid:</b> cultura del sud de Mesopotàmia, c. 6500 – 4000 aC.</li><li><b>Nivell:</b> capa amb les restes d’una època. Els números més alts són els més antics.</li><li><b>Planta tripartida:</b> un espai central llarg amb habitacions a banda i banda.</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Documents relacionats</h2>
+<p><a href="#doc-eridu">Eridu</a> · <a href="#doc-primeros-templos-de-eridu">Primers temples d’Eridu</a> · <a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a> · <a href="#doc-sumer">Civilització sumèria</a></p>
+<h2 data-es="Fuentes" id="fuentes">Fonts</h2>
+<p><b>Consultades per a aquest document</b></p>
+<ul><li>Aytan, O. A. «Evaluation of the Use of Tripartite Buildings Built in the Ubaid Culture» (en turc). <i>OANNES</i> 6/1, 2024, amb les propostes d’Aurenche, Forest, Huot i Frangipane.</li><li>Quenet, P. et al. «Archaeological Mission at Eridu: The 2022 Campaign». <i>Iraq</i> 87, 2025.</li><li><i>El relat del Diluvi</i> (1.7.4) i <i>Llista reial sumèria</i> (2.1.1). The Electronic Text Corpus of Sumerian Literature, Universitat d’Oxford.</li><li>Viquipèdia en anglès, «Eridu», per a les mesures i dates de cada nivell.</li></ul>
+<p><b>Citades a través de les anteriors</b></p>
+<ul><li>Safar, F., Mustafa, M. A. i Lloyd, S. <i>Eridu</i>. Bagdad, 1981.</li></ul>
+</section>
