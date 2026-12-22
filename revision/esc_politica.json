@@ -80,5 +80,25 @@
   "coste_usd": 0.0479,
   "fecha": "2026-12-22T15:30:26Z",
   "kb": 686.5
+ },
+ "mensajeros-en-la-etapa": {
+  "estado": "pendiente",
+  "titulo": "Mensajeros del rey en una etapa del camino",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/esc-politica/mensajeros-en-la-etapa.webp",
+  "mini": "img/esc-politica/mensajeros-en-la-etapa-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "desde-el-fondo",
+  "prompt_sha": "c324a31b1289c69c",
+  "coste_usd": 0.0461,
+  "fecha": "2026-12-22T15:31:10Z",
+  "kb": 516.0
  }
 }
