@@ -1,0 +1,987 @@
+# Bandos, mandos y vencedor según el artículo de Wikipedia que figura en articulos.txt, revisados a mano.
+# id | guerra (vacía: la de articulos.txt) | bando 1 | mandos 1 | bando 2 | mandos 2 | vence | nota
+batalla-de-muye||Shang|Rey Zhou de Shang|Zhou|Rey Wu de Zhou + Lü Shang|2|
+batalla-de-dur-papsukkal||Asiria|Shamshiadad V|Babilonia + Elam + Arameos|Marduk-balassu-iqbi|1|
+batalla-de-xuge||Zheng|Zhuang de Zheng|Zhou + Chen + Cai + Wei (Reinos Combatientes)|Rey Huan de Zhou|1|
+asedio-de-laquis||Asiria|Senaquerib|Judá||1|
+batalla-de-halule||Babilonia + Elam + Persia + Media|Mushezib-Marduk + Aquémenes|Asiria|Senaquerib|2|
+batalla-de-changshao||Qi||Lu|Zhuang de Lu + Cao Gui|2|
+batalla-de-hisias||Esparta||Argos||2|
+saqueo-de-tebas||Asiria|Asurbanipal + Psamético I|Egipto|Tanutamani|1|
+batalla-del-ulai||Asiria|Asurbanipal|Elam|Temti-Humban-Inshushinak + Tammaritu|1|
+saqueo-de-susa||Asiria|Asurbanipal|Elam|Ummanaldasi|1|
+batalla-de-chengpu||Jin (Primaveras y Otoños) + Qi + Qin + Song|Hu Mao + Hu Yan + Xian Zhen + Xi Zhen + Xu Chen|Lu + Chu + Chen + Cai + Estado Shen + Estado Xi + Estado Wey|Ziyu + Zishang|1|
+batalla-de-xiao-yao||Qin|Baili Mengming + Xi Qi Shu + Bai Yibing|Jin (Primaveras y Otoños)|Xian Zhen|2|
+caida-de-assur||Media|Cyaxares|Asiria|Sin-shar-ishkun|1|
+batalla-de-harran-610-a-c||Media + Babilonia|Nabopolasar + Ciáxares|Asiria + Egipto|Ashur-uballit II + Necao II|1|
+asedio-de-harran-609-a-c||Egipto + Asiria|Ashur-uballit II + Necao II|Media + Babilonia|Ciáxares + Nabopolasar|2|
+batalla-de-hamat-605-a-c||Egipto|Necao II|Babilonia|Nabucodonosor II|2|
+batalla-de-bi||Chu + Estado Zeng|Rey Zhuang de Chu + Sunshu Ao + Zi Zhong + Zi Fan|Jin (Primaveras y Otoños)|Xun Linfu + Shi Hui + Zhao Shuo|1|
+asedio-de-jerusalen-de-587-a-c||Judá||Babilonia|Nabucodonosor II|2|
+asedio-de-tiro-por-nabucodonosor||Babilonia|Nabucodonosor II|Tiro|Itobaal III|1|
+batalla-del-halys||Lidia|Aliates|Media|Ciáxares + Astiages||
+batalla-de-yanling||Chu + Zheng + Yi oriental|Rey Gong de Chu + Bo Zhou Li + Zifan + Zichong + Zi Xin|Jin (Primaveras y Otoños) + Wei (Reinos Combatientes) + Qi|Dou Benhuang + Luan Shu + Shi Xie + Xi Qi + Xun Yan|2|
+batalla-de-pteria||Lidia|Creso|Persia|Ciro el Grande|0|
+batalla-de-timbra||Lidia + Arabia + Babilonia + Egipto|Creso + Artacamas + Aribaeus + Aragdus + Gabaedus|Persia|Ciro II el Grande + Arsames + Histaspes + Aglaitadas + Chrysantas|2|
+batalla-de-los-campeones||Esparta||Argos||1|
+toma-de-sardes-por-ciro||Lidia|Creso|Persia|Ciro el Grande + Harpago|2|
+batalla-de-alalia||Focea||Cartago + Etruscos|||
+batalla-de-opis||Persia|Ciro II el Grande + Gobrias|Babilonia|Nabonido|1|
+batalla-de-pelusio||Egipto + Caria + Jonios|Psamético III|Persia + Arabia + Polis griegas|Cambises II|2|
+batalla-de-silva-arsia||Roma|Lucio Junio Bruto + Publio Valerio Publícola|Tarquinia + Veyes|Tarquinio el Soberbio + Arrunte Tarquinio|1|
+batalla-de-boju||Wu (Primaveras y Otoños) + Cai + Estado Tang|Rey Helü de Wu + Sun Tzu + Wu Zixu + Fugai|Chu|Nang Wa + Shen Yin Shu|1|
+asedio-de-naxos-499-a-c||Naxos||Persia + Mileto|Megabates + Aristágoras|1|
+batalla-de-efeso-498-a-c||Persia|Artafernes|Jonios + Atenas + Eretria|Charopinos + Hermophantos + Eualcides|1|
+batalla-del-lago-regilo||Roma|Aulo Postumio Albo Regilense + Tito Ebucio Helva + Tito Verginio Tricosto Celiomontano + Tito Herminio Aquilino + Marco Valerio Publícola|Liga Latina|Octavio Mamilio + Sexto Tarquinio + Lucio Tarquinio + Tito Tarquinio|1|
+batalla-de-sepea||Esparta|Cleomenes I|Argos||1|
+saqueo-de-eretria||Eretria||Persia|Datis + Artafernes|2|
+batalla-del-cremera||Roma|Céson Fabio Vibulano|Veyes||2|
+batalla-de-cumas-474-a-c||Siracusa + Cumas|Hierón I|Etruscos||1|
+batalla-del-monte-algido||Roma|Cincinato + Lucio Minucio Esquilino Augurino|Ecuos|Graco Clelio|1|
+batalla-de-enofita||Atenas|Mirónides|Beocia||1|
+batalla-de-tanagra||Atenas|Mirónides|Esparta|Nicomedes de Esparta|2|
+batalla-de-jinyang||Wei + Han|Zhi Bo Yao + Huang de Wei + Kang de Han|Zhao|Xiang de Zhao|2|
+batalla-de-coronea-447-a-c||Beocia|Sparton|Liga de Delos|Tólmides|1|
+batalla-de-sibota||Corcira + Atenas|Milcíades + Esímides + Euríbato + Lacedemonio + Diótimo|Corinto|Jenóclides|0|
+asedio-de-platea||Platea|Eupompides|Esparta + Tebas (Grecia)|Arquidamo II|2|
+batalla-de-idomene||Atenas|Demóstenes|Ambracia||1|
+batalla-de-olpas||Atenas + Anfiloquía + Acarnania|Demóstenes|Esparta + Ambracia|Euríloco + Menedaios|1|
+batalla-de-cinosema||Atenas|Trasilo + Trasíbulo|Esparta|Míndaro|1|
+asedio-de-veyes||Roma|Marco Furio Camilo|Veyes||1|
+saqueo-de-agrigento-406-a-c||Agrigento + Siracusa|Dafneo + Dexipo|Cartago|Aníbal Magón + Himilcón Hannón|2|
+batalla-de-file||Atenas|Trasíbulo|Esparta|Callibius|1|
+asedio-de-motia||Syracuse, Italy|Dionisio I de Siracusa + Leptines de Siracusa|Cartago|Himilcón II de Cartago|1|
+asedio-de-siracusa-397-a-c||Siracusa + Griegos de Sicilia|Dionisio I de Siracusa + Leptines de Siracusa|Cartago|Himilcón + Magón|1|
+batalla-de-catana-397-a-c||Siracusa + Griegos de Sicilia|Leptines de Siracusa|Cartago|Magón|2|
+batalla-de-sardes-395-a-c||Esparta|Agesilao II|Persia|Tisafernes|1|
+batalla-del-alia||Roma|Quinto Sulpicio Longo + Quinto Servilio Fidenas + Publio Cornelio Maluginense + Cesón Fabio Ambusto + Numerio Fabio Ambusto|Senones|Breno|2|
+saqueo-galo-de-roma||Senones|Breno|Roma|Marco Furio Camilo + Marco Manlio Capitolino + Quinto Sulpicio Longo|2|
+batalla-de-naxos-376-a-c||Atenas|Cabrias|Esparta||1|
+batalla-de-tegira||Tebas (Grecia)|Pelópidas|Esparta|Gorgoleon + Teopompo|1|
+batalla-de-cinoscefalas-364-a-c||Tebas (Grecia)|Pelópidas|Tesalia|Alejandro de Feras|0|
+batalla-de-guiling||Qi + Zhao|Tian Ji + Sun Bin|Wei (Reinos Combatientes)|Pang Juan|1|
+batalla-del-campo-de-azafran||Macedonia + Liga Tesalia|Filipo II|Fócida + Atenas|Onomarco + Cares de Atenas|1|
+toma-de-olinto-por-filipo||Macedonia|Filipo II de Macedonia + Hipponicus|Olinto|Lasthenes + Euthycrates|1|
+batalla-de-pelusio-343-a-c||Persia|Artajerjes III Oco|Egipto|Nectanebo II|1|
+batalla-de-suessula||Roma|Marco Valerio Máximo Corvo|Samnio||1|
+batalla-de-maling||Qi|Sun Bin + Tian Ji|Wei (Reinos Combatientes)|Pang Juan|1|
+batalla-del-crimiso||Siracusa|Timoleón|Cartago|Asdrúbal + Amílcar|1|
+asedio-de-perinto||Macedonia|Filipo II de Macedonia|Persia + Atenas|Artajerjes III Oco + Cares de Atenas|2|
+batalla-de-trifanum||Roma|Tito Manlio Imperioso Torcuato|Latinos||1|
+batalla-del-vesubio-340-a-c||Roma|Publio Decio Mus + Tito Manlio Imperioso Torcuato|Liga Latina||1|
+asedio-de-halicarnaso||Macedonia|Alejandro Magno|Persia + Mercenarios griegos|Memnón de Rodas + Orontobates|1|
+asedio-de-mileto-334-a-c||Macedonia|Alejandro Magno + Nicanor|Mercenarios griegos|Hegesístrato|1|
+asedio-de-gaza-332-a-c||Macedonia|Alejandro Magno|Ciudadanos de Gaza + Mercenarios árabes|Batis|1|
+batalla-del-jaxartes||Macedonia|Alejandro Magno|Sacas|Satraces|1|
+asedio-de-la-roca-sogdiana||Macedonia|Alejandro Magno|Sogdiana|Ariamaces|1|
+batalla-de-imbrinium||Roma|Lucio Papirio Cursor + Quinto Fabio Máximo Ruliano|Samnitas||1|
+batalla-de-amorgos||Atenas|Euetion|Macedonia|Clito el Blanco|2|
+batalla-del-helesponto-321-a-c||Macedonia|Eumenes de Cardia|Pérdicas|Crátero + Neoptólemo|1|
+batalla-de-orcinia||Facción anti-Pérdicas||Facción pro-Pérdicas|Eumenes de Cardia|1|
+batalla-de-paraitacene||Antigónidas|Antígono + Pitón|Eumenes de Cardia|Eumenes|0|
+batalla-de-gabiene||Antigónidas||Eumenes de Cardia||1|
+batalla-de-lautulae||Roma|Quinto Fabio Máximo Ruliano|Samnitas|Cayo Poncio|2|
+batalla-de-gaza-312-a-c||Egipto ptolemaico + Seléucidas|Ptolomeo I + Seleuco I Nicátor|Antigónidas|Demetrio I de Macedonia + Pitón + Nearco + Andrónico de Olinto|1|
+asedio-de-rodas||Antigónidas|Demetrio I de Macedonia|Rodas + Egipto ptolemaico + Imperio seléucida|Ares||
+batalla-de-bovianum||Roma|Curvo Petino + Lucio Postumio Megelo|Samnitas|Estacio Gelio|1|
+batalla-de-chuisha||Qi + Wei + Han + Qin|Kuang Zhang + Gongsun Xi + Bao Yuan|Chu|Tang Mei|2|
+batalla-de-sentino||Roma + Lucanos + Campania + Marsos + Pelignos + Vestinos + Marrucinos + Liga Latina|Publio Decio Mus + Quinto Fabio Máximo Ruliano|Samnitas + Senones + Etruscos + Umbrios|Gelio Egnatio|1|
+batalla-de-sentino-prologo-camerino||Roma|Lucio Cornelio Escipión Barbato|Samnio|Gellius Egnatius|2|
+batalla-de-aquilonia||Roma|Lucio Papirio Cursor|Samnitas||1|
+batalla-de-yique||Qin|Bai Qi|Han + Wei|Gongsun Xi|1|
+batalla-de-arretium||Roma|Lucio Cecilio Metelo Denter|Senones + Boyos|Britomaro|2|
+batalla-del-lago-vadimon||Roma|Publio Cornelio Dolabela|Etruscos + Galos||1|
+batalla-de-populonia||Roma|Quinto Emilio Papo|Etruscos||1|
+batalla-de-heraclea||Roma|Publio Valerio Levino|Epiro + Magna Grecia|Pirro de Epiro|2|
+batalla-de-asculo||Roma|Publio Decio Mus|Epiro + Magna Grecia|Pirro de Epiro|2|
+batalla-de-lisimaquia||Macedonia|Antígono II Gonatas|Celtas|Ceretrio|1|
+asedio-de-lilibeo-por-pirro||Cartago||Epiro|Pirro de Epiro|1|
+batalla-del-estrecho-de-mesina||Cartago||Epiro|Pirro de Epiro|1|
+batalla-de-los-elefantes||Imperio seléucida|Antíoco I Sóter|Gálatas|Leonorio + Luturio|1|
+asedio-de-esparta-272-a-c||Esparta + Macedonia|Areo I + Acrótato|Epiro + Imperio seléucida|Pirro de Epiro|1|
+batalla-de-argos-272-a-c||Epiro|Pirro de Epiro + Héleno + Aristeas de Argos|Argos + Antigónidas + Esparta|Antígono II Gónatas + Areo I + Aristippus de Argos|2|
+batalla-de-mesina-264-a-c||Roma|Apio Claudio Cáudex + Manio Otacilio Craso + Manio Valerio Máximo Mesala|Cartago + Siracusa|Hierón II|1|
+batalla-de-agrigento-262-a-c||Cartago|Aníbal Giscón + Hannón|Roma|Lucio Postumio Megelo + Quinto Mamilio Vítulo|2|
+batalla-de-cos||Macedonia|Antígono II Gónatas|Egipto ptolemaico|Ptolomeo II|1|
+batalla-de-las-islas-lipari||Cartago|Aníbal Giscón + Boodes|Roma|Cneo Cornelio Escipión Asina|1|
+batalla-de-mylae||Roma|Cayo Duilio|Cartago|Aníbal Giscón|1|
+batalla-de-sulci||Cartago|Aníbal Giscón|Roma|Cayo Sulpicio Patérculo|2|
+batalla-de-tindaris||Cartago|Amílcar|Roma|Cayo Atilio Régulo Serrano|2|
+batalla-de-ecnomo||Roma|Marco Atilio Régulo + Lucio Manlio Vulsón Longo|Cartago|Amílcar + Hannón el Grande|1|
+batalla-de-adys||Cartago|Asdrúbal Hannón + Bostar + Amílcar|Roma|Marco Atilio Régulo|2|
+batalla-del-bagradas-255-a-c||Roma|Marco Atilio Régulo|Cartago|Jantipo|2|
+batalla-de-panormo||Roma|Lucio Cecilio Metelo|Cartago|Asdrúbal Hannón|1|
+asedio-de-lilibeo||Roma|Cayo Atilio Régulo + Lucio Manlio Vulsón Longo|Cartago|Himilcón|2|
+batalla-de-drepano||Roma|Publio Claudio Pulcro|Cartago|Aderbal|2|
+batalla-de-andros||Antigónidas + Macedonia|Antígono II Gónatas|Egipto ptolemaico|Sophron de Ephesus + Ptolemy Andromachou|1|
+batalla-de-las-islas-egadas||Roma|Cayo Lutacio Cátulo|Cartago|Hannón el Grande|1|
+batalla-del-rio-bagradas-240-a-c||Cartago|Amílcar Barca|Bereberes|Spendios|1|
+batalla-de-ancira-hierax||Imperio seléucida|Seleuco II Calinico|Ponto + Gálatas|Antíoco Hierax + Mitrídates II del Ponto|2|
+batalla-de-la-sierra-mercenarios||Cartago + Numidia|Amílcar Barca + Naravas|Libios|Autarito + Spendios + Zarza el Africano|1|
+batalla-de-paxos||Iliria + Acarnania|Teuta de Iliria|Corcira + Liga Aquea + Liga Etolia|Marcos de Cerinea|1|
+batalla-de-ladocea||Liga Aquea|Arato de Sición + Lidíadas de Megalópolis|Esparta|Cleómenes III|2|
+batalla-de-telamon||Roma|Lucio Emilio Papo + Cayo Atilio Régulo|Galos + Ínsubres + Boyos + Tauriscios + Gesatas|Concolitano + Aneroëstes|1|
+batalla-de-clastidium||Roma|Marco Claudio Marcelo|Gesatas + Ínsubres|Viridómaros|1|
+batalla-de-selasia||Liga Aquea + Macedonia|Antígono III de Macedonia + Arato de Sición|Esparta|Cleómenes III|1|
+asedio-de-sagunto||Cartago|Aníbal|Sagunto||1|
+batalla-de-cissa||Cartago|Hannón|Roma|Cneo Cornelio Escipión Calvo|2|
+batalla-de-lilibeo-218-a-c||Roma|Marco Emilio Lépido|Cartago||1|
+batalla-de-ager-falernus||Cartago|Aníbal|Roma|Quinto Fabio Máximo|1|
+batalla-de-geronium||Cartago|Aníbal Barca|Roma|Quinto Fabio Máximo + Marco Minucio Rufo|1|
+batalla-del-ebro-217-a-c||Cartago|Himilcón|Roma|Cneo Cornelio Escipión Calvo|2|
+batalla-de-la-silva-litana||Boyos||Roma + Cenómanos|Lucio Postumio Albino|1|
+batalla-de-nola||Cartago|Aníbal|Roma|Marco Claudio Marcelo|2|
+batalla-de-decimomannu||Roma|Tito Manlio Torcuato|Cartago|Asdrúbal el Calvo + Hampsicora|1|
+batalla-de-dertosa||Roma|Publio Cornelio Escipión + Cneo Cornelio Escipión Calvo|Cartago|Asdrúbal Barca|1|
+asedio-de-siracusa-214-212-a-c||Siracusa|Epícides|Roma|Marco Claudio Marcelo|2|
+batalla-de-beneventum-214-a-c||Cartago|Hannón el Viejo|Roma|Tiberio Sempronio Graco|2|
+batalla-de-herdonia||Cartago|Aníbal|Roma|Cneo Fulvio Flaco|1|
+batalla-de-silaro||Cartago|Aníbal|Roma|Marco Centenio Pénula|1|
+toma-de-tarento-por-anibal||Cartago|Aníbal|Roma|Marco Livio|1|
+batalla-de-numistro||Cartago|Aníbal|Roma|Marco Claudio Marcelo|1|
+batalla-de-canusium||Cartago|Aníbal|Roma|Marco Claudio Marcelo|0|
+batalla-de-cartagena-de-209-a-c||Cartago|Magón|Roma|Escipión el Africano|2|
+asedio-de-bactra-208-206-a-c||Imperio seléucida|Antíoco III el Grande|Reino grecobactriano|Eutidemo I|1|
+batalla-del-arius||Imperio seléucida|Antíoco III el Grande + Panétolo|Reino grecobactriano|Eutidemo I|1|
+batalla-de-grumentum||Cartago|Aníbal|Roma|Cayo Claudio Nerón|0|
+batalla-de-julu||Chu|Xiang Yu + Ying Bu + Zhongli Mo|Qin|Zhang Han + Sima Xin + Dong Yi + Wang Li + She Jian|1|
+batalla-de-mantinea-207-a-c||Esparta|Macánidas|Liga Aquea|Filopemen|2|
+batalla-de-carmona||Roma|Escipión el Africano + Lucius Marcius Septimus + Marco Junio Silano|Cartago|Asdrúbal Giscón + Magón Barca + Masinisa|1|
+batalla-de-pengcheng||Chu|Xiang Yu|Han|Liu Bang|1|
+batalla-de-crotona-204-a-c||Roma|Publio Licinio Craso Dives + Publio Sempronio Tuditano|Cartago|Aníbal|0|
+batalla-de-jingxing||Han|Han Xin|Zhao|Zhao Xie + Chen Yu|1|
+batalla-de-cirta-203-a-c||Masesilos|Sifax|Roma + Numidia|Masinisa + Cayo Lelio|2|
+batalla-de-insubria||Roma|Publio Quintilio Varo + Marco Cornelio Cetego|Cartago|Magón Barca|1|
+batalla-de-los-grandes-campos||Cartago + Numidia|Asdrúbal Giscón + Sifax|Roma|Escipión el Africano + Cayo Lelio + Masinisa|2|
+batalla-de-utica||Cartago|Asdrúbal Giscón + Sifax|Roma|Escipión el Africano|2|
+batalla-del-rio-wei-203-a-c||Han|Han Xin|Qi + Chu|Tian Guang + Long Ju|1|
+batalla-de-lade-201-a-c||Macedonia|Filipo V de Macedonia|Rodas|Cleoneo|1|
+batalla-de-quios-201-a-c||Macedonia|Filipo V de Macedonia|Rodas + Pérgamo + Bizancio + Cícico|Atalo I + Teofilisco|2|
+batalla-de-baideng||Xiongnu|Modu Chanyu|Han|Emperador Gaozu de Han|1|
+batalla-de-cremona-200-a-c||Roma|Lucio Furio Purpúreo|Celtas + Boyos + Cenómanos + Ínsubres + Ligures + Ilvates + Celines|Amílcar|1|
+batalla-del-aoo||Roma|Tito Quincio Flaminino|Macedonia|Filipo V de Macedonia|1|
+batalla-de-iliturgi-196-a-c||Roma|Marco Helvio Blasión|Celtíberos||1|
+batalla-de-emporiae||Roma|Catón el Viejo|Rebeldes hispanos||1|
+batalla-del-gytheion||Roma + Liga Aquea + Rodas + Pérgamo + Macedonia|Tito Quincio Flaminino + Eumenes II|Esparta|Dexagóridas + Gorgopas|1|
+batalla-de-mutina-193-a-c||Roma|Lucio Cornelio Mérula|Boyos||1|
+batalla-de-corico||Roma + Pérgamo + Cartago|Cayo Livio Salinator + Eumenes II|Imperio seléucida|Polixénidas|1|
+batalla-de-las-termopilas-191-a-c||Roma|Manio Acilio Glabrión|Imperio seléucida + Liga Etolia|Antíoco III el Grande|1|
+batalla-de-eurimedonte-190-a-c||Roma + Rodas|Eudamo|Imperio seléucida|Aníbal|1|
+batalla-de-mioneso||Roma + Rodas|Lucio Emilio Régilo|Imperio seléucida|Polixénidas|1|
+batalla-del-monte-olimpo-galatas||Roma + Pérgamo|Cneo Manlio Vulsón + Átalo II|Gálatas||1|
+batalla-de-callinicus||Macedonia + Reino odrisio|Perseo de Macedonia + Cotys IV|Roma + Pérgamo + Tesalia|Publio Licinio Craso + Eumenes II|1|
+batalla-de-vijitapura||Anuradhapura + Ruhuna|Dutthagamani + Sadda Tissa + Suranimala|Chola|Elara + Bhalluka + Damila Giriya + Digahabaya + Dighajantu|1|
+asedio-de-segeda||Roma|Quinto Fulvio Nobilior|Belos + Titos + Arévacos|Caro de Segeda||
+batalla-de-tribola||Roma||Lusitanos|Viriato|2|
+batalla-de-escarfea||Roma|Quinto Cecilio Metelo Macedónico|Liga Aquea|Critolao de Megalópolis|1|
+saqueo-de-corinto||Corinto|Dieo|Roma|Lucio Mumio|2|
+sitio-de-numancia||Roma|Escipión Emiliano + Jugurta + Quinto Fabio Máximo Emiliano|Celtíberos|Avarus + Retógenes el Caraunio|1|
+batalla-de-mayi||Xiongnu|Junchen|Han|Wu de Han + Wang Hui + Han Anguo + Li Xi + Li Guang||
+batalla-de-vindalium||Roma|Quinto Fabio Máximo Alobrógico|Alóbroges||1|
+batalla-del-isere||Roma|Quinto Fabio Máximo Alobrógico + Cneo Domicio Enobarbo|Alóbroges + Arvernos + Salios (ligures)|Bituitus|1|
+batalla-de-mobei||Xiongnu|Ichise Chanyu + Zhao Xin|Han|Wei Qing + Huo Qubing + Cao Xiang + Li Guang + Gongsun He|2|
+batalla-de-noreia||Roma|Cneo Papirio Carbón|Cimbrios + Teutones|Boiorix + Teutobod|2|
+batalla-de-muthul||Roma|Quinto Cecilio Metelo el Numídico + Cayo Mario|Numidia|Jugurta + Bomílcar|1|
+asedio-de-thala||Roma|Quinto Cecilio Metelo Numídico|Numidia||1|
+batalla-de-burdigala||Roma|Lucio Casio Longino + Lucio Calpurnio Pisón Cesonino + Cayo Popilio Lenas|Cimbrios + Teutones + Volcas + Tigurinos|Divicón|2|
+batalla-de-cirta||Numidia + Mauritania|Jugurta + Boco I|Roma|Cayo Mario + Sila|2|
+batalla-de-asofon||Macabeos|Alejandro Janneo|Egipto ptolemaico|Ptolemy IX Lathyros|2|
+batalla-del-tolenus||Roma|Publio Rutilio Lupo + Cayo Mario|Itálicos rebeldes|Publio Vetio Escatón|2|
+asedio-de-asculum||Roma|Pompeius Strabo + Sexto Julio César + Gaius Baebius|Itálicos rebeldes|Gaius Judacilius|1|
+batalla-de-fucino||Roma|Lucio Porcio Catón|Marsos||2|
+batalla-del-rio-amnias||Reino de Bitinia|Nicomedes IV de Bitinia|Ponto|Arquelao|2|
+asedio-de-rodas-88-a-c||Rodas|Lucius Cassius + Demagoras|Ponto|Mitrídates VI|1|
+asedio-de-atenas-por-sila||Roma|Lucio Cornelio Sila|Atenas|Aristion|1|
+batalla-de-queronea-86-a-c||Roma|Lucio Cornelio Sila + Lucio Licinio Murena + Quinto Hortensio + Servio Sulpicio Galba|Ponto|Arquelao + Taxiles|1|
+batalla-de-orcomeno-85-a-c||Roma|Lucio Cornelio Sila|Ponto|Arquelao + Dorilao + Diógenes|1|
+batalla-de-clusium-82-a-c||Optimates|Pompeyo el Grande|Populares|Gayo Carrinas + Gayo Marcio Censorino|1|
+batalla-de-faventia||Optimates|Quinto Cecilio Metelo Pío|Populares|Gayo Norbano Balbo|1|
+batalla-de-la-puerta-colina||Optimates|Lucio Cornelio Sila + Marco Licinio Craso + Gneo Cornelio Dolabela|Populares + Samnitas + Lucanos|Poncio Telesino + Marco Lamponio + Gayo Carrinas + Gayo Marcio Censorino|1|
+batalla-de-sacriporto||Optimates|Sila|Populares|Cayo Mario|1|
+batalla-de-utica-81-a-c||Partidarios de Sila|Pompeyo|Partidarios de Mario|Cneo Domicio Enobarbo|1|
+batalla-de-lauro||Populares|Quinto Sertorio|Optimates|Cneo Pompeyo Magno|1|
+batalla-de-italica||Populares|Lucio Hirtuleyo|Optimates|Quinto Cecilio Metelo Pío|2|
+batalla-de-saguntum-75-a-c||Populares|Quinto Sertorio + Marco Perpenna Ventón + Lucio Hirtuleyo|Optimates|Cneo Pompeyo Magno + Quinto Cecilio Metelo Pío|0|
+batalla-de-sucro||Populares|Quinto Sertorio|Optimates|Cneo Pompeyo Magno|0|
+batalla-de-calcedonia-74-a-c||Roma|Marco Aurelio Cota|Ponto|Mitrídates VI del Ponto|2|
+asedio-de-cicico-73-a-c||Roma|Lucio Licinio Lúculo + Pisístrato|Ponto|Mitrídates VI de Ponto + Taxiles + Hermócrates|1|
+batalla-de-lemnos-73-a-c||Roma|Lucio Licinio Lúculo|Ponto|Marco Mario + Alexander el Paphlagonian + Dionysius el eunuch|1|
+batalla-de-tenedos||Roma|Lucio Licinio Lúculo|Ponto|Marco Mario + Alexander el Paphlagonian + Dionysius el eunuch|1|
+batalla-de-cabira||Roma|Lucio Licinio Lúculo|Ponto|Mitrídates VI del Ponto|1|
+batalla-de-picenum||Esclavos rebeldes|Espartaco|Roma|Lucio Gelio Publícola + Cneo Cornelio Léntulo Clodiano|1|
+batalla-de-campi-cantenna||Roma|Marco Licinio Craso|Esclavos rebeldes|Casto + Cánico|1|
+batalla-del-silario||Roma|Marco Licinio Craso|Esclavos rebeldes|Espartaco|1|
+batalla-de-tigranocerta||Roma|Lucio Licinio Lúculo|Armenia|Tigranes el Grande|1|
+batalla-de-artaxata||Roma|Lucio Licinio Lúculo|Armenia + Ponto + Iberia caucásica|Tigranes II el Grande + Mitrídates VI del Ponto + Artag de Iberia|1|
+batalla-de-zela-67-a-c||Roma|Gayo Valerio Triario|Ponto|Mitrídates VI del Ponto|2|
+batalla-del-lico||Roma|Cneo Pompeyo Magno|Ponto|Mitrídates VI|1|
+batalla-del-rio-abas||Roma|Pompey Magnus|Albania caucásica|Oroeses + Cosis|1|
+toma-de-jerusalen-por-pompeyo||Roma|Pompeyo + Fausto Cornelio Sila|Macabeos|Aristóbulo II|1|
+batalla-de-pistoria||Roma|Marco Petreyo + Cayo Antonio Híbrida|Partidarios de Catilina|Catilina + Gaius Manlius|1|
+batalla-de-bibracte||Roma + Eduos|Cayo Julio César + Tito Labieno|Helvecios + Boyos + Tulingos + Rauracos + Latobrigos|Divicón|1|
+batalla-de-vosges-ariovisto||Roma + Eduos + Sécuanos|Cayo Julio César|Suevos + Tríbocos + Harudes + Marcomanos + Vangíones + Sedusos + Medetos|Ariovisto|1|
+batalla-del-rio-arar||Roma|Julio César + Tito Labieno|Helvecios + Tigurinos|Divicón|1|
+batalla-del-axona||Roma|Cayo Julio César + Quinto Titurio Sabino|Belgas|Galba|1|
+batalla-del-sabis||Roma|Cayo Julio César|Belgas + Nervios + Atrebates + Viromanduos|Boduognato|1|
+batalla-de-morbihan||Roma|Décimo Junio Bruto Albino|Venetos||1|
+batalla-de-atuatuca||Roma|Quinto Titurio Sabino + Lucio Aurunculeyo Cota|Eburones|Ambiorix + Catuvolco|2|
+asedio-de-avaricum||Roma|Cayo Julio César|Galos|Vercingétorix|1|
+batalla-de-lutecia-52-a-c||Roma|Tito Labieno|Parisios + Senones + Aulercos|Camulógeno|1|
+asedio-de-uxellodunum||Roma|Julio César + Cayo Caninio Rébilo + Gaius Fabius|Senones|Lucterio + Drapes|1|
+asedio-de-massilia-49-a-c||Cesarianos|Cayo Julio César + Décimo Junio Bruto Albino + Cayo Trebonio|Pompeyanos|Lucio Domicio Enobarbo|1|
+batalla-de-curicta||Optimates|Lucio Escribonio Libón + Marco Octavio|Populares|Cayo Antonio + Publio Cornelio Dolabela + Tito Pulón|1|
+batalla-de-ilerda||Cesarianos|Cayo Julio César + Lucio Munacio Planco + Cayo Fabio|Pompeyanos|Lucio Afranio + Marco Petreyo|1|
+batalla-de-tauroento||Cesarianos|Décimo Junio Bruto Albino|Pompeyanos|Lucio Domicio Enobarbo + Lucio Nasidio|1|
+batalla-del-bagradas-49-a-c||Cesarianos|Gayo Escribonio Curión|Numidia + Pompeyanos|Juba I + Saburra|2|
+asedio-de-alejandria-48-a-c||Roma + Cesarianos + Egipcios leales a Cleopatra + Bósforo + Judea|Cayo Julio César + Cleopatra VII|Egipto ptolemaico|Aquilas + Potino el Eunuco + Arsínoe IV|1|
+batalla-de-dirraquio||Cesarianos|Cayo Julio César|Pompeyanos|Cneo Pompeyo Magno|2|
+batalla-de-nicopolis-48-a-c||Bósforo|Farnaces II del Ponto|Roma + Cesarianos + Capadocia + Ponto + Gálatas|Gneo Domicio Calvino + Deyótaro|1|
+batalla-de-zela||Roma + Cesarianos|Cayo Julio César|Bósforo|Farnaces II del Ponto|1|
+batalla-de-ruspina||Cesarianos|Cayo Julio César|Pompeyanos + Numidia|Tito Labieno|2|
+batalla-de-tapso||Cesarianos|Cayo Julio César|Pompeyanos + Numidia|Quinto Cecilio Metelo Escipión + Juba I de Numidia + Tito Labieno + Lucio Afranio + Marco Petreyo|1|
+batalla-de-mutina||Roma|Aulo Hircio + Octavio|Marco Antonio||1|
+asedio-de-jerusalen-37-a-c||Judea + Roma|Herodes I el Grande + Cayo Sosio|Macabeos|Antígono Matatías|1|
+batalla-de-mylae-36-a-c||Triunviros|Marco Vipsanio Agripa|Pompeyanos|Papías|1|
+batalla-de-nauloco||Pompeyanos|Sexto Pompeyo|Octavio|Marco Vipsanio Agripa|2|
+batalla-de-zhizhi||Xiongnu + Kangju|Zhizhi Chanyu|Han + Wusun + Protectorado de las regiones occidentales|Chen Tang + Gan Yanshou|2|
+batalla-de-alejandria-30-a-c||Marco Antonio|Cleopatra VII|Octavio|Marco Vipsanio Agripa|2|
+batalla-de-vellica||Roma||Cántabros||1|
+batalla-del-lupia||Roma|Nerón Claudio Druso|Sugambros||1|
+batalla-de-los-puentes-largos||Roma|Aulo Cecina Severo|Germanos + Queruscos + Angrivaros + Brúcteros + Caucos + Catos + Marsos + Sicambrios|Arminio + Inguiomero|1|
+batalla-de-idistaviso||Roma + Bátavos + Frisones + Ubios|Germánico|Queruscos + Angrivaros + Brúcteros + Catos + Marsos + Sicambrios + Usípetes + Catuarios|Arminio|1|
+batalla-de-kunyang||Dinastía Xin|Wang Yi + Wang Xun|Lulin|Liu Xiu + Wang Feng + Wang Chang|2|
+saqueo-de-roma-410||Roma de Occidente||Visigodos|Alarico I + Ataúlfo|2|
+batalla-del-medway||Roma|Aulo Plaucio|Britanos|Cunobelino + Carataco + Togodumno|1|
+batalla-de-caer-caradoc||Roma|Publio Ostorio Escápula|Britanos + Ordovicos + Silures|Carataco|1|
+batalla-de-bet-horon-66||Roma|Cayo Cestio Galo|Judíos + Judea|Simón bar Giora|2|
+asedio-de-jotapata||Roma|Tito|Judíos + Judea|Flavio Josefo|1|
+asedio-de-jerusalen-70||Roma|Tito + Tiberio Julio Alejandro|Judíos + Judea + Saduceos + Zelotes + Edom|Simón bar Giora + Juan de Giscala + Eleazar ben Simón|1|
+batalla-de-yiwulu||Xiongnu||Han|Dou Gu + Geng Chong|2|
+sitio-de-masada||Sicarios||Roma|Lucio Flavio Silva|2|
+batalla-de-ikh-bayan||Xiongnu del norte||Han + Xiongnu del sur|Dou Xian + Deng Hong + Tuntuhe + Anguo|2|
+asedio-de-betar||Roma|Sexto Julio Severo + Quinto Lolio Úrbico + Publio Cluvio Máximo Paulino|Judíos|Simón bar Kojba + Eleazar de Modi'ím|1|
+batalla-de-carnuntum-170||Marcomanos + Cuados|Ballomar|Roma|Marco Aurelio|1|
+batalla-de-xingyang-190||Coalición contra Dong Zhuo|Cao Cao + Cao Hong + Bao Xin + Bao Tao + Wei Zi|Dong Zhuo|Xu Rong|2|
+batalla-de-jieqiao||Yuan Shao|Qu Yi + Tian Feng|Gongsun Zan|Yan Gang|1|
+batalla-de-yangcheng||Yuan Shao|Zhou Yu + Zhou Ang|Yuan Shu|Sun Jian + Gongsun Zan|2|
+batalla-de-nicea-193||Septimio Severo||Pescenio Níger||1|
+batalla-de-issos-de-194||Roma + Septimio Severo|Publio Cornelio Anulino + Valerio Valeriano|Pescenio Níger||1|
+batalla-de-lugdunum||Roma + Septimio Severo|Caracalla + Lucio Fabio Cilón|Partidarios de Clodio Albino|Clodio Albino + Lucio Novio Rufo|1|
+batalla-de-wancheng||Cao Cao|Cao Hong + Yu Jin + Dian Wei + Cao Ang + Cao Anmin|Zhang Xiu + Liu Biao|Jia Xu + Deng Ji||
+saqueo-de-ctesifonte-197||Septimio Severo||Partia|Vologases V de Partia|1|
+saqueo-de-lugdunum||Roma + Septimio Severo|Caracalla + Lucio Fabio Cilón|Partidarios de Clodio Albino|Clodio Albino + Lucio Novio Rufo|1|
+asedio-de-hatra-198||Partia + Hatra||Roma||1|
+batalla-de-xiapi||Cao Cao + Liu Bei|Xiahou Dun + Yu Jin + Xu Huang + Yue Jin + Guo Jia|Lü Bu|Gao Shun + Zhang Liao + Cheng Lian + Chen Gong + Hou Cheng|1|
+batalla-de-yijing||Wuhuan + Xiongnu + Xianbei|Yuan Shao + Tadun + Qian Zhao|Bandidos de Heishan|Gongsun Zan + Zhang Yan + Gongsun Xu + Tian Kai + Guan Jing|1|
+batalla-de-bowang||Liu Bei|Zhao Yun|Cao Cao|Xiahou Dun + Li Dian + Yu Jin|1|
+batalla-de-ye-204||Cao Cao|Cao Hong|Yuan Shang|Shen Pei|1|
+batalla-de-changban||Cao Cao|Cao Chun|Liu Bei + Liu Qi|Guan Yu + Zhang Fei + Zhuge Liang + Zhao Yun|1|
+batalla-de-ruxukou||Cao Cao|Sun Guan|Sun Quan|Lü Meng|2|
+batalla-de-yangping||Cao Cao||Zhang Lu||1|
+batalla-de-hanzhong||Liu Bei||Cao Cao|Xiahou Yuan|1|
+batalla-de-nisibis-de-217||Roma|Marco Opelio Macrino|Partia|Artabano IV|2|
+batalla-de-antioquia-de-218||Macrino||Heliogábalo|Gannys|2|
+batalla-de-dingjun||Liu Bei|Huang Zhong + Fa Zheng|Cao Cao|Xiahou Yuan + Xiahou Rong + Zhang He + Zhao Ang + Guo Huai|1|
+batalla-de-xiaoting||Wu|Lu Xun + Han Dang + Ding Feng + Zhu Ran + Xu Sheng|Shu Han|Liu Bei + Sha Moke + Huang Quan + Feng Xi + Zhang Nan|1|
+asedio-de-chencang||Wei|Hao Zhao|Shu Han|Zhuge Liang|1|
+batalla-de-shiting||Wu|Lu Xun + Zhou Fang + Quan Cong + Zhu Huan|Wei|Cao Xiu + Jia Kui|1|
+batalla-de-mount-qi||Wei|Sima Yi + Zhang He + Fei Yao + Dai Ling + Guo Huai|Shu Han + Xianbei|Zhuge Liang + Wang Ping + Wei Yan + Wu Ban + Gao Xiang||
+batalla-de-harzhorn||Roma|Maximino el Tracio|Germanos||1|
+asedio-de-aquilea-238||Aquilea|Rutilio Pudente Crispino + Tulio Menófilo|Roma|Maximino el Tracio + Cayo Julio Vero Máximo|2|
+batalla-de-cartago-238||Maximino el Tracio|Capeliano|Gordiano I + Gordiano II||1|
+asedio-de-hatra-240-241||Persia sasánida|Ardacher I + Sapor I|Hatra + Roma|Sanatruq II|1|
+batalla-de-resaena||Roma|Gordiano III + Timesteo|Persia sasánida|Sapor I|1|
+batalla-de-misiche||Persia sasánida|Sapor I|Roma + Godos + Germanos|Gordiano III + Filipo el Árabe|1|
+batalla-de-xingshi||Wei|Cao Shuang + Xiahou Xuan|Shu Han|Fei Yi + Wang Ping|2|
+batalla-de-verona-249||Decio||Filipo el Árabe||1|
+asedio-de-filipopolis-250||Roma|Tito Julio Prisco|Godos + Taifalos + Peucinos + Asdingos + Carpos|Cniva + Argedo + Gunderico|2|
+batalla-de-beroe-250||Roma|Trajano Decio|Godos|Cniva|2|
+batalla-de-abrito||Roma|Decio + Herenio Etrusco|Godos + Taifalos + Bastarnos + Asdingos + Carpos|Cniva|2|
+batalla-de-dongxing||Wei|Sima Zhao + Zhuge Dan + Guanqiu Jian + Wang Chang|Wu|Zhuge Ke + Ding Feng + Liu Zan|2|
+asedio-de-hefei-xincheng||Wei|Zhang Te + Sima Fu|Wu|Zhuge Ke|1|
+batalla-de-barbalissos||Roma||Persia sasánida|Sapor I|2|
+batalla-de-mediolanum-de-259||Roma|Galieno|Alamanes||1|
+batalla-de-mursa-260||Britanos + Dacia + Roma|Galieno + Aureolo + Domiciano II + Claudio el Gótico|Mesia + Panonia|Ingenuo|1|
+batalla-de-naiso||Roma|Claudio II + Aureliano|Godos + Bastarnos + Gépidos + Hérulos|Canabaudo|1|
+batalla-del-lago-benacus||Roma|Claudio II + Lucio Domicio Aureliano|Alamanes||1|
+asedio-de-augustodunum||Victorino||Claudio II||1|
+batalla-de-fano||Roma|Aureliano|Jutungos||1|
+batalla-de-pavia-271||Roma|Aureliano|Jutungos + Marcomanos + Alamanes||1|
+batalla-de-placentia-271||Roma|Aureliano|Jutungos||2|
+batalla-de-emesa||Roma|Lucio Domicio Aureliano|Palmira|Zenobia + Zabdas|1|
+batalla-de-immae||Roma|Aureliano|Palmira|Zenobia + Zabdas|1|
+batalla-de-chalons-274||Roma|Aureliano|Imperio galo|Tétrico I|1|
+batalla-del-margus||Diocleciano||Carino||1|
+batalla-de-satala-298||Roma|Galerio|Persia sasánida|Narsés de Armenia|1|
+batalla-de-turin-312||Constantino|Constantino I|Majencio||1|
+batalla-de-verona-312||Constantino|Constantino I|Majencio|Ruricio Pompeyano|1|
+batalla-de-cibalae||Constantino|Constantino I|Licinio||1|
+batalla-de-crisopolis||Constantino|Constantino I|Licinio||1|
+batalla-del-helesponto||Constantino|Crispo|Licinio|Abanto|1|
+asedios-de-nisibis||Roma|Luciliano + Jacobo de Nísibis|Persia sasánida|Sapor II|1|
+sitio-de-nisibis-338||Roma|Luciliano + Jacobo de Nísibis|Persia sasánida|Sapor II|1|
+batalla-de-singara||Persia sasánida|Sapor II + Príncipe Narseh|Roma|Constancio II||
+sitio-de-nisibis-350||Roma|Luciliano + Vologaeses|Persia sasánida|Sapor II|1|
+batalla-de-mursa||Constancio II|Flavio Filipo + Claudio Silvano|Magnencio|Marcelino|1|
+asedio-de-amida||Roma|Conde Eliano + Sabiniano + Ursicino|Persia sasánida|Sapor II + Grumbates + Antonino + Urnayr|2|
+batalla-de-ctesifonte-363||Roma|Juliano el Apóstata|Persia sasánida|Merena|1|
+batalla-de-samarra-363||Persia sasánida|Sapor II|Roma|Juliano el Apóstata|1|
+batalla-de-tiatira||Roma|Valente|Procopio|Gomoario|1|
+batalla-de-ad-salices||Godos|Fritigerno + Sueridas + Colias|Roma de Occidente + Imperio bizantino|Ricomero + Profuturus + Trajano|0|
+batalla-del-rio-fei||Qin Anterior|Fú Jiān + Fu Rong + Yao Chang + Murong Wei + Murong De|Dinastía Jin (266-420)|Xie An + Xie Xuan + Xie Shi + Xie Yan + Huan Chong|2|
+batalla-de-poetovio||Imperio bizantino|Teodosio I el Grande|Roma de Occidente|Magno Máximo + Marcellinus|1|
+batalla-del-save||Imperio bizantino|Teodosio I el Grande|Roma de Occidente|Magno Máximo + Marcellinus|1|
+batalla-de-verona-403||Godos|Alarico I|Roma de Occidente + Alanos|Estilicón|2|
+batalla-de-faesulae||Greutungos + Vándalos|Radagaiso|Roma de Occidente + Hunos + Alanos|Estilicón + Sarus + Uldin|2|
+batalla-de-los-montes-nervasos||Vándalos|Gunderico|Suevos + Roma de Occidente|Hermerico + Asterio|2|
+batalla-de-merida-429||Suevos|Heremigario|Reino vándalo|Genserico|2|
+sitio-de-hipona||Reino vándalo|Genserico|Roma de Occidente|Bonifacio|2|
+batalla-de-rimini-432||Bonifacio||Aecio||1|
+toma-de-cartago-por-genserico||Reino vándalo|Genserico|Roma de Occidente||1|
+saqueo-de-aquilea-452||Hunos|Atila|Roma de Occidente||1|
+batalla-de-nedao||Gépidos + Ostrogodos + Hérulos + Rugios + Suevos|Ardarico + Teodomiro + Valamiro|Hunos + Alanos|Elak|1|
+batalla-del-rio-orbigo||Visigodos|Teodorico II|Suevos|Requiario|1|
+batalla-de-arles-458||Roma de Occidente|Mayoriano + Egidio + Nepociano|Visigodos|Teodorico II|1|
+batalla-del-cabo-bon-468||Roma de Occidente + Imperio bizantino|Basilisco + Marcellinus de Dalmacia + Heraclio de Edesa|Vándalos|Genserico|2|
+batalla-de-bolia||Ostrogodos|Teodomiro|Gépidos + Hérulos + Rugios + Sármatas + Esciros + Suevos + Roma de Occidente|Hunimundo + Edeco + Onulfo + Alaric + Babai|1|
+batalla-de-arles-471||Visigodos|Eurico|Roma de Occidente|Antemiolo|1|
+saqueo-de-roma-por-ricimero||Ricimero + Burgundios|Odoacro|Roma de Occidente|Antemio|1|
+batalla-de-herat-484||Persia sasánida|Peroz I|Heftalitas|Kushnavaz|2|
+batalla-de-verona-489||Hérulos + Esciros|Odoacro|Ostrogodos + Rugios|Teodorico el Grande|2|
+batalla-del-isonzo-489||Hérulos + Esciros|Odoacro|Ostrogodos + Rugios|Teodorico el Grande|2|
+batalla-del-adda-490||Ostrogodos + Visigodos|Teodorico el Grande|Hérulos + Esciros|Odoacro|1|
+sitio-de-roma-de-537||Imperio bizantino|Belisario|Ostrogodos|Vitiges|1|
+saqueo-de-milan-539||Imperio bizantino|Mundilas|Ostrogodos|Uraia|2|
+toma-de-ravena-540||Imperio bizantino|Belisario + Vitalius + Magnus|Ostrogodos|Witigis + Uraia|1|
+batalla-de-anglon||Imperio bizantino + Hérulos|Martín + Narsés + Adolius|Persia sasánida|Nabedes|2|
+batalla-de-mons-lactarius||Imperio bizantino|Narsés|Ostrogodos|Teya|1|
+batalla-de-casilino||Imperio bizantino + Hérulos|Narsés|Ostrogodos + Francos + Alamanes|Bucçlin|1|
+asedio-de-sirmio-580-582||Imperio bizantino|Theognis|Ávaros|Bayan I|2|
+batalla-de-solachon||Imperio bizantino|Filípico + Heraclio el Viejo + Eilifredas + Vitalio|Persia sasánida|Kardarigan + Afraates + Mebodes|1|
+batalla-de-viminacio||Imperio bizantino|Prisco|Ávaros|Bayan I|1|
+batalla-de-catraeth||Gododdin + Ystrad Clud + Rhufoniog + Madog Elfed|Mynyddawg Mwynfawr + Gorthyn ab Yrfai + John T. Koch + Gwlgod Gododdin + Yrfai ap Golstan|Reino de Deira + Reino de Rheged|Urien Rheged + Gwallog ap Llaennog|2|
+batalla-de-degsastan||Bernicia|Etelfrido de Bernicia|Dál Riata|Áedán mac Gabráin|1|
+batalla-de-dhu-qar||Persia sasánida + Taiyitas + Taglib|Iyas ibn Qabisah al-Ta'i + Al-Nuʿmān ibn Zurʿa + Khālid ibn Yazīd + Khunūbazīn|Tribus de Arabia + Banu Bakr + Banu Shayban + Banu Ijl + Banu Yashkur + Banu Dhuhl + Taym Allah + Banu Tamim|Abd Amr ibn Bashar + Jabala ibn Ba'ith + Al-Harith ibn Wa'la + Al-Harith ibn Rabi'a|2|
+batalla-del-rio-salsu||Dinastía Sui|Yu Zhongwen + Yuwen Shu|Goguryeo|Eulji Mundeok|2|
+toma-de-jerusalen-por-los-persas-614||Imperio bizantino|Heraclio + Zacarías de Jerusalén|Persia sasánida + Revuelta judía contra Heraclio|Cosroes II + Sharvaraz + Nehemías ben Hushiel + Benjamín de Tiberíades|2|
+asedio-de-tesalonica-por-los-eslavos||Ávaros + Esclavenos||Imperio bizantino||2|
+batalla-de-chester||Northumbria|Etelfrido de Bernicia|Reino de Powys + Rhos + Gwynedd + Mercia|Selyf ap Cynan + Iago ap Beli + Cearl de Mercia|1|
+batalla-de-huoyi||Dinastía Tang|Gaozu de Tang + Li Shimin + Li Jiancheng + Chai Shao + Yin Kaishan|Dinastía Sui|Song Laosheng|1|
+batalla-de-pullalur||Chalukya|Pulakesi II|Pallava|Mahendravarman I + Paranjothi|1|
+batalla-de-hulao||Dinastía Tang|Li Shimin|Xia|Dou Jiande|1|
+batalla-de-mu-ta||Imperio bizantino + Gasánidas|Teodoro + Shurahbil ibn Amr|Musulmanes|Zayd ibn Harithah + Jafar ibn Abi Talib + 'Abd Allah ibn Rawahah + Khalid ibn al-Walid|1|
+batalla-de-yamama||Califato ortodoxo|Jálid ibn al-Walid + Sharhabeel ibn Hasana + Zayd ibn al-Khattab + Abu Dujana + Abu-Hudhayfah ibn Utbah|Banu Hanifa|Musaylima + Al-Rijal ibn Anfuwa + Muhkam ibn al-Tufayl|1|
+batalla-de-hatfield-chase||Gwynedd + Mercia|Cadwallon ap Cadfan + Penda de Mercia|Northumbria|Edwin de Northumbria + Osfrith + Eadfrith|1|
+batalla-de-ajnadayn||Imperio bizantino|Teodoro + Vardan|Califato ortodoxo|Jálid ibn al-Walid + Amr ibn al-As + Abu Ubaidah ibn al-Yarrah + Shurahbil ibn Hasanah + Yazid ibn Abu Sufyán|2|
+batalla-de-heavenfield||Gwynedd|Cadwallon ap Cadfan|Northumbria|Oswaldo de Northumbria|2|
+batalla-del-puente||Persia sasánida|Bahman Jaduya|Califato ortodoxo|Abu Ubayd al-Thaqafi|1|
+toma-de-damasco-634||Califato ortodoxo|Khalid ibn al-Walid|Imperio bizantino|Tomás|1|
+batalla-de-jalula||Persia sasánida|Farrukhzad + Mehran Razi + Piruz Khosrow + Varaztirots II Bagratuni + Hormuzan|Califato ortodoxo|Hashim ibn Utbah + Al-Qa'qa'a ibn Amr at-Tamimi + Tulayha + Amru bin Ma'adi Yakrib|2|
+toma-de-ctesifonte-637||Califato ortodoxo||Persia sasánida||1|
+batalla-de-heliopolis||Califato ortodoxo|Amr ibn al-As|Imperio bizantino|Teodoro|1|
+toma-de-alejandria-641||Califato ortodoxo|Amr ibn al-As + 'Ubadah ibn al-Samit|Imperio bizantino|Ciro de Alejandría + Teodoro + Menas + Constantine|1|
+batalla-de-maserfield||Bernicia|Oswaldo de Northumbria|Mercia + Reino de Powys|Penda de Mercia + Cynddylan|2|
+batalla-de-vatapi||Chalukya|Pulakesi II|Pallava|Narasimhavarman I + Paranjothi + Manavamma|2|
+saqueo-de-vatapi-por-los-pallava||Chalukya|Pulakesi II|Pallava|Narasimhavarman I + Paranjothi + Manavamma|2|
+asedio-de-ansi||Dinastía Tang|Li Shimin + Li Shiji + Zhangsun Wuji + Li Daozong + Xue Rengui|Goguryeo + Mohe|Yang Manchun|2|
+batalla-de-sufetula||Califato ortodoxo|Abdallah ibn Sa'd + Uqba ibn Nafi|Imperio bizantino + Zenata + Magrava|Gregorio el Patricio + Wazmar ibn Saqlab|1|
+asedio-de-dongola-652||Califato ortodoxo|Abdallah ibn Sa'd|Makuria|Qalidurut|2|
+batalla-de-winwaed||Northumbria|Oswiu de Northumbria|Mercia|Penda de Mercia|1|
+batalla-de-nahrawan||Califato ortodoxo|Alí Ibn Abi Tálib + Qays ibn Sa'd + Abu Ayyub al-Ansari + Hujr ibn Adi|Jariyíes|Abd Allah ibn Wahb al-Rasibi + Hurqus ibn Zuhayr as-Sa'di + Zayd ibn Hisn al-Ta'i + Shurayh ibn Awfa al-Absi|1|
+batalla-de-hwangsanbeol||Silla|Kim Yushin + Kim Heum-sun + Kim Pumil + Bangul + Gwanchang|Baekje|Gyebaek + Sangyeong + Chungsang|1|
+batalla-de-baekgang||Dinastía Tang + Silla|Liu Rengui + Rey Munmu + Buyeo Yung + Liu Renyuan + Sun Renshi|Baekje|Abe no Hirafu + Buyeo Pung + Kamitsukeno no Kimi Wakako + Iohara no Kimi|1|
+batalla-del-rio-dafei||Imperio tibetano|Gar Trinring Tsendro|Dinastía Tang|Xue Rengui + Ashina Daozi + Guo Daifeng|1|
+asedio-arabe-de-constantinopla-674-678||Imperio bizantino|Constantino IV|Califato omeya|Muawiya ibn Abi Sufyan|1|
+batalla-de-ongal||Bulgaria|Asparukh de Bulgaria|Imperio bizantino|Constantino IV|1|
+batalla-de-vescera||Reino de Altava|Kusaila|Califato omeya|Uqba ibn Nafi|1|
+sitio-de-la-meca-de-683||Califato omeya|Muslim ibn Uqba + Husayn ibn Numayr + Abd Allah ibn Mas'ada al-Fazari|Califato zubayrí|Mus'ab ibn al-Zubayr + Abd Allah ibn Muti|2|
+batalla-de-marj-rahit||Califato omeya + Banu Kalb + Kinda + Gasánidas + Taiyitas + Banu al-Qayn + Tanújidas|Marwán I + Ubayd Allah ibn Ziyad + Al-Ashdaq + Abbad ibn Ziyad + Rawh ibn Zinba|Banu Sulaym + Banu Amir + Ghatafan + Bahilíes + Himyar + Banu Ghani|Al-Dahhak ibn Qays al-Fihri + Zufar ibn al-Harith al-Kilabi + An-Numan ibn Baixir + Natil ibn Qays + Ziyad ibn Amr|1|
+batalla-de-tertry||Austrasia|Pipino de Heristal|Neustria + Borgoña|Berthar|1|
+asedio-de-la-meca-692||Califato omeya|Al-Hayyach ibn Yúsuf + Tariq ibn Amr|Califato zubayrí|Abd Allah ibn Muti + Abd Allah ibn Safwan|1|
+batalla-de-sebastopolis||Califato omeya|Abd al-Malik|Imperio bizantino|Leoncio + Nébulo|1|
+toma-de-cartago-698||Imperio bizantino|Juan el Patricio + Tiberio III|Califato omeya|Hasan ibn al-Nu'man|2|
+batalla-de-anquialo-708||Bulgaria|Tervel|Imperio bizantino|Justiniano II|1|
+batalla-de-vincy||Austrasia|Carlos Martel|Neustria|Chilperico II|1|
+batalla-de-tolosa-721||Aquitania|Odón el Grande|Califato omeya|Al-Samh ibn Málik al-Jawlani|1|
+batalla-de-ardabil||Califato omeya|Al-Jarrah ibn Abd Allah al-Hakami|Jaganato jázaro|Barjik|2|
+batalla-del-desfiladero||Califato omeya|Junayd ibn Abd al-Rahman al-Murri|Turgesh + Transoxiana|Suluk||
+batalla-del-rio-berre||Francos|Carlos Martel|Califato omeya|Amir ibn Ailet|1|
+batalla-de-los-nobles||Califato omeya|Khalid ibn Abi Habib al-Fihri|Bereberes|Khalid ibn Hamid al-Zanati|2|
+batalla-de-bagdoura||Califato omeya|Kulthum ibn Iyad al-Qasi + Balch ibn Bishr al-Qushairi + Thalaba ibn Salama al-Amili + Habib ibn Abi 'Ubayda|Bereberes|Khalid ibn Hamid al-Zanati + Salim Abu Yusuf al-Azdi|2|
+sitio-de-narbona-752-759||Francos|Pipino el Breve|Califato omeya|Yúsuf ibn Abd ar-Rahmán al-Fihri|1|
+batalla-de-suiyang||Yan (rebelión de An Lushan)|Yang Chaozong|Dinastía Tang|Zhang Xun + Lian Huan|1|
+batalla-de-anquialo-763||Bulgaria|Telets de Bulgaria|Imperio bizantino|Constantino V|2|
+batalla-de-las-babias||Asturias|Alfonso II de Asturias|Emirato de Córdoba|Abd al-Karim ibn Abd al-Wáhid ibn Mugaith + Farach ibn Kinanah|2|
+batalla-de-lutos||Asturias|Alfonso II de Asturias|Emirato de Córdoba|Abd al-Málik ibn Abd al-Wáhid ibn Mugaith|1|
+toma-de-barcelona-801||Imperio carolingio|Ludovico Pío + Rostán + Guillermo I de Tolosa + Ademar de Narbona|Emirato de Córdoba|Sadun al-Ruayni + Harún|1|
+batalla-de-kraso||Imperio bizantino|Nicéforo I|Califato abasí|Ibrahim Ibn Jibril|2|
+batalla-de-pliska||Bulgaria|Krum|Imperio bizantino|Nicéforo I + Estauracio|1|
+asedio-de-bagdad-812-813||Partidarios de al-Amin|Al-Amín + Muhammad ibn Yazid al-Muhallabi + Al-Samarqandi + Abd al-Rahman ibn Jabala|Partidarios de al-Mamún|Táhir ibn Husáyn + Harthama ibn A'yan + Zuhayr ibn al-Musayyab al-Dabbi|2|
+asedio-bulgaro-de-constantinopla-813||Bulgaria|Krum|Imperio bizantino|León V el Armenio|2|
+toma-de-palermo-831||Aglabíes||Imperio bizantino|Symeon el Sparthius|1|
+batalla-de-anzen||Imperio bizantino|Teófilo + Teófobo + Manuel el Armenio|Califato abasí|Jaydhar ibn Kawus al-Afshin + Omar al-Aqta|2|
+batalla-de-tablada||Emirato de Córdoba||Vikingos||1|
+asedio-de-paris-845||Vikingos + Dinamarca|Ragnar Lothbrok|Francia Occidental|Carlos el Calvo|1|
+saqueo-de-roma-846||Cristianos + Imperio carolingio + Ducado de Spoleto + Ducado de Nápoles + Papado||Musulmanes|||
+batalla-de-ostia||Cristianos + Papado + Imperio bizantino + Liga Campana + Ducado de Nápoles + Ducado de Gaeta + República amalfitana + Ducado de Sorrento|César de Nápoles + León IV|Musulmanes||1|
+batalla-de-albelda-851||Banu Qasi + Emirato de Córdoba|Musa ibn Musa|Francos + Gascuña||1|
+batalla-de-lalakaon||Califato abasí + Melitene|Umar al-Aqta + Carbeas|Imperio bizantino|Miguel III + Petronas + Nasar|2|
+batalla-de-ashdown||Wessex|Etelredo I + Alfredo el Grande|Vikingos + Reinos vikingos de Dinamarca|Halfdan Ragnarsson + Bagsecg|1|
+batalla-de-andernach||Francia Occidental|Carlos el Calvo|Francia Oriental|Luis III de Alemania|2|
+batalla-de-polvoraria||Asturias|Alfonso III de Asturias|Emirato de Córdoba|Mohamed I de Córdoba|1|
+caida-de-siracusa-878||Imperio bizantino|Patrikios + Or Stavarakius|Aglabíes|Ja'far ibn Muhammad + Abu Ishaq ibn Ja'far + Abu Isa ibn Muhammad ibn Qurhub|2|
+asedio-de-paris-885-886||Francos|Eudes de Francia + Joscelino + Enrique de Sajonia + Carlos III el Gordo|Vikingos + Dinamarca|Siegfried de Walcheren + Sinric + Hrolf Ganger|1|
+batalla-de-bulgarofigo||Bulgaria|Simeón I de Bulgaria|Imperio bizantino|Leo Katakalon|1|
+batalla-de-brenta||Reino de Italia|Berengario del Friul|Magiares||2|
+caida-de-taormina-902||Aglabíes|Ibrahim II de Ifriquía|Imperio bizantino|Eustacio Argiro + Michael Charaktos + Constantine Karamallos|1|
+saqueo-de-tesalonica||Imperio bizantino|Petronas + León Chitzilaces + Nicetas|Egipto|León de Trípoli|2|
+batalla-de-bratislava||Magiares|Árpad|Francia Oriental|Luis IV de Alemania|1|
+batalla-de-tettenhall||Danelaw||Mercia + Wessex|Eduardo el Viejo|2|
+batalla-de-garigliano||Papado + Principado de Benevento + Principado de Capua + Principado de Salerno + Reino de Italia + Ducado de Spoleto + Imperio bizantino + Ducado de Gaeta|Alberico I de Spoleto + Nicholas Picingli + Juan X + Landulfo I de Benevento + Guaimar II de Salerno|Sarracenos + Califato abasí|Alliku|1|
+batalla-de-aqueloo||Bulgaria|Simeón I de Bulgaria|Imperio bizantino|León Focas|1|
+batalla-de-san-esteban-de-gormaz||León|Ordoño II de León|Emirato de Córdoba|Abu-Abdallah|1|
+batalla-de-valdejunquera||Emirato de Córdoba|Ishaq ibn Muhammad al-Marwani|León + Navarra|Ordoño II de León + Sancho Garcés I de Pamplona|1|
+batalla-de-lenzen||Sacro Imperio + Sajonia|Bernhard + Tietmaro, margrave de Merseburgo|Redarios + Abodritas||1|
+batalla-de-riade||Hungría|Zolta|Francia Oriental|Enrique I el Pajarero|2|
+batalla-de-alhandega||León|Ramiro II de León|Califato de Córdoba|Abderramán III|1|
+batalla-de-andernach-939||Sacro Imperio + Francia Oriental|Konrad Kurzbold + Odo de Wetterau|Ducado de Franconia + Lotaringia|Everardo de Franconia + Gilberto de Lotaringia|1|
+batalla-de-birten||Sacro Imperio + Francia Oriental|Otón I del Sacro Imperio Romano Germánico|Lotaringia|Enrique I, duque de Baviera + Gilberto de Lotaringia|1|
+batalla-de-simancas||León + Navarra|Ramiro II de León + García Sánchez I de Pamplona + Fernán González + Ansur Fernández|Califato de Córdoba|Abderramán III|1|
+batalla-de-takkolam||Chola + Chera Perumal|Rajaditya Chola + Vellan Kumaran|Imperio rashtrakuta + Ganga occidentales|Krishna III + Vaddiga I + Butuga II|2|
+toma-de-teodosiopolis-949||Imperio bizantino|Bardas Focas el Viejo + Teófilo Curcuas|Hamdánidas|Sayf ad-Dawla|1|
+batalla-de-marash-953||Imperio bizantino|Bardas Focas el Viejo|Hamdánidas + Alepo|Sayf al-Dawla|2|
+batalla-de-stainmore||Northumbria|Osulf I de Bamburgh|Vikingos + Jórvik|Erico I de Noruega|1|
+batalla-de-andrassos||Imperio bizantino|León Focas el Joven + Constantino Maleino|Hamdánidas + Alepo|Sayf al-Dawla|1|
+toma-de-alepo-962||Hamdánidas|Sayf al-Dawla + Naja al-Kasaki|Imperio bizantino|Nicéforo II + Juan I Tzimisces + Teodoro Parsacuteno|2|
+batalla-de-cedynia||Polonia|Miecislao I + Cidebur|Marca Sajona Oriental|Odo I|1|
+batalla-de-gaoliang||Dinastía Song|Song Taizong|Dinastía Liao|Jingzong de Liao|2|
+batalla-de-tara-980||Dublín|Olaf Cuaran|Uí Néill|Máel Sechnaill mac Domnaill|2|
+batalla-de-bach-ang-de-981||Đại Cồ Việt|Le Hoan|Dinastía Song|Song Taizong + Hou Renbao + Sun Quanxing|1|
+batalla-de-rueda||León + Navarra + Castilla|Ramiro III de León + Sancho Garcés II de Pamplona + García Fernández|Califato de Córdoba|Hayib + Almanzor|2|
+batalla-de-torrevicente||Califato de Córdoba|Almanzor|Navarra + Castilla|Gálib + Ramiro Garcés de Viguera + García Fernández|1|
+batalla-de-stilo||Sacro Imperio + Lombardos|Otón II + Landulfo IV de Benevento|Emirato de Sicilia|Emir Abu al-Qasim|2|
+batalla-de-fyrisvellir||Suecia|Erico el Victorioso|Dinamarca + Jomsvikings|Harald Blåtand + Styrbjörn el Fuerte|1|
+saqueo-de-barcelona-985||Califato de Córdoba|Almanzor|Barcelona|Udalardo I de Barcelona|1|
+batalla-de-hjorungavagr||Noruega + Jarls de Lade|Håkon Sigurdsson + Gudbrand Hvite + Thorkel Leira + Jarnskegge + Sveinn Hákonarson|Dinamarca + Jomsvikings|Sigvaldi Strut-Haraldsson + Vagn Åkesson + Bue digre + Sigurd Kappe + Thorkell el Alto|1|
+batalla-de-orontes-994||Imperio bizantino + Hamdánidas|Miguel Burtzes|Califato fatimí|Manjutakin|2|
+batalla-de-glenmama||Reino de Mide + Munster|Máel Sechnaill mac Domnaill + Brian Boru|Dublín + Leinster|Sigtrygg Silkiskegg + Máel Mórda mac Murchada|1|
+batalla-de-svolder||Noruega + Jomsvikings|Olaf I de Noruega + Sigvaldi Strut-Haraldsson|Dinamarca + Suecia + Jarls de Lade|Eirik Håkonsson + Olaf Skötkonung + Svend I de Dinamarca|2|
+batalla-de-peshawar-1001||Gaznávidas|Mahmud de Gazni|Shahi hindúes|Jayapala|1|
+batalla-de-kleidion||Imperio bizantino|Basilio II + Nicéforo Xifias + Constantino Diógenes + Teofilacto Botaniates|Bulgaria|Samuel de Bulgaria + Gabriel Radomir|1|
+batalla-de-nesjar||Jarls de Lade + Suecia|Sveinn Hákonarson + Erling Skjalgsson + Kalv Arnesson|Vikingos|Olaf II el Santo + Ketil Kalv + Sigurd Syr + Eyvind Úrarhorn|2|
+batalla-de-helgea||Dinamarca + Danelaw|Canuto II de Dinamarca + Ulf Thorgilsson|Noruega + Suecia|Olaf II el Santo + Anund Jacobo|1|
+batalla-de-tamaron||León|Bermudo III de León|Castilla + Navarra|Fernando I de León + García Sánchez III de Pamplona|2|
+batalla-de-dandanaqan||Imperio selyúcida|Toğrül Bey|Gaznávidas|Masûd de Ghaznî|1|
+batalla-de-ostrovo||Bulgaria|Pedro Delyan|Imperio bizantino|Miguel IV|2|
+batalla-de-kapetron||Imperio bizantino + Ducado de Kldekari|Aarón de Bulgaria + Catacalo Cecaumeno + Liparit IV, duque de Kldekari|Imperio selyúcida|Ibrahim Yinal + Aspan Salarios + Chorosantes|0|
+batalla-de-haydaran||Banu Hilal||Ziríes|Al-Muizz ben Badis|1|
+batalla-de-atapuerca||León + Castilla|Fernando I de León|Navarra|García Sánchez III de Pamplona|1|
+batalla-de-koppam||Chalukya occidentales|Somesvara I|Chola|Rajadhiraja Chola + Rajendra Chola II|2|
+batalla-de-kudal-sangamam||Chalukya occidentales|Somesvara I|Chola|Rajendra Chola II|2|
+batalla-de-graus||Zaragoza + León|Al-Muqtadir + Sancho II de Castilla|Aragón|Ramiro I de Aragón|1|
+saqueo-de-ani-por-los-selyucidas||Imperio bizantino|Duque Bagrat + Gregorio Pacoriano|Imperio selyúcida|Alp Arslan + Nizam al-Mulk + Malik Shah I|2|
+batalla-de-fulford||Noruega + Orcadas + Rebeldes ingleses|Harald III de Noruega + Tostig Godwinson|Inglaterra + Northumbria + Mercia|Morcar + Edwin, conde de Mercia|1|
+batalla-de-alta||Cumanos|Sharukan|Rus de Kiev|Iziaslav I de Kiev + Sviatoslav II de Kiev + Vsévolod I de Kiev|1|
+batalla-de-llantada||Castilla|Sancho II de Castilla|León|Alfonso VI de León|1|
+batalla-de-golpejera||León|Alfonso VI de León y Castilla|Castilla|Sancho II de Castilla|2|
+batalla-del-rio-nhu-nguyet||Dinastía Song|Guo Kui + Zhao Jie|Vietnam (dinastía Lý)|Lý Thường Kiệt + Hoằng Chân + Chiêu Văn + Thân Cảnh Phúc + Lý Kế Nguyên|0|
+batalla-de-dirraquio-1081||Imperio bizantino|Alejo I Comneno + Jorge Paleólogo + Gregorio Pacoriano + Nicéforo Meliseno + Nicéforo Paleólogo|Apulia y Calabria + Croacia|Roberto Guiscardo + Bohemundo de Tarento + Sichelgaita + Amico de Giovinazzo + Demetrio Zvonimir de Croacia|2|
+batalla-de-almenar||Zaragoza|Al-Mutamán + Rodrigo Díaz de Vivar|Lérida + Aragón + Barcelona + Condado de Cerdaña + Condado de Berga|Al-Mundir de Lérida + Berenguer Ramón II de Barcelona + Guillermo Ramón I de Cerdaña|1|
+saqueo-de-roma-de-1084||Sacro Imperio|Enrique IV del Sacro Imperio Romano Germánico|Apulia y Calabria|Roberto Guiscardo|2|
+toma-de-toledo-1085||León|Alfonso VI de León|Taifa de Toledo|Al-Cádir|1|
+batalla-de-tevar||Rodrigo Díaz de Vivar||Lérida + Barcelona|Al-Mundir de Lérida + Berenguer Ramón II de Barcelona|1|
+batalla-de-alnwick-1093||Inglaterra|Robert de Mowbray|Escocia|Malcolm III de Escocia|1|
+batalla-de-cuarte||Valencia|Rodrigo Díaz de Vivar|Almorávides|Muhammad ibn Tasufin|1|
+batalla-de-alcoraz||Aragón + Navarra|Pedro I de Aragón + Alfonso I de Aragón|Zaragoza|Al-Musta'in II + García Ordóñez + Gonzalo Núñez, primer señor de la casa de Lara|1|
+batalla-de-bairen||Valencia + Aragón|Rodrigo Díaz de Vivar + Pedro I de Aragón + Alfonso I de Aragón|Almorávides|Muhammad ibn Tasufin + Yusuf ibn Tašufin|1|
+batalla-de-consuegra||Castilla|Alfonso VI de León y Castilla + Diego Rodríguez + Álvar Fáñez + Pedro Ansúrez + García Ordóñez|Almorávides|Yúsuf ibn Tašufín + Muhammad ibn al-Haŷŷ + Syr ibn Abi Bakr|2|
+batalla-de-dorilea||Cruzados|Godofredo de Bouillón + Bohemundo de Tarento + Ademar de Le Puy|Imperio selyúcida + Sultanato de Rum|Kilij Arslan I + Ghazi ibn Danishmend|1|
+batalla-de-gvozd||Hungría|Colomán de Hungría|Croacia|Petar Svačić|1|
+sitio-de-antioquia||Cruzados + Imperio bizantino|Raimundo IV de Tolosa + Godofredo de Bouillón + Bohemundo de Tarento + Ademar de Le Puy|Imperio selyúcida|Yaghi-Siyan + Kerbogha|1|
+sitio-de-nicea||Cruzados + Sacro Imperio + Francia + Inglaterra + Imperio bizantino|Raimundo IV de Tolosa + Godofredo de Bouillón + Bohemundo de Tarento + Manuel Butumites|Sultanato de Rum|Kilij Arslan I|1|
+batalla-de-antioquia||Cruzados + Imperio bizantino|Raimundo IV de Tolosa + Godofredo de Bouillón + Bohemundo de Tarento + Ademar de Le Puy|Imperio selyúcida|Yaghi-Siyan + Kerbogha|1|
+batalla-de-ramla-1101||Reino de Jerusalén|Balduino I de Jerusalén|Califato fatimí|Sa'd al-Dawla al-Qawwasi|1|
+batalla-de-ramla-1102||Califato fatimí|Sharaf al-Ma'ali|Reino de Jerusalén|Balduino I de Jerusalén + Esteban II de Blois|1|
+batalla-de-ucles||León|Sancho Alfónsez + García Ordóñez + Álvar Fáñez + Martín Flaínez + Fernando Díaz|Almorávides|Alí ibn Yúsuf + Tamim ibn Yúsuf + Abu Abd Allah Muhámmad ibn Aysa + Abdallah ibn Fátima + Muhammad ibn Abi Ranq|2|
+batalla-de-valtierra||Aragón + Navarra|Alfonso I de Aragón|Zaragoza|Al-Musta'in II|1|
+batalla-de-candespina||Alfonso I de Aragón|Enrique de Borgoña|Urraca I de León|Pedro González de Lara + Gómez González Salvadórez + Pedro Ansúrez + Fruela Díaz + Rodrigo Muñoz|1|
+sitio-de-zaragoza-de-1118||Aragón + Navarra + Bearne|Alfonso I el Batallador + Gastón IV de Bearne + Céntulo II de Bigorra|Almorávides|Abd Allah ibn Mazdali|1|
+batalla-de-cutanda||Aragón + Aquitania|Alfonso I de Aragón + Guillermo de Poitiers + Gastón IV de Bearn + Abdelmálik|Almorávides + Sevilla + Granada + Murcia + Valencia + Molina + Lérida|Alí ben Yusuf + Abu Ali al-Sadafi + Abu Allah al-Farrá|1|
+toma-de-calatayud-1120||Aragón + Aquitania|Alfonso I de Aragón + Guillermo IX de Aquitania|Almorávides||1|
+batalla-de-beroia||Imperio bizantino|Juan II Comneno|Pechenegos||1|
+asedio-de-tiro-1124||Venecia + Reino de Jerusalén + Trípoli|Domenico Michiel + Guillermo I de Bures + Ponce de Trípoli|Califato fatimí + Imperio selyúcida + Buríes|Toghtekin|1|
+batalla-de-sao-mamede||Alfonso I de Portugal||Teresa de León + Fernando Pérez de Traba||1|
+batalla-de-huangtiandang||Dinastía Jin (yurchen)|Wuzhu|Dinastía Song|Han Shizhong + Liang Hongyu||
+batalla-de-fraga||Aragón|Alfonso I de Aragón|Almorávides|Ibn ‘Iyad + Yahya ben Ghaniya|2|
+batalla-de-ourique||Portugal|Alfonso I de Portugal|Almorávides|Ali ibn Yusuf|1|
+batalla-de-qatwan||Kara-Kitai + Karluk|Yelü Dashi|Imperio selyúcida + Karajánidas + Kakúyidas|Ahmad Sanjar + Garshasp II + Mahmud II Qarakhan|1|
+sitio-de-edesa||Edesa|Hugo + Basil bar Shumna + Bishop John|Zenguíes|Zengi|2|
+batalla-de-dorilea-1147||Sacro Imperio|Conrado III|Imperio selyúcida + Sultanato de Rum|Mesud I|2|
+sitio-de-lisboa||Portugal + Cruzados|Alfonso I de Portugal + Hervey de Glanvill + Arnout IV + Christian de Ghistelles + Simon de Dover|Almorávides|Muhammad ibn Hakam|1|
+toma-de-marrakech-por-los-almohades||Imperio almohade|Abd al-Mumin|Almorávides|Ishaq ibn Ali|1|
+toma-de-santarem||Portugal|Alfonso I de Portugal|Almorávides|Auzary|1|
+toma-de-tortosa||Barcelona + Génova + Templarios + Orden de San Juan|Ramón Berenguer IV de Barcelona|Tortosa||1|
+batalla-de-inab||Antioquía + Nizaríes|Raimundo de Poitiers + Ali ibn Wafa'|Zenguíes + Buríes|Nur al-Din + Najm ad-Din Ayyub + Unur de Damascus|2|
+toma-de-lerida||Barcelona + Urgel|Ramón Berenguer IV de Barcelona + Armengol VI de Urgel|Almorávides|Al-Muẓāffar ibn Sulaymān|1|
+batalla-de-setif||Imperio almohade|Abd al-Mumin + Abdullah ibn Omar + Sa'd Allah ibn Yahya|Riyah + Banu Hilal + Banu Adi + Athbaj + Zughba|Muhriz ibn Ziyad + Djebora ibn Kamil + Hasan ibn Tha'lab + Isa ibn Hasan|1|
+batalla-de-caishi||Dinastía Jin (yurchen)|Emperador Hailingwang|Dinastía Song|Chen Kangbo + Yu Yunwen|2|
+batalla-de-tangdao||Dinastía Jin (yurchen)|Su Baoheng + Wanyan Zhengjianu|Dinastía Song|Li Bao|2|
+batalla-de-al-babein||Reino de Jerusalén|Amalarico I de Jerusalén|Zenguíes|Shirku + Saladino|2|
+batalla-de-sirmio-1167||Imperio bizantino|Andrónico Contostéfano|Hungría||1|
+saqueo-de-kiev-de-1169||Iziaslav II de Kiev + Rus de Kiev + Volinia + Nóvgorod + Hálych|Mstislav II de Kiev|Yurievichi + Vladímir-Súzdal + Olgovichi + Chernígov + Smolensk|Andréi Bogoliubski + Sviatoslav III de Kiev + Roman I de Kiev|2|
+batalla-de-los-cuernos-de-hama||Sultanato ayubí|Saladino + Muhammad ibn Shirkuh + Shihab al-Din al-Harimi|Zenguíes|Gökböri|1|
+batalla-del-tonle-sap||Imperio jemer|Tribhuvanadityavarman|Champa + Degar|Jaya Indravarman IV|2|
+toma-de-cuenca||Castilla + Aragón + León|Alfonso VIII de Castilla + Alfonso II de Aragón + Fernando II de León + Nuño Pérez de Lara + Berenguer de Vilademuls|Imperio almohade|Abu Beka|1|
+batalla-de-kasahrada||Dinastía Chaulukya + Paramara de Chandravati + Chauhan de Nadol + Chahamana de Jalor|Naiki Devi + Mularaja II + Kelhanadeva + Kirtipala + Vassals|Gúridas|Muhammad de Gur|1|
+sitio-de-kerak||Reino de Jerusalén|Reinaldo de Châtillon + Balduino IV de Jerusalén + Raimundo III de Trípoli|Sultanato ayubí|Saladino|1|
+batalla-de-santarem-1184||Portugal + León|Alfonso I de Portugal|Imperio almohade|Abu Yaacub Yúsuf|1|
+batalla-de-yashima||Minamoto|Minamoto no Yoshitsune|Taira|Taira no Munemori + Taira no Noritsune|1|
+saqueo-de-tesalonica-1185||Imperio bizantino + Alania|David Komnenos + John Maurozomes + Theodore Choumnos|Sicilia|Baldwin + Richard + Tancred|2|
+batalla-de-cresson||Templarios + Orden de San Juan + Reino de Jerusalén|Gérard de Ridefort + Roger de Moulins + Robert Fraisnel|Sultanato ayubí|Gökböri + Sarim al-Din Qaymaz al Najmi + Badr al-Din Dildirim al Yaruqi|2|
+sitio-de-tiro-1187||Cruzados|Conrado de Montferrato + El Caballero Verde|Sultanato ayubí|Saladino + Abd al-Salam al-Maghribi + Abd al-Mohsen + Al-Faris Bedran|1|
+sitio-de-acre||Inglaterra + Francia + Sacro Imperio + Reino de Jerusalén + Templarios + Armenia de Cilicia + Orden de San Juan|Ricardo I de Inglaterra + Federico I Barbarroja + Meister Sibrand + Conrado de Montferrato + Guido de Lusignan|Sultanato ayubí|Saladino|1|
+batalla-de-tryavna||Bulgaria|Iván Asen I|Imperio bizantino|Isaac II Ángelo|1|
+batalla-de-tarain||Gúridas|Muhammad de Gur|Confederación rajput|Prithviraj Chauhan|1|
+primera-batalla-de-tarain||Gúridas|Muhammad de Gur|Confederación rajput|Prithviraj Chauhan|1|
+batalla-de-jaffa||Imperio angevino + Génova + Pisa|Ricardo I de Inglaterra|Sultanato ayubí|Saladino|1|
+segunda-batalla-de-tarain||Gúridas|Muhammad de Gur|Confederación rajput|Prithviraj Chauhan|1|
+batalla-de-chandawar||Gúridas|Muhammad de Gur + Qutb ud din Aibak|Gahadavala|Jayachandra|1|
+batalla-de-shamkor||Georgia + Shirván|David Soslan|Eldigúcidas|Nusrat al-Din Abu Bakr|1|
+batalla-de-gisors||Inglaterra + Normandía|Ricardo I de Inglaterra|Francia|Felipe II de Francia|1|
+asedio-de-zara||Cruzados + Venecia|Balduino I de Constantinopla + Bonifacio de Montferrato + Enrico Dandolo|Hungría + Croacia||1|
+batalla-de-basiani||Georgia|David Soslan + Zakaria Mkhargrdzeli + Shalva de Akhaltsikhe|Sultanato de Rum|Solimán II de Rum|1|
+asedio-de-chateau-gaillard||Francia|Felipe II de Francia|Normandía + Inglaterra|Juan I de Inglaterra + Roger de Lacy|1|
+batalla-de-andkhud||Gúridas|Muhammad de Gur + Husain ibn Kharmil + Nasiruddin Aitam + Aibak Yogi + Aibak Beg|Jorezmitas + Kara-Kitai + Karajánidas|Mohamed II de Corasmia + Tayangu + Uthman ibn Ibrahim + Taj al-Din Bilge Khan|2|
+batalla-de-chakirmaut||Jamag mongol + Imperio mongol|Temuyín + Arqai Qasar + Temuge Ot’cigin + Yebe + Jubilai|Naimano + Merkit + Keraitas + Oirates + Tártaros|Tayang Jan + Kuchlug + Yamuja + Toqtoa Beki + Qutuqa Beki|1|
+saqueo-de-constantinopla-1204||Imperio bizantino|Alejo III Ángelo + Alejo V Ducas|Cruzados + Venecia + Francia + Sacro Imperio|Bonifacio de Montferrato + Enrico Dandolo|2|
+sitio-de-carcasona||Cruzados|Arnaldo Amalric + Odo III + Walter III de Châtillon + Hervé IV de Donzy + Pedro II de Courtenay|Carcasona|Raimundo Roger Trencavel + Pedro Roger de Cabaret|1|
+batalla-de-yehuling||Imperio mongol|Gengis Kan + Mujulai + Jebe + Ogodei + Subotai|Dinastía Jin (yurchen)|Emperador Wèishàowáng + Wanyan Chengyu + Zhuhu Gaoqi + Heshilie Zhizhong + Wanyan Jiujin|1|
+batalla-de-alcacer-do-sal-1217||Portugal|Soeiro Viegas + Guillermo I de Holanda|Imperio almohade|ʿAbdallāh ibn Wazīr|1|
+sitio-de-tolosa-1217-1218||Cruzados|Simón IV de Montfort + Amalarico VI de Montfort|Tolosa|Raymond VI|2|
+sitio-de-damieta-1218-1219||Cruzados|Juan de Brienne + Pelagio Galvani|Sultanato ayubí|Al-Kamil|1|
+batalla-de-lyndanisse||Dinamarca-Noruega|Valdemar II de Dinamarca|Estonios||1|
+saqueo-de-bujara-1220||Imperio mongol|Gengis Jan + Tolui|Jorezmitas|Gür Jan|1|
+saqueo-de-samarcanda-1220||Imperio mongol|Gengis Kan + Tolui|Jorezmitas|Alpär Jan|1|
+batalla-de-mansura-1221||Sacro Imperio + Sicilia + Apulia y Calabria + Génova + Pisa + Venecia + Papado + Francia|Pelagio Galvani + Juan de Brienne|Sultanato ayubí|Al-Kamil|2|
+batalla-de-parwan||Jorezmitas|Yalal al-Din Mingburnu|Imperio mongol|Shijijutag|1|
+batalla-del-indo||Imperio mongol|Gengis Jan + Chagatai + Ogodei + Tolui|Jorezmitas|Yalal ad-Din Mingburnu + Amin Malik + Temur Malik|1|
+saqueo-de-merv-1221||Imperio mongol|Tolui|Jorezmitas|Mojir-ul-Mulk|1|
+saqueo-de-nishapur-1221||Imperio mongol|Tolui + Shijijutag + Toquchar|Jorezmitas|Sharaf al-Dīn Amīr Majlis|1|
+sitio-de-urgench||Imperio mongol|Yochi + Chagatai + Ogedei|Jorezmitas|Turkan Jatún|1|
+batalla-de-garnisi||Jorezmitas|Yalal ad-Din Mingburnu|Georgia|Ivane Zakarian + Shalva Ajaltsijeli + Ivane Ajaltsijeli|1|
+batalla-de-bolnisi||Jorezmitas|Yalal ad-Din Mangburni|Georgia|Avag Zakarian|1|
+batalla-de-jerez-1231||Castilla|Álvaro Pérez de Castro el Castellano + Alfonso X de Castilla|Murcia|Ibn Hud|1|
+asedio-de-kaifeng-1232||Dinastía Jin (yurchen)|Emperador Aizong + Cui Li|Imperio mongol|Subotai + Tolui + Ögedei + Tang Qing||
+batalla-de-sanfengshan||Imperio mongol|Tolui|Dinastía Jin (yurchen)|Wanyan Heda + Wanyan Chenheshang|1|
+asedio-de-caizhou||Dinastía Jin (yurchen)|Emperador Aizong + Emperador Modi|Imperio mongol + Dinastía Song|Ogodei|2|
+caida-de-kaifeng-1233||Dinastía Jin (yurchen)|Emperador Aizong + Cui Li|Imperio mongol|Subotai + Tolui + Ögedei + Tang Qing|2|
+toma-de-cordoba-1236||Castilla|Fernando III de Castilla|Córdoba + Murcia|Abul-l-Casan + Lorenzo Suárez + Ibn Hud|1|
+sitio-de-riazan||Riazán|Yuri Ígorevich|Imperio mongol|Batú Kan|2|
+saqueo-de-vladimir-1238||Imperio mongol|Batú Kan|Vladímir-Súzdal|Príncipe Vsevolod Yuryevich|1|
+sitio-de-kozelsk||Chernígov|Príncipe Vasili|Imperio mongol|Batú Kan + Subotai|2|
+asedio-de-montsegur||Francia|Hugues d'Arcis|Señorío de Montsegur|Pierre Roger de Mirepoix + Ramón de Perella|1|
+saqueo-de-jerusalen-1244||Sultanato ayubí|Al-Salih Ayyub|Reino de Jerusalén||1|
+batalla-de-leitha||Hungría|Bela IV de Hungría + Roland I Rátót|Habsburgo|Federico II de Austria|2|
+toma-de-jaen||Castilla + Orden de Santiago|Fernando III de Castilla + Pelayo Pérez Correa|Granada|Muhammad ibn Nasr|1|
+sitio-de-parma||Sacro Imperio + Sicilia + Cremona + Módena + Reggio Emilia + Pavía|Federico II Hohenstaufen + Enzo de Sardinia + Ezzelino III da Romano + Oberto Pallavicino + Federico de Antioquía|Parma + Papado + Milán + Plasencia + Mantua + Ferrara + Génova|Gherardo da Correggio + Ugo Sanvitale + Gregorio di Montelongo + Guglielmo da Soresina + Ottone Marcellini|2|
+toma-de-sevilla-1248||Castilla + Orden de Santiago + Templarios + Orden de San Juan + Orden de Calatrava|Fernando III el Santo + Alfonso X el Sabio + Fernando de Castilla + Ramón Bonifaz + Garci Pérez de Vargas|Sevilla|Axataf|1|
+batalla-de-fossalta||Sacro Imperio + Sicilia + Cremona + Módena|Enzo de Sardinia + Marino da Eboli|Bolonia + Liga Lombarda + Ferrara|Azzo VII d'Este + Ottaviano degli Ubaldini|2|
+toma-de-faro||Portugal + Orden de Santiago + Orden de Avís|Alfonso III de Portugal + Pelayo Pérez Correa|Niebla||1|
+batalla-de-fariskur||Cruzados|Luis IX de Francia + Guillaume de Sonnac|Sultanato ayubí|Al-Muazzam Turanshah + Baybars|2|
+toma-de-alamut-1256||Imperio mongol|Hulagu + Balaghai|Nizaríes|Sipahsalar + Muqaddam al-Din Muhammad Mubariz|1|
+batalla-de-pelagonia||Imperio de Nicea|Juan Paleólogo + Alejo Estrategópulo + Juan I Ducas de Tesalia|Principado de Acaya + Epiro + Sicilia|Guillermo II de Villehardouin + Miguel II Comneno Ducas|1|
+batalla-de-down||Tír Eoghain + Tyrconnell + Connacht|Brian Ua Néill + Aedh mac Felim Ó Conchobair|Señorío de Irlanda + Pueblo gaélico|Stephen Longespée|2|
+batalla-de-durbe||Samogitios + Curonios|Treniota + Alminas|Orden de Livonia + Orden Teutónica + Suecia + Dinamarca + Prusios|Burkhard von Hornhausen|1|
+batalla-de-homs-1260||Ilkanato|Baidur|Sultanato mameluco + Sultanato ayubí + Homs + Beduinos|Al-Ashraf Musa + Al-Mansur II Muhammad|2|
+batalla-de-kressenbrunn||Bohemia|Otakar II de Bohemia|Hungría|Bela IV de Hungría|1|
+batalla-de-montaperti||Florencia + Toscana|Iacopino Rangoni|Siena + Pisa + Gibelinos + Sicilia + Terni|Provenzano Salvani + Farinata degli Uberti + Giordano d'Anglano|2|
+toma-de-alepo-por-los-mongoles||Imperio mongol + Armenia de Cilicia + Antioquía|Haitón I de Armenia + Bohemundo VI de Antioquía|Musulmanes + Judíos + Alepo|Al-Mu'azzam Turanshah ibn Salah al-Din|1|
+toma-de-arsuf-1265||Sultanato mameluco|Baybars|Orden de San Juan||1|
+toma-de-cesarea-1265||Sultanato mameluco|Baybars|Reino de Jerusalén||1|
+batalla-de-mari||Armenia de Cilicia|León II de Armenia + Thoros|Sultanato mameluco|Baybars + Al-Mansur Nur al-Din Ali + Qalawun|2|
+batalla-de-rakvere||Orden de los Hermanos de la Espada|Otto von Luttenberg|Nóvgorod + Pskov|Dmitri de Pereslavl + Daumantas de Pskov + Mijailo Fiódorovich|0|
+caida-de-antioquia-1268||Antioquía|Simón Mansel|Sultanato mameluco|Baibars|2|
+batalla-de-ecija-1275||Benimerines + Granada|Abu Yúsuf Yaaqub ibn Abd al-Haqq + Muhammad II de Granada|Castilla|Nuño González de Lara el Bueno|1|
+batalla-de-elbistan||Ilkanato + Georgia + Sultanato de Rum|Tödä'ün Noyan + Tuqu Noyan + Uruqtu Noyan + Pervâne + Demetrio II de Georgia|Sultanato mameluco|Baybars + Issa ibn Muhanna + Zayn al-Din Ahmad bin Hanna|2|
+batalla-de-ngasaunggyan||Reino de Pagan|Narathihapate + Yazathingyan|Dinastía Yuan|Khudu||
+batalla-de-aizkraukle||Lituania + Semigalianos|Traidenis|Orden de Livonia + Orden Teutónica|Ernst von Rassburg + Eilart Hoberg|1|
+batalla-de-yamen||Dinastía Song|Zhang Shijie|Dinastía Yuan + Imperio mongol|Zhang Hongfan|2|
+batalla-de-moclin-1280||Castilla + Orden de Santiago|Sancho IV de Castilla + Gonzalo Ruiz Girón|Granada|Muhammad II de Granada|2|
+batalla-de-homs-1281||Ilkanato + Imperio mongol + Georgia + Armenia de Cilicia|Möngke Temur + Demetrio II de Georgia + León II de Armenia|Sultanato mameluco|Qalawun|2|
+batalla-de-koan||Shogunato Kamakura||Dinastía Yuan + Goryeo||1|
+batalla-de-malta-1283||Aragón|Roger de Lauria + Manfred Llança|Nápoles|Guillem Cornut + Bartolomeu Bonví|1|
+batalla-del-coll-de-panissars||Aragón|Pedro III de Aragón + Ramon de Montcada + Roger de Lauria|Francia|Felipe III de Francia|1|
+batalla-de-worringen||Brabante + Borgloon + Colonia + Berg + Mark|Juan I de Brabante + Arnaldo V de Looz + Godofredo de Aerschot + Adolfo V de Berg|Güeldres + Casa de Luxemburgo + Ducado de Limburgo + Arzobispado de Colonia + Ligny-en-Barrois|Reinaldo I de Güeldres + Enrique VI de Luxemburgo + Sigfrido II von Westerburg + Waleran I de Luxemburgo-Ligny|1|
+batalla-de-campaldino||Florencia + Güelfos toscanos + Romaña|Amerigo di Narbona + Guillaume da Durfort + Corso Donati + Vieri de' Cerchi + Barone de Mangiadori|Gibelinos|Bonconte da Montefeltro + Guido Novello Guidi|1|
+caida-de-tripoli-1289||Cruzados + Trípoli (condado) + Reino de Chipre + Templarios + Orden de San Juan + Francia|Lucía de Trípoli + Amalarico de Tiro + Godofredo de Vendac + Mateo de Clermont + Juan de Grailly|Sultanato mameluco|Qalawun|2|
+batalla-de-wadi-al-khazandar||Ilkanato + Imperio mongol + Georgia + Armenia de Cilicia|Ghazan|Sultanato mameluco|Al-Nasir Muhammad|1|
+sitio-de-chittorgarh-1303||Sultanato de Delhi|Alaudín|Guhila|Ratnasimha + Rana Lakhan + Ari Singh|1|
+batalla-de-mons-en-pevele||Francia|Felipe IV de Francia|Flandes|Guillermo de Jülich + Felipe de Chieti + Juan I de Namur|1|
+batalla-de-gibraltar-1309||Granada||Castilla|Fernando IV de Castilla + Juan de Castilla el de Tarifa + Guzmán el Bueno + Juan Núñez II de Lara|2|
+batalla-de-gammelsdorf||Baviera|Luis IV del Sacro Imperio Romano Germánico|Habsburgo|Federico de Habsburgo, el Hermoso|1|
+batalla-de-montecatini||Florencia + Siena + Nápoles|Felipe de Tarento + Carlos de Tarento + Pedro Tempesta + Carlo di Guido da Battifolle|Pisa + República de Lucca + Alemanes|Uguccione della Faggiola + Castruccio Castracani|2|
+batalla-de-la-vega-de-granada||Castilla + Orden de Santiago + Orden de Calatrava + Orden de Alcántara + Cruzados|Pedro de Castilla + Juan de Castilla el de Tarifa + Juan Alfonso de Haro|Granada|Uzmán ibn Abi al-Ula + Ismail I de Granada|2|
+batalla-de-muhldorf||Baviera|Luis IV de Wittelsbach|Habsburgo|Federico de Habsburgo, el Hermoso|1|
+batalla-de-zappolino||Bolonia + Güelfos|Papa Juan XXII|Módena|Passerino Bonacolsi|2|
+batalla-de-cassel-1328||Francia|Felipe VI de Francia + Federico IV de Lorena|Flandes|Nicolaas Zannekin + Winnoc le Fiere|1|
+batalla-de-pelecano||Imperio otomano|Orhan I|Imperio bizantino|Andrónico III|1|
+batalla-de-posada||Hungría|Carlos I de Hungría|Valaquia|Basarab I de Valaquia|2|
+batalla-de-teba||Castilla|Alfonso XI de Castilla + James Douglas|Granada|Muhammed IV de Granada|1|
+batalla-de-velbazhd||Bulgaria|Miguel Shishman|Serbia|Esteban Uroš III Dečanski|2|
+batalla-de-powce||Polonia|Władysław I el Elbow-high + Casimiro III de Polonia|Orden Teutónica|Heinrich Reuss von Plauen + Otto von Lutterberg + Otto von Bonsdorf + Herman von Oppen|1|
+batalla-de-dupplin-moor||Escocia|Domhnall II + Robert Bruce + Donnchadh IV de Fife|Inglaterra|Eduardo de Balliol + Enrique de Beaumont|2|
+batalla-de-gibraltar-1333||Castilla|Alfonso XI de Castilla|Granada + Benimerines|Muhammed IV de Granada + Abd al-Malik Abd al-Wahid|2|
+sitio-de-kamakura-1333||Emperador Go-Daigo|Nitta Yoshisada|Shogunato Kamakura|Hōjō Mototoki + Hōjō Takatoki + Osaragi Sadanao + Akahashi Moritoki + Kanazawa Aritoki|1|
+batalla-de-saint-omer||Francia|Eudes IV de Borgoña + Juan I + Conde de Armagnac|Flandes + Inglaterra|Roberto III de Artois|1|
+batalla-de-kannanur||Sultanato de Madurai||Hoysala|Veera Ballala III + Veera Ballala IV + Ballappa Dandanayaka|1|
+batalla-de-morlaix||Inglaterra|Conde de Northampton + Roberto de Artois|Francia|Carlos de Blois|1|
+sitio-de-algeciras||Benimerines + Granada|Abu al-Hasan ben Uthman + Yusuf I de Granada|Castilla + Génova + Aragón + Portugal + Navarra + Cruzados|Alfonso XI de Castilla + Felipe de Évreux + Pedro Fernández de Castro|2|
+batalla-de-auberoche||Inglaterra|Enrique de Grosmont|Francia|Luis de Poitiers|1|
+asedio-de-caffa-1346||Génova + Venecia|Simón Boccanegra + Giovanni I di Murta|Horda de Oro|Jani Beg|1|
+batalla-de-la-roche-derrien||Casa de Montfort + Inglaterra|Thomas Dagworth|Casa de Blois + Francia|Carlos de Blois|1|
+batalla-de-epila||Aragón|Fernando de Aragón + Gombaldo de Tramacet + Jimén Pérez de Pina + Pedro Fernández|Pedro IV de Aragón|Lope de Luna + Álvar García de Albornoz|2|
+batalla-de-streva||Orden Teutónica|Winrich von Kniprode|Lituania|Kęstutis + Narymunt|1|
+sitio-de-gibraltar-1349-1350||Castilla|Alfonso XI de Castilla|Granada + Benimerines|Abu Inán Faris|2|
+combate-de-los-treinta||Inglaterra|Robert Bemborough|Francia|Robert de Beaumanoir|2|
+batalla-de-mauron||Casa de Montfort + Inglaterra|Walter Bentley + Tanneguy I du Châtel|Casa de Blois + Francia|Guy II de Nesle + Jean de Beaumanoir + Alain de Tinténiac + Jean de Rieux + Alain VII de Rohan|1|
+batalla-de-bubat||Imperio mayapajit|Gajamada|Reino de la Sonda|Dyah Pitaloka Citraresmi|1|
+batalla-de-araviana||Castilla|Juan Fernández de Hinestrosa + Gómez Suárez de Figueroa + Gonzalo Sánchez de Ulloa + Fernán Ruiz de Castro|Aragón + Casa de Luna|Enrique II de Castilla + Tello de Castilla + Gonzalo Mexías + Juan Martínez de Luna III|2|
+batalla-de-barcelona-1359||Castilla + Portugal|Peter I de Castile|Aragón|Pedro IV de Aragón|2|
+saqueo-de-visby||Dinamarca + Mercenarios alemanes|Valdemar IV de Dinamarca|Suecia|Granjeros gotlandianos|1|
+batalla-de-las-aguas-azules||Lituania|Algirdas + Teodoro Koriátovich|Horda de Oro|Abdallah + Kutlug Bey + Hacı Bey + Demetrius|1|
+batalla-del-lago-poyang||Chen Han||Dinastía Ming|Zhu Yuanzhang|2|
+batalla-de-auray||Inglaterra|Juan V de Bretaña + John Chandos + Robert Knolles|Francia|Carlos de Blois + Bertrand du Guesclin|1|
+batalla-de-cocherel||Navarra + Inglaterra|Juan III de Grailly + Jean Jouel|Francia|Bertrand du Guesclin + Enguerrand de Eudin|2|
+batalla-de-srpsndg||Serbia + Bulgaria + Valaquia|Vukašin Mrnjavčević + Uglješa Mrnjavčević + Iván Alejandro|Imperio otomano|Hacı İlbey|2|
+batalla-de-rudau||Orden Teutónica|Winrich von Kniprode + Henning Schindekop|Lituania|Algirdas + Kęstutis|1|
+batalla-de-maritsa||Serbia + Bulgaria|Vakasin + Jovan Uglješa|Imperio otomano|Lala Shahin Pasha|2|
+batalla-de-la-rochelle||Inglaterra|Juan de Hastings|Castilla|Ambrosio Bocanegra|2|
+batalla-del-rio-vozha||Moscú|Dmitri Donskói|Horda de Oro|Begitch + Khazibey + Koverga + Karabulug + Kostrov|1|
+batalla-de-roosebeke||Francia + Flandes|Carlos VI de Francia + Felipe II de Borgoña + Olivier V de Clisson + Louis de Sancerre + Jean de Mauquenchy|Gante|Philippe van Artevelde|1|
+asedio-de-lisboa-1384||Portugal|Juan I de Portugal + Nuno Álvares Pereira|Castilla|Juan I de Castilla + Pedro Fernández Cabeza de Vaca + Pedro Fernández de Velasco|1|
+batalla-de-atoleiros||Castilla|Pedro Álvares Pereira|Portugal|Nuno Álvares Pereira|2|
+batalla-de-savra||Imperio otomano|Çandarlı Halil Pasha el Viejo|Zeta|Balša II Balšić + Ivaniš Mrnjavčević|1|
+batalla-de-valverde||Portugal|Nuno Álvares Pereira|Castilla|Pedro Muñiz de Godoy|1|
+batalla-de-plocnik||Serbia|Lazar de Serbia|Imperio otomano|Lala Shahin Bajá|1|
+saqueo-de-isfahan-por-tamerlan||Imperio timúrida|Tamerlán|Muzafáridas||1|
+batalla-de-bileca||Bosnia|Vlatko Vuković + Radič Sanković|Imperio otomano + Zeta|Lala Shahin Bajá|1|
+batalla-del-lago-buir||Dinastía Ming|Zhu Yuanzhang + Lan Yu + Tang Shengzong + Guo Ying|Yuan del Norte|Tögüs Temür + Tian Baonu + DI Baonu|1|
+batalla-del-rio-kondurcha||Imperio timúrida|Tamerlán + Muhammad Sultan Mirza + Umar Shaikh Mirza I + Miran Shah|Horda de Oro + Alanos + Vainakhs + Circasianos + Rusia|Toqtamish|1|
+caida-de-tarnovo||Bulgaria|Patriarca Eutimio de Bulgaria|Imperio otomano|Süleyman Çelebi|2|
+sitio-de-constantinopla-1394-1402||Imperio bizantino + Francia + Hungría|Juan VII Paleólogo + Manuel II Paleólogo|Imperio otomano|Beyazid I|1|
+batalla-de-rovine||Valaquia|Mircea I de Valaquia|Imperio otomano|Bayaceto I + Marko Mrnjavčević + Constantino Dragaš + Esteban Lazarević||
+saqueo-de-sarai-por-tamerlan||Horda de Oro|Toqtamish|Imperio timúrida|Tamerlán|2|
+batalla-de-vorskla||Lituania|Vitautas + Toqtamish|Horda de Oro|Edigu + Temür Qutlugh|2|
+saqueo-de-alepo-por-tamerlan||Imperio timúrida|Tamerlán + Miran Shah + Shahruj + Emirzade Sultan Huseyin Bahadir + Ebubekir Bahadir|Sultanato mameluco|Fàraj + Tamardash + Sudun + Al-Muàyyad Xaykh + Altunbuga Osmani|1|
+saqueo-de-bagdad-por-tamerlan||Imperio timúrida|Tamerlán|Jalayíridas|Sultan Ahmed Jalayir|1|
+batalla-de-homildon-hill||Inglaterra|Henry Percy + George I|Escocia|Archibald Douglas, IV conde de Douglas|1|
+batalla-de-sanluri||Aragón + Cerdeña + Sicilia|Martín el Joven|Juzgado de Arborea + Génova|Guillermo III de Narbona-Bas|1|
+batalla-de-antequera-1410||Castilla|Fernando I de Aragón|Granada||1|
+toma-de-antequera||Castilla|Fernando I de Aragón|Granada||1|
+batalla-de-harlaw||Escocia|Alexander Stewart + Robert Davidson|Señorío de las Islas + Tierras Altas de Escocia|Domhnall de Islay + Red Hector Maclean + John Mór Tanister||
+batalla-de-camurlu||Mehmed I + Serbia|Esteban Lazarević|Musa Çelebi||1|
+asedio-de-harfleur||Inglaterra|Enrique V de Inglaterra + Tomás de Clarence|Francia|Jean d'Estouteville + Raúl de Gaucourt|1|
+toma-de-ceuta||Portugal|Juan I de Portugal + Nuno Álvares Pereira|Benimerines|Salah Ben Salah|1|
+sitio-de-ruan||Inglaterra|Enrique V de Inglaterra|Francia|Alain Blanchard + Guy Le Bouteiller|1|
+batalla-de-bauge||Francia + Escocia|Juan Estuardo, conde de Buchan + Gilbert Motier de La Fayette|Inglaterra|Tomás de Clarence + Tomas de Montagu|1|
+batalla-de-kutna-hora||Hungría|Segismundo de Luxemburgo + Filippo de Ozora|Husitas|Jan Žižka||
+sitio-de-constantinopla-1422||Imperio bizantino|Juan VIII Paleólogo + Manuel II Paleólogo|Imperio otomano|Murad II + Mihaloğlu Mehmed Bey|1|
+sitio-de-tesalonica-1422-1430||Imperio bizantino + Venecia|Andrónico Paleólogo|Imperio otomano|Amurat-bei + Murad II|2|
+batalla-de-cravant||Inglaterra + Borgoña|Tomás de Montagu|Francia + Escocia + Bretaña|Juan Estuardo, conde de Buchan + Luis I de Vendôme|1|
+batalla-de-aussig||Husitas + Huérfanos (husitas) + Taboritas + Lituania|Sigismund Korybut + Procopio el Grande + Jan Roháč z Dubé|Cruzados + Sacro Imperio + Meissen + Sajonia + Ducado de Turingia + Lusacia + Hesse|Boso de Vitzthum|1|
+batalla-de-tot-ong-chuc-ong||Rebeldes de Lam Sơn|Lý Triện + Đinh Lễ + Đỗ Bí + Nguyễn Xí + Trương Chiến|Dinastía Ming|Wang Tong + Fang Zheng + Ma Qi + Shan Shou + Li An|1|
+batalla-de-maclodio||Venecia + Mantua|Francesco Bussone + Gianfrancesco Gonzaga|Milán|Carlo I Malatesta|1|
+batalla-de-los-arenques||Francia + Escocia|Carlos I de Borbón + John Stewart de Darnley|Inglaterra|John Fastolf|2|
+batalla-de-domazlice||Cruzados + Sacro Imperio + Brandeburgo + Bohemia + Baviera + Sajonia + Suabia + Electorado de Colonia|Frederick I, Elector de Brandenburg + Giuliano Cesarini + Jindřich de Plavno + Jan Vircburský + Alberto II del Sacro Imperio Romano Germánico|Husitas + Huérfanos (husitas) + Taboritas + Lituania|Procopio el Grande + Sigismund Korybut|2|
+batalla-de-la-higueruela||Castilla|Álvaro de Luna + Pedro de Quiñones|Granada|Muhammed IX de Granada|1|
+saqueo-de-angkor-por-ayutthaya||Ayutthaya|Chao Sam Phraya|Imperio jemer|Ponhea Yat|1|
+batalla-de-san-romano||Florencia|Niccolò da Tolentino + Micheletto Attendolo|Siena|Francesco Piccinino||
+batalla-de-lipany||Taboritas|Procopio el Grande + Jan Čapek de Sány|Católicos + Husitas|Diviš Bořek de Miletínek|2|
+batalla-de-gerberoy||Francia|La Hire + Jean Poton de Xaintrailles|Inglaterra|John Fitzalan, VII conde de Arundel|1|
+batalla-de-pabaiskas||Pólotsk + Vítebsk + Smolensk + Rus de Kiev + Volinia + Orden de Livonia + Horda de Oro|Švitrigaila + Franco Kerskorff + Sigismund Korybut|Lituania + Samogitia + Podlaskie + Grodno + Minsk + Polonia|Segismundo I Kęstutaitis + Michael Žygimantaitis + Jakub Kobylański|2|
+batalla-de-ponza||Génova + Milán|Biagio Assereto + Jacopo Giustiniani + Filippo Maria Visconti|Aragón|Alfonso V de Aragón + Juan II de Aragón + Enrique de Trastámara|1|
+desastre-de-tanger||Portugal|Enrique el Navegante|Benimerines|Salah ibn Salah + Abu Zakariya Yahya al-Wattasi|2|
+batalla-de-smederevo-1439||Imperio otomano|Murad II|Serbia|Grgur Branković + Tomás Cantacuceno|1|
+batalla-de-anghiari||Florencia + Venecia + Papado|Micheletto Attendolo + Giovanni Antonio Orsini Del Balzo + Ludovico Scarampi Mezzarota|Milán|Niccolò Piccinino|1|
+batalla-de-zlatitsa||Hungría + Polonia + Serbia + Valaquia + Papado|Vladislao III Jagellón + Juan Hunyadi + Đurađ Branković + Giuliano Cesarini|Imperio otomano|Murad II + Kasım Pasha|2|
+batalla-de-san-jacobo-en-el-birs||Francia|Luis XI de Francia|Confederación Suiza + Berna + Lucerna + Uri + Zug + Schwyz + Glaris + Basilea|Henman Sevogel|1|
+batalla-de-torvioll||Liga de Lezhë|Skanderbeg + Hamza Kastrioti + Tanush Thopia + Moisi Arianit Golemi + Ajdin Muzaka|Imperio otomano|Ali Pasha|1|
+sitio-de-rodas-1444||Sultanato mameluco|Aynal Gecut|Orden de San Juan|Jean de Lastic|2|
+batalla-de-gomit||Imperio etíope|Zara Yaqob + Hassab Bawassan|Sultanato de Adel|Badlay ibn Sa'ad ad-Din + Kayr ad-Din ibn Sa'ad ad-Din|1|
+batalla-de-olmedo||Castilla + Orden de Alcántara|Juan II de Castilla + Marqués de Santillana + Enrique IV de Castilla + Álvaro de Luna + Gutierre de Sotomayor|Navarra + Aragón + Casa de Enríquez + Casa de Quiñones + Casa de Pimentel|Juan II de Aragón + Enrique de Trastámara + Fadrique Enríquez|1|
+batalla-de-caravaggio||República Ambrosiana|Francesco Sforza|Venecia|Michele Attendolo|1|
+batalla-de-alfarrobeira||Portugal + Casa de Braganza|Alfonso V de Portugal + Alfonso I de Braganza|Ducado de Coímbra|Pedro de Portugal, duque de Coímbra|1|
+sitio-de-kruje-1450||Liga de Lezhë|Skanderbeg + Vrana Konti|Imperio otomano|Murad II + Mehmed II|1|
+batalla-de-gavere||Borgoña|Felipe III de Borgoña + Louis de Gruuthuse|Gante||1|
+batalla-de-albulena||Imperio otomano|Ishak Bey Evrenoz + Hamza Kastrioti|Liga de Lezhë|Skanderbeg + Gojko Balšić + Ivan  Strez Balšić + Gjinia Aleksi Lleshi + Lekë III Dukagjini|2|
+caida-de-trebisonda||Imperio otomano|Mehmed II + Veli Mahmud Paşa|Imperio de Trebisonda|David de Trebisonda + Jorge Amirutzes|1|
+ataque-nocturno-de-targoviste||Valaquia|Vlad Tepes|Imperio otomano|Mehmed II|0|
+batalla-de-hexham||Casa de York|John Neville|Casa de Lancaster|Enrique Beaufort + Thomas de Ros, IX barón de Ros|1|
+batalla-de-montlhery||Borgoña|Carlos el Temerario|Francia|Luis XI de Francia + Carlos IV de Maine + Pierre de Brézé|0|
+batalla-de-baia||Moldavia|Esteban III de Moldavia|Hungría|Matías Corvino|1|
+batalla-de-molinella||Venecia|Bartolomeo Colleoni|Florencia|Federico da Montefeltro|0|
+batalla-de-olmedo-1467||Realistas|Enrique IV de Castilla + Pedro Fernández de Velasco y Manrique de Lara + Diego Hurtado de Mendoza + Beltrán de la Cueva|Orden de Calatrava|Alfonso de Castilla + Alfonso Carrillo de Acuña + Alonso I de Fonseca|0|
+batalla-de-qarabagh-1469||Ak Koyunlu + Shirván|Uzún Hasán + Farrukh Yassar|Imperio timúrida|Abu-Saïd|1|
+sitio-de-negroponte||Imperio otomano|Mehmed II + Veli Mahmud Paşa + Gedik Ahmed Bajá + Rum Mehmed Pasha|Venecia|Nicoló Canal + Zuan Longo + Zuan Tran + Giacomo Loredan + Antonio Ottoban|1|
+batalla-de-brunkeberg||Partidarios de los Sture|Sten Sture el Viejo|Dinamarca|Cristián I de Dinamarca|1|
+batalla-de-shelon||Nóvgorod|Dimitri Borétsky|Moscú|Daniil Jolmski|2|
+batalla-de-otlukbeli||Ak Koyunlu|Uzun Hasan|Imperio otomano|Mehmed II|2|
+sitio-de-neuss||Borgoña|Carlos el Temerario|Colonia + Sacro Imperio|Hermann de Hesse + Federico III de Habsburgo||
+caida-de-caffa||Imperio otomano|Gedik Ahmed Bajá|Génova||1|
+batalla-de-grandson||Borgoña + Saboya|Carlos el Temerario + Louis de Chalon-Châtel-Guyon|Confederación Suiza|Niklaus von Scharnachthal|2|
+batalla-de-morat||Borgoña + Saboya|Carlos el Temerario + Jacobo de Saboya-Romont|Confederación Suiza + Lorena + Alsacia + Suabia + Carintia + Habsburgo|Hans von Hallwyl + Hans Waldmann + Adrian von Bubenberg + Wilhelm Herter von Hertneck + Renato II de Lorena|2|
+batalla-de-valea-alba||Moldavia|Esteban III de Moldavia|Imperio otomano|Mehmed II|2|
+asedio-de-shkodra-1478-1479||Imperio otomano|Mehmed II + Koca Davud Pasha + Mustafa Bey + Gedik Ahmed Bajá + Ali Bey Mihaloğlu|Venecia + Liga de Lezhë + Zeta|Antonio Da Lézze + Nicholas Moneta + Iván Crnojević|1|
+batalla-de-giornico||Milán||Confederación Suiza||2|
+sitio-de-kruje-1478||Venecia|Pietro Vitturi + Francesco Contarini + Nicholas Pal Dukagjini|Imperio otomano|Evrenosoğlu Ahmed Bey + Mehmed II|2|
+batalla-de-breadfield||Hungría + Serbia|Pál Kinizsi + Esteban V Báthory + Bartolomeu Dragfi + Vuk Grgurević + Dmitar Jakšić|Imperio otomano|Mihaloğlu Ali Bey|1|
+batalla-de-guinegate-1479||Francia|Philippe de Crèvecœur d'Esquerdes|Habsburgo + Borgoña|Maximiliano I de Habsburgo|2|
+sitio-de-rodas-de-1480||Orden de San Juan|Pierre d'Aubusson + Antoine d'Aubusson|Imperio otomano|Mesih Pasha|1|
+toma-de-otranto||Imperio otomano|Gedik Ahmed Bajá|Aragón + Nápoles + Hungría + Papado|Paolo Fregoso + Alfonso II de Nápoles + Blas Magyar|1|
+batalla-de-la-axarquia||Castilla + Orden de Santiago|Pedro Henriquez + Juan de Silva + Alonso de Aguiler + Rodrigo Ponce de León + Alonso de Cárdenas|Granada|Muley Hacén + Abū ‘Abd Allāh Muḥammad az-Zaġall|2|
+batalla-de-lucena||Granada|Boabdil + Ibrahim Aliatar|Castilla|Diego Fernández de Córdoba y Carrillo de Albornoz + Diego Fernández de Córdoba, I marqués de Comares + Hernando de Argote|2|
+batalla-de-stoke-field||Casa de Tudor|Jasper Tudor + John de Vere, XIII conde de Oxford|Casa de York|Juan de la Pole + Thomas FitzGerald de Laccagh|1|
+sitio-de-malaga||Reyes Católicos|Fernando II de Aragón + Francisco Ramírez de Madrid|Granada|Hamad al Tagrí o El Zegrí|1|
+batalla-de-saint-aubin-du-cormier||Francia|Louis II de la Trémoille + Jean de Baudricourt + Jean II de Rohan|Bretaña + Sacro Imperio + Inglaterra + Castilla|Jean IV de Rieux + Louis XII de France + Jean IV de Chalon-Arlay + Alain d'Albret + Edward Woodville|1|
+toma-de-granada||Castilla + Aragón + Orden de Santiago + Orden de Alcántara + Orden de Calatrava + Orden de Montesa + Cruzados + Mercenarios suizos|Diego de Merlo + Alonso de Cárdenas + Felipe de Viana + Rodrigo Téllez Girón + Juan de Zúñiga y Pimentel|Granada|Muley Hacén + El Zagal + Boabdil + Aixa|1|
+batalla-de-anfao||Songhai (dinastía Askia)||Imperio songhai + Songhai (dinastía Sonni)||1|
+batalla-de-krbava||Imperio otomano|Ismail Bey de Kruševac-Alaca Hisar + Mehmed Bey de Üsküp|Hungría|Emerik Derenčin + Bernardin Frankopan + Ivan Frankopan Cetinski + Nikola VI Frankopan + Franjo Berislavić|1|
+batalla-de-acentejo||Castilla|Alonso Fernández de Lugo|Guanches|Bencomo + Tinguaro|2|
+batalla-de-zonchio||Imperio otomano|Küçük Davud Bajá + Kemal Reis + Burak Reis|Venecia|Antonio Grimani + Andrea Loredan|1|
+batalla-de-hemmingstedt||Distrito de Dithmarschen|Wulf Isebrand|Unión de Kalmar + Dinamarca|Juan I de Dinamarca + Federico I de Dinamarca|1|
+batalla-de-novara-1500||Francia|Luis XII de Francia|Milán|Ludovico Sforza|1|
+batalla-de-seminara||Francia|Bérault Stuart d'Aubigny|España|Fernando de Andrade de las Mariñas|2|
+batalla-de-cochin-1504||Cochín|Duarte Pacheco Pereira + Candagora|Calicut + Edappally + Kodungallur + Kottakkal + Beypore + Chaliyam + Pariyapuram|Naubeadarim|1|
+saqueo-de-mombasa-1505||Portugal|Francisco de Almeida|Mombasa||1|
+batalla-de-cananor||Portugal|Lourenço de Brito|Kolathunadu + Calicut||1|
+toma-de-mascate-por-los-portugueses||Ormuz||Portugal|Alfonso de Alburquerque|2|
+batalla-de-chaul||Portugal|Lourenço de Almeida|Sultanato mameluco + Imperio otomano + Venecia + Sultanato de Gujarat|Amir Husain Al-Kūrdī + Malik Ayyaz|2|
+batalla-de-diu||Portugal|Francisco de Almeida + João da Nova|Sultanato mameluco + Imperio otomano + Venecia + República de Ragusa + Calicut + Sultanato de Gujarat|Amir Husain Al-Kūrdī|1|
+toma-de-tripoli-1510||Sicilia|Pedro Navarro + Hugo de Moncada|Hafsíes||1|
+batalla-de-ghazdewan||Persia safávida + Imperio timúrida|Najm-e Thani + Babur + Husayn Beg Shamlu + Abdal Beg Talish + Biram Khan Qaramanlu|Kanato de Bujará|Ubaydullah Sultan + Sheikhein Mirza + Timur Sultan + Jani Beg Sultan + Kuchum Khan|2|
+batalla-de-la-motta||España + Sacro Imperio|Ramón Folch de Cardona-Anglesola + Prospero Colonna + Fernando de Ávalos + Jorge de Frundsberg|Venecia|Bartolomeo d'Alviano + Gian Paolo Baglioni + Gian Paolo Manfrone + Antonio Pio + Mercurio Bua|1|
+sitio-de-aden-1513||Portugal|Afonso de Albuquerque|Tahiríes|Amîr Morjan|2|
+toma-de-smolensk-1514||Moscú|Basilio III de Moscú + Mykolas Glinskis|Lituania|Jurij Sołłohub|1|
+batalla-de-ridaniya||Imperio otomano|Selim I + Hadım Sinan Pasha|Sultanato mameluco|Tuman bay II + Janberdi Al-Ghazali + Shadi Baig|1|
+batalla-de-raichur||Vijayanagara|Krishna Deva Raya|Sultanato de Bijapur|Ismail Adil Shah|1|
+batalla-de-noain||España|Iñigo Fernández de Velasco y Mendoza + Antonio Manrique de Lara|Navarra + Francia|André de Foix|1|
+batalla-de-tunmen||Portugal + Tailandia + Reino de Patani|Diogo Calvo + Duarte Coelho + Ambrósio do Rego|Dinastía Ming|Wang Hong|2|
+sitio-de-pamplona-1521||España|Antonio Manrique de Lara|Navarra + Francia|Enrique II de Navarra + Francisco I de Francia + André de Foix|2|
+batalla-de-bicoca||Francia + Mercenarios suizos + Venecia|Odet de Cominges + Anne de Montmorency|España + Milán + Sacro Imperio + Papado|Prospero Colonna + Fernando de Ávalos + Antonio de Leyva + Jorge de Frundsberg + Francesco Salamone|2|
+sitio-de-rodas-de-1522||Imperio otomano|Süleyman Kanuni + Ayas Mehmed Bajá|Orden de San Juan + Venecia|Philippe Villiers de l’Isle-Adam|1|
+batalla-de-la-sesia||Francia|Guillaume Gouffier de Bonnivet + Pierre Terrail de Bayard|Sacro Imperio + España|Carlos de Lannoy + Fernando de Ávalos|2|
+batalla-de-frankenhausen||Hesse + Hannover + Sajonia|Philip I + Jorge de Sajonia + Henry de Brunswick-Wolfenbüttel|Campesinos alemanes|Bonaventura Kuerschner + Thomas Müntzer|1|
+sitio-de-napoles-1528||Francia + Navarra + Marquesado de Saluzzo + Papado + Venecia|Odet de Cominges + Luis de Lorena + Carlos de Navarra + Orazio Baglioni + Pedro Navarro|Sacro Imperio|Hugo de Moncada + Filiberto de Chalôns + Ferrante I Gonzaga + Alfonso de Ávalos|2|
+batalla-de-landriano||España|Antonio de Leyva|Francia|Francisco I de Saint-Pol|1|
+batalla-de-shimbra-kure||Sultanato de Adel|Ahmad ibn Ibrihim al-Ghazi + Matan ibn Uthman Al Somali + Ahmed Girri Bin Hussein Al Somali|Imperio etíope|David II de Etiopía|1|
+sitio-de-florencia||Florencia|IV Malatesta Baglioni + Francesco Ferruccio|Sacro Imperio + España + Papado|Ferrante I Gonzaga + Filiberto de Chalon|2|
+sitio-de-viena-de-1529||España + Sacro Imperio + Bohemia + Palatinado|Guillermo de Roggendorf + Nicolás de Salm|Imperio otomano + Moldavia|Suleiman Kanuni|1|
+batalla-de-gavinana||Florencia|Francesco Ferrucci|Sacro Imperio + Papado|Filiberto de Chalon + Fabrizio Maramaldo|2|
+sitio-de-koszeg||Habsburgo + Hungría + Croacia|Nikola Jurišić|Imperio otomano|Solimán el Magnífico + Pargalı İbrahim Paşa|1|
+batalla-de-sacsayhuaman||Imperio inca|Vila Oma + Paucar Huamán + Cahuide|Conquistadores españoles|Hernando Pizarro + Juan Pizarro + Pasac Inca + Francisco Chilche|2|
+asedio-de-corfu-1537||Imperio otomano + Francia|Solimán el Magnífico + Şehzade Mehmed + Selim II + Ayas Mehmed Bajá + Bertrand d'Ornesan|Venecia||2|
+sitio-de-diu-1538||Portugal|António da Silveira + Martim Afonso de Sousa + Francisco Pacheco|Imperio otomano + Sultanato de Gujarat|Hadım Suleiman Paşa + Khoja Zufar|1|
+batalla-de-chausa||Imperio suri + Ujjainiya|Sher Shah Suri + Gajpati Ujjainia + Jalal Khan + Khawas Khan|Mogoles|Humayun + Bairam Khan|1|
+batalla-de-mabila||España|Hernando de Soto|Tuskaloosa||1|
+toma-de-buda-1541||Habsburgo + Sacro Imperio + Bohemia + Hungría|Wilhelm von Roggendorf + Jeromos Záray|Imperio otomano + Transilvania|Solimán el Magnífico + Şehzade Mehmed + Selim II + Şehzade Bayezid + Hadım Suleiman Paşa|2|
+batalla-de-chupas||España|Cristóbal Vaca de Castro + Francisco de Carvajal + Alonso de Alvarado + Pedro Álvarez Holguín|Almagristas|Juan Balsa + Martín de Bilbao + Pedro de Candía|1|
+batalla-de-wayna-daga||Sultanato de Adel + Imperio otomano|Ahmad ibn Ibrihim al-Ghazi|Imperio etíope + Portugal|Gelawdewos|2|
+sitio-de-niza-1543||Saboya + Génova|Andrea Doria + Alfonso de Ávalos|Francia + Imperio otomano|Francisco de Borbón + Jeireddín Barbarroja|1|
+batalla-de-inaquito||España|Blasco Núñez Vela + Juan Cabrera + Sebastián de Belalcázar + Andrés Contero|Pizarristas|Pedro de Puelles + Benito Suárez de Carbajal|2|
+sitio-de-diu-1546||Portugal|João de Mascarenhas + João de Castro|Sultanato de Gujarat + Imperio otomano|Khoja Zufar|1|
+batalla-de-jaquijahuana||España|Pedro de la Gasca + Alonso de Alvarado + Francisco Hernández Girón + Pedro de Valdivia|Pizarristas|Francisco de Carvajal|1|
+sitio-de-eger-1552||Imperio otomano|Kara Ahmed Bajá + Hadım Ali Pasha de Buda + Sokollu Mehmet Bajá|Hungría|István Dobó|2|
+batalla-de-tucapel||España|Pedro de Valdivia|Mapuches|Lautaro + Caupolicán|2|
+batalla-de-marciano||Florencia + España + Sacro Imperio|Gian Giacomo Medici|Siena + Francia|Piero Strozzi|1|
+batalla-de-lagunillas||España|García Hurtado de Mendoza|Mapuches|Turcupichun|1|
+batalla-de-mataquito||España|Francisco de Villagra|Mapuches|Lautaro|1|
+toma-de-calais-1558||Francia|Francisco de Guisa|Inglaterra||1|
+sitio-de-oran-y-mazalquivir||España|Alfonso de Córdoba y Velasco + Álvaro de Bazán + Martín de Córdoba y Velasco + Francisco de Mendoza y Vargas|Imperio otomano + Francia|Hasán Bajá + Dragut Rais + Jafar Catania|1|
+batalla-de-carberry-hill||Partidarios de María Estuardo|James Hepburn, IV conde de Bothwell|Partidarios de Jacobo VI|William Kirkcaldy de Grange|2|
+sitio-de-ranthambore||Mogoles|Akbar + Mehtar Khan + Asaf Khan + Ghazi Khan Badakshani + Munim Khan|Mewar + Bundi|Rao Surjan Singh|1|
+batalla-de-jarnac||Católicos|Gaspard de Saulx + Enrique III de Francia + Luis III de Borbón-Montpensier|Hugonotes|Luis I de Borbón-Condé + Gaspar de Coligny|1|
+asedio-de-ishiyama-hongan-ji||Oda|Sakuma Nobumori + Niwa Nagahide + Harada Naomasa + Araki Murashige + Takayama Ukon|Ikkō-ikki + Mōri|Kōsa + Shimozuma Nakayuki + Shimozuma Rairyū + Saika Magoichi + Rokkaku Yoshikata|1|
+batalla-de-manila-1570||España|Martín de Goiti|Manila|Rajah Sulayman|1|
+sitio-de-famagusta||Imperio otomano|Lala Kara Mustafa Pasha|Venecia|Marcantonio Bragadin + Astorre Baglioni|1|
+batalla-de-molodi||Rusia + Cosacos del Don + Cosacos de Zaporiyia|Mikhail Vorotynsky + Dmitry Khvorostinin + Mikhail Cherkashenin|Kanato de Crimea + Horda de Nogái|Devlet I Giray|1|
+sitio-de-haarlem||Provincias Unidas|Wigbolt Ripperda + Guillermo de Orange|España|Fadrique Álvarez de Toledo y Enríquez de Guzmán + Conde de Bossu|2|
+sitio-de-la-rochelle-1573||Francia|Enrique III de Francia|La Rochelle + Inglaterra|Gabriel I de Montgomery|0|
+sitio-de-leiden||Provincias Unidas|Adrian van der Werf|España|Francisco de Valdés|1|
+ataque-de-limahong-a-manila||España|Juan de Salcedo + Guido de Lavezaris + Martín de Goiti + Gaspar Ramírez + Galo|Piratas chinos|Limahon + Shogo|1|
+batalla-de-mookerheyde||Países Bajos + Mercenarios alemanes|Luis de Nassau + Enrique de Nassau|España|Sancho Dávila y Daza|2|
+toma-de-tunez-1574||España|Gabriel Cerbellón|Imperio otomano|Occhiali + Scipione Cicala|2|
+batalla-de-haldighati||Mewar|Maharana Pratap + Bhim Singh Dodia + Ramdas Rathor + Ramshah Tomar + Shalivahan Singh Tomar|Mogoles|Man Singh I + Sayyed Ahmad Khan Barha + Asaf Khan I + Bahlol Khan + Abd al-Qadir Badayuni|2|
+saqueo-de-amberes||Amberes|Eberstein|España|Sancho Dávila y Daza + Julián Romero + Juan del Águila|2|
+batalla-de-tedorigawa||Uesugi|Uesugi Kenshin + Uesugi Kagetora + Uesugi Kagekatsu + Saito Tomonobu + Shibata Naganori|Oda|Shibata Katsuie + Maeda Toshiie + Sassa Narimasa + Ikeda Tsuneoki + Niwa Nagahide|1|
+batalla-de-mimigawa||Shimazu|Shimazu Yoshihisa + Shimazu Yoshihiro + Shimazu Toshihisa + Shimazu Iehisa + Shimazu Tadahira|Ōtomo|Ōtomo Sōrin + Ōtomo Yoshimune + Tawara Chikataka + Takita Shigekane + Saeki Korenori|1|
+batalla-de-alcantara-1580||España|Fernando Álvarez de Toledo + Sancho Dávila y Daza|Antonio, prior de Crato|Francisco de Portugal|1|
+sitio-de-pskov-1581-1582||Polonia-Lituania + Transilvania|Esteban I Báthory + Juan Zamoyski|Rusia|Shuisky||
+sitio-de-takatenjin||Takeda|Okabe Motonobu|Oda + Tokugawa|Honda Tadakatsu + Matsudaira Ietada + Ii Naomasa + Mizuno Tadashige + Mizuno Katsushige|2|
+batalla-de-la-isla-terceira||España|Álvaro de Bazán|Francia + Antonio, prior de Crato + Inglaterra|Felipe de Pedro Strozzi|1|
+sitio-de-takamatsu||Oda|Ukita Tadaie + Hachisuka Koroku + Kuroda Kanbei + Horio Yoshiharu + Asano Nagamasa|Mōri|Shimizu Muneharu + Nanba Denbe + Suechika Saemon + Kikkawa Motoharu + Kobayakawa Takakage||
+batalla-de-shizugatake||Toyotomi + Oda Nobukatsu|Niwa Nagahide + Ikeda Tsuneoki + Ikoma Chikamasa + Nakagawa Kiyohide + Toyotomi Hidenaga|Shibata Katsuie + Oda Nobutaka|Takigawa Kazumasu + Sakuma Morimasa + Shibata Katsumasa + Shibata Katsutoyo + Fuwa Naomitsu|1|
+batalla-de-komaki-y-nagakute||Toyotomi|Hori Hidemasa + Ikeda Tsuneoki + Mori Nagayoshi|Tokugawa|Mizuno Tadashige + Sakai Tadatsugu|1|
+batalla-de-okitanawate||Shimazu + Arima + Portugal|Arima Harunobu + Shimazu Iehisa + Shimazu Toyohisa + Niiro Tadamoto + Gaspar Coelho|Ryūzōji|Ryūzōji Takanobu + Nabeshima Naoshige|1|
+sitio-de-amberes-1584-1585||Provincias Unidas|Philips van Marnix + Justino de Nassau|España|Alejandro Farnesio + Juan del Águila + Cristóbal de Mondragón + Agustín Íñiguez + Biagio Capizucchi|2|
+sitio-de-colombo-1587||Portugal|João de Correia de Brito + Tomé de Sousa Arronches|Sitawaka|Rajasinha I|1|
+batalla-de-gravelinas-1588||España + Portugal|Alonso de Guzmán y Sotomayor + Juan Martínez de Recalde + Miguel de Oquendo + Diego de Medrano + Pedro de Valdés|Inglaterra + Provincias Unidas|Charles Howard + Francis Drake + John Hawkins + Justino de Nassau|2|
+batalla-de-ivry||Francia|Enrique IV de Francia|Liga Católica|Carlos de Lorena + Carlos, Duque de Aumale|1|
+sitio-de-odawara-1590||Toyotomi|Oda Nobukatsu + Maeda Toshiie + Uesugi Kagekatsu + Honda Tadakatsu + Sakai Ietsugu|Clan Hōjō|Hōjō Ujimasa + Hōjō Ujiteru + Hōjō Ujikuni + Hōjō Ujinao + Hōjō Ujitada|1|
+sitio-de-paris-1590||Francia + Hugonotes + Inglaterra|Enrique IV de Francia|España + Liga Católica|Alejandro Farnesio + Carlos Manuel de Saboya-Nemours|2|
+batalla-de-tondibi||Marruecos|Yuder Pachá|Imperio songhai|Askia Ishaq II|1|
+batalla-de-busan-1592||Joseon|Chong Pal|Toyotomi|Konishi Yukinaga + Sō Yoshitoshi|2|
+batalla-de-sacheon-1592||Joseon|Yi Sun Sin|Japón||1|
+batalla-de-nong-sarai||Ayutthaya|Naresuan + Ekathotsarot|Birmania|Mingyi Swa + Mangcacharo|1|
+batalla-de-danture||Portugal + Lascarins|Pedro Lopes de Sousa + Francisco da Silva + Gastão Coutinho + Francisco de Brito + Jayavira Bandara Mudali|Kandy|Vimala Dharma Surya I de Kandy + Ekanayaka Mudali|2|
+batalla-de-calugareni||Valaquia + Transilvania + Cosacos de Zaporiyia|Miguel el Valiente + Albert Király|Imperio otomano|Koca Sinan Pasha + Tiryaki Hasan Pasha + Mehmet Satîrgi Pasha|1|
+batalla-de-mezokeresztes||Imperio otomano + Kanato de Crimea|Mehmed III + Damat Ibrahim Pasha|Habsburgo + Sacro Imperio + Transilvania + Hungría + Bohemia + Papado + España + Valones|Maximiliano III de Austria + Segismundo Báthory|1|
+saqueo-de-cadiz-1596||España|Alonso Pérez de Guzmán el Bueno y Zúñiga + Alonso de Bazán|Inglaterra + Provincias Unidas|Charles Howard + Robert Devereux, II conde de Essex|2|
+batalla-de-chilcheollyang||Toyotomi|Todo Takatora + Katō Yoshiaki + Wakisaka Yasuharu + Konishi Yukinaga + Shimazu Yoshihiro|Joseon|Won Kyun + Choi Ho + Yi Ok-ki + Bae Sol|1|
+batalla-de-turnhout-1597||Provincias Unidas + Inglaterra|Mauricio de Nassau + Francis Vere|España|Jean de Rie de Varas|1|
+sitio-de-ulsan||Joseon + Dinastía Ming|Ma Gui + Gim Eungseo|Japón|Katō Kiyomasa|2|
+desastre-de-curalaba||España|Martín García Óñez de Loyola|Mapuches|Pelantaro + Anganamón + Huaiquimilla + Paillamapu|2|
+sitio-de-fushimi||Ishida Mitsunari|Kobayakawa Hideaki + Kasuya Takenori|Tokugawa|Torii Mototada + Matsudaira Ietada|1|
+sitio-de-ueda||Tokugawa|Tokugawa Hidetada + Sakakibara Yasumasa + Honda Masanobu + Sengoku Hidehisa + Okudaira Sadamasa|Clan Sanada|Sanada Masayuki + Sanada Yukimura|2|
+batalla-de-bantam-1601||Provincias Unidas|Wolfert Harmensz|Portugal|André Furtado de Mendonça|1|
+batalla-de-guraslau||Valaquia + Habsburgo + Cosacos de Zaporiyia|Miguel el Valiente + Giorgio Basta|Transilvania + Moldavia|Segismundo Báthory|1|
+batalla-de-kinsale||Inglaterra + Irlanda|Charles Blount, VIII barón de Mountjoy|Irlanda celta + España|Hugo O'Neill + Red Hugh O'Donnell + Juan del Águila + Richard Tyrell|1|
+sitio-de-ostende||Provincias Unidas + Inglaterra|Francis Vere + Frederick van Dorp + Charles van der Noot + Peter van Gieselles + John van Loon|España|Alberto de Austria + Ambrosio Spínola|2|
+batalla-de-gibraltar-1607||Provincias Unidas|Jacob van Heemskerk|España|Juan Álvarez de Avilés|1|
+batalla-de-klushino||Polonia-Lituania|Stanislaw Zolkiewski|Rusia + Suecia|Dimitri Shuiski + Jacob De la Gardie|1|
+sitio-de-osaka||Tokugawa|Tokugawa Hidetada|Toyotomi|Toyotomi Hideyori + Yodo-dono + Sanada Yukimura + Gotō Mototsugu + Kimura Shigenari|1|
+toma-de-la-mamora||España|Luis Fajardo y Chacón|Marruecos||1|
+batalla-de-cecora||Polonia-Lituania + Moldavia|Stanisław Żółkiewski + Estanislao Koniecpolski + Gaspar Graziani|Imperio otomano + Kanato de Crimea + Transilvania|Iskender Pasha + Khan Temir + Gabriel Bethlen|2|
+batalla-de-jotin-1621||Polonia-Lituania + Cosacos registrados|Jan Karol Chodkiewicz + Stanisław Lubomirski + Ladislao IV de Polonia + Petró Konashévych-Sahaidachny|Imperio otomano + Kanato de Crimea + Valaquia + Moldavia|Osman II + Ohrili Hüseyin Pasha + Khan Temir + Canibek Giray|1|
+batalla-de-hochst||Palatinado|Cristián de Brunswick|Liga Católica alemana + España|Johann Tserclaes, conde de Tilly + Tommaso Caracciolo|2|
+batalla-de-mbumbi||África Occidental Portuguesa|Pedro de Sousa Coelho|Reino del Congo|Paulo Afonso de Mbamba + Cosme de Pemba|1|
+sitio-de-bergen-op-zoom-1622||Provincias Unidas|Mauricio de Nassau + Ernesto de Mansfeld + Robert Henderson + Cristián de Brunswick + Nicolaas Schmelzing|España|Ambrosio Spínola + Hendrik van den Bergh|1|
+batalla-de-stadtlohn||Palatinado + Bohemia|Cristián de Brunswick|Liga Católica alemana|Johann Tserclaes|2|
+sitio-de-breda-1624-1625||Provincias Unidas + Inglaterra|Mauricio de Nassau + Justino de Nassau + Ernesto de Mansfeld + Horace Vere|España|Ambrosio Spínola + Carlos Coloma + Gonzalo Fernández de Córdoba y Cardona|2|
+batalla-de-elmina-1625||Compañía Neerlandesa de las Indias Occidentales|Jan Dircksz Lam|Portugal|Fernando de Sottomayor|2|
+batalla-de-san-juan-1625||España|Juan de Haro y Sanvítores|Provincias Unidas|Balduino Enrico|1|
+batalla-de-ningyuan||Jin Posterior|Nurhaci + Wunage|Dinastía Ming|Yuan Chonghuan + Man Gui + Zu Dashou + Zhu Mei + Zuo Fu|2|
+batalla-de-oliwa||Polonia-Lituania|Arend Dickmann|Suecia|Nils Stiernsköld|1|
+sitio-de-la-rochelle-1627-1628||Hugonotes + Inglaterra|Jean Guitton + George Villiers|Francia + España|Charles de Valois|2|
+sitio-de-stralsund||Stralsund + Suecia|Heinrich Holk + Alexander Seaton + Robert Monro + Robert Munro + Alexander Leslie|Sacro Imperio|Albrecht von Wallenstein|1|
+batalla-de-trzciana||Polonia-Lituania + Sacro Imperio|Estanislao Koniecpolski + Hans Georg von Arnim-Boitzenburg|Suecia|Gustavo II Adolfo de Suecia|1|
+sitio-de-bolduque||Provincias Unidas|Federico Enrique de Orange-Nassau|España|Anton Schetz|1|
+saqueo-de-magdeburgo||Sacro Imperio + Liga Católica alemana|Gottfried von Pappenheim + Johann Tserclaes|Magdeburgo|Dietrich von Falkenberg + Christian Wilhelm von Brandenburg|1|
+batalla-de-liaoluo||Dinastía Ming|Zheng Zhilong|Compañía Neerlandesa de las Indias Orientales + Piratas chinos|Hans Putmans + Liu Xiang|1|
+batalla-de-corbie||Francia|Cardenal Richelieu|España + Sacro Imperio|Caravaio + Campani|1|
+batalla-de-tornavento||Francia + Saboya|Charles de Créquy de Lesdiguières + Víctor Amadeo I|España|Diego Mexía Felípez de Guzmán|0|
+sitio-de-azov-1637-1642||Cosacos del Don + Cosacos de Zaporiyia + Circasianos|Ivan Katorzhnyi + Mikhail Tatarinov + Pavel Mikhnovych|Imperio otomano + Kanato de Crimea|Gazi Huseyin Bajá + Abaza Damad Siyavuş Paixà + Janissary Kethüda Haydar Ağazade + Bahadır I Giray||
+toma-de-azov-por-los-cosacos||Cosacos del Don + Cosacos de Zaporiyia + Circasianos|Ivan Katorzhnyi + Mikhail Tatarinov + Pavel Mikhnovych|Imperio otomano + Kanato de Crimea|Gazi Huseyin Bajá + Abaza Damad Siyavuş Paixà + Janissary Kethüda Haydar Ağazade + Bahadır I Giray|1|
+toma-de-elmina-por-los-neerlandeses||Compañía Neerlandesa de las Indias Occidentales|Hans Coine|Portugal||1|
+sitio-de-fuenterrabia||Francia|Enrique II de Borbón-Condé + Henri d'Escoubleau de Sourdis|España|Juan Alfonso Enríquez de Cabrera|2|
+batalla-de-las-dunas-1639||España + Portugal|Antonio de Oquendo + Lope de Hoces + Miguel de Horna|Provincias Unidas|Maarten Harpertszoon Tromp + Witte de With + Joost Banckert + Johan Evertsen|2|
+batalla-de-songjin||Dinastía Qing|Hung Taiji + Jirgalang + Dorgon + Dodo + Ajige|Dinastía Ming|Hong Chengchou + Zu Dashou + Wu Sangui + Cao Bianjiao + Yang Guozhu|1|
+batalla-de-montjuic||Principado de Cataluña + Francia|Francesc de Tamarit + Jorge Estuardo|España|Pedro Fajardo de Zúñiga y Requeséns|1|
+batalla-de-wolfenbuttel||Suecia + Francia + Ducado de Brunswick-Luneburgo|Carl Gustaf Wrangel + Hans Christoff von Königsmarck + Jean-Baptiste Budes, Comte de Guébriant + Hans Caspar von Klitzing|Sacro Imperio + Baviera|Leopoldo Guillermo de Austria + Octavio Piccolomini + Johann von Reuschenberg + Joachim Christian von Wahl + Franz von Mercy|1|
+toma-de-malaca-por-los-neerlandeses||Compañía Neerlandesa de las Indias Orientales + Johor|Adriaen Antonisz + Jakob Cooper + Minne Williemsz Caertekoe + Johannes Lamotius|Portugal|Manuel de Sousa Coutinho|1|
+batalla-de-montijo||Portugal|Matias de Albuquerque|España|Ghislain de Bryas + Carlo Andrea Caracciolo|0|
+batalla-del-paso-de-shanhai||Dinastía Qing + Dinastía Ming|Dorgon + Wu Sangui + Fan Wencheng + Laimbu + Ajige|Dinastía Shun|Li Zicheng|1|
+batalla-de-philiphaugh||Realistas ingleses|James Graham, I marqués de Montrose|Covenanters|David Leslie|2|
+batallas-de-la-naval-de-manila||Provincias Unidas|Maarten Gerritsz Vries + Antonio Camb|España|Lorenzo Ugalde de Orellana + Sebastián López + Agustín de Cepeda + Cristóbal Marquéz de Valenzuela + Francisco de Esteyvar|2|
+batalla-de-korsun||Cosacos de Zaporiyia + Kanato de Crimea|Bogdán Jmelnitski + Mykhailo Krychevsky + Iván Bogun + Iván Sirkó + Maksym Kryvonis|Polonia-Lituania|Mikołaj Potocki + Marcin Kalinowski|1|
+batalla-de-pyliavtsi||Cosacos de Zaporiyia + Kanato de Crimea|Bogdán Jmelnitski + Timoféi Jmelnitski + Maksym Kryvonis + Iván Bogun + Iván Sirkó|Polonia-Lituania|Władysław Dominik Zasławski-Ostrogski + Mikołaj Ostroróg + Jeremi Wiśniowiecki + Janusz Tyszkiewicz Łohojski + Aleksander Koniecpolski|1|
+batalla-de-zusmarshausen||Sacro Imperio + Baviera|Raimondo Montecuccoli + Jost Maximilian von Bronckhorst-Gronsfeld + Peter Melander Graf von Holzappel|Suecia + Francia|Carl Gustaf Wrangel + Enrique de la Tour d'Auvergne-Bouillon|2|
+primera-batalla-de-guararapes||Brasil colonial|André Vidal de Negreiros + João Fernandes Vieira + Filipe Camarão + Henrique Dias + Antônio Dias Cardoso|Provincias Unidas|Tenente Van Den Brander + Tenente Brinc + Tenente Van Elts|1|
+sitio-de-praga-1648||Suecia|Hans Christoff von Königsmarck + Carlos X Gustavo de Suecia|Bohemia|Rudolf von Colloredo + Jiří Plachý|0|
+segunda-batalla-de-guararapes||Brasil colonial|André Vidal de Negreiros + João Fernandes Vieira + Filipe Camarão + Henrique Dias + Antônio Dias Cardoso|Provincias Unidas|Tenente Van Den Brander + Tenente Brinc + Tenente Van Elts|1|
+sitio-de-drogheda||Commonwealth de Inglaterra|Oliver Cromwell|Irlanda + Irlanda confederada|Arthur Aston|1|
+batalla-de-berestechko||Hetmanato cosaco + Kanato de Crimea|Bogdán Jmelnitski + Iván Bogun + Dzhulaibek + Tatars + İslâm III Giray|Polonia-Lituania|Juan II Casimiro + Jeremi Wisniowiecki + Mikołaj Potocki + Marcin Kalinowski + Esteban Czarniecki|2|
+batalla-de-batih||Hetmanato cosaco + Kanato de Crimea|Bogdán Jmelnitski + Timoféi Jmelnitski + Iván Nikiforovich Zolotarenko + Iván Bogun + Iván Sirkó|Polonia-Lituania|Marcin Kalinowski + Zygmunt Przyjemski + Marek Sobieski + Marcin Czarniecki + Samuel Kalinowski|1|
+sitio-de-jasna-gora||Suecia|Burchard von Lühnen|Polonia-Lituania|Augustyn Kordecki + Stanisław Warszycki|2|
+batalla-de-varsovia-1656||Suecia + Brandeburgo|Carlos X Gustavo de Suecia + Federico Guillermo I de Brandeburgo|Polonia-Lituania + Kanato de Crimea|Juan II Casimiro Vasa|1|
+asalto-a-copenhague-1659||Dinamarca-Noruega + Provincias Unidas|Federico III de Dinamarca + Hans von Schack|Suecia|Carlos X Gustavo de Suecia + Gustaf Otto Stenbock|1|
+batalla-de-konotop||Kanato de Crimea + Polonia-Lituania|Mehmed IV Giray + Iván Vihovski + Iván Bogun + Hryhoriy Hulyanytsky + Krzysztof Łaski|Rusia|Alexey Trubetskoy + Iván Fedorovich Bespaly|1|
+batalla-de-nyborg||Suecia|Felipe Florino del Palatinado-Sulzbach + Gustaf Otto Stenbock|Dinamarca-Noruega + Brandeburgo + Polonia-Lituania + Provincias Unidas|Hans von Schack + Ernst Albrecht von Eberstein + Esteban Czarniecki + Michiel de Ruyter|2|
+batalla-de-pratapgarh||Sultanato de Bijapur|Afzal Khan + Bada Sayyid + Fazal Khan + Rustam Zaman + Krishnaji Bhaskar|Confederación maratha|Shivaji + Kanhoji Jedhe + Tanaji Malusare + Netaji Palkar + Moropant Trimbak Pingle|2|
+batalla-de-ameixial||Portugal + Expedición inglesa a Portugal|Sancho Manuel de Vilhena + Federico de Schomberg|España|Juan José de Austria|1|
+saqueo-de-surat-1664||Confederación maratha|Shivaji|Mogoles|Inayat Khan|1|
+batalla-de-lowestoft||Inglaterra|Jacobo II de Inglaterra + William Penn|Provincias Unidas|Jacob van Wassenaer Obdam|1|
+batalla-de-los-cuatro-dias||Inglaterra|George Monck|Provincias Unidas|Michiel de Ruyter|2|
+batalla-de-sinhagad||Confederación maratha|Tanaji Malusare + Suryaji Malusare + Shelar Mama|Mogoles|Uday Bhan|1|
+batalla-de-saraighat||Ahom + Jaintia + Reino kachari|Lachit Borphukan + Supangmung + Sunyatphaa + Atan Burhagohain|Mogoles + Jaipur + Cooch Behar|Ram Singh I + Munnawar Khan|1|
+batalla-de-jotin-1673||Polonia-Lituania|Juan III Sobieski|Imperio otomano|Hussein Pasha|1|
+sitio-de-maastricht-1673||Francia|Luis XIV + Vauban|Provincias Unidas + España|Jacques de Fariaux|1|
+batalla-de-sasbach||Francia|Enrique de la Tour de Auvergne-Bouillon|Sacro Imperio|Raimondo Montecuccoli|1|
+batalla-de-augusta-1676||Provincias Unidas + España|Michiel de Ruyter|Francia|Abraham Duquesne|0|
+batalla-de-lund||Suecia|Carlos XI de Suecia + Simon Grundel-Helmfelt + Johan Galle + Otto Wilhelm von Fersen + H. von Burghausen|Dinamarca-Noruega|Cristián V de Dinamarca + Friedrich von Arensdorff + Carl von Arensdorff|1|
+batalla-de-palermo-1676||Francia|Louis Victor de Rochechouart de Mortemart + Abraham Duquesne|Provincias Unidas + España|Jan den Haen + Diego de Ibarra|1|
+batalla-de-kge-bay||Dinamarca-Noruega|Niels Juel|Suecia|Henrik Horn|1|
+batalla-de-penghu||Dinastía Qing|Kangxi + Shi Lang|Leales a los Ming|Zheng Keshuang + Liu Guoxuan|1|
+sitio-de-buda-1686||Liga Santa|Carlos V de Lorena + Luis Guillermo de Baden-Baden + Paul I + Ernst Rüdiger von Starhemberg + Manuel López de Zúñiga|Imperio otomano|Abdurrahman Abdi Arnavut Pasha + Sarı Süleyman Paşa|1|
+segunda-batalla-de-mohacs||Sacro Imperio|Carlos V de Lorena + Maximiliano II Emanuel de Baviera + Luis Guillermo de Baden-Baden + Enea Silvio Piccolomini + Eugenio de Saboya|Imperio otomano|Sarı Süleyman Paşa + Mustafa Pasha de Rodosto + Eseid Mustafa Pasha + Jafer Pasha|1|
+sitio-de-golconda||Mogoles|Aurangzeb + Kilich Khan + Ghazi ud-Din Khan Feroze Jung I + Saf Shikan Khan + Azam Shah|Golconda|Abul Hasan Qutb Shah + Muqarrab Khan|1|
+sitio-de-belgrado-1688||Habsburgo + Baviera|Maximiliano II Emanuel de Baviera + Eugenio de Saboya + Jovan Monasterlija|Imperio otomano|Yegen Osman Paixà|1|
+sitio-de-derry||Guillermitas|Henry Baker + Adam Murray + George Walker + John Mitchelburne|Jacobitas + Francia|Jacobo II de Inglaterra + Richard Hamilton + Conrad von Rosen + Comte de Maumont|1|
+batalla-de-staffarda||Francia|Nicolas Catinat|Saboya + España + Sacro Imperio|Víctor Amadeo II de Saboya + Príncipe Eugène de Savoy|1|
+batalla-de-ulan-butung||Dinastía Qing|Fuquan + Changning|Zungaria|Galdan Boshugtu Khan||
+batalla-de-slankamen||Imperio otomano|Köprülü Fazıl Mustafa|Austria + Sacro Imperio|Luis Guillermo de Baden-Baden|2|
+batalla-de-marsaglia||Francia|Nicolas Catinat|Saboya + España|Victor Amadeus II de Savoy|1|
+batalla-de-neerwinden-1693||Francia|François-Henri de Montmorency + Patrick Sarsfield|Inglaterra + Provincias Unidas|Guillermo III de Inglaterra|1|
+sitio-de-namur-1695||Francia|Louis François de Boufflers + François de Neufville de Villeroy + Guiscard|Provincias Unidas + Inglaterra + Escocia + Sacro Imperio|Guillermo III de Inglaterra + Menno van Coehoorn + Maximiliano II Emanuel de Baviera + Federico I de Prusia + Carlos Enrique de Lorena|2|
+batalla-de-jao-modo||Dinastía Qing|Kangxi + Sun Sike|Zungaria|Galdan Boshugtu Khan|1|
+saqueo-de-cartagena-1697||Francia|Bernard Desjean, Baron de Pointis + Jean-Baptiste du Casse|España|Sancho Jimeno Cartagena|1|
+sitio-de-barcelona-1697||Francia|Luis José de Vendôme|España|Francisco Antonio Fernández de Velasco y Tovar + Príncipe George de Hesse-Darmstadt|1|
+batalla-de-carpi||Habsburgo|Eugenio de Saboya|Francia|Nicolas Catinat|1|
+batalla-de-chiari||Habsburgo|Eugenio de Saboya + Guido von Starhemberg|Francia + España + Saboya|François de Neufville de Villeroy + Nicolas Catinat + Víctor Amadeo II de Saboya|1|
+batalla-de-cadiz-1702||España|Francisco del Castillo y Fajardo|Inglaterra + Provincias Unidas|George Rooke + James Butler|1|
+batalla-de-friedlingen||Francia|Claude Louis Hector de Villars|Sacro Imperio|Luis Guillermo de Baden-Baden|1|
+batalla-de-kliszow||Polonia-Lituania + Sajonia|Augusto II el Fuerte + Adam Heinrich von Steinau|Suecia|Carlos XII|2|
+batalla-de-luzzara||Sacro Imperio|Eugenio de Saboya + Carlos Tomás de Lorena-Vaudemont + Visconti + Charles|Francia + Saboya|Luis José de Vendôme + Felipe V de España + Carlos III de Gonzaga-Nevers + Víctor Amadeo II de Saboya|0|
+batalla-de-rande||Inglaterra + Provincias Unidas|George Rooke + Philips van Almonde|Francia + España|François Louis de Rousselet + Manuel de Velasco y Tejada|1|
+batalla-de-speyerbach||Francia|Camille d'Hostun de la Baume|Hesse-Kassel + Palatinado|Federico I de Suecia + Juan Ernesto de Nassau-Weilburg|1|
+primera-batalla-de-hochstadt||Sacro Imperio|Hermann Otto II de Limburg Stirum + Leopoldo I de Anhalt-Dessau|Francia + Baviera|Claude Louis Hector de Villars + Maximiliano II Emanuel|2|
+batalla-de-chamkaur||Mogoles + Estados de las colinas de India + Dinastía Deva de Jammu|Wazir Khan + Zabardast Khan + Khwaja Muhammad + Nahar Khan + Mu'nim Khan|Sijs|Gurú Gobind Singh + Bhai Daya Singh + Bhai Dharam Singh + Bhai Mohkam Singh + Bhai Himmat Singh|1|
+toma-de-gibraltar-1704||Borbónicos + España|Diego de Salinas|Austracistas + Habsburgo + Inglaterra + Provincias Unidas|George Rooke|2|
+batalla-de-calcinato||Francia|Luis José de Vendôme|Habsburgo|Cristián Detlev Reventlow|1|
+batalla-de-fraustadt||Suecia|Carl Gustaf Rehnskiöld + Axel Sparre + Alexander Hummerhielm|Sajonia + Rusia|Johann Matthias von der Schulenburg + Gans Vostromirsky|1|
+batalla-de-holowczyn||Suecia|Carlos XII de Suecia + Carl Gustaf Rehnskiöld|Rusia|Borís Sheremétev + Aleksandr Danílovich Ménshikov + Anikita Repnin|1|
+batalla-de-lesnaya||Suecia|Adam Ludwig Lewenhaupt|Rusia|Anikita Repnin + Aleksandr Danílovich Ménshikov|2|
+sitio-de-lille-1708||Provincias Unidas + Gran Bretaña + Habsburgo|Eugenio de Saboya + Juan Guillermo Friso de Orange-Nassau + John Churchill, I duque de Marlborough + Henry de Nassau + Claude-Frédéric t'Serclaes van Tilly|Francia + España + Baviera|Louis François de Boufflers + Luis José de Vendôme + Luis de Francia + Jacobo Fitz-James-Stuart y Churchill + Maximiliano II Emanuel de Baviera|1|
+toma-de-menorca-1708||Gran Bretaña + Provincias Unidas|James Stanhope + George Wade + John Leake|España + Francia||1|
+batalla-de-brihuega||Borbónicos + Francia + España|Luis José de Vendôme|Austracistas + Gran Bretaña|James Stanhope|1|
+batalla-de-helsingborg||Suecia|Magnus Stenbock|Dinamarca-Noruega|Jørgen Rantzau|1|
+batalla-de-villaviciosa||Borbónicos + Francia + España|Luis José de Vendôme + Felipe V de España|Austracistas + Habsburgo + Provincias Unidas|Guido von Starhemberg|1|
+batalla-de-zaragoza-1710||Borbónicos + Francia + España|Marqués de Bay|Austracistas + Habsburgo + Gran Bretaña + Provincias Unidas|Guido Starhemberg + James Stanhope|2|
+batalla-de-gadebusch||Suecia|Magnus Stenbock|Dinamarca-Noruega + Sajonia|Federico IV de Dinamarca + Jobst von Scholten + Jacob Heinrich von Flemming|1|
+sitio-de-barcelona-de-1714||Borbónicos + Francia + España|Antoine Le Prestre de Vauban + Restaino Cantelmo-Stuart + Jorge Próspero de Verboom|Austracistas + Tres Comunes de Cataluña + Diputación del General de Cataluña + Consejo de Ciento de Barcelona + Brazo militar de Cataluña|Antonio de Villarroel + Juan Bautista Basset + Rafael Casanova|1|
+sitio-de-belgrado-1717||Habsburgo + Baviera|Eugenio de Saboya + Johann Georg von der Hauben + Carlos I Alejandro de Wurtemberg + János Pálffy + Damian Casimir von Dalberg|Imperio otomano + Kanato de Crimea|Hacı Halil Pasha + Mustafa Pasha + Beylerbeyi Maktulzade Ali Pasha + Beylerbeyi Numan Pasha|1|
+batalla-del-cabo-passaro||España|Antonio de Gaztañeta + Francisco Chacón Medina y Salazar|Gran Bretaña|George Byng|2|
+batalla-de-francavilla||España|Juan Francisco de Bette + Marqués de Lede|Austria|Claude Florimond de Mercy + Conde de Mercy + Federico Guillermo I de Schleswig-Holstein-Sonderburg-Beck|1|
+batalla-de-glen-shiel||Gran Bretaña|Joseph Wightman + Jasper Clayton + George Munro de Culcain|Jacobitas|George Keith + Nicolás Bolaño + Robert Roy McGregor|1|
+batalla-de-gulnabad||Persia safávida|Mohammad Qoli Khan + Ali Mardan Khan + Príncipe Rostom de Kartli + Philippe Colombe + Seyyed Abdollah|Hotakíes|Mir Mahmud Hotaki + Ashraf Kan + Amanullah Khan + Nesrollah|2|
+caida-de-isfahan||Hotakíes|Mir Mahmud Hotaki|Persia safávida|Sultan Husayn|1|
+sitio-de-gibraltar-1727||Gran Bretaña|Jasper Clayton + Charles Wager|España|Cristóbal de Moscoso Montemayor y Córdoba + Jorge Próspero de Verboom|1|
+batalla-de-anrakai||Kanato kazajo|Abul Khair Khan|Zungaria||1|
+batalla-de-damghan-1729||Persia safávida|Nader Sah + Lotf Ali Khan + Tahmasp Khan Jalayer + Fath Ali Khan Kayani + Latif Khan|Hotakíes|Ashraf Kan + Mohammad Seidal + Nasrullah Khan + Zebardust Khan|1|
+batalla-de-guastalla||Francia + Cerdeña|Carlos Manuel III de Cerdeña + François-Marie de Broglie + François de Franquetot de Coigny|Habsburgo|Dominik von Königsegg-Rothenfels + Federico Luis de Wurtemberg-Winnental|1|
+batalla-de-san-pietro||Francia + Cerdeña|François de Franquetot de Coigny|Habsburgo|Claude Florimond de Mercy + Federico Luis de Württemberg-Winnental|1|
+batalla-de-yeghevard||Persia safávida|Nader Sah|Imperio otomano|Köprülü Abdullah Pasha + Mustafa Pasha|1|
+sitio-de-kandahar-1738||Persia afsárida|Nader Sah + Reza Qoli Afshar + Mulla Adineh Mostafi Bakhtiari + Tahmasp Qoli Khan Jalayer + Kalbi khan Osivand|Hotakíes|Hussain Hotak + Mohammad Seidal Khan + Younis Kakar|1|
+batalla-de-stavuchany||Rusia + Cosacos de Zaporiyia|Burkhard Christoph von Münnich + Gustav von Biron + Karl von Biron|Imperio otomano + Kanato de Crimea|Serasker Veli Pasha + Iliaș Colceag + Genj Ali Pasha + İslâm Geray|1|
+batalla-de-campo-santo||Habsburgo + Cerdeña|Otto Ferdinand, Graf von Abensperg und Traun + Ferdinand Charles, comte d'Aspremont-Lynden|España|Juan de Gages|0|
+batalla-de-kars-1745||Persia afsárida|Nader Sah|Imperio otomano|Abdullah Pasha|1|
+sitio-de-louisbourg-1745||Gran Bretaña + Estados Unidos|William Pepperrell + Peter Warren + John Bradstreet + Edward Tyng|Francia|Louis Du Pont Duchambon + Pierre Morpain + Joseph Marin de la Malgue|1|
+batalla-de-piacenza||Habsburgo|José Venceslao de Liechtenstein + Antoniotto Botta Adorno + Maximilian Ulysses Browne|España + Francia + Nápoles + Génova|Jean Bonaventure du Mont, comte de Gages + Jean-Baptiste Desmarets|1|
+batalla-de-lauffeld||Francia|Mauricio de Sajonia|Sacro Imperio + Provincias Unidas + Gran Bretaña + Hannover|Guillermo Augusto de Cumberland + Károly József Batthyány + Carlos Augusto de Waldeck-Pyrmont|1|
+sitio-de-arcot||Gran Bretaña + Compañía Británica de las Indias Orientales + Confederación maratha|Muhammed Ali Khan Wallajah + Murari Rao|Francia + Compañía Francesa de las Indias Orientales|Joseph François Dupleix + Charles Godeheu + Chanda Sahib + Raza Sahib|1|
+batalla-de-praga-1757||Prusia|Federico II el Grande|Habsburgo|Leopold Joseph von Daun||
+saqueo-de-delhi-1757||Confederación maratha|Raghunathrao + Malharrao Holkar + Manaji Paygude + Sakharam Bapu + Dattaji Rao Scindia|Rohilkhand|Najib ad-Dawlah + Mian Qutb Shah|1|
+sitio-de-fort-william-henry||Gran Bretaña|George Monro|Francia + Nueva Francia + Abenaki + Kanawake + Nipissing + Ojibwa + Ottawa + Mississauga|Louis-Joseph de Montcalm|2|
+batalla-de-lagos-1759||Gran Bretaña|Edward Boscawen|Francia|Jean-François de La Clue-Sabran|1|
+batalla-de-kirtipur||Lalitpur|Kaji Danuwanta Pradhan + Rey Gyan Praja Malla + Reina Kirti Laxmi Pradhan|Gorkha|Kalu Pande + Surpratap Shah + Dal Mardan Shah + Tularam Pande + Birbhadra Thapa|2|
+caida-de-ayutthaya||Birmania (Konbaung)|Hsinbyushin + Maha Nawrahta + Ne Myo Thihapate + Nemyo Gonnarat + Mingyi Kamani Sanda|Ayutthaya|Ekkathat + Chaophraya Phrakhlang + Phraya Yommaraj + Phraya Phollathep + Phraya Phetchaburi Rueang|1|
+batalla-de-kagul||Rusia + Cosacos de Zaporiyia|Piotr Rumiántsev|Imperio otomano + Kanato de Crimea|Ivazzade Halil Pasha + Kaplan II Giray|1|
+batalla-de-larga||Rusia|Piotr Rumiántsev|Imperio otomano + Kanato de Crimea|Kaplan II Giray|1|
+asedio-de-basora-por-los-persas||Imperio otomano + Mamelucos de Irak + Al-Muntafiq + Omán + Compañía Británica de las Indias Orientales|Solayman Aqa + Abd ol-Rahman + Shaykh Mohanna + Ahmad bin Said al-Busaidi + Henry Moore|Persia zand + Bushehr + Banu Ka'b + Al-Qasimi + Reino de Khaza'il + Bani Khalid|Sadiq Khan Zand + Ali Mohammad Zand + Shaykh Ahmad + Shaykh Naser + Hajji Naser|2|
+batalla-de-wadgaon||Confederación maratha|Mahadaji Shinde + Tukoji Rao Holkar + Nana Fadnavis|Compañía Británica de las Indias Orientales|Thomas Goddard + James Stuart + Charles Egerton + Cay + Cockburn|1|
+gran-asedio-de-gibraltar||Gran Bretaña + Hannover|George Augustus Eliott + Roger Curtis + August de la Motte|España + Francia|Martín Álvarez de Sotomayor + Luis de Córdova y Córdova + Antonio Barceló|1|
+sitio-de-charleston-1780||Gran Bretaña|Henry Clinton + Mariot Arbuthnot|Estados Unidos|Benjamin Lincoln|1|
+batalla-de-la-bahia-de-chesapeake||Francia|François Joseph Paul de Grasse|Gran Bretaña||1|
+sitio-de-pensacola||España + Francia|Bernardo de Gálvez + Juan Manuel Cagigal y Monserrat + José Solano y Bote + Jerónimo Girón y Moctezuma + José de Ezpeleta y Galdeano|Gran Bretaña + Principado de Waldeck|John Campbell + Konrad von Horn|1|
+batalla-de-los-santos||Gran Bretaña|George Rodney + Samuel Hood|Francia|François Joseph Paul de Grasse + Louis Antoine de Bougainville|1|
+batalla-de-ngoc-hoi-ong-a||Dinastía Qing + Vietnam (dinastía Lê)|Qianlong + Sun Shiyi + Xu Shiheng + Shang Weisheng + Zhang Chaolong|Tây Sơn|Nguyễn Huệ + Phan Văn Lân + Ngô Văn Sở + Nguyễn Tăng Long + Đặng Xuân Bảo|2|
+asalto-de-izmail||Rusia + Cosacos del mar Negro|Aleksandr Suvórov + Alexander Samoylov + Mijaíl Kutúzov + Pável Potiomkin + José de Ribas|Imperio otomano + Kanato de Crimea|Aydoslu Mehmed Pasha + Pasha de Kiliia + Mehmet Pasha + Hafiz Pasha + Qaplan Geray|1|

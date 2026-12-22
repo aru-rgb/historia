@@ -73,7 +73,7 @@ batalla-de-tinchebray|Disputa por la sucesión normanda|Inglaterra|Enrique I de 
 batalla-de-bremule|Guerras entre Inglaterra y Francia|Inglaterra|Enrique I de Inglaterra|Francia|Luis VI|1|
 batalla-de-didgori|Guerras georgiano-selyúcidas|Georgia|David IV|Imperio selyúcida|Ilghazi|1|
 batalla-del-estandarte|Guerras entre Inglaterra y Escocia|Inglaterra|Guillermo de Aumale|Escocia|David I|1|
-batalla-de-yancheng|Guerras Jin-Song|Dinastía Song|Yue Fei|Dinastía Jin|Wuzhu|1|
+batalla-de-yancheng|Guerras Jin-Song|Dinastía Song|Yue Fei|Dinastía Jin (yurchen)|Wuzhu|1|
 batalla-de-lincoln-1141|La Anarquía|Partidarios de Matilde|Roberto de Gloucester + Ranulfo de Chester|Partidarios de Esteban|Esteban de Inglaterra|1|
 toma-de-almeria-1147|Reconquista|Castilla y León + Génova + Barcelona + Navarra|Alfonso VII|Almorávides||1|
 sitio-de-damasco|Segunda cruzada|Damasco|Mu'in ad-Din Unur|Cruzados|Luis VII + Conrado III + Balduino III|1|
@@ -98,8 +98,8 @@ batalla-de-adrianopolis-1205|Guerras búlgaro-latinas|Bulgaria|Kaloján|Imperio 
 batalla-de-las-navas-de-tolosa|Reconquista|Castilla + Aragón + Navarra|Alfonso VIII + Pedro II de Aragón + Sancho VII de Navarra|Imperio almohade|Muhammad an-Nasir|1|
 batalla-de-muret|Cruzada albigense|Cruzados|Simón de Montfort|Aragón + Tolosa|Pedro II de Aragón + Raimundo VI de Tolosa|1|
 batalla-de-bouvines|Guerra anglo-francesa de 1213-1214|Francia|Felipe II Augusto|Sacro Imperio + Flandes + Inglaterra|Otón IV + Fernando de Flandes|1|
-asedio-de-zhongdu-1215|Conquista mongola de los Jin|Imperio mongol|Gengis Kan|Dinastía Jin||1|
-sitio-de-zhongdu|Conquista mongola de los Jin|Imperio mongol|Gengis Kan|Dinastía Jin||1|=asedio-de-zhongdu-1215
+asedio-de-zhongdu-1215|Conquista mongola de los Jin|Imperio mongol|Gengis Kan|Dinastía Jin (yurchen)||1|
+sitio-de-zhongdu|Conquista mongola de los Jin|Imperio mongol|Gengis Kan|Dinastía Jin (yurchen)||1|=asedio-de-zhongdu-1215
 batalla-de-lincoln-1217|Primera guerra de los Barones|Inglaterra|Guillermo el Mariscal|Barones ingleses + Francia|Tomás de Perche|1|
 batalla-de-sandwich|Primera guerra de los Barones|Inglaterra|Hubert de Burgh|Francia|Eustaquio el Monje|1|
 batalla-del-rio-kalka|Incursión mongola en Europa oriental|Imperio mongol|Jebe + Subotai|Rus de Kiev + Cumanos|Mstislav el Audaz + Mstislav III de Kiev|1|

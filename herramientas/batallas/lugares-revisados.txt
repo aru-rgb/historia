@@ -147,3 +147,8 @@ batalla-de-mosul|36.34|43.13|exacta||
 batalla-de-raqqa|35.95|39.01|exacta||
 ofensiva-azeri-de-2023|39.815|46.752|aproximada||La ofensiva abarcó toda la región: el marcador señala su capital.
 ataque-de-hamas-del-7-de-octubre|31.4|34.5|aproximada||Hubo ataques en muchos puntos alrededor de Gaza.
+asedio-de-zara|44.114|15.228|exacta|Zadar (Croacia)|
+asedio-de-chateau-gaillard|49.238|1.403|exacta|Les Andelys (Francia)|
+sitio-de-riazan|54.397|40.428|exacta|Riazán la Vieja (Rusia)|
+batalla-de-hjorungavagr|62.358|6.1|discutida|Hjørungavåg (Noruega)|La tradición la sitúa en Hjørungavåg, pero no hay acuerdo.
+asedio-de-la-roca-sogdiana|38.5|67.5|discutida||No se ha identificado la fortaleza; las propuestas distan unos 270 km.
