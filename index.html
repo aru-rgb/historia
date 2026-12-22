@@ -2424,7 +2424,13 @@ const qic=(p,s=22)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="n
 const QSNAP={};
 const qsnap=s=>QSNAP[s]||(QSNAP[s]=fetch(`quienes/${s}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}));
 async function qload(){if(QE)return QE;const j=await fetch("quienes/index.json").then(r=>{if(!r.ok)throw 0;return r.json()});
-  j.Y=Object.fromEntries(j.snaps);j.byI={};j.e.forEach(e=>{j.byI[e.i]=e;e.ag=[...new Set(e.s.map(s=>qage(j.Y[s])[0]))]});QE=j;return j}
+  j.Y=Object.fromEntries(j.snaps);j.byI={};j.nom=j.nom||{};
+  /* j.nom: nombres que no tocan en una fecha (null = sin nombre, texto = nombre de entonces). «sm» son los mapas donde sale; «s», los que pregunta el juego:
+     fuera los que se quedan sin nombre y los que comparten nombre con otro trozo del mismo mapa */
+  const rep={};Object.values(j.nom).forEach(m=>Object.entries(m).forEach(([y,n])=>{if(n)rep[y+n]=(rep[y+n]||0)+1}));
+  j.e.forEach(e=>{const m=j.nom[e.i]||{};e.sm=e.s;e.s=e.s.filter(s=>{const y=j.Y[s];return!(y in m)||m[y]&&rep[y+m[y]]===1&&!j.e.some(o=>o!==e&&o.n===m[y]&&o.s.includes(s))});j.byI[e.i]=e;e.ag=[...new Set(e.s.map(s=>qage(j.Y[s])[0]))]});QE=j;return j}
+/* el territorio con el nombre que tenía en ese año (null si no se sabe) */
+const qen=(i,y)=>{const e=QE.byI[i],m=QE.nom[i];if(!e||!m||!(y in m))return e||null;if(!m[y])return null;const o=QE.e.find(x=>x.n===m[y]);return{...e,n:m[y],a:o?o.a:(QE.alias||{})[m[y]]||[],en:o?o.en:[]}};
 /* lista de (entidad, mapa) según la configuración */
 function qpool(c){const eps=c.ep.length?c.ep:QAGES.map(a=>a[0]),zos=c.zo.length?c.zo:null;
   const base=QE.e.map(e=>({e,s:e.s.filter(s=>eps.includes(qage(QE.Y[s])[0]))})).filter(x=>x.s.length&&(!zos||x.e.z.some(z=>zos.includes(z))));
@@ -2547,7 +2553,7 @@ async function qplay(c){
     document.body.classList.add("nofoot");app.innerHTML=`<div class="tlstage qestage"><section class="qe-gh"><a class="qe-back" href="#juegos/quienes" id="qback2">← Configuración</a><div class="qe-ttl"><h1>¿Quién es?</h1><p>${esc(qdesc(c))}</p></div></section><div class="qe-end"><div class="big">${pts.toLocaleString("es-ES")}<small> puntos</small></div>${nw?'<div class="nr">¡Nuevo récord!</div>':""}<h2>${ok} acierto${ok===1?"":"s"} de ${hist.length}</h2><p>Récord en ${esc(QMOD.find(m=>m[0]===M)[1])}: <b>${(R["b_"+M]||0).toLocaleString("es-ES")}</b> · Puntos acumulados: <b>${(R.tot||0).toLocaleString("es-ES")}</b></p><div class="qe-row" style="justify-content:center"><button class="qe-btn" id="qag">Jugar otra vez</button><button class="qe-btn sec" id="qcf">Cambiar configuración</button></div>
     <ol class="qe-hist">${hist.map(h=>`<li class="${h.ok?"ok":"ko"}"><b>${esc(h.n)}</b><span>mapa del año ${esc(qyr(h.y))}</span>${h.ok?"":h.g?`<small>Respondiste: ${esc(h.g)}</small>`:"<small>Sin respuesta</small>"}</li>`).join("")}</ol></div></div>`;
     document.getElementById("qag").onclick=()=>qplay(c);document.getElementById("qback2").onclick=e=>{e.preventDefault();qconfig()};document.getElementById("qcf").onclick=qconfig;window.scrollTo({top:0,behavior:"smooth"})};
-  const pick=()=>{let x,t=0;do{x=P[Math.floor(Math.random()*P.length)];t++}while(used.includes(x.e.i)&&t<80);used.push(x.e.i);if(used.length>Math.min(40,P.length-1))used.shift();return{e:x.e,s:x.s[Math.floor(Math.random()*x.s.length)]}};
+  const pick=()=>{let x,t=0;do{x=P[Math.floor(Math.random()*P.length)];t++}while(used.includes(x.e.i)&&t<80);used.push(x.e.i);if(used.length>Math.min(40,P.length-1))used.shift();const s=x.s[Math.floor(Math.random()*x.s.length)];return{e:qen(x.e.i,QE.Y[s]),s}};
   const next=async()=>{if(busy)return;if(M==="crono"&&tEnd&&performance.now()>=tEnd)return finish();if(r>=N||(M==="superv"&&lives<=0))return finish();
     busy=true;r++;ex.hidden=true;nr.hidden=true;ans.innerHTML="";document.getElementById("qld").hidden=false;
     let q=pick(),snap;try{snap=await qsnap(q.s)}catch(_){document.getElementById("qld").textContent="No se pudo cargar el mapa.";return}
@@ -2559,7 +2565,7 @@ async function qplay(c){
     if(write){ans.innerHTML=`<div class="qe-guess"><input id="qin" type="text" placeholder="Escribe el nombre…" autocomplete="off" autocapitalize="off" spellcheck="false"><button class="qe-btn" id="qok">Responder</button></div><button class="qe-skip" id="qsk">No lo sé</button>`;
       const inp=document.getElementById("qin");inp.focus({preventScroll:true});inp.onkeydown=e=>{if(e.key==="Enter")answer(inp.value)};document.getElementById("qok").onclick=()=>answer(inp.value);document.getElementById("qsk").onclick=()=>answer("")}
     else{const ctr=x=>{if(!x.m){let a=1e9,b=-1e9,c=1e9,d=-1e9;x.r.forEach(r=>{for(let i=0;i<r.length;i+=2){a=Math.min(a,r[i]);b=Math.max(b,r[i]);c=Math.min(c,r[i+1]);d=Math.max(d,r[i+1])}});x.m=[(a+b)/2,(c+d)/2]}return x.m},c0=ctr(f);
-      const here=snap.f.filter(x=>x.e!=null&&x.e!==q.e.i).sort((a,b)=>{const p=ctr(a),o=ctr(b);return Math.hypot(p[0]-c0[0],p[1]-c0[1])-Math.hypot(o[0]-c0[0],o[1]-c0[1])}).slice(0,7).map(x=>QE.byI[x.e]).filter(e=>e&&e.n!==q.e.n);
+      const here=snap.f.filter(x=>x.e!=null&&x.e!==q.e.i).sort((a,b)=>{const p=ctr(a),o=ctr(b);return Math.hypot(p[0]-c0[0],p[1]-c0[1])-Math.hypot(o[0]-c0[0],o[1]-c0[1])}).map(x=>qen(x.e,snap.y)).filter(e=>e&&e.n!==q.e.n).slice(0,7);
       const near=here.filter(e=>Math.abs(e.t-q.e.t)<=1),same=P.map(x=>x.e).filter(e=>e.i!==q.e.i&&e.ag.some(a=>q.e.ag.includes(a)));
       const o=[q.e];[jshQ(near),jshQ(here),jshQ(same),jshQ(QE.e)].forEach(L=>L.forEach(e=>{if(o.length<4&&!o.some(x=>x.n===e.n))o.push(e)}));
       ans.innerHTML=`<div class="qe-opts">${jshQ(o).map(e=>`<button class="qe-opt" data-n="${esc(e.n)}">${esc(e.n)}</button>`).join("")}</div><button class="qe-skip" id="qsk">No lo sé</button>`;
@@ -2585,8 +2591,8 @@ function JGdoc(e){const ns=[e.n,...e.a,...(e.en||[])].map(qnorm);const d=PUB().f
 /* Geopolítica interactiva (#politica/atlas/<caso>/<etapa> y #politica/atlas/mundo/<año>). Datos: geopolitica.json.
    · Un caso (Sumeria es el primero) tiene etapas y elementos; cada elemento dice en qué capas sale, entre qué años y con qué precisión
      se conoce su trazado (doc, aprox, disc, desc). Lo desconocido no se dibuja: solo aparece en la lista.
-   · El mundo reutiliza los mapas de «¿Quién es?» (quienes/). Todas sus fronteras son aproximadas; «mundo.nombres» quita o cambia los
-     nombres de la fuente que no corresponden a la fecha, y «mundo.mas» añade los años en que un territorio sale tan
+   · El mundo reutiliza los mapas de «¿Quién es?» (quienes/). Todas sus fronteras son aproximadas; los nombres que no corresponden a
+     la fecha se corrigen en quienes/index.json, igual que en el juego, y «mundo.mas» añade los años en que un territorio sale tan
      pequeño que el juego no lo usa. Cómo añadir un caso: herramientas/enciclopedias/LEEME.md */
 let GEO=null;const GEOS={cap:null,play:0};
 async function geopolitica(cual,arg){
@@ -2638,7 +2644,7 @@ async function geopolitica(cual,arg){
     fecha=()=>`${esc(per(C.pasos[i].y))}<small>${esc(C.pasos[i].t)}</small>`;
     ley=()=>GEO.precision.filter(p=>p.k!=="desc").map(p=>`<span><i class="p-${p.k}"></i>${esc(p.n)}</span>`).join("");
   }else{ /* ---- el mundo, mapa a mapa ---- */
-    let F=null,G=null,sel=null,cmp=-1,pt=null,hist=null,tk=0;const nom=(e,y)=>{const m=GEO.mundo.nombres[e];return m&&y in m?m[y]:QE.byI[e]?QE.byI[e].n:null},val=(e,a)=>QE.byI[e].s.includes(SN[a][0])||(GEO.mundo.mas[e]||[]).includes(SN[a][1]);
+    let F=null,G=null,sel=null,cmp=-1,pt=null,hist=null,tk=0;const nom=(e,y)=>{const o=qen(e,y);return o?o.n:null},val=(e,a)=>QE.byI[e].sm.includes(SN[a][0])||(GEO.mundo.mas[e]||[]).includes(SN[a][1]);
     const prep=s=>{if(s.ok)return s;s.f.forEach(f=>{f.n=f.e===undefined?null:nom(f.e,s.y);const R=f.r.map(r=>[area(r),r]).sort((a,b)=>b[0]-a[0])[0];if(R){let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;const r=R[1];for(let a=0;a<r.length;a+=2){x0=Math.min(x0,r[a]);x1=Math.max(x1,r[a]);y0=Math.min(y0,r[a+1]);y1=Math.max(y1,r[a+1])}f.b=[x0,x1,y1,y0];f.m=R[0]}});s.ok=1;return s};
     const col=e=>`hsl(${e*137.5%360} 62% 62%)`,otros=e=>SN.map((s,a)=>a).filter(a=>a!==i&&val(e,a)&&nom(e,SN[a][1]));
     pinta=(ctx,toS,path,{W,H,dpr})=>{if(!F)return;const B=[],ve=f=>{if(!f.b)return 1;const[a,b]=toS(f.b[0],f.b[2]),[c,d]=toS(f.b[1],f.b[3]);return f.r.length>1||a<W&&c>0&&b<H&&d>0};ctx.lineJoin="round";

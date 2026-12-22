@@ -36,3 +36,15 @@ Mapas y esquemas dibujados por código (9), también corregidos:
 | Guerra de Lagash y Umma | Leyenda cortada y flechas sobre nombres |
 
 No se ha cambiado ningún dato histórico: ni fronteras, ni posiciones de ciudades, ni fechas. Solo se han movido textos y extremos de flechas.
+
+## 22-12-2026 · Posición de Lagash
+
+Lagash (al-Hiba) estaba a unos 46,03° E en cinco figuras, al oeste de Girsu. Su sitio es 31,411° N, 46,407° E, a unos 25 km al sureste de Girsu (Wikipedia, «Lagash»; coincide con `catalog.json`). Las demás ciudades de esos mapas se comprobaron con sus coordenadas y estaban bien.
+
+| Figura | Cambio |
+|---|---|
+| Las ciudades de Sumer, Las ciudades-estado rivales, III dinastía de Ur | Punto y nombre de Lagash |
+| Gutis, Lagash y Uruk | Punto y nombre; el contorno orientativo del estado de Lagash llega ahora hasta la ciudad |
+| Guerra de Lagash y Umma | Punto en las cuatro fases, encuadre más amplio y extremos de la línea a Uruk y de la flecha de Lugalzagesi. También Nigin en los datos (31,377° N, 46,496° E), que no se dibuja |
+
+Ninguna imagen se ha regenerado. Coste: 0 USD.
