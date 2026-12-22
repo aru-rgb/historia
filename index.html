@@ -191,7 +191,6 @@ a.ezban:hover>.zth img{transform:scale(1.04)}.ezban>.zth img{transition:transfor
 .toc .tg{font:700 11px Outfit,sans-serif;letter-spacing:1.5px;text-transform:uppercase;margin:12px 0 4px}
 .toc a{display:block;font-size:13.5px;line-height:1.35;color:var(--soft);padding:5px 8px;border-left:2px solid transparent;cursor:pointer;text-decoration:none}
 .toc a:hover{color:#fff}.toc a.on{color:#fff;border-left-color:var(--gold);background:rgba(245,196,81,.08)}
-.doc.printing .toc{display:none}
 .esc{width:150px;height:auto;filter:drop-shadow(0 6px 18px rgba(0,0,0,.45))}
 .page h2{scroll-margin-top:96px}
 .hoja{background:var(--h);margin:0 -32px;padding:30px 32px 26px;border-top:6px solid var(--hc)}
@@ -239,6 +238,9 @@ a.ezban:hover>.zth img{transform:scale(1.04)}.ezban>.zth img{transition:transfor
 .soon{text-align:center;padding:60px 32px;color:#4A463F}.soon h2{border:0;color:#1C1B19}
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;background:var(--gold);color:#0B121B;border:0;font-weight:700;cursor:pointer;text-decoration:none}
 .btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+.btn[hidden]{display:none}
+#pdfav{border:1px solid var(--gold);background:#0E1726;color:var(--ink);padding:0;width:min(460px,calc(100vw - 32px))}#pdfav::backdrop{background:rgba(5,9,15,.72)}
+#pdfav>div{padding:28px 28px 26px}#pdfav h2{font-size:24px;color:#fff;margin:0 0 14px}#pdfav p{margin:0 0 14px;color:var(--soft)}#pdfav .d{color:var(--gold);font-weight:600}#pdfav .btn{margin-top:6px}
 .rel{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.rel a{padding:6px 12px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}.rel a:hover{border-color:var(--gold)}
 .motto{font:italic 500 clamp(17px,2vw,22px)/1.5 Outfit,sans-serif;color:#F3ECDD;max-width:760px;margin:0 auto;text-shadow:0 2px 12px rgba(0,0,0,.8)}
 footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:72px;padding:28px max(4vw,16px);color:var(--mute);font-size:14px;text-align:center}
@@ -1692,8 +1694,10 @@ const I18N_T={
 "Este documento aún no está escrito. Forma parte de la época":["This document has not been written yet. It belongs to the era","Aquest document encara no està escrit. Forma part de l’època","Ce document n’est pas encore écrit. Il fait partie de l’époque"],
 ", en el apartado":[", in the section",", a l’apartat",", dans la rubrique"],
 "Descargar PDF":["Download PDF","Descarrega el PDF","Télécharger le PDF"],"Índice":["Contents","Índex","Sommaire"],"Cargando…":["Loading…","Carregant…","Chargement…"],
-"Preparando el PDF…":["Preparing the PDF…","Preparant el PDF…","Préparation du PDF…"],"PDF listo.":["PDF ready.","PDF a punt.","PDF prêt."],
-"No se pudo generar el PDF. Inténtalo de nuevo.":["The PDF could not be created. Please try again.","No s’ha pogut generar el PDF. Torna-ho a provar.","Impossible de générer le PDF. Réessayez."],
+"Descargas para usuarios registrados":["Downloads for registered users","Descàrregues per a usuaris registrats","Téléchargements réservés aux inscrits"],
+"Este documento ya tiene su libro en PDF, listo para leer e imprimir.":["This document already has its PDF book, ready to read and print.","Aquest document ja té el seu llibre en PDF, a punt per llegir i imprimir.","Ce document a déjà son livre en PDF, prêt à lire et à imprimer."],
+"páginas":["pages","pàgines","pages"],"Entendido":["Got it","Entesos","Compris"],
+"Las cuentas todavía no están abiertas. Cuando lo estén, podrás descargarlo gratis. Mientras tanto, puedes leer el documento completo en esta página.":["Accounts are not open yet. Once they are, you will be able to download it for free. In the meantime, you can read the full document on this page.","Els comptes encara no estan oberts. Quan ho estiguin, podràs descarregar-lo gratis. Mentrestant, pots llegir el document complet en aquesta pàgina.","Les comptes ne sont pas encore ouverts. Dès qu’ils le seront, vous pourrez le télécharger gratuitement. En attendant, vous pouvez lire le document complet sur cette page."],
 "No se ha podido cargar":["Could not be loaded","No s’ha pogut carregar","Chargement impossible"],"Vuelve a intentarlo en un momento.":["Try again in a moment.","Torna-ho a provar d’aquí a un moment.","Réessayez dans un instant."],
 "No se pudo cargar el catálogo.":["The catalogue could not be loaded.","No s’ha pogut carregar el catàleg.","Impossible de charger le catalogue."],
 "Escudo":["Coat of arms","Escut","Blason"],
@@ -2160,7 +2164,7 @@ async function doc(id){
   const rel=D.items.filter(x=>x.e===it.e&&x.id!==id&&x.c!==it.c).slice(0,6).concat(D.items.filter(x=>x.e===it.e&&x.id!==id&&x.c===it.c).slice(0,3));
   app.innerHTML=`<div class="doc" style="--cc:${C.c};--cd:${C.d}"><div class="side"><div class="cover"><div><div><div class="lab">HISTORIA</div><div style="font-size:12px;color:#fff;opacity:.8;margin-top:6px">${C.n.toUpperCase()}</div></div><div class="chip" id="cvchip" style="background:${C.c};width:64px;height:64px">${icon(it.c,34)}</div><div><h1>${esc(it.t)}</h1><div class="ln"></div></div><div><div class="lab">${esc(e.n.toUpperCase())}</div><div style="font-size:13px;color:#fff;opacity:.8;margin-top:4px">${it.f?esc(it.f):"Época: "+esc(e.d)}</div></div></div></div><nav class="toc" id="toc" hidden aria-label="Índice"></nav></div>
   <article class="page"><div class="hd"><span>${esc(it.t)}</span><span>${esc(e.n)} · ${C.n}</span></div><div class="bd" id="body"><p style="color:#6B655A">Cargando…</p></div></article></div>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><a class="btn ghost" href="#epoca-${it.e+1}">← Volver a ${esc(e.n)}</a><button class="btn ghost docfav${favGet().has(it.id)?" on":""}" data-docfav="${it.id}">${STAR}${favGet().has(it.id)?"En favoritos":"Añadir a favoritos"}</button><button class="btn" id="pdf" hidden>Descargar PDF</button><span class="msg" id="msg"></span></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><a class="btn ghost" href="#epoca-${it.e+1}">← Volver a ${esc(e.n)}</a><button class="btn ghost docfav${favGet().has(it.id)?" on":""}" data-docfav="${it.id}">${STAR}${favGet().has(it.id)?"En favoritos":"Añadir a favoritos"}</button><button class="btn" id="pdf" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Descargar PDF</span></button></div>
   <h2 class="sec" style="font-size:26px;margin-top:40px">También en ${esc(e.n)}</h2><div class="rel">${rel.map(r=>`<a href="#doc-${r.id}"><span class="dot" style="display:inline-block;background:${CATS[r.c].c};margin-right:6px"></span>${esc(r.t)}</a>`).join("")}</div>`;
   const body=document.getElementById("body");
   if(it.s===2){
@@ -2195,19 +2199,19 @@ function smart(body){
     const a=ls[c],tr=toc.getBoundingClientRect(),ar=a.getBoundingClientRect();if(ar.top<tr.top+30||ar.bottom>tr.bottom-10)toc.scrollTop+=ar.top-tr.top-tr.height/2;};
   addEventListener("scroll",on,{passive:true});body.addEventListener("scroll",on,{passive:true});on();
 }
+/* Descargas en PDF: los libros se generan antes (herramientas/pdf) y no están en esta web, porque son para usuarios
+   registrados. docs/pdf.json solo dice cuáles existen. Cuando haya cuentas, aquí se pide el enlace al servidor. */
+let PDFS=null;
 async function setupPdf(it){
-  const b=document.getElementById("pdf"),m=document.getElementById("msg");
-  let dl=null;try{dl=window.claude?await window.claude.use("downloads"):null}catch(_){}
-  if(!dl)dl={save:async({filename,data})=>{const u=URL.createObjectURL(data),a=document.createElement("a");a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4e4)}};
-  b.hidden=false;
-  b.onclick=async()=>{m.textContent="Preparando el PDF…";b.disabled=true;
-    try{
-      if(!window.html2pdf)await new Promise((ok,ko)=>{const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js";s.onload=ok;s.onerror=ko;document.head.appendChild(s)});
-      const el=document.querySelector(".doc");el.classList.add("printing");
-      const blob=await window.html2pdf().set({margin:0,filename:it.id+".pdf",image:{type:"jpeg",quality:.92},html2canvas:{scale:2,backgroundColor:"#ffffff"},jsPDF:{unit:"mm",format:"a4"},pagebreak:{mode:["css","legacy"]}}).from(el).outputPdf("blob");
-      el.classList.remove("printing");await dl.save({filename:`HISTORIA - ${it.t}.pdf`,data:blob});m.textContent="PDF listo.";
-    }catch(_){document.querySelector(".doc")?.classList.remove("printing");m.textContent="No se pudo generar el PDF. Inténtalo de nuevo."}
-    b.disabled=false};
+  try{PDFS||=await fetch("docs/pdf.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{})}catch(_){PDFS=null;return}
+  const b=document.getElementById("pdf"),f=PDFS[it.id];if(!b||!f||!location.hash.startsWith("#doc-"+it.id))return;
+  b.hidden=false;b.setAttribute("aria-haspopup","dialog");b.onclick=()=>pdfAviso(f);
+}
+function pdfAviso(f){
+  let d=document.getElementById("pdfav");
+  if(!d){d=document.createElement("dialog");d.id="pdfav";d.setAttribute("aria-labelledby","pdfavt");document.body.append(d);d.onclick=e=>{if(e.target===d||e.target.closest("button"))d.close()}}
+  d.innerHTML=`<div><h2 id="pdfavt">Descargas para usuarios registrados</h2><p>Este documento ya tiene su libro en PDF, listo para leer e imprimir.</p><p class="d"><span>${f.paginas}</span> <span>páginas</span> · A4 · <span>${String(f.mb).replace(".",",")}</span> MB</p><p>Las cuentas todavía no están abiertas. Cuando lo estén, podrás descargarlo gratis. Mientras tanto, puedes leer el documento completo en esta página.</p><button class="btn" type="button">Entendido</button></div>`;
+  d.showModal();
 }
 
 const PUB=()=>D.items.filter(x=>x.s===2);
