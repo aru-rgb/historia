@@ -1,0 +1,91 @@
+{
+ "sumer-53": {
+  "titulo": "Nippur en tiempos de la III dinastía de Ur",
+  "ancho": 2048,
+  "alto": 1152,
+  "pie": "La ciudad de Nippur hacia el 2050 a. C., con el Ekur de Enlil y el canal que la dividía.",
+  "fuentes": "Gibson, «Nippur, Sacred City of Enlil» (1993) y «Patterns of Occupation at Nippur» (1992); extensión según R. L. Zettler."
+ },
+ "sumer-54": {
+  "titulo": "Kish y las dos torres de Ingharra",
+  "ancho": 2048,
+  "alto": 1152,
+  "pie": "La ciudad de Kish hacia el 2500 a. C., con las dos torres escalonadas de Ingharra y el río entre sus colinas.",
+  "fuentes": "Resumen de las excavaciones de Oxford y del Museo Field en Wikipedia, «Kish (Sumer)»; Moorey, Kish Excavations 1923–1933 (1978), citado a través de él."
+ },
+ "sumer-55": {
+  "titulo": "Girsu en tiempos de Gudea",
+  "ancho": 2048,
+  "alto": 1152,
+  "pie": "Girsu hacia el 2120 a. C., con el templo Eninnu recién reconstruido por Gudea.",
+  "fuentes": "Plano de la estatua B de Gudea (Louvre, AO 2); cilindros de Gudea A y B (ETCSL 2.1.7); trabajos del Proyecto Girsu del Museo Británico."
+ },
+ "sumer-56": {
+  "titulo": "Lagash y su canal, junto a la marisma",
+  "ancho": 2048,
+  "alto": 1152,
+  "pie": "Los barrios de Lagash junto al canal que unía Girsu, Lagash y Nigin, hacia el 2450 a. C.",
+  "fuentes": "Hammer, «Multi-centric, marsh-based urbanism at Tell al-Hiba» (2022) y la respuesta de Pittman y otros (2023); McMahon y otros, «Dense urbanism…» (Antiquity, 2023)."
+ },
+ "sumer-57": {
+  "titulo": "Barcazas de cebada en Umma",
+  "ancho": 2048,
+  "alto": 1152,
+  "pie": "Carga de cebada en un muelle de Umma, hacia el 2040 a. C.",
+  "fuentes": "Adams, «An Interdisciplinary Overview of a Mesopotamian City and its Hinterlands» (CDLJ 2008:1), a partir de las tablillas de Umma.",
+  "documentacion": "mixto"
+ },
+ "sumer-58": {
+  "titulo": "El gran edificio de Eridu al final de El Obeid",
+  "ancho": 1920,
+  "alto": 1280,
+  "pie": "El edificio de los niveles VII y VI de Eridu, hacia el 4000 a. C.",
+  "fuentes": "Safar, Mustafa y Lloyd, Eridu (1981), citado a través de otros estudios; Quenet y otros, «Archaeological Mission at Eridu: The 2022 Campaign» (Iraq 87, 2025)."
+ },
+ "sumer-59": {
+  "titulo": "Los silos de Shuruppak",
+  "ancho": 2048,
+  "alto": 1152,
+  "pie": "Los silos subterráneos de Shuruppak, hacia el 2550 a. C.",
+  "fuentes": "Otto y otros, informe de Fara (MDOG 156, 2024, pp. 94–96).",
+  "documentacion": "mixto"
+ },
+ "sumer-60": {
+  "titulo": "La puerta de agua de Larsa",
+  "ancho": 2048,
+  "alto": 1152,
+  "pie": "Una puerta de agua en la muralla de Larsa, hacia el 1900 a. C.",
+  "fuentes": "Vallet y otros, prospección y excavación de Larsa (misión francesa Larsa-Oueili, desde 2019)."
+ },
+ "sumer-73": {
+  "titulo": "En el patio del Ekur de Nippur",
+  "ancho": 2048,
+  "alto": 1152,
+  "pie": "Un patio del Ekur, con los regalos de reyes de distintas épocas, hacia el 2050 a. C.",
+  "fuentes": "Gibson, «Nippur, Sacred City of Enlil» (1993); vasos de Lugalzagesi hallados en Nippur; ofrendas a las estatuas de los reyes de Acad en Ur III."
+ },
+ "sumer-74": {
+  "titulo": "Nanna viaja en barca",
+  "ancho": 2048,
+  "alto": 1152,
+  "pie": "La estatua de Nanna viaja en barca durante la fiesta del akitu, hacia el 2045 a. C.",
+  "fuentes": "Sallaberger, «Kulturelle Kohärenz durch Prestige», sobre las fiestas de Ur; «El viaje de Nanna a Nippur» (ETCSL 1.5.1).",
+  "documentacion": "mixto"
+ },
+ "sumer-75": {
+  "titulo": "La mesa de la diosa, por la mañana",
+  "ancho": 2048,
+  "alto": 1152,
+  "pie": "La comida diaria de una diosa en un templo de Sumer, hacia el 2450 a. C.",
+  "fuentes": "Sallaberger, «The Cupbearer and the Cult-Priest in the Temple» (JANER 19, 2019); cuentas de templos de Girsu.",
+  "documentacion": "mixto"
+ },
+ "sumer-76": {
+  "titulo": "Cantores de lamentos",
+  "ancho": 2048,
+  "alto": 1152,
+  "pie": "Cantores de lamentos (gala) ante la puerta de un templo, hacia el 2000 a. C.",
+  "fuentes": "Estudios de U. Gabbay sobre los cantos gala, citados a través de Wikipedia, «Balag»; «Lamento por la destrucción de Ur» (ETCSL 2.2.2).",
+  "documentacion": "mixto"
+ }
+}

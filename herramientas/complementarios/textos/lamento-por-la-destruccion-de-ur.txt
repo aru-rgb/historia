@@ -31,6 +31,8 @@ Se conservan varios lamentos por ciudades: Ur, Sumer y Ur, Nippur, Eridu y Uruk.
 !caja Se discute: ¿para qué servían?
 Una explicación los une a la reparación de los templos: antes de tocar los muros sagrados había que calmar al dios con lágrimas. **Encaja con cantos rituales posteriores**, pero ningún texto dice que este poema se recitara así.
 !fin
+!fig sumer-76
+!nota En la escena, los cantores usan una lira con cabeza de toro. Los textos hablan de un instrumento llamado *balag*, y se discute si era de cuerda o un tambor.
 ## Historia y poesía
 La caída fue real. Se cuenta en [Caída de Ur](caida-de-ur). El poema no da causas políticas ni culpa a los habitantes. Los dioses han decidido y nadie sabe por qué.
 # Cierre
@@ -52,6 +54,7 @@ La caída fue real. Se cuenta en [Caída de Ur](caida-de-ur). El poema no da cau
 **Consultadas para este documento**
 - *Lamento por Urim* (2.2.2). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 - Stone, A. «Enlil/Ellil (god)» y «Nanna/Suen/Sin (god)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
+- Wikipedia en inglés, «Balag», para el instrumento de los cantores.
 **Citadas a través del documento general**
 - Kramer, S. N. *Lamentation over the Destruction of Ur*, 1940.
 - Samet, N. *The Lamentation over the Destruction of Ur*, 2014.
