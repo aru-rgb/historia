@@ -886,6 +886,21 @@ footer .frase .fat{font-style:italic;opacity:.85}
 @media (min-width:1100px) and (max-width:1320px){.nav .lang .nddb .lgi{display:none}}
 @media(max-width:420px){.nav .lang .lgi{display:none}.nav .lang .nddb{padding:0 9px}}
 /* === fin selector de idioma === */
+/* === árboles: ficha completa y relaciones (2026-12-22) === */
+.au{stroke:#8C96A6;stroke-width:1.8;fill:none;stroke-dasharray:1 6;stroke-linecap:round}.aud{fill:#0E1726;stroke:#8C96A6;stroke-width:1.4}.aut{fill:#C9C2B4;font:700 13px Outfit,sans-serif}.aul{fill:#8C96A6;font:500 11.5px Inter,sans-serif}
+.lg.u{border-color:#8C96A6;border-top-style:dotted;border-top-width:3px}
+.anph{fill:none;stroke:rgba(245,196,81,.7);stroke-width:1.2}
+.arbcard{max-height:calc(100% - 120px);overflow:auto}
+.arbpic{margin:-4px 0 12px;border-radius:10px;overflow:hidden;background:#0A111C}.arbpic img{display:block;width:100%;max-height:230px;object-fit:contain;background:#05090f}.arbpic figcaption{font-size:11px;color:var(--mute);padding:6px 8px;line-height:1.4}
+.arbcard .cti{color:#E9E4DA;font-size:13.5px;margin:-2px 0 8px;font-style:italic}
+.arbcard .cdl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0 0 10px;font-size:13.5px}.arbcard .cdl dt{color:var(--mute)}.arbcard .cdl dd{margin:0;color:var(--gold);font-weight:600}
+.arbcard .chi{color:#C9C2B4;font-size:13.5px}
+.crel{list-style:none;padding:0;margin:4px 0 12px;font-size:13px;color:#DCD6CB;line-height:1.5}.crel li{margin-bottom:4px}.crel b{color:#fff;font-weight:600}
+.rt{font-style:normal;font-size:10.5px;padding:1px 7px;border-radius:999px;margin-left:4px;white-space:nowrap;border:1px solid}.rt.d{color:#9DB4D6;border-color:rgba(157,180,214,.4)}.rt.h{color:#E8C98A;border-color:rgba(232,201,138,.45);border-style:dashed}.rt.u{color:#AEB5C0;border-color:rgba(174,181,192,.4);border-style:dotted}.rt.s{color:#F5C451;border-color:rgba(245,196,81,.4)}
+.arbcard a.pend{display:inline-block;color:var(--mute);font-size:13px;text-decoration:none}.arbcard a.pend:hover{color:var(--gold)}
+.arbtg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.arbtg span{font-size:11.5px;color:#C9C2B4;border:1px solid rgba(245,196,81,.25);border-radius:999px;padding:2px 9px}
+@media(max-width:760px){.arbpic img{max-height:130px}.arbcard{max-height:55vh}}
+/* === fin árboles: ficha completa === */
 </style>
 <!-- hoja del documento, visor de imágenes y seguir leyendo -->
 <link rel="stylesheet" href="lector/lector.css">
@@ -1220,6 +1235,31 @@ const I18N_T={
 "Dinastías y familias reales con quién era hijo de quién, quién se casó con quién y quién gobernó. Pulsa una para abrir su árbol a pantalla completa.":["Dynasties and royal families: who was whose child, who married whom and who ruled. Click one to open its tree full screen.","Dinasties i famílies reials: qui era fill de qui, qui es va casar amb qui i qui va governar. Prem-ne una per obrir-ne l’arbre a pantalla completa.","Dynasties et familles royales : qui était l’enfant de qui, qui a épousé qui et qui a régné. Cliquez sur l’une d’elles pour ouvrir son arbre en plein écran."],
 "Ver el árbol →":["See the tree →","Veure l’arbre →","Voir l’arbre →"],
 "Irán apareciendo más familias a medida que se publiquen los documentos.":["More families will appear as documents are published.","Aniran apareixent més famílies a mesura que es publiquin els documents.","D’autres familles apparaîtront au fil des publications."],
+"Reino":["Kingdom", "Regne", "Royaume"],
+"Imperio":["Empire", "Imperi", "Empire"],
+"Dinastía":["Dynasty", "Dinastia", "Dynastie"],
+"Todas las zonas":["All regions", "Totes les zones", "Toutes les zones"],
+"Reinado":["Reign", "Regnat", "Règne"],
+"Vida":["Life", "Vida", "Vie"],
+"Fechas":["Dates", "Dates", "Dates"],
+"Familia":["Family", "Família", "Famille"],
+"Hijos (documentado)":["Children (documented)", "Fills (documentat)", "Enfants (documenté)"],
+"Parentesco hipotético":["Hypothetical kinship", "Parentiu hipotètic", "Parenté hypothétique"],
+"Relación desconocida o discutida":["Unknown or disputed relationship", "Relació desconeguda o discutida", "Relation inconnue ou discutée"],
+"Sucesión, sin ser parientes":["Succession, not kin", "Successió, sense ser parents", "Succession, sans parenté"],
+"Hijo/a de":["Child of", "Fill/a de", "Enfant de"],
+"Casado/a con":["Married to", "Casat/da amb", "Marié(e) à"],
+"Posibles hijos":["Possible children", "Possibles fills", "Enfants possibles"],
+"Le sucedió":["Succeeded by", "El va succeir", "Lui a succédé"],
+"Sucedió a":["Succeeded", "Va succeir", "A succédé à"],
+"Adoptó a":["Adopted", "Va adoptar", "A adopté"],
+"Adoptado por":["Adopted by", "Adoptat per", "Adopté par"],
+"documentado":["documented", "documentat", "documenté"],
+"hipotético":["hypothetical", "hipotètic", "hypothétique"],
+"desconocido":["unknown", "desconegut", "inconnu"],
+"sucesión, no parentesco":["succession, not kinship", "successió, no parentiu", "succession, pas de parenté"],
+"Ficha del catálogo · documento en preparación →":["Catalogue entry · document in preparation →", "Fitxa del catàleg · document en preparació →", "Fiche du catalogue · document en préparation →"],
+"Quién era hijo de quién, quién se casó con quién y quién gobernó. Cada vez que se publica una civilización nueva se añaden sus árboles.":["Who was whose child, who married whom and who ruled. New trees are added every time a new civilisation is published.", "Qui era fill de qui, qui es va casar amb qui i qui va governar. Cada cop que es publica una civilització nova s'hi afegeixen els seus arbres.", "Qui était l'enfant de qui, qui a épousé qui et qui a régné. De nouveaux arbres sont ajoutés à chaque nouvelle civilisation publiée."],
 "← Todos los árboles":["← All trees","← Tots els arbres","← Tous les arbres"],
 "Familias y dinastías":["Families and dynasties","Famílies i dinasties","Familles et dynasties"],
 "Quién era hijo de quién, quién se casó con quién y quién gobernó. Cada vez que se publica una civilización nueva se añade su árbol.":["Who was whose child, who married whom and who ruled. A new tree is added every time a new civilisation is published.","Qui era fill de qui, qui es va casar amb qui i qui va governar. Cada cop que es publica una civilització nova s'hi afegeix el seu arbre.","Qui était l'enfant de qui, qui a épousé qui et qui a régné. Un nouvel arbre est ajouté à chaque nouvelle civilisation publiée."],
@@ -1900,36 +1940,80 @@ function epTour(AG){
   const inl=new Image();inl.src="earth-night.jpg";inl.onload=()=>{const c=document.createElement("canvas");c.width=TW;c.height=TH;const x=c.getContext("2d");x.drawImage(inl,0,0,TW,TH);NL=x.getImageData(0,0,TW,TH).data;lastOff=-1};
   layout();requestAnimationFrame(loop);
 }
-/* Árboles reiniciados (Adrià 2026-12-18): un árbol nuevo por cada civilización publicada. civ = id de la civilización, e = época */
+/* Árboles reiniciados (Adrià 2026-12-18, plan general punto 8, 2026-12-22): un árbol por cada civilización publicada.
+   Campos del árbol: id, civ (id de la civilización), e (época), z (zona), est [estado, "reino"|"imperio"], dn (dinastía), esc [pie, crédito, archivo opcional], n, s, doc, x.
+   P: [id, nombre, resumen, reinado, x, generación, doc, "r"=gobernó, {ti:títulos, v:vida, h:información, img, ic:crédito}]
+   U: [a, b|null, hijos, "prob"=parentesco hipotético]; R: [a, b, etiqueta] relación desconocida o discutida; A: adopciones; S: sucesión sin parentesco directo.
+   Copia de los árboles piloto retirados: /mnt/project-files/historia-web/backup/arboles-pilotos-2026-12-14/ (y git 191d437). */
 const ARB=[
-{id:"ur3",civ:"sumer",e:3,esc:["Ur-Nammu dirige la construcción del gran zigurat de Ur","Reconstrucción generada con IA (documento de Sumeria)"],n:"Reyes de la III dinastía de Ur",s:"Sumeria · c. 2112 – 2004 a. C.",doc:"iii-dinastia-de-ur",
- x:"La última gran dinastía sumeria. Ur-Nammu, gobernador de Ur bajo Utu-hegal de Uruk, se proclamó rey y fundó un imperio que su hijo Shulgi convirtió en el estado más organizado de su tiempo. El trono pasó de padres a hijos durante cinco reinados, con bodas diplomáticas como la de Shulgi con Taram-Uram, hija del gobernante de Mari. Ibbi-Sin perdió el imperio: su antiguo oficial Ishbi-Erra se hizo fuerte en Isin y en 2004 a. C. los elamitas tomaron Ur y se lo llevaron cautivo. Fechas según la cronología media, aproximadas; se discute si Utu-hegal y Ur-Nammu eran hermanos, si Abi-simti fue la madre de Amar-Sin y Shu-Sin y si Ibbi-Sin era hijo de Shu-Sin (líneas de puntos).",
- P:[["apk","Apil-kin","Gobernante de Mari","c. 2100",-0.2,0,"","r"],["urn","Ur-Nammu","Funda la dinastía; código de leyes y zigurat de Ur","r. c. 2112 – 2094",1.3,0,"ur-nammu","r"],["wat","Watartum","Reina, esposa de Ur-Nammu","",2.3,0],["utu","Utu-hegal","Rey de Uruk; expulsa a los guti","r. c. 2119 – 2112",3.8,0,"utu-hengal","r"],
-  ["enn","Ennirgalanna","Hija de Ur-Nammu, suma sacerdotisa de Nanna en Ur","",-1.2,1],["tar","Taram-Uram","Princesa de Mari, boda diplomática","",0.3,1],["shu","Shulgi","Reorganiza el imperio: ejército, calendario y pesos","r. c. 2094 – 2047",1.3,1,"shulgi","r"],["abs","Abi-simti","Reina; madre de Amar-Sin y Shu-Sin","",2.3,1],
-  ["ams","Amar-Sin","Rey; campañas en el norte","r. c. 2046 – 2038",1.6,2,"amar-sin","r"],["sus","Shu-Sin","Levanta la muralla contra los amorreos","r. c. 2037 – 2029",2.8,2,"shu-sin","r"],["kub","Kubatum","Esposa de Shu-Sin, cantada en poemas de amor","",3.8,2,"kubatum"],
-  ["ibs","Ibbi-Sin","Último rey; los elamitas lo llevan cautivo","r. c. 2028 – 2004",2.8,3,"ibbi-sin","r"],["ish","Ishbi-Erra","Oficial de Ibbi-Sin; funda la dinastía de Isin","r. c. 2017 – 1985",4.3,3,"ishbi-erra","r"]],
- U:[["apk",null,["tar"]],["urn","wat",["shu","enn"]],["shu","tar",[]],["shu","abs",["ams","sus"]],["sus","kub",[]],["sus",null,["ibs"],"prob"]],
- A:[],S:[["utu","urn"],["ibs","ish"]]}];
+{id:"lagash1",civ:"sumer",e:3,z:"O",est:["Lagash","reino"],dn:"I dinastía de Lagash",esc:["Estela de los Buitres de Eannatum: el dios Ningirsu con la red de los enemigos (Louvre)","Composición de Eric Gaba y otros, CC BY-SA 4.0, Wikimedia Commons"],n:"I dinastía de Lagash",s:"Sumeria · c. 2500 – 2340 a. C.",doc:"primera-dinastia-de-lagash",
+ x:"La primera familia de gobernantes sumerios cuyo árbol se puede seguir en sus propias inscripciones: cada rey dice de quién es hijo. Ur-Nanshe fundó la dinastía; su nieto Eannatum venció a Umma y dejó la Estela de los Buitres. Tras Enannatum II el poder pasó a Enentarzi, un sacerdote sin parentesco conocido con la familia anterior, y después a su hijo Lugalanda. Urukagina, famoso por sus reformas, no dice ser hijo de nadie y fue derrotado por Lugalzagesi de Umma. Fechas aproximadas.",
+ P:[["gun","Gunidu","Padre de Ur-Nanshe; no se le da título real","",0,0,"","",{h:"Solo lo conocemos porque Ur-Nanshe se presenta en sus inscripciones como «hijo de Gunidu»."}],
+  ["urn","Ur-Nanshe","Funda la dinastía; templos y canales","r. c. 2500",0,1,"ur-nanshe","r",{ti:"Rey (lugal) de Lagash",h:"Sus placas votivas lo muestran llevando en la cabeza la cesta de ladrillos para un templo, rodeado de sus hijos con sus nombres escritos. Trajo madera de Dilmun en barco.",img:"urn-lagash1",ic:"Placa votiva de Ur-Nanshe (Louvre AO 2344) · Marie-Lan Nguyen, CC BY 2.5, Wikimedia Commons"}],
+  ["akg","Akurgal","Hijo de Ur-Nanshe","r. c. 2470",0,2,"akurgal","r",{ti:"Gobernante (ensi) de Lagash",h:"Aparece de niño en la placa de su padre, con su nombre junto a la figura. Reinó poco tiempo; ya entonces había conflicto con Umma.",img:"akg-lagash1",ic:"Akurgal en la placa de Ur-Nanshe · Marie-Lan Nguyen, CC BY 2.5, Wikimedia Commons"}],
+  ["ean","Eannatum","Vence a Umma; Estela de los Buitres","r. c. 2450",-0.6,3,"eannatum-de-lagash","r",{ti:"Gobernante (ensi) de Lagash; se proclamó también rey de Kish",h:"Ganó la guerra contra Umma por la llanura de Gu-edena y lo celebró en la Estela de los Buitres, donde aparece al frente de una falange. También hizo campañas contra Elam.",img:"ean-lagash1",ic:"Eannatum en la Estela de los Buitres · Rowyn Flowerdew, CC0, Wikimedia Commons"}],
+  ["en1","Enannatum I","Hermano de Eannatum","r. c. 2425",0.6,3,"enannatum-i","r",{ti:"Gobernante (ensi) de Lagash",h:"Se presenta como hijo de Akurgal. Heredó de su hermano la guerra con Umma.",img:"en1-lagash1",ic:"Placa de Enannatum I, de Girsu · Mary Harrsch, CC BY 2.0, Wikimedia Commons"}],
+  ["ent","Entemena","Firma con Uruk uno de los primeros tratados","r. c. 2400",0.6,4,"entemena","r",{ti:"Gobernante (ensi) de Lagash",h:"Hijo de Enannatum I. Sus conos de arcilla cuentan la frontera con Umma y una alianza con Lugal-kinishe-dudu de Uruk. De su época es el vaso de plata del Louvre.",img:"ent-lagash1",ic:"Estatua de Entemena (Museo de Irak) · Osama Shukir Muhammed Amin, CC BY-SA 4.0, Wikimedia Commons"}],
+  ["en2","Enannatum II","Último de la familia de Ur-Nanshe","r. c. 2380",0.6,5,"enannatum-ii","r",{ti:"Gobernante (ensi) de Lagash",h:"Hijo de Entemena. Con él termina la línea directa de Ur-Nanshe."}],
+  ["enz","Enentarzi","Sacerdote de Ningirsu que llega al poder","r. c. 2370",2.2,5,"enentarzi","r",{ti:"Gobernante (ensi) de Lagash",h:"Antes de gobernar fue sacerdote del dios Ningirsu. No se conoce parentesco con Enannatum II."}],
+  ["lua","Lugalanda","Hijo de Enentarzi","r. c. 2365",2.2,6,"lugalanda","r",{ti:"Gobernante (ensi) de Lagash",h:"Su gobierno se conoce por las tablillas del archivo de la casa de su esposa. Fue apartado por Urukagina."}],
+  ["bar","Baranamtara","Esposa de Lugalanda; dirige la casa de la reina","",3.2,6,"","",{h:"Llevaba la administración de la «casa de la mujer», con cientos de trabajadores; comerciaba incluso con Dilmun. Su sello se conserva en el Louvre.",img:"bar-lagash1",ic:"Sello de Baranamtara (Louvre AO 13222) · Jastrow, dominio público, Wikimedia Commons"}],
+  ["uru","Urukagina","Sus reformas protegen a viudas y huérfanos","r. c. 2350 – 2340",3.4,7,"urukagina","r",{ti:"Gobernante (ensi) y después rey (lugal) de Lagash",h:"También leído Uruinimgina. No dice de quién es hijo. Lugalzagesi de Umma saqueó Lagash y acabó con su reinado."}],
+  ["sha","Shasha","Esposa de Urukagina","",4.4,7,"","",{h:"Siguió dirigiendo la casa de la reina, como Baranamtara."}]],
+ U:[["gun",null,["urn"]],["urn",null,["akg"]],["akg",null,["ean","en1"]],["en1",null,["ent"]],["ent",null,["en2"]],["enz",null,["lua"]],["lua","bar",[]],["uru","sha",[]]],
+ R:[],A:[],S:[["en2","enz"],["lua","uru"]]},
+{id:"lagash2",civ:"sumer",e:3,z:"O",est:["Lagash","reino"],dn:"II dinastía de Lagash",esc:["Gudea de Lagash, estatua de diorita (Museo Metropolitano, Nueva York)","PierreSelim, dominio público, Wikimedia Commons"],n:"II dinastía de Lagash",s:"Sumeria · c. 2164 – 2110 a. C.",doc:"segunda-dinastia-de-lagash",
+ x:"Mientras el imperio de Acad se hundía, Lagash vivió una época de paz y riqueza. El poder pasó sobre todo por las hijas de Ur-Baba: tres de sus yernos gobernaron, entre ellos Gudea, el de las estatuas de diorita. Después reinaron el hijo y el nieto de Gudea. El último, Nammahani, fue vencido por Ur-Nammu de Ur. Los nombres de dos de las hijas de Ur-Baba no son seguros. Fechas aproximadas (cronología media).",
+ P:[["urb","Ur-Baba","Lagash próspera e independiente","r. c. 2164 – 2144",1.4,0,"ur-baba","r",{ti:"Gobernante (ensi) de Lagash",h:"Construyó templos en Girsu. Casó a sus hijas con hombres que después gobernaron."}],
+  ["gud","Gudea","Yerno de Ur-Baba; reconstruye el templo Eninnu","r. c. 2144 – 2124",-0.2,1,"gudea-de-lagash","r",{ti:"Gobernante (ensi) de Lagash",h:"Sus cilindros cuentan cómo el dios Ningirsu le pidió en sueños reconstruir su templo. Se conservan muchas estatuas suyas de diorita, piedra traída de Magan.",img:"gud-lagash2",ic:"Estatua D de Gudea (Louvre AO 1) · Lamashtu2006, CC BY-SA 4.0, Wikimedia Commons"}],
+  ["nin","Ninalla","Hija de Ur-Baba, esposa de Gudea","",0.8,1],
+  ["hb2","Hija de Ur-Baba","Esposa de Ur-gar; nombre no seguro","",2.0,1],["ugr","Ur-gar","Yerno de Ur-Baba","r. c. 2117 – 2113",3.0,1,"ur-gar","r",{ti:"Gobernante (ensi) de Lagash"}],
+  ["hb3","Hija de Ur-Baba","Esposa de Nammahani; nombre no seguro","",4.2,1],["nam","Nammahani","Yerno de Ur-Baba; el último","r. c. 2113 – 2110",5.2,1,"nammahani","r",{ti:"Gobernante (ensi) de Lagash",h:"Nieto de Kaku, según sus inscripciones. Fue derrotado por Ur-Nammu, que unió Lagash a su imperio."}],
+  ["un2","Ur-Ningirsu II","Hijo de Gudea","r. c. 2124 – 2119",-0.2,2,"ur-ningirsu-ii","r",{ti:"Gobernante (ensi) de Lagash",h:"No se sabe si su madre fue Ninalla u otra esposa de Gudea.",img:"un2-lagash2",ic:"Estatua de Ur-Ningirsu II, con portadores de tributo (Louvre) · Lamashtu2006, CC BY-SA 4.0, Wikimedia Commons"}],
+  ["pir","Pirig-me","Hijo de Ur-Ningirsu II","r. c. 2119 – 2117",-0.2,3,"pirig-me","r",{ti:"Gobernante (ensi) de Lagash"}]],
+ U:[["urb",null,["nin","hb2","hb3"]],["gud","nin",[]],["ugr","hb2",[]],["nam","hb3",[]],["gud",null,["un2"]],["un2",null,["pir"]]],
+ R:[],A:[],S:[["pir","ugr"],["ugr","nam"]]},
+{id:"ur3",civ:"sumer",e:3,z:"O",est:["Imperio de Ur III","imperio"],dn:"III dinastía de Ur",esc:["Ur-Nammu dirige la construcción del gran zigurat de Ur","Reconstrucción generada con IA (documento de Sumeria)"],n:"Reyes de la III dinastía de Ur",s:"Sumeria · c. 2112 – 2004 a. C.",doc:"iii-dinastia-de-ur",
+ x:"La última gran dinastía sumeria. Ur-Nammu, gobernador de Ur bajo Utu-hegal de Uruk, se proclamó rey y fundó un imperio que su hijo Shulgi convirtió en el estado más organizado de su tiempo. Shulgi tuvo varias esposas y más de treinta hijos, y no se sabe con certeza de quién eran hijos Amar-Sin y Shu-Sin: casi todos los historiadores los consideran hijos de Shulgi, pero Shu-Sin pudo ser hijo de Amar-Sin. Ibbi-Sin perdió el imperio: su antiguo oficial Ishbi-Erra se hizo fuerte en Isin y en 2004 a. C. los elamitas tomaron Ur y se lo llevaron cautivo. Fechas según la cronología media, aproximadas.",
+ P:[["utu","Utu-hegal","Rey de Uruk; expulsa a los guti","r. c. 2119 – 2112",-1.4,0,"utu-hengal","r",{ti:"Rey de Uruk, rey de las cuatro regiones",h:"Venció al rey guti Tirigan. Ur-Nammu gobernaba Ur en su nombre; se discute si eran hermanos o parientes por matrimonio."}],
+  ["urn","Ur-Nammu","Funda la dinastía; código de leyes y zigurat","r. c. 2112 – 2094",0,0,"ur-nammu","r",{ti:"Rey de Ur, rey de Sumer y Acad",h:"Construyó el gran zigurat de Ur y se le atribuye el código de leyes más antiguo conservado. Murió en batalla.",img:"urn-ur3",ic:"Figura de fundación de Ur-Nammu llevando la cesta de ladrillos, de Uruk · Gary Todd, CC0, Wikimedia Commons"}],
+  ["wat","Watartum","Reina, esposa de Ur-Nammu","",1,0,"","",{h:"Conocida por un sello de su servidor. Se la suele considerar madre de Shulgi, pero no está escrito expresamente."}],
+  ["apk","Apil-kin","Gobernante de Mari","c. 2100",3.2,0,"","r",{ti:"Shakkanakku (gobernador) de Mari"}],
+  ["enn","Ennirgalanna","Hija de Ur-Nammu; suma sacerdotisa de Nanna","",-1.0,1,"","",{h:"Como la hija de Sargón, Enheduanna, fue nombrada sacerdotisa del dios luna en Ur."}],
+  ["abs","Abi-simti","Reina; madre probable de Amar-Sin y Shu-Sin","",0.2,1,"","",{h:"Fue reina en tiempos de Amar-Sin y Shu-Sin. Muchos historiadores (como W. Sallaberger) la consideran esposa de Shulgi y madre de ambos."}],
+  ["shu","Shulgi","Reorganiza el imperio: ejército, calendario y pesos","r. c. 2094 – 2047",1.2,1,"shulgi","r",{ti:"Rey de Ur, rey de las cuatro regiones; se hizo adorar como dios",h:"Reinó 48 años. Creó una administración enorme (el centro de Puzrish-Dagan), un ejército permanente y unos pesos y medidas comunes. Tuvo varias esposas y al menos treinta hijos."}],
+  ["tar","Taram-Uram","Princesa de Mari, boda diplomática","",2.2,1,"","",{h:"Hija de Apil-kin, llamada «nuera de Ur-Nammu». Quizá la primera reina de Shulgi; algunos la proponen como madre de Amar-Sin."}],
+  ["ams","Amar-Sin","Rey; campañas en el norte","r. c. 2046 – 2038",0.2,2,"amar-sin","r",{ti:"Rey de Ur, rey de las cuatro regiones"}],
+  ["sus","Shu-Sin","Levanta la muralla contra los amorreos","r. c. 2037 – 2029",1.4,2,"shu-sin","r",{ti:"Rey de Ur, rey de las cuatro regiones",h:"Construyó una muralla de unos 270 km, la «que aleja a los amorreos». Casó a una hija con el gobernante de Shimanum."}],
+  ["kub","Kubatum","Esposa de Shu-Sin, cantada en poemas de amor","",2.4,2,"kubatum"],
+  ["ibs","Ibbi-Sin","Último rey; los elamitas lo llevan cautivo","r. c. 2028 – 2004",1.4,3,"ibbi-sin","r",{ti:"Rey de Ur, rey de las cuatro regiones",h:"Vio cómo las provincias dejaban de obedecer y cómo Ishbi-Erra se independizaba en Isin. Murió cautivo en Elam.",img:"ibs-ur3",ic:"Ibbi-Sin en el trono, impresión de sello · Museo Metropolitano, CC0, Wikimedia Commons"}],
+  ["ish","Ishbi-Erra","Oficial de Ibbi-Sin; funda la dinastía de Isin","r. c. 2017 – 1985",2.9,3,"ishbi-erra","r",{ti:"Rey de Isin"}]],
+ U:[["urn",null,["shu","enn"]],["urn","wat",[]],["apk",null,["tar"]],["shu","abs",[]],["shu","tar",[]],["shu",null,["ams","sus"],"prob"],["sus","kub",[]],["sus",null,["ibs"],"prob"]],
+ R:[["utu","urn","¿hermanos?"]],A:[],S:[["utu","urn"],["ibs","ish"]]}];
+const ARBTIPO={reino:"Reino",imperio:"Imperio"};
 function arbIndex(){
-  const st=arbIndex.st||(arbIndex.st={e:-1,c:"",q:""});
-  const civs=[...new Set(ARB.map(T=>T.civ))].filter(id=>byId[id]),eps=[...new Set(ARB.map(T=>T.e))].sort((a,b)=>a-b);
-  app.innerHTML=`<div class="tlstage mlstage arbi"><section class="mlhd"><div class="k">Árboles genealógicos</div><h1>Familias y dinastías</h1><p>Quién era hijo de quién, quién se casó con quién y quién gobernó. Cada vez que se publica una civilización nueva se añade su árbol.</p></section>
-  <div class="mlbar"><label class="mgrp"><span class="mlab">Época</span><select id="are"><option value="-1">Todas las épocas</option>${eps.map(e=>`<option value="${e}">${esc(D.epochs[e].n)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Civilización</span><select id="arc"><option value="">Todas</option>${civs.map(id=>`<option value="${id}">${esc(byId[id].t)}</option>`).join("")}</select></label><label class="mgrp"><span class="mlab">Buscar</span><input id="arq" type="search" placeholder="Shulgi, Ur, Mari…" autocomplete="off"></label></div>
+  const st=arbIndex.st||(arbIndex.st={e:-1,z:"",c:"",r:"",i:"",d:"",q:""});
+  const uniq=f=>[...new Set(ARB.map(f).filter(Boolean))];
+  const civs=uniq(T=>T.civ).filter(id=>byId[id]),eps=uniq(T=>T.e).sort((a,b)=>a-b),zs=uniq(T=>T.z),reinos=uniq(T=>T.est&&T.est[1]==="reino"?T.est[0]:""),imps=uniq(T=>T.est&&T.est[1]==="imperio"?T.est[0]:""),dns=uniq(T=>T.dn);
+  const opt=(L,lab=x=>x)=>L.map(v=>`<option value="${esc(String(v))}">${esc(lab(v))}</option>`).join("");
+  app.innerHTML=`<div class="tlstage mlstage arbi"><section class="mlhd"><div class="k">Árboles genealógicos</div><h1>Familias y dinastías</h1><p>Quién era hijo de quién, quién se casó con quién y quién gobernó. Cada vez que se publica una civilización nueva se añaden sus árboles.</p></section>
+  <div class="mlbar"><label class="mgrp"><span class="mlab">Época</span><select id="are"><option value="-1">Todas las épocas</option>${opt(eps,e=>D.epochs[e].n)}</select></label><label class="mgrp"><span class="mlab">Zona</span><select id="arz"><option value="">Todas las zonas</option>${opt(zs,z=>(ZONAS[z]||{n:z}).n)}</select></label><label class="mgrp"><span class="mlab">Civilización</span><select id="arc"><option value="">Todas</option>${opt(civs,id=>byId[id].t)}</select></label><label class="mgrp"><span class="mlab">Reino</span><select id="arr"><option value="">Todos</option>${opt(reinos)}</select></label><label class="mgrp"><span class="mlab">Imperio</span><select id="ari"><option value="">Todos</option>${opt(imps)}</select></label><label class="mgrp"><span class="mlab">Dinastía</span><select id="ard"><option value="">Todas</option>${opt(dns)}</select></label><label class="mgrp"><span class="mlab">Buscar</span><input id="arq" type="search" placeholder="Shulgi, Gudea, Lagash…" autocomplete="off"></label></div>
   <div id="arout"></div></div>`;
   document.body.classList.add("nofoot");
-  const se=document.getElementById("are"),sc=document.getElementById("arc"),sq=document.getElementById("arq");se.value=st.e;sc.value=st.c;sq.value=st.q;
+  const $=id=>document.getElementById(id),se=$("are"),sz=$("arz"),sc=$("arc"),sr=$("arr"),si=$("ari"),sd=$("ard"),sq=$("arq");
+  se.value=st.e;sz.value=st.z;sc.value=st.c;sr.value=st.r;si.value=st.i;sd.value=st.d;sq.value=st.q;
   const norm=x=>String(x||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
-  const card=T=>{const nr=T.P.filter(p=>p[7]==="r").length,cv=byId[T.civ];return `<a class="arbc" href="#arboles/${T.id}"><div class="mini">${T.esc?`<img class="esc" src="img/escudos/arbol-${T.id}.webp" alt="${esc(T.esc[0])}" title="${esc(T.esc[0])} · ${esc(T.esc[1])}">`:""}</div>${T.esc?`<div class="escap">${esc(T.esc[0])}<small>${esc(T.esc[1])}</small></div>`:""}<div class="bd"><h3>${esc(T.n)}</h3><div class="s">${esc(T.s)}</div><p>${esc(T.x.split(". ")[0])}.</p><div class="n"><b>${T.P.length}</b> personas · <b>${nr}</b> gobernantes${cv?` · ${esc(cv.t)}`:""}</div><span class="go">Ver el árbol →</span></div></a>`};
-  const draw=()=>{st.e=+se.value;st.c=sc.value;st.q=sq.value.trim();const q=norm(st.q);
-    const F=ARB.filter(T=>(st.e<0||T.e===st.e)&&(!st.c||T.civ===st.c)&&(!q||norm(T.n+" "+T.s+" "+T.x+" "+T.P.map(p=>p[1]+" "+p[2]).join(" ")).includes(q)));
-    document.getElementById("arout").innerHTML=F.length?`<div class="arbgrid">${F.map(card).join("")}</div>`:`<p class="arbmore">Ningún árbol coincide con lo elegido.</p>`};
-  [se,sc].forEach(x=>x.onchange=draw);sq.oninput=draw;draw();
+  const card=T=>{const nr=T.P.filter(p=>p[7]==="r").length,cv=byId[T.civ];return `<a class="arbc" href="#arboles/${T.id}"><div class="mini">${T.esc?`<img class="esc" src="img/escudos/arbol-${T.id}.webp" alt="${esc(T.esc[0])}" title="${esc(T.esc[0])} · ${esc(T.esc[1])}" loading="lazy">`:""}</div>${T.esc?`<div class="escap">${esc(T.esc[0])}<small>${esc(T.esc[1])}</small></div>`:""}<div class="bd"><div class="arbtg">${T.est?`<span>${esc(ARBTIPO[T.est[1]]||"")}: ${esc(T.est[0])}</span>`:""}${cv?`<span>${esc(cv.t)}</span>`:""}</div><h3>${esc(T.n)}</h3><div class="s">${esc(T.s)}</div><p>${esc(T.x.split(". ")[0])}.</p><div class="n"><b>${T.P.length}</b> personas · <b>${nr}</b> gobernantes</div><span class="go">Ver el árbol →</span></div></a>`};
+  const draw=()=>{st.e=+se.value;st.z=sz.value;st.c=sc.value;st.r=sr.value;st.i=si.value;st.d=sd.value;st.q=sq.value.trim();const q=norm(st.q);
+    const F=ARB.filter(T=>(st.e<0||T.e===st.e)&&(!st.z||T.z===st.z)&&(!st.c||T.civ===st.c)&&(!st.r||(T.est&&T.est[0]===st.r&&T.est[1]==="reino"))&&(!st.i||(T.est&&T.est[0]===st.i&&T.est[1]==="imperio"))&&(!st.d||T.dn===st.d)&&(!q||norm(T.n+" "+T.s+" "+T.x+" "+(T.est||[]).join(" ")+" "+T.P.map(p=>p[1]+" "+p[2]).join(" ")).includes(q)));
+    $("arout").innerHTML=F.length?`<div class="arbgrid">${F.map(card).join("")}</div>`:`<p class="arbmore">Ningún árbol coincide con lo elegido.</p>`};
+  [se,sz,sc,sr,si,sd].forEach(x=>x.onchange=draw);sq.oninput=draw;draw();
 }
-/* Árboles genealógicos (Adrià 2026-12-14): página #arboles con árboles de dinastías que se arrastran y amplían */
+/* Árboles genealógicos: árbol arrastrable con zoom y ficha de personaje al pulsar */
 function arboles(sel){
   if(!sel||!ARB.some(a=>a.id===sel))return arbIndex();
   const T=ARB.find(a=>a.id===sel),CW=200,CH=78,GX=232,GY=150;
-  const P={};T.P.forEach(([id,n,t,d,x,g,doc,f])=>P[id]={id,n,t,d,x,g,doc,r:f==="r",X:x*GX,Y:g*GY});
+  const P={};T.P.forEach(([id,n,t,d,x,g,doc,f,o])=>P[id]={id,n,t,d,x,g,doc,r:f==="r",o:o||{},X:x*GX,Y:g*GY});
   const L=[],mid=(a,b)=>[(a.X+b.X)/2+CW/2,a.Y+CH/2];
   T.U.forEach(([a,b,kids,st],ui)=>{const A=P[a],B=b?P[b]:null;let ux,uy;
     if(B&&A.g===B.g){const l=A.X<B.X?A:B,r=A.X<B.X?B:A;L.push(`<path class="am" d="M${l.X+CW} ${l.Y+CH/2}H${r.X}"/>`);[ux,uy]=mid(l,r);L.push(`<circle class="ad" cx="${ux}" cy="${uy}" r="4.5"/>`)}
@@ -1937,31 +2021,42 @@ function arboles(sel){
     else{ux=A.X+CW/2;uy=A.Y+CH}
     if(!kids.length)return;const K=kids.map(k=>P[k]),top=Math.min(...K.map(k=>k.Y)),by=top-26-(ui%3)*7,xs=K.map(k=>k.X+CW/2),x0=Math.min(ux,...xs),x1=Math.max(ux,...xs),cl=st==="prob"?"ak prob":"ak";
     L.push(`<path class="${cl}" d="M${ux} ${uy}V${by}M${x0} ${by}H${x1}${K.map(k=>`M${k.X+CW/2} ${by}V${k.Y}`).join("")}"/>`)});
+  (T.R||[]).forEach(([a,b,lab])=>{const A=P[a],B=P[b],l=A.X<B.X?A:B,r=A.X<B.X?B:A,y=l.Y+CH*0.72,mx=(l.X+CW+r.X)/2;L.push(`<path class="au" d="M${l.X+CW} ${y}H${r.X}"/><circle class="aud" cx="${mx}" cy="${y}" r="10"/><text class="aut" x="${mx}" y="${y+4.5}" text-anchor="middle">?</text>${lab?`<text class="aul" x="${mx}" y="${y+26}" text-anchor="middle">${esc(lab)}</text>`:""}`)});
   T.A.forEach(([a,c])=>{const A=P[a],C=P[c],x1=A.X+CW-24,x2=C.X+CW-24;L.push(`<path class="aa" d="M${x1} ${A.Y+CH}C${x1} ${A.Y+CH+60} ${x2} ${C.Y-60} ${x2} ${C.Y}"/>`)});
   T.S.forEach(([a,c])=>{const A=P[a],C=P[c],x1=A.X+20,x2=C.X+20;L.push(`<path class="as" marker-end="url(#arw)" d="M${x1} ${A.Y+CH}C${x1-50} ${A.Y+CH+50} ${x2-50} ${C.Y-50} ${x2} ${C.Y-4}"/>`)});
   const crown='<path d="M0 9l2-7 4 4 4-6 4 6 4-4 2 7z" fill="#F5C451"/>';
-  const N=Object.values(P).map(p=>{const it=p.doc&&byId[p.doc];return `<g class="an${p.r?" ruler":""}" data-id="${p.id}" transform="translate(${p.X},${p.Y})"><rect width="${CW}" height="${CH}" rx="12"/>${p.r?`<g transform="translate(${CW-30},9) scale(.9)">${crown}</g>`:""}<text x="14" y="25" class="nn"${p.n.length>(p.r?17:21)?` style="font-size:${p.n.length>24?12.5:13.5}px"`:""}>${esc(p.n)}</text><text x="14" y="44" class="nt">${esc(p.t.length>27?p.t.slice(0,26).trim()+"…":p.t)}</text>${p.d?`<text x="14" y="63" class="nd">${esc(p.d)}</text>`:""}${it&&it.s===2?`<circle cx="${CW-12}" cy="${CH-12}" r="4" fill="#22B37A"/>`:""}</g>`}).join("");
+  const N=Object.values(P).map(p=>{const it=p.doc&&byId[p.doc],ph=p.o.img;return `<g class="an${p.r?" ruler":""}" data-id="${p.id}" transform="translate(${p.X},${p.Y})"><rect width="${CW}" height="${CH}" rx="12"/>${ph?`<clipPath id="cp-${p.id}"><circle cx="${CW-24}" cy="${CH-22}" r="15"/></clipPath><image href="img/arboles/retratos/${ph}.webp" x="${CW-39}" y="${CH-37}" width="30" height="30" preserveAspectRatio="xMidYMid slice" clip-path="url(#cp-${p.id})"/><circle class="anph" cx="${CW-24}" cy="${CH-22}" r="15"/>`:""}${p.r?`<g transform="translate(${CW-30},9) scale(.9)">${crown}</g>`:""}<text x="14" y="25" class="nn"${p.n.length>(p.r?17:21)?` style="font-size:${p.n.length>24?12.5:13.5}px"`:""}>${esc(p.n)}</text><text x="14" y="44" class="nt">${esc(p.t.length>(ph?22:27)?p.t.slice(0,ph?21:26).trim()+"…":p.t)}</text>${p.d?`<text x="14" y="63" class="nd">${esc(p.d)}</text>`:""}${it&&it.s===2?`<circle cx="9" cy="9" r="4" fill="#22B37A"/>`:""}</g>`}).join("");
   const xs=Object.values(P).map(p=>p.X),ys=Object.values(P).map(p=>p.Y),bx0=Math.min(...xs)-70,by0=Math.min(...ys)-50,bx1=Math.max(...xs)+CW+170,by1=Math.max(...ys)+CH+50;
-  const dyn=byId[T.doc];
+  const dyn=byId[T.doc],same=ARB.filter(a=>a.civ===T.civ);
   app.innerHTML=`<section class="arbp"><div class="arbw" id="arbw"><svg id="arbsvg"><defs><marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#F5C451"/></marker></defs><g id="arbg">${L.join("")}${N}</g></svg>
   <div class="arbhd"><a class="arbback" href="#arboles">← Todos los árboles</a><div class="k">Árboles genealógicos</div><h1>${esc(T.n)}</h1><div class="arbs">${esc(T.s)}</div><button type="button" class="arbib" id="arbib" aria-expanded="false">ⓘ Sobre esta familia</button><p class="arbx" id="arbx" hidden>${esc(T.x)}${dyn?` <a href="#doc-${dyn.id}">${dyn.s===2?"Leer el documento de la dinastía →":"Ficha de la dinastía (en preparación) →"}</a>`:""}</p></div>
-  <div class="arbtabs">${ARB.map(a=>`<a href="#arboles/${a.id}" class="${a===T?"on":""}">${esc(a.n)}</a>`).join("")}</div>
-  <div class="arbleg"><span><i class="lg r"></i>Gobernó</span><span><i class="lg m"></i>Matrimonio</span><span><i class="lg k"></i>Hijos</span><span><i class="lg p"></i>Parentesco probable</span><span><i class="lg a"></i>Adopción</span><span><i class="lg s"></i>Sucesión sin parentesco directo</span></div>
+  <div class="arbtabs">${same.map(a=>`<a href="#arboles/${a.id}" class="${a===T?"on":""}">${esc(a.n)}</a>`).join("")}</div>
+  <div class="arbleg"><span><i class="lg r"></i>Gobernó</span><span><i class="lg m"></i>Matrimonio</span><span><i class="lg k"></i>Hijos (documentado)</span><span><i class="lg p"></i>Parentesco hipotético</span><span><i class="lg u"></i>Relación desconocida o discutida</span><span><i class="lg a"></i>Adopción</span><span><i class="lg s"></i>Sucesión, sin ser parientes</span></div>
   <div class="arbz"><button type="button" data-z="1.25" aria-label="Acercar">+</button><button type="button" data-z="0.8" aria-label="Alejar">−</button><button type="button" data-z="0" aria-label="Ver todo">⤢</button></div><div class="arbcard" id="arbcard" hidden></div><div class="arbhint">Arrastra para moverte · rueda o botones para acercar · pulsa una persona para ver su ficha</div></div></section>`;
   document.body.classList.add("fullpg");{const nv=document.querySelector("nav"),sz=()=>{const a=app.querySelector(".arbp");if(a)a.style.height=(innerHeight-(nv?nv.offsetHeight:0))+"px"};sz();addEventListener("resize",sz)}
   {const ib=document.getElementById("arbib"),ax=document.getElementById("arbx");ib.onclick=e=>{e.stopPropagation();ax.hidden=!ax.hidden;ib.setAttribute("aria-expanded",!ax.hidden)}}
   const W=document.getElementById("arbw"),G=document.getElementById("arbg"),card=document.getElementById("arbcard");let s=1,tx=0,ty=0,drag=null,mv=0;
   const ap=()=>G.setAttribute("transform",`translate(${tx},${ty}) scale(${s})`);
-  const fit=all=>{const lg=W.querySelector(".arbleg"),LG=lg&&lg.offsetWidth?lg.offsetLeft+lg.offsetWidth:0,w=W.clientWidth-LG,h=W.clientHeight,bw=bx1-bx0,bh=by1-by0;s=all?Math.max(.25,Math.min(1,w/bw,(h-30)/bh)):Math.max(.5,Math.min(1,w/bw));tx=LG+(w-bw*s)/2-bx0*s;ty=(bh*s<=h-220?Math.max(200,(h-bh*s)/2):200)-by0*s;ap()};
+  const fit=all=>{const lg=W.querySelector(".arbleg"),LG=lg&&lg.offsetWidth?lg.offsetLeft+lg.offsetWidth:0,w=W.clientWidth-LG,h=W.clientHeight,bw=bx1-bx0,bh=by1-by0;s=all?Math.max(.25,Math.min(1,w/bw,(h-30)/bh)):Math.max(.55,Math.min(1,w/bw,(h-230)/bh));tx=LG+(w-bw*s)/2-bx0*s;ty=(bh*s<=h-220?Math.max(200,(h-bh*s)/2):200)-by0*s;ap()};
   const zm=(f,cx,cy)=>{const ns=Math.max(.25,Math.min(2.5,s*f));tx=cx-(cx-tx)*ns/s;ty=cy-(cy-ty)*ns/s;s=ns;ap()};
-  W.addEventListener("wheel",e=>{e.preventDefault();const r=W.getBoundingClientRect();zm(Math.exp(-e.deltaY*0.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+  W.addEventListener("wheel",e=>{if(e.target.closest(".arbcard"))return;e.preventDefault();const r=W.getBoundingClientRect();zm(Math.exp(-e.deltaY*0.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
   W.addEventListener("pointerdown",e=>{if(e.target.closest(".arbz,.arbcard,.arbhd,.arbtabs,.arbleg"))return;drag={x:e.clientX,y:e.clientY,tx,ty};mv=0;W.classList.add("drag")});
   const pm=e=>{if(!drag)return;mv=Math.max(mv,Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y));tx=drag.tx+e.clientX-drag.x;ty=drag.ty+e.clientY-drag.y;ap()};
   const pu=()=>{drag=null;W.classList.remove("drag")};addEventListener("pointermove",pm);addEventListener("pointerup",pu);
   W.querySelectorAll(".arbz button").forEach(b=>b.onclick=()=>{const z=+b.dataset.z;if(!z)fit(1);else zm(z,W.clientWidth/2,W.clientHeight/2)});
-  W.addEventListener("click",e=>{if(mv>5)return;const g=e.target.closest(".an");if(!g){if(!e.target.closest(".arbcard,.arbhd,.arbtabs,.arbleg"))card.hidden=true;return}const p=P[g.dataset.id],it=p.doc&&byId[p.doc];
+  /* relaciones de una persona, para su ficha */
+  const nm=id=>P[id]?P[id].n:"";
+  const rels=id=>{const o=[];T.U.forEach(([a,b,k,st])=>{if(k.includes(id))o.push(["Hijo/a de",[a,b].filter(Boolean).map(nm).join(" y "),st==="prob"?"hipotético":"documentado"]);
+      if((a===id&&b)||b===id)o.push(["Casado/a con",nm(a===id?b:a),"documentado"]);
+      if((a===id||b===id)&&k.length)o.push([st==="prob"?"Posibles hijos":"Hijos",k.map(nm).join(", "),st==="prob"?"hipotético":"documentado"])});
+    (T.R||[]).forEach(([a,b,l])=>{if(a===id||b===id)o.push(["Relación con "+nm(a===id?b:a),l||"desconocida","desconocido"])});
+    T.A.forEach(([a,c])=>{if(a===id)o.push(["Adoptó a",nm(c),"documentado"]);if(c===id)o.push(["Adoptado por",nm(a),"documentado"])});
+    T.S.forEach(([a,c])=>{if(a===id)o.push(["Le sucedió",nm(c),"sucesión"]);if(c===id)o.push(["Sucedió a",nm(a),"sucesión"])});
+    const M={};o.forEach(r=>{const k=r[0]+"|"+r[2];if(M[k]&&r[0]!=="Casado/a con"){M[k][1]+=", "+r[1]}else if(M[k]){M[k][1]+=" · "+r[1]}else M[k]=r.slice()});return Object.values(M)};
+  const ETQ={documentado:"documentado",hipotético:"hipotético",desconocido:"desconocido",sucesión:"sucesión, no parentesco"};
+  W.addEventListener("click",e=>{if(mv>5)return;const g=e.target.closest(".an");if(!g){if(!e.target.closest(".arbcard,.arbhd,.arbtabs,.arbleg"))card.hidden=true;return}const p=P[g.dataset.id],it=p.doc&&byId[p.doc],o=p.o,R=rels(p.id);
     W.querySelectorAll(".an.sel").forEach(x=>x.classList.remove("sel"));g.classList.add("sel");
-    card.innerHTML=`<button type="button" class="x" aria-label="Cerrar">×</button><div class="ck">${p.r?"Gobernó":"Familia"}</div><h3>${esc(p.n)}</h3><p>${esc(p.t)}</p>${p.d?`<div class="cd">${esc(p.d)}</div>`:""}${it?(it.s===2?`<a class="go" href="#doc-${it.id}">Leer su documento →</a>`:`<div class="pend">Documento en preparación</div>`):""}`;card.hidden=false;card.querySelector(".x").onclick=()=>{card.hidden=true;g.classList.remove("sel")}});
+    card.innerHTML=`<button type="button" class="x" aria-label="Cerrar">×</button>${o.img?`<figure class="arbpic"><img src="img/arboles/retratos/${o.img}.webp" alt="${esc(p.n)}"><figcaption>${esc(o.ic||"")}</figcaption></figure>`:""}<div class="ck">${p.r?"Gobernó":"Familia"}</div><h3>${esc(p.n)}</h3>${o.ti?`<div class="cti">${esc(o.ti)}</div>`:""}<dl class="cdl">${p.d?`<dt>${p.r?"Reinado":"Fechas"}</dt><dd>${esc(p.d.replace(/^r\. /,""))}</dd>`:""}${o.v?`<dt>Vida</dt><dd>${esc(o.v)}</dd>`:""}</dl><p>${esc(p.t)}</p>${o.h?`<p class="chi">${esc(o.h)}</p>`:""}${R.length?`<ul class="crel">${R.map(([k,v,c])=>`<li><b>${esc(k)}:</b> ${esc(v)} <i class="rt ${c==="hipotético"?"h":c==="desconocido"?"u":c==="sucesión"?"s":"d"}">${esc(ETQ[c])}</i></li>`).join("")}</ul>`:""}${it?(it.s===2?`<a class="go" href="#doc-${it.id}">Leer su documento →</a>`:`<a class="pend" href="#doc-${it.id}">Ficha del catálogo · documento en preparación →</a>`):""}`;card.hidden=false;card.scrollTop=0;card.querySelector(".x").onclick=()=>{card.hidden=true;g.classList.remove("sel")}});
   fit();addEventListener("resize",function rs(){if(!document.body.contains(W)){removeEventListener("resize",rs);removeEventListener("pointermove",pm);removeEventListener("pointerup",pu);return}fit()});
 }
 const ZONAS={E:{n:"Europa",v:[-26,46,72,33]},O:{n:"Oriente Próximo",v:[24,64,44,11]},F:{n:"África",v:[-22,55,38,-36]},C:{n:"Asia central y estepas",v:[44,122,57,32]},I:{n:"Asia del Sur",v:[60,98,37,5]},A:{n:"Asia oriental",v:[94,148,52,17]},S:{n:"Sudeste asiático",v:[90,142,25,-12]},P:{n:"Oceanía y Pacífico",v:[110,180,12,-48]},N:{n:"Norteamérica",v:[-170,-50,73,22]},M:{n:"Mesoamérica y Caribe",v:[-118,-58,33,6]},U:{n:"Sudamérica",v:[-86,-32,13,-56]},G:{n:"Varias regiones",v:null},X:{n:"Sin zona asignada",v:null}};
