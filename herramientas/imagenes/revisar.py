@@ -22,6 +22,7 @@ def lista(s):
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--perfil", default="fichas")
     ap.add_argument("--aprobar", default="")
     ap.add_argument("--rechazar", default="")
     ap.add_argument("--confirmar", default="")
@@ -30,11 +31,12 @@ def main():
     a = ap.parse_args()
 
     cfg = json.loads((RAIZ / "herramientas/imagenes/config.json").read_text(encoding="utf-8"))
+    cfg.update(cfg["perfiles"][a.perfil])
     rev = Path(a.revision) / "revision"
-    manif_p = rev / "fichas.json"
+    manif_p = rev / f"{a.perfil}.json"
     manif = json.loads(manif_p.read_text(encoding="utf-8")) if manif_p.exists() else {}
     pub_dir = RAIZ / cfg["carpeta_publicadas"]
-    pub_p = pub_dir / "fichas.json"
+    pub_p = pub_dir / f"{a.perfil}.json"
     pub = json.loads(pub_p.read_text(encoding="utf-8")) if pub_p.exists() else {}
 
     aprobar, rechazar = lista(a.aprobar), lista(a.rechazar)

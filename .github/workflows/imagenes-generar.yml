@@ -6,8 +6,13 @@ name: Imágenes · generar (para revisar)
 on:
   workflow_dispatch:
     inputs:
+      perfil:
+        description: "Tipo de imagen: fichas (escenas 16:9) o guerreros (figura 2:3 sobre pergamino)"
+        type: choice
+        options: [fichas, guerreros]
+        default: fichas
       ids:
-        description: "Fichas concretas (ids de catalog.json, separados por comas). Prueba: sumer"
+        description: "Ids separados por comas: fichas de catalog.json (p. ej. sumer) o, en guerreros, archivos de herramientas/imagenes/guerreros (p. ej. guerrero-sumerio)"
         default: "sumer"
         required: false
       civilizacion:
@@ -28,10 +33,10 @@ on:
         default: "0.50"
         required: true
       calidad:
-        description: "Calidad"
+        description: "Calidad (defecto: medium en fichas, high en guerreros)"
         type: choice
-        options: [medium, low, high]
-        default: medium
+        options: [defecto, low, medium, high]
+        default: defecto
       referencias:
         description: "Opcional: imágenes del repo como referencia de estilo (p. ej. img/portada/p02.webp)"
         required: false
@@ -89,6 +94,7 @@ jobs:
           # registros y el script nunca la imprime.
           OPENAI_API_KEY: ${{ !inputs.simulacion && secrets.OPENAI_API_KEY || '' }}
           GITHUB_TOKEN: ${{ github.token }}
+          IN_PERFIL: ${{ inputs.perfil }}
           IN_IDS: ${{ inputs.ids }}
           IN_CIV: ${{ inputs.civilizacion }}
           IN_EPOCA: ${{ inputs.epoca }}
@@ -103,7 +109,7 @@ jobs:
           extra=()
           if [ "$IN_SIM" = "true" ]; then extra+=(--simulacion); fi
           python herramientas/imagenes/generar.py \
-            --ids "$IN_IDS" --civilizacion "$IN_CIV" --epoca "$IN_EPOCA" --categoria "$IN_CAT" \
+            --perfil "$IN_PERFIL" --ids "$IN_IDS" --civilizacion "$IN_CIV" --epoca "$IN_EPOCA" --categoria "$IN_CAT" \
             --max "$IN_MAX" --presupuesto "$IN_PRESU" --calidad "$IN_CALIDAD" \
             --referencias "$IN_REFS" --reemplazar "$IN_REEMPLAZAR" \
             --revision "$RUNNER_TEMP/revision" "${extra[@]}"
@@ -113,6 +119,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: imagenes-para-revisar
-          path: ${{ runner.temp }}/revision/revision/img/fichas/
+          path: ${{ runner.temp }}/revision/revision/img/
           if-no-files-found: ignore
           retention-days: 14
