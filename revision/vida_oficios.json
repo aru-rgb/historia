@@ -60,5 +60,25 @@
   "coste_usd": 0.081,
   "fecha": "2026-12-22T15:22:22Z",
   "kb": 776.9
+ },
+ "muralla-de-uruk-en-obras": {
+  "estado": "pendiente",
+  "titulo": "La muralla de Uruk en construcción",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/vida-oficios/muralla-de-uruk-en-obras.webp",
+  "mini": "img/vida-oficios/muralla-de-uruk-en-obras-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "amplia",
+  "prompt_sha": "8333f824e25aa008",
+  "coste_usd": 0.0809,
+  "fecha": "2026-12-22T15:24:10Z",
+  "kb": 726.0
  }
 }
