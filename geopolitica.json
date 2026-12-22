@@ -1,0 +1,1363 @@
+{
+ "v": 1,
+ "capas": [
+  {
+   "k": "evolucion",
+   "n": "Evolución de fronteras",
+   "c": "#F5C451"
+  },
+  {
+   "k": "expansiones",
+   "n": "Expansiones territoriales",
+   "c": "#4FD29B"
+  },
+  {
+   "k": "perdidas",
+   "n": "Pérdidas territoriales",
+   "c": "#F0613E"
+  },
+  {
+   "k": "soberania",
+   "n": "Cambios de soberanía",
+   "c": "#C58BFF"
+  },
+  {
+   "k": "alianzas",
+   "n": "Alianzas",
+   "c": "#5AA9FF"
+  },
+  {
+   "k": "bloques",
+   "n": "Bloques políticos",
+   "c": "#FF8FB1"
+  },
+  {
+   "k": "vasallos",
+   "n": "Estados vasallos y tributarios",
+   "c": "#E0A35B"
+  },
+  {
+   "k": "influencia",
+   "n": "Zonas de influencia",
+   "c": "#7FE0E6"
+  },
+  {
+   "k": "disputados",
+   "n": "Territorios disputados",
+   "c": "#FF4D5E"
+  },
+  {
+   "k": "recursos",
+   "n": "Recursos estratégicos",
+   "c": "#B7D968"
+  },
+  {
+   "k": "rutas",
+   "n": "Rutas comerciales",
+   "c": "#F2E2B0"
+  },
+  {
+   "k": "guerras",
+   "n": "Cambios por guerras y tratados",
+   "c": "#FF9F45"
+  }
+ ],
+ "precision": [
+  {
+   "k": "doc",
+   "n": "Documentado",
+   "x": "El lugar o el límite se conoce por excavaciones, textos o documentos."
+  },
+  {
+   "k": "aprox",
+   "n": "Aproximado",
+   "x": "Se sabe dónde estaba, pero no por dónde pasaba el límite exacto."
+  },
+  {
+   "k": "disc",
+   "n": "Discutido",
+   "x": "Los especialistas no se ponen de acuerdo."
+  },
+  {
+   "k": "desc",
+   "n": "Desconocido",
+   "x": "No se sabe dónde estaba. No se dibuja: solo aparece en la lista."
+  }
+ ],
+ "mundo": {
+  "nombres": {
+   "6": {
+    "-5000": null,
+    "-4000": null
+   },
+   "4": {
+    "-5000": null,
+    "-4000": null
+   },
+   "5": {
+    "-5000": null
+   },
+   "11": {
+    "-5000": null,
+    "-4000": null,
+    "-3000": null
+   },
+   "7": {
+    "-4000": null,
+    "1715": null
+   },
+   "8": {
+    "-4000": null
+   },
+   "9": {
+    "-4000": null,
+    "-3000": null
+   },
+   "10": {
+    "-2000": null
+   },
+   "19": {
+    "-2000": null
+   },
+   "15": {
+    "-2000": null,
+    "-1000": null,
+    "-700": null
+   },
+   "22": {
+    "-1500": null
+   },
+   "23": {
+    "-1500": null,
+    "-700": null
+   },
+   "24": {
+    "-1500": null
+   },
+   "26": {
+    "-1500": null,
+    "-1000": null
+   },
+   "27": {
+    "-1500": null,
+    "-1000": null
+   },
+   "28": {
+    "-1500": null,
+    "-1000": null
+   },
+   "31": {
+    "-1500": null,
+    "-1000": null
+   },
+   "32": {
+    "-1500": null,
+    "-1000": null,
+    "-700": null
+   },
+   "33": {
+    "-100": null
+   },
+   "34": {
+    "-1500": null,
+    "-1000": null
+   },
+   "30": {
+    "-1500": null
+   },
+   "29": {
+    "-1500": null
+   },
+   "36": {
+    "-1500": null,
+    "-1000": null
+   },
+   "37": {
+    "-1500": null
+   },
+   "41": {
+    "200": null
+   },
+   "375": {
+    "-300": null
+   },
+   "65": {
+    "-100": null
+   },
+   "42": {
+    "400": null
+   },
+   "51": {
+    "-400": null
+   },
+   "77": {
+    "300": null
+   },
+   "85": {
+    "700": null
+   },
+   "92": {
+    "700": null
+   },
+   "90": {
+    "300": null,
+    "400": null
+   },
+   "107": {
+    "700": null
+   },
+   "153": {
+    "700": null
+   },
+   "144": {
+    "1400": null
+   },
+   "146": {
+    "800": null,
+    "1200": null
+   },
+   "124": {
+    "1200": null
+   },
+   "125": {
+    "1200": null
+   },
+   "132": {
+    "700": null,
+    "1000": null,
+    "1100": null,
+    "1200": null
+   },
+   "165": {
+    "1200": null
+   },
+   "166": {
+    "1000": null
+   },
+   "167": {
+    "1000": null
+   },
+   "174": {
+    "1200": null
+   },
+   "175": {
+    "1200": null
+   },
+   "131": {
+    "700": null,
+    "900": null
+   },
+   "171": {
+    "1200": null
+   },
+   "172": {
+    "1492": null
+   },
+   "173": {
+    "1300": null,
+    "1400": null
+   },
+   "194": {
+    "1400": null
+   },
+   "214": {
+    "1400": null
+   },
+   "225": {
+    "1400": null
+   },
+   "226": {
+    "1100": null
+   },
+   "256": {
+    "1530": null,
+    "1600": null
+   },
+   "247": {
+    "1600": null
+   },
+   "265": {
+    "1600": null,
+    "1650": null,
+    "1700": null,
+    "1715": null,
+    "1783": null,
+    "1800": null
+   },
+   "267": {
+    "1650": null
+   },
+   "249": {
+    "1650": null
+   },
+   "250": {
+    "1783": null
+   },
+   "268": {
+    "1600": null
+   },
+   "283": {
+    "1600": null
+   },
+   "302": {
+    "1914": "República de China"
+   },
+   "301": {
+    "1650": "Monarquía de los Habsburgo",
+    "1700": "Monarquía de los Habsburgo",
+    "1715": "Monarquía de los Habsburgo",
+    "1783": "Monarquía de los Habsburgo",
+    "1800": "Monarquía de los Habsburgo"
+   },
+   "305": {
+    "1650": null,
+    "1700": null,
+    "1715": null
+   },
+   "184": {
+    "1000": null,
+    "1100": null,
+    "1200": null,
+    "1715": null,
+    "1945": "Sudán Francés"
+   },
+   "182": {
+    "1300": null,
+    "1400": null,
+    "1492": null,
+    "1500": null
+   },
+   "121": {
+    "700": null
+   },
+   "130": {
+    "900": null
+   },
+   "142": {
+    "900": null
+   },
+   "163": {
+    "1300": null,
+    "1400": null
+   },
+   "483": {
+    "1200": null
+   },
+   "254": {
+    "1492": null,
+    "1500": null
+   },
+   "138": {
+    "900": null
+   },
+   "117": {
+    "900": null
+   },
+   "120": {
+    "1000": null
+   },
+   "492": {
+    "600": null,
+    "700": null,
+    "1930": null,
+    "1938": null
+   },
+   "402": {
+    "1783": null,
+    "1900": "India británica",
+    "1938": "India británica",
+    "1945": "India británica"
+   },
+   "409": {
+    "1945": "India británica"
+   },
+   "403": {
+    "1945": "India británica"
+   },
+   "407": {
+    "1945": "Transjordania"
+   },
+   "419": {
+    "1945": "Congo Belga",
+    "1960": "Congo (Leopoldville)",
+    "2000": "República Democrática del Congo",
+    "2010": "República Democrática del Congo"
+   },
+   "417": {
+    "1945": "Alto Volta",
+    "1960": "Alto Volta"
+   },
+   "410": {
+    "1945": "Ceilán",
+    "1960": "Ceilán"
+   },
+   "443": {
+    "1920": "Rodesia del Sur",
+    "1930": "Rodesia del Sur",
+    "1960": "Rodesia del Sur"
+   },
+   "442": {
+    "1920": "Rodesia del Norte",
+    "1930": "Rodesia del Norte",
+    "1960": "Rodesia del Norte"
+   },
+   "444": {
+    "1914": "Nyasalandia",
+    "1920": "Nyasalandia",
+    "1930": "Nyasalandia",
+    "1938": "Nyasalandia",
+    "1960": "Nyasalandia"
+   },
+   "451": {
+    "1914": "Bechuanalandia",
+    "1920": "Bechuanalandia",
+    "1930": "Bechuanalandia",
+    "1938": "Bechuanalandia",
+    "1945": "Bechuanalandia",
+    "1960": "Bechuanalandia"
+   },
+   "414": {
+    "1945": "África del Sudoeste",
+    "1960": "África del Sudoeste"
+   },
+   "440": {
+    "1920": "Tanganica",
+    "1930": "Tanganica",
+    "1938": "Tanganica",
+    "1945": "Tanganica",
+    "1960": "Tanganica"
+   },
+   "396": {
+    "1920": "Persia",
+    "1930": "Persia"
+   },
+   "418": {
+    "1945": "Ubangui-Chari"
+   },
+   "466": {
+    "1914": "Guayana Británica",
+    "1920": "Guayana Británica",
+    "1930": "Guayana Británica",
+    "1938": "Guayana Británica",
+    "1945": "Guayana Británica",
+    "1960": "Guayana Británica"
+   },
+   "473": {
+    "1920": "Malaya británica",
+    "1930": "Malaya británica",
+    "1938": "Malaya británica",
+    "1945": "Malaya británica",
+    "1960": "Federación Malaya"
+   },
+   "480": {
+    "1945": "Estados de la Tregua",
+    "1960": "Estados de la Tregua"
+   },
+   "388": {
+    "1920": "Rusia soviética"
+   },
+   "400": {
+    "1920": null,
+    "1930": null
+   },
+   "498": {
+    "1938": "Irak"
+   },
+   "449": {
+    "1815": null,
+    "1945": null
+   },
+   "471": {
+    "1492": null,
+    "1500": null
+   },
+   "472": {
+    "1492": null,
+    "1500": null,
+    "1715": null,
+    "1783": null,
+    "1800": null,
+    "1880": null,
+    "1900": null,
+    "1914": null,
+    "1920": null,
+    "1930": null,
+    "1945": null,
+    "1960": null
+   },
+   "318": {
+    "1715": "Gran Bretaña",
+    "1783": "Gran Bretaña",
+    "1800": "Gran Bretaña"
+   },
+   "474": {
+    "1492": "Lan Xang",
+    "1500": "Lan Xang",
+    "1530": "Lan Xang",
+    "1600": "Lan Xang"
+   }
+  },
+  "mas": {
+   "6": [-5000],
+   "7": [-4000, -3000, -2000, -1500, -1000, -700],
+   "40": [-200],
+   "41": [-500],
+   "48": [-500, -400, -323, -300],
+   "50": [-400, -100, 100],
+   "77": [-200, -100],
+   "82": [-1, 100, 200, 300, 400, 600],
+   "86": [600, 700],
+   "91": [200, 400],
+   "98": [500],
+   "100": [400],
+   "101": [400, 600],
+   "102": [400],
+   "103": [700],
+   "105": [400],
+   "118": [600],
+   "120": [600, 700, 1000],
+   "127": [1492, 1500],
+   "131": [700],
+   "140": [1400],
+   "163": [900],
+   "166": [1000, 1100, 1200],
+   "167": [1000, 1100, 1200],
+   "172": [1000, 1100, 1200],
+   "184": [1000, 1100, 1200, 1650, 1700, 1715],
+   "185": [1300],
+   "188": [1000, 1100, 1200, 1300],
+   "189": [1000, 1100, 1200, 1300, 1400],
+   "196": [1100, 1200, 1279, 1300, 1880, 1900, 1960, 1994, 2000, 2010],
+   "197": [1920, 1930, 1945, 1960, 1994, 2000, 2010],
+   "212": [1492],
+   "217": [1492, 1500],
+   "224": [1815, 1880, 1900],
+   "227": [1815],
+   "228": [1880, 1900],
+   "231": [1300, 1400],
+   "232": [1300],
+   "237": [1400, 1492, 1500, 1920],
+   "247": [1492, 1500],
+   "251": [1492, 1500, 1530, 1600, 1650, 1700, 1715, 1783, 1800, 1815, 1880, 1900],
+   "263": [1880, 1900],
+   "265": [1650, 1700, 1715, 1783, 1800],
+   "275": [1600, 1650, 1700, 1715],
+   "280": [1880, 1900],
+   "281": [1815],
+   "288": [1530],
+   "293": [1600, 1650, 1700],
+   "297": [1530, 1600, 1650, 1700, 1715],
+   "298": [1530, 1600, 1650, 1700, 1715],
+   "301": [1650],
+   "308": [1815],
+   "309": [1715],
+   "310": [1715, 1783, 1800, 1815],
+   "311": [1783, 1800],
+   "313": [1715],
+   "314": [1715],
+   "318": [1815],
+   "332": [1800],
+   "335": [1783, 1800],
+   "336": [1880, 1900],
+   "360": [1880, 1900],
+   "375": [-300],
+   "378": [1914],
+   "402": [1783, 1900, 1938],
+   "435": [1900],
+   "446": [1815, 1900],
+   "452": [1880, 1900],
+   "453": [1880, 1900],
+   "454": [1650, 1700, 1715, 1783, 1800, 1815],
+   "457": [1880, 1900, 1945, 1960, 1994, 2000, 2010],
+   "458": [1880, 1900, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2010],
+   "474": [1800],
+   "477": [1783],
+   "479": [1715, 1783, 1800, 1815],
+   "481": [700, 1914, 1994, 2000, 2010],
+   "484": [1715, 1783, 1800, 1815, 1880, 1900, 1914, 1920, 1930, 1938, 1945, 1960, 1994, 2000, 2010],
+   "488": [1960],
+   "491": [1880, 1900]
+  }
+ },
+ "casos": [
+  {
+   "id": "sumer",
+   "civ": "sumer",
+   "t": "Sumeria",
+   "v": [42.9, 49.2, 34.0, 30.0],
+   "ciu": [
+    {
+     "t": "Uruk",
+     "p": [45.637, 31.324],
+     "r": "uruk"
+    },
+    {
+     "t": "Ur",
+     "p": [46.103, 30.963],
+     "r": "ur"
+    },
+    {
+     "t": "Girsu",
+     "p": [46.176, 31.555],
+     "r": "girsu"
+    },
+    {
+     "t": "Lagash",
+     "p": [46.41, 31.41],
+     "r": "lagash"
+    },
+    {
+     "t": "Umma",
+     "p": [45.887, 31.663],
+     "r": "umma"
+    },
+    {
+     "t": "Nippur",
+     "p": [45.231, 32.127],
+     "r": "nippur"
+    },
+    {
+     "t": "Kish",
+     "p": [44.605, 32.541],
+     "r": "kish"
+    },
+    {
+     "t": "Eridu",
+     "p": [45.996, 30.816],
+     "r": "eridu"
+    },
+    {
+     "t": "Larsa",
+     "p": [45.854, 31.286],
+     "r": "larsa"
+    },
+    {
+     "t": "Shuruppak",
+     "p": [45.509, 31.777],
+     "r": "shuruppak"
+    },
+    {
+     "t": "Adab",
+     "p": [45.734, 31.94],
+     "r": "adab"
+    },
+    {
+     "t": "Isin",
+     "p": [45.269, 31.884],
+     "r": "isin"
+    },
+    {
+     "t": "Sippar",
+     "p": [44.25, 33.06],
+     "r": "sippar"
+    },
+    {
+     "t": "Susa",
+     "p": [48.25, 32.19],
+     "r": "susa"
+    },
+    {
+     "t": "Mari",
+     "p": [40.89, 34.55],
+     "r": "mari"
+    },
+    {
+     "t": "Ebla",
+     "p": [36.8, 35.8],
+     "r": "ebla"
+    }
+   ],
+   "pasos": [
+    {
+     "y": [-3600, -3100],
+     "t": "La expansión de Uruk",
+     "x": "Antes de los reinos, una red. Uruk extiende su gente y su forma de administrar por los caminos que llevan a los metales y la madera.",
+     "v": [35.5, 50.5, 39, 30]
+    },
+    {
+     "y": [-3100, -2900],
+     "t": "Yemdet Nasr",
+     "x": "Las colonias del norte desaparecen, y la escritura se extiende por las ciudades del sur. No se conocen fronteras.",
+     "v": [42.9, 49.2, 34.0, 30.0]
+    },
+    {
+     "y": [-2900, -2350],
+     "t": "Ciudades-estado rivales",
+     "x": "Cada ciudad tiene su dios, su gobernante y sus campos. Se pelean por el agua y la tierra, y también pactan.",
+     "v": [42.9, 49.2, 34.0, 30.0]
+    },
+    {
+     "y": [-2350, -2334],
+     "t": "Lugalzagesi une Sumer",
+     "x": "Por primera vez un solo rey domina la mayor parte del país. Dura muy poco.",
+     "v": [42.9, 49.2, 34.0, 30.0]
+    },
+    {
+     "y": [-2334, -2154],
+     "t": "Bajo el Imperio acadio",
+     "x": "Sumer pasa a depender de Agade, con gobernadores y guarniciones, y se rebela varias veces.",
+     "v": [35.5, 50.5, 39, 29.5]
+    },
+    {
+     "y": [-2154, -2112],
+     "t": "Un país dividido",
+     "x": "Acad se hunde. Gutis, Lagash, Uruk y Elam ocupan el vacío.",
+     "v": [42.9, 49.2, 34.0, 30.0]
+    },
+    {
+     "y": [-2112, -2028],
+     "t": "El reino de Ur",
+     "x": "La III dinastía de Ur reúne el país y distingue entre provincias y territorios que pagan tributo.",
+     "v": [42.9, 50.5, 34.8, 29.8]
+    },
+    {
+     "y": [-2028, -2004],
+     "t": "La caída de Ur",
+     "x": "Las provincias se separan y Ur cae ante Elam y Shimashki.",
+     "v": [42.9, 49.2, 34.0, 30.0]
+    }
+   ],
+   "el": [
+    {
+     "id": "uruk-influencia",
+     "k": [
+      "influencia"
+     ],
+     "t": "Colonias y enclaves de Uruk",
+     "x": "Gentes del sur se instalaron a cientos de kilómetros. Habuba Kabira y Jebel Aruda eran ciudades nuevas; en Hacınebi, Tell Brak o Godin Tepe vivían dentro de poblaciones locales. No era un imperio con fronteras: por eso se marcan lugares y no un territorio.",
+     "y": [-3600, -3100],
+     "p": "doc",
+     "fu": "Algaze, The Uruk World System (1993)",
+     "g": {
+      "ps": [
+       [38.08, 36.18],
+       [38.15, 36.13],
+       [41.06, 36.67],
+       [37.98, 37.03],
+       [48.25, 32.19],
+       [48.07, 34.52]
+      ],
+      "n": [
+       "Habuba Kabira",
+       "",
+       "Tell Brak",
+       "Hacınebi",
+       "",
+       "Godin Tepe"
+      ]
+     },
+     "r": [
+      "expansion-de-uruk"
+     ]
+    },
+    {
+     "id": "uruk-rutas",
+     "k": [
+      "rutas"
+     ],
+     "t": "Rutas de la expansión de Uruk",
+     "x": "Las colonias están en los caminos hacia los metales, la madera y la piedra. Se conocen los lugares, no el recorrido exacto entre ellos.",
+     "y": [-3600, -3100],
+     "p": "aprox",
+     "fu": "Algaze, The Uruk World System (1993)",
+     "g": {
+      "ls": [
+       [45.637, 31.324, 44.2, 33.2, 41.5, 34.6, 39.6, 35.7, 38.1, 36.15],
+       [41.5, 34.6, 41.1, 36.0, 41.06, 36.67],
+       [39.6, 35.7, 38.6, 37.0, 38.36, 38.38],
+       [45.637, 31.324, 47.0, 31.9, 48.25, 32.19],
+       [48.25, 32.19, 47.8, 33.4, 48.07, 34.52],
+       [44.2, 33.2, 43.6, 35.0, 43.15, 36.36]
+      ]
+     },
+     "r": [
+      "expansion-de-uruk"
+     ]
+    },
+    {
+     "id": "uruk-retirada",
+     "k": [
+      "perdidas"
+     ],
+     "t": "Abandono de las colonias",
+     "x": "Hacia el 3100 a. C. las colonias se abandonaron o se mezclaron con la población local. Se han propuesto una crisis interna, la resistencia local o un clima más seco; ninguna explicación está demostrada.",
+     "y": [-3150, -3050],
+     "p": "disc",
+     "fu": "Algaze, The Uruk World System (1993)",
+     "g": {
+      "p": [38.08, 36.18]
+     },
+     "r": [
+      "expansion-de-uruk"
+     ]
+    },
+    {
+     "id": "liga",
+     "k": [
+      "bloques"
+     ],
+     "t": "¿Una liga de ciudades?",
+     "x": "En Yemdet Nasr y en Ur hay sellos que juntan los signos de Ur, Larsa, Nippur, Uruk y Kesh. Jacobsen y otros los leyeron como una liga que hacía ofrendas comunes. Es una hipótesis.",
+     "y": [-3100, -2900],
+     "p": "disc",
+     "fu": "Documento de Sumeria, apartado 4.1",
+     "g": {
+      "ps": [
+       [46.103, 30.963],
+       [45.854, 31.286],
+       [45.231, 32.127],
+       [45.637, 31.324]
+      ]
+     },
+     "r": [
+      "ur",
+      "larsa",
+      "nippur",
+      "uruk"
+     ]
+    },
+    {
+     "id": "sumer-ciudades",
+     "k": [
+      "evolucion"
+     ],
+     "t": "Un país de ciudades-estado",
+     "x": "Una docena larga de ciudades independientes compartía lengua, dioses y escritura. La línea rodea la zona de cultura sumeria: no es la frontera de un estado.",
+     "y": [-2900, -2350],
+     "p": "aprox",
+     "fu": "Frayne, RIME 1 (2008)",
+     "g": {
+      "a": [46.3, 32.0, 46.9, 31.2, 46.1, 30.65, 45.2, 31.0, 44.8, 31.8, 44.9, 32.35]
+     },
+     "r": [
+      "sumer"
+     ]
+    },
+    {
+     "id": "kish-hegemonia",
+     "k": [
+      "influencia"
+     ],
+     "t": "La supremacía de Kish",
+     "x": "«Rey de Kish» llegó a ser un título de supremacía, y Mesalim de Kish arbitró entre Lagash y Umma. No se sabe hasta dónde llegaba su autoridad.",
+     "y": [-2700, -2500],
+     "p": "disc",
+     "fu": "Frayne, RIME 1 (2008)",
+     "g": {
+      "p": [44.605, 32.541]
+     },
+     "r": [
+      "kish"
+     ]
+    },
+    {
+     "id": "mesalim",
+     "k": [
+      "guerras",
+      "disputados"
+     ],
+     "t": "El arbitraje de Mesalim",
+     "x": "Hacia el 2550 a. C. fijó la frontera entre Lagash y Umma y levantó una estela. Es el primer arbitraje entre estados que se conoce. No se ha encontrado la estela ni su lugar.",
+     "y": [-2550, -2550],
+     "p": "desc",
+     "fu": "Frayne, RIME 1 (2008); Cooper, The Lagash-Umma Border Conflict (1983)",
+     "r": [
+      "guerra-entre-lagash-y-umma"
+     ]
+    },
+    {
+     "id": "gu-edena",
+     "k": [
+      "disputados"
+     ],
+     "t": "El Gu-edena",
+     "x": "Llanura fértil que Lagash y Umma se disputaron durante unos dos siglos por la tierra y el agua. Su situación entre las dos ciudades es segura; sus límites, no.",
+     "y": [-2550, -2350],
+     "p": "aprox",
+     "fu": "Frayne, RIME 1 (2008); Cooper, The Lagash-Umma Border Conflict (1983)",
+     "g": {
+      "a": [45.95, 31.72, 46.15, 31.63, 46.12, 31.53, 45.97, 31.56, 45.9, 31.63]
+     },
+     "r": [
+      "guerra-entre-lagash-y-umma"
+     ]
+    },
+    {
+     "id": "lagash-estado",
+     "k": [
+      "evolucion"
+     ],
+     "t": "El estado de Lagash",
+     "x": "Reunía Girsu, Lagash y Nigin, con el puerto de Guabba. El contorno es orientativo.",
+     "y": [-2500, -2350],
+     "p": "aprox",
+     "fu": "Frayne, RIME 1 (2008)",
+     "g": {
+      "a": [46.05, 31.69, 46.33, 31.64, 46.52, 31.45, 46.45, 31.25, 46.2, 31.2, 46.02, 31.38, 46.0, 31.52]
+     },
+     "r": [
+      "lagash",
+      "girsu"
+     ]
+    },
+    {
+     "id": "eannatum",
+     "k": [
+      "guerras",
+      "vasallos"
+     ],
+     "t": "Eannatum vence a Umma",
+     "x": "Hacia el 2450 a. C. Umma juró respetar la frontera y tuvo que pagar cebada por usar tierras de Lagash. Solo se conserva la versión del vencedor. El lugar de la batalla no se conoce; la flecha une las dos ciudades.",
+     "y": [-2450, -2450],
+     "p": "aprox",
+     "fu": "Frayne, RIME 1 (2008); Cooper, The Lagash-Umma Border Conflict (1983)",
+     "g": {
+      "l": [46.176, 31.555, 45.887, 31.663],
+      "f": 1
+     },
+     "r": [
+      "guerra-entre-lagash-y-umma",
+      "eannatum-de-lagash"
+     ]
+    },
+    {
+     "id": "hermandad",
+     "k": [
+      "alianzas"
+     ],
+     "t": "Pacto de hermandad entre Lagash y Uruk",
+     "x": "Enmetena de Lagash y Lugal-kinishedudu de Uruk sellaron hacia el 2400 a. C. uno de los primeros tratados conocidos. La línea une a los aliados; no es un camino.",
+     "y": [-2400, -2400],
+     "p": "doc",
+     "fu": "Frayne, RIME 1 (2008)",
+     "g": {
+      "l": [46.176, 31.555, 45.637, 31.324]
+     },
+     "r": [
+      "lagash",
+      "uruk"
+     ]
+    },
+    {
+     "id": "lugalzagesi",
+     "k": [
+      "expansiones",
+      "guerras"
+     ],
+     "t": "Las conquistas de Lugalzagesi",
+     "x": "El gobernante de Umma tomó Lagash, se hizo rey de Uruk y dominó la mayor parte de Sumer. Afirmaba reinar «del mar Inferior al mar Superior», algo probablemente exagerado. El contorno es el de Sumer, no un límite documentado.",
+     "y": [-2350, -2334],
+     "p": "aprox",
+     "fu": "Frayne, RIME 1 (2008)",
+     "g": {
+      "a": [46.3, 32.0, 46.9, 31.2, 46.1, 30.65, 45.2, 31.0, 44.8, 31.8, 44.9, 32.35]
+     },
+     "r": [
+      "lugalzagesi"
+     ]
+    },
+    {
+     "id": "lagash-cae",
+     "k": [
+      "perdidas",
+      "soberania"
+     ],
+     "t": "Lagash pierde su independencia",
+     "x": "Hacia el 2350 a. C. Lugalzagesi tomó Girsu y Lagash y saqueó sus templos, según un texto de la propia Lagash.",
+     "y": [-2350, -2350],
+     "p": "aprox",
+     "fu": "Frayne, RIME 1 (2008); Cooper, The Lagash-Umma Border Conflict (1983)",
+     "g": {
+      "a": [46.05, 31.69, 46.33, 31.64, 46.52, 31.45, 46.45, 31.25, 46.2, 31.2, 46.02, 31.38, 46.0, 31.52]
+     },
+     "r": [
+      "guerra-entre-lagash-y-umma"
+     ]
+    },
+    {
+     "id": "acad-extension",
+     "k": [
+      "evolucion",
+      "expansiones"
+     ],
+     "t": "El Imperio acadio en su apogeo",
+     "x": "Máxima extensión, con Naram-Sin. En el norte y en Irán el control fue a menudo indirecto y temporal, así que el borde es solo una idea general.",
+     "y": [-2334, -2154],
+     "p": "aprox",
+     "fu": "Frayne, RIME 2 (1993); Sallaberger y Westenholz, Mesopotamien (1999)",
+     "g": {
+      "a": [38.39, 37.47, 40.0, 37.7, 43.61, 37.3, 45.6, 35.59, 47.6, 33.4, 49.59, 31.6, 48.6, 30.1, 47.2, 29.99, 45.6, 30.6, 43.0, 32.2, 40.41, 34.2, 37.61, 35.4, 36.29, 36.2, 36.61, 37.2]
+     },
+     "r": [
+      "imperio-acadio"
+     ]
+    },
+    {
+     "id": "agade",
+     "k": [
+      "soberania"
+     ],
+     "t": "Agade, la capital sin encontrar",
+     "x": "Desde aquí se gobernó Sumer, pero la ciudad no se ha localizado. Las ciudades sumerias pasaron a tener gobernadores nombrados por el rey y guarniciones acadias.",
+     "y": [-2334, -2154],
+     "p": "desc",
+     "fu": "Frayne, RIME 2 (1993)",
+     "r": [
+      "imperio-acadio"
+     ]
+    },
+    {
+     "id": "sargon-sumer",
+     "k": [
+      "guerras"
+     ],
+     "t": "Sargón conquista Sumer",
+     "x": "Venció a Lugalzagesi, tomó Uruk, Ur, Lagash y Umma y llegó al golfo. Se sabe por copias posteriores de sus inscripciones. El orden de las campañas no se conoce.",
+     "y": [-2334, -2320],
+     "p": "aprox",
+     "fu": "Frayne, RIME 2 (1993)",
+     "g": {
+      "l": [44.2, 33.2, 44.9, 32.3, 45.637, 31.324],
+      "f": 1
+     },
+     "r": [
+      "imperio-acadio"
+     ]
+    },
+    {
+     "id": "gran-rebelion",
+     "k": [
+      "bloques"
+     ],
+     "t": "La gran rebelión",
+     "x": "Bajo Naram-Sin se alzaron a la vez dos coaliciones, una encabezada por Kish y otra por Uruk. Se marcan sus dos cabezas.",
+     "y": [-2250, -2250],
+     "p": "doc",
+     "fu": "Frayne, RIME 2 (1993)",
+     "g": {
+      "ps": [
+       [44.605, 32.541],
+       [45.637, 31.324]
+      ]
+     },
+     "r": [
+      "kish",
+      "uruk"
+     ]
+    },
+    {
+     "id": "tratado-awan",
+     "k": [
+      "alianzas"
+     ],
+     "t": "Tratado entre Naram-Sin y un rey de Awan",
+     "x": "Está escrito en elamita y es uno de los tratados más antiguos que se conservan. Awan estaba en Irán, pero no se sabe dónde.",
+     "y": [-2250, -2250],
+     "p": "desc",
+     "fu": "Documento de Sumeria, apartado 4.3",
+     "r": [
+      "elam"
+     ]
+    },
+    {
+     "id": "lagash-gudea",
+     "k": [
+      "evolucion"
+     ],
+     "t": "La Lagash de Gudea",
+     "x": "Con capital en Girsu, vivió una época de esplendor mientras otras ciudades seguían divididas. Contorno orientativo.",
+     "y": [-2154, -2112],
+     "p": "aprox",
+     "fu": "Edzard, RIME 3/1 (1997)",
+     "g": {
+      "a": [46.05, 31.69, 46.33, 31.64, 46.52, 31.45, 46.45, 31.25, 46.2, 31.2, 46.02, 31.38, 46.0, 31.52]
+     },
+     "r": [
+      "gudea-de-lagash"
+     ]
+    },
+    {
+     "id": "gutis",
+     "k": [
+      "soberania",
+      "influencia"
+     ],
+     "t": "La presencia de los gutis",
+     "x": "Nombres de gobernantes gutis aparecen en Umma y Adab: controlaron al menos parte del centro del país. Cuánto y durante cuánto tiempo se discute.",
+     "y": [-2154, -2116],
+     "p": "disc",
+     "fu": "Frayne, RIME 2 (1993)",
+     "g": {
+      "ps": [
+       [45.887, 31.663],
+       [45.734, 31.94]
+      ]
+     },
+     "r": [
+      "gutis"
+     ]
+    },
+    {
+     "id": "puzur",
+     "k": [
+      "expansiones"
+     ],
+     "t": "Avance elamita",
+     "x": "Puzur-Inshushinak, desde Susa, llegó a dominar parte del norte de Babilonia. Dirección general, no recorrido.",
+     "y": [-2120, -2112],
+     "p": "aprox",
+     "fu": "Documento de Sumeria, apartado 4.4",
+     "g": {
+      "l": [48.11, 32.14, 46.61, 32.51, 45.1, 32.6],
+      "f": 1
+     },
+     "r": [
+      "elam"
+     ]
+    },
+    {
+     "id": "utu-hegal",
+     "k": [
+      "guerras",
+      "soberania"
+     ],
+     "t": "Utu-hegal expulsa a los gutis",
+     "x": "Hacia el 2116 a. C. el rey de Uruk venció a Tirigan y reclamó la realeza de Sumer. Su inscripción se conserva en copias posteriores. Dirección general, no recorrido.",
+     "y": [-2116, -2116],
+     "p": "aprox",
+     "fu": "Frayne, RIME 2 (1993)",
+     "g": {
+      "l": [45.62, 31.4, 45.25, 31.79, 45.45, 32.18],
+      "f": 1
+     },
+     "r": [
+      "utu-hengal"
+     ]
+    },
+    {
+     "id": "ur3-nucleo",
+     "k": [
+      "evolucion",
+      "expansiones"
+     ],
+     "t": "El núcleo del reino de Ur",
+     "x": "Provincias con un gobernador civil (ensi) y un jefe militar, que contribuían por turnos al estado (bala). El borde es aproximado.",
+     "y": [-2112, -2028],
+     "p": "aprox",
+     "fu": "Steinkeller, The Organization of the Ur III State (1987); Sallaberger y Westenholz, Mesopotamien (1999)",
+     "g": {
+      "a": [44.16, 33.28, 45.05, 33.45, 45.59, 32.66, 46.41, 31.91, 46.95, 31.21, 46.14, 30.63, 45.18, 30.98, 44.71, 31.73, 44.03, 32.6]
+     },
+     "r": [
+      "iii-dinastia-de-ur",
+      "shulgi"
+     ]
+    },
+    {
+     "id": "ur3-periferia",
+     "k": [
+      "vasallos",
+      "influencia"
+     ],
+     "t": "La periferia tributaria",
+     "x": "Los territorios del norte y del este pagaban un tributo de ganado y tenían guarniciones. Era un control distinto al de las provincias.",
+     "y": [-2094, -2028],
+     "p": "aprox",
+     "fu": "Steinkeller, The Organization of the Ur III State (1987); Sallaberger y Westenholz, Mesopotamien (1999)",
+     "g": {
+      "a": [45.18, 33.96, 47.36, 34.07, 48.72, 32.88, 48.52, 31.73, 47.36, 31.85, 46.41, 32.02, 45.59, 32.71]
+     },
+     "r": [
+      "iii-dinastia-de-ur"
+     ]
+    },
+    {
+     "id": "bodas",
+     "k": [
+      "alianzas"
+     ],
+     "t": "Bodas con los reinos vecinos",
+     "x": "Los reyes de Ur casaron a sus hijas con príncipes de Anshan y de Marhashi. Anshan está localizada; dónde estaba Marhashi se discute y no se dibuja. La línea une a las dos cortes; no es un camino.",
+     "y": [-2094, -2028],
+     "p": "doc",
+     "fu": "Sallaberger y Westenholz, Mesopotamien (1999)",
+     "g": {
+      "l": [46.103, 30.963, 52.4, 29.98]
+     },
+     "r": [
+      "iii-dinastia-de-ur",
+      "anshan"
+     ]
+    },
+    {
+     "id": "muro",
+     "k": [
+      "evolucion"
+     ],
+     "t": "La muralla contra los amorreos",
+     "x": "Shu-Sin la levantó hacia el 2034 a. C.; los textos hablan de casi 280 km. No se ha encontrado, y el trazado es solo una propuesta.",
+     "y": [-2034, -2004],
+     "p": "disc",
+     "fu": "Sallaberger y Westenholz, Mesopotamien (1999)",
+     "g": {
+      "l": [43.62, 33.51, 44.16, 33.62, 44.84, 33.76, 45.46, 33.85]
+     },
+     "r": [
+      "amorreos"
+     ]
+    },
+    {
+     "id": "ur3-queda",
+     "k": [
+      "evolucion",
+      "perdidas"
+     ],
+     "t": "Las provincias se separan",
+     "x": "Con Ibbi-Sin, las provincias dejaron una tras otra de enviar sus contribuciones. Se dibuja el antiguo núcleo: no se puede trazar qué conservaba el rey cada año.",
+     "y": [-2028, -2004],
+     "p": "aprox",
+     "fu": "Steinkeller, The Organization of the Ur III State (1987); Sallaberger y Westenholz, Mesopotamien (1999)",
+     "g": {
+      "a": [44.16, 33.28, 45.05, 33.45, 45.59, 32.66, 46.41, 31.91, 46.95, 31.21, 46.14, 30.63, 45.18, 30.98, 44.71, 31.73, 44.03, 32.6]
+     },
+     "r": [
+      "iii-dinastia-de-ur"
+     ]
+    },
+    {
+     "id": "isin",
+     "k": [
+      "soberania",
+      "perdidas"
+     ],
+     "t": "Isin se independiza",
+     "x": "Hacia el 2017 a. C. Ishbi-Erra, un funcionario enviado a comprar grano, se hizo independiente en Isin.",
+     "y": [-2017, -2017],
+     "p": "doc",
+     "fu": "Sallaberger y Westenholz, Mesopotamien (1999)",
+     "g": {
+      "p": [45.269, 31.884]
+     },
+     "r": [
+      "isin"
+     ]
+    },
+    {
+     "id": "caida-ur",
+     "k": [
+      "guerras",
+      "perdidas",
+      "soberania"
+     ],
+     "t": "Elam y Shimashki toman Ur",
+     "x": "En el 2004 a. C. saquearon la ciudad y se llevaron cautivo a Ibbi-Sin a Anshan. Dirección general, no recorrido.",
+     "y": [-2004, -2004],
+     "p": "aprox",
+     "fu": "Sallaberger y Westenholz, Mesopotamien (1999)",
+     "g": {
+      "l": [48.18, 32.1, 47.15, 31.62, 46.3, 31.08],
+      "f": 1
+     },
+     "r": [
+      "caida-de-ur"
+     ]
+    },
+    {
+     "id": "cobre",
+     "k": [
+      "recursos"
+     ],
+     "t": "Cobre y diorita de Magan",
+     "x": "Venían por mar desde la actual Omán. El punto marca la región.",
+     "y": [-3000, -2004],
+     "p": "aprox",
+     "fu": "Documento de Sumeria, apartado 3.2",
+     "g": {
+      "p": [57.0, 23.5]
+     },
+     "r": [
+      "magan"
+     ]
+    },
+    {
+     "id": "lapis",
+     "k": [
+      "recursos"
+     ],
+     "t": "Lapislázuli de Badajshán",
+     "x": "Se extraía en las montañas del actual Afganistán y llegaba tras pasar por Irán.",
+     "y": [-3600, -2004],
+     "p": "doc",
+     "fu": "Documento de Sumeria, apartado 3.2",
+     "g": {
+      "p": [70.8, 36.2]
+     },
+     "r": [
+      "ruta-del-lapislazuli"
+     ]
+    },
+    {
+     "id": "betun",
+     "k": [
+      "recursos"
+     ],
+     "t": "Betún del Éufrates medio",
+     "x": "De los afloramientos de Hit. Servía para impermeabilizar barcas y suelos.",
+     "y": [-3600, -2004],
+     "p": "doc",
+     "fu": "Documento de Sumeria, apartado 3.2",
+     "g": {
+      "p": [42.83, 33.64]
+     }
+    },
+    {
+     "id": "cedro",
+     "k": [
+      "recursos"
+     ],
+     "t": "Madera de cedro del Amanus",
+     "x": "Sumer casi no tenía madera de calidad. Gudea cuenta que hizo traer cedro de estas montañas.",
+     "y": [-2334, -2004],
+     "p": "aprox",
+     "fu": "Documento de Sumeria, apartado 3.2",
+     "g": {
+      "p": [36.3, 36.5]
+     }
+    },
+    {
+     "id": "golfo",
+     "k": [
+      "rutas"
+     ],
+     "t": "La ruta del golfo",
+     "x": "Los barcos de Dilmun, Magan y Meluhha unían Sumer con Omán y el valle del Indo. Se conocen los puntos del viaje, no la derrota de los barcos.",
+     "y": [-2500, -2004],
+     "p": "aprox",
+     "fu": "Documento de Sumeria, apartado 3.2",
+     "g": {
+      "ls": [
+       [46.103, 30.963, 48.6, 29.7, 50.52, 26.23, 54.0, 25.7, 56.6, 26.4, 57.6, 24.6, 61.5, 24.8, 66.5, 24.6, 68.1, 27.3]
+      ],
+      "q": [
+       [
+        50.52,
+        26.23,
+        "Dilmun"
+       ],
+       [
+        68.1,
+        27.3,
+        "Valle del Indo (Meluhha)"
+       ]
+      ]
+     },
+     "r": [
+      "dilmun",
+      "magan"
+     ]
+    }
+   ],
+   "fu": "Trazados orientativos, a partir de los mapas del documento de Sumeria. Antes del Imperio acadio, las fechas pueden desviarse varias décadas."
+  }
+ ]
+}
