@@ -24,3 +24,9 @@ Si el documento en español cambia, solo hay que traducir las frases nuevas.
   cambiaba los nombres propios y obligaba a rehacer casi todas las frases.
 - No se añade ni se quita contenido: lo dudoso sigue marcado como dudoso.
 - Los documentos reservados no se traducen aquí, porque el repositorio es público.
+
+## Nombres propios en catalán
+
+El catálogo en catalán escribe «sh» como «x» o «ix»: Lagaix, Kix, Xuruppak, Xulgi, Xu-Sin, Ixtar, Xamaix,
+Eixnunna, Ereixkigal, Ximaixki, Anxan, Ixbi-Erra, Puzrix-Dagan, Ur-Nanxe, Rimuix, Uix, Xara. Se mantienen
+Gilgamesh y los títulos de libros en su idioma. El imperio es Accad (accadi, accàdia).
