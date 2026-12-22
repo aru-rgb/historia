@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 9.2078,
-   "imagenes": 130
+   "usd": 9.2869,
+   "imagenes": 131
   }
  },
  "historial": [
@@ -2690,6 +2690,29 @@
      "text_tokens": 0
     },
     "total_tokens": 2473
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-22T15:29:44Z",
+   "perfil": "esc_acontecimiento",
+   "id": "columna-hacia-los-zagros",
+   "usd": 0.0791,
+   "usage": {
+    "input_tokens": 748,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 748
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3259
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
