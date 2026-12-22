@@ -1,0 +1,105 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Apertura">
+<span class="hb">Apertura</span>
+<h2 id="ficha-rapida">Ficha rápida</h2>
+<p class="sm-lead">Todo cabía en una habitación de menos de tres metros de lado. Alguien la levantó sobre arena limpia, con ladrillos hechos a mano. Cuando se estropeó, no la tiraron para olvidarla: la rellenaron y construyeron otra encima. Y otra. Y otra, durante dos mil años.</p>
+<div class="box"><dl class="sm-ficha"><dt>Fecha</dt><dd>c. 5400 a. C.; fechas aproximadas y en revisión</dd><dt>Lugar</dt><dd>Tell Abu Shahrain, Irak</dd><dt>Protagonistas</dt><dd>Comunidades de la cultura de El Obeid</dd><dt>Resultado</dt><dd>Un asentamiento estable y un edificio renovado durante milenios</dd><dt>Excavadores</dt><dd>Fuad Safar y Seton Lloyd, 1946 – 1949</dd><dt>En la tradición</dt><dd>Primera ciudad a la que bajó la realeza</dd><dt>Documentos escritos</dt><dd>Ninguno de la época</dd></dl></div>
+<h2 id="en-pocas-palabras">En pocas palabras</h2>
+<p>Nadie fundó Eridu en un día. Unas familias se instalaron en un lugar elevado entre aguas y construyeron un pequeño edificio distinto de las casas. Sus descendientes lo rehicieron una y otra vez, más grande y sobre una plataforma más alta. Mil quinientos años antes de la escritura ya había allí un centro que reunía a mucha gente.</p>
+<p class="nota">Esto ocurrió en la prehistoria. No hay nombres ni relatos de entonces. Los textos sobre Eridu son de tres mil años después.</p>
+<h2 id="linea-del-tiempo">Línea del tiempo</h2>
+<ol class="lt"><li><b>c. 5400 a. C.</b>Primeros muros sobre arena.</li><li><b>c. 5300 – 5000 a. C.</b>Habitación cuadrada de unos 2,8 metros (nivel XVII).</li><li><b>c. 5000 – 4500 a. C.</b>Edificio de unos 7 por 8 metros (nivel XV).</li><li><b>c. 4500 – 4000 a. C.</b>Primera plataforma (nivel XI); edificio de 18 por 11 metros (nivel VIII).</li><li><b>c. 4000 – 3800 a. C.</b>Edificio de unos 22 por 9 metros (nivel VI).</li><li><b>c. 3800 – 3200 a. C.</b>Solo quedan las grandes terrazas de los niveles V a I.</li></ol>
+</section>
+<section class="hoja" data-blk="Antes">
+<span class="hb">Antes</span>
+<h2 id="un-sur-casi-vacio">Un sur casi vacío</h2>
+<p>Los primeros agricultores vivían más al norte, donde llovía lo bastante. En el sur, la lluvia no permitía cultivar sin riego. A cambio había peces, aves, cañas y suelos muy fértiles junto al agua. Los poblados más antiguos del sur pueden estar enterrados bajo metros de limo, así que Eridu es el principio que conocemos, no necesariamente el primero.</p>
+<figure class="ia" id="sumer-01" data-diseno="08 A · Paisajes · natural" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Marismas de la Baja Mesopotamia"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-01-1600.webp" srcset="img/civ/sumer/sumer-01-640.webp 640w, img/civ/sumer/sumer-01-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Marismas de la Baja Mesopotamia. Las marismas y los campos de la Baja Mesopotamia, entre el Tigris y el Éufrates."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Marismas de la Baja Mesopotamia"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-01-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Marismas de la Baja Mesopotamia</b>. Las marismas y los campos de la Baja Mesopotamia, entre el Tigris y el Éufrates.<span class="ia-fu">Fuentes: Adams, R. McC., Heartland of Cities (1981); estudios geoarqueológicos de la Baja Mesopotamia.</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="Protagonistas">
+<span class="hb">Protagonistas</span>
+<h2 id="gente-sin-nombre">Gente sin nombre</h2>
+<p>Conocemos sus manos por la cerámica, pintada con líneas y dibujos oscuros. Pescaban, criaban animales y cultivaban cebada. No tenían metal corriente ni escritura. No sabemos qué lengua hablaban, ni si se les puede llamar sumerios.</p>
+</section>
+<section class="hoja" data-blk="Lo que pasó">
+<span class="hb">Lo que pasó</span>
+<h2 id="el-primer-cuarto">El primer cuarto</h2>
+<p>Los niveles más bajos, XIX y XVIII, apenas conservan restos de muros. En el XVII y el XVI aparece ya una habitación cuadrada, con un hueco en la pared y un pequeño pedestal. No parece una casa normal.</p>
+<h2 id="dieciocho-pisos-de-tiempo">Dieciocho pisos de tiempo</h2>
+<table class="sm-tab"><thead><tr><th>Nivel</th><th>Fecha aproximada</th><th>Tamaño</th></tr></thead><tbody><tr><td>XVII</td><td>5300 – 5000 a. C.</td><td>2,8 × 2,8 m</td></tr><tr><td>XVI</td><td>5300 – 4500 a. C.</td><td>3,5 × 3,5 m</td></tr><tr><td>XV</td><td>5000 – 4500 a. C.</td><td>7,3 × 8,4 m</td></tr><tr><td>XI</td><td>4500 – 4000 a. C.</td><td>4,5 × 12,6 m</td></tr><tr><td>VIII</td><td>4500 – 4000 a. C.</td><td>18 × 11 m</td></tr><tr><td>VI</td><td>4000 – 3800 a. C.</td><td>22 × 9 m</td></tr></tbody></table>
+<p>Los muros se hicieron más largos y se decoraron con entrantes y salientes. En los niveles tardíos hay un espacio central alargado con habitaciones a los lados. La misma planta tendrán después los templos de Uruk.</p>
+<figure class="ia" id="sumer-04" data-diseno="08 C · Paisajes · habitado" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-04-1600.webp" srcset="img/civ/sumer/sumer-04-640.webp 640w, img/civ/sumer/sumer-04-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.). Una aldea de la época de El Obeid junto a las marismas de Eridu, mil años antes de las primeras ciudades."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-04-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)</b>. Una aldea de la época de El Obeid junto a las marismas de Eridu, mil años antes de las primeras ciudades.<span class="ia-fu">Fuentes: Excavaciones de Eridu (Safar, Mustafa y Lloyd, 1981) y Tell el-Oueili.</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h2 id="fuego-y-peces">Fuego y peces</h2>
+<p>Sobre una de las plataformas del interior quedaron señales de fuego y muchas espinas de pescado. Es uno de los detalles más vivos del yacimiento, y uno de los más discutidos.</p>
+<div class="box"><h4>Se discute: ¿eran templos?</h4>
+<p><b>Safar y Lloyd</b> creyeron que sí. Vieron altares, mesas de ofrendas y una tradición que lleva hasta el templo de Enki.</p>
+<p><b>Olivier Aurenche y Jean-Daniel Forest</b> propusieron otra cosa: la plataforma sería una mesa donde se reunían los notables, y las espinas, los restos de sus comidas. Jean-Louis Huot habló de casas de huéspedes o de reunión.</p>
+<p><b>Marcella Frangipane</b> recuerda que los objetos de culto pudieron ser de materiales que no se conservan.</p>
+<p><b>Lo que no se discute</b> es que era un edificio especial, mantenido por la comunidad en el mismo lugar durante siglos.</p>
+</div>
+</section>
+<section class="hoja" data-blk="Después">
+<span class="hb">Después</span>
+<h2 id="de-la-aldea-a-la-terraza">De la aldea a la terraza</h2>
+<p>Al final de El Obeid, el edificio dominaba un poblado grande, con un cementerio de unas mil tumbas. En la época de Uruk, las construcciones antiguas quedaron encerradas en una terraza enorme. Tres mil años después del primer cuarto, los reyes de Ur pusieron encima un zigurat.</p>
+<h2 id="como-lo-recordaron">Cómo lo recordaron</h2>
+<p>Un relato sumerio, muy roto, cuenta que los dioses crearon las ciudades y las repartieron. La primera, Eridu, fue para Nudimmud, otro nombre de Enki. La Lista real empieza con la misma ciudad y con su rey Alulim. Ningún sumerio había excavado bajo el templo. Pero sabían que nada en su país era más viejo.</p>
+</section>
+<section class="hoja" data-blk="Cierre">
+<span class="hb">Cierre</span>
+<h2 id="mito-y-realidad">Mito y realidad</h2>
+<ul><li><b>«Eridu nació ya como ciudad.»</b> Fue aldea durante mucho tiempo. La vida urbana llegó después.</li><li><b>«Hay un templo dentro de otro desde el primer día.»</b> Hay edificios superpuestos. Que los más antiguos fueran templos es una interpretación.</li><li><b>«Las fechas son seguras.»</b> Dependen de la cerámica y de pocas dataciones. El equipo que excava desde 2022 está revisando también los niveles altos.</li></ul>
+<h2 id="donde-verlo-hoy">Dónde verlo hoy</h2>
+<ul><li><b>Tell Abu Shahrain, Irak:</b> el montículo. El sondeo profundo no está a la vista.</li><li><b>Museo de Irak, Bagdad:</b> cerámica y objetos de los niveles de El Obeid.</li></ul>
+<h2 id="legado">Legado</h2>
+<p>Mantener un lugar durante cien generaciones, sin escritura ni reyes conocidos, exige acuerdos y memoria. Antes que murallas o palacios, las ciudades del sur tuvieron eso: un sitio al que todos sentían que pertenecían.</p>
+<h2 id="glosario">Glosario</h2>
+<ul><li><b>El Obeid:</b> cultura del sur de Mesopotamia, c. 6500 – 4000 a. C.</li><li><b>Nivel:</b> capa con los restos de una época. Los números más altos son los más antiguos.</li><li><b>Planta tripartita:</b> un espacio central largo con habitaciones a ambos lados.</li></ul>
+<h2 id="documentos-relacionados">Documentos relacionados</h2>
+<p><a href="#doc-eridu">Eridu</a> · <a href="#doc-primeros-templos-de-eridu">Primeros templos de Eridu</a> · <a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<h2 id="fuentes">Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Aytan, O. A. «Evaluation of the Use of Tripartite Buildings Built in the Ubaid Culture» (en turco). <i>OANNES</i> 6/1, 2024, con las propuestas de Aurenche, Forest, Huot y Frangipane.</li><li>Quenet, P. et al. «Archaeological Mission at Eridu: The 2022 Campaign». <i>Iraq</i> 87, 2025.</li><li><i>El relato del Diluvio</i> (1.7.4) y <i>Lista real sumeria</i> (2.1.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés, «Eridu», para las medidas y fechas de cada nivel.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Safar, F., Mustafa, M. A. y Lloyd, S. <i>Eridu</i>. Bagdad, 1981.</li></ul>
+</section>
