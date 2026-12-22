@@ -1,0 +1,68 @@
+resumen: La «casa montaña» de Nippur, donde los reyes buscaban la aprobación de Enlil y donde un poema situó el pecado de un imperio.
+relacionados: religion-sumeria enlil-senor-del-viento nippur la-maldicion-de-acad ninlil-esposa-de-enlil ur-nammu lugalzagesi templos-y-zigurats-mesopotamicos destruccion-del-ekur-de-nippur-por-naram-sin
+---
+# Apertura
+## Ficha rápida
+!entrada En una llanura sin una sola colina, llamaron «casa montaña» a su templo más sagrado. Mandaba desde allí un dios, no un rey. Y los reyes hacían cola.
+: Nombre = Ekur, «casa montaña»
+: Dios = Enlil; a su lado, Ninlil
+: Lugar = Nippur (Nuffar), Irak
+: Partes = Templo, zigurat, patios, almacenes y archivo
+: Zigurat = Obra de Ur-Nammu, c. 2100 a. C.
+: Uso conocido = Desde el III milenio a. C. hasta la época babilónica tardía
+: Después = Una fortaleza parta se construyó encima
+: Excavaciones = Pensilvania, 1889 – 1900; Chicago, desde 1948
+## En pocas palabras
+El Ekur era la casa de Enlil y el centro religioso de Sumer. Nippur no tenía ejército ni dinastía importante, pero su templo daba prestigio a quien mandaba en el país. Reyes de ciudades enemigas entre sí lo repararon y lo llenaron de regalos durante dos mil años.
+## Línea del tiempo
+> c. 2600 a. C. = Una crónica posterior atribuye el primer templo a Enmebaragesi de Kish.
+> c. 2340 a. C. = Lugalzagesi dedica vasos de piedra a Enlil.
+> c. 2250 – 2200 a. C. = Naram-Sin y Shar-kali-sharri lo reconstruyen.
+> c. 2100 a. C. = Ur-Nammu levanta el zigurat.
+> c. 1950 a. C. = Obras de Ishme-Dagan de Isin.
+> Siglo XIII a. C. = Los reyes casitas lo restauran.
+> Siglo VII a. C. = Obras de Esarhaddón de Asiria.
+# El edificio
+## Lo que se conserva
+Quedan el núcleo del zigurat, restos del templo a su lado y miles de ladrillos con nombres de reyes. La fortaleza parta de encima protegió una parte y complicó la excavación de otra.
+!nota Las fases más antiguas están muy destruidas o bajo construcciones posteriores. El primer edificio seguro que se puede atribuir a un rey es de época acadia.
+!fig sumer-45 Un zigurat por dentro: este es el de Ur, construido por el mismo rey.
+## Una casa llena
+Había estatuas y armas dedicadas por reyes de todas las épocas. Los vasos rotos de [Lugalzagesi](lugalzagesi) aparecieron allí. En la época de Ur todavía se hacían ofrendas ante las estatuas de los reyes de Acad.
+!fig foto-vaso-lugalzagesi
+# Su papel
+## Dar y quitar la realeza
+Los textos dicen que Enlil llamaba a un rey por su nombre y le entregaba el país. En la práctica, controlar Nippur permitía decirlo. Botines de guerra acababan en el templo, y también vencidos: [Sargón](sargon-de-acad) llevó a Lugalzagesi hasta la puerta de Enlil.
+!fig sumer-08
+!caja Se discute: ¿hubo una alianza en torno a Nippur?
+En 1957, Thorkild Jacobsen propuso que las ciudades del Dinástico Arcaico formaban una liga que se reunía allí. **Unos sellos de ciudades** apuntan a alguna cooperación. **No hay ningún texto** que describa esa liga ni una asamblea en Nippur.
+!fin
+## Himnos
+El *Enlil en el Ekur* dice que el templo es tan alto que nadie puede mirar sus poderes. Repasa a sus sacerdotes y sus rituales, y asegura que allí la injusticia no encuentra sitio.
+# La destrucción que quizá no ocurrió
+## Lo que cuenta un poema
+En [*La maldición de Acad*](la-maldicion-de-acad), Naram-Sin asalta el Ekur con hachas y picos porque el dios no le da permiso para repararlo. Enlil responde con hambre e invasores.
+## Lo que dicen los ladrillos
+Las tablillas y los ladrillos muestran lo contrario: Naram-Sin inició unas obras enormes y su hijo las terminó. Quizá el poema recuerde como sacrilegio el derribo previo del templo viejo. Es una explicación posible, no segura.
+# Cierre
+## Lo que no sabemos
+- Cómo era la sala de la estatua.
+- Qué ceremonia hacía exactamente un rey en su visita.
+## Dónde verlo hoy
+- **Nuffar, Irak:** la masa del zigurat, con la fortaleza parta y la casa de los excavadores en lo alto.
+- **Penn Museum, Filadelfia, y Museos Arqueológicos de Estambul:** hallazgos del templo.
+## Glosario
+- **Casitas:** dinastía que gobernó Babilonia entre los siglos XVI y XII a. C.
+- **Partos:** imperio iranio que dominó Mesopotamia entre los siglos II a. C. y III d. C.
+## Documentos relacionados
+[Enlil](enlil-senor-del-viento) · [Nippur](nippur) · [La maldición de Acad](la-maldicion-de-acad) · [Templos y zigurats](templos-y-zigurats-mesopotamicos) · [Civilización sumeria](sumer)
+## Fuentes
+**Consultadas para este documento**
+- Gibson, McG. «Nippur, Sacred City of Enlil». *Al-Rafidan* 14, 1993. Instituto Oriental de la Universidad de Chicago.
+- Stone, A. «Enlil/Ellil (god)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
+- The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *Enlil en el Ekur* (4.05.1) y *La maldición de Agadé* (2.1.5).
+- Wikipedia en inglés, «Ekur», para la lista de restauraciones.
+**Citadas a través de las anteriores**
+- Westenholz, Aa. *Old Sumerian and Old Akkadian Texts in Philadelphia. Part Two: The “Akkadian” Texts, the Enlilemaba Texts, and the Onion Archive*, 1987.
+- Cooper, J. S. *The Curse of Agade*, 1983.
+- Jacobsen, T. «Early Political Development in Mesopotamia», 1957.

@@ -1,0 +1,76 @@
+resumen: De una habitación de tres metros en Eridu a la gran torre de Ur: cómo se construía y para qué servía la casa de un dios.
+relacionados: religion-sumeria construccion-del-zigurat-de-ur templo-de-eridu-templos-superpuestos ekur-el-templo-de-enlil-en-nippur eanna-el-recinto-sagrado-de-uruk ur-nammu gudea-de-lagash esagila-el-templo-de-marduk
+---
+# Apertura
+## Ficha rápida
+!entrada Empezó siendo un cuarto de adobe con una hornacina y una mesa para las ofrendas. Tres mil años después era una montaña de ladrillo que se veía desde un día de camino. Entre una cosa y otra hay una sola idea: el dios necesita una casa.
+: Nombre sumerio = *E*, «casa»; el zigurat, *unir*
+: Periodo = Templos desde el VI milenio a. C.; zigurats plenamente formados desde c. 2100 a. C.
+: Materiales = Adobe por dentro, ladrillo cocido y betún por fuera, cañas y madera
+: Partes = Santuario, patio, almacenes, cocinas, talleres y archivo
+: Mejor conservado = Zigurat de Ur
+: Últimos = Época babilónica tardía, hacia el siglo VI a. C.
+## En pocas palabras
+El templo mesopotámico era la vivienda de un dios y, a la vez, una gran casa con tierras, trabajadores y cuentas. El zigurat era una torre maciza de terrazas que levantaba un santuario hacia el cielo. No era una tumba ni tenía cámaras secretas. Los dos crecieron juntos, a fuerza de construir sobre lo antiguo.
+## Línea del tiempo
+> VI milenio a. C. = Pequeño edificio con hornacina en Eridu.
+> c. 4000 – 3300 a. C. = Terrazas cada vez más altas; Templo Blanco de Uruk.
+> c. 2600 a. C. = Templos en recintos ovales, como el de Jafaya.
+> Siglo XXII a. C. = Gudea cuenta paso a paso cómo se construye un templo.
+> c. 2100 a. C. = Ur-Nammu levanta zigurats en Ur, Eridu, Uruk y Nippur.
+> Siglos XIV – XIII a. C. = Zigurats de Dur-Kurigalzu y Chogha Zanbil.
+> Siglo VI a. C. = Torre de Babilonia, el Etemenanki.
+# De la habitación a la montaña
+## Construir encima
+Cuando un templo envejecía no se abandonaba el lugar. Se nivelaba y se construía sobre los restos. En [Eridu](eridu) se contaron más de quince niveles. Cada obra dejaba el suelo un poco más alto, hasta que la altura se convirtió en parte del diseño.
+!fig sumer-05
+## La torre
+Con Ur-Nammu la plataforma se convierte en una torre de varias terrazas, con escaleras monumentales. Era maciza: un núcleo de adobe, un forro de ladrillo cocido, capas de cañas que repartían la carga y agujeros para que saliera la humedad.
+!fig sumer-45
+!nota Casi ninguna reconstrucción de la parte alta es segura. En Ur no se conservan los pisos superiores.
+# Cómo se construía
+## Un trabajo sagrado
+!fig sumer-46
+Los cilindros de [Gudea](gudea-de-lagash) describen el proceso: pedir permiso al dios, purificar el terreno, moldear el primer ladrillo, trazar el plano, traer cedros y piedra. Bajo los muros se enterraban figuras y tablillas con el nombre del rey, para que el dios y los reyes futuros supieran quién había construido.
+!fig sumer-43
+# Qué ocurría dentro
+## La casa
+En la sala más interior estaba la estatua. Solo entraba parte del personal. En los patios había más gente: quien traía ofrendas, quien molía, quien tejía, quien apuntaba. La mayor parte de la población veía al dios cuando salía en procesión.
+## Una gran casa
+Los templos tenían campos, barcos, rebaños y talleres. Pagaban con raciones de cebada, aceite y lana.
+!caja Una teoría que se abandonó
+Entre 1920 y 1931, Anna Schneider y Anton Deimel defendieron que el templo era dueño de toda la tierra en las ciudades sumerias. Los archivos de Girsu fueron la base. **Más tarde se vio** que esos archivos hablan de una sola gran casa y que existían también tierras de palacio y de familias.
+!fin
+# Para qué servía un zigurat
+!caja Se discute
+**Acercar al dios.** Era la base de un santuario y un camino entre el cielo y la tierra. Los nombres antiguos van en esa dirección: el de Nippur se llamaba «vínculo del cielo y la tierra».
+**Una montaña.** Podía recordar las montañas, lugar de dioses. El Ekur se llamaba así.
+**Mostrar poder.** Se veía desde muy lejos y llevaba el nombre del rey en cada ladrillo.
+**Observar los astros.** Es posible, pero no hay prueba segura para época sumeria.
+!fin
+# Cierre
+## Mito y realidad
+- **«Son las pirámides de Mesopotamia.»** Una pirámide egipcia es una tumba. Un zigurat no contiene ninguna.
+- **«La torre de Babel es una invención.»** El relato bíblico no es una crónica, pero la torre de Babilonia existió y debió de inspirarlo.
+## Lo que no sabemos
+- Cómo era el santuario de arriba.
+- Qué ceremonias se hacían en él y quién subía.
+## Dónde verlo hoy
+- **Ur, Irak:** el mejor ejemplo, con la parte baja restaurada en el siglo XX.
+- **Chogha Zanbil, Irán:** gran zigurat elamita, Patrimonio Mundial.
+- **Dur-Kurigalzu, cerca de Bagdad:** el núcleo de un zigurat casita.
+## Glosario
+- **Betún:** asfalto natural usado para impermeabilizar.
+- **Depósito de fundación:** objetos enterrados bajo un edificio al empezarlo.
+- **Hornacina:** hueco en la pared para una imagen.
+## Documentos relacionados
+[Zigurat de Ur](construccion-del-zigurat-de-ur) · [Ekur](ekur-el-templo-de-enlil-en-nippur) · [Eanna](eanna-el-recinto-sagrado-de-uruk) · [Eridu](eridu) · [Civilización sumeria](sumer)
+## Fuentes
+**Consultadas para este documento**
+- «Ur: The Ziggurat». *Heilbrunn Timeline of Art History*. The Metropolitan Museum of Art, 2002.
+- Spar, I. «Mesopotamian Deities». *Heilbrunn Timeline of Art History*. The Metropolitan Museum of Art, 2009.
+- *La construcción del templo de Ningirsu* (2.1.7). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
+- Sallaberger, W. «The Cupbearer and the Cult-Priest in the Temple». *Journal of Ancient Near Eastern Religions* 19, 2019, pp. 90 – 111.
+- Documento general de la civilización sumeria de HISTORIA y las obras que cita.
+**Citadas a través de las anteriores**
+- George, A. R. *House Most High: The Temples of Ancient Mesopotamia*, 1993.
