@@ -334,5 +334,5 @@ async function resumen(esc) {
   return I.map(c => { const x = S[c.id] || {act: null, res: {}}, A = x.act, v = A && !A.fin ? A.e : x.res.g ? c.n : 0; return `<a href="#juegos/campana/${c.id}" style="--c:${CAT[c.cat].c}"><b>${esc(c.titulo)}</b><span>${estado(x)}</span><div class="bar"><i style="width:${v * 100 / c.n}%;background:${CAT[c.cat].c}"></i></div></a>`; }).join("");
 }
 
-window.Campana = {pagina: (X, id) => id ? jugar(X, id) : indice(X), portada, resumen, limpiar, unir, Reglas, insignia, CATEGORIAS: CAT};
+window.Campana = {PREGUNTAS, MINIMO, indice: () => cargar("indice"), resultados: () => Object.entries(Datos.leer()).map(([id, x]) => ({id, ...x.res})), pagina: (X, id) => id ? jugar(X, id) : indice(X), portada, resumen, limpiar, unir, Reglas, insignia, CATEGORIAS: CAT};
 })();

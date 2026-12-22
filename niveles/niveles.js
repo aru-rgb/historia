@@ -29,7 +29,7 @@ const nivelDe = xp => { let i = 0; while (i + 1 < RANGOS.length && xp >= RANGOS[
 /* {v, xp, vis: último nivel celebrado, u: {recompensa única: [xp, fecha]}, h: [[clave, xp, fecha, tipo, detalle]] (los últimos),
    q: {pregunta: fecha del último acierto que sumó}, p: {partida sin cerrar}, sin: 1 si no quiere animaciones}
    El nivel no se guarda: sale de xp, que nunca baja del mínimo del rango. Así no puede haber un escudo que no corresponda. */
-const K = "historia-xp", KL = "historia-xp-lectura", MAX_H = 300, CLAVE = /^[a-z0-9][a-z0-9:-]{0,159}$/i, TIPOS = ["doc", "civ", "juego", "etapa", "campana", "perfecta"];
+const K = "historia-xp", KL = "historia-xp-lectura", MAX_H = 300, CLAVE = /^[a-z0-9][a-z0-9:-]{0,159}$/i, TIPOS = ["doc", "civ", "juego", "etapa", "campana", "perfecta", "semana"];
 const vacio = () => ({v: 1, xp: 0, vis: 1, u: {}, h: [], q: {}, p: {}});
 function limpiar(d) {
   const r = vacio(), ahora = Date.now(); if (!esObj(d)) return r;
@@ -54,16 +54,19 @@ function unir(a, b) {
   A.p = a.p; A.vis = nivelDe(A.xp).nivel; if (a.sin) A.sin = 1; else delete A.sin; return A;
 }
 
+/* lo que se acaba de hacer, para los logros y los objetivos semanales (logros/logros.js). Va como evento: un fallo suyo no corta una partida */
+const avisar = detail => dispatchEvent(new CustomEvent("historia:hecho", {detail}));
+
 /* Todo movimiento pasa por aquí. «clave» identifica su origen: la misma clave nunca suma dos veces.
    f(d) puede cambiar algo más en el mismo guardado. Devuelve lo aplicado o null si ya estaba. */
-function aplicar(clave, xp, tipo, detalle, unica, f) {
+function aplicar(clave, xp, tipo, detalle, unica, f, info) {
   const d = Datos.leer(); if (d.u[clave] || d.h.some(m => m[0] === clave)) return null;
   const antes = d.xp, suelo = nivelDe(antes).xp, ahora = Date.now();
   d.xp = Math.max(suelo, antes + xp); const dado = d.xp - antes;
   if (f) f(d);
   if (unica) d.u[clave] = [dado, ahora];
   d.h.push([clave, dado, ahora, tipo, detalle || ""]); d.h = d.h.slice(-MAX_H);
-  Datos.poner(d); setTimeout(ascenso, 700);
+  Datos.poner(d); setTimeout(ascenso, 700); avisar({tipo, detalle, ...info});
   return {dado, pedido: xp, xp: d.xp};
 }
 
@@ -71,17 +74,17 @@ function aplicar(clave, xp, tipo, detalle, unica, f) {
 const repe = (d, k) => Date.now() - (d.q[k] || 0) < REPE;
 /* r: [[pregunta, dificultad 1-3, acierto]] */
 function cuenta(d, r) {
-  const c = {ok: 0, ko: 0, rep: 0, xp: 0, nuevas: []}, ya = new Set();
+  const c = {ok: 0, ko: 0, rep: 0, xp: 0, dificiles: 0, nuevas: []}, ya = new Set();
   r.forEach(([k, dif, ok]) => {
     const [si, no] = XP.dif[dif];
-    if (!ok) { c.ko++; c.xp += no; } else { c.ok++; if (repe(d, k) || ya.has(k)) c.rep++; else { ya.add(k); c.nuevas.push(k); c.xp += si; } }
+    if (!ok) { c.ko++; c.xp += no; } else { c.ok++; if (repe(d, k) || ya.has(k)) c.rep++; else { ya.add(k); c.nuevas.push(k); c.xp += si; if (dif === 3) c.dificiles++; } }
   });
   return c;
 }
-function preguntas(clave, r, tipo, detalle, entera) {
+function preguntas(clave, r, tipo, detalle, entera, info) {
   const c = cuenta(Datos.leer(), r); if (!r.length) return null;
   c.perfecta = !!entera && !c.ko && c.nuevas.length >= XP.minPerfecta ? XP.perfecta : 0;
-  const a = aplicar(clave, c.xp + c.perfecta, tipo, detalle, false, d => { c.nuevas.forEach(k => { d.q[k] = Date.now(); }); delete d.p[clave]; });
+  const a = aplicar(clave, c.xp + c.perfecta, tipo, detalle, false, d => { c.nuevas.forEach(k => { d.q[k] = Date.now(); }); delete d.p[clave]; }, {nuevas: c.nuevas.length, dificiles: c.dificiles, entera: !!entera, perfecta: !!c.perfecta, ...info});
   return a && {...c, ...a};
 }
 /* partida de un juego: lo respondido se guarda al momento, así que salir o recargar no evita las penalizaciones */
@@ -106,10 +109,12 @@ addEventListener("hashchange", () => { if (viva && location.hash !== viva.hash) 
 
 /* c: campaña; A: partida; q y r: preguntas de la ronda y aciertos; bien: respuesta correcta de cada una */
 function etapa(c, A, q, r, bien) {
-  return preguntas(`etapa:${c.id}:${A.t}:${A.int}`, r.map((ok, i) => { const m = /^crono:([pu]):/.exec(q[i].i); return [`c:${c.id}:${m ? `crono:${m[1]}:${bien[i]}` : q[i].i}`, A.d, ok]; }), "etapa", c.corto || c.titulo, false);
+  return preguntas(`etapa:${c.id}:${A.t}:${A.int}`, r.map((ok, i) => { const m = /^crono:([pu]):/.exec(q[i].i); return [`c:${c.id}:${m ? `crono:${m[1]}:${bien[i]}` : q[i].i}`, A.d, ok]; }), "etapa", c.corto || c.titulo, false,
+    {batalla: r.length === window.Campana.PREGUNTAS && r.filter(Boolean).length >= window.Campana.MINIMO ? `${c.id}:${A.e}` : ""});
 }
 function campana(c, perfecta) {
   const [base, extra] = XP.campana[c.cat], a = aplicar(`campana:${c.id}`, base, "campana", c.corto || c.titulo, true), b = perfecta && aplicar(`campana:${c.id}:perfecta`, extra, "perfecta", c.corto || c.titulo, true);
+  avisar({tipo: "ganada", detalle: c.id});   // también las veces siguientes, que ya no dan premio
   return {base: a ? a.dado : 0, extra: b ? b.dado : 0};
 }
 
@@ -207,9 +212,10 @@ const premioCampana = p => p && p.base + p.extra ? `<ul class="nv-p">${p.base ? 
 
 /* avisos pequeños */
 let caja = null;
-function aviso(xp, motivo) {
+/* dibujo: en vez de la experiencia, la insignia de un logro */
+function aviso(xp, motivo, dibujo) {
   if (!document.body) return; if (!caja) { caja = document.createElement("div"); caja.className = "nv-av"; caja.setAttribute("role", "status"); document.body.append(caja); }
-  const a = document.createElement("div"); a.innerHTML = `<b class="${xp < 0 ? "no" : ""}" data-noi18n>${signo(xp)} XP</b><span>${motivo}</span>`; caja.append(a); setTimeout(() => a.remove(), 6000);
+  const a = document.createElement("div"); a.innerHTML = `${dibujo || `<b class="${xp < 0 ? "no" : ""}" data-noi18n>${signo(xp)} XP</b>`}<span>${motivo}</span>`; caja.append(a); setTimeout(() => a.remove(), 6000);
 }
 
 /* ---------- Ascenso ---------- */
@@ -227,17 +233,18 @@ function ascenso() {
 }
 
 /* ---------- Página (#lotuyo/nivel) ---------- */
-const MOTIVO = {doc: "Documento leído", civ: "Civilización completada", juego: "Partida en modo Puntuación", etapa: "Etapa de campaña", campana: "Campaña ganada por primera vez", perfecta: "Campaña sin ninguna retirada"};
+const MOTIVO = {doc: "Documento leído", civ: "Civilización completada", juego: "Partida en modo Puntuación", etapa: "Etapa de campaña", campana: "Campaña ganada por primera vez", perfecta: "Campaña sin ninguna retirada", semana: "Objetivo semanal"};
 function pagina(byId) {
   const d = Datos.leer(), r = nivelDe(d.xp), idioma = document.documentElement.lang || "es";
   const fila = (t, v) => `<tr><th scope="row">${t}</th>${v}</tr>`, uno = v => `<td colspan="2" data-noi18n>${v}</td>`;
-  const que = m => m[3] === "doc" || m[3] === "civ" ? byId[m[4]] ? `<a href="#doc-${m[4]}">${esc(byId[m[4]].t)}</a>` : "" : m[3] === "juego" ? "<span>¿Quién es?</span>" : `<span data-noi18n>${esc(m[4])}</span>`;
+  const que = m => m[3] === "doc" || m[3] === "civ" ? byId[m[4]] ? `<a href="#doc-${m[4]}">${esc(byId[m[4]].t)}</a>` : "" : m[3] === "juego" ? "<span>¿Quién es?</span>" : m[3] === "semana" ? `<span>${esc(m[4])}</span>` : `<span data-noi18n>${esc(m[4])}</span>`;
   return `${tarjeta(false)}
   <h2 class="ty-h">Los rangos</h2><p class="bsub">Es una clasificación simbólica inspirada en distintas civilizaciones, no una equivalencia real entre cargos. Los escudos son diseños originales de HISTORIA.</p>
   ${Object.entries(CATEG).map(([k, [nom, c]]) => `<section class="nv-c" style="--k:${c}"><h3>${nom}</h3><ul>${RANGOS.filter(x => x.cat === k).map(x => { const si = x.nivel <= r.nivel; return `<li class="${si ? "si" : "no"}${x === r ? " ac" : ""}"${x === r ? ' aria-current="true"' : ""}>${escudo(x.nivel, 112)}<small><span>Nivel</span> <span data-noi18n>${x.nivel}</span></small><b>${x.nombre}</b><span data-noi18n>${n(x.xp)} XP</span><em>${x === r ? "Tu rango" : si ? "Conseguido" : "Pendiente"}</em></li>`; }).join("")}</ul></section>`).join("")}
   <h2 class="ty-h">Cómo se gana experiencia</h2><div class="nv-g"><table><caption>Lectura</caption><tbody>${fila("Leer un documento entero", uno(`+${XP.general} XP`))}${fila("Leer un documento de una enciclopedia especializada", uno(`+${XP.especializado} XP`))}${fila("Leer todos los documentos de una civilización", uno(`+${XP.civilizacion} XP`))}</tbody></table>
   <table><caption>Preguntas</caption><thead><tr><th scope="col">Dificultad</th><th scope="col">Acierto</th><th scope="col">Error</th></tr></thead><tbody>${[["Fácil", 1], ["Normal", 2], ["Difícil", 3]].map(([t, k]) => fila(t, XP.dif[k].map(v => `<td data-noi18n>${signo(v)} XP</td>`).join(""))).join("")}${fila("Partida perfecta", uno(`+${XP.perfecta} XP`))}</tbody></table>
-  <table><caption>Campañas</caption><thead><tr><th scope="col">Categoría</th><th scope="col">Ganarla</th><th scope="col">Sin retiradas</th></tr></thead><tbody>${Object.entries(XP.campana).map(([k, [a, b]]) => fila(window.Campana.CATEGORIAS[k].n, `<td data-noi18n>+${a} XP</td><td data-noi18n>+${a + b} XP</td>`)).join("")}</tbody></table></div>
+  <table><caption>Campañas</caption><thead><tr><th scope="col">Categoría</th><th scope="col">Ganarla</th><th scope="col">Sin retiradas</th></tr></thead><tbody>${Object.entries(XP.campana).map(([k, [a, b]]) => fila(window.Campana.CATEGORIAS[k].n, `<td data-noi18n>+${a} XP</td><td data-noi18n>+${a + b} XP</td>`)).join("")}</tbody></table>
+  <table><caption>Objetivos semanales</caption><tbody>${window.Logros.NIVELES.map(([t, v]) => fila(t, uno(`+${v} XP`))).join("")}${fila("Completar los cuatro", uno(`+${window.Logros.TODO} XP`))}</tbody></table></div>
   <ul class="nv-n"><li>Un documento cuenta como leído cuando has recorrido casi todo su texto con tiempo suficiente para leerlo. Abrirlo o bajar deprisa hasta el final no suma.</li><li>Cada documento, civilización y campaña da su recompensa una sola vez.</li><li>Un acierto que ya te dio experiencia no vuelve a sumar hasta pasados 7 días.</li><li>La partida perfecta pide al menos 10 preguntas, sin fallos y sin aciertos repetidos.</li><li>Puedes perder experiencia al fallar, pero nunca bajas de rango.</li><li>En «¿Quién es?», la dificultad es la de cada territorio, y los de nivel Experto cuentan como Difícil.</li></ul>
   <h2 class="ty-h">Últimos movimientos</h2>${d.h.length ? `<ol class="nv-m">${d.h.slice(-30).reverse().map(m => `<li><b class="${m[1] < 0 ? "no" : "si"}" data-noi18n>${signo(m[1])} XP</b><span><span>${MOTIVO[m[3]]}</span> · ${que(m)}</span><time data-noi18n>${esc(new Date(m[2]).toLocaleDateString(idioma, {day: "numeric", month: "short", year: "numeric"}))}</time></li>`).join("")}</ol>` : '<div class="favempty"><p>Todavía no has ganado experiencia. Lee un documento o juega una partida en modo Puntuación.</p></div>'}
   <h2 class="ty-h">Animaciones</h2><label class="nv-a"><input type="checkbox" id="nvan"${d.sin ? "" : " checked"}><span>Mostrar animaciones al subir de rango</span></label>
@@ -247,5 +254,5 @@ function activar(app) { const c = app.querySelector("#nvan"); if (c) c.onchange 
 
 const listo = () => { cerrarSueltas(); setTimeout(ascenso, 1500); };
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", listo); else listo();
-window.Niveles = {RANGOS, XP, Datos, Lecturas, nivelDe, limpiar, unir, limpiarLect, unirLect, partida, etapa, campana, lectura, leidos, civs, docsDe, tarjeta, resultado, premioCampana, pagina, activar, bloques};
+window.Niveles = {RANGOS, XP, Datos, Lecturas, nivelDe, limpiar, unir, limpiarLect, unirLect, partida, etapa, campana, lectura, leidos, civs, docsDe, aplicar, aviso, tarjeta, resultado, premioCampana, pagina, activar, bloques};
 })();
