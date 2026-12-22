@@ -1,0 +1,134 @@
+{
+  "_nota": "Parte de herramientas/imagenes/config.json que necesita construir_html.py. Solo se usa si config.json aún no trae «almacenamiento» (la versión completa está en la rama imagenes-inventos).",
+  "modo": "definitivo",
+  "almacenamiento": {
+    "base_url": "img/civ/",
+    "base_url_externo": null,
+    "originales": {
+      "destino": "github-release",
+      "etiqueta": "originales-{civ}",
+      "formato": "png"
+    },
+    "variantes": [
+      {
+        "nombre": "1600",
+        "ancho": 1600,
+        "calidad": 86,
+        "almacen": "repo"
+      },
+      {
+        "nombre": "640",
+        "ancho": 640,
+        "calidad": 80,
+        "almacen": "repo"
+      },
+      {
+        "nombre": "2048",
+        "ancho": 2048,
+        "calidad": 88,
+        "almacen": "externo"
+      }
+    ],
+    "metadatos": "Reconstrucción histórica generada con IA (gpt-image-2.6-sunburst) para HISTORIA. No es una fotografía ni una obra original de la época.",
+    "metadatos_exif": "AI-generated historical reconstruction (HISTORIA, gpt-image-2.6-sunburst). Not a photograph or a period artwork."
+  },
+  "perfiles": {
+    "inv_evolucion": {
+      "rejilla": {
+        "columnas": "auto",
+        "filas": 1,
+        "min": 2,
+        "max": 6
+      },
+      "etiquetas": {
+        "fuente": "herramientas/imagenes/fuentes/Outfit.ttf",
+        "peso": "Medium",
+        "tamano": 0.0125,
+        "espaciado": 0.14,
+        "mayusculas": true,
+        "color": "#5B4330",
+        "y_filas": [
+          0.885
+        ],
+        "dos_lineas": true
+      }
+    },
+    "inv_fabricacion": {
+      "rejilla": {
+        "columnas": "auto",
+        "filas": 1,
+        "min": 2,
+        "max": 6
+      },
+      "etiquetas": {
+        "fuente": "herramientas/imagenes/fuentes/Outfit.ttf",
+        "peso": "Medium",
+        "tamano": 0.0125,
+        "espaciado": 0.14,
+        "mayusculas": true,
+        "color": "#5B4330",
+        "y_filas": [
+          0.885
+        ],
+        "dos_lineas": true
+      }
+    },
+    "poblacion": {
+      "rejilla": {
+        "columnas": 3,
+        "filas": 2
+      },
+      "etiquetas": {
+        "fuente": "herramientas/imagenes/fuentes/Outfit.ttf",
+        "peso": "Medium",
+        "tamano": 0.021,
+        "espaciado": 0.14,
+        "mayusculas": true,
+        "color": "#5B4330",
+        "y_filas": [
+          0.478,
+          0.968
+        ]
+      }
+    },
+    "rel_panteon": {
+      "rejilla": {
+        "columnas": "auto",
+        "filas": 1,
+        "min": 2,
+        "max": 6
+      },
+      "etiquetas": {
+        "fuente": "herramientas/imagenes/fuentes/Outfit.ttf",
+        "peso": "Medium",
+        "tamano": 0.0135,
+        "espaciado": 0.14,
+        "mayusculas": true,
+        "color": "#5B4330",
+        "y_filas": [
+          0.925
+        ],
+        "dos_lineas": true
+      }
+    },
+    "unidades": {
+      "rejilla": {
+        "columnas": "auto",
+        "filas": 1,
+        "min": 2,
+        "max": 6
+      },
+      "etiquetas": {
+        "fuente": "herramientas/imagenes/fuentes/Outfit.ttf",
+        "peso": "Medium",
+        "tamano": 0.0135,
+        "espaciado": 0.14,
+        "mayusculas": true,
+        "color": "#5B4330",
+        "y_filas": [
+          0.935
+        ]
+      }
+    }
+  }
+}

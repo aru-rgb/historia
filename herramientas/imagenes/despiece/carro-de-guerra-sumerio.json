@@ -1,0 +1,151 @@
+{
+  "_nota": "Anotaciones del despiece (diseño C de vehículos). Las rellena quien revisa, sobre la imagen ya generada: punto = lugar exacto de la pieza (x, y en proporción 0–1); lado = izq o der; y = altura del rótulo. Los elementos con punto null no se dibujan. medidas: solo las que tengan fuente fiable. El mismo archivo sirve para grabarlo con anotar.py o para pintarlo en la web.",
+  "titulo": "Despiece del carro de guerra sumerio",
+  "imagen": "img/despiece/carro-de-guerra-sumerio.webp",
+  "estilo": {
+    "columna_izq": [
+      0.02,
+      0.17
+    ],
+    "columna_der": [
+      0.81,
+      0.98
+    ],
+    "tamano": 0.0125
+  },
+  "elementos": [
+    {
+      "id": "plataforma",
+      "nombre": "Plataforma de madera",
+      "lado": "der",
+      "y": 0.2,
+      "punto": [
+        0.495,
+        0.43
+      ],
+      "punto_linea": [
+        0.613,
+        0.374
+      ]
+    },
+    {
+      "id": "pantalla",
+      "nombre": "Pantalla frontal forrada de cuero",
+      "lado": "der",
+      "y": 0.1,
+      "punto": [
+        0.464,
+        0.205
+      ]
+    },
+    {
+      "id": "laterales",
+      "nombre": "Paneles laterales",
+      "lado": "izq",
+      "y": 0.32,
+      "punto": [
+        0.273,
+        0.368
+      ]
+    },
+    {
+      "id": "carcaj",
+      "nombre": "Carcaj con jabalinas",
+      "lado": "izq",
+      "y": 0.18,
+      "punto": [
+        0.359,
+        0.273
+      ]
+    },
+    {
+      "id": "ejes",
+      "nombre": "Ejes de madera",
+      "lado": "der",
+      "y": 0.52,
+      "punto": [
+        0.591,
+        0.539
+      ],
+      "en": [
+        0.47,
+        0.588
+      ],
+      "punto_linea": [
+        0.47,
+        0.537
+      ]
+    },
+    {
+      "id": "rueda",
+      "nombre": "Rueda maciza de tres tablones",
+      "lado": "izq",
+      "y": 0.66,
+      "punto": [
+        0.24,
+        0.65
+      ]
+    },
+    {
+      "id": "travesanos",
+      "nombre": "Travesaños de unión",
+      "lado": "izq",
+      "y": 0.55,
+      "punto": [
+        0.285,
+        0.578
+      ]
+    },
+    {
+      "id": "clavos",
+      "nombre": "Llanta con clavos de cobre",
+      "lado": "izq",
+      "y": 0.77,
+      "punto": [
+        0.208,
+        0.722
+      ]
+    },
+    {
+      "id": "lanza",
+      "nombre": "Lanza de tiro",
+      "lado": "der",
+      "y": 0.82,
+      "punto": [
+        0.445,
+        0.805
+      ]
+    },
+    {
+      "id": "yugo",
+      "nombre": "Yugo para cuatro équidos",
+      "lado": "izq",
+      "y": 0.9,
+      "punto": [
+        0.318,
+        0.907
+      ]
+    },
+    {
+      "id": "anilla",
+      "nombre": "Pasarriendas doble (como el de la tumba de Puabi)",
+      "lado": "der",
+      "y": 0.7,
+      "punto": [
+        0.459,
+        0.698
+      ],
+      "en": [
+        0.505,
+        0.715
+      ],
+      "ancla": "start",
+      "corte": "Pasarriendas doble\n(como el de la\ntumba de Puabi)",
+      "punto_linea": [
+        0.478,
+        0.7
+      ]
+    }
+  ],
+  "medidas": []
+}
