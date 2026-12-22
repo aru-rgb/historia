@@ -1,4 +1,4 @@
-resumen: Un pequeño reino junto a un canal, reconstruido casi solo a partir de 260 tablillas y 33 días de excavación.
+resumen: Un pequeño reino junto a un canal, reconstruido casi solo a partir de sus tablillas y de 33 días de excavación.
 relacionados: sumer isin larsa shuruppak rim-sin-i rim-sin-ii samsu-iluna revuelta-del-sur-contra-samsu-iluna marad
 ---
 # Apertura
@@ -9,7 +9,7 @@ relacionados: sumer isin larsa shuruppak rim-sin-i rim-sin-ii samsu-iluna revuel
 : Vida = c. 2700 – 1740 a. C.
 : Tamaño = Unas 46 hectáreas, más un barrio antiguo de otras 17
 : Reyes conocidos = Itur-Shamash, Manna-balti-El, Ibni-shadum, Sallum y otros
-: Tablillas = Unas 260 publicadas
+: Tablillas = 260 del Museo Británico publicadas en 2009, además de las editadas en 1978
 : Excavaciones = 33 días entre 1902 y 1903
 : Final = Destruida por Samsu-iluna de Babilonia
 ## En pocas palabras
@@ -27,7 +27,7 @@ Kisurra fue una ciudad de comerciantes a pocos kilómetros de Shuruppak. Casi si
 La ciudad estaba junto a un brazo del Éufrates, donde desembocaba el canal que venía de Isin. A solo siete kilómetros quedaba Shuruppak, mucho más antigua. Cuando una se vació, la otra pudo recibir a parte de su gente. Es una suposición razonable, no un hecho documentado.
 !fig sumer-mapa Kisurra no aparece en este mapa: estaba justo al norte de Shuruppak.
 ## Cómo lo sabemos
-Robert Koldewey, que pasaría a la historia por excavar Babilonia, dedicó 33 días a Kisurra. Un ladrillo con inscripción dio el nombre del lugar. La mayoría de las tablillas están en Berlín y Estambul. Una prospección de 2016 encontró en la superficie cerámica del principio del III milenio.
+Robert Koldewey, que pasaría a la historia por excavar Babilonia, dedicó 33 días a Kisurra. Un ladrillo con inscripción dio el nombre del lugar. Parte de las tablillas está en Berlín y Estambul. Otras 260, compradas en el mercado de antigüedades, están en el Museo Británico. Anne Goddeeris las publicó en 2009 y demostró de dónde venían por su contenido y su forma. Se fechan entre c. 1923 y 1866 a. C. Una prospección de 2016 encontró en la superficie cerámica del principio del III milenio.
 # Su historia
 ## A la sombra de los grandes
 Durante el III milenio, Kisurra pasó por las manos de Acad y de Ur. Su posición en la red de canales la hacía útil como lugar de paso y almacén.
@@ -38,12 +38,12 @@ Durante el III milenio, Kisurra pasó por las manos de Acad y de Ur. Su posició
 | Ibni-shadum | Se casó con una hija de Sumuel, rey de Larsa |
 | Sallum | Construyó una muralla cerca del Tigris |
 !nota El orden de estos reyes no es seguro. De algunos solo se conoce un nombre de año.
-El matrimonio con la casa de [Larsa](larsa) muestra cómo sobrevivía un reino pequeño. Los nombres de año copiados allí cambian según quién mandara en cada momento: unas veces Larsa, otras Isin, otras un rey de la propia ciudad.
+El matrimonio con la casa de [Larsa](larsa) muestra cómo sobrevivía un reino pequeño. Los nombres de año copiados allí cambian según quién mandara en cada momento: unas veces Uruk, Isin, Larsa o Babilonia, otras un rey de la propia ciudad.
 ## La última rebelión
 Hacia el 1742 a. C., Rim-Sin II de Larsa levantó el sur contra Samsu-iluna, hijo de Hammurabi. Kisurra se unió. El babilonio dedicó un nombre de año a su castigo. Hay documentos de prisioneros de Kisurra retenidos en Uruk. La ciudad no volvió a levantarse.
 # Vivir en la ciudad
 ## Lo que prestaban y lo que debían
-Las tablillas hablan de préstamos de cebada y de plata, ventas de casas y campos, entregas de ganado y contratos. Una carta contiene una fórmula de juramento poco común. Los acreedores tenían su propio archivo; los que debían casi nunca aparecen más que por el nombre y la cantidad.
+Las tablillas hablan de préstamos de cebada y de plata, ventas y herencias de casas y campos, entregas de ganado y contratos. Una parte trata de la administración de la cebada. Una carta contiene una fórmula de juramento poco común. Los acreedores tenían su propio archivo; los que debían casi nunca aparecen más que por el nombre y la cantidad.
 !fig sumer-35
 Un edicto babilónico posterior, el de Ammi-saduqa, nombra Kisurra entre las regiones donde se anulaban deudas que habían llevado a personas a la servidumbre.
 # Monumentos y cultura
@@ -55,7 +55,7 @@ En los textos se menciona a Ninisina, diosa de Isin, a la Inanna de Zabala, a Ni
 - **«Sus reyes eran simples gobernadores.»** Algunos dataron con sus propios años y construyeron templos. Eran reyes, aunque pequeños.
 ## Dónde verlo hoy
 - **Museo del Próximo Oriente, Berlín, y Museos Arqueológicos de Estambul:** tablillas y objetos.
-- **Museo Británico, Londres:** algunas tablillas.
+- **Museo Británico, Londres:** 260 tablillas publicadas en 2009.
 ## Legado
 Kisurra enseña cuánto se puede contar con muy poco. Un mes de trabajo y unos cientos de tablillas bastaron para devolver el nombre a una ciudad. También deja claro cuánto falta: nadie ha vuelto a excavarla a fondo.
 ## Glosario
@@ -66,7 +66,9 @@ Kisurra enseña cuánto se puede contar con muy poco. Un mes de trabajo y unos c
 ## Fuentes
 **Consultadas para este documento**
 - Wikipedia en inglés, «Kisurra», para el yacimiento, los reyes, las tablillas y la destrucción.
-!nota La bibliografía accesible sobre Kisurra es muy limitada. Este documento es breve por esa razón.
+- Goddeeris, A. *Tablets from Kisurra in the Collections of the British Museum*. Santag 9. Harrassowitz, 2009 (presentación de la editorial).
+!nota **Qué está contrastado.** Las tablillas del Museo Británico, su fecha y los cambios de dominio se apoyan en la edición de Goddeeris. El tamaño del yacimiento, la serie de reyes, los dioses mencionados y el relato de la destrucción solo se han podido comprobar en una enciclopedia general. Conviene tomarlos como provisionales.
 **Citadas a través de las anteriores**
 - Kienast, B. *Die altbabylonischen Briefe und Urkunden aus Kisurra*, 1978.
+- Tyborowski, W. «New Tablets from Kisurra and the Chronology of Central Babylonia in the Early Old Babylonian Period». *Zeitschrift für Assyriologie* 102, 2012, pp. 245 – 269. Trata el orden de estos reyes; no se ha podido leer completo.
 - Koldewey, R. Informes de las excavaciones de Fara y Abu Hatab, 1902 – 1903.
