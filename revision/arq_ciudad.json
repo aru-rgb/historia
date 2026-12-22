@@ -35,5 +35,23 @@
   "coste_usd": 0.0458,
   "fecha": "2026-12-22T15:16:51Z",
   "kb": 916.3
+ },
+ "kish-dinastico-arcaico": {
+  "estado": "pendiente",
+  "titulo": "Kish y las dos torres de Ingharra",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/arq-ciudad/kish-dinastico-arcaico.webp",
+  "mini": "img/arq-ciudad/kish-dinastico-arcaico-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "prompt_sha": "cd868fa756e1911d",
+  "coste_usd": 0.0476,
+  "fecha": "2026-12-22T15:17:46Z",
+  "kb": 795.5
  }
 }
