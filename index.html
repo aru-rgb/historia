@@ -167,6 +167,21 @@ a.ezban:hover>.zth img{transform:scale(1.04)}.ezban>.zth img{transition:transfor
 .legend{display:flex;gap:18px;font-size:13px;color:var(--mute);margin:-6px 0 16px}.legend span{display:inline-flex;align-items:center;gap:7px}.legend .st{margin:0}
 .ephead{padding:56px 0 28px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end}
 .ephead .k{color:var(--gold);font-size:14px;font-weight:500}.ephead h1{font-size:clamp(38px,5vw,56px);font-weight:800;margin:8px 0 10px}.ephead p{color:var(--soft);max-width:680px;margin:0;font-size:17px}
+/* Portada con foto y resumen de la época (guerras mundiales) */
+.ephead.epfoto{position:relative;overflow:hidden;min-height:min(56vh,480px);margin-top:20px;padding:56px clamp(20px,4vw,52px) 40px;box-sizing:border-box;border:1px solid var(--line);border-radius:18px;isolation:isolate}
+.epfoto>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:sepia(.18) contrast(1.02)}
+.epfoto::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(9,14,23,.94) 4%,rgba(9,14,23,.62) 48%,rgba(9,14,23,.12) 100%)}
+.epfoto p{color:#E9E3D7}.epcred{position:absolute;right:16px;bottom:10px;max-width:calc(100% - 32px);font-size:11px;color:#CFC8BA;text-align:right}
+.epres{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;margin:18px 0 26px;align-items:start}.epres>div{min-width:0}
+.epr{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 26px}.epr+.epr{margin-top:18px}
+.epr h2{font:700 21px Outfit,sans-serif;margin:0 0 14px;color:#fff}
+.epcron{list-style:none;margin:0;padding:0}.epcron li{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:8px 0;border-top:1px solid rgba(255,255,255,.07);font-size:15px;line-height:1.4}.epcron li:first-child{border-top:0}
+.epcron li>:last-child::first-letter{text-transform:uppercase}.epcron time{color:var(--gold);font:600 13.5px/1.55 Outfit,sans-serif}.epr a{color:var(--ink);text-decoration:none}.epr a:hover,.epr a:hover b{color:var(--gold)}
+.epban+.epban{margin-top:16px}.epban h3{font:600 13px Outfit,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--b);margin:0 0 8px}
+.epban>div,.epprot{display:flex;flex-wrap:wrap;gap:7px}.epban>div>*,.epprot a{padding:6px 12px;border-radius:999px;border:1px solid color-mix(in srgb,var(--b,#F5C451) 40%,transparent);background:color-mix(in srgb,var(--b,#F5C451) 9%,transparent);font-size:14px;line-height:1.3}
+.epban b{font-weight:500}.epban small{color:var(--mute);font-size:12px}.epban a:hover,.epprot a:hover{border-color:var(--gold)}
+@media(max-width:860px){.epres{grid-template-columns:minmax(0,1fr)}.epr{padding:18px}.epfoto.ephead{padding:140px 20px 46px;min-height:0}}
+@media(max-width:480px){.epcron li{grid-template-columns:92px 1fr;gap:10px}}
 .pn{display:flex;gap:10px}.pn a{width:48px;height:48px;display:grid;place-items:center;border:1px solid var(--gold);text-decoration:none;font-size:20px}
 .doc{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:32px;padding:48px 0;align-items:stretch}
 .side{display:flex;flex-direction:column;gap:16px}
@@ -443,7 +458,7 @@ body.eshome footer{margin-top:0}
 .lt-trk{position:relative;flex:none}
 .lt-eps .lt-trk{height:34px}
 .lt-ep{position:absolute;top:5px;bottom:5px;box-sizing:border-box;border-radius:7px;border:1px solid rgba(245,196,81,.3);background:rgba(245,196,81,.08);font:600 10.5px Outfit,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#F5C451;display:flex;align-items:center;padding:0 8px;overflow:hidden;white-space:nowrap;cursor:pointer;transition:background .15s}
-.lt-ep:nth-child(even){background:rgba(245,196,81,.16)}.lt-ep:hover{background:rgba(245,196,81,.3);color:#fff}
+.lt-ep:nth-child(even){background:rgba(245,196,81,.16)}.lt-ep:hover{background:rgba(245,196,81,.3);color:#fff}.lt-ep.hueco{background:none;border-style:dashed;color:var(--mute);cursor:default;justify-content:center}
 .lt-ax .lt-trk{height:24px}.lt-ax .lt-trk>span{position:absolute;top:5px;transform:translateX(-50%);font-size:11px;color:#bfb7a5;white-space:nowrap}
 .lt-tag{position:absolute;top:2px;transform:translateX(-50%);background:#fff;color:#0B121B;font:700 11px Outfit,sans-serif;padding:2px 7px;border-radius:6px;pointer-events:none;z-index:2;display:none;white-space:nowrap}
 .lt-tag.fx{background:#F5C451}
@@ -923,7 +938,101 @@ const I18N_T={
 "Absolutismo e Ilustración":["Absolutism and Enlightenment","Absolutisme i Il·lustració","Absolutisme et Lumières"],
 "Era de las revoluciones":["Age of Revolutions","Era de les revolucions","Ère des révolutions"],
 "Imperialismo":["Imperialism","Imperialisme","Impérialisme"],
-"Guerras mundiales":["World Wars","Guerres mundials","Guerres mondiales"],
+"Segunda Guerra Mundial":["Second World War","Segona Guerra Mundial","Seconde Guerre mondiale"],
+"Estados participantes":["States involved","Estats participants","États participants"],
+"Protagonistas":["Key figures","Protagonistes","Protagonistes"],
+"Periodo":["Period","Període","Période"],
+"Entreguerras":["Interwar years","Entreguerres","Entre-deux-guerres"],
+"La guerra (1914–1918)":["The war (1914–1918)","La guerra (1914–1918)","La guerre (1914–1918)"],
+"La posguerra (1919–1929)":["The aftermath (1919–1929)","La postguerra (1919–1929)","L’après-guerre (1919–1929)"],
+"La guerra (1939–1945)":["The war (1939–1945)","La guerra (1939–1945)","La guerre (1939–1945)"],
+"El camino a la guerra (1929–1939)":["The road to war (1929–1939)","El camí cap a la guerra (1929–1939)","La marche vers la guerre (1929–1939)"],
+"Un conflicto nacido en los Balcanes arrastra a las grandes potencias, hunde cuatro imperios y cambia el mapa del mundo.":["A conflict born in the Balkans draws in the great powers, brings down four empires and redraws the map of the world.","Un conflicte nascut als Balcans arrossega les grans potències, enfonsa quatre imperis i canvia el mapa del món.","Un conflit né dans les Balkans entraîne les grandes puissances, fait tomber quatre empires et redessine la carte du monde."],
+"La agresión de Alemania, Italia y Japón lleva a la guerra más mortífera de la historia, con el Holocausto y las primeras bombas atómicas.":["Aggression by Germany, Italy and Japan leads to the deadliest war in history, with the Holocaust and the first atomic bombs.","L’agressió d’Alemanya, Itàlia i el Japó porta a la guerra més mortífera de la història, amb l’Holocaust i les primeres bombes atòmiques.","L’agression de l’Allemagne, de l’Italie et du Japon mène à la guerre la plus meurtrière de l’histoire, avec la Shoah et les premières bombes atomiques."],
+"Austria-Hungría declara la guerra a Serbia":["Austria-Hungary declares war on Serbia","Àustria-Hongria declara la guerra a Sèrbia","l’Autriche-Hongrie déclare la guerre à la Serbie"],
+"armisticio de Compiègne":["Armistice of Compiègne","armistici de Compiègne","armistice de Compiègne"],
+"Alemania invade Polonia":["Germany invades Poland","Alemanya envaeix Polònia","l’Allemagne envahit la Pologne"],
+"rendición de Japón":["surrender of Japan","rendició del Japó","capitulation du Japon"],
+"Soldados británicos en una trinchera durante la batalla del Somme, julio de 1916":["British soldiers in a trench during the Battle of the Somme, July 1916","Soldats britànics en una trinxera durant la batalla del Somme, juliol de 1916","Soldats britanniques dans une tranchée pendant la bataille de la Somme, juillet 1916"],
+"Trinchera alemana tomada por los británicos en el Somme, 1916. Foto: John Warwick Brooke, dominio público":["German trench taken by the British on the Somme, 1916. Photo: John Warwick Brooke, public domain","Trinxera alemanya presa pels britànics al Somme, 1916. Foto: John Warwick Brooke, domini públic","Tranchée allemande prise par les Britanniques dans la Somme, 1916. Photo : John Warwick Brooke, domaine public"],
+"Soldados estadounidenses desembarcan en la playa de Omaha, Normandía, el 6 de junio de 1944":["American soldiers landing on Omaha Beach, Normandy, on 6 June 1944","Soldats nord-americans desembarquen a la platja d’Omaha, Normandia, el 6 de juny de 1944","Soldats américains débarquant à Omaha Beach, en Normandie, le 6 juin 1944"],
+"Desembarco en Omaha, 6 de junio de 1944. Foto: Robert F. Sargent, Guardia Costera de EE. UU., dominio público":["Landing at Omaha, 6 June 1944. Photo: Robert F. Sargent, US Coast Guard, public domain","Desembarcament a Omaha, 6 de juny de 1944. Foto: Robert F. Sargent, Guàrdia Costanera dels EUA, domini públic","Débarquement à Omaha, 6 juin 1944. Photo : Robert F. Sargent, garde-côtes des États-Unis, domaine public"],
+"Asesinato del archiduque Francisco Fernando en Sarajevo":["Assassination of Archduke Franz Ferdinand in Sarajevo","Assassinat de l’arxiduc Francesc Ferran a Sarajevo","Assassinat de l’archiduc François-Ferdinand à Sarajevo"],
+"Los Aliados frenan a Alemania en el Marne":["The Allies halt Germany on the Marne","Els Aliats aturen Alemanya al Marne","Les Alliés arrêtent l’Allemagne sur la Marne"],
+"Desembarco aliado en Galípoli":["Allied landing at Gallipoli","Desembarcament aliat a Gal·lípoli","Débarquement allié à Gallipoli"],
+"Italia entra en la guerra contra Austria-Hungría":["Italy enters the war against Austria-Hungary","Itàlia entra a la guerra contra Àustria-Hongria","L’Italie entre en guerre contre l’Autriche-Hongrie"],
+"Empieza la batalla de Verdún":["The Battle of Verdun begins","Comença la batalla de Verdun","Début de la bataille de Verdun"],
+"Batalla naval de Jutlandia":["Naval Battle of Jutland","Batalla naval de Jutlàndia","Bataille navale du Jutland"],
+"Empieza la batalla del Somme":["The Battle of the Somme begins","Comença la batalla del Somme","Début de la bataille de la Somme"],
+"Abdica el zar Nicolás II":["Tsar Nicholas II abdicates","Abdica el tsar Nicolau II","Abdication du tsar Nicolas II"],
+"Estados Unidos entra en la guerra":["The United States enters the war","Els Estats Units entren a la guerra","Les États-Unis entrent en guerre"],
+"Los bolcheviques toman el poder en Rusia":["The Bolsheviks seize power in Russia","Els bolxevics prenen el poder a Rússia","Les bolcheviks prennent le pouvoir en Russie"],
+"Rusia firma la paz de Brest-Litovsk":["Russia signs the Peace of Brest-Litovsk","Rússia signa la pau de Brest-Litovsk","La Russie signe la paix de Brest-Litovsk"],
+"Última gran ofensiva alemana en el oeste":["Last great German offensive in the west","Última gran ofensiva alemanya a l’oest","Dernière grande offensive allemande à l’ouest"],
+"Contraofensiva aliada de los Cien Días":["Allied Hundred Days Offensive","Contraofensiva aliada dels Cent Dies","Contre-offensive alliée des Cent-Jours"],
+"Armisticio de Compiègne":["Armistice of Compiègne","Armistici de Compiègne","Armistice de Compiègne"],
+"Tratado de Versalles":["Treaty of Versailles","Tractat de Versalles","Traité de Versailles"],
+"Pacto entre Alemania y la Unión Soviética":["Pact between Germany and the Soviet Union","Pacte entre Alemanya i la Unió Soviètica","Pacte entre l’Allemagne et l’Union soviétique"],
+"Alemania ataca en el oeste; Francia cae en seis semanas":["Germany attacks in the west; France falls in six weeks","Alemanya ataca a l’oest; França cau en sis setmanes","L’Allemagne attaque à l’ouest ; la France tombe en six semaines"],
+"Empieza la batalla de Inglaterra":["The Battle of Britain begins","Comença la batalla d’Anglaterra","Début de la bataille d’Angleterre"],
+"Alemania invade la Unión Soviética":["Germany invades the Soviet Union","Alemanya envaeix la Unió Soviètica","L’Allemagne envahit l’Union soviétique"],
+"Japón ataca Pearl Harbor":["Japan attacks Pearl Harbor","El Japó ataca Pearl Harbor","Le Japon attaque Pearl Harbor"],
+"Conferencia de Wannsee: se coordina el exterminio de los judíos de Europa":["Wannsee Conference: the extermination of Europe’s Jews is coordinated","Conferència de Wannsee: es coordina l’extermini dels jueus d’Europa","Conférence de Wannsee : coordination de l’extermination des Juifs d’Europe"],
+"Batalla de Midway":["Battle of Midway","Batalla de Midway","Bataille de Midway"],
+"Rendición alemana en Stalingrado":["German surrender at Stalingrad","Rendició alemanya a Stalingrad","Capitulation allemande à Stalingrad"],
+"Desembarco aliado en Sicilia":["Allied landing in Sicily","Desembarcament aliat a Sicília","Débarquement allié en Sicile"],
+"Desembarco de Normandía":["Normandy landings","Desembarcament de Normandia","Débarquement de Normandie"],
+"El Ejército Rojo libera Auschwitz":["The Red Army liberates Auschwitz","L’Exèrcit Roig allibera Auschwitz","L’Armée rouge libère Auschwitz"],
+"Conferencia de Yalta":["Yalta Conference","Conferència de Ialta","Conférence de Yalta"],
+"Rendición de Alemania":["Surrender of Germany","Rendició d’Alemanya","Capitulation de l’Allemagne"],
+"Bomba atómica sobre Hiroshima; tres días después, Nagasaki":["Atomic bomb on Hiroshima; three days later, Nagasaki","Bomba atòmica sobre Hiroshima; tres dies després, Nagasaki","Bombe atomique sur Hiroshima ; trois jours plus tard, Nagasaki"],
+"Japón firma la rendición":["Japan signs the surrender","El Japó signa la rendició","Le Japon signe la capitulation"],
+"Potencias Centrales":["Central Powers","Potències Centrals","Puissances centrales"],
+"Aliados de la Entente":["Entente and Allies","Aliats de l’Entesa","Alliés de l’Entente"],
+"Dominios y colonias británicas":["British dominions and colonies","Dominis i colònies britànics","Dominions et colonies britanniques"],
+"Potencias del Eje":["Axis powers","Potències de l’Eix","Puissances de l’Axe"],
+"Aliados":["Allies","Aliats","Alliés"],
+"Casos aparte":["Special cases","Casos a part","Cas particuliers"],
+"Imperio austrohúngaro":["Austro-Hungarian Empire","Imperi austrohongarès","Empire austro-hongrois"],
+"Imperio otomano":["Ottoman Empire","Imperi Otomà","Empire ottoman"],
+"Bulgaria":["Bulgaria","Bulgària","Bulgarie"],
+"Serbia":["Serbia","Sèrbia","Serbie"],
+"Imperio ruso":["Russian Empire","Imperi Rus","Empire russe"],
+"Francia":["France","França","France"],
+"Imperio británico":["British Empire","Imperi Britànic","Empire britannique"],
+"Bélgica":["Belgium","Bèlgica","Belgique"],
+"Montenegro":["Montenegro","Montenegro","Monténégro"],
+"Japón":["Japan","Japó","Japon"],
+"Italia":["Italy","Itàlia","Italie"],
+"Portugal":["Portugal","Portugal","Portugal"],
+"Rumanía":["Romania","Romania","Roumanie"],
+"Grecia":["Greece","Grècia","Grèce"],
+"Estados Unidos":["United States","Estats Units","États-Unis"],
+"Canadá":["Canada","Canadà","Canada"],
+"Australia":["Australia","Austràlia","Australie"],
+"Nueva Zelanda":["New Zealand","Nova Zelanda","Nouvelle-Zélande"],
+"Unión Sudafricana":["Union of South Africa","Unió Sud-africana","Union sud-africaine"],
+"India británica":["British India","Índia britànica","Inde britannique"],
+"Terranova":["Newfoundland","Terranova","Terre-Neuve"],
+"Alemania nazi":["Nazi Germany","Alemanya nazi","Allemagne nazie"],
+"Italia fascista":["Fascist Italy","Itàlia feixista","Italie fasciste"],
+"Imperio del Japón":["Empire of Japan","Imperi del Japó","Empire du Japon"],
+"Hungría":["Hungary","Hongria","Hongrie"],
+"Eslovaquia":["Slovakia","Eslovàquia","Slovaquie"],
+"Croacia":["Croatia","Croàcia","Croatie"],
+"Polonia":["Poland","Polònia","Pologne"],
+"Francia y Francia Libre":["France and Free France","França i França Lliure","France et France libre"],
+"China":["China","Xina","Chine"],
+"Unión Soviética":["Soviet Union","Unió Soviètica","Union soviétique"],
+"Noruega":["Norway","Noruega","Norvège"],
+"Países Bajos":["Netherlands","Països Baixos","Pays-Bas"],
+"Yugoslavia":["Yugoslavia","Iugoslàvia","Yougoslavie"],
+"Checoslovaquia (en el exilio)":["Czechoslovakia (in exile)","Txecoslovàquia (a l’exili)","Tchécoslovaquie (en exil)"],
+"Brasil":["Brazil","Brasil","Brésil"],
+"México":["Mexico","Mèxic","Mexique"],
+"Finlandia, junto a Alemania contra la URSS":["Finland, alongside Germany against the USSR","Finlàndia, al costat d’Alemanya contra l’URSS","Finlande, aux côtés de l’Allemagne contre l’URSS"],
+"Francia de Vichy, colaboracionista":["Vichy France, collaborationist","França de Vichy, col·laboracionista","France de Vichy, collaborationniste"],
+"Tailandia, aliada de Japón":["Thailand, allied with Japan","Tailàndia, aliada del Japó","Thaïlande, alliée du Japon"],
 "Guerra Fría":["Cold War","Guerra Freda","Guerre froide"],
 "Mundo actual":["Today’s world","Món actual","Monde actuel"],
 /* palabras sueltas que salen en la línea del tiempo cuando la época es estrecha */
@@ -947,7 +1056,6 @@ const I18N_T={
 "Reyes absolutos, grandes ejércitos y las ideas de la Ilustración.":["Absolute kings, great armies and the ideas of the Enlightenment.","Reis absoluts, grans exèrcits i les idees de la Il·lustració.","Rois absolus, grandes armées et idées des Lumières."],
 "Revoluciones liberales, Napoleón e independencias americanas.":["Liberal revolutions, Napoleon and American independence movements.","Revolucions liberals, Napoleó i independències americanes.","Révolutions libérales, Napoléon et indépendances américaines."],
 "Las potencias europeas se reparten África y Asia.":["The European powers carve up Africa and Asia.","Les potències europees es reparteixen l’Àfrica i l’Àsia.","Les puissances européennes se partagent l’Afrique et l’Asie."],
-"Dos guerras totales transforman el mundo.":["Two total wars transform the world.","Dues guerres totals transformen el món.","Deux guerres totales transforment le monde."],
 "Dos bloques enfrentados y la descolonización.":["Two opposing blocs and decolonisation.","Dos blocs enfrontats i la descolonització.","Deux blocs opposés et la décolonisation."],
 "Globalización, nuevos conflictos y la Unión Europea.":["Globalisation, new conflicts and the European Union.","Globalització, nous conflictes i la Unió Europea.","Mondialisation, nouveaux conflits et Union européenne."],
 "Para muchos historiadores la Edad Antigua empieza con la escritura (c. 3300 a. C.); aquí el Bronce y el Hierro tienen su propia edad y la Edad Antigua recoge el periodo clásico.":["For many historians Antiquity begins with writing (c. 3300 BC); here the Bronze and Iron Ages have their own age, and the Ancient Age covers the classical period.","Per a molts historiadors l’Edat Antiga comença amb l’escriptura (c. 3300 aC); aquí el Bronze i el Ferro tenen la seva pròpia edat i l’Edat Antiga recull el període clàssic.","Pour beaucoup d’historiens, l’Antiquité commence avec l’écriture (v. 3300 av. J.-C.) ; ici, le bronze et le fer ont leur propre âge et l’Antiquité regroupe la période classique."],
@@ -1222,6 +1330,7 @@ const R=[ /* [expresión, función(coincidencia) → texto | null] */
  [/^Leer en (.+) →$/,m=>["Read in ","Llegeix a ","Lire dans "][col]+m[1]+" →"],
  [/^Era (.+)\.$/,m=>["It was ","Era ","C’était "][col]+m[1]+"."],
  [/^Nada con «(.+)» todavía\.$/,m=>["Nothing for “"+m[1]+"” yet.","Encara no hi ha res amb «"+m[1]+"».","Rien pour « "+m[1]+" » pour l’instant."][col]],
+ [/^desde (\d{4})$/,m=>["from ","des de ","depuis "][col]+m[1]],
  [/^· (.+)$/,m=>"· "+T(m[1])],
  [/^(.+), en el apartado$/,null],
  [/^(.+?): (.+)$/,m=>DATE.test(m[1])||/^Año \d+$/.test(m[1])?T(m[1])+": "+T(m[2]):null],
@@ -1295,7 +1404,7 @@ per:{n:"Personajes",s:"Gobernantes, generales y figuras",c:"#A35BE0",l:"#D5A8FF"
 acc:{n:"Acontecimientos",s:"Guerras, batallas y revoluciones",c:"#F0613E",l:"#FFB199",d:"#C9401F",i:'<path d="M5 19L19 5M15 5h4v4M19 19L5 5M5 9V5h4M3 21l3-3M21 21l-3-3"/>'},
 din:{n:"Dinastías y órdenes",s:"Familias, órdenes, ligas y organizaciones",c:"#22B37A",l:"#8FE8BF",d:"#157A51",i:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 7v10M8 11h8"/>'},
 rel:{n:"Religión y mitología",s:"Religiones, dioses, mitos, textos sagrados y santuarios",c:"#E5579A",l:"#FFB3D4",d:"#B8306F",i:'<path d="M12 3c2.2 3 5.5 5.2 5.5 9.3a5.5 5.5 0 0 1-11 0C6.5 8.2 9.8 6 12 3z"/><path d="M12 12.5c1 1.2 2.2 2.1 2.2 3.6a2.2 2.2 0 0 1-4.4 0c0-1.5 1.2-2.4 2.2-3.6z"/>'}};
-const ROM=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV"];
+const ROM=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV","XVI","XVII","XVIII","XIX","XX"];
 const ST=["Pendiente","En curso","Publicado"],STC=["","go","ok"];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
@@ -1544,8 +1653,10 @@ function epoch(i){
   if(!by[EPTAB]||!by[EPTAB].length)EPTAB=keys.find(k=>by[k].length)||keys[0];
   const tabs=keys.map(k=>{const C=CATS[k],n=by[k].length,ok=by[k].filter(x=>x.s===2).length;return `<button class="etab fb-p${k===EPTAB?" on":""}${n?"":" cero"}" role="tab" data-k="${k}" style="--c:${C.c}" aria-selected="${k===EPTAB}" title="${n} ${pl(n,"documento","documentos")}${ok?` · ${ok} ${pl(ok,"publicado","publicados")}`:""}"><i></i>${C.n}<b>${n}</b></button>`}).join("");
   const prev=i>0?`<a href="#epoca-${i}" aria-label="Época anterior">←</a>`:"",next=i<D.epochs.length-1?`<a href="#epoca-${i+2}" aria-label="Época siguiente">→</a>`:"";
-  app.innerHTML=`<section class="ephead"><div><div class="k">${esc(((D.ages||[]).find(g=>g.ep.includes(i))||{n:""}).n)} · Época ${ROM[i]} · ${esc(e.d)}</div><h1>${esc(e.n)}</h1><p>${esc(e.x)}</p></div><div class="pn">${prev}${next}</div></section><div class="fbar ebar"><div class="mgrp mgrow"><span class="mlab">Apartado</span><div class="etabs fb-ps" role="tablist">${tabs}</div></div><div class="mgrp mgrow ezg" id="ezg" data-ph="Ir a una zona"></div></div><div class="etbar"><div class="etsub" id="etsub"></div><div class="legend"><span><span class="st ok"></span>Publicado</span><span><span class="st"></span>Pendiente</span></div></div><div class="ecards" id="ecards" role="tabpanel"></div>`;
-  const draw=()=>{const C=CATS[EPTAB],its=by[EPTAB];
+  const pers=e.pr?`<div class="mgrp mgrow epper"><span class="mlab">Periodo</span><div class="fb-ps" id="epper"><button type="button" class="fb-p on" data-p=""><i></i>Todo</button>${Object.entries(e.pr).map(([k,n])=>`<button type="button" class="fb-p" data-p="${k}"><i></i>${esc(n)}</button>`).join("")}</div></div>`:"";
+  app.innerHTML=`<section class="ephead${e.img?" epfoto":""}">${e.img?`<img src="${e.img}" alt="${esc(e.alt)}" style="object-position:${e.pos}">`:""}<div><div class="k">${esc(((D.ages||[]).find(g=>g.ep.includes(i))||{n:""}).n)} · Época ${ROM[i]} · ${esc(e.d)}</div><h1>${esc(e.n)}</h1><p>${esc(e.x)}</p></div><div class="pn">${prev}${next}</div>${e.cred?`<small class="epcred">${esc(e.cred)}</small>`:""}</section>${epResumen(e)}<div class="fbar ebar"><div class="mgrp mgrow"><span class="mlab">Apartado</span><div class="etabs fb-ps" role="tablist">${tabs}</div></div>${pers}<div class="mgrp mgrow ezg" id="ezg" data-ph="Ir a una zona"></div></div><div class="etbar"><div class="etsub" id="etsub"></div><div class="legend"><span><span class="st ok"></span>Publicado</span><span><span class="st"></span>Pendiente</span></div></div><div class="ecards" id="ecards" role="tabpanel"></div>`;
+  let per="";
+  const draw=()=>{const C=CATS[EPTAB],its=by[EPTAB].filter(x=>!per||x.p===per);
     app.querySelectorAll(".etab").forEach(b=>{b.setAttribute("aria-selected",b.dataset.k===EPTAB);b.classList.toggle("on",b.dataset.k===EPTAB)});
     document.getElementById("etsub").innerHTML=`<b style="color:${C.c}">${C.n}</b> · ${esc(C.s)}`;
     const box=document.getElementById("ecards");box.style.setProperty("--c",C.c);
@@ -1556,7 +1667,16 @@ function epoch(i){
     box.querySelectorAll(".ezup").forEach(b=>b.onclick=()=>window.scrollTo({top:0,behavior:"smooth"}));
     document.querySelectorAll(".ezchips button").forEach(b=>b.onclick=()=>{const t=document.getElementById("z-"+b.dataset.z);if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-20,behavior:"smooth"})})};
   app.querySelector(".etabs").addEventListener("click",ev=>{const b=ev.target.closest(".etab");if(b){EPTAB=b.dataset.k;draw();b.scrollIntoView({inline:"nearest",block:"nearest",behavior:"smooth"})}});
+  const pb=document.getElementById("epper");if(pb)pb.addEventListener("click",ev=>{const b=ev.target.closest(".fb-p");if(!b)return;per=b.dataset.p;pb.querySelectorAll(".fb-p").forEach(x=>x.classList.toggle("on",x===b));draw()});
   draw();
+}
+/* Resumen de la época: cronología, Estados participantes y protagonistas (campos cron, est y per de la época en catalog.json) */
+function epResumen(e){
+  if(!e.cron)return"";
+  const lk=(id,h)=>byId[id]?`<a href="#doc-${id}">${h}</a>`:`<span>${h}</span>`;
+  return `<section class="epres"><div class="epr"><h2>Cronología</h2><ol class="epcron">${e.cron.map(([d,t,id])=>`<li><time>${esc(d)}</time>${lk(id,esc(t))}</li>`).join("")}</ol></div>
+  <div><div class="epr"><h2>Estados participantes</h2>${e.est.map(([n,c,L])=>`<div class="epban" style="--b:${c}"><h3>${esc(n)}</h3><div>${L.map(([t,id,y])=>lk(id,`<b>${esc(t)}</b>${y?` <small>desde ${y}</small>`:""}`)).join("")}</div></div>`).join("")}</div>
+  <div class="epr"><h2>Protagonistas</h2><div class="epprot">${e.per.map(id=>byId[id]).filter(Boolean).map(x=>`<a href="#doc-${x.id}">${esc(x.t)}</a>`).join("")}</div></div></div></section>`;
 }
 function mixW(h,k){const n=parseInt(h.slice(1),16),r=n>>16,g=n>>8&255,b=n&255,f=v=>Math.round(v+(255-v)*k).toString(16).padStart(2,"0");return "#"+f(r)+f(g)+f(b)}
 function tintDoc(body,C){body.querySelectorAll("section.hoja").forEach((h,i)=>{h.dataset.c=C.c;h.style.setProperty("--hc",C.d);h.style.setProperty("--h",HOJAS[i%HOJAS.length])})}
@@ -1730,25 +1850,25 @@ function linea(arg){
   const box=document.getElementById("ltbox"),card=document.getElementById("ltcard");
   const F=favGet(),saveF=()=>favSet(F);
   const lblW=()=>parseFloat(getComputedStyle(box.parentNode).getPropertyValue("--lbl"))||150,viewW=()=>box.clientWidth-lblW();
-  const kMin=()=>viewW()/(B0-A0),kMax=30;
+  const kMin=()=>viewW()/(B0-A0),kMax=260;
   const L=()=>D.items.filter(x=>x.y&&S.cats.has(x.c)&&(!S.pub||x.s===2)&&(!S.fav||F.has(x.id))&&x.y[1]>=A0);
   let k,X,items,cut,curEl,fixEl,tagEl,fixTag;
   const step=()=>{const t=90/k,c=[1,2,5,10,20,25,50,100,200,250,500,1000];return c.find(s=>s>=t)||1000};
   function draw(){
     X=y=>(Math.max(y,A0)-A0)*k;const W=Math.ceil((B0-A0)*k),LB=lblW();items=L();
     const st=step(),ticks=[];for(let y=Math.ceil(A0/st)*st;y<=B0;y+=st)ticks.push(`<span style="left:${X(y)}px">${y<0?-y+" a. C.":y===0?"1 d. C.":y}</span>`);
-    const eps=EP.map((e,i)=>{const w=X(e.y1)-X(e.y0);return `<div class="lt-ep" data-e="${i}" style="left:${X(e.y0)+1}px;width:${w-2}px" title="${esc(e.n)} · ${esc(e.d)}">${w>e.n.length*7+16?esc(e.n):w>34?esc(e.n.split(" ").pop()):""}</div>`}).join("");
+    const eps=EP.map((e,i)=>{const w=X(e.y1)-X(e.y0);return `<div class="lt-ep" data-e="${i}" style="left:${X(e.y0)+1}px;width:${w-2}px" title="${esc(e.n)} · ${esc(e.d)}">${w>e.n.length*7+16?esc(e.n):w>34?esc(e.nc||e.n.split(" ").pop()):""}</div>`+(e.antes?`<div class="lt-ep hueco" style="left:${X(e.antes.y0)+1}px;width:${X(e.antes.y1)-X(e.antes.y0)-2}px" title="${esc(e.antes.n)}">${X(e.antes.y1)-X(e.antes.y0)>110?esc(e.antes.n):""}</div>`:"")}).join("");
     const byZ={};items.forEach(x=>{(byZ[x.z]=byZ[x.z]||[]).push(x)});
     const lanes=ORDZ.filter(z=>byZ[z]).map(z=>{
       const Lz=byZ[z],PR={civ:0,din:1,acc:2,per:3,ciu:4,rel:5},open=S.open.has(z),cap=open?1e9:4,rows=[];let shown=0;
       const ord=Lz.slice().sort((a,b)=>(b.s===2)-(a.s===2)||PR[a.c]-PR[b.c]||(b.y[1]-b.y[0])-(a.y[1]-a.y[0])||a.y[0]-b.y[0]);
-      const its=ord.map(x=>{const x0=X(x.y[0]),x1=X(x.y[1]),pt=x1-x0<10,lw=x.t.length*6.3+(pt?20:16),end=Math.max(x1,x0+lw);
+      const its=ord.map(x=>{const [ya,yb]=x.yd||x.y,x0=X(ya),x1=X(yb),pt=x1-x0<10,lw=x.t.length*6.3+(pt?20:16),end=Math.max(x1,x0+lw);
         let r=rows.findIndex(R=>R.every(([a,b])=>end+6<a||x0-6>b));if(r<0){if(rows.length>=cap)return "";r=rows.length;rows.push([])}rows[r].push([x0,end]);shown++;
         return `<a class="lt-it${pt?" pt":""}${x.s===2?" pub":""}${x.y[0]<A0?" cut":""}" data-id="${x.id}" href="#doc-${x.id}" style="--c:${CATS[x.c].c};left:${pt?x0-5:x0}px;top:${8+r*23}px${pt?"":`;width:${Math.max(x1-x0,4)}px`}" title="${esc(x.t)} · ${esc(rng(x))}">${pt?"<i></i>":""}<span>${F.has(x.id)?"★ ":""}${esc(x.t)}</span></a>`}).join("");
       const h=16+rows.length*23,np=Lz.filter(x=>x.s===2).length;
       return `<div class="lt-row" style="--z:${ZCOL[z]}"><div class="lt-lab">${esc(ZONAS[z].n)}<small>${Lz.length}${np?` · ${np} publ.`:""}</small>${open||shown<Lz.length?`<button class="lt-more" data-z="${z}">${open?"Resumir ▴":`+${Lz.length-shown} más ▾`}</button>`:""}</div><div class="lt-trk" style="width:${W}px;height:${Math.max(h,44)}px;background-size:${st*k}px 100%;background-position:${X(Math.ceil(A0/st)*st)}px 0">${its}</div></div>`}).join("");
     const dated=new Array(EP.length).fill(0),tot=new Array(EP.length).fill(0);D.items.forEach(x=>{tot[x.e]++;if(x.y)dated[x.e]++});
-    const lastD=dated.reduce((m,v,i)=>v?i:m,-1);const gaps=EP.map((e,i)=>i>lastD&&tot[i]?`<div class="lt-gap" style="left:${LB+X(e.y0)}px;width:${X(e.y1)-X(e.y0)}px"></div>`:"").join("");
+    const gaps=EP.map((e,i)=>!dated[i]&&tot[i]?`<div class="lt-gap" style="left:${LB+X(e.y0)}px;width:${X(e.y1)-X(e.y0)}px"></div>`:"").join("");
     box.innerHTML=`<div class="lt-in" style="width:${LB+W}px"><div class="lt-top"><div class="lt-row lt-eps"><div class="lt-lab" style="font-size:11px;color:var(--gold)">ÉPOCAS</div><div class="lt-trk" style="width:${W}px">${eps}</div></div><div class="lt-row lt-ax"><div class="lt-lab"></div><div class="lt-trk" style="width:${W}px">${ticks.join("")}<b class="lt-tag" id="lttag"></b><b class="lt-tag fx" id="ltfixtag"></b></div></div></div>
       <div class="lt-lanes">${gaps}${lanes||`<p class="lt-empty" style="padding:20px">${S.fav&&!F.size?"Todavía no tienes favoritos. Pulsa una barra y, en su ficha, la estrella «Añadir a favoritos».":"No hay nada con estos filtros."}</p>`}</div><div class="lt-cur" id="ltcur"></div><div class="lt-fix" id="ltfix"></div></div>`;
     curEl=document.getElementById("ltcur");fixEl=document.getElementById("ltfix");tagEl=document.getElementById("lttag");fixTag=document.getElementById("ltfixtag");
@@ -1782,7 +1902,7 @@ function linea(arg){
   box.addEventListener("pointerup",e=>{const d=drag;drag=null;box.classList.remove("drag");if(!d||d.m)return;
     const mo=e.target.closest(".lt-more");if(mo){const z=mo.dataset.z;S.open.has(z)?S.open.delete(z):S.open.add(z);const l=box.scrollLeft,t=box.scrollTop;draw();box.scrollLeft=l;box.scrollTop=t;return}
     const it=e.target.closest(".lt-it");if(it){openCard(it.dataset.id);return}
-    const ep=e.target.closest(".lt-ep");if(ep){goEp(+ep.dataset.e);return}
+    const ep=e.target.closest(".lt-ep[data-e]");if(ep){goEp(+ep.dataset.e);return}
     if(e.target.closest(".lt-gap a,.lt-lab"))return;
     card.hidden=true;box.querySelectorAll(".lt-it.sel").forEach(n=>n.classList.remove("sel"))});
   box.addEventListener("click",e=>{if(e.target.closest(".lt-it"))e.preventDefault()});
