@@ -11,13 +11,16 @@ Página `#juegos/campana` (`campana/campana.js` y `campana.css`). Los datos sale
 1. Crea `<id>.txt` copiando `lagash-umma.txt` (sin lugares seguros) o `alejandro-persia.txt` (con marcha) y añade el id a `orden.txt`.
 2. Las etapas son hechos documentados, en orden. **No se añade ni se quita ninguno para llegar a una categoría**: la categoría sale sola del número de etapas (Teniente 3–5, Capitán 6–10, Coronel 11–20, Gran General 21 o más). Acota el tema para que la lista sea completa.
 3. Cada etapa necesita al menos 5 preguntas de cada nivel (1 fácil, 2 normal, 3 difícil); la parte `[comun]`, 6 de cada nivel; y `[crono]`, 8 hechos en orden. Con menos, las preguntas se repetirían al volver a una etapa.
-4. Ejecuta `construir.py` y `comprobar_campana.js`.
+4. Escribe la línea `carta:` y ejecuta `construir_carta.py` (abajo). Después, `construir.py` y `comprobar_campana.js`.
 
 ## Formato
 
 - Pregunta: `nivel | pregunta | correcta | mala | mala | mala | mala = explicación | fuente`. Se enseñan la correcta y tres malas al azar.
 - Lugar de una etapa: `batalla: <id>` toma el punto y su precisión de `batallas.json`; `punto: lat lon e|a|d` lo escribe a mano (exacto, aproximado, discutido); `sinlugar: lat lon` es para lugares desconocidos: el número solo indica el orden, y `donde` debe decirlo.
 - Recorrido: `ruta: marcha` con líneas `paso:` (un id de etapa o `lat lon | nombre`), solo con lugares que citen las fuentes. `ruta: orden` une las etapas sin pretender que sea un camino.
+
+- Fondo del mapa: `carta: lon1 lon2 lat1 lat2 | simplificación en grados | rango máximo de río` es la zona que se puede recorrer. `construir_carta.py` recorta ahí las costas, lagos y ríos de Natural Earth (dominio público) y escribe `campanas/carta-<id>.json`. Son los actuales: `notamapa` debe decirlo.
+- Rótulos del fondo: `rotulo: lat lon | nombre | mar|region|rio`. Solo orientan, no marcan fronteras, y se ocultan durante las preguntas. Si no caben, no se dibujan.
 
 ## Reglas de contenido
 
