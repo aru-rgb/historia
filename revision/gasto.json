@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 9.8106,
-   "imagenes": 140
+   "usd": 9.8899,
+   "imagenes": 141
   }
  },
  "historial": [
@@ -2924,6 +2924,29 @@
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
    "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-22T15:43:36Z",
+   "perfil": "vida_oficios",
+   "id": "raciones-para-la-tropa",
+   "usd": 0.0793,
+   "usage": {
+    "input_tokens": 788,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 788
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+     "image_tokens": 2511,
+     "text_tokens": 0
+    },
+    "total_tokens": 3299
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": true,
    "civilizacion": "sumer"
   }
  ]
