@@ -146,39 +146,90 @@ const CARGA = {};
 const cargar = k => CARGA[k] || (CARGA[k] = fetch(`campanas/${k}.json`, {cache: "no-cache"}).then(r => { if (!r.ok) throw 0; return r.json(); }).catch(e => { delete CARGA[k]; throw e; }));
 
 /* ---------- Mapa ---------- */
-const VERDE = "#4FD29B", ORO = "#F5C451";
+/* Carta en beige: papel, relieve en sepia y costas y ríos a tinta. Los datos (campanas/carta-<id>.json) salen de herramientas/campanas/construir_carta.py */
+const TINTA = "#43301C", TIERRA = "#EFE3C6", MAR = "#D3C29C", ROJO = "#A5341C", VERDE = "#3E6B45", HALO = "rgba(244,234,210,.92)";
+const trazar = (ctx, toS, L, cerrar) => { ctx.beginPath(); for (const l of L) { for (let i = 0; i < l.length; i += 2) { const [x, y] = toS(l[i], l[i + 1]); i ? ctx.lineTo(x, y) : ctx.moveTo(x, y); } if (cerrar) ctx.closePath(); } };
+function papel(ctx, toS, {W, H}, k, relieve) {
+  ctx.save(); ctx.lineJoin = ctx.lineCap = "round";
+  if (relieve) { ctx.globalCompositeOperation = "color"; ctx.fillStyle = "#B8935A"; ctx.fillRect(0, 0, W, H); ctx.globalCompositeOperation = "source-over"; ctx.globalAlpha = .6; }
+  ctx.fillStyle = TIERRA; ctx.fillRect(0, 0, W, H); ctx.globalAlpha = 1;
+  const g = toS(1, 0)[0] - toS(0, 0)[0], [lo0, la0] = [-toS(0, 0)[0] / g, toS(0, 0)[1] / g], paso = [1, 2, 5, 10].find(p => p * g > 70) || 20;
+  if (k) {
+    const agua = () => { trazar(ctx, toS, k.tierra, true); ctx.rect(0, 0, W, H); };
+    agua(); ctx.fillStyle = MAR; ctx.fill("evenodd");
+    // líneas de agua: la costa repetida mar adentro, cada vez más tenue
+    ctx.save(); agua(); ctx.clip("evenodd"); trazar(ctx, toS, k.tierra, true);
+    for (const [an, col] of [[19, "#A98F62"], [17.6, MAR], [12.6, "#97794A"], [11, MAR], [6.6, "#83643A"], [4.8, MAR]]) { ctx.lineWidth = an; ctx.strokeStyle = col; ctx.stroke(); }
+    ctx.restore();
+    for (const [r, l] of k.rios) { trazar(ctx, toS, [l], false); ctx.lineWidth = Math.max(.7, 1.9 - r * .14); ctx.strokeStyle = "rgba(92,84,66,.8)"; ctx.stroke(); }
+    trazar(ctx, toS, k.lagos, true); ctx.fillStyle = MAR; ctx.fill("evenodd"); ctx.lineWidth = .9; ctx.strokeStyle = "#6B4F2E"; ctx.stroke();
+    trazar(ctx, toS, k.tierra, true); ctx.lineWidth = 1.3; ctx.strokeStyle = TINTA; ctx.stroke();
+  }
+  // meridianos y paralelos
+  ctx.lineWidth = .7; ctx.strokeStyle = "rgba(67,48,28,.2)"; ctx.beginPath();
+  for (let a = Math.ceil(lo0 / paso) * paso; (a - lo0) * g < W; a += paso) { ctx.moveTo((a - lo0) * g, 0); ctx.lineTo((a - lo0) * g, H); }
+  for (let a = Math.floor(la0 / paso) * paso; (la0 - a) * g < H; a -= paso) { ctx.moveTo(0, (la0 - a) * g); ctx.lineTo(W, (la0 - a) * g); }
+  ctx.stroke();
+  const v = ctx.createRadialGradient(W / 2, H / 2, Math.min(W, H) * .35, W / 2, H / 2, Math.hypot(W, H) / 2); v.addColorStop(0, "rgba(120,80,30,0)"); v.addColorStop(1, "rgba(120,80,30,.26)"); ctx.fillStyle = v; ctx.fillRect(0, 0, W, H);
+  ctx.restore();
+}
+// marco graduado, con los tramos alternos de las cartas antiguas, y rosa de los vientos
+function marco(ctx, toS, {W, H}, rosa) {
+  ctx.save(); ctx.setLineDash([]);
+  const g = toS(1, 0)[0] - toS(0, 0)[0], lo0 = -toS(0, 0)[0] / g, la0 = toS(0, 0)[1] / g, paso = [.25, .5, 1, 2, 5, 10].find(p => p * g > 26) || 20, B = 7;
+  ctx.fillStyle = "#EFE3C6"; for (const r of [[0, 0, W, B], [0, H - B, W, B], [0, 0, B, H], [W - B, 0, B, H]]) ctx.fillRect(...r);
+  ctx.fillStyle = "#6B4F2E";
+  for (let n = Math.floor(lo0 / paso); (n * paso - lo0) * g < W; n++) if (n & 1) for (const y of [2, H - B + 2]) ctx.fillRect((n * paso - lo0) * g, y, paso * g, 3);
+  for (let n = Math.ceil(la0 / paso); (la0 - n * paso) * g < H; n--) if (n & 1) for (const x of [2, W - B + 2]) ctx.fillRect(x, (la0 - n * paso) * g, 3, paso * g);
+  ctx.lineWidth = 1; ctx.strokeStyle = TINTA; ctx.strokeRect(B + .5, B + .5, W - 2 * B - 1, H - 2 * B - 1);
+  if (rosa) {
+    const R = 27; ctx.translate(...rosa); ctx.beginPath(); ctx.arc(0, 0, R * .62, 0, 7); ctx.strokeStyle = "rgba(67,48,28,.6)"; ctx.stroke();
+    for (let i = 0; i < 8; i++) { const r = i & 1 ? R * .55 : R, m = i & 1 ? 3 : 5; ctx.save(); ctx.rotate(i * Math.PI / 4); for (const l of [-1, 1]) { ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(l * m, -m * 1.3); ctx.lineTo(0, -r); ctx.closePath(); ctx.fillStyle = l < 0 ? TINTA : "#F4EAD2"; ctx.fill(); ctx.lineWidth = .8; ctx.strokeStyle = TINTA; ctx.stroke(); } ctx.restore(); }
+    ctx.font = "700 13px Georgia,serif"; ctx.textAlign = "center"; ctx.fillStyle = TINTA; ctx.fillText("N", 0, -R - 5);
+  }
+  ctx.restore();
+}
 /* st: {e: etapa actual o -1, hechas, mudo: sin nombres (mientras se pregunta), sel} */
 function mapa(X, cv, c, st, toca) {
   const hasta = i => c.ruta.findIndex(p => p[0] === c.etapas[i].g[0] && p[1] === c.etapas[i].g[1]);
-  let puntos = [], m = null;
+  // al acercarse a una comarca, las imágenes del terreno se ven borrosas y con los cultivos de hoy: papel liso
+  const relieve = c.encuadre[1] - c.encuadre[0] > 8;
+  let puntos = [], m = null, carta = null;
   const pinta = (ctx, toS, path, {W, H}) => {
-    const s = st(), P = c.ruta.map(p => toS(p[1], p[0])), cajas = [];
-    const libre = (x, y, w, h) => x > 2 && y > 2 && x + w < W - 2 && y + h < H - 2 && !cajas.some(b => x < b[0] + b[2] && b[0] < x + w && y < b[1] + b[3] && b[1] < y + h);
-    const texto = (x, y, t, f, col, d) => { ctx.font = f; const w = ctx.measureText(t).width, h = 16;
-      for (const [bx, by] of [[x + d, y - 8], [x - d - w, y - 8], [x - w / 2, y + d], [x - w / 2, y - d - h]]) if (libre(bx, by, w, h)) { cajas.push([bx, by, w, h]); ctx.lineWidth = 3.5; ctx.strokeStyle = "rgba(6,10,16,.9)"; ctx.lineJoin = "round"; ctx.strokeText(t, bx, by + 12); ctx.fillStyle = col; ctx.fillText(t, bx, by + 12); return; } };
+    const s = st(), P = c.ruta.map(p => toS(p[1], p[0])), rosa = W > 560 ? [W - 48, H - 50] : null, cajas = rosa ? [[W - 84, H - 100, 84, 100], [0, H - 60, innerWidth > 980 ? 415 : 0, 60]] : []; if (!s.portada) cajas.push([W - 60, 0, 60, 152]); // rosa, leyenda y botones
+    const libre = (x, y, w, h) => x > 9 && y > 9 && x + w < W - 9 && y + h < H - 9 && !cajas.some(b => x < b[0] + b[2] && b[0] < x + w && y < b[1] + b[3] && b[1] < y + h);
+    const texto = (x, y, t, f, col, d, halo = HALO) => { ctx.font = f; const w = ctx.measureText(t).width, h = 16;
+      for (const [bx, by] of d ? [[x + d, y - 8], [x - d - w, y - 8], [x - w / 2, y + d], [x - w / 2, y - d - h]] : [[x - w / 2, y - 8]]) if (libre(bx, by, w, h)) { cajas.push([bx, by, w, h]); ctx.lineWidth = 3.5; ctx.strokeStyle = halo; ctx.lineJoin = "round"; if (halo) ctx.strokeText(t, bx, by + 12); ctx.fillStyle = col; ctx.fillText(t, bx, by + 12); return; } };
     const linea = (L, col, an, dash) => { if (L.length < 2) return; ctx.beginPath(); L.forEach(([x, y], i) => i ? ctx.lineTo(x, y) : ctx.moveTo(x, y)); ctx.setLineDash(dash); ctx.strokeStyle = col; ctx.lineWidth = an; ctx.lineJoin = "round"; ctx.stroke(); ctx.setLineDash([]); };
-    if (c.zona) { const [la, lo, r] = c.zona, [x, y] = toS(lo, la), R = Math.abs(toS(lo, la + r)[1] - y); ctx.beginPath(); ctx.arc(x, y, R, 0, 7); ctx.fillStyle = "rgba(245,196,81,.13)"; ctx.fill(); ctx.setLineDash([4, 5]); ctx.lineWidth = 1.2; ctx.strokeStyle = "rgba(245,196,81,.6)"; ctx.stroke(); ctx.setLineDash([]); if (!s.mudo) texto(x, y - R, c.zona[3], "600 13px Inter,sans-serif", "#EBDDB8", 6); }
-    linea(P, "rgba(245,196,81,.5)", 1.8, c.marcha ? [7, 6] : [2, 6]);
-    if (s.e >= 0) linea(P.slice(0, hasta(Math.min(s.e, c.etapas.length - 1)) + 1), ORO, 2.8, c.marcha ? [] : [2, 6]);
+    if (c.zona) { const [la, lo, r] = c.zona, [x, y] = toS(lo, la), R = Math.abs(toS(lo, la + r)[1] - y); ctx.beginPath(); ctx.arc(x, y, R, 0, 7); ctx.fillStyle = "rgba(165,52,28,.1)"; ctx.fill(); ctx.setLineDash([4, 5]); ctx.lineWidth = 1.2; ctx.strokeStyle = "rgba(165,52,28,.65)"; ctx.stroke(); ctx.setLineDash([]); if (!s.mudo) texto(x, y - R, c.zona[3], "italic 600 14px Georgia,serif", "#7E2A17", 6); }
+    linea(P, "rgba(125,42,23,.7)", 1.8, c.marcha ? [7, 6] : [2, 6]);
+    if (s.e >= 0) linea(P.slice(0, hasta(Math.min(s.e, c.etapas.length - 1)) + 1), ROJO, 3, c.marcha ? [] : [2, 6]);
     const M = c.etapas.map((E, i) => ({i, E, p: toS(E.g[1], E.g[0])})), otros = s.mudo ? [] : [...c.ruta.filter(p => p[2]), ...c.lugares].map(p => [...toS(p[1], p[0]), p[2]]);
-    otros.forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, 3, 0, 7); ctx.fillStyle = "#EBDDB8"; ctx.fill(); });
+    otros.forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, 3, 0, 7); ctx.fillStyle = TIERRA; ctx.fill(); ctx.lineWidth = 1.6; ctx.strokeStyle = TINTA; ctx.stroke(); });
     M.forEach(({p}) => cajas.push([p[0] - 13, p[1] - 13, 26, 26]));
     M.slice().sort((a, b) => (a.i === s.e) - (b.i === s.e)).forEach(({i, E, p: [x, y]}) => {
       const act = i === s.e, ya = i < s.hechas;
-      if (E.pr !== "e") { ctx.beginPath(); ctx.arc(x, y, 18, 0, 7); ctx.setLineDash([3, 4]); ctx.lineWidth = 1.3; ctx.strokeStyle = "rgba(255,255,255,.65)"; ctx.stroke(); ctx.setLineDash([]); }
-      if (act || i === s.sel) { ctx.beginPath(); ctx.arc(x, y, 22, 0, 7); ctx.lineWidth = 2.5; ctx.strokeStyle = act ? ORO : "#fff"; ctx.stroke(); }
-      ctx.beginPath(); ctx.arc(x, y, 12, 0, 7); ctx.fillStyle = ya ? "#1C8F63" : act ? ORO : "#1B2638"; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = ya ? VERDE : act ? "#FFF3CF" : "#9AA7BA"; ctx.stroke();
-      ctx.font = "700 13px Outfit,sans-serif"; ctx.fillStyle = act && !ya ? "#0B121B" : "#fff"; ctx.textAlign = "center"; ctx.fillText(ya ? "✓" : i + 1, x, y + 4.5); ctx.textAlign = "left";
+      if (E.pr !== "e") { ctx.beginPath(); ctx.arc(x, y, 18, 0, 7); ctx.setLineDash([3, 4]); ctx.lineWidth = 1.4; ctx.strokeStyle = TINTA; ctx.stroke(); ctx.setLineDash([]); }
+      if (act || i === s.sel) { ctx.beginPath(); ctx.arc(x, y, 22, 0, 7); ctx.lineWidth = 2.5; ctx.strokeStyle = act ? ROJO : TINTA; ctx.stroke(); }
+      ctx.beginPath(); ctx.arc(x, y, 12, 0, 7); ctx.fillStyle = ya ? VERDE : act ? ROJO : "#F7EFDB"; ctx.fill(); ctx.lineWidth = 2; ctx.strokeStyle = ya || act ? "#F7EFDB" : TINTA; ctx.stroke();
+      if (ya || act) { ctx.beginPath(); ctx.arc(x, y, 13.2, 0, 7); ctx.lineWidth = 1; ctx.strokeStyle = TINTA; ctx.stroke(); }
+      ctx.font = "700 13px Outfit,sans-serif"; ctx.fillStyle = ya || act ? "#fff" : TINTA; ctx.textAlign = "center"; ctx.fillText(ya ? "✓" : i + 1, x, y + 4.5); ctx.textAlign = "left";
     });
     if (!s.mudo) {
-      M.forEach(({E, i, p}) => texto(p[0], p[1], E.nombre, "600 13.5px Outfit,sans-serif", i === s.e ? "#FFE3A0" : "#fff", 25));
+      M.forEach(({E, i, p}) => texto(p[0], p[1], E.nombre, "700 15px Georgia,serif", i === s.e ? "#8F2B16" : "#2E1F10", 25));
       // en un mapa estrecho los lugares de paso solo se nombran al acercarse
-      if (W > 560 || m && m.vista()[1] - m.vista()[0] < 14) otros.forEach(([x, y, t]) => texto(x, y, t, "500 12px Inter,sans-serif", "#CFC6B2", M.some(k => Math.hypot(k.p[0] - x, k.p[1] - y) < 20) ? 24 : 7));
+      if (W > 560 || m && m.vista()[1] - m.vista()[0] < 14) otros.forEach(([x, y, t]) => texto(x, y, t, "13px Georgia,serif", TINTA, M.some(k => Math.hypot(k.p[0] - x, k.p[1] - y) < 20) ? 24 : 7));
     }
-    puntos = M.map(m => m.p);
+    // mares, regiones y ríos: al final, solo donde queda sitio
+    if (!s.mudo || s.portada) for (const [la, lo, t, k] of c.rotulos) { ctx.letterSpacing = k === "region" ? "4px" : "1px"; const [x, y] = toS(lo, la); texto(x, y, t, k === "region" ? "13px Georgia,serif" : "italic 13px Georgia,serif", k === "region" ? "rgba(67,48,28,.72)" : "#4E3A1E", 0, k === "mar" ? MAR : k === "rio" ? HALO : ""); ctx.letterSpacing = "0px"; }
+    marco(ctx, toS, {W, H}, rosa); puntos = M.map(m => m.p);
   };
-  m = X.qMap(cv, {kmax: 170, pinta, toca: (lon, lat, x, y) => { let b = -1, d = 24; puntos.forEach((p, i) => { const k = Math.hypot(p[0] - x, p[1] - y); if (k < d) { d = k; b = i; } }); toca(b); }});
-  const [a, b, s, n] = c.encuadre; m.encuadra = () => m.fit([a, b, n, s]); m.encuadra(); return m;
+  const o = {kmax: 170, relieve, pinta, fondo: (ctx, toS, t) => papel(ctx, toS, t, carta, relieve), toca: (lon, lat, x, y) => { let b = -1, d = 24; puntos.forEach((p, i) => { const k = Math.hypot(p[0] - x, p[1] - y); if (k < d) { d = k; b = i; } }); toca(b); }};
+  m = X.qMap(cv, o);
+  const [a, b, s, n] = c.encuadre; m.encuadra = () => m.fit([a, b, n, s]); m.encuadra();
+  // sin la carta el juego sigue: se ve el papel con el recorrido
+  cargar("carta-" + c.id).then(k => { carta = k; o.caja = k.caja; m.zoomAt(1); }).catch(() => {});
+  return m;
 }
 
 /* ---------- Páginas ---------- */
@@ -321,7 +372,7 @@ async function jugar(X, id) {
 async function portada(X, el) {
   try {
     const I = await cargar("indice"), c = await cargar(I.reduce((a, b) => b.n > a.n ? b : a).id), cv = el.querySelector("canvas"); if (!cv.isConnected) return;
-    mapa(X, cv, c, () => ({e: 3, hechas: 3, mudo: true, sel: -1}), () => {});
+    mapa(X, cv, c, () => ({e: 3, hechas: 3, mudo: true, portada: true, sel: -1}), () => {});
     el.querySelector(".jgc-yr").innerHTML = `<b>${X.esc(c.corto)}</b> · <span data-noi18n>${X.esc(c.fechas)}</span>`;
     const S = Datos.leer(), v = Object.values(S), st = el.parentNode.querySelector(".jgc-st");
     st.innerHTML = `<span>Campañas <b data-noi18n>${I.length}</b></span><span>Ganadas <b data-noi18n>${v.filter(x => x.res.g).length}</b></span>${v.some(x => x.act && !x.act.fin) ? "<span><b>Tienes una en curso</b></span>" : ""}`;
