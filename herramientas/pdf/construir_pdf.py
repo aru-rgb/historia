@@ -3,6 +3,7 @@
 
     python3 herramientas/pdf/construir_pdf.py sumer          solo ese documento
     python3 herramientas/pdf/construir_pdf.py --todos        todos los publicados
+    python3 herramientas/pdf/construir_pdf.py --reservados /mnt/project-files/militar      los de esa carpeta privada
     opciones: --forzar (aunque no haya cambios)  --salida CARPETA
 
 Un PDF solo se rehace si ha cambiado algo de lo que lleva dentro (texto, imágenes, ficha o diseño).
@@ -19,6 +20,9 @@ RAIZ = AQUI.parents[1]
 SALIDA = Path(os.environ.get("HISTORIA_PDF", "/mnt/project-files/pdf"))
 WEB = "https://aru-rgb.github.io/historia/"
 MESES = "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split()
+APARTADO = {  # colores e icono de las enciclopedias, que no están en CATS
+    "militar": dict(n="Enciclopedia militar", c="#C0392B", d="#A12E22", i='<path d="M5 19L19 5M15 5h4v4M19 19L5 5M5 9V5h4M3 21l3-3M21 21l-3-3"/>'),
+    "politica": dict(n="Política y geopolítica", c="#3F6FB5", d="#2F5690", i='<path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M3 10l9-6 9 6z"/>')}
 ANCHO_IMAGEN = 1600  # 166 mm de caja a unos 245 puntos por pulgada
 
 
@@ -40,23 +44,29 @@ def imagenes_de(html):
     return sorted(set(re.findall(r'<img[^>]*?\ssrc="([^"]+)"', html)))
 
 
-def huella(it, epoca, cat, html, imgs, portada):
+def ruta(src, base):
+    """Una imagen de la web, o de la carpeta privada si el documento es reservado."""
+    f = RAIZ / unquote(src)
+    return f if f.exists() or not base else base / unquote(src)
+
+
+def huella(it, epoca, cat, html, imgs, portada, base=None):
     h = hashlib.sha256()
     ficha = {k: it.get(k) for k in ("id", "t", "x", "f", "lu")}
     h.update(json.dumps([ficha, epoca["n"], cat, portada], sort_keys=True, ensure_ascii=False).encode())
     h.update(html.encode())
     svg = re.findall(r'<image[^>]*?href="([^"]+)"', html)
-    for f in [RAIZ / unquote(x) for x in sorted(set(imgs + svg)) if not x.startswith("data:")] + sorted(AQUI.glob("*.[cjp][sy]*")) + sorted((AQUI / "fuentes").glob("*.ttf")):
+    for f in [ruta(x, base) for x in sorted(set(imgs + svg)) if not x.startswith("data:")] + sorted(AQUI.glob("*.[cjp][sy]*")) + sorted((AQUI / "fuentes").glob("*.ttf")):
         if f.name != "portadas.json":
             h.update(f.read_bytes())
     return h.hexdigest()
 
 
-def preparar_imagenes(imgs, tmp):
+def preparar_imagenes(imgs, tmp, base=None):
     """El PDF guarda los JPEG tal cual; un WebP lo guardaría sin comprimir y pesaría diez veces más."""
     mapa = {}
     for n, src in enumerate(imgs):
-        im = Image.open(RAIZ / unquote(src)).convert("RGB")
+        im = Image.open(ruta(src, base)).convert("RGB")
         if im.width > ANCHO_IMAGEN:
             im = im.resize((ANCHO_IMAGEN, round(im.height * ANCHO_IMAGEN / im.width)), Image.LANCZOS)
         f = tmp / f"i{n}.jpg"
@@ -121,12 +131,24 @@ def comprobar(pdf, med):
     return malo, aviso, len(doc)
 
 
-def construir(it, cat, epoca, portada, salida, forzar):
-    doc = RAIZ / "docs" / f"{it['id']}.html"
+def primera_vista(imgs, html, base):
+    """Portada de un documento reservado: su primera imagen apaisada."""
+    for m in re.finditer(r"<figure.*?</figure>", re.sub(r'<div class="ia-zv".*?</details>', "</details>", html, flags=re.S), re.S):
+        for src in re.findall(r'<img[^>]*?\ssrc="([^"]+)"', m[0]):
+            w, h = Image.open(ruta(src, base)).size
+            if 1.2 <= w / h <= 2.3:
+                return {"img": src, "ia": "ia-av-no" not in m[0]}
+    return None
+
+
+def construir(it, cat, epoca, portada, salida, forzar, base=None):
+    doc = (base or RAIZ / "docs") / f"{it['id']}.html"
     html = doc.read_text("utf-8")
     imgs = imagenes_de(html)
+    if base:
+        portada = primera_vista(imgs, html, base)
     todas = sorted(set(imgs + ([portada["img"]] if portada else [])))
-    h = huella(it, epoca, cat, html, todas, portada)
+    h = huella(it, epoca, cat, html, todas, portada, base)
     carpeta = salida / it["id"]
     destino = carpeta / f"HISTORIA - {re.sub(r'[/:*?<>|]', '-', it['t'])}.pdf"
     reg_f = salida / "registro.json"
@@ -138,7 +160,7 @@ def construir(it, cat, epoca, portada, salida, forzar):
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
         orden = dict(raiz=str(RAIZ), tmp=t, doc=str(doc), item=it, cat=cat, epoca=epoca, portada=portada, web=WEB,
-                     imagenes=preparar_imagenes(todas, tmp), fecha=f"{hoy.day} de {MESES[hoy.month - 1]} de {hoy.year}")
+                     imagenes=preparar_imagenes(todas, tmp, base), fecha=f"{hoy.day} de {MESES[hoy.month - 1]} de {hoy.year}")
         paginas, pdf = {}, tmp / "libro.pdf"
         # La primera vuelta sirve para saber en qué página cae cada título; la segunda escribe el índice.
         for vuelta in range(4):
@@ -173,6 +195,9 @@ def construir(it, cat, epoca, portada, salida, forzar):
     reg[it["id"]] = dict(titulo=it["t"], archivo=str(destino.relative_to(salida)), fecha=hoy.isoformat(), paginas=total, bytes=destino.stat().st_size,
                          figuras=med["figuras"], tablas=med["tablas"], huella=h, avisos=aviso)
     reg_f.write_text(json.dumps(reg, ensure_ascii=False, indent=1), "utf-8")
+    if base:
+        print(f"{it['id']}: {total} páginas, {reg[it['id']]['bytes'] / 1e6:.1f} MB → {destino}")
+        return True
     pub_f = RAIZ / "docs" / "pdf.json"  # lo único público: que el PDF existe y cuánto ocupa
     pub = leer(pub_f, {})
     pub[it["id"]] = dict(paginas=total, mb=round(reg[it["id"]]["bytes"] / 1e6, 1))
@@ -183,7 +208,7 @@ def construir(it, cat, epoca, portada, salida, forzar):
 
 def main():
     a = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    a.add_argument("ids", nargs="*"); a.add_argument("--todos", action="store_true")
+    a.add_argument("ids", nargs="*"); a.add_argument("--todos", action="store_true"); a.add_argument("--reservados", type=Path)
     a.add_argument("--forzar", action="store_true"); a.add_argument("--salida", type=Path, default=SALIDA)
     o = a.parse_args()
     salida = o.salida.resolve()
@@ -191,6 +216,15 @@ def main():
         sys.exit("Los PDF no pueden guardarse en el repositorio: es público y las descargas son para usuarios registrados.")
     cat = leer(RAIZ / "catalog.json"); cats = categorias(); port = leer(AQUI / "portadas.json", {})
     pub = {i["id"]: i for i in cat["items"] if i.get("s") == 2}
+    if o.reservados:
+        base, enc = o.reservados.resolve(), leer(RAIZ / f"{o.reservados.name}.json")
+        if base == RAIZ or RAIZ in base.parents:
+            sys.exit("Los documentos reservados no pueden estar en el repositorio.")
+        bien = True
+        for d in enc["docs"]:
+            if (base / f"{d['id']}.html").exists() and (not o.ids or d["id"] in o.ids):
+                bien &= construir({**d, "enlace": o.reservados.name}, APARTADO[o.reservados.name], {"n": next(c["n"] for c in enc["cats"] if c["k"] == d["k"])}, None, salida, o.forzar, base)
+        sys.exit(not bien)
     ids = list(pub) if o.todos else o.ids
     if not ids: a.error("indica un documento o --todos")
     bien = True

@@ -56,11 +56,16 @@ a{color:inherit;text-decoration:none}
 .banda h1{font-weight:800;font-size:25pt}
 h2{font-size:17.5pt;font-weight:700;color:var(--hp);margin:9mm 0 3.5mm;padding-bottom:1.6mm;border-bottom:.35mm solid #F5C451}
 .banda+section h2:first-child{margin-top:0}
+.seguida .banda{padding:4.5mm 7mm 4mm;margin:0 0 5.5mm}.seguida .banda h1{font-size:19pt}.seguida section+.banda{margin-top:11mm}
 h3{font-size:12.8pt;font-weight:700;margin:5.8mm 0 1.6mm;color:#1C1B19}
 h4{font-size:11pt;font-weight:700;margin:4mm 0 .8mm;color:var(--hp)}
 h2+h3{margin-top:3mm}
 p{margin:0 0 3.1mm;orphans:3;widows:3;hyphens:auto;text-align:justify}
 ul,ol{margin:0 0 3.4mm;padding-left:5.5mm}li{margin-bottom:1.3mm;orphans:2;widows:2}
+.lt{list-style:none;padding-left:6mm;border-left:.6mm solid var(--hp);margin-left:1.6mm}
+.lt li{position:relative;margin-bottom:2.2mm;break-inside:avoid}
+.lt li::before{content:"";position:absolute;left:-7.75mm;top:1.3mm;width:2.9mm;height:2.9mm;border-radius:50%;background:#fff;border:.6mm solid var(--hp)}
+.lt b{display:block;font:600 9.2pt/1.4 Outfit,Inter,sans-serif;color:var(--hp)}
 .sm-lead,.lead{font-size:11.8pt;line-height:1.52;text-align:left}
 .nota{font-size:9.2pt;line-height:1.5;color:#5E574B;border-left:.7mm solid var(--hp);padding:.4mm 0 .4mm 4mm;text-align:left}
 .subblk{font:800 10pt Outfit,Inter,sans-serif;letter-spacing:.3em;color:var(--hp);text-align:center;margin:10mm 0 2mm;break-after:avoid}
