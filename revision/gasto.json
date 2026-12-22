@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 8.7127,
-   "imagenes": 123
+   "usd": 8.7586,
+   "imagenes": 124
   }
  },
  "historial": [
@@ -2529,6 +2529,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3649
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-22T15:23:07Z",
+   "perfil": "arq_calle",
+   "id": "puerta-de-agua-de-larsa",
+   "usd": 0.0459,
+   "usage": {
+    "input_tokens": 711,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 711
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2124
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
