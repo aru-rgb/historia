@@ -1,0 +1,110 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Apertura">
+<span class="hb">Apertura</span>
+<h2 id="ficha-rapida">Ficha rápida</h2>
+<p class="sm-lead">Un poema lo imagina en el mundo de los muertos, repartiendo regalos entre los dioses de abajo y protestando: hizo todo lo que se esperaba de un buen rey, y nadie lo ayudó. Es una queja extraña para el fundador de un reino. Quizá por eso se copió tanto.</p>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Ur-Nammu, también leído Ur-Namma, «servidor de Nammu»</dd><dt>Época</dt><dd>c. 2112 – 2095 a. C.</dd><dt>Cargo</dt><dd>Gobernador de Ur y después rey de Ur, de Sumer y de Acad</dd><dt>Familia</dt><dd>Se le ha supuesto pariente de Utu-hegal, sin prueba decisiva</dd><dt>Hijo y sucesor</dt><dd>Shulgi</dd><dt>Obras</dt><dd>Zigurats de Ur, Uruk, Eridu y Nippur; canales; murallas</dd><dt>Leyes</dt><dd>La colección que lleva su nombre, atribuida por algunos a Shulgi</dd><dt>Muerte</dt><dd>Causa desconocida. Se ha propuesto que cayó en combate</dd></dl></div>
+<h2 id="en-pocas-palabras">En pocas palabras</h2>
+<p>Empezó como gobernador a las órdenes de un rey de Uruk y acabó mandando sobre todas las ciudades del sur. No dejó relatos de batallas brillantes, sino ladrillos con su nombre. Gobernó unos 18 años, suficientes para que el reino sobreviviera a su muerte.</p>
+<h2 id="linea-de-su-vida">Línea de su vida</h2>
+<ol class="lt"><li><b>Antes de 2112 a. C.</b>Gobernador militar de Ur con Utu-hegal.</li><li><b>c. 2112 a. C.</b>Se proclama rey.</li><li><b>Primeros años</b>Se impone en Lagash y en Uruk. Es coronado en Nippur.</li><li><b>Durante su reinado</b>Expulsa del norte a las tropas elamitas. Construye zigurats y canales.</li><li><b>c. 2095 a. C.</b>Muere. Le sucede Shulgi.</li></ol>
+<p class="nota">Se conocen nombres para 17 de sus años, pero el orden de muchos es inseguro.</p>
+</section>
+<section class="hoja" data-blk="Su mundo">
+<span class="hb">Su mundo</span>
+<h2 id="un-pais-por-recomponer">Un país por recomponer</h2>
+<p>Tras el imperio de Acad, el sur había vivido décadas de poderes locales. <a href="#doc-gudea-de-lagash">Gudea</a> y su familia gobernaban Lagash. En el norte, el rey elamita Puzur-Inshushinak ocupaba varias ciudades. Los canales necesitaban arreglo, y los caminos, seguridad.</p>
+<h2 id="como-lo-sabemos">Cómo lo sabemos</h2>
+<p>Por ladrillos, clavos e inscripciones de sus edificios; por los nombres de año; por la estela hecha pedazos que se halló en Ur, y por textos literarios que se copiaron después. No hay tantas tablillas administrativas como en los reinados siguientes.</p>
+</section>
+<section class="hoja" data-blk="Su vida">
+<span class="hb">Su vida</span>
+<h2 id="de-uruk-a-ur">De Uruk a Ur</h2>
+<p>Una inscripción lo muestra como general y gobernador de Ur al servicio de <a href="#doc-utu-hengal">Utu-hegal</a>. El paso al trono no está documentado. Llamó a su ciudad capital y adoptó un título nuevo, «rey de Sumer y Acad», que reconocía las dos mitades del país.</p>
+<figure class="ia med" id="sumer-12" data-diseno="02 · Gobernantes" style="--ar:0.6667"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Ur-Nammu, rey de Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-12-1600.webp" srcset="img/civ/sumer/sumer-12-640.webp 640w, img/civ/sumer/sumer-12-1600.webp 1280w" sizes="(max-width: 760px) 100vw, 480px" width="1280" height="1920" loading="lazy" decoding="async" alt="Ur-Nammu, rey de Ur. Ur-Nammu, fundador de la III dinastía de Ur."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Ur-Nammu, rey de Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-12-1600.webp" width="1280" height="1920" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Ur-Nammu, rey de Ur</b>. Ur-Nammu, fundador de la III dinastía de Ur.<span class="ia-fu">Fuentes: Estela atribuida a Ur-Nammu (Penn Museum); sellos e inscripciones de la III dinastía de Ur.</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h2 id="unir-el-sur-y-mirar-al-norte">Unir el sur y mirar al norte</h2>
+<p>Se impuso en Lagash. El prólogo de las leyes presume de haber recuperado para Nanna el comercio con Magan, que Lagash controlaba. Otra inscripción cuenta que liberó varias ciudades del norte del dominio de Puzur-Inshushinak. Un nombre de año recuerda la devastación del país de los gutis.</p>
+<h2 id="el-constructor">El constructor</h2>
+<p>Rehízo los santuarios más importantes siguiendo un modelo común: una gran plataforma escalonada, con núcleo de adobe y cara de ladrillo cocido. El de Ur se cuenta en <a href="#doc-construccion-del-zigurat-de-ur">Construcción del zigurat</a>. También abrió canales que servían para regar y para llevar barcos hasta la ciudad.</p>
+<figure class="ia" id="sumer-09" data-diseno="09 A · Escenas · acontecimiento" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Ur-Nammu construye el zigurat de Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-09-1600.webp" srcset="img/civ/sumer/sumer-09-640.webp 640w, img/civ/sumer/sumer-09-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Ur-Nammu construye el zigurat de Ur. Ur-Nammu dirige la construcción del gran zigurat de Ur."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Ur-Nammu construye el zigurat de Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-09-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Ur-Nammu construye el zigurat de Ur</b>. Ur-Nammu dirige la construcción del gran zigurat de Ur.<span class="ia-fu">Fuentes: Estela atribuida a Ur-Nammu (Penn Museum); figuras de fundación; Woolley, Ur Excavations V (1939).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<h2 id="la-muerte">La muerte</h2>
+<div class="box"><h4>Se discute: ¿murió en la guerra?</h4>
+<p>El poema <i>La muerte de Ur-Namma</i> dice que fue abandonado «como una vasija rota» y habla de soldados que lloran. Muchos estudiosos lo han entendido como una muerte en combate, tal vez dejado atrás por su propia tropa. Pero en la versión de Nippur el rey enferma y muere en su palacio. El texto está dañado y es un poema. <b>No se puede afirmar con seguridad.</b></p>
+</div>
+<p>En el más allá, el rey ofrece regalos a los dioses del inframundo y se sienta a juzgar a los muertos junto a Gilgamesh. Después recuerda la muralla sin acabar, a su esposa y a los hijos que no verá crecer. Inanna reprocha a los dioses mayores que hayan roto su palabra.</p>
+</section>
+<section class="hoja" data-blk="La persona">
+<span class="hb">La persona</span>
+<h2 id="el-rey-albanil">El rey albañil</h2>
+<p>Las figuras de fundación lo representan con la cesta de ladrillos en la cabeza, como a <a href="#doc-ur-nanshe">Ur-Nanshe</a> cuatro siglos antes. En la estela hace una libación ante un dios sentado. Es la imagen que quiso dejar: alguien que sirve y construye.</p>
+<figure class="ia" id="sumer-39" data-diseno="12 C · Religión · rituales" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Libación de Ur-Nammu ante Nanna"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-39-1600.webp" srcset="img/civ/sumer/sumer-39-640.webp 640w, img/civ/sumer/sumer-39-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Libación de Ur-Nammu ante Nanna. Ur-Nammu ofrece una libación ante el dios luna Nanna."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Libación de Ur-Nammu ante Nanna"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-39-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>Libación de Ur-Nammu ante Nanna</b>. Ur-Nammu ofrece una libación ante el dios luna Nanna.<span class="ia-fu">Fuentes: Estela atribuida a Ur-Nammu (Penn Museum).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="Su huella">
+<span class="hb">Su huella</span>
+<h2 id="las-leyes">Las leyes</h2>
+<p>La colección se conoce por copias posteriores y por un cilindro de la época. Se reconstruyen unas 57 leyes, de las que se leen bien algo más de la mitad. El prólogo promete que el huérfano no quedará en manos del rico ni la viuda en manos del poderoso.</p>
+<table class="sm-tab"><thead><tr><th>Caso</th><th>Pena</th></tr></thead><tbody><tr><td>Homicidio</td><td>Muerte</td></tr><tr><td>Sacar un ojo</td><td>Media mina de plata</td></tr><tr><td>Romper un diente</td><td>2 siclos de plata</td></tr><tr><td>Falso testimonio</td><td>15 siclos de plata</td></tr><tr><td>Divorcio de la primera esposa</td><td>1 mina de plata para ella</td></tr></tbody></table>
+<p class="nota">Una mina son unos 500 gramos y un siclo, unos 8. Las multas no significan igualdad: la ley distinguía entre libres y esclavos.</p>
+<div class="box"><h4>¿Son realmente suyas?</h4>
+<p>El prólogo nombra a Ur-Nammu, pero Samuel Noah Kramer defendió en 1983 que las promulgó Shulgi. Otros mantienen la atribución tradicional. No está resuelto.</p>
+</div>
+<h2 id="mito-y-realidad">Mito y realidad</h2>
+<ul><li><b>«Escribió el primer código de leyes.»</b> Es la colección más antigua conservada. Pudo haber otras, y no era un código completo como los modernos.</li><li><b>«Fue divinizado.»</b> Su hijo sí lo fue en vida. En su caso no parece que ocurriera.</li></ul>
+</section>
+<section class="hoja" data-blk="Cierre">
+<span class="hb">Cierre</span>
+<h2 id="legado">Legado</h2>
+<p>Dejó un modelo de rey que duró siglos: constructor, justo y protector de los débiles, al menos sobre el barro. Y dejó un heredero que supo convertir un reino recién unido en un estado.</p>
+<h2 id="donde-verlo-hoy">Dónde verlo hoy</h2>
+<ul><li><b>Ur, Irak:</b> el zigurat, con ladrillos que llevan su nombre.</li><li><b>Museo Penn, Filadelfia:</b> la estela atribuida a él.</li><li><b>Museos Arqueológicos de Estambul y Museo de Irak:</b> tablillas con las leyes.</li></ul>
+<figure class="ia" id="sumer-43" data-diseno="13 G · Inventos · escritura" style="--ar:1.5000"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Ladrillo inscrito de Ur-Namma"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-43-1600.webp" srcset="img/civ/sumer/sumer-43-640.webp 640w, img/civ/sumer/sumer-43-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="1920" height="1280" loading="lazy" decoding="async" alt="Ladrillo inscrito de Ur-Namma. Ladrillo con la inscripción de Ur-Nammu para el templo de Nanna."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Ladrillo inscrito de Ur-Namma"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-43-1600.webp" width="1920" height="1280" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 4.</span><b>Ladrillo inscrito de Ur-Namma</b>. Ladrillo con la inscripción de Ur-Nammu para el templo de Nanna.<ol class="ia-tr"><li><i>{d}nanna</i>: Para Nanna,</li><li><i>lugal-a-ni</i>: su señor,</li><li><i>ur-{d}namma</i>: Ur-Namma,</li><li><i>lugal uri5{ki}-ma-ke4</i>: rey de Ur,</li><li><i>e2-a-ni</i>: su templo</li><li><i>mu-na-du3</i>: le construyó;</li><li><i>bad3 uri5{ki}-ma</i>: la muralla de Ur</li><li><i>mu-na-du3</i>: le construyó.</li></ol><span class="ia-fu">Fuentes: Frayne, RIME 3/2.1.1.4; ladrillos BM 90009 (British Museum) y del Penn Museum.</span><span class="ia-av">Reconstrucción generada con IA a partir de fuentes bien documentadas.</span><span class="ia-ri">Los signos se reproducen con la tipografía cuneiforme estándar de Unicode: el texto es el auténtico, pero la forma de cada signo no copia exactamente la del ladrillo.</span></figcaption></figure>
+<h2 id="glosario">Glosario</h2>
+<ul><li><b>Figura de fundación:</b> estatuilla enterrada en los cimientos de un edificio.</li><li><b>Libación:</b> ofrenda de un líquido vertido ante un dios.</li><li><b>Siclo y mina:</b> unidades de peso usadas para pagar en plata.</li></ul>
+<h2 id="documentos-relacionados">Documentos relacionados</h2>
+<p><a href="#doc-iii-dinastia-de-ur">III dinastía de Ur</a> · <a href="#doc-shulgi">Shulgi</a> · <a href="#doc-utu-hengal">Utu-hegal</a> · <a href="#doc-construccion-del-zigurat-de-ur">Construcción del zigurat</a> · <a href="#doc-codigo-de-ur-nammu">Código de Ur-Nammu</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<h2 id="fuentes">Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>La muerte de Ur-Namma</i> (2.4.1.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés, «Ur-Nammu» y «Code of Ur-Nammu», para los nombres de año, las leyes y el debate sobre su autor.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Roth, M. T. <i>Law Collections from Mesopotamia and Asia Minor</i>, 1995.</li><li>Frayne, D. <i>Ur III Period (2112–2004 BC)</i>. RIME 3/2, 1997.</li><li>Kramer, S. N. Artículo de 1983 sobre la autoría de las leyes.</li></ul>
+</section>

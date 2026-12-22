@@ -1,0 +1,104 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Apertura">
+<span class="hb">Apertura</span>
+<h2 id="ficha-rapida">Ficha rápida</h2>
+<p class="sm-lead">En Mari, a unos ochocientos kilómetros de Ur, apareció una jarra llena de objetos preciosos. Dentro había una cuenta de lapislázuli con unas pocas líneas de escritura. Gracias a ella sabemos quién fue el padre de Mesannepada. Así se reconstruye esta época: con un nombre aquí y otro a semanas de camino.</p>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Mesannepada, «el joven elegido por An»</dd><dt>Época</dt><dd>c. 2550 – 2525 a. C., fechas aproximadas</dd><dt>Cargo</dt><dd>Rey de Ur, con el título de rey de Kish</dd><dt>Padre</dt><dd>Meskalamdug</dd><dt>Hijos</dt><dd>A-annepada y Meskiagnun</dd><dt>Reinado</dt><dd>80 años según la Lista real, cifra inverosímil</dd><dt>Se le recuerda por</dt><dd>Ser el primer rey de Ur en la Lista real</dd></dl></div>
+<h2 id="en-pocas-palabras">En pocas palabras</h2>
+<p>Gobernó una ciudad inmensamente rica, en la misma época de las grandes tumbas. Usó el título de «rey de Kish», reservado a quienes pretendían mandar sobre otras ciudades. No quedan relatos de sus hechos. Quedan su sello, obras de sus hijos y el recuerdo de que con él la realeza pasó de Uruk a Ur.</p>
+<h2 id="linea-de-su-vida">Línea de su vida</h2>
+<ol class="lt"><li><b>Antes de él</b>Su padre, Meskalamdug, es rey.</li><li><b>c. 2550 a. C.</b>Mesannepada gobierna Ur.</li><li><b>En su reinado</b>Adopta el título de rey de Kish.</li><li><b>Tradición posterior</b>Construye un santuario de Enlil en Nippur.</li><li><b>c. 2525 a. C.</b>Le siguen sus hijos A-annepada y Meskiagnun.</li></ol>
+</section>
+<section class="hoja" data-blk="Su mundo">
+<span class="hb">Su mundo</span>
+<h2 id="ur-entre-el-oro-y-el-mar">Ur entre el oro y el mar</h2>
+<p>Ur recibía por el golfo cobre, y de Oriente oro, cornalina y lapislázuli. Con ellos, sus artesanos hicieron cascos, puñales y liras. Uruk, Kish y Lagash eran vecinos y rivales.</p>
+<figure class="ia " id="foto-estandarte-paz" style="--ar:2.2822"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: El Estandarte de Ur, cara de la paz"><div class="ia-m"><img src="img/fotos/standard-of-ur-peace-side.jpg" width="1100" height="482" loading="lazy" decoding="async" alt="El Estandarte de Ur, cara de la paz"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="El Estandarte de Ur, cara de la paz"><div class="ia-m"><img src="img/fotos/standard-of-ur-peace-side.jpg" width="1100" height="482" loading="lazy" decoding="async" alt="El Estandarte de Ur, cara de la paz"></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>El Estandarte de Ur, cara de la paz</b>. Arriba, un banquete con música; abajo, animales y cargas que alguien trae. Concha, lapislázuli y piedra roja, c. 2600 – 2500 a. C. Museo Británico.<span class="ia-av ia-av-no">Fotografía real. Wikimedia Commons, dominio público.</span></figcaption></figure>
+<h2 id="como-lo-sabemos">Cómo lo sabemos</h2>
+<ul><li><b>Su sello,</b> conocido por la impresión hallada en Ur: «Mesannepada, rey de Kish».</li><li><b>La cuenta de Mari,</b> dedicada a un dios, que lo nombra hijo de Meskalamdug.</li><li><b>Las inscripciones de su hijo</b> en Tell al-Ubaid.</li><li><b>La Lista real y el texto de Tummal,</b> escritos siglos después.</li></ul>
+<p class="nota">Durante años se tradujo la cuenta como un regalo de Mesannepada a un rey de Mari. Hoy se entiende que era una ofrenda a un dios.</p>
+</section>
+<section class="hoja" data-blk="Su vida">
+<span class="hb">Su vida</span>
+<h2 id="hijo-de-rey">Hijo de rey</h2>
+<p>La cuenta llama rey de Ur a Mesannepada y rey de Kish a su padre, <a href="#doc-meskalamdug">Meskalamdug</a>. Es un nombre que también aparece en el cementerio de Ur, en objetos de una tumba con un casco de oro magnífico.</p>
+<figure class="ia " id="foto-casco-meskalamdug" style="--ar:1.0711"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Casco de oro de Meskalamdug"><div class="ia-m"><img src="img/fotos/meskalamdug-helmet-british-museum-electrotype-copy-original.jpg" width="1100" height="1027" loading="lazy" decoding="async" alt="Casco de oro de Meskalamdug"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Casco de oro de Meskalamdug"><div class="ia-m"><img src="img/fotos/meskalamdug-helmet-british-museum-electrotype-copy-original.jpg" width="1100" height="1027" loading="lazy" decoding="async" alt="Casco de oro de Meskalamdug"></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Casco de oro de Meskalamdug</b>. Copia del Museo Británico. El original, hallado en el Cementerio Real de Ur, está en el Museo de Irak.<span class="ia-av ia-av-no">Fotografía real. Gary Todd · Wikimedia Commons, CC0.</span></figcaption></figure>
+<div class="box"><h4>Se discute: ¿cuántos Meskalamdug hubo?</h4>
+<p>La tumba del casco, la PG 755, no tiene la forma ni los sacrificios de las tumbas reales. Puede ser la de un príncipe del mismo nombre, y no la del padre de Mesannepada.</p>
+</div>
+<h2 id="la-realeza-cambia-de-ciudad">La realeza cambia de ciudad</h2>
+<p>La Lista real cuenta que Uruk fue derrotada y que la realeza pasó a Ur, con Mesannepada como primer rey. La lista ordena en fila dinastías que en realidad convivieron, así que no prueba una conquista. Tampoco menciona a su padre ni a su hijo A-annepada, que sí fueron reyes.</p>
+<h2 id="rey-de-kish">Rey de Kish</h2>
+<p>El título ya no significaba solo gobernar esa ciudad del norte. Expresaba un poder superior. No sabemos si Mesannepada llegó a dominar Kish o si solo lo reclamaba.</p>
+<h2 id="los-hijos-constructores">Los hijos constructores</h2>
+<p>A-annepada levantó o renovó el templo de <a href="#doc-ninhursag-la-diosa-madre">Ninhursag</a> en Tell al-Ubaid, a pocos kilómetros de Ur. Allí se encontraron un gran relieve de cobre con un águila de cabeza de león entre dos ciervos y frisos con escenas de ordeño.</p>
+<figure class="ia est" id="sumer-foto-cono" style="--ar:0.3355"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Cono de fundación de Aannepada de Ur"><div class="ia-m"><img src="img/fotos/foundation-cone-of-a-annepada-for-inanna-british-museum-bm-9.jpg" width="369" height="1100" loading="lazy" decoding="async" alt="Cono de fundación de Aannepada de Ur"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Cono de fundación de Aannepada de Ur"><div class="ia-m"><img src="img/fotos/foundation-cone-of-a-annepada-for-inanna-british-museum-bm-9.jpg" width="369" height="1100" loading="lazy" decoding="async" alt="Cono de fundación de Aannepada de Ur"></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>Cono de fundación de Aannepada de Ur</b>. Inscripción del rey Aannepada de Ur dedicada a la diosa Inanna (c. 2450 a. C.). Estos conos se clavaban en los muros de los templos como testimonio de quién los había construido. Museo Británico.<span class="ia-av ia-av-no">Fotografía real. Gary Todd · Wikimedia Commons, CC0.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="La persona">
+<span class="hb">La persona</span>
+<h2 id="un-rey-sin-rostro">Un rey sin rostro</h2>
+<p>No hay ninguna imagen que se pueda identificar con él. Se ha sugerido que fue enterrado en una de las grandes tumbas, la PG 1232 o la PG 1237. Es una hipótesis: ninguna inscripción lo confirma.</p>
+</section>
+<section class="hoja" data-blk="Su huella">
+<span class="hb">Su huella</span>
+<h2 id="la-memoria-de-tummal">La memoria de Tummal</h2>
+<p>Un texto escolar enumera a los reyes que cuidaron el santuario de Tummal, cerca de Nippur. Dice que Mesannepada construyó el Burshushua, el templo de Enlil, y que su hijo Meskiagnun hizo prosperar Tummal. Indica que siglos después se le recordaba como rey piadoso, no que la noticia sea exacta.</p>
+<h2 id="mito-y-realidad">Mito y realidad</h2>
+<ul><li><b>«Reinó ochenta años.»</b> La cifra pudo sumar su reinado y el de su hijo A-annepada.</li><li><b>«Es el mismo que Mesilim de Kish.»</b> Se propuso porque los dos fueron «rey de Kish». Hoy se rechaza.</li></ul>
+</section>
+<section class="hoja" data-blk="Cierre">
+<span class="hb">Cierre</span>
+<h2 id="legado">Legado</h2>
+<p>Es uno de los primeros reyes de Ur que podemos sacar de la leyenda con objetos de su tiempo. Con él, la Lista real y la arqueología empiezan a hablar de las mismas personas.</p>
+<h2 id="donde-verlo-hoy">Dónde verlo hoy</h2>
+<ul><li><b>Museo Nacional de Damasco, Siria:</b> el tesoro hallado en Mari.</li><li><b>Museo Británico, Londres:</b> relieve de cobre y piezas del templo de Tell al-Ubaid.</li></ul>
+<h2 id="glosario">Glosario</h2>
+<ul><li><b>Lapislázuli:</b> piedra azul traída de las montañas del actual Afganistán.</li><li><b>Lista real sumeria:</b> relación de ciudades y reyes, mezcla de historia y leyenda.</li><li><b>PG:</b> siglas en inglés de «tumba privada», usadas por Woolley para numerar los enterramientos.</li></ul>
+<h2 id="documentos-relacionados">Documentos relacionados</h2>
+<p><a href="#doc-ur">Ur</a> · <a href="#doc-meskalamdug">Meskalamdug</a> · <a href="#doc-primera-dinastia-de-uruk">Primera dinastía de Uruk</a> · <a href="#doc-cementerio-real-de-ur">Cementerio Real de Ur</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<h2 id="fuentes">Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Lista real sumeria</i> (2.1.1) e <i>Historia de Tummal</i> (2.1.3). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés, «Mesannepada», «Meskalamdug» y «Royal Cemetery at Ur».</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Frayne, D. <i>Presargonic Period (2700–2350 BC)</i>. RIME 1, 2008.</li><li>Woolley, C. L. <i>Ur Excavations II: The Royal Cemetery</i>, 1934.</li></ul>
+</section>
