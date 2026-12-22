@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 9.8899,
-   "imagenes": 141
+   "usd": 9.9364,
+   "imagenes": 142
   }
  },
  "historial": [
@@ -2943,6 +2943,29 @@
      "text_tokens": 0
     },
     "total_tokens": 3299
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": true,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-22T15:44:21Z",
+   "perfil": "esc_politica",
+   "id": "mensajeros-en-la-etapa",
+   "usd": 0.0465,
+   "usage": {
+    "input_tokens": 815,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 815
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2228
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
