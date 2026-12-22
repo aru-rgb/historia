@@ -923,6 +923,7 @@ footer .frase .fat{font-style:italic;opacity:.85}
 <script src="niveles/niveles.js"></script>
 <link rel="stylesheet" href="logros/logros.css">
 <script src="logros/logros.js"></script>
+<script src="cuenta/cuenta.js"></script>
 <link rel="stylesheet" href="lotuyo/lotuyo.css">
 <script src="lotuyo/lotuyo.js"></script>
 <link rel="stylesheet" href="campana/campana.css">
@@ -2508,6 +2509,7 @@ async function setupPdf(it){
   try{PDFS||=await fetch("docs/pdf.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{})}catch(_){PDFS=null;return}
   const b=document.getElementById("pdf"),f=PDFS[it.id];if(!b||!f||!location.hash.startsWith("#doc-"+it.id))return;
   b.hidden=false;b.setAttribute("aria-haspopup","dialog");b.onclick=()=>pdfAviso(f);
+  if(Cuenta.activa)Cuenta.pdf(it.id).then(d=>{b.onclick=d}).catch(()=>{});
 }
 function pdfAviso(f){
   let d=document.getElementById("pdfav");

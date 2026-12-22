@@ -2,7 +2,7 @@
 
 Puntos 27 y 28 del plan (prioridad 7). `logros.js` tiene las reglas, el guardado, las insignias y las pantallas: `#lotuyo/objetivos`, `#lotuyo/logros` y el resumen de `#lotuyo`.
 
-**Se guarda en el navegador** (`historia-logros`), porque las cuentas están aplazadas. Validarlo en servidor (punto 29) sigue pendiente.
+**Se guarda en el navegador** (`historia-logros`) y, cuando haya sesión, también en la cuenta (`servidor/LEEME.md`). Validarlo en servidor (punto 29) sigue pendiente.
 
 ## Cómo se entera de lo que pasa
 

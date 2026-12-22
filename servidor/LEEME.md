@@ -1,45 +1,43 @@
 # Cuentas, permisos y contenido reservado
 
-Preparado el 22-12-2026 (prioridad 5 del plan: puntos 17, 18, 19 y 29). **Nada de esto está en marcha**: Adrià tiene que elegir el servicio y abrir la cuenta a su nombre. La web publicada no carga nada de esta carpeta.
+Puntos 17, 18, 19 y 29 del plan. El servicio es Supabase, en su plan gratis. **Mientras `google` y `correo` estén en `false` en `CONFIG` (`cuenta/cuenta.js`), la web funciona sin cuentas** y no enseña ningún botón de registro.
 
-Está hecho para Supabase (opción recomendada). La web sigue en GitHub Pages; el servicio guarda las cuentas, los datos de cada usuario y los textos y PDF reservados. Si se elige otro servicio con PostgreSQL, cambian solo `auth` y `storage`. Con Firebase habría que rehacer la base de datos.
+La web sigue en GitHub Pages. Supabase guarda las cuentas, el progreso de cada usuario y los archivos reservados.
 
 ## Qué hay
 
-- `migraciones/0001_cuentas.sql`: tablas, permisos y funciones.
-- `pruebas/probar.sh`: las prueba en un PostgreSQL de usar y tirar, haciéndose pasar por visitantes y usuarios. Hay que pasarla tras cualquier cambio. `entorno.sql` imita a Supabase: falta repetir lo esencial en el servicio real.
-- `ventana/`: ventana de registro, entrada y recuperación. `node servidor/pruebas/ventana.js` la prueba con un servicio de mentira.
+- `servidor/migraciones/0001_cuentas.sql`: tablas, permisos y funciones.
+- `servidor/pruebas/probar.sh`: prueba los permisos en un PostgreSQL de usar y tirar, haciéndose pasar por visitantes y usuarios. Hay que pasarla tras cualquier cambio.
+- `servidor/pruebas/completa.js`: abre la web en un navegador contra el programa de sesiones de Supabase (`supabase/auth`) y un PostgreSQL de verdad. Cómo prepararlo, en su cabecera. La API y el almacén los imita la propia prueba: lo esencial se repite en el proyecto real.
+- `cuenta/cuenta.js`: conexión, sesión y sincronización. `cuenta/acceso.js`: ventana de registro y entrada; se carga al abrirla. `cuenta/vendor/`: biblioteca oficial de Supabase, sin modificar.
 
 ## Cómo se protege
 
-- Los textos y los PDF reservados van al almacén privado `reservado`. Solo los abre quien pasa `es_registrado()`: correo confirmado, términos vigentes aceptados y cuenta sin bloquear. Además, el documento tiene que estar `publicado` en `documentos`.
-- Nunca se suben a este repositorio, que es público, tampoco en ramas. La clave de servicio (`service_role`) tampoco puede estar aquí ni en la web.
+- Los archivos reservados van al almacén privado `reservado`. Solo los abre quien pasa `es_registrado()`: correo confirmado, términos vigentes aceptados y cuenta sin bloquear. Además, tienen que estar `publicado` en `documentos`.
+- Nunca se suben a este repositorio, que es público, tampoco en ramas. La clave secreta (`service_role`) tampoco puede estar aquí ni en la web: solo la pública (`publishable`).
 - Cada usuario ve y cambia solo lo suyo. Los perfiles son privados.
-- Las lecturas las dice el navegador: sirven para seguir leyendo, no para dar experiencia.
+- **Lo que no protege**: la experiencia, los logros y las partidas los calcula el navegador y la cuenta solo los guarda. Quien sepa puede falsear los suyos. No deben dar acceso a nada hasta que los valide el servidor (punto 29).
 
-## Dónde va lo que hoy está en el navegador
+## Cómo se guarda el progreso
 
-`Datos` (`lotuyo/lotuyo.js`) y `Marcas` (`lector/lector.js`) son los únicos que leen y escriben. Al entrar por primera vez desde un navegador se llama a `sumar_copia(LoTuyo.Datos.copia())`, que no duplica.
+Todo lo de `LoTuyo.Datos.copia()` va junto en `progreso.datos`, con un número de versión. `guardar_progreso` rechaza con `otra-version` lo que venga de una copia antigua; entonces la web junta las dos y vuelve a probar.
 
-| Navegador | Tabla |
-|---|---|
-| `historia-favoritos` | `favoritos` |
-| `historia-colecciones` | `colecciones`, `coleccion_docs` |
-| `historia-lectura`, `historia-historial` | `lecturas` |
-| `historia-quienes` | No se traslada: los puntos no se pueden comprobar |
-| `historia-campanas` | No se traslada: una partida jugada sin servidor no se puede comprobar. Las campañas con recompensa se jugarán en el servidor, que elegirá las preguntas y guardará cada respuesta |
-| `historia-logros` | Como la experiencia: los logros y objetivos los tendrá que comprobar el servidor |
-| `historia-xp`, `historia-xp-lectura` | Por decidir. Lo ganado sin servidor no se puede comprobar: lo prudente es empezar de cero |
+- Lecturas, experiencia y logros se suman sin duplicar. Favoritos y colecciones se comparan con lo último guardado, para que borrar en un dispositivo borre en los demás.
+- El orden lo manda el servidor. Si cada dispositivo pusiera el suyo, se reescribirían sin parar.
+- Al entrar por primera vez, lo que había en el navegador pasa a la cuenta. Al salir se borra del navegador, después de comprobar que está guardado.
+- **Un dato nuevo** solo se guarda en la cuenta si entra en `Datos.copia()` y `Datos.sumar()`.
 
-## Al elegir el servicio
+## Hecho en Supabase (22-12-2026)
 
-1. Adrià crea la cuenta y un proyecto en la Unión Europea, y activa Google como forma de entrar.
-2. Aplicar la migración. Exigir correo confirmado y contraseñas de 10 caracteres, activar el captcha y dejar solo la dirección de la web como destino permitido.
-3. Correo de salida propio: el de Supabase solo escribe al equipo del proyecto, 2 mensajes por hora. Hace falta un dominio.
-4. Escribir el servicio que espera `Acceso.iniciar`, llevar `ventana/` a la web y conectar `pdfAviso`, los documentos de las enciclopedias, los favoritos y «Lo tuyo».
-5. Escribir los términos y la política de privacidad (`#terminos`, `#privacidad`). Necesitan un responsable y un correo de contacto, y que Adrià los apruebe.
-6. Repetir las pruebas de permisos en el proyecto real, con un enlace directo a un archivo reservado.
+Proyecto `historia` (`faspdxxjnvfksvxngpqg`), en París, plan gratis. Migración aplicada, 76 PDF en `reservado` y sus filas en `documentos`. Allí mismo se probó, con un usuario de prueba ya borrado: registro sin términos, guardado, dos dispositivos, descarga desde el botón, caducidad del enlace, enlace directo de un visitante y borrado de la cuenta.
 
-## Fuera de aquí
+- **PDF nuevos o cambiados**: hay que subirlos también aquí (`funciones/subir-reservado.ts`). Los documentos militares y políticos no están subidos.
+- **Una migración nueva** va en `migraciones/` y se aplica igual en el proyecto.
 
-La experiencia, los niveles y el rango del fundador (prioridad 6) irán en una migración aparte: un registro de movimientos que solo escriban funciones del servidor, con una clave única por recompensa. No añadir nivel ni rango a `perfiles`. Las reglas ya están escritas y probadas en el navegador: `niveles/LEEME.md`.
+## Para abrirlo
+
+1. En Supabase, «Authentication» → «URL Configuration»: `https://aru-rgb.github.io/historia/` como «Site URL» y como única dirección de vuelta.
+2. Google como forma de entrar: cliente de Google Cloud con vuelta a `https://faspdxxjnvfksvxngpqg.supabase.co/auth/v1/callback`. El secreto se escribe solo en Supabase.
+3. Apagar el registro con correo en Supabase. Para abrirlo hacen falta un dominio, un servicio de envío y un captcha: el correo de Supabase solo escribe al equipo del proyecto. Entonces, contraseñas de 10 caracteres.
+4. `cuenta/terminos.html` y `cuenta/privacidad.html`, aprobados por Adrià. Sin ellos no se abre el registro. Al cambiarlos hay que subir la versión en `privado.ajustes`, `cuenta.js` y `acceso.js`.
+5. Poner `google: true` en `CONFIG` y probar una entrada real con Google.

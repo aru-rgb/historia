@@ -41,7 +41,7 @@ function unir(a, b) {
   Object.entries(b.l).forEach(([id, t]) => { a.l[id] = Math.min(a.l[id] || Infinity, t); });
   a.f = [...new Set([...a.f, ...b.f])].sort((x, y) => x - y).slice(0, 100);
   if (a.s && b.s && a.s.s === b.s.s) {
-    const x = a.s.c, y = b.s.c; if (cuanto(y) > cuanto(x)) a.s.o = b.s.o;
+    const x = a.s.c, y = b.s.c; const o = JSON.stringify; if (cuanto(y) > cuanto(x) || cuanto(y) === cuanto(x) && o(b.s.o) < o(a.s.o)) a.s.o = b.s.o;   // a igualdad, siempre los mismos en los dos dispositivos
     ["d", "b", "g"].forEach(k => { x[k] = [...new Set([...x[k], ...y[k]])]; }); ["a", "p", "f"].forEach(k => { x[k] = Math.max(x[k], y[k]); });
   } else if (b.s && (!a.s || b.s.s > a.s.s)) a.s = b.s;
   return a;
@@ -225,7 +225,7 @@ function objetivos() {
   return `<div class="ob-c"><div><h2>Objetivos de esta semana</h2><p>Se renuevan cada lunes a las 00:00, hora de Madrid.</p></div><p class="ob-t"><b data-queda>${queda()}</b><span>${frase("# de @ XP ganados", ganado, max)}</span></p></div>
   <ol class="ob-l">${e.L.map((x, i) => { const K = TIPOS[x.k], a = !x.hecho && K.a(x.x); return `<li class="n${i + 1}${x.hecho ? " si" : ""}"><p class="ob-d"><b>${x.dif}</b><span data-noi18n>+${x.xp} XP</span></p><div><h3>${K.t(x.n, x.x)}</h3><p>${K.q}</p>${barra(x.v, x.n, "Progreso del objetivo")}<p class="ob-e"><b data-noi18n>${x.v} / ${x.n}</b><span>${x.hecho ? "✓ " : ""}<span>${x.hecho ? "Completado" : x.v ? "En curso" : "Sin empezar"}</span></span>${a ? `<a href="${a[0]}">${a[1]}</a>` : ""}</p></div></li>`; }).join("")}</ol>
   <div class="ob-x${e.todo ? " si" : ""}">${puntos(e)}<div><h3>Completar los cuatro</h3><p>${e.todo ? "Bonificación conseguida." : frase("Llevas # de 4.", e.hechos)}</p></div><b data-noi18n>+${TODO} XP</b></div>
-  <ul class="nv-n"><li>Cada objetivo da su experiencia una sola vez, en cuanto lo completas.</li><li>Si no los terminas no pierdes nada, y lo ganado se conserva al cambiar de semana.</li><li>Se eligen entre lo que hay publicado y lo que aún no has hecho.</li></ul><p class="bsub">${GUARDADO}</p>`;
+  <ul class="nv-n"><li>Cada objetivo da su experiencia una sola vez, en cuanto lo completas.</li><li>Si no los terminas no pierdes nada, y lo ganado se conserva al cambiar de semana.</li><li>Se eligen entre lo que hay publicado y lo que aún no has hecho.</li></ul><p class="bsub">${window.Cuenta.nota(GUARDADO)}</p>`;
 }
 const dia = t => new Date(t).toLocaleDateString(document.documentElement.lang || "es", {day: "numeric", month: "long", year: "numeric"});
 function pagina() {
@@ -235,7 +235,7 @@ function pagina() {
   const ficha = ({L, m, h, t, v}) => `<li class="${t ? "si" : "no"} k-${L.clase}">${insignia(L, 104, !t)}<div><p class="lo-k">${CLASES[L.clase][0]}</p><h3>${L.n}</h3><p>${L.x}</p><p class="lo-r"><span>Requisito:</span> <span>${L.r}</span></p>${t ? `<p class="lo-f"><span>✓ </span><span>Conseguido el</span> <time data-noi18n>${esc(dia(t))}</time></p>` : `${barra(v, m, "Progreso del logro")}<p class="lo-f"><b data-noi18n>${v} / ${m}</b> <span>Pendiente</span></p>${h < m ? `<p class="lo-h"><span>Por ahora hay</span> <b data-noi18n>${h}</b> <span>${L.que}</span></p>` : ""}`}</div></li>`;
   const orden = si.sort((a, b) => !!b.t - !!a.t);
   return `<div class="ob-c"><div><h2>Logros</h2><p>Cada uno se consigue una sola vez y es para siempre. Son independientes de tu rango y no dan experiencia.</p></div><p class="ob-t"><b data-noi18n>${si.filter(x => x.t).length} / ${si.length}</b><span>conseguidos</span></p></div>
-  <ul class="lo-g">${orden.map(ficha).join("")}</ul>${no.length ? `<h2 class="ty-h">Más adelante</h2><p class="bsub">Todavía no hay contenido suficiente para conseguirlos. Lo que hagas ya va contando.</p><ul class="lo-g">${no.map(ficha).join("")}</ul>` : ""}<p class="bsub">${GUARDADO}</p>`;
+  <ul class="lo-g">${orden.map(ficha).join("")}</ul>${no.length ? `<h2 class="ty-h">Más adelante</h2><p class="bsub">Todavía no hay contenido suficiente para conseguirlos. Lo que hagas ya va contando.</p><ul class="lo-g">${no.map(ficha).join("")}</ul>` : ""}<p class="bsub">${window.Cuenta.nota(GUARDADO)}</p>`;
 }
 /* resumen de «Tu espacio» */
 function resumen() {

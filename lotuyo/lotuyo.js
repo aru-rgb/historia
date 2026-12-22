@@ -1,6 +1,5 @@
 /* «Lo tuyo» (#lotuyo): resumen, historial de lectura, colecciones, progreso y datos. Punto 19 del plan.
-   Sin cuentas todavía: todo está en este navegador y pasa por Datos. Cuando haya servidor, solo cambia Datos
-   (servidor/LEEME.md dice a qué tabla va cada cosa). Las campañas las guarda y comprueba campana/campana.js, y el nivel y la experiencia, niveles/niveles.js. Los logros y los objetivos semanales, logros/logros.js. */
+   Todo está en este navegador y pasa por Datos. Con cuenta, cuenta/cuenta.js guarda además Datos.copia() en el servidor. Las campañas las guarda y comprueba campana/campana.js, y el nivel y la experiencia, niveles/niveles.js. Los logros y los objetivos semanales, logros/logros.js. */
 (function () {
 "use strict";
 const CLAVES = {favoritos: "historia-favoritos", colecciones: "historia-colecciones", lecturas: "historia-lectura", historial: "historia-historial", juego: "historia-quienes", campanas: "historia-campanas", xp: "historia-xp", xplectura: "historia-xp-lectura", logros: "historia-logros"};
@@ -113,7 +112,7 @@ function pagina(h, X) {
       return `<p class="bsub">Cuántos documentos publicados de cada civilización has leído enteros. Al publicarse más, se suman aquí.</p><div class="sg" id="tyciv"></div><p><a class="ty-m" href="#progreso">Ver cuánto hay escrito de la colección →</a></p><h2 class="ty-h">Campañas</h2><div class="sg" id="tycamp"></div>`;
     },
     datos() {
-      return `<p class="bsub">Aún no hay cuentas. Tu historial, tus favoritos y tus colecciones se guardan solo en este navegador y nadie más los ve. Si borras los datos del navegador, se pierden.</p>
+      return `<p class="bsub">${window.Cuenta.texto("Aún no hay cuentas. Tu historial, tus favoritos y tus colecciones se guardan solo en este navegador y nadie más los ve. Si borras los datos del navegador, se pierden.")}</p>${window.Cuenta.panel()}
       <div class="ty-b"><h2 class="ty-h">Copia de seguridad</h2><p>Descarga un archivo con todo lo tuyo. Sirve para recuperarlo o para llevarlo a otro ordenador o al móvil.</p><button class="btn" id="tycopia">Descargar mi copia</button></div>
       <div class="ty-b"><h2 class="ty-h">Recuperar una copia</h2><p>Lo del archivo se suma a lo que ya tienes aquí. No se borra nada.</p><button class="btn ghost" id="tysube">Elegir el archivo</button><input type="file" id="tyarch" accept=".json,application/json" hidden></div>
       <div class="ty-b"><h2 class="ty-h">Borrar todo</h2><p>Elimina de este navegador el historial, los favoritos, las colecciones, las campañas, los récords de los juegos, el nivel, la experiencia, los logros y los objetivos de la semana. No se puede deshacer.</p><button class="btn ghost ty-r" id="tyborra" data-dos="¿Seguro? Borrar todo">Borrar todo lo mío</button></div><p class="ty-ok" role="status"></p>`;
@@ -138,7 +137,8 @@ function pagina(h, X) {
   $("#tycopia").onclick = () => { const a = document.createElement("a"), u = URL.createObjectURL(new Blob([JSON.stringify(Datos.copia(), null, 1)], {type: "application/json"})); a.href = u; a.download = `historia-copia-${new Date().toISOString().slice(0, 10)}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(u), 2000); };
   $("#tysube").onclick = () => $("#tyarch").click();
   $("#tyarch").onchange = async e => { const f = e.target.files[0]; if (!f) return; let ok = false; try { ok = f.size < MB && Datos.sumar(JSON.parse(await f.text())); } catch (_) {} e.target.value = ""; aviso(".ty-ok", ok ? "Copia recuperada." : "Ese archivo no es una copia de HISTORIA."); };
-  dos($("#tyborra"), () => { Datos.borrar(); otra(); aviso(".ty-ok", "Se ha borrado todo."); });
+  window.Cuenta.activar(app, dos);
+  dos($("#tyborra"), () => { Datos.borrar(); window.Cuenta.alBorrar(); otra(); aviso(".ty-ok", "Se ha borrado todo."); });
 }
 window.LoTuyo = {pagina, Datos, Colecciones: Col};
 })();
