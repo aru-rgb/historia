@@ -1,0 +1,115 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Ouverture">
+<span class="hb">Ouverture</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Fiche rapide</h2>
+<p class="sm-lead">Des chefs de bateliers qui gardent les barques, des fonctionnaires qui se font payer pour enterrer les morts, des puissants qui abattent le verger du pauvre. Vers 2350 av. J.-C., un roi sumérien fit écrire sur des cônes d’argile la liste des abus de sa ville et déclara qu’il y avait mis fin.</p>
+<div class="box"><dl class="sm-ficha"><dt>Nom</dt><dd>Urukagina. On lit aussi Uruinimgina et Irikagina : le signe central a plusieurs lectures possibles et les spécialistes ne s’accordent pas</dd><dt>Époque</dt><dd>v. 2350 – 2340 av. J.-C. dans la chronologie de cette bibliothèque ; v. 2316 – 2307 av. J.-C. dans celle de Sallaberger et Schrakamp</dd><dt>Durée</dt><dd>Environ 10 ans</dd><dt>Fonction</dt><dd><i>Ensi</i> (souverain) la première année ; <i>lugal</i> (roi) de Lagash à partir de la deuxième ; à la fin, « roi de Girsu »</dd><dt>Famille</dt><dd>Il ne dit pas de qui il est le fils. Son épouse fut Shasha (lue aussi Sagsag)</dd><dt>Avant lui</dt><dd>Lugalanda</dd><dt>Ensuite</dt><dd>Conquête de Lugalzagesi et, aussitôt après, de Sargon d’Akkad</dd><dt>On s’en souvient pour</dt><dd>Les textes appelés « réformes »</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">En quelques mots</h2>
+<p>Urukagina arriva au pouvoir à Lagash sans appartenir, que nous sachions, à la famille de son prédécesseur. Il se présenta comme l’homme choisi par le dieu Ningirsu pour rétablir l’ordre ancien. Il baissa des taxes, retira certains inspecteurs, remit des dettes et dit avoir protégé l’orphelin et la veuve. Pendant ce temps, <a href="#doc-lugalzagesi">Lugalzagesi</a> d’Umma resserrait l’étau. Après une dizaine d’années, les sanctuaires de Lagash brûlèrent.</p>
+<h2 data-es="Línea de su vida" id="linea-de-su-vida">Chronologie de sa vie</h2>
+<p class="nota">Les années sont celles de son règne, que l’on peut compter grâce aux tablettes administratives.</p>
+<ol class="lt"><li><b>Avant</b>Selon l’assyriologue Piotr Steinkeller, il occupait un haut commandement militaire sous Lugalanda.</li><li><b>An 1</b>Il gouverne avec le titre d’<i>ensi</i>.</li><li><b>An 2</b>Il se proclame roi (<i>lugal</i>). Le compte des années change.</li><li><b>An 3</b>Grandes funérailles pour Baranamtara, la veuve de Lugalanda.</li><li><b>Ans 4 – 5</b>Il cherche la reconnaissance de Nippur et reconstruit l’Antasura. La guerre avec Umma s’aggrave.</li><li><b>Vers l’an 7</b>Ses textes ne l’appellent plus roi de Lagash, mais roi de Girsu.</li><li><b>Fin</b>Lugalzagesi pille les temples du territoire. Nous ignorons comment et quand mourut Urukagina.</li></ol>
+</section>
+<section class="hoja" data-blk="Son monde">
+<span class="hb">Son monde</span>
+<h2 data-es="Una ciudad gobernada como una gran casa" id="una-ciudad-gobernada-como-una-gran-casa">Une ville gouvernée comme une grande maison</h2>
+<p>Dans la Lagash du XXIVe siècle av. J.-C., une part énorme de l’économie passait par quelques « maisons » : celle du souverain, celle de son épouse et celles des dieux. Chacune avait des champs, des troupeaux, des barques, des magasins et des centaines de personnes qui recevaient des rations d’orge. Nous connaissons très bien celle de l’épouse, appelée <i>é-mí</i>, « maison de la femme », car on a retrouvé ses archives.</p>
+<p>Les deux souverains précédents, Enentarzi et son fils Lugalanda, avaient concentré beaucoup de richesse. Enentarzi avait été administrateur du temple de Ningirsu avant de gouverner. L’épouse de Lugalanda, Baranamtara, dirigeait des terres et des ateliers et envoyait de la laine et de l’argent à Dilmun, dans le golfe, en échange de cuivre.</p>
+<h2 data-es="Cómo lo sabemos" id="como-lo-sabemos">Comment nous le savons</h2>
+<p>Il y a deux sortes de sources qui se corrigent mutuellement, et c’est une chance rare :</p>
+<ul><li><b>Les inscriptions</b>, qui disent ce que le roi voulait que l’on sache.</li><li><b>Les tablettes de comptes</b> de la maison de la reine, qui montrent ce qui se faisait vraiment.</li></ul>
+<p>Les « réformes » se conservent dans environ quatorze exemplaires fragmentaires d’au moins cinq versions, presque tous des cônes d’argile et un sur une tablette ovale de pierre. En 2025, on a publié trois nouveaux fragments trouvés à Girsu.</p>
+<figure class="ia" id="foto-cono-urukagina" style="--ar:1.3205"><details><summary aria-label="Agrandir l’image : Le texte des réformes, copié d’un cône d’argile" title="Agrandir l’image"><div class="ia-m"><img alt="Le texte des réformes, copié d’un cône d’argile" decoding="async" height="833" loading="lazy" src="img/fotos/cono-de-urukagina-copia.jpg" width="1100"/></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Le texte des réformes, copié d’un cône d’argile" class="ia-zv" role="dialog"><div class="ia-m"><img alt="Le texte des réformes, copié d’un cône d’argile" decoding="async" height="833" loading="lazy" src="img/fotos/cono-de-urukagina-copia.jpg" width="1100"/></div></div></details><figcaption><span class="ia-n">Figure 1.</span><b>Le texte des réformes, copié d’un cône d’argile</b>. Copie d’un cône portant les réformes d’Urukagina, publiée par l’équipe d’Ernest de Sarzec. Le texte fait le tour de la surface du cône. Original au Musée du Louvre, AO 3149.<span class="ia-av ia-av-no">Dessin de la publication de la fouille. Ernest de Sarzec · Wikimedia Commons, domaine public.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="Sa vie">
+<span class="hb">Sa vie</span>
+<h2 data-es="Un ascenso sin violencia aparente" id="un-ascenso-sin-violencia-aparente">Une ascension sans violence apparente</h2>
+<p>On a beaucoup répété qu’Urukagina renversa Lugalanda. Les tablettes racontent autre chose. Lugalanda vécut encore un temps sous le nouveau règne, et quand mourut sa veuve, Baranamtara, la nouvelle reine lui organisa d’immenses funérailles : Manuel Molina compte au moins 617 participants, dont 164 chanteurs de lamentations. Ce n’est pas ce que l’on fait avec la famille d’un tyran chassé.</p>
+<p>Ce fut peut-être une relève convenue, peut-être une prise de pouvoir déguisée. Nous ne le savons pas. Il est clair, en revanche, qu’il avait besoin de légitimité. Ses textes insistent sur le fait que Ningirsu le choisit « parmi la multitude » et lui donna la royauté.</p>
+<h2 data-es="Los abusos de «los días de antes»" id="los-abusos-de-los-dias-de-antes">Les abus des « jours d’avant »</h2>
+<p>Les cônes commencent par décrire ce qui allait mal. Ils n’attaquent pas la monarchie, mais des personnes en charge qui s’étaient habituées à percevoir :</p>
+<ul><li>Le responsable des bateliers gardait les barques, et d’autres chefs des ânes, des moutons et la pêche.</li><li>Les bergers devaient payer en argent pour certains moutons.</li><li>Les champs d’oignons et de concombres du souverain occupaient les meilleures terres des dieux, et les bœufs des temples les labouraient.</li><li>L’administrateur d’un temple entrait dans le jardin d’une mère pauvre, coupait des arbres et emportait les fruits.</li><li>Enterrer un mort coûtait très cher.</li><li>Les maisons du souverain, de son épouse et de ses enfants s’étendaient collées les unes aux autres, et il y avait des inspecteurs « jusqu’au bord de la mer ».</li></ul>
+<h2 data-es="Las medidas" id="las-medidas">Les mesures</h2>
+<table class="sm-tab"><thead><tr><th>Affaire</th><th>Avant</th><th>Ensuite</th></tr></thead><tbody><tr><td>Enterrement ordinaire : bière pour l’officiant</td><td>7 jarres</td><td>3 jarres</td></tr><tr><td>Enterrement ordinaire : pains</td><td>420</td><td>80</td></tr><tr><td>Enterrement dans les « roseaux d’Enki » : bière et pains</td><td>7 jarres et 420 pains</td><td>4 jarres et 240 pains</td></tr><tr><td>Divorce</td><td>Le souverain percevait 5 sicles d’argent et son vizir, 1</td><td>Le prélèvement est supprimé</td></tr><tr><td>Barques, troupeaux et pêche</td><td>Contrôlés par des chefs qui se les appropriaient</td><td>Ces chefs sont écartés</td></tr><tr><td>Maison du souverain, de la femme et des enfants</td><td>Au nom de la famille régnante</td><td>Au nom de Ningirsu, de la déesse Baba et de leur fils Shulshagana</td></tr><tr><td>Achat à l’inférieur</td><td>Le puissant pouvait faire pression sur lui</td><td>Si le propriétaire ne veut pas vendre, le puissant ne doit ni le frapper ni le forcer</td></tr></tbody></table>
+<p>En outre, il vida les prisons des personnes détenues pour dettes, pour fausses mesures ou pour vol, selon son texte. Et il résuma tout dans une phrase qui deviendrait célèbre : il fit un pacte avec Ningirsu pour que l’orphelin et la veuve ne soient pas livrés au puissant.</p>
+<p class="nota">Les quantités des enterrements proviennent de la traduction et du commentaire de Manuel Molina (1995).</p>
+<div class="box"><h4>On en débat : réformateur, restaurateur ou politique habile ?</h4>
+<p><b>Ce que l’on crut.</b> Au début du XXe siècle, Anton Deimel vit en Lagash une « cité-temple » où toute la terre appartenait aux dieux, et en Urukagina le roi qui la leur rendit.</p>
+<p><b>Ce que montrent les comptes.</b> La maison de la femme s’appela désormais « maison de Baba », mais la reine continua de la diriger, avec la même organisation. Le nom du propriétaire changea, non la gestion.</p>
+<p><b>Comment on le voit aujourd’hui.</b> Molina interprète les mesures comme une tentative de gagner l’appui des prêtres et de la population en pleine menace extérieure, et de freiner l’endettement qui ôtait la liberté à beaucoup. Les éditeurs des derniers fragments pensent que « réformes » est un mauvais nom et préfèrent parler de réajustement.</p>
+</div>
+<h2 data-es="¿Fue original?" id="fue-original">Fut-il original ?</h2>
+<p>Pas tout à fait. Un demi-siècle plus tôt, Enmetena avait déjà proclamé un « retour à la mère » (<i>amargi</i>), la libération de personnes retenues pour dettes. C’est la première apparition connue de ce mot, que l’on traduit d’ordinaire par « liberté ». Urukagina se mouvait dans une tradition : le bon souverain rétablit de temps en temps la justice que le passage des années abîme. Ce qui est nouveau, c’est le détail avec lequel il le raconte. L’analyse des textes relève de <a href="#doc-reformas-de-urukagina">Réformes d’Urukagina</a>.</p>
+<h2 data-es="La guerra que perdió" id="la-guerra-que-perdio">La guerre qu’il perdit</h2>
+<p>Umma disputait la frontière à Lagash depuis des générations. Avec Lugalzagesi, la dispute changea d’échelle, car il commandait aussi à Uruk. Lagash perdit peu à peu contacts et commerce, comme le montrent les archives. Un texte brisé décrit des combats près de la muraille de Girsu. Quand Urukagina cesse de s’appeler roi de Lagash et signe comme roi de Girsu, le titre lui-même raconte la défaite.</p>
+<p>La dernière nouvelle est la liste des temples brûlés. Elle n’a pas le ton d’un roi triomphant : elle accuse, proclame l’innocence du roi et laisse le châtiment aux dieux. L’histoire complète est dans <a href="#doc-guerra-entre-lagash-y-umma">Guerre entre Lagash et Umma</a>.</p>
+</section>
+<section class="hoja" data-blk="La personne">
+<span class="hb">La personne</span>
+<h2 data-es="Lo que se puede decir" id="lo-que-se-puede-decir">Ce que l’on peut dire</h2>
+<p>Il n’y a aucun portrait sûr. Ses textes montrent quelqu’un de préoccupé par les petites choses de la vie ordinaire : le prix d’un enterrement, un âne, un puits. Ils montrent aussi un souverain qui savait utiliser ces choses pour se défendre. Les deux lectures ne s’excluent pas.</p>
+<p>Son épouse Shasha dirigea la maison de Baba, qui augmenta son personnel et ses activités. Une statue d’elle recevait encore des offrandes des siècles plus tard, à l’époque de la IIIe dynastie d’Ur.</p>
+</section>
+<section class="hoja" data-blk="Sa trace">
+<span class="hb">Sa trace</span>
+<h2 data-es="Luces y sombras" id="luces-y-sombras">Ombres et lumières</h2>
+<table class="sm-tab"><thead><tr><th>En sa faveur</th><th>Contre lui</th></tr></thead><tbody><tr><td>Il baissa des taxes et poursuivit des appropriations précises</td><td>Nous n’avons pas de preuves que toutes les mesures aient été appliquées</td></tr><tr><td>Il reconnut par écrit que les faibles ont besoin de protection</td><td>Il maintint intacte la concentration des terres, désormais au nom des dieux</td></tr><tr><td>Il résista une dizaine d’années à un rival plus fort</td><td>Son règne finit en désastre</td></tr></tbody></table>
+<h2 data-es="Mito y realidad" id="mito-y-realidad">Mythe et réalité</h2>
+<ul><li><b>« Il écrivit le premier code de lois. »</b> Ce ne sont pas des lois avec cas et peines, mais un récit d’abus corrigés. Le plus ancien recueil de lois conservé est celui d’<a href="#doc-codigo-de-ur-nammu">Ur-Nammu</a>, postérieur d’environ deux siècles et demi.</li><li><b>« Ce fut un révolutionnaire qui renversa un tyran. »</b> Les comptes suggèrent une relève sans rupture visible.</li><li><b>« Il abolit le pouvoir des riches. »</b> Le texte lui-même le présente comme une restauration, non comme un changement social.</li></ul>
+</section>
+<section class="hoja" data-blk="Conclusion">
+<span class="hb">Conclusion</span>
+<h2 data-es="Legado" id="legado">Héritage</h2>
+<p>La protection de la veuve et de l’orphelin devint la devise du roi juste. Elle apparaît chez Gudea, dans le prologue des lois d’Ur-Nammu et, des siècles plus tard, dans le Code de Hammurabi. Nous ignorons si ces rois connaissaient Urukagina. Ce que démontrent ses cônes, c’est que l’idée était déjà écrite vers 2350 av. J.-C.</p>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">Où le voir aujourd’hui</h2>
+<ul><li><b>Musée du Louvre, Paris :</b> cônes portant le texte des réformes (AO 3149 et AO 3278) et la tablette du pillage (AO 4162).</li><li><b>Musées archéologiques d’Istanbul :</b> la version sur tablette ovale.</li></ul>
+<h2 data-es="Glosario" id="glosario">Glossaire</h2>
+<ul><li><b>Amargi :</b> littéralement, « retour à la mère ». Libération de dettes ou de servitude.</li><li><b>Baba :</b> déesse de Girsu, épouse de Ningirsu. Son nom se lit aussi Bau ou Babu.</li><li><b>É-mí :</b> « maison de la femme », la grande unité économique dirigée par l’épouse du souverain.</li><li><b>Sicle :</b> unité de poids d’environ 8 grammes, utilisée pour l’argent.</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Documents liés</h2>
+<p><a href="#doc-primera-dinastia-de-lagash">Première dynastie de Lagash</a> · <a href="#doc-lagash">Lagash</a> · <a href="#doc-lugalzagesi">Lugalzagesi</a> · <a href="#doc-guerra-entre-lagash-y-umma">Guerre entre Lagash et Umma</a> · <a href="#doc-reformas-de-urukagina">Réformes d’Urukagina</a> · <a href="#doc-codigo-de-ur-nammu">Code d’Ur-Nammu</a> · <a href="#arboles/lagash1">Arbre de la Ire dynastie de Lagash</a></p>
+<h2 data-es="Fuentes" id="fuentes">Sources</h2>
+<p><b>Consultées pour ce document</b></p>
+<ul><li>Molina, M. « Las “Reformas” de Urukagina ». Université de Murcie, 1995.</li><li>Maiocchi, M., Husain et Rey, S. « Three New IriKAgina “Reform” Fragments from Girsu ». <i>Archiv Orientální</i> 93, 2025, p. 469-484.</li><li>Cooper, J. S. <i>Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict</i>. Undena, 1983.</li><li>Sallaberger, W. et Schrakamp, I. (éd.). <i>History &amp; Philology</i>. ARCANE 3. Brepols, 2015.</li><li>Texte des réformes : CDLI, P431154 (RIME 1.09.09.01).</li><li>Wikipédia en anglais, « Urukagina », « Lugalanda », « Baranamtarra » et « Entemena », pour les données de famille, de commerce et les numéros d’inventaire.</li></ul>
+<p><b>Citées à travers les précédentes</b></p>
+<ul><li>Steinkeller, P. « Urukagina’s Rise to Power », 2022.</li><li>Frayne, D. <i>Presargonic Period (2700–2350 BC)</i>. RIME 1. University of Toronto Press, 2008.</li><li>Deimel, A. Études sur l’économie du temple sumérien, 1920 et 1931.</li></ul>
+</section>

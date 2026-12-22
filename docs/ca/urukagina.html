@@ -1,0 +1,115 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Obertura">
+<span class="hb">Obertura</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Fitxa ràpida</h2>
+<p class="sm-lead">Caps de barquers que es queden les barques, funcionaris que cobren per enterrar els morts, poderosos que talen l’hort del pobre. Cap al 2350 aC, un rei sumeri va fer escriure en cons d’argila la llista dels abusos de la seva ciutat i va declarar que hi havia posat fi.</p>
+<div class="box"><dl class="sm-ficha"><dt>Nom</dt><dd>Urukagina. També es llegeix Uruinimgina i Irikagina: el signe central té diverses lectures possibles i els especialistes no es posen d’acord</dd><dt>Època</dt><dd>c. 2350 – 2340 aC en la cronologia d’aquesta biblioteca; c. 2316 – 2307 aC en la de Sallaberger i Schrakamp</dd><dt>Durada</dt><dd>Uns 10 anys</dd><dt>Càrrec</dt><dd><i>Ensi</i> (governant) el primer any; <i>lugal</i> (rei) de Lagaix des del segon; al final, «rei de Girsu»</dd><dt>Família</dt><dd>No diu de qui és fill. La seva esposa va ser Xaxa (també llegida Sagsag)</dd><dt>Abans d’ell</dt><dd>Lugalanda</dd><dt>Després</dt><dd>Conquesta de Lugalzagesi i, de seguida, de Sargon d’Accad</dd><dt>Se’l recorda per</dt><dd>Els textos anomenats «reformes»</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">En poques paraules</h2>
+<p>Urukagina va arribar al poder a Lagaix sense pertànyer, que sapiguem, a la família del seu antecessor. Es va presentar com l’home elegit pel déu Ningirsu per restablir l’ordre antic. Va rebaixar taxes, va retirar certs inspectors, va perdonar deutes i va dir que havia protegit l’orfe i la vídua. Mentrestant, <a href="#doc-lugalzagesi">Lugalzagesi</a> d’Umma estrenyia el setge. Després d’uns deu anys, els santuaris de Lagaix van cremar.</p>
+<h2 data-es="Línea de su vida" id="linea-de-su-vida">Línia de la seva vida</h2>
+<p class="nota">Els anys són els del seu regnat, que es poden comptar gràcies a les tauletes administratives.</p>
+<ol class="lt"><li><b>Abans</b>Segons l’assiriòleg Piotr Steinkeller, ocupava un alt comandament militar amb Lugalanda.</li><li><b>Any 1</b>Governa amb el títol d’<i>ensi</i>.</li><li><b>Any 2</b>Es proclama rei (<i>lugal</i>). Canvia el compte dels anys.</li><li><b>Any 3</b>Grans funerals per Baranamtara, la vídua de Lugalanda.</li><li><b>Anys 4 – 5</b>Busca el reconeixement de Nippur i reconstrueix l’Antasura. La guerra amb Umma s’agreuja.</li><li><b>Cap a l’any 7</b>Els seus textos ja no l’anomenen rei de Lagaix, sinó rei de Girsu.</li><li><b>Final</b>Lugalzagesi saqueja els temples del territori. No sabem com ni quan va morir Urukagina.</li></ol>
+</section>
+<section class="hoja" data-blk="El seu món">
+<span class="hb">El seu món</span>
+<h2 data-es="Una ciudad gobernada como una gran casa" id="una-ciudad-gobernada-como-una-gran-casa">Una ciutat governada com una gran casa</h2>
+<p>A la Lagaix del segle XXIV aC, una part enorme de l’economia passava per unes poques «cases»: la del governant, la de la seva esposa i les dels déus. Cadascuna tenia camps, ramats, barques, magatzems i centenars de persones que rebien racions d’ordi. Coneixem molt bé la de l’esposa, anomenada <i>é-mí</i>, «casa de la dona», perquè se’n va trobar l’arxiu.</p>
+<p>Els dos governants anteriors, Enentarzi i el seu fill Lugalanda, havien concentrat molta riquesa. Enentarzi havia estat administrador del temple de Ningirsu abans de governar. L’esposa de Lugalanda, Baranamtara, dirigia terres i tallers i enviava llana i plata a Dilmun, al golf, a canvi de coure.</p>
+<h2 data-es="Cómo lo sabemos" id="como-lo-sabemos">Com ho sabem</h2>
+<p>Hi ha dues menes de fonts que es corregeixen mútuament, i això és una sort rara:</p>
+<ul><li><b>Les inscripcions</b>, que diuen el que el rei volia que se sabés.</li><li><b>Les tauletes de comptes</b> de la casa de la reina, que mostren el que es feia de debò.</li></ul>
+<p>Les «reformes» es conserven en uns catorze exemplars fragmentaris d’almenys cinc versions, gairebé tots cons d’argila i un en una tauleta ovalada de pedra. El 2025 es van publicar tres fragments nous trobats a Girsu.</p>
+<figure class="ia" id="foto-cono-urukagina" style="--ar:1.3205"><details><summary aria-label="Amplia la imatge: El text de les reformes, copiat d’un con d’argila" title="Amplia la imatge"><div class="ia-m"><img alt="El text de les reformes, copiat d’un con d’argila" decoding="async" height="833" loading="lazy" src="img/fotos/cono-de-urukagina-copia.jpg" width="1100"/></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="El text de les reformes, copiat d’un con d’argila" class="ia-zv" role="dialog"><div class="ia-m"><img alt="El text de les reformes, copiat d’un con d’argila" decoding="async" height="833" loading="lazy" src="img/fotos/cono-de-urukagina-copia.jpg" width="1100"/></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>El text de les reformes, copiat d’un con d’argila</b>. Còpia d’un con amb les reformes d’Urukagina, publicada per l’equip d’Ernest de Sarzec. El text fa la volta a la superfície del con. Original al Museu del Louvre, AO 3149.<span class="ia-av ia-av-no">Dibuix de la publicació de l’excavació. Ernest de Sarzec · Wikimedia Commons, domini públic.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="La seva vida">
+<span class="hb">La seva vida</span>
+<h2 data-es="Un ascenso sin violencia aparente" id="un-ascenso-sin-violencia-aparente">Un ascens sense violència aparent</h2>
+<p>S’ha repetit molt que Urukagina va enderrocar Lugalanda. Les tauletes expliquen una altra cosa. Lugalanda va continuar viu un temps durant el nou regnat, i quan va morir la seva vídua, Baranamtara, la nova reina li va organitzar uns funerals immensos: Manuel Molina hi compta almenys 617 participants, entre ells 164 cantors de lamentacions. No és el que es fa amb la família d’un tirà expulsat.</p>
+<p>Potser va ser un relleu pactat, potser una presa del poder dissimulada. No ho sabem. És clar, en canvi, que necessitava legitimitat. Els seus textos insisteixen que Ningirsu el va elegir «entre la multitud» i li va donar la reialesa.</p>
+<h2 data-es="Los abusos de «los días de antes»" id="los-abusos-de-los-dias-de-antes">Els abusos dels «dies d’abans»</h2>
+<p>Els cons comencen descrivint el que anava malament. No ataquen la monarquia, sinó persones amb càrrec que s’havien acostumat a cobrar:</p>
+<ul><li>L’encarregat dels barquers es quedava les barques, i altres caps, ases, ovelles i pesca.</li><li>Els pastors havien de pagar en plata per certes ovelles.</li><li>Els camps de cebes i cogombres del governant ocupaven les millors terres dels déus, i els bous dels temples els llauraven.</li><li>L’administrador d’un temple entrava a l’hort d’una mare pobra, tallava arbres i s’enduia la fruita.</li><li>Enterrar un mort sortia caríssim.</li><li>Les cases del governant, de la seva esposa i dels seus fills s’estenien enganxades les unes a les altres, i hi havia inspectors «fins a la vora del mar».</li></ul>
+<h2 data-es="Las medidas" id="las-medidas">Les mesures</h2>
+<table class="sm-tab"><thead><tr><th>Assumpte</th><th>Abans</th><th>Després</th></tr></thead><tbody><tr><td>Enterrament corrent: cervesa per a l’oficiant</td><td>7 gerres</td><td>3 gerres</td></tr><tr><td>Enterrament corrent: pans</td><td>420</td><td>80</td></tr><tr><td>Enterrament a les «canyes d’Enki»: cervesa i pans</td><td>7 gerres i 420 pans</td><td>4 gerres i 240 pans</td></tr><tr><td>Divorci</td><td>El governant cobrava 5 sicles de plata i el seu visir, 1</td><td>Se suprimeix el cobrament</td></tr><tr><td>Barques, ramats i pesca</td><td>Controlats per caps que se’ls apropiaven</td><td>S’aparten aquests caps</td></tr><tr><td>Casa del governant, de la dona i dels fills</td><td>A nom de la família regnant</td><td>A nom de Ningirsu, de la deessa Baba i del seu fill Xulxagana</td></tr><tr><td>Compra a l’inferior</td><td>El poderós podia pressionar-lo</td><td>Si l’amo no vol vendre, el poderós no l’ha de colpejar ni forçar</td></tr></tbody></table>
+<p>A més, va netejar les presons de persones tancades per deutes, per mesures falses o per robatori, segons el seu text. I ho va resumir tot en una frase que es faria famosa: va fer un pacte amb Ningirsu perquè l’orfe i la vídua no fossin lliurats al poderós.</p>
+<p class="nota">Les quantitats dels enterraments procedeixen de la traducció i comentari de Manuel Molina (1995).</p>
+<div class="box"><h4>Es discuteix: reformador, restaurador o polític hàbil?</h4>
+<p><b>El que es va creure.</b> A principis del segle XX, Anton Deimel va veure en Lagaix una «ciutat temple» en què tota la terra era dels déus, i en Urukagina el rei que els la va retornar.</p>
+<p><b>El que mostren els comptes.</b> La casa de la dona va passar a dir-se «casa de Baba», però la va continuar dirigint la reina, amb la mateixa organització. Va canviar el nom del propietari, no la gestió.</p>
+<p><b>Com es veu avui.</b> Molina interpreta les mesures com un intent de guanyar suport de sacerdots i població en plena amenaça exterior, i de frenar l’endeutament que treia la llibertat a molts. Els editors dels últims fragments creuen que «reformes» és un mal nom i prefereixen parlar de reajustament.</p>
+</div>
+<h2 data-es="¿Fue original?" id="fue-original">Va ser original?</h2>
+<p>No del tot. Mig segle abans, Enmetena ja havia proclamat una «tornada a la mare» (<i>amargi</i>), l’alliberament de persones retingudes per deutes. És la primera aparició coneguda d’aquesta paraula, que se sol traduir per «llibertat». Urukagina es movia dins d’una tradició: el bon governant restableix de tant en tant la justícia que el pas dels anys fa malbé. El que és nou és el detall amb què ho explica. L’anàlisi dels textos correspon a <a href="#doc-reformas-de-urukagina">Reformes d’Urukagina</a>.</p>
+<h2 data-es="La guerra que perdió" id="la-guerra-que-perdio">La guerra que va perdre</h2>
+<p>Feia generacions que Umma disputava la frontera amb Lagaix. Amb Lugalzagesi la disputa va canviar d’escala, perquè ell manava també a Uruk. Lagaix va anar perdent contactes i comerç, com mostren els arxius. Un text trencat descriu combats vora la muralla de Girsu. Quan Urukagina deixa d’anomenar-se rei de Lagaix i signa com a rei de Girsu, el mateix títol explica la derrota.</p>
+<p>L’última notícia és la llista de temples cremats. No té el to d’un rei triomfant: acusa, es declara innocent i deixa el càstig als déus. La història completa és a <a href="#doc-guerra-entre-lagash-y-umma">Guerra entre Lagaix i Umma</a>.</p>
+</section>
+<section class="hoja" data-blk="La persona">
+<span class="hb">La persona</span>
+<h2 data-es="Lo que se puede decir" id="lo-que-se-puede-decir">El que es pot dir</h2>
+<p>No hi ha cap retrat segur. Els seus textos mostren algú preocupat per les coses petites de la vida corrent: el preu d’un enterrament, un ase, un pou. També un governant que sabia fer servir aquestes coses per defensar-se. Les dues lectures no s’exclouen.</p>
+<p>La seva esposa Xaxa va dirigir la casa de Baba, que va ampliar el personal i les activitats. Una estàtua seva continuava rebent ofrenes segles després, en l’època de la III dinastia d’Ur.</p>
+</section>
+<section class="hoja" data-blk="La seva empremta">
+<span class="hb">La seva empremta</span>
+<h2 data-es="Luces y sombras" id="luces-y-sombras">Llums i ombres</h2>
+<table class="sm-tab"><thead><tr><th>A favor seu</th><th>En contra seu</th></tr></thead><tbody><tr><td>Va rebaixar taxes i va perseguir apropiacions concretes</td><td>No tenim proves que totes les mesures es complissin</td></tr><tr><td>Va reconèixer per escrit que els febles necessiten protecció</td><td>Va mantenir intacta la concentració de terres, ara a nom dels déus</td></tr><tr><td>Va resistir uns deu anys un rival més fort</td><td>El seu regnat va acabar en desastre</td></tr></tbody></table>
+<h2 data-es="Mito y realidad" id="mito-y-realidad">Mite i realitat</h2>
+<ul><li><b>«Va escriure el primer codi de lleis.»</b> No són lleis amb casos i penes, sinó un relat d’abusos corregits. La col·lecció de lleis més antiga conservada és la d’<a href="#doc-codigo-de-ur-nammu">Ur-Nammu</a>, uns dos segles i mig posterior.</li><li><b>«Va ser un revolucionari que va enderrocar un tirà.»</b> Els comptes apunten a un relleu sense ruptura visible.</li><li><b>«Va abolir el poder dels rics.»</b> El mateix text ho presenta com una restauració, no com un canvi social.</li></ul>
+</section>
+<section class="hoja" data-blk="Tancament">
+<span class="hb">Tancament</span>
+<h2 data-es="Legado" id="legado">Llegat</h2>
+<p>La protecció de la vídua i de l’orfe es va convertir en el lema del rei just. Apareix en Gudea, en el pròleg de les lleis d’Ur-Nammu i, segles més tard, en el Codi d’Hammurabi. No sabem si aquells reis coneixien Urukagina. El que demostren els seus cons és que la idea ja estava escrita cap al 2350 aC.</p>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">On veure-ho avui</h2>
+<ul><li><b>Museu del Louvre, París:</b> cons amb el text de les reformes (AO 3149 i AO 3278) i la tauleta del saqueig (AO 4162).</li><li><b>Museus Arqueològics d’Istanbul:</b> la versió sobre tauleta ovalada.</li></ul>
+<h2 data-es="Glosario" id="glosario">Glossari</h2>
+<ul><li><b>Amargi:</b> literalment, «tornada a la mare». Alliberament de deutes o de servitud.</li><li><b>Baba:</b> deessa de Girsu, esposa de Ningirsu. El seu nom es llegeix també Bau o Babu.</li><li><b>É-mí:</b> «casa de la dona», la gran unitat econòmica dirigida per l’esposa del governant.</li><li><b>Sicle:</b> unitat de pes d’uns 8 grams, usada per a la plata.</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Documents relacionats</h2>
+<p><a href="#doc-primera-dinastia-de-lagash">Primera dinastia de Lagaix</a> · <a href="#doc-lagash">Lagaix</a> · <a href="#doc-lugalzagesi">Lugalzagesi</a> · <a href="#doc-guerra-entre-lagash-y-umma">Guerra entre Lagaix i Umma</a> · <a href="#doc-reformas-de-urukagina">Reformes d’Urukagina</a> · <a href="#doc-codigo-de-ur-nammu">Codi d’Ur-Nammu</a> · <a href="#arboles/lagash1">Arbre de la I dinastia de Lagaix</a></p>
+<h2 data-es="Fuentes" id="fuentes">Fonts</h2>
+<p><b>Consultades per a aquest document</b></p>
+<ul><li>Molina, M. «Las “Reformas” de Urukagina». Universitat de Múrcia, 1995.</li><li>Maiocchi, M., Husain i Rey, S. «Three New IriKAgina “Reform” Fragments from Girsu». <i>Archiv Orientální</i> 93, 2025, pp. 469-484.</li><li>Cooper, J. S. <i>Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict</i>. Undena, 1983.</li><li>Sallaberger, W. i Schrakamp, I. (eds.). <i>History &amp; Philology</i>. ARCANE 3. Brepols, 2015.</li><li>Text de les reformes: CDLI, P431154 (RIME 1.09.09.01).</li><li>Viquipèdia en anglès, «Urukagina», «Lugalanda», «Baranamtarra» i «Entemena», per a dades de família, comerç i números d’inventari.</li></ul>
+<p><b>Citades a través de les anteriors</b></p>
+<ul><li>Steinkeller, P. «Urukagina’s Rise to Power», 2022.</li><li>Frayne, D. <i>Presargonic Period (2700–2350 BC)</i>. RIME 1. University of Toronto Press, 2008.</li><li>Deimel, A. Estudis sobre l’economia del temple sumeri, 1920 i 1931.</li></ul>
+</section>
