@@ -60,5 +60,25 @@
   "coste_usd": 0.0477,
   "fecha": "2026-12-22T15:28:44Z",
   "kb": 629.4
+ },
+ "ancianos-ante-el-gobernante": {
+  "estado": "pendiente",
+  "titulo": "Los ancianos hablan ante el gobernante",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/esc-politica/ancianos-ante-el-gobernante.webp",
+  "mini": "img/esc-politica/ancianos-ante-el-gobernante-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "hipotetico",
+  "composicion": "lateral",
+  "prompt_sha": "b5f8e07fd2e1c2f9",
+  "coste_usd": 0.0479,
+  "fecha": "2026-12-22T15:30:26Z",
+  "kb": 686.5
  }
 }
