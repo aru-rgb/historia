@@ -1,0 +1,89 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="Ouverture">
+<span class="hb">Ouverture</span>
+<h2 data-es="Ficha rápida" id="ficha-rapida">Fiche rapide</h2>
+<p class="sm-lead">On imagine mal un dieu de la guerre donnant des conseils sur le nombre de grains à mettre dans chaque sillon. Ninurta faisait les deux, et pour les Sumériens c’était presque la même chose : vaincre le chaos.</p>
+<div class="box"><dl class="sm-ficha"><dt>Nom</dt><dd>Ninurta</dd><dt>Domaine</dt><dd>La guerre contre les monstres et l’agriculture</dd><dt>Ville</dt><dd>Nippur</dd><dt>Temple</dt><dd>Eshumesha</dd><dt>Père</dt><dd>Enlil</dd><dt>Mère</dt><dd>Ninlil ou Ninhursag, selon le texte</dd><dt>Arme</dt><dd>Sharur, une masse qui parle</dd><dt>Symboles</dt><dd>La charrue ; plus tard, un oiseau sur un perchoir</dd></dl></div>
+<h2 data-es="En pocas palabras" id="en-pocas-palabras">En quelques mots</h2>
+<p>Ninurta est le jeune champion des dieux. Dans les poèmes, il vainc des êtres qui menacent l’ordre et transforme leurs restes en quelque chose d’utile. Dans les champs, il est le laboureur divin. Il se confondit avec Ningirsu de Lagash et fut, bien des siècles plus tard, l’un des dieux préférés des rois assyriens.</p>
+<h2 data-es="Línea del tiempo" id="linea-del-tiempo">Frise chronologique</h2>
+<ol class="lt"><li><b>v. 2600 av. J.-C.</b>Il reçoit déjà un culte au milieu du IIIe millénaire.</li><li><b>v. 2100 av. J.-C.</b>On situe d’ordinaire à cette époque la composition du <i>Lugal-e</i>.</li><li><b>v. 1800 av. J.-C.</b>Les écoles copient ses mythes et les <i>Instructions du laboureur</i>.</li><li><b>IXe siècle av. J.-C.</b>Assurnasirpal II lui bâtit un grand temple à Kalhu.</li></ol>
+</section>
+<section class="hoja" data-blk="Le guerrier">
+<span class="hb">Le guerrier</span>
+<h2 data-es="Contra el Asag" id="contra-el-asag">Contre l’Asag</h2>
+<p>Dans <a href="#doc-lugal-e-las-hazanas-de-ninurta"><i>Lugal-e</i></a>, un être né du ciel et de la terre se renforce dans les montagnes. La masse de Ninurta lui conseille de ne pas y aller. Il y va, souffre et l’emporte. Avec les pierres, il construit une digue et conduit l’eau au Tigre.</p>
+<h2 data-es="Contra el Anzu" id="contra-el-anzu">Contre l’Anzu</h2>
+<p>L’oiseau Anzu vole la Tablette des Destins, qui donne pouvoir sur toutes choses. Ninurta tire, mais la tablette défait les flèches. À la fin, le vent arrache les ailes de l’oiseau. Dans la version de Girsu, le héros est <a href="#doc-ningirsu-dios-de-lagash">Ningirsu</a>.</p>
+<figure class="ia est" id="foto-vaso-enmetena" style="--ar:0.6636"><details><summary aria-label="Agrandir l’image : Vase d’argent d’Enmetena" title="Agrandir l’image"><div class="ia-m"><img alt="Vase d’argent d’Enmetena" decoding="async" height="1100" loading="lazy" src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730"/></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Vase d’argent d’Enmetena" class="ia-zv" role="dialog"><div class="ia-m"><img alt="Vase d’argent d’Enmetena" decoding="async" height="1100" loading="lazy" src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730"/></div></div></details><figcaption><span class="ia-n">Figure 1.</span><b>Vase d’argent d’Enmetena</b>. L’oiseau à tête de lion, à la fois ennemi vaincu et emblème.<span class="ia-av ia-av-no">Photographie réelle. Jastrow · Wikimedia Commons, domaine public.</span></figcaption></figure>
+</section>
+<section class="hoja" data-blk="Le laboureur">
+<span class="hb">Le laboureur</span>
+<h2 data-es="Consejos para una cosecha" id="consejos-para-una-cosecha">Conseils pour une récolte</h2>
+<p>Les <i>Instructions du laboureur</i> expliquent l’année agricole : surveiller l’eau, briser la terre, semer à deux doigts de profondeur, accomplir les rites contre les souris, moissonner à temps. À la fin, elles sont présentées comme des conseils de Ninurta, « le laboureur d’Enlil ».</p>
+<figure class="ia" data-diseno="08 C · Paisajes · habitado" id="sumer-03" style="--ar:1.7778"><details><summary aria-label="Agrandir l’image : Champs et marais de Sumer" title="Agrandir l’image"><div class="ia-m"><div class="ia-l"><img alt="Champs et marais de Sumer" decoding="async" height="1152" loading="lazy" sizes="(max-width: 960px) 100vw, 960px" src="img/civ/sumer/sumer-03-1600.webp" srcset="img/civ/sumer/sumer-03-640.webp 640w, img/civ/sumer/sumer-03-1600.webp 1600w" width="2048"/></div></div><span aria-hidden="true" class="ia-lupa">+</span></summary><div aria-label="Champs et marais de Sumer" class="ia-zv" role="dialog"><div class="ia-m"><div class="ia-l"><img alt="" decoding="async" height="1152" loading="lazy" src="img/civ/sumer/sumer-03-2048.webp" width="2048"/></div></div></div></details><figcaption><span class="ia-n">Figure 2.</span><b>Champs et marais de Sumer</b>. La moisson de l’orge près d’un canal d’irrigation, avec des bergers, des villages et des barques de roseaux.<span class="ia-fu">Sources : « Instructions du fermier » (ETCSL 5.6.3) ; Postgate, Early Mesopotamia (1992).</span><span class="ia-av">Reconstitution générée par IA à partir de découvertes et de sources de l’époque.</span></figcaption></figure>
+<p class="nota">C’est une œuvre que l’on étudiait à l’école. Elle décrit de bonnes pratiques, elle ne prouve pas que tous cultivaient ainsi.</p>
+</section>
+<section class="hoja" data-blk="Son culte">
+<span class="hb">Son culte</span>
+<h2 data-es="Nippur" id="nippur">Nippur</h2>
+<p>Son temple, l’Eshumesha, se trouvait dans la ville de son père. Les archives montrent des offrandes de nourriture qui, une fois servies au dieu, étaient réparties entre ceux qui travaillaient pour le temple.</p>
+</section>
+<section class="hoja" data-blk="Conclusion">
+<span class="hb">Conclusion</span>
+<h2 data-es="Mito y realidad" id="mito-y-realidad">Mythe et réalité</h2>
+<ul><li><b>« Le disque ailé assyrien est Ninurta. »</b> C’est une hypothèse que la plupart des spécialistes n’acceptent pas.</li><li><b>« C’est le Nemrod de la Bible. »</b> On l’a proposé bien des fois. Ce n’est pas démontré.</li></ul>
+<h2 data-es="Lo que no sabemos" id="lo-que-no-sabemos">Ce que nous ne savons pas</h2>
+<ul><li>Si Ninurta et Ningirsu sont nés comme un seul dieu.</li><li>Quand ses poèmes furent composés. Les copies sont plus récentes.</li></ul>
+<h2 data-es="Dónde verlo hoy" id="donde-verlo-hoy">Où le voir aujourd’hui</h2>
+<ul><li><b>British Museum, Londres :</b> reliefs du temple de Kalhu avec un dieu qui poursuit un monstre. On l’identifie d’ordinaire à Ninurta.</li></ul>
+<h2 data-es="Glosario" id="glosario">Glossaire</h2>
+<ul><li><b>Asag :</b> être monstrueux des montagnes.</li><li><b>Sharur :</b> masse de Ninurta, conseillère et messagère.</li></ul>
+<h2 data-es="Documentos relacionados" id="documentos-relacionados">Documents liés</h2>
+<p><a href="#doc-lugal-e-las-hazanas-de-ninurta">Lugal-e</a> · <a href="#doc-ningirsu-dios-de-lagash">Ningirsu</a> · <a href="#doc-enlil-senor-del-viento">Enlil</a> · <a href="#doc-nippur">Nippur</a> · <a href="#doc-sumer">Civilisation sumérienne</a></p>
+<h2 data-es="Fuentes" id="fuentes">Sources</h2>
+<p><b>Consultées pour ce document</b></p>
+<ul><li><i>Les exploits de Ninurta</i> (1.6.2). The Electronic Text Corpus of Sumerian Literature, Université d’Oxford.</li><li>Wikipédia en anglais, « Ninurta », pour le culte, les symboles et les identifications discutées.</li><li>Rey, S. <i>The Temple of Ningirsu</i>. Eisenbrauns, chapitre 1.</li></ul>
+<p><b>Citées à travers les précédentes</b></p>
+<ul><li>Black, J. et Green, A. <i>Gods, Demons and Symbols of Ancient Mesopotamia</i>, 1992.</li><li>Robson, E. « Ninurta, God of Victory ». <i>Nimrud</i>, 2015.</li><li>Penglase, C. <i>Greek Myths and Mesopotamia</i>, 1994.</li></ul>
+</section>
