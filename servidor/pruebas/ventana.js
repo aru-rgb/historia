@@ -1,0 +1,28 @@
+#!/usr/bin/env node
+/* Prueba la ventana de registro con un servicio de mentira, sobre la web real. Uso: node servidor/pruebas/ventana.js [carpeta para capturas] */
+const {chromium, devices} = require("playwright"), http = require("http"), fs = require("fs"), path = require("path");
+const RAIZ = path.resolve(__dirname, "../.."), salida = process.argv[2], mal = [], di = (ok, t) => { console.log((ok ? "  bien  " : "  FALLA ") + t); if (!ok) mal.push(t); };
+const TIPO = {".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".webp": "image/webp"};
+const srv = http.createServer((q, r) => { const f = path.join(RAIZ, decodeURIComponent(q.url.split("?")[0]).replace(/\/$/, "/index.html")); if (!f.startsWith(RAIZ) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, {"content-type": TIPO[path.extname(f)] || "application/octet-stream"}); fs.createReadStream(f).pipe(r); });
+const FALSO = () => { let f; window.llamadas = []; const ll = (...a) => window.llamadas.push(a); const no = k => { throw new Error(k); };
+  Acceso.iniciar({alCambiar(g) { f = g; }, async google() { ll("google"); f({nombre: "Ana"}); }, async entrar(c, k) { ll("entrar", c); if (k !== "clave-correcta") no("credenciales"); f({nombre: "Ana"}); }, async registrar(d) { ll("registrar", d); }, async recuperar(c) { ll("recuperar", c); no("intentos"); }, async salir() { f(null); }}); };
+(async () => {
+  await new Promise(r => srv.listen(0, r)); const base = `http://localhost:${srv.address().port}/`, b = await chromium.launch();
+  const abrir = async (o, idioma) => { const cx = await b.newContext({locale: "es-ES", ...o}); if (idioma) await cx.addInitScript(l => localStorage.setItem("historia-idioma", l), idioma); const p = await cx.newPage(); p.on("pageerror", e => mal.push("error: " + e.message)); await p.goto(base + "#lotuyo"); await p.waitForSelector(".ty");
+    if (!idioma) di(await p.evaluate(() => typeof window.Acceso === "undefined" && !document.querySelector("#acb")), "la web publicada no la carga");
+    await p.addStyleTag({path: path.join(RAIZ, "servidor/ventana/acceso.css")}); await p.addScriptTag({path: path.join(RAIZ, "servidor/ventana/acceso.js")}); await p.evaluate(FALSO); return p; };
+  const foto = (p, n) => salida && p.screenshot({path: path.join(salida, n + ".png")});
+  let p = await abrir({viewport: {width: 1280, height: 850}, deviceScaleFactor: 2}); const error = () => p.locator("#acmal").innerText(), env = () => p.click(".acd form .btn"), ll = () => p.evaluate(() => llamadas);
+  await p.evaluate(() => Acceso.exigir("pdf", () => { window.hecho = 1; })); di(/PDF/.test(await p.locator(".acd").innerText()), "explica por qué pide la cuenta"); await foto(p, "registro");
+  await env(); di(/nombre/.test(await error()), "pide un nombre válido"); await p.fill("#acn", "Ana_1"); await p.fill("#acc", "ana"); await env(); di(/correo/.test(await error()), "pide un correo válido");
+  await p.fill("#acc", "ana@ejemplo.es"); await p.fill("#ack", "corta"); await env(); di(/corta/.test(await error()), "pide una contraseña larga"); await p.fill("#ack", "clave-correcta"); await env(); di(/términos/.test(await error()) && !(await ll()).length, "sin aceptar los términos no envía nada");
+  await p.check("#acx"); await env(); await p.waitForSelector("text=Mira tu correo"); const d = (await ll())[0][1]; di(Object.keys(d).sort().join() === "clave,correo,nombre,terminos", "envía solo los cuatro datos del plan"); await foto(p, "correo");
+  await p.click(".acd .btn"); di(!(await p.evaluate(() => window.hecho)) && await p.locator(".acd input").count() === 0, "sin sesión no se abre lo reservado y la clave no se queda en la página");
+  await p.click("#acb"); await foto(p, "entrar"); await p.fill("#acc", "ana@ejemplo.es"); await p.fill("#ack", "mala"); await env(); di(/no son correctos/.test(await error()), "clave equivocada");
+  await p.click("[data-vista=recuperar]"); await p.fill("#acc", "ana@ejemplo.es"); await env(); di(/Demasiados/.test(await error()), "avisa de demasiados intentos"); await p.keyboard.press("Escape");
+  await p.evaluate(() => Acceso.exigir("enciclopedia", () => { window.hecho = 2; })); await p.click("[data-google]"); di(await p.evaluate(() => window.hecho === 2 && !document.querySelector(".acd").open), "al entrar sigue con lo que se había pedido");
+  await p.click("#acb"); di(await p.evaluate(() => Acceso.usuario() === null), "cierra la sesión");
+  const {defaultBrowserType, ...m} = devices["Pixel 7"]; p = await abrir(m); await foto(p, "movil-menu"); di(await p.evaluate(() => { const r = document.createRange(); r.selectNodeContents(document.querySelector(".nav .logo")); return document.documentElement.scrollWidth <= innerWidth && r.getBoundingClientRect().right <= document.querySelector("#acb").getBoundingClientRect().left; }), "el botón cabe en el móvil sin tapar el nombre"); await p.evaluate(() => Acceso.exigir("pdf", () => {})); await foto(p, "movil"); di(await p.evaluate(() => { const c = document.querySelector(".acd"); return c.scrollWidth <= c.clientWidth; }), "la ventana cabe en el móvil");
+  for (const l of ["en", "ca", "fr"]) { p = await abrir({viewport: {width: 1280, height: 850}}, l); let t = ""; await p.click("#acb"); await p.waitForTimeout(150); t += await p.locator(".acd").innerText(); await p.click("[data-vista=registro]"); await p.waitForTimeout(150); t += await p.locator(".acd").innerText(); const q = t.match(/Contraseña|cuenta|Correo|Nombre de usuario|Acepto los|Al menos/g); di(!q, `traducida (${l}) ${q || ""}`); }
+  await b.close(); srv.close(); console.log(mal.length ? "\nFallos:\n- " + mal.join("\n- ") : "\nTodo bien"); process.exit(mal.length ? 1 : 0);
+})();
