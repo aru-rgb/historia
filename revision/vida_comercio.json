@@ -19,5 +19,25 @@
   "fecha": "2026-12-17T05:24:11Z",
   "kb": 735.5,
   "fecha_revision": "2026-12-17T07:35:04Z"
+ },
+ "barcazas-de-umma": {
+  "estado": "pendiente",
+  "titulo": "Barcazas de cebada en Umma",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/vida-comercio/barcazas-de-umma.webp",
+  "mini": "img/vida-comercio/barcazas-de-umma-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "amplia",
+  "prompt_sha": "720d9a7893539c54",
+  "coste_usd": 0.0462,
+  "fecha": "2026-12-22T15:20:26Z",
+  "kb": 710.0
  }
 }
