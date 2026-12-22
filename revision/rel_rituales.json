@@ -60,5 +60,25 @@
   "coste_usd": 0.0808,
   "fecha": "2026-12-22T15:35:01Z",
   "kb": 692.4
+ },
+ "la-comida-de-la-diosa": {
+  "estado": "pendiente",
+  "titulo": "La mesa de la diosa, por la mañana",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/rel-rituales/la-comida-de-la-diosa.webp",
+  "mini": "img/rel-rituales/la-comida-de-la-diosa-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "xhigh",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "desplazada",
+  "prompt_sha": "7e121bf7509a7b42",
+  "coste_usd": 0.0811,
+  "fecha": "2026-12-22T15:35:55Z",
+  "kb": 481.4
  }
 }
