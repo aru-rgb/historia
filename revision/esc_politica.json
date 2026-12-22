@@ -120,5 +120,25 @@
   "coste_usd": 0.0462,
   "fecha": "2026-12-22T15:31:58Z",
   "kb": 627.7
+ },
+ "baranamtara-en-la-casa": {
+  "estado": "pendiente",
+  "titulo": "Baranamtara en la casa de la esposa del gobernante",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/esc-politica/baranamtara-en-la-casa.webp",
+  "mini": "img/esc-politica/baranamtara-en-la-casa-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "2048x1152",
+  "referencias": [],
+  "documentacion": "mixto",
+  "composicion": "lateral",
+  "prompt_sha": "714a6a2a521ab1d9",
+  "coste_usd": 0.048,
+  "fecha": "2026-12-22T15:32:36Z",
+  "kb": 578.8
  }
 }
