@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 8.3839,
-   "imagenes": 118
+   "usd": 8.4295,
+   "imagenes": 119
   }
  },
  "historial": [
@@ -2414,6 +2414,29 @@
      "text_tokens": 0
     },
     "total_tokens": 2457
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "produccion",
+   "regeneracion": false,
+   "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-22T15:18:43Z",
+   "perfil": "arq_ciudad",
+   "id": "girsu-de-gudea",
+   "usd": 0.0456,
+   "usage": {
+    "input_tokens": 642,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 642
+    },
+    "output_tokens": 1413,
+    "output_tokens_details": {
+     "image_tokens": 1413,
+     "text_tokens": 0
+    },
+    "total_tokens": 2055
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "produccion",
