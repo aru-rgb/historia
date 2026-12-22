@@ -1,0 +1,82 @@
+{
+ "edad": "Edad Contemporánea",
+ "epocas": [
+  {
+   "n": "Primera Guerra Mundial", "nc": "I G. M.", "d": "1914 – 1918",
+   "x": "Un conflicto nacido en los Balcanes arrastra a las grandes potencias, hunde cuatro imperios y cambia el mapa del mundo.",
+   "a": "28 jul. 1914: Austria-Hungría declara la guerra a Serbia",
+   "b": "11 nov. 1918: armisticio de Compiègne",
+   "y0": 1914.57, "y1": 1918.86,
+   "img": "img/epocas/primera-guerra-mundial.webp", "pos": "60% 22%",
+   "alt": "Soldados británicos en una trinchera durante la batalla del Somme, julio de 1916",
+   "cred": "Trinchera alemana tomada por los británicos en el Somme, 1916. Foto: John Warwick Brooke, dominio público",
+   "pr": {"g": "La guerra (1914–1918)", "e": "La posguerra (1919–1929)"},
+   "cron": [
+    ["28 jun. 1914", "Asesinato del archiduque Francisco Fernando en Sarajevo", "atentado-de-sarajevo"],
+    ["28 jul. 1914", "Austria-Hungría declara la guerra a Serbia", "crisis-de-julio"],
+    ["6 sep. 1914", "Los Aliados frenan a Alemania en el Marne", "primera-batalla-del-marne"],
+    ["25 abr. 1915", "Desembarco aliado en Galípoli", "batalla-de-galipoli"],
+    ["23 may. 1915", "Italia entra en la guerra contra Austria-Hungría", "batallas-del-isonzo"],
+    ["21 feb. 1916", "Empieza la batalla de Verdún", "batalla-de-verdun"],
+    ["31 may. 1916", "Batalla naval de Jutlandia", "batalla-de-jutlandia"],
+    ["1 jul. 1916", "Empieza la batalla del Somme", "batalla-del-somme"],
+    ["15 mar. 1917", "Abdica el zar Nicolás II", "revolucion-de-febrero"],
+    ["6 abr. 1917", "Estados Unidos entra en la guerra", "entrada-de-estados-unidos-en-la-primera-guerra-mundial"],
+    ["7 nov. 1917", "Los bolcheviques toman el poder en Rusia", "revolucion-de-octubre"],
+    ["3 mar. 1918", "Rusia firma la paz de Brest-Litovsk", "tratado-de-brest-litovsk"],
+    ["21 mar. 1918", "Última gran ofensiva alemana en el oeste", "ofensiva-de-primavera"],
+    ["8 ago. 1918", "Contraofensiva aliada de los Cien Días", "ofensiva-de-los-cien-dias"],
+    ["11 nov. 1918", "Armisticio de Compiègne", "armisticio-de-1918"],
+    ["28 jun. 1919", "Tratado de Versalles", "tratado-de-versalles"]
+   ],
+   "est": [
+    ["Potencias Centrales", "#E0705A", [
+     ["Imperio alemán", "imperio-aleman"], ["Imperio austrohúngaro", "imperio-austrohungaro"], ["Imperio otomano", "imperio-otomano-en-declive"], ["Bulgaria", "reino-de-bulgaria", 1915]]],
+    ["Aliados de la Entente", "#5B9BFF", [
+     ["Serbia", "reino-de-serbia"], ["Imperio ruso", "imperio-ruso"], ["Francia", "tercera-republica-francesa"], ["Imperio británico", "imperio-britanico"], ["Bélgica", "belgica"], ["Montenegro", "reino-de-montenegro"], ["Japón", "imperio-del-japon"], ["Italia", "reino-de-italia", 1915], ["Portugal", "", 1916], ["Rumanía", "reino-de-rumania", 1916], ["Grecia", "reino-de-grecia", 1917], ["Estados Unidos", "estados-unidos", 1917]]],
+    ["Dominios y colonias británicas", "#8FB4C9", [
+     ["Canadá", "dominio-de-canada"], ["Australia", "mancomunidad-de-australia"], ["Nueva Zelanda", "dominio-de-nueva-zelanda"], ["Unión Sudafricana", "union-sudafricana"], ["India británica", "raj-britanico"], ["Terranova", "dominio-de-terranova"]]]
+   ],
+   "per": ["guillermo-ii-de-alemania", "francisco-jose-i", "nicolas-ii", "jorge-v", "david-lloyd-george", "georges-clemenceau", "woodrow-wilson", "enver-pacha", "paul-von-hindenburg", "erich-ludendorff", "ferdinand-foch", "philippe-petain", "douglas-haig", "john-j-pershing", "lenin", "t-e-lawrence"]
+  },
+  {
+   "n": "Segunda Guerra Mundial", "nc": "II G. M.", "d": "1939 – 1945",
+   "x": "La agresión de Alemania, Italia y Japón lleva a la guerra más mortífera de la historia, con el Holocausto y las primeras bombas atómicas.",
+   "a": "1 sep. 1939: Alemania invade Polonia",
+   "b": "2 sep. 1945: rendición de Japón",
+   "y0": 1939.67, "y1": 1945.67,
+   "antes": {"n": "Entreguerras", "y0": 1918.86, "y1": 1939.67},
+   "img": "img/epocas/segunda-guerra-mundial.webp", "pos": "50% 47%",
+   "alt": "Soldados estadounidenses desembarcan en la playa de Omaha, Normandía, el 6 de junio de 1944",
+   "cred": "Desembarco en Omaha, 6 de junio de 1944. Foto: Robert F. Sargent, Guardia Costera de EE. UU., dominio público",
+   "pr": {"g": "La guerra (1939–1945)", "e": "El camino a la guerra (1929–1939)"},
+   "cron": [
+    ["23 ago. 1939", "Pacto entre Alemania y la Unión Soviética", "pacto-ribbentrop-molotov"],
+    ["1 sep. 1939", "Alemania invade Polonia", "invasion-de-polonia"],
+    ["10 may. 1940", "Alemania ataca en el oeste; Francia cae en seis semanas", "batalla-de-francia"],
+    ["10 jul. 1940", "Empieza la batalla de Inglaterra", "batalla-de-inglaterra"],
+    ["22 jun. 1941", "Alemania invade la Unión Soviética", "operacion-barbarroja"],
+    ["7 dic. 1941", "Japón ataca Pearl Harbor", "ataque-a-pearl-harbor"],
+    ["20 ene. 1942", "Conferencia de Wannsee: se coordina el exterminio de los judíos de Europa", "conferencia-de-wannsee"],
+    ["4 jun. 1942", "Batalla de Midway", "batalla-de-midway"],
+    ["2 feb. 1943", "Rendición alemana en Stalingrado", "batalla-de-stalingrado"],
+    ["10 jul. 1943", "Desembarco aliado en Sicilia", "desembarco-de-sicilia"],
+    ["6 jun. 1944", "Desembarco de Normandía", "desembarco-de-normandia"],
+    ["27 ene. 1945", "El Ejército Rojo libera Auschwitz", "holocausto"],
+    ["4 feb. 1945", "Conferencia de Yalta", "conferencia-de-yalta"],
+    ["8 may. 1945", "Rendición de Alemania", "batalla-de-berlin"],
+    ["6 ago. 1945", "Bomba atómica sobre Hiroshima; tres días después, Nagasaki", "bombas-atomicas-de-hiroshima-y-nagasaki"],
+    ["2 sep. 1945", "Japón firma la rendición", "rendicion-de-japon"]
+   ],
+   "est": [
+    ["Potencias del Eje", "#E0705A", [
+     ["Alemania nazi", "alemania-nazi"], ["Italia fascista", "italia-fascista", 1940], ["Imperio del Japón", "imperio-del-japon"], ["Hungría", "hungria-de-horthy", 1940], ["Rumanía", "reino-de-rumania", 1940], ["Eslovaquia", "eslovaquia-de-tiso", 1940], ["Bulgaria", "reino-de-bulgaria", 1941], ["Croacia", "estado-independiente-de-croacia", 1941]]],
+    ["Aliados", "#5B9BFF", [
+     ["Polonia", "segunda-republica-polaca"], ["Francia y Francia Libre", "francia-libre"], ["Imperio británico", "imperio-britanico"], ["China", "republica-de-china"], ["Unión Soviética", "union-sovietica", 1941], ["Estados Unidos", "estados-unidos", 1941], ["Canadá", "dominio-de-canada"], ["Australia", "mancomunidad-de-australia"], ["Nueva Zelanda", "dominio-de-nueva-zelanda"], ["Unión Sudafricana", "union-sudafricana"], ["India británica", "raj-britanico"], ["Noruega", "", 1940], ["Países Bajos", "", 1940], ["Bélgica", "belgica", 1940], ["Grecia", "reino-de-grecia", 1940], ["Yugoslavia", "reino-de-yugoslavia", 1941], ["Checoslovaquia (en el exilio)", "checoslovaquia"], ["Brasil", "brasil-del-estado-novo", 1942], ["México", "mexico-posrevolucionario", 1942]]],
+    ["Casos aparte", "#B9A77C", [
+     ["Finlandia, junto a Alemania contra la URSS", "finlandia", 1941], ["Francia de Vichy, colaboracionista", "francia-de-vichy", 1940], ["Tailandia, aliada de Japón", "thailandia-de-phibun", 1941]]]
+   ],
+   "per": ["hitler", "benito-mussolini", "hirohito", "hideki-tojo", "churchill", "franklin-d-roosevelt", "stalin", "de-gaulle", "chiang-kai-shek", "eisenhower", "gueorgui-zhukov", "bernard-montgomery", "erwin-rommel", "isoroku-yamamoto", "chester-nimitz", "ana-frank"]
+  }
+ ]
+}

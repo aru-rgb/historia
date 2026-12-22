@@ -1,0 +1,454 @@
+# id | código | fechas | @alias o «Lugar | lat, lon» (vacío = sin punto en el mapa)
+# Código: 1g Primera Guerra Mundial · 1p posguerra (1919–1929) · 2a camino a la guerra (1929–1939) · 2g Segunda Guerra Mundial
+# civ
+rusia-sovietica | 1g | 7 nov. 1917 – 30 dic. 1922 | @Moscu
+alemania-de-weimar | 1p | 1919 – 1933 | @Weimar
+italia-fascista | 2g | 1922 – 1943 | @Roma
+alemania-nazi | 2g | 30 ene. 1933 – 8 may. 1945 | @Berlin
+imperio-del-japon | 2g | 1868 – 1947 | @Tokio
+segunda-republica-espanola | 2a | 14 abr. 1931 – 1 abr. 1939 | @Madrid
+espana-franquista | 2a | 1939 – 1975 | @Madrid
+turquia-de-ataturk | 1p | 1923 – 1938 | @Ankara
+francia-de-vichy | 2g | 10 jul. 1940 – 1944 | @Vichy
+polonia-de-entreguerras | 1p | 1918 – 1939 | @Varsovia
+manchukuo | 2a | 1932 – 1945 | @Changchun
+republica-de-china | 2g | 1912 – 1949 | @Chongqing
+mongolia-popular | 1p | 1924 – 1992 | @Ulan
+reino-de-yugoslavia | 1p | 1918 – 1945 | @Belgrado
+hungria-de-horthy | 1p | 1920 – 1944 | @Budapest
+finlandia | 1g | 6 dic. 1917 – hoy | @Helsinki
+estado-libre-irlandes | 1p | 6 dic. 1922 – 1937 | @Dublin
+etiopia-de-haile-selassie | 2a | 1930 – 1974 | @Adis
+brasil-de-vargas | 2a | 1930 – 1945 | @Rio
+republica-de-weimar | 1p | 1919 – 1933 | @Weimar
+austria-de-dollfuss | 2a | 1932 – 1934 | @Viena
+primera-republica-de-austria | 1p | 1919 – 1934 | @Viena
+segunda-republica-polaca | 1p | 1918 – 1939 | @Varsovia
+checoslovaquia | 1p | 28 oct. 1918 – 1939 | @Praga
+estonia-de-entreguerras | 1p | 1918 – 1940 | Tallin (Estonia) | 59.44, 24.75
+letonia-de-entreguerras | 1p | 1918 – 1940 | Riga (Letonia) | 56.95, 24.11
+lituania-de-entreguerras | 1p | 1918 – 1940 | Kaunas (Lituania) | 54.90, 23.90
+finlandia-independiente | 1g | 6 dic. 1917 – hoy | @Helsinki
+irlanda-estado-libre | 1p | 6 dic. 1922 – 1937 | @Dublin
+reino-de-egipto | 1p | 1922 – 1953 | @Cairo
+irak-hachemita | 1p | 1921 – 1958 | @Bagdad
+transjordania | 1p | 1921 – 1946 | @Aman
+reino-del-hiyaz | 1g | 1916 – 1925 | @Meca
+reino-de-arabia-saudita | 2a | 23 sep. 1932 – hoy | @Riad
+yemen-del-imamato | 1p | 1918 – 1962 | Saná (Yemen) | 15.35, 44.21
+mandato-britanico-de-palestina | 1p | 1920 – 1948 | @Jerusalen
+mandato-frances-de-siria-y-libano | 1p | 1920 – 1946 | Beirut (Líbano) | 33.89, 35.50
+republica-de-turquia | 1p | 29 oct. 1923 – hoy | @Ankara
+persia-pahlavi | 1p | 1925 – 1979 | @Teheran
+reino-de-afganistan | 1p | 1926 – 1973 | @Kabul
+republica-popular-de-mongolia | 1p | 1924 – 1992 | @Ulan
+republica-de-tuva | 1p | 1921 – 1944 | Kyzyl (Rusia) | 51.72, 94.44
+republica-de-china-nankin | 1p | 1927 – 1949 | @Nankin
+soviet-de-jiangxi | 2a | 1931 – 1934 | Ruijin (China) | 25.88, 116.03
+gobierno-de-wang-jingwei | 2g | 30 mar. 1940 – 1945 | @Nankin
+mengjiang | 2g | 1939 – 1945 | Zhangjiakou (China) | 40.77, 114.88
+thailandia-de-phibun | 2a | 1938 – 1944 | @Bangkok
+francia-libre | 2g | 18 jun. 1940 – 1944 | @Londres
+estado-independiente-de-croacia | 2g | 10 abr. 1941 – 1945 | @Zagreb
+eslovaquia-de-tiso | 2g | 14 mar. 1939 – 1945 | Bratislava (Eslovaquia) | 48.15, 17.11
+republica-social-italiana | 2g | 1943 – 1945 | Salò (Italia) | 45.61, 10.52
+protectorado-de-bohemia-y-moravia | 2g | 1939 – 1945 | @Praga
+gobierno-general-de-polonia | 2g | 1939 – 1945 | @Cracovia
+albania-italiana | 2g | 1939 – 1943 | Tirana (Albania) | 41.33, 19.82
+etiopia-italiana-aoi | 2a | 1936 – 1941 | @Adis
+estado-de-burma-de-ba-maw | 2g | 1943 – 1945 | @Rangun
+segunda-republica-filipina | 2g | 1943 – 1945 | @Manila
+azad-hind | 2g | 1943 – 1945 | Port Blair (India) | 11.67, 92.74
+portugal-del-estado-novo | 2a | 1933 – 1974 | Lisboa (Portugal) | 38.72, -9.14
+brasil-del-estado-novo | 2a | 1937 – 1945 | @Rio
+mexico-posrevolucionario | 1p | 1920 – 1940 | @Mexico
+argentina-de-la-decada-infame | 2a | 1930 – 1943 | @BsAs
+bolivia-del-chaco | 2a | 1932 – 1935 | La Paz (Bolivia) | -16.50, -68.15
+paraguay-del-chaco | 2a | 1932 – 1935 | Asunción (Paraguay) | -25.28, -57.63
+nicaragua-de-sandino | 1p | 1927 – 1934 | Las Segovias (Nicaragua) | 13.63, -86.48
+republica-dominicana-de-trujillo | 2a | 1930 – 1961 | @SantoDomingo
+cuba-de-machado | 1p | 1925 – 1933 | @Habana
+guatemala-de-ubico | 2a | 1931 – 1944 | Ciudad de Guatemala (Guatemala) | 14.63, -90.51
+dominio-de-terranova | 1g | 1907 – 1949 | San Juan de Terranova (Canadá) | 47.56, -52.71
+liberia-de-entreguerras | 1p | 1919 – 1939 | Monrovia (Liberia) | 6.30, -10.80
+rif-de-abd-el-krim | 1p | 1921 – 1926 | Axdir (Marruecos) | 35.21, -3.91
+republica-sovietica-hungara | 1p | 21 mar. 1919 – 1 ago. 1919 | @Budapest
+republica-sovietica-de-baviera | 1p | 6 abr. 1919 – 3 may. 1919 | @Munich
+ucrania-independiente-1917-1921 | 1g | 1917 – 1921 | Kiev (Ucrania) | 50.45, 30.52
+movimiento-majnovista | 1g | 1918 – 1921 | @Huliaipole
+georgia-democratica | 1g | 26 may. 1918 – 1921 | Tiflis (Georgia) | 41.72, 44.79
+armenia-1918-1920 | 1g | 28 may. 1918 – 1920 | Ereván (Armenia) | 40.18, 44.51
+azerbaiyan-1918-1920 | 1g | 28 may. 1918 – 28 abr. 1920 | Bakú (Azerbaiyán) | 40.41, 49.87
+kuban | 1g | 1918 – 1920 | Krasnodar (Rusia) | 45.04, 38.98
+republica-del-lejano-oriente | 1p | 1920 – 1922 | Chitá (Rusia) | 52.03, 113.50
+bukhara-popular | 1p | 1920 – 1924 | Bujará (Uzbekistán) | 39.77, 64.42
+# per
+lenin | 1g | 1870 – 1924 | @Petrogrado
+stalin | 2g | 1878 – 1953 | @Moscu
+churchill | 2g | 1874 – 1965 | @Londres
+franklin-d-roosevelt | 2g | 1882 – 1945 | @Washington
+hitler | 2g | 1889 – 1945 | @Berlin
+rommel | 2g | 1891 – 1944 | @Libia
+zhukov | 2g | 1896 – 1974 | @Moscu
+eisenhower | 2g | 1890 – 1969 | @Normandia
+de-gaulle | 2g | 1890 – 1970 | @Paris
+miguel-primo-de-rivera | 1p | 1870 – 1930 | @Madrid
+abd-el-krim | 1p | c. 1882 – 1963 | Axdir (Marruecos) | 35.21, -3.91
+manuel-azana | 2a | 1880 – 1940 | @Madrid
+juan-negrin | 2a | 1892 – 1956 | @Barcelona
+francisco-largo-caballero | 2a | 1869 – 1946 | @Madrid
+dolores-ibarruri | 2a | 1895 – 1989 | @Madrid
+buenaventura-durruti | 2a | 1896 – 1936 | @Barcelona
+emilio-mola | 2a | 1887 – 1937 | Pamplona (España) | 42.81, -1.65
+francisco-franco | 2a | 1892 – 1975 | @Burgos
+benito-mussolini | 2g | 1883 – 1945 | @Roma
+mustafa-kemal-ataturk | 1p | 1881 – 1938 | @Ankara
+t-e-lawrence | 1g | 1888 – 1935 | Áqaba (Jordania) | 29.53, 35.00
+ferdinand-foch | 1g | 1851 – 1929 | Compiègne (Francia) | 49.43, 2.91
+philippe-petain | 1g | 1856 – 1951 | @Verdun
+douglas-haig | 1g | 1861 – 1928 | Montreuil-sur-Mer (Francia) | 50.46, 1.76
+erich-ludendorff | 1g | 1865 – 1937 | @Berlin
+paul-von-hindenburg | 1g | 1847 – 1934 | @Tannenberg
+leon-trotski | 1g | 1879 – 1940 | @Petrogrado
+aleksandr-kerenski | 1g | 1881 – 1970 | @Petrogrado
+carl-gustaf-mannerheim | 2g | 1867 – 1951 | @Helsinki
+jozef-pisudski | 1p | 1867 – 1935 | @Varsovia
+josip-broz-tito | 2g | 1892 – 1980 | @Belgrado
+chiang-kai-shek | 2g | 1887 – 1975 | @Chongqing
+hirohito | 2g | 1901 – 1989 | @Tokio
+hideki-tojo | 2g | 1884 – 1948 | @Tokio
+isoroku-yamamoto | 2g | 1884 – 1943 | Nagaoka (Japón) | 37.45, 138.85
+douglas-macarthur | 2g | 1880 – 1964 | Brisbane (Australia) | -27.47, 153.03
+chester-nimitz | 2g | 1885 – 1966 | Pearl Harbor (Estados Unidos) | 21.36, -157.95
+george-s-patton | 2g | 1885 – 1945 | Bastoña (Bélgica) | 50.00, 5.72
+bernard-montgomery | 2g | 1887 – 1976 | El Alamein (Egipto) | 30.83, 28.95
+erich-von-manstein | 2g | 1887 – 1973 | Sebastopol (Crimea) | 44.60, 33.53
+heinz-guderian | 2g | 1888 – 1954 | Sedán (Francia) | 49.70, 4.94
+heinrich-himmler | 2g | 1900 – 1945 | @Berlin
+joseph-goebbels | 2g | 1897 – 1945 | @Berlin
+hermann-goring | 2g | 1893 – 1946 | @Berlin
+reinhard-heydrich | 2g | 1904 – 1942 | @Praga
+ana-frank | 2g | 1929 – 1945 | Ámsterdam (Países Bajos) | 52.38, 4.88
+oskar-schindler | 2g | 1908 – 1974 | @Cracovia
+claus-von-stauffenberg | 2g | 1907 – 1944 | @Berlin
+haile-selassie | 2a | 1892 – 1975 | @Adis
+manfred-von-richthofen | 1g | 1892 – 1918 | Vaux-sur-Somme (Francia) | 49.92, 2.55
+erich-von-falkenhayn | 1g | 1861 – 1922 | @Berlin
+friedrich-ebert | 1p | 1871 – 1925 | @Berlin
+gustav-stresemann | 1p | 1878 – 1929 | @Berlin
+rosa-luxemburgo | 1p | 1871 – 1919 | @Berlin
+karl-liebknecht | 1p | 1871 – 1919 | @Berlin
+adolf-eichmann | 2g | 1906 – 1962 | @Berlin
+rudolf-hess | 2g | 1894 – 1987 | @Berlin
+albert-speer | 2g | 1905 – 1981 | @Berlin
+martin-bormann | 2g | 1900 – 1945 | @Berlin
+erwin-rommel | 2g | 1891 – 1944 | @Libia
+karl-donitz | 2g | 1891 – 1980 | Kiel (Alemania) | 54.32, 10.14
+sophie-scholl | 2g | 1921 – 1943 | @Munich
+anne-frank | 2g | 1929 – 1945 | Ámsterdam (Países Bajos) | 52.38, 4.88
+dietrich-bonhoeffer | 2g | 1906 – 1945 | @Berlin
+albert-einstein | 1p | 1879 – 1955 | @Berlin
+engelbert-dollfuss | 2a | 1892 – 1934 | @Viena
+miklos-horthy | 1p | 1868 – 1957 | @Budapest
+tomas-masaryk | 1p | 1850 – 1937 | @Praga
+edvard-benes | 2a | 1884 – 1948 | @Praga
+vidkun-quisling | 2g | 1887 – 1945 | @Oslo
+pierre-laval | 2g | 1883 – 1945 | @Vichy
+joseph-joffre | 1g | 1852 – 1931 | @Marne
+robert-nivelle | 1g | 1856 – 1924 | @Verdun
+leon-blum | 2a | 1872 – 1950 | @Paris
+jean-moulin | 2g | 1899 – 1943 | Lyon (Francia) | 45.76, 4.84
+galeazzo-ciano | 2g | 1903 – 1944 | @Roma
+gabriele-d-annunzio | 1p | 1863 – 1938 | @Fiume
+antonio-gramsci | 1p | 1891 – 1937 | Turín (Italia) | 45.07, 7.69
+herbert-asquith | 1g | 1852 – 1928 | @Londres
+neville-chamberlain | 2a | 1869 – 1940 | @Londres
+arthur-harris | 2g | 1892 – 1984 | High Wycombe (Reino Unido) | 51.63, -0.75
+alan-turing | 2g | 1912 – 1954 | @Bletchley
+michael-collins | 1p | 1890 – 1922 | @Dublin
+eamon-de-valera | 1p | 1882 – 1975 | @Dublin
+jorge-vi | 2g | 1895 – 1952 | @Londres
+eduardo-viii | 2a | 1894 – 1972 | @Londres
+grigori-zinoviev | 1p | 1883 – 1936 | @Petrogrado
+nikolai-bujarin | 1p | 1888 – 1938 | @Moscu
+lavrenti-beria | 2g | 1899 – 1953 | @Moscu
+viacheslav-molotov | 2g | 1890 – 1986 | @Moscu
+gueorgui-zhukov | 2g | 1896 – 1974 | @Moscu
+konstantin-rokossovski | 2g | 1896 – 1968 | Kursk (Rusia) | 51.73, 36.19
+vasili-chuikov | 2g | 1900 – 1982 | @Stalingrado
+aleksandr-kolchak | 1p | 1874 – 1920 | Omsk (Rusia) | 54.99, 73.37
+anton-denikin | 1p | 1872 – 1947 | Krasnodar (Rusia) | 45.04, 38.98
+piotr-wrangel | 1p | 1878 – 1928 | Sebastopol (Crimea) | 44.60, 33.53
+nestor-majno | 1p | 1888 – 1934 | @Huliaipole
+ismet-inonu | 1p | 1884 – 1973 | @Ankara
+reza-shah | 1p | 1878 – 1944 | @Teheran
+faysal-i-de-irak | 1p | 1885 – 1933 | @Bagdad
+abdala-i-de-jordania | 1p | 1882 – 1951 | @Aman
+amanullah-khan | 1p | 1892 – 1960 | @Kabul
+chaim-weizmann | 1p | 1874 – 1952 | @Londres
+amin-al-husayni | 2a | c. 1897 – 1974 | @Jerusalen
+saad-zaghlul | 1p | c. 1859 – 1927 | @Cairo
+omar-mukhtar | 1p | c. 1860 – 1931 | Cirenaica (Libia) | 32.76, 21.75
+jawaharlal-nehru | 2a | 1889 – 1964 | @Delhi
+subhas-chandra-bose | 2g | 1897 – 1945 | Calcuta (India) | 22.57, 88.36
+muhammad-ali-jinnah | 2a | 1876 – 1948 | Bombay (India) | 19.08, 72.88
+b-r-ambedkar | 2a | 1891 – 1956 | Bombay (India) | 19.08, 72.88
+zhang-xueliang | 2a | 1901 – 2001 | @Shenyang
+wang-jingwei | 2g | 1883 – 1944 | @Nankin
+lu-xun | 1p | 1881 – 1936 | @Shanghai
+tomoyuki-yamashita | 2g | 1885 – 1946 | Singapur | 1.35, 103.82
+fumimaro-konoe | 2g | 1891 – 1945 | @Tokio
+aung-san | 2g | 1915 – 1947 | @Rangun
+plaek-phibunsongkhram | 2g | 1897 – 1964 | @Bangkok
+manuel-l-quezon | 2g | 1878 – 1944 | @Manila
+harry-s-truman | 2g | 1884 – 1972 | @Washington
+dwight-d-eisenhower | 2g | 1890 – 1969 | @Normandia
+george-c-marshall | 2g | 1880 – 1959 | @Washington
+omar-bradley | 2g | 1893 – 1981 | @Normandia
+j-robert-oppenheimer | 2g | 1904 – 1967 | Los Álamos (Estados Unidos) | 35.88, -106.30
+charles-lindbergh | 1p | 1902 – 1974 | @NuevaYork
+al-capone | 1p | 1899 – 1947 | Chicago (Estados Unidos) | 41.88, -87.63
+herbert-hoover | 2a | 1874 – 1964 | @Washington
+calvin-coolidge | 1p | 1872 – 1933 | @Washington
+john-j-pershing | 1g | 1860 – 1948 | Chaumont (Francia) | 48.11, 5.14
+eleanor-roosevelt | 2g | 1884 – 1962 | @Washington
+lazaro-cardenas | 2a | 1895 – 1970 | @Mexico
+venustiano-carranza | 1g | 1859 – 1920 | @Mexico
+alvaro-obregon | 1p | 1880 – 1928 | @Mexico
+plutarco-elias-calles | 1p | 1877 – 1945 | @Mexico
+augusto-cesar-sandino | 1p | 1895 – 1934 | Las Segovias (Nicaragua) | 13.63, -86.48
+getulio-vargas | 2a | 1882 – 1954 | @Rio
+hipolito-yrigoyen | 1g | 1852 – 1933 | @BsAs
+rafael-trujillo | 2a | 1891 – 1961 | @SantoDomingo
+gerardo-machado | 1p | c. 1870 – 1939 | @Habana
+fulgencio-batista-joven | 2a | 1901 – 1973 | @Habana
+niceto-alcala-zamora | 2a | 1877 – 1949 | @Madrid
+jose-antonio-primo-de-rivera | 2a | 1903 – 1936 | @Madrid
+federico-garcia-lorca | 2a | 1898 – 1936 | Granada (España) | 37.18, -3.60
+jose-millan-astray | 1p | 1879 – 1954 | Ceuta (España) | 35.89, -5.32
+lluis-companys | 2a | 1882 – 1940 | @Barcelona
+draza-mihailovic | 2g | 1893 – 1946 | Ravna Gora (Serbia) | 44.13, 20.03
+ante-pavelic | 2g | 1889 – 1959 | @Zagreb
+ion-antonescu | 2g | 1882 – 1946 | @Bucarest
+boris-iii-de-bulgaria | 2g | 1894 – 1943 | @Sofia
+# acc
+primera-guerra-mundial | 1g | 28 jul. 1914 – 11 nov. 1918 |
+batalla-del-somme | 1g | 1 jul. 1916 – 18 nov. 1916 | Río Somme (Francia) | 50.01, 2.69
+batalla-de-verdun | 1g | 21 feb. 1916 – 18 dic. 1916 | @Verdun
+revolucion-rusa | 1g | 1917 | @Petrogrado
+guerra-civil-espanola | 2a | 17 jul. 1936 – 1 abr. 1939 | @Madrid
+segunda-guerra-mundial | 2g | 1 sep. 1939 – 2 sep. 1945 |
+batalla-de-stalingrado | 2g | 17 jul. 1942 – 2 feb. 1943 | @Stalingrado
+desembarco-de-normandia | 2g | 6 jun. 1944 | @Normandia
+holocausto | 2g | 1941 – 1945 | Auschwitz-Birkenau (Polonia) | 50.03, 19.18
+batalla-de-tannenberg | 1g | 26 ago. 1914 – 30 ago. 1914 | @Tannenberg
+batalla-del-marne | 1g | 6 sep. 1914 – 12 sep. 1914 | @Marne
+batalla-de-galipoli | 1g | 19 feb. 1915 – 9 ene. 1916 | Galípoli (Turquía) | 40.24, 26.28
+genocidio-armenio | 1g | 1915 – 1916 | Deir ez-Zor (Siria) | 35.34, 40.14
+batalla-de-jutlandia | 1g | 31 may. 1916 – 1 jun. 1916 | Mar del Norte, frente a Jutlandia | 56.70, 5.90
+ofensiva-brusilov | 1g | 4 jun. 1916 – 20 sep. 1916 | Lutsk (Ucrania) | 50.75, 25.34
+revolucion-de-febrero | 1g | 8 mar. 1917 – 16 mar. 1917 | @Petrogrado
+revolucion-de-octubre | 1g | 7 nov. 1917 – 8 nov. 1917 | @Petrogrado
+guerra-civil-rusa | 1g | 1917 – 1922 | @Moscu
+gripe-de-1918 | 1g | 1918 – 1920 |
+tratado-de-versalles | 1p | 28 jun. 1919 | Versalles (Francia) | 48.80, 2.12
+guerra-del-rif | 1p | 1921 – 1926 | Axdir (Marruecos) | 35.21, -3.91
+desastre-de-annual | 1p | 22 jul. 1921 – 9 ago. 1921 | Annual (Marruecos) | 35.12, -3.58
+marcha-sobre-roma | 1p | 28 oct. 1922 | @Roma
+desembarco-de-alhucemas | 1p | 8 sep. 1925 | Alhucemas (Marruecos) | 35.25, -3.93
+crac-del-29 | 2a | 24 oct. 1929 – 29 oct. 1929 | @NuevaYork
+gran-depresion | 2a | 1929 – 1939 |
+larga-marcha | 2a | 1934 – 1935 | Yan'an (China) | 36.59, 109.49
+noche-de-los-cuchillos-largos | 2a | 30 jun. 1934 – 2 jul. 1934 | @Munich
+segunda-guerra-italo-etiope | 2a | 3 oct. 1935 – 5 may. 1936 | @Adis
+batalla-de-madrid | 2a | 1936 – 1939 | @Madrid
+batalla-del-jarama | 2a | 6 feb. 1937 – 27 feb. 1937 | @Jarama
+bombardeo-de-guernica | 2a | 26 abr. 1937 | Guernica (España) | 43.31, -2.68
+batalla-de-brunete | 2a | 6 jul. 1937 – 25 jul. 1937 | Brunete (España) | 40.40, -4.00
+batalla-de-teruel | 2a | 15 dic. 1937 – 22 feb. 1938 | Teruel (España) | 40.34, -1.11
+batalla-del-ebro | 2a | 25 jul. 1938 – 16 nov. 1938 | Gandesa (España) | 41.05, 0.44
+segunda-guerra-sino-japonesa | 2a | 7 jul. 1937 – 2 sep. 1945 | @Chongqing
+masacre-de-nankin | 2a | 13 dic. 1937 – 1938 | @Nankin
+noche-de-los-cristales-rotos | 2a | 9 nov. 1938 – 10 nov. 1938 | @Berlin
+invasion-de-polonia | 2g | 1 sep. 1939 – 6 oct. 1939 | @Varsovia
+guerra-de-invierno | 2g | 30 nov. 1939 – 13 mar. 1940 | Istmo de Carelia (Rusia) | 60.50, 29.50
+batalla-de-francia | 2g | 10 may. 1940 – 25 jun. 1940 | Sedán (Francia) | 49.70, 4.94
+evacuacion-de-dunkerque | 2g | 26 may. 1940 – 4 jun. 1940 | Dunkerque (Francia) | 51.04, 2.38
+batalla-de-inglaterra | 2g | 10 jul. 1940 – 31 oct. 1940 | Sur de Inglaterra (Reino Unido) | 51.20, 0.60
+operacion-barbarroja | 2g | 22 jun. 1941 – 5 dic. 1941 | Brest (Bielorrusia) | 52.10, 23.70
+sitio-de-leningrado | 2g | 8 sep. 1941 – 27 ene. 1944 | @Petrogrado
+batalla-de-moscu | 2g | 2 oct. 1941 – 7 ene. 1942 | @Moscu
+ataque-a-pearl-harbor | 2g | 7 dic. 1941 | Pearl Harbor (Estados Unidos) | 21.36, -157.95
+batalla-de-midway | 2g | 4 jun. 1942 – 7 jun. 1942 | Atolón de Midway | 28.21, -177.37
+batalla-de-guadalcanal | 2g | 7 ago. 1942 – 9 feb. 1943 | Guadalcanal (Islas Salomón) | -9.43, 160.05
+batalla-de-el-alamein | 2g | 23 oct. 1942 – 11 nov. 1942 | El Alamein (Egipto) | 30.83, 28.95
+batalla-de-kursk | 2g | 5 jul. 1943 – 23 ago. 1943 | Kursk (Rusia) | 51.73, 36.19
+desembarco-de-sicilia | 2g | 10 jul. 1943 – 17 ago. 1943 | Gela (Italia) | 37.07, 14.25
+batalla-de-montecassino | 2g | 17 ene. 1944 – 18 may. 1944 | Cassino (Italia) | 41.49, 13.81
+levantamiento-de-varsovia | 2g | 1 ago. 1944 – 2 oct. 1944 | @Varsovia
+batalla-de-las-ardenas | 2g | 16 dic. 1944 – 25 ene. 1945 | Bastoña (Bélgica) | 50.00, 5.72
+batalla-de-iwo-jima | 2g | 19 feb. 1945 – 26 mar. 1945 | Iwo Jima (Japón) | 24.78, 141.32
+batalla-de-okinawa | 2g | 1 abr. 1945 – 22 jun. 1945 | Okinawa (Japón) | 26.35, 127.80
+conferencia-de-yalta | 2g | 4 feb. 1945 – 11 feb. 1945 | Yalta (Crimea) | 44.47, 34.14
+batalla-de-berlin | 2g | 16 abr. 1945 – 2 may. 1945 | @Berlin
+bombas-atomicas-de-hiroshima-y-nagasaki | 2g | 6 ago. 1945 – 9 ago. 1945 | @Hiroshima
+juicios-de-nuremberg | 2g | 20 nov. 1945 – 1 oct. 1946 | @Nuremberg
+crisis-de-julio | 1g | 28 jun. 1914 – 4 ago. 1914 | @Viena
+batalla-de-las-fronteras | 1g | 7 ago. 1914 – 6 sep. 1914 | Longwy (Francia) | 49.52, 5.76
+batalla-de-tannenberg-1914 | 1g | 26 ago. 1914 – 30 ago. 1914 | @Tannenberg
+primera-batalla-del-marne | 1g | 6 sep. 1914 – 12 sep. 1914 | @Marne
+carrera-hacia-el-mar | 1g | 17 sep. 1914 – 19 oct. 1914 | Arrás (Francia) | 50.29, 2.78
+batalla-de-los-lagos-masurianos | 1g | 7 sep. 1914 – 14 sep. 1914 | Giżycko (Polonia) | 54.04, 21.77
+tregua-de-navidad | 1g | 24 dic. 1914 – 26 dic. 1914 | Ploegsteert (Bélgica) | 50.73, 2.88
+segunda-batalla-de-ypres | 1g | 22 abr. 1915 – 25 may. 1915 | Ypres (Bélgica) | 50.85, 2.89
+hundimiento-del-lusitania | 1g | 7 may. 1915 | Costa sur de Irlanda | 51.42, -8.55
+batalla-de-caporetto | 1g | 24 oct. 1917 – 19 nov. 1917 | Kobarid, antigua Caporetto (Eslovenia) | 46.25, 13.58
+batalla-de-passchendaele | 1g | 31 jul. 1917 – 10 nov. 1917 | Passendale (Bélgica) | 50.90, 3.02
+batallas-del-isonzo | 1g | 23 jun. 1915 – 1917 | Gorizia (Italia) | 45.94, 13.62
+revuelta-arabe | 1g | 1916 – 1918 | @Meca
+batalla-de-megido-de-1918 | 1g | 19 sep. 1918 – 25 sep. 1918 | Megido (Israel) | 32.58, 35.18
+telegrama-zimmermann | 1g | 1917 | @Washington
+entrada-de-estados-unidos-en-la-primera-guerra-mundial | 1g | 6 abr. 1917 | @Washington
+ofensiva-de-primavera | 1g | 21 mar. 1918 – 18 jul. 1918 | San Quintín (Francia) | 49.85, 3.29
+ofensiva-de-los-cien-dias | 1g | 8 ago. 1918 – 11 nov. 1918 | Amiens (Francia) | 49.89, 2.30
+armisticio-de-1918 | 1g | 11 nov. 1918 | Compiègne (Francia) | 49.43, 2.91
+gripe-espanola | 1g | 1918 – 1920 |
+tratado-de-brest-litovsk | 1g | 3 mar. 1918 | Brest (Bielorrusia) | 52.10, 23.70
+guerra-polaco-sovietica | 1p | 1919 – 1921 | @Varsovia
+batalla-de-varsovia-de-1920 | 1p | 13 ago. 1920 – 25 ago. 1920 | @Varsovia
+levantamiento-de-kronstadt | 1p | 1 mar. 1921 – 18 mar. 1921 | Kronstadt (Rusia) | 59.99, 29.77
+holodomor | 2a | 1932 – 1933 | Járkov (Ucrania) | 49.99, 36.23
+gran-purga | 2a | 1936 – 1938 | @Moscu
+revolucion-de-noviembre | 1g | 1918 – 1919 | @Berlin
+revuelta-espartaquista | 1p | 5 ene. 1919 – 12 ene. 1919 | @Berlin
+putsch-de-kapp | 1p | 13 mar. 1920 – 17 mar. 1920 | @Berlin
+putsch-de-la-cerveceria | 1p | 8 nov. 1923 – 9 nov. 1923 | @Munich
+hiperinflacion-alemana | 1p | 1921 – 1923 | @Berlin
+incendio-del-reichstag | 2a | 27 feb. 1933 | @Berlin
+leyes-de-nuremberg | 2a | 15 sep. 1935 | @Nuremberg
+anschluss | 2a | 12 mar. 1938 – 13 mar. 1938 | @Viena
+acuerdos-de-munich | 2a | 30 sep. 1938 | @Munich
+pacto-ribbentrop-molotov | 2a | 23 ago. 1939 | @Moscu
+invasion-de-noruega | 2g | 9 abr. 1940 – 10 jun. 1940 | Narvik (Noruega) | 68.44, 17.43
+blitz | 2g | 7 sep. 1940 – 11 may. 1941 | @Londres
+batalla-del-atlantico | 2g | 3 sep. 1939 – 8 may. 1945 | Atlántico Norte | 50.00, -30.00
+batalla-del-mar-del-coral | 2g | 4 may. 1942 – 8 may. 1942 | Mar del Coral | -13.00, 154.00
+batalla-del-golfo-de-leyte | 2g | 23 oct. 1944 – 26 oct. 1944 | Golfo de Leyte (Filipinas) | 10.70, 125.50
+bombardeos-de-hiroshima-y-nagasaki | 2g | 6 ago. 1945 – 9 ago. 1945 | @Hiroshima
+rendicion-de-japon | 2g | 15 ago. 1945 – 2 sep. 1945 | Bahía de Tokio (Japón) | 35.35, 139.76
+operacion-torch | 2g | 8 nov. 1942 – 16 nov. 1942 | Argel (Argelia) | 36.75, 3.06
+levantamiento-del-gueto-de-varsovia | 2g | 19 abr. 1943 – 16 may. 1943 | @Varsovia
+conferencia-de-wannsee | 2g | 20 ene. 1942 | @Berlin
+masacre-de-katyn | 2g | 1940 | Katyn (Rusia) | 54.77, 31.79
+conferencia-de-teheran | 2g | 28 nov. 1943 – 1 dic. 1943 | @Teheran
+conferencia-de-potsdam | 2g | 17 jul. 1945 – 2 ago. 1945 | @Potsdam
+bombardeo-de-dresde | 2g | 13 feb. 1945 – 15 feb. 1945 | Dresde (Alemania) | 51.05, 13.74
+marcha-de-la-muerte-de-bataan | 2g | 1942 | Península de Bataán (Filipinas) | 14.65, 120.45
+incidente-del-puente-de-marco-polo | 2a | 7 jul. 1937 | Pekín (China) | 39.85, 116.21
+incidente-de-mukden | 2a | 18 sep. 1931 | @Shenyang
+incidente-de-xi-an | 2a | 12 dic. 1936 – 25 dic. 1936 | Xi'an (China) | 34.34, 108.94
+movimiento-del-cuatro-de-mayo | 1p | 4 may. 1919 | @Pekin
+expedicion-del-norte | 1p | 1926 – 1928 | Wuhan (China) | 30.59, 114.31
+masacre-de-shanghai | 1p | 12 abr. 1927 | @Shanghai
+guerra-civil-china-primera-fase | 1p | 1927 – 1937 | Nanchang (China) | 28.68, 115.86
+marcha-de-la-sal | 2a | 12 mar. 1930 – 6 abr. 1930 | Dandi (India) | 20.89, 72.80
+masacre-de-amritsar | 1p | 13 abr. 1919 | Amritsar (India) | 31.62, 74.88
+guerra-cristera | 1p | 1926 – 1929 | Los Altos de Jalisco (México) | 20.82, -102.77
+proclamacion-de-la-segunda-republica | 2a | 14 abr. 1931 | @Madrid
+revolucion-de-asturias-de-1934 | 2a | 5 oct. 1934 – 18 oct. 1934 | Oviedo (España) | 43.36, -5.85
+golpe-de-estado-de-1936 | 2a | 17 jul. 1936 – 18 jul. 1936 | @Melilla
+batalla-de-belchite | 2a | 24 ago. 1937 – 6 sep. 1937 | Belchite (España) | 41.31, -0.75
+batalla-de-jarama | 2a | 6 feb. 1937 – 27 feb. 1937 | @Jarama
+sitio-del-alcazar-de-toledo | 2a | 21 jul. 1936 – 27 sep. 1936 | Toledo (España) | 39.86, -4.02
+guerra-del-chaco | 2a | 9 sep. 1932 – 12 jun. 1935 | Boquerón (Paraguay) | -22.79, -59.95
+guerra-greco-turca-de-1919-1922 | 1p | 15 may. 1919 – 11 oct. 1922 | Esmirna (Turquía) | 38.42, 27.14
+gran-incendio-de-esmirna | 1p | 13 sep. 1922 – 22 sep. 1922 | Esmirna (Turquía) | 38.42, 27.14
+tratado-de-lausana | 1p | 24 jul. 1923 | Lausana (Suiza) | 46.52, 6.63
+fundacion-de-la-sociedad-de-naciones | 1p | 10 ene. 1920 | @Ginebra
+new-deal | 2a | 1933 – 1939 | @Washington
+declaracion-balfour | 1g | 2 nov. 1917 | @Londres
+acuerdo-sykes-picot | 1g | 16 may. 1916 | @Londres
+# din
+romanov-caida | 1g | 15 mar. 1917 – 17 jul. 1918 | Ekaterimburgo (Rusia) | 56.84, 60.61
+windsor | 1g | 17 jul. 1917 – hoy | Windsor (Reino Unido) | 51.48, -0.60
+sociedad-de-naciones | 1p | 1920 – 1946 | @Ginebra
+wehrmacht | 2g | 1935 – 1945 | @Berlin
+ss | 2g | 1925 – 1945 | @Berlin
+gestapo | 2a | 1933 – 1945 | @Berlin
+ejercito-rojo | 2g | 1918 – 1946 | @Moscu
+brigadas-internacionales | 2a | 1936 – 1938 | Albacete (España) | 38.99, -1.86
+legion-condor | 2a | 1936 – 1939 | @Burgos
+resistencia-francesa | 2g | 1940 – 1944 | Lyon (Francia) | 45.76, 4.84
+partisanos-yugoslavos | 2g | 1941 – 1945 | Jajce (Bosnia y Herzegovina) | 44.34, 17.27
+kamikazes | 2g | 1944 – 1945 | Mabalacat (Filipinas) | 15.22, 120.57
+afrika-korps | 2g | 1941 – 1943 | @Libia
+kuomintang | 1p | 1912 – hoy | Cantón (China) | 23.13, 113.26
+partido-comunista-de-china | 1p | 1921 – hoy | @Shanghai
+komintern | 1p | 1919 – 1943 | @Moscu
+falange-espanola | 2a | 1933 – 1937 | @Madrid
+frente-popular | 2a | 1936 – 1939 | @Madrid
+legion-espanola | 1p | 1920 – hoy | Ceuta (España) | 35.89, -5.32
+potencias-del-eje | 2g | 1936 – 1945 | @Berlin
+aliados | 2g | 1939 – 1945 |
+casa-de-windsor | 1g | 17 jul. 1917 – hoy | Windsor (Reino Unido) | 51.48, -0.60
+casa-de-saboya-tardia | 1g | 1861 – 1946 | @Roma
+casa-de-karaorevic-tardia | 1p | 1903 – 1945 | @Belgrado
+casa-de-hohenzollern-sigmaringen-rumana | 1g | 1866 – 1947 | @Bucarest
+dinastia-hachemi | 1g | 1916 – hoy | @Aman
+dinastia-pahlavi | 1p | 1925 – 1979 | @Teheran
+dinastia-de-mehmet-ali-tardia | 1g | 1914 – 1953 | @Cairo
+partido-nazi | 2a | 1920 – 1945 | @Munich
+sa | 2a | 1921 – 1945 | @Munich
+luftwaffe | 2g | 1935 – 1945 | @Berlin
+kriegsmarine | 2g | 1935 – 1945 | Kiel (Alemania) | 54.32, 10.14
+juventudes-hitlerianas | 2a | 1926 – 1945 | @Berlin
+rosa-blanca | 2g | 1942 – 1943 | @Munich
+orquesta-roja | 2g | c. 1940 – 1943 | @Berlin
+partido-nacional-fascista | 1p | 1921 – 1943 | @Roma
+camisas-negras | 1p | 1919 – 1943 | Milán (Italia) | 45.46, 9.19
+guardia-de-hierro-rumana | 1p | 1927 – 1941 | @Bucarest
+cruces-flechadas | 2g | 1935 – 1945 | @Budapest
+ustacha | 2g | c. 1930 – 1945 | @Zagreb
+chetniks | 2g | 1941 – 1945 | Ravna Gora (Serbia) | 44.13, 20.03
+maquis | 2g | 1942 – 1944 | Meseta de Glières (Francia) | 45.96, 6.33
+ejercito-nacional-polaco | 2g | 1942 – 1945 | @Varsovia
+checa | 1g | 20 dic. 1917 – 1922 | @Moscu
+nkvd | 2a | 1934 – 1946 | @Moscu
+partido-comunista-de-la-union-sovietica | 1g | 1912 – 1991 | @Moscu
+guardias-blancos | 1g | 1917 – 1922 | Krasnodar (Rusia) | 45.04, 38.98
+ejercito-negro-de-majno | 1g | 1918 – 1921 | @Huliaipole
+legion-checoslovaca | 1g | 1914 – 1920 | Cheliábinsk (Rusia) | 55.16, 61.40
+ejercito-rojo-chino | 1p | 1927 – 1937 | Jinggangshan (China) | 26.57, 114.17
+senores-de-la-guerra-chinos | 1g | 1916 – 1928 | @Pekin
+ejercito-de-kwantung | 2a | 1919 – 1945 | Lüshun, antiguo Port Arthur (China) | 38.81, 121.24
+kempeitai | 2g | 1881 – 1945 | @Tokio
+sociedad-del-dragon-negro | 2a | 1901 – 1946 | @Tokio
+viet-minh | 2g | 1941 – 1954 | Pác Bó (Vietnam) | 22.98, 106.05
+congreso-nacional-indio | 1p | 1885 – hoy | Bombay (India) | 19.08, 72.88
+hermanos-musulmanes | 1p | 1928 – hoy | Ismailía (Egipto) | 30.60, 32.27
+hagana | 1p | 1920 – 1948 | @Jerusalen
+irgun | 2a | 1931 – 1948 | @Jerusalen
+lehi | 2g | 1940 – 1948 | Tel Aviv (Israel) | 32.07, 34.78
+ejercito-republicano-irlandes | 1p | 1919 – 1922 | @Dublin
+requetes | 2a | c. 1907 – 1939 | Pamplona (España) | 42.81, -1.65
+fai | 1p | 1927 – hoy | Valencia (España) | 39.47, -0.38
+poum | 2a | 1935 – 1980 | @Barcelona
+regulares | 1p | 1911 – hoy | @Melilla
+corpo-truppe-volontarie | 2a | 1936 – 1939 | Guadalajara (España) | 40.63, -3.17
+cuerpo-expedicionario-estadounidense | 1g | 1917 – 1920 | Chaumont (Francia) | 48.11, 5.14
+fuerzas-aliadas | 2g | 1939 – 1945 |
+proyecto-manhattan | 2g | 1942 – 1946 | Los Álamos (Estados Unidos) | 35.88, -106.30
+bletchley-park | 2g | 1939 – 1946 | @Bletchley
+soe | 2g | 1940 – 1946 | @Londres
+oss | 2g | 1942 – 1945 | @Washington
+tuskegee-airmen | 2g | 1941 – 1946 | Tuskegee (Estados Unidos) | 32.42, -85.69
+anzac | 1g | 1914 – 1916 | Cala Anzac, Galípoli (Turquía) | 40.24, 26.28
+dominios-britanicos-en-guerra | 1g | 1914 – 1945 |
+ku-klux-klan-segundo | 1g | 1915 – 1944 | Stone Mountain (Estados Unidos) | 33.81, -84.15
+mafia-estadounidense | 1p | c. 1890 – hoy | @NuevaYork
+# ciu
+ciudad-libre-de-danzig | 1p | 15 nov. 1920 – 1 sep. 1939 | Gdansk, antigua Danzig (Polonia) | 54.35, 18.65
+estado-libre-de-fiume | 1p | 1920 – 1924 | @Fiume
+zona-internacional-de-tanger | 1p | 1923 – 1956 | Tánger (Marruecos) | 35.77, -5.80
+ciudad-del-vaticano | 1p | 11 feb. 1929 – hoy | Ciudad del Vaticano | 41.90, 12.45
+concesion-internacional-de-shanghai | 1p | 1863 – 1943 | @Shanghai

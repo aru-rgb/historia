@@ -1,0 +1,68 @@
+Petrogrado | San Petersburgo (Rusia) | 59.94, 30.31
+Moscu | Moscú (Rusia) | 55.75, 37.62
+Berlin | Berlín (Alemania) | 52.52, 13.40
+Weimar | Weimar (Alemania) | 50.98, 11.32
+Munich | Múnich (Alemania) | 48.14, 11.58
+Nuremberg | Núremberg (Alemania) | 49.45, 11.08
+Roma | Roma (Italia) | 41.90, 12.50
+Tokio | Tokio (Japón) | 35.68, 139.76
+Madrid | Madrid (España) | 40.42, -3.70
+Burgos | Burgos (España) | 42.34, -3.70
+Barcelona | Barcelona (España) | 41.39, 2.17
+Ankara | Ankara (Turquía) | 39.93, 32.86
+Vichy | Vichy (Francia) | 46.13, 3.43
+Paris | París (Francia) | 48.86, 2.35
+Varsovia | Varsovia (Polonia) | 52.23, 21.01
+Cracovia | Cracovia (Polonia) | 50.06, 19.94
+Changchun | Changchun (China) | 43.88, 125.32
+Shenyang | Shenyang (China) | 41.80, 123.43
+Nankin | Nankín (China) | 32.06, 118.80
+Chongqing | Chongqing (China) | 29.56, 106.55
+Shanghai | Shanghái (China) | 31.23, 121.47
+Pekin | Pekín (China) | 39.90, 116.40
+Ulan | Ulán Bator (Mongolia) | 47.92, 106.92
+Belgrado | Belgrado (Serbia) | 44.80, 20.46
+Budapest | Budapest (Hungría) | 47.50, 19.04
+Helsinki | Helsinki (Finlandia) | 60.17, 24.94
+Dublin | Dublín (Irlanda) | 53.35, -6.26
+Adis | Adís Abeba (Etiopía) | 9.03, 38.74
+Rio | Río de Janeiro (Brasil) | -22.91, -43.17
+Viena | Viena (Austria) | 48.21, 16.37
+Praga | Praga (Chequia) | 50.08, 14.43
+Cairo | El Cairo (Egipto) | 30.04, 31.24
+Bagdad | Bagdad (Irak) | 33.31, 44.37
+Aman | Amán (Jordania) | 31.95, 35.93
+Meca | La Meca (Arabia Saudí) | 21.42, 39.83
+Riad | Riad (Arabia Saudí) | 24.71, 46.68
+Jerusalen | Jerusalén | 31.78, 35.22
+Teheran | Teherán (Irán) | 35.69, 51.39
+Kabul | Kabul (Afganistán) | 34.53, 69.17
+Bangkok | Bangkok (Tailandia) | 13.75, 100.50
+Londres | Londres (Reino Unido) | 51.51, -0.13
+Zagreb | Zagreb (Croacia) | 45.81, 15.98
+Rangun | Rangún (Birmania) | 16.80, 96.16
+Manila | Manila (Filipinas) | 14.60, 120.98
+Mexico | Ciudad de México (México) | 19.43, -99.13
+BsAs | Buenos Aires (Argentina) | -34.60, -58.38
+SantoDomingo | Santo Domingo (República Dominicana) | 18.47, -69.90
+Habana | La Habana (Cuba) | 23.13, -82.38
+Washington | Washington (Estados Unidos) | 38.90, -77.04
+NuevaYork | Nueva York (Estados Unidos) | 40.71, -74.01
+Ginebra | Ginebra (Suiza) | 46.20, 6.14
+Bucarest | Bucarest (Rumanía) | 44.43, 26.10
+Sofia | Sofía (Bulgaria) | 42.70, 23.32
+Oslo | Oslo (Noruega) | 59.91, 10.75
+Huliaipole | Huliaipole (Ucrania) | 47.66, 36.26
+Fiume | Rijeka, antigua Fiume (Croacia) | 45.33, 14.44
+Delhi | Delhi (India) | 28.61, 77.21
+Melilla | Melilla (España) | 35.29, -2.94
+Verdun | Verdún (Francia) | 49.16, 5.38
+Marne | Río Marne (Francia) | 49.02, 3.39
+Tannenberg | Stębark, antigua Tannenberg (Polonia) | 53.50, 20.13
+Stalingrado | Volgogrado, antigua Stalingrado (Rusia) | 48.71, 44.51
+Jarama | Valle del Jarama (España) | 40.22, -3.52
+Normandia | Normandía (Francia) | 49.37, -0.88
+Hiroshima | Hiroshima (Japón) | 34.39, 132.45
+Bletchley | Bletchley Park (Reino Unido) | 52.00, -0.74
+Libia | Trípoli (Libia) | 32.89, 13.19
+Potsdam | Potsdam (Alemania) | 52.39, 13.06
