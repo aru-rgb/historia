@@ -3,7 +3,7 @@ relacionados: sumer gran-inundacion-de-shuruppak ziusudra ubara-tutu atrahasis-y
 ---
 # Apertura
 ## Ficha rápida
-!entrada «Hombre de Shuruppak, derriba tu casa, construye un barco.» Con esas palabras avisa un dios al héroe en el *Poema de Gilgamesh*. La ciudad del Diluvio existió de verdad. No guardaba un arca, sino cuentas de asnos, raciones de cebada y una colección de consejos de padre a hijo.
+!entrada «Hombre de Shuruppak, derriba tu casa, construye un barco.» Con esas palabras avisa un dios al héroe en el *Poema de Gilgamesh*. La ciudad del Diluvio existió de verdad. Los arqueólogos no han encontrado en ella un arca, sino algo que cuenta mucho más sobre sus habitantes: cuentas de asnos, raciones de cebada, graneros enormes y una colección de consejos de padre a hijo.
 : Nombre antiguo = Shuruppak, Shuruppag en sumerio
 : Nombre actual = Tell Fara, provincia de Al-Qadisiya, Irak
 : Vida = c. 3000 – 2000 a. C.
@@ -13,7 +13,14 @@ relacionados: sumer gran-inundacion-de-shuruppak ziusudra ubara-tutu atrahasis-y
 : Archivos = Unas mil tablillas de hacia el 2600 – 2500 a. C.
 : Estado actual = Muy dañada por el saqueo; investigada de nuevo desde 2016
 ## En pocas palabras
-Shuruppak fue una ciudad del centro de Sumer, a medio camino entre Nippur y Uruk. A mediados del III milenio era un gran lugar de administración, donde se reunía y alimentaba a hombres de varias ciudades aliadas. Los sumerios la recordaron por otra cosa: allí vivía el último rey anterior al Diluvio.
+Shuruppak fue una ciudad de Sumer, el antiguo país del sur de Irak. Estaba a medio camino entre otras dos más famosas, [Nippur](nippur) y [Uruk](uruk). Hace unos 4.500 años era un gran centro de administración. Allí se reunía, se organizaba y se daba de comer a hombres llegados de varias ciudades.
+Lo sabemos porque sus **escribas**, los profesionales de la escritura, lo apuntaban todo en tablillas de barro. Son de las más antiguas que se pueden leer con cierta seguridad.
+Pero los sumerios la recordaron por otra cosa. Según su tradición, allí vivía [Ziusudra](ziusudra), el hombre que sobrevivió al Diluvio en un barco. Es un relato mucho más antiguo que el de Noé en la Biblia, y se le parece mucho.
+!caja Tres nombres que se confunden
+**Shuruppak, la ciudad.** Un lugar real, excavado.
+**Shuruppak, el padre.** Un personaje de la literatura que se llama igual que la ciudad y da consejos a su hijo.
+**Fara.** El nombre árabe actual del lugar. Los historiadores lo usan también para la época y el tipo de escritura de sus tablillas.
+!fin
 ## Línea del tiempo
 > c. 3000 a. C. = Primera ocupación conocida.
 > c. 2900 a. C. = Inundación que deja una capa de limo.
@@ -23,56 +30,100 @@ Shuruppak fue una ciudad del centro de Sumer, a medio camino entre Nippur y Uruk
 > c. 2000 a. C. = Abandono.
 > 1902 – 1903 = Excavación alemana.
 > 2016 – 2024 = Nuevos trabajos de la Universidad de Múnich.
+# La historia contada
+## El hombre que escuchó a una pared
+!nota Este es el relato sumerio del Diluvio, contado con palabras sencillas. La tablilla que lo conserva está rota y le falta más de la mitad. Es un mito, no una crónica.
+Al principio, dice la historia, los dioses repartieron cinco ciudades. La primera fue Eridu. La última, Shuruppak.
+En Shuruppak reinaba Ziusudra, un hombre humilde que cada día estaba pendiente de los dioses. Mientras tanto, en el cielo, se tomaba una decisión terrible: un diluvio iba a acabar con la humanidad. No todos los dioses estaban contentos. La diosa madre lloraba por su gente. Pero lo habían jurado, y no se podía decir nada.
+El dios Enki encontró la manera. Había jurado no contárselo a ningún hombre. No había jurado nada sobre las paredes. Así que Ziusudra, de pie junto a un muro, oyó una voz: «Pared, escucha mis palabras». Y la voz lo contó todo.
+Todos los vientos se levantaron a la vez. Durante siete días y siete noches, el agua barrió la tierra y las olas zarandearon el gran barco. Después salió Utu, el Sol. Ziusudra abrió un hueco en el casco, y la luz entró. El hombre se inclinó, tocó el suelo con la frente y ofreció a los dioses bueyes y ovejas.
+Los dioses, que habían querido destruirlo todo, le dieron una vida sin fin. Lo enviaron a vivir a Dilmun, una tierra lejana al otro lado del mar, por donde sale el Sol. Había salvado a los animales y a la semilla de los hombres.
+## Mientras tanto, en la ciudad de verdad
+!nota Escena imaginaria, construida con lo que registran las tablillas de hacia el 2500 a. C.: raciones, asnos y gente llegada de otras ciudades.
+Nadie, en la cola del grano, piensa en el Diluvio.
+Es temprano y ya hay polvo. Un grupo de hombres de Uruk espera su cebada. Detrás hay otros de Adab, y alguno de Nippur. Cada uno habla un poco distinto, y todos se quejan de lo mismo: de lo lento que es el escriba.
+El escriba no levanta la cabeza. Moja el barro, aprieta la caña, cuenta. Tantos hombres, tantas medidas. Un correo que acaba de llegar de Lagash pide comida para él. Un muchacho trae la noticia de que se ha roto la rueda de un carro. También hay que apuntarla.
+Más allá, unos trabajadores descienden por una escalera a un silo tan hondo que sus voces suenan como dentro de una vasija. Sale el grano, saco a saco.
+Por la tarde, el escriba enseña a un aprendiz. Hoy no toca hacer cuentas. Toca copiar los consejos del viejo Shuruppak a su hijo. «No compres un burro que rebuzna», lee el muchacho, y se ríe. Fuera, como si lo hubiera oído, rebuzna uno.
 # El lugar
 ## A la orilla del Éufrates
-Un brazo del río pasaba junto a la ciudad. Los estudios recientes con drones y magnetómetros, que detectan muros enterrados sin excavar, han dibujado una muralla, un puerto y un muelle.
+Un brazo del río Éufrates pasaba junto a la ciudad. Por él llegaban barcas con grano, caña y viajeros. Era a la vez su fuente de agua, su despensa y su carretera.
+Hoy aquello es un desierto, y el río corre lejos. Para volver a ver la ciudad, los arqueólogos usan drones, que la fotografían desde el aire, y **magnetómetros**, aparatos que notan pequeñísimas diferencias magnéticas en el suelo. Un muro de barro enterrado no se comporta igual que la tierra que lo rodea. Es una especie de radiografía. Así han aparecido una muralla, un puerto y un muelle sin mover apenas una palada.
 !fig sumer-mapa-da
 ## Cómo lo sabemos
-Los alemanes excavaron durante ocho meses entre 1902 y 1903, con largas zanjas. Encontraron 847 tablillas y otros 133 fragmentos. En 1931, Erich Schmidt dirigió una campaña norteamericana. Harriet Martin recorrió la superficie en 1973. El equipo de Múnich trabaja hoy entre miles de agujeros de saqueadores.
+- **1902 – 1903.** Un equipo alemán excava durante ocho meses, con largas zanjas que atraviesan la colina. Encuentra 847 tablillas y otros 133 fragmentos.
+- **1931.** Erich Schmidt dirige una campaña norteamericana.
+- **1973.** Harriet Martin recorre la superficie y estudia lo que asoma en ella.
+- **Desde 2016.** Trabaja allí un equipo de la Universidad de Múnich, entre miles de agujeros abiertos por saqueadores.
+Las zanjas de 1902 eran rápidas, pero poco finas. Se parecen a leer un libro arrancando una página de cada veinte. Una parte del trabajo actual consiste en entender qué cortaron aquellas zanjas.
 # Su historia
-## La ciudad que alimentaba a los demás
-Entre el 2600 y el 2500 a. C., los escribas apuntaron raciones, asnos, carros, barcos y campos. Aparecen personas de Uruk, Adab, Nippur, Lagash y Umma, y correos que iban y venían.
+## Antes de los archivos (c. 3000 – 2600 a. C.)
+La ciudad ya existía hacia el 3000 a. C. Poco después sufrió una **inundación** grande, que dejó una capa de limo, el barro fino que arrastra el río. Fue un desastre real, pero local. Volvieron a construir encima, y siguieron.
+## La ciudad que alimentaba a los demás (c. 2600 – 2500 a. C.)
+Es su mejor momento, y el mejor conocido. Los escribas anotan raciones, asnos, carros, barcos y campos. En las listas aparecen personas de Uruk, Adab, Nippur, Lagash y Umma, además de los correos que iban y venían entre ellas.
+¿Qué hacía allí tanta gente de fuera? Trabajar, quizá prepararse para la guerra, o ambas cosas. Las tablillas dicen a quién se dio de comer. No explican por qué, porque quien las escribía ya lo sabía.
 !caja Se discute: una liga de seis ciudades
-Se ha propuesto que las seis formaban una alianza, llamada por los investigadores «hexápolis», con Shuruppak como lugar de reunión y abastecimiento. **Eric Cripps** (2013) cree que pudo estar bajo la autoridad de Kish. Se conocen las listas, no el tratado. La forma exacta de esa unión es una reconstrucción.
+Se ha propuesto que las seis formaban una alianza, llamada por los investigadores «hexápolis», que en griego significa «seis ciudades». Shuruppak sería el lugar de reunión y abastecimiento.
+**Eric Cripps** (2013) cree que pudo estar bajo la autoridad de Kish, la gran ciudad del norte.
+**Lo que se conoce** son las listas, no el tratado. La forma exacta de esa unión es una reconstrucción.
 !fin
 !fig sumer-22
-## Un final lento
-Acad la incluyó en su imperio y Ur nombró allí gobernadores. Las últimas tablillas fechadas son de tiempos de [Shu-Sin](shu-sin). Hacia el 2000 a. C. quedó vacía, quizá porque el río se alejó. Nadie volvió a construir una ciudad encima, y por eso los niveles antiguos están tan cerca de la superficie y tan expuestos a los ladrones.
+## Un final lento (c. 2350 – 2000 a. C.)
+Shuruppak no cayó en una gran batalla que conozcamos. Se apagó. El imperio de Acad la incluyó en sus dominios, y los reyes de Ur nombraron allí gobernadores. Las últimas tablillas con fecha son de tiempos de [Shu-Sin](shu-sin).
+Hacia el 2000 a. C. quedó vacía, quizá porque el río se alejó. Sin río no había campos, y sin campos no había ciudad.
+Nadie volvió a construir encima. Para los arqueólogos es una suerte, porque la ciudad de hace 4.500 años está casi a ras de suelo. Para los ladrones, también.
 # Vivir en la ciudad
 ## Contar para vivir
-Más de cien tablillas anotan raciones de trabajadores. Hay decenas de mercaderes, constructores de barcas y artesanos. Los sellos que cerraban puertas y jarras dejaron un millar de impresiones en barro, con escenas de héroes y animales en lucha. En 2022 aparecieron otras 180.
+Más de cien tablillas anotan **raciones**, la cantidad de comida que recibía cada trabajador. En un mundo sin monedas, la cebada era el sueldo.
+Por los textos pasan mercaderes, constructores de barcas y artesanos. Y donde no llegan las palabras, llegan los sellos. Eran pequeños cilindros de piedra grabados que se hacían rodar sobre barro fresco para cerrar una puerta o una jarra. Funcionaban como un precinto: si el barro estaba roto, alguien había entrado. De Shuruppak se conocen un millar de esas impresiones, con héroes y animales en lucha. En 2022 aparecieron otras 180.
 !fig sumer-25
 !fig sumer-59
 ### Graneros bajo tierra
-En el tercio norte de la colina principal se concentran más de treinta silos redondos, hundidos en el suelo. Tienen entre 2 y 6,5 metros de diámetro. Erich Schmidt vació dos en 1931 y bajó hasta los 8 metros. Los muros eran de ladrillo cocido puesto en espiga, con betún por fuera, y el que se excavó hace poco estaba encalado por dentro.
+En la parte norte de la colina hay más de treinta silos redondos, hundidos en el suelo. Tienen entre 2 y 6,5 metros de diámetro. Erich Schmidt vació dos en 1931 y bajó hasta los 8 metros, la altura de una casa de casi tres pisos. Sus muros eran de ladrillo cocido puesto en espiga, con betún por fuera para que no entrara la humedad. El que se excavó hace poco estaba encalado por dentro.
 Tantos silos juntos hacen pensar en reservas de grano para toda la ciudad. Es la interpretación del equipo de Múnich, no un dato escrito en ninguna tablilla. Su fecha tampoco es segura: probablemente la época de las tablillas de Fara, quizá antes.
 ## Los primeros manuales
-Junto a las cuentas había textos de escuela: listas de dioses, de peces, de oficios, problemas de cálculo. Los sumerios aprendían a escribir copiando el mundo por orden.
+Junto a las cuentas había textos de escuela. Son listas: de dioses, de peces, de oficios. También hay problemas de cálculo. Los sumerios aprendían a escribir copiando el mundo por orden, una palabra debajo de otra.
+Puede parecer aburrido, y seguramente lo era. Pero esas listas son lo más parecido a un diccionario y a una enciclopedia que existía entonces.
 # Monumentos y cultura
 ## Consejos para un hijo
-Las *Instrucciones de Shuruppak* son una de las obras literarias más antiguas que se conocen. Un padre, llamado como la ciudad, habla a su hijo Ziusudra:
+Las *Instrucciones de Shuruppak* son una de las obras literarias más antiguas que se conocen. Un padre habla a su hijo Ziusudra. No le explica cómo ser un héroe, sino cómo no meterse en líos:
 - No compres un burro que rebuzna.
-- No avales a nadie.
-- No viajes solo de noche.
-- No te metas en una pelea ni la empieces.
+- No robes nada.
+- No avales a nadie, porque ese hombre te tendrá atrapado.
+- No te quedes mirando donde haya una pelea, o acabarás de testigo.
+- No viajes de noche: la noche esconde lo bueno y lo malo.
 - No hables con soberbia a tu madre.
+- El hermano mayor es como un padre, y la hermana mayor, como una madre.
 !nota Son paráfrasis de la traducción inglesa del ETCSL. Hay copias desde mediados del III milenio, y se siguieron leyendo más de mil años.
+Algunos podrían haberse dicho ayer. Otros no: la misma obra da consejos sobre qué esclavos conviene comprar, sin que el autor vea en ello nada extraño. Leerla entera es útil para no idealizar aquel mundo.
 ## El Diluvio
 !fig foto-tablilla-diluvio
-En el relato sumerio, los dioses deciden destruir a la humanidad. [Ziusudra](ziusudra), rey piadoso, se salva en un gran barco durante siete días y siete noches. Los dioses le dan una vida sin fin en Dilmun. En las versiones acadias, el héroe se llama Atrahasis o Utnapishtim. Las semejanzas con la historia de Noé son muchas, y la mayoría de los estudiosos cree que las tradiciones están relacionadas.
+La historia del barco se contó en Mesopotamia durante más de mil años, y su héroe cambió de nombre: Ziusudra en sumerio; Atrahasis y Utnapishtim en acadio, la lengua de babilonios y asirios.
+| En el relato mesopotámico | En la Biblia |
+| Los dioses deciden destruir a la humanidad | Dios decide destruir a la humanidad |
+| Un dios avisa a un hombre a escondidas | Dios avisa a Noé |
+| El héroe construye un gran barco y salva a los animales | Noé construye el arca y salva a los animales |
+| La tormenta dura siete días, o seis días y siete noches | La lluvia dura cuarenta días y cuarenta noches |
+| Al salir, ofrece un sacrificio | Al salir, ofrece un sacrificio |
+La mayoría de los estudiosos cree que las dos tradiciones están relacionadas. Las versiones mesopotámicas escritas son más antiguas. Más detalles, en [Mito del Diluvio](atrahasis-y-el-mito-del-diluvio).
 # Cierre
 ## Mito y realidad
-- **«La capa de limo prueba el Diluvio.»** Prueba una crecida en Shuruppak. Las de Ur y Kish son de otras fechas.
-- **«Ziusudra fue un rey histórico.»** No hay ninguna inscripción suya. Algunas copias de la Lista real lo mencionan y otras no.
+- **«La capa de limo prueba el Diluvio.»** Prueba una crecida en Shuruppak. Las capas de Ur y Kish son de otras fechas. En una llanura entre dos grandes ríos, las inundaciones eran frecuentes, y es fácil entender que alguien imaginara una que lo cubriera todo.
+- **«Ziusudra fue un rey histórico.»** No hay ninguna inscripción suya. Algunas copias de la *Lista real sumeria*, el texto que enumera a los reyes antiguos, lo mencionan, y otras no.
 - **«Aquí se inventó la escritura.»** Los primeros textos son de Uruk, más de medio milenio anteriores.
 ## Dónde verlo hoy
 - **Museo del Próximo Oriente, Berlín, y Museos Arqueológicos de Estambul:** las tablillas y sellos de Fara.
 - **Museo Penn, Filadelfia:** objetos de 1931.
 - **Museo Británico, Londres:** la tablilla del Diluvio, procedente de Nínive.
 ## Legado
-Dos cosas salieron de Shuruppak hacia el futuro: una historia de barco y lluvia que daría la vuelta al mundo, y la costumbre de poner por escrito lo que un padre quiere que su hijo no olvide.
+Dos cosas salieron de Shuruppak hacia el futuro. Una es una historia de barco y lluvia que daría la vuelta al mundo. La otra, más modesta, es la costumbre de poner por escrito lo que un padre quiere que su hijo no olvide.
+La ciudad desapareció por falta de agua. Es una ironía que se la recuerde por haber tenido demasiada.
 ## Glosario
+- **Betún:** alquitrán natural que brota del suelo; servía para impermeabilizar.
+- **Dilmun:** tierra lejana del golfo Pérsico, identificada con Baréin y su entorno; en los mitos, un lugar maravilloso.
+- **Escriba:** persona cuyo oficio era leer, escribir y llevar las cuentas.
 - **Fara:** nombre árabe del lugar; da nombre a un periodo y a un tipo de escritura.
+- **Limo:** barro muy fino que deja el río al desbordarse.
 - **Magnetómetro:** aparato que mide pequeñas diferencias magnéticas del suelo y permite ver muros sin excavar.
 - **Sud:** diosa de Shuruppak, identificada con Ninlil, esposa de Enlil.
 ## Documentos relacionados
