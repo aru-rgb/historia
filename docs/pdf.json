@@ -8,12 +8,12 @@
   "mb": 1.7
  },
  "ur": {
-  "paginas": 20,
-  "mb": 3.2
+  "paginas": 23,
+  "mb": 3.4
  },
  "uruk": {
-  "paginas": 19,
-  "mb": 1.1
+  "paginas": 26,
+  "mb": 1.3
  },
  "nippur": {
   "paginas": 15,
@@ -148,8 +148,8 @@
   "mb": 0.4
  },
  "mesannepada": {
-  "paginas": 11,
-  "mb": 0.7
+  "paginas": 15,
+  "mb": 0.8
  },
  "kubaba": {
   "paginas": 8,
@@ -224,8 +224,8 @@
   "mb": 0.7
  },
  "ur-nammu": {
-  "paginas": 11,
-  "mb": 1.6
+  "paginas": 19,
+  "mb": 1.8
  },
  "iii-dinastia-de-ur": {
   "paginas": 14,
@@ -248,8 +248,8 @@
   "mb": 1.0
  },
  "shulgi": {
-  "paginas": 10,
-  "mb": 1.1
+  "paginas": 18,
+  "mb": 1.3
  },
  "amar-sin": {
   "paginas": 9,

@@ -37,6 +37,20 @@ relacionados: sumer girsu umma
 | `**negrita**`, `*cursiva*` | |
 | `[texto](id)` | Enlace a otro documento; `arboles/lagash1` lleva a un árbol |
 
+## Índice de los personajes
+
+Los personajes tienen un esquema propio, que responde a las preguntas de quien no sabe nada:
+
+1 Su historia contada · 2 Quién fue, en pocas palabras · 3 El mundo en que nació · 4 De dónde viene · 5 Cómo empezó · 6 Cómo llegó al poder (o a la fama) · 7 Lo que hizo · 8 Sus guerras y enemigos · 9 Cómo era · 10 Las personas de su vida · 11 Sus últimos años y su muerte · 12 Lo que dejó · 13 Leyenda y realidad · 14 Cómo lo sabemos
+
+El último bloque reúne las pistas de su época, lo seguro, lo discutido y lo que no se sabe, dónde verlo hoy, el glosario y las fuentes consultadas. Si de una pregunta no hay datos, se dice; no se rellena: los apartados se juntan o se quitan. Los bloques se adaptan a mujeres, héroes de leyenda y personas que no gobernaron.
+
+## Índice de las ciudades
+
+1 Su historia contada · 2 La ciudad, en pocas palabras · 3 Dónde estaba · 4 Cómo nació · 5 Un paseo por la ciudad · 6 Su dios y sus templos · 7 Quién mandaba · 8 La vida de su gente · 9 De qué vivía · 10 Su historia, etapa por etapa · 11 Sus guerras, su ejército y sus rivales · 12 Sus personajes · 13 Cómo cayó · 14 Lo que dejó · 15 Leyenda y realidad · 16 Cómo lo sabemos
+
+En las ciudades poco conocidas, los apartados se juntan o se quitan.
+
 ## Reglas
 
 - Los bloques son los del esquema aprobado de cada tipo. Un apartado sin fuentes se quita, no se rellena.

@@ -1,7 +1,31 @@
 resumen: Reinó 48 años, organizó un estado de escribas y se hizo adorar como dios.
 relacionados: sumer ur iii-dinastia-de-ur ur-nammu amar-sin reformas-de-shulgi carrera-de-shulgi-de-nippur-a-ur archivo-de-puzrish-dagan-drehem sistema-bala-de-impuestos-de-ur-iii campanas-de-shulgi-en-los-zagros shulgi-simti gilgamesh
 ---
-# Apertura
+# Su historia contada
+## El rey que corría
+Esta historia la cuenta el propio Shulgi, o el poeta que escribió por él. El himno está en primera persona.
+Primero arregló los caminos. Hizo medir las distancias, plantó jardines a los lados y levantó casas de descanso, para que quien llegara cansado, viniera de donde viniera, encontrara sombra y un sitio donde dormir.
+Después quiso que su nombre no se olvidara nunca. Y tuvo una idea: correría. De **Nippur**, la ciudad santa, a **Ur**, la capital. Unos ciento cincuenta kilómetros por una llanura sin una sola colina. Y volvería el mismo día.
+Salió como un león, dice. Llegó a Ur, donde la gente lo esperaba. Hizo sacrificios en el templo de la Luna, sonaron los tambores, se lavó y comió.
+A la vuelta se torció el tiempo. Se levantó el viento del norte contra el viento del sur. Los truenos hicieron temblar la tierra y el granizo le golpeó la espalda. El rey, asegura el rey, no tuvo miedo.
+Antes de que acabara el día estaba en Nippur. Había celebrado la misma fiesta en las dos ciudades.
+¿Es verdad? Así contado, no puede serlo: son trescientos kilómetros. Pero el séptimo año de su reinado se llamó oficialmente por ese viaje. Algo pasó en aquel camino, y a Shulgi le interesaba mucho que todos lo supieran.
+## Una mañana en la escuela
+!nota Escena imaginaria. Las escuelas, los ejercicios de copia y los himnos que presentan al rey como buen alumno están documentados. Los personajes son inventados, y buena parte de lo que sabemos de las clases viene de escuelas algo posteriores.
+El chico había escrito el mismo signo treinta veces. El maestro lo miró, hizo una bola con la tablilla y se la devolvió convertida otra vez en barro.
+—De nuevo.
+Tocaba copiar un himno del rey. Era largo y difícil. El chico leyó despacio la primera parte: «De pequeño fui a la escuela».
+—¿El rey vino a la escuela?
+—Eso dice.
+—¿Y también le rompían las tablillas?
+El maestro tardó un momento en contestar.
+—Aquí pone que nadie escribía como él.
+El chico miró sus treinta signos torcidos, luego el himno, y volvió a apretar la caña contra el barro. Si aprendía, trabajaría en un almacén, en un templo, quizá en el palacio. El reino de Shulgi necesitaba contar cada oveja, y para eso hacían falta muchos chicos como él.
+# Quién fue, en pocas palabras
+## Quién fue
+Shulgi fue el segundo rey de la [tercera dinastía de Ur](iii-dinastia-de-ur). Gobernó el sur del actual Irak durante 48 años, hace algo más de 4.000. Heredó un reino joven, el que había unido su padre, [Ur-Nammu](ur-nammu).
+Durante veinte años consolidó lo recibido. Después lo cambió casi todo: ejército, templos, impuestos, medidas y escuelas. En la segunda mitad del reinado hubo una campaña militar casi cada año. También se hizo adorar como un dios mientras vivía, algo muy raro en Mesopotamia.
+A su muerte, el estado funcionaba como un reloj. Pero era un reloj que necesitaba que todas las provincias dieran cuerda.
 ## Ficha rápida
 !entrada Dice que corrió de Nippur a Ur y volvió el mismo día bajo una tormenta de granizo. Dice que sabía escribir mejor que nadie, tocar todos los instrumentos y hablar cinco lenguas. Shulgi no fue el primer rey que presumió, pero pocos lo han hecho con tanto arte. Lo sorprendente es que, cuando se apagan los himnos, las tablillas muestran a un gobernante extraordinario.
 : Nombre = Shulgi; las lecturas antiguas daban Dungi
@@ -13,8 +37,11 @@ relacionados: sumer ur iii-dinastia-de-ur ur-nammu amar-sin reformas-de-shulgi c
 : Reinado = 48 años
 : Culto = Divinizado en vida desde alrededor del año 20
 : Se le recuerda por = Las reformas, Puzrish-Dagan, los himnos y las guerras de los Zagros
-## En pocas palabras
-Heredó un reino joven tras la muerte de su padre. Durante veinte años consolidó lo recibido. Después lo cambió casi todo: ejército, templos, impuestos, medidas y escuelas. En la segunda mitad del reinado hubo una campaña casi cada año. A su muerte, el estado funcionaba como un reloj, un reloj que necesitaba que todas las provincias dieran cuerda.
+## Por qué importa
+- **Organizó uno de los primeros estados que lo apuntaban todo:** quién trabajaba, cuánto comía y cuánto debía.
+- **Creó una red de caminos con albergues,** de las más antiguas que conocemos.
+- **Fue adorado como dios en vida,** el segundo rey de Mesopotamia del que se sabe.
+- **Hizo de la escuela un asunto del rey,** y gracias a sus copias conservamos muchos poemas sumerios.
 ## Línea de su vida
 > c. 2094 a. C. = Sube al trono.
 > Años 6 – 7 = Caminos y albergues. Celebra su carrera entre Nippur y Ur.
@@ -25,62 +52,145 @@ Heredó un reino joven tras la muerte de su padre. Durante veinte años consolid
 > Año 39 = Puzrish-Dagan da nombre al año.
 > Años 44 – 48 = Últimas guerras: Urbilum, Kimash y Hurti.
 > c. 2047 a. C. = Muere en su año 48.
-# Su mundo
+# El mundo en que nació
 ## Un reino recién nacido
-El sur estaba unido, pero cada ciudad conservaba sus familias, sus dioses y sus costumbres. Al este, los montes Zagros guardaban metales, madera y pueblos difíciles de someter. Gobernar aquello exigía información, caminos y personas que supieran escribir.
-## Cómo lo sabemos
-- **Los nombres de sus 48 años** forman una crónica resumida.
-- **Miles de tablillas,** abundantes sobre todo en la última parte de su reinado.
-- **Más de veinte himnos,** casi todos en copias escolares posteriores.
-Las tres voces no cuentan lo mismo. Los himnos hablan del rey que quería ser; las cuentas, del estado que tenía.
-# Su vida
+El sur estaba unido, pero desde hacía muy poco. Cada ciudad conservaba sus familias poderosas, sus dioses y sus costumbres, y hasta su propio calendario. Muchos ancianos recordarían la época en que cada una iba por su cuenta.
+Al este, los montes **Zagros** guardaban metales, madera y pueblos difíciles de someter. En la llanura no había casi nada de eso. Interesaba comerciar con las montañas, y también daban miedo: de allí habían bajado los gutis.
+Gobernar aquello exigía información, caminos y personas que supieran escribir. Casi todo lo que hizo Shulgi responde a una de esas tres necesidades.
+# De dónde viene
+## Su nombre
+*Shulgi* significa algo parecido a «joven noble» o «joven del país». Los primeros estudiosos leían los mismos signos como **Dungi**, y así aparece en libros de hace cien años. Si encuentras a un rey Dungi en una obra antigua, es él.
+## Hijo del fundador
+Su padre fue [Ur-Nammu](ur-nammu), que había pasado de gobernador a rey y había reunido el país. Como madre se señala a Watartum, la esposa conocida de Ur-Nammu.
+Eso le daba una ventaja y un problema. La ventaja: fue el primero de la familia que recibió el trono hecho. El problema: el reino tenía menos de veinte años. Nadie podía asegurar que las ciudades fueran a obedecer al hijo como al padre.
+También él, como su padre, dijo ser hijo de la diosa **Ninsun** y hermano de [Gilgamesh](gilgamesh). Las dos cosas se podían afirmar a la vez: una familia en la tierra y otra en el cielo.
+# Cómo empezó
+## Infancia y escuela
+Los himnos son casi lo único que tenemos sobre su niñez. Dicen que de pequeño fue a la escuela y aprendió el oficio de escriba con las tablillas de Sumer y de Acad, es decir, en las dos lenguas del país. Y que ningún otro alumno escribía como él.
+Cuentan lo que él quería que se creyera. Pero la idea es posible: el hijo de un rey tenía a su alcance a los mejores maestros.
+# Cómo llegó al poder
+## Una herencia repentina
+Ur-Nammu murió antes de lo esperado. Un poema llora la muralla que dejó sin acabar y a los hijos que no vería crecer. Shulgi subió al trono probablemente joven, porque después reinó 48 años.
+No hay noticia de una guerra por la corona ni de un hermano rival. Tampoco podemos descartarlo: los primeros años de su reinado son los peor documentados.
+## Ganarse el país
+Sus primeros nombres de año hablan de dioses y de obras. No es casualidad. Un rey nuevo tenía que demostrar que el cielo lo aceptaba, y eso se hacía terminando templos, fabricando barcas sagradas y celebrando fiestas en las grandes ciudades. La célebre carrera entre Nippur y Ur, en el año 7, encaja bien aquí: unía la ciudad santa y la capital en un solo día.
+# Lo que hizo
 ## Veinte años de preparación
-Construyó templos, arregló caminos y puso junto a ellos casas de descanso con jardines y personal, para que el viajero pasara la noche como en una ciudad. Es una de las primeras redes de caminos con albergues que conocemos.
+Los nombres de esos años hablan sobre todo de paz: templos, caminos, un palacio en Ur. Terminó obras que su padre había dejado a medias, como el gran [zigurat de Ur](construccion-del-zigurat-de-ur). Junto a los caminos puso casas de descanso con jardines y personal, para que el viajero pasara la noche como en una ciudad. Es una de las primeras redes de caminos con albergues que conocemos.
+Un buen camino no servía solo a los viajeros. Por él corrían los mensajeros del rey, y también podían marchar los soldados.
 ## La gran reforma
 !fig sumer-28 Una escuela de escribas de Ur. La escena se basa en tablillas de unos siglos después de Shulgi.
 Desde el año 20 se suceden los cambios:
-- **Ejército.** Un nombre de año dice que los hijos de Ur fueron reclutados como lanceros.
-- **Templos.** Sus tierras y rebaños pasaron a estar más vigilados por la corona.
-- **Bala.** Cada provincia aportaba por turnos bienes y trabajo.
-- **Puzrish-Dagan.** Un centro junto a Nippur recibía y repartía el ganado.
-- **Medidas y escuelas.** Pesos comunes y una formación más uniforme para los escribas.
+- **Ejército.** Un nombre de año dice que los hijos de Ur fueron reclutados como lanceros. El rey quería tropas propias, sin depender de lo que cada ciudad quisiera enviar.
+- **Templos.** Eran grandes propietarios de tierras y rebaños. Pasaron a estar más vigilados por la corona.
+- **Bala.** La palabra significa «turno». Cada provincia aportaba bienes y trabajo durante una parte del año, y luego le tocaba a la siguiente.
+- **Puzrish-Dagan.** Un gran centro junto a Nippur recibía y repartía el ganado: ovejas para los templos, bueyes para la corte, animales para los invitados.
+- **Medidas y escuelas.** Pesos comunes y una formación más uniforme para los escribas. Si todos medían y escribían igual, una cuenta hecha en una ciudad se entendía en otra.
+Juntas, estas medidas cambiaban la pregunta básica del gobierno. Ya no era solo «¿quién obedece al rey?», sino «¿cuánto tiene cada uno y cuánto debe?».
 !caja Se discute: ¿un plan o muchos pasos?
 Piotr Steinkeller presentó estos cambios como una reforma coherente. Otros especialistas ven un proceso más gradual y advierten de que quizá parezca repentino porque es entonces cuando empiezan a abundar las tablillas.
 !fin
-## Las guerras
-Simurrum, Lullubum, Urbilum, Harshi, Kimash y Hurti aparecen una y otra vez en los nombres de año. Simurrum figura en nueve de ellos, señal de que las victorias duraban poco. No sabemos si el rey iba siempre al frente.
+## Su reinado contado por los años
+Los sumerios llamaban a cada año por un hecho importante. Leer la lista de Shulgi es leer el resumen que él mismo aprobó. Esta es una selección:
+| Año | Qué recordaba su nombre |
+| 6 | El arreglo de los caminos |
+| 7 | El viaje de Nippur a Ur en un día |
+| 8 | Una barca sagrada para la diosa Ninlil |
+| 15 | Una hija suya, elegida gran sacerdotisa de Nanna |
+| 18 | La boda de otra hija con el soberano de Marhashi |
+| 20 | Los hijos de Ur, reclutados como lanceros |
+| 21 | El nuevo orden de los campos y las cuentas de los templos |
+| 30 | La boda de una princesa con el señor de Anshan |
+| 37 | La construcción del muro |
+| 39 | La construcción de Puzrish-Dagan |
+Obras al principio, cuentas en el centro y guerras al final. Falta lo que ningún rey pondría en un calendario: las derrotas, el hambre, las protestas.
+# Sus guerras y enemigos
+## Campañas y bodas
+Desde el año 24, el tono de los nombres de año cambia. Aparecen ciudades destruidas: Simurrum, Lullubum, Urbilum, Harshi, Kimash y Hurti. Estaban al este y al norte, en las montañas y en los pasos que llevaban a ellas. Urbilum es la actual Erbil, en el norte de Irak.
+Simurrum figura en nueve de esos nombres. Si hay que vencer nueve veces al mismo enemigo, las victorias duraban poco. Las campañas traían prisioneros, ganado y metales, pero no una frontera tranquila. No sabemos si el rey iba siempre al frente.
 !fig sumer-mapa-ur3
-La otra herramienta fue el matrimonio. Casó a sus hijas con señores de Marhashi, Anshan y Pashime. A veces fallaba: con Anshan hubo primero boda y pocos años después, guerra.
-## El final
-Murió en su año 48, con más de sesenta años, si subió joven al trono. Dos de sus esposas desaparecen de los documentos por las mismas fechas. Se ha pensado en una conspiración, pero no hay prueba. Pudo ser enterrado en Ur, donde Woolley excavó unos grandes mausoleos.
-# La persona
+En el año 37 se construyó un «muro del país». No se ha encontrado, y no sabemos qué aspecto tenía. Pudo ser una línea de fortalezas más que una pared continua.
+La otra herramienta fue el matrimonio. Casó a sus hijas con señores de Marhashi, Anshan y Pashime, países del actual Irán. Una princesa llevaba regalos, sirvientes y un recordatorio de quién era su padre. A veces fallaba: con Anshan hubo primero boda y pocos años después, guerra.
+# Cómo era
+## El rey que sabía leer
+Varios himnos insisten en que de niño fue a la escuela y destacó en escritura y cálculo: sumas, restas y cuentas. Presumir de eso era raro en un rey, porque leer era un oficio de especialistas.
+El himno *Shulgi B* añade más méritos. Mató tantos leones que nadie sabe el número. Afinaba y tocaba todo tipo de instrumentos. Respondía en cinco lenguas a quienes le pedían justicia. Y mandó conservar las canciones antiguas para que no cayeran en el olvido.
+No podemos comprobarlo, pero dice mucho de lo que se valoraba en su corte: el rey ideal ya no era solo el más fuerte, también el más instruido.
 ## Rey, dios y atleta
-Desde alrededor del año 20 su nombre lleva el signo de los dioses. Tuvo templos, estatuas con ofrendas y hasta personas llamadas «Shulgi es mi dios». Solo Naram-Sin de Acad lo había hecho antes.
+En la escritura sumeria, los nombres de los dioses llevaban delante un signo en forma de estrella. No se pronunciaba: avisaba al lector de que lo que venía era un dios. Desde alrededor del año 20, el nombre de Shulgi lleva esa estrella.
+No era solo ortografía. Tuvo templos, estatuas con ofrendas y hasta personas llamadas «Shulgi es mi dios». Solo Naram-Sin de Acad lo había hecho antes en vida.
+¿Lo creía él? No podemos saberlo. Sí se entiende para qué servía. Cada ciudad tenía su propio dios, y un rey que era también dios podía recibir la lealtad de todas.
 !caja La carrera
 El himno llamado *Shulgi A* cuenta que corrió de Nippur a Ur, unos 150 kilómetros, y que volvió el mismo día entre truenos y granizo para celebrar la fiesta en las dos ciudades. El año 7 de su reinado recuerda ese viaje. La distancia de ida y vuelta es imposible en un día para un corredor. Puede haber un viaje real, por relevos o en parte en vehículo, detrás de la exageración.
 !fin
-## El rey que sabía leer
-Varios himnos insisten en que de niño fue a la escuela y destacó en escritura y cálculo. Presumir de eso era raro en un rey. No podemos comprobarlo, pero dice mucho de lo que se valoraba en su corte.
-# Su huella
+## El hombre detrás del himno
+Entre tanta alabanza es difícil encontrar a una persona. Algunas cosas se adivinan. Le importaba la fama: lo dice sin rodeos, quería que su nombre no cayera nunca en el olvido. Le gustaba, o le convenía, presentarse como un rey culto. Y fue constante, porque nadie sostiene una reforma así y casi veinticinco años de campañas sin tenacidad.
+También fue duro. Las guerras de sus nombres de año significaban ciudades destruidas y personas llevadas como prisioneras. Los himnos no hablan de ellas con pena.
+No conservamos un retrato fiable de su cara. Las figuras de fundación lo muestran como a su padre: con una cesta de barro en la cabeza.
+## Creencias y vida de palacio
+Que lo adoraran no le quitaba obligaciones. Seguía ofreciendo sacrificios a los grandes dioses, sobre todo a [Nanna](nanna-sin-dios-de-la-luna), la Luna, señor de Ur, y a [Enlil](enlil-senor-del-viento), señor de Nippur. Dos de sus hijas fueron grandes sacerdotisas de Nanna, una detrás de otra.
+De la vida en palacio vemos sobre todo la despensa. Las tablillas anotan animales para la cocina del rey, para las fiestas de la Luna y para los enviados de otros países. Los himnos añaden la música: tambores, liras y cantores.
+Podemos contar las ovejas de un banquete, pero no saber de qué se habló en la mesa.
+# Las personas de su vida
+## Una familia enorme
+Shulgi tuvo varias esposas y muchos hijos: los documentos permiten reconocer a unos diecisiete hijos y unas catorce hijas. Ellos fueron generales o gobernadores. Ellas, grandes sacerdotisas o esposas de príncipes extranjeros. La familia era también una forma de gobierno.
+| Quién | Qué sabemos |
+| **Taram-Uram** | Princesa de Mari. Su nombre significa «la que ama Ur». Fue quizá su primera reina |
+| **[Shulgi-simti](shulgi-simti)** | Dirigió una oficina que recogía animales para las ofrendas de varias diosas. Sus cuentas se conservan |
+| **Geme-Ninlila** | Esposa de los últimos años |
+| **Liwwir-mittashu** | Hija, casada con el soberano de Marhashi |
+| **Taram-Shulgi** | Hija, casada con el señor de Pashime |
+| **Shu-Enlil** | Hijo, jefe militar |
+| **[Amar-Sin](amar-sin)** | Su sucesor. Quizá hijo, quizá sobrino |
+## Los que hacían funcionar el reino
+Ningún rey gobierna solo, y menos un territorio de cientos de kilómetros. Detrás de Shulgi había gobernadores en cada provincia, generales, mensajeros y miles de escribas. Conocemos a muchos por sus sellos, donde se presentan como «tu servidor».
+Y debajo estaban los que casi no tienen nombre en los himnos: pastores, tejedoras, remeros, soldados. En las tablillas sí aparecen, contados uno a uno junto a su ración de cebada.
+# Sus últimos años y su muerte
+## Los últimos años
+Los años 44 a 48 llevan nombres de guerra: Urbilum, Kimash, Hurti. El rey era ya mayor, y el ejército seguía saliendo casi cada año hacia las montañas.
+## El final
+Murió en su año 48, con más de sesenta años, si subió joven al trono. Dos de sus esposas desaparecen de los documentos por las mismas fechas. Se ha pensado en una conspiración, pero no hay prueba. También pudo morir de viejo.
+Pudo ser enterrado en Ur, donde el arqueólogo Leonard Woolley excavó unos grandes **mausoleos**, edificios construidos sobre tumbas. Estaban saqueados desde la Antigüedad.
+Le sucedió [Amar-Sin](amar-sin). Curiosamente, apenas hay rastro de él antes de que subiera al trono, y por eso se discute si era hijo suyo.
+# Lo que dejó
 ## Luces y sombras
 | A su favor | Con cautela |
 | Un estado capaz de medir, pagar y prever | Miles de trabajadores vivían de raciones muy ajustadas |
 | Caminos, escuelas y justicia | Lo cuentan sus propios himnos |
 | Victorias en los Zagros | Campañas repetidas que nunca cerraron el problema |
 | Un sistema eficiente | Muy dependiente de que todas las provincias cumplieran |
-## Mito y realidad
+La última línea es la más importante para entender lo que vino después. Cuando, unos veinte años después de su muerte, las provincias dejaron de cumplir, el sistema se deshizo deprisa. Lo cuenta [Caída de Ur](caida-de-ur).
+## Cómo lo recordaron
+Shulgi quería que su nombre no se olvidara, y durante siglos lo consiguió. Sus himnos se copiaron en las escuelas mucho después de que Ur cayera. Miles de alumnos aprendieron a escribir alabando a un rey muerto.
+En crónicas muy posteriores, en cambio, aparece como un rey impío que ofendió a Marduk, el dios de Babilonia. Es un juicio de otra época: en tiempos de Shulgi, Babilonia era una ciudad de provincias. Otro texto tardío le hace anunciar el futuro, como un profeta. Cada siglo se inventó el Shulgi que necesitaba.
+Después cayó en el olvido junto con el sumerio. Hoy volvemos a leerlo gracias a los ejercicios de aquellos estudiantes.
+# Leyenda y realidad
+## Lo que se cuenta y lo que está probado
 - **«Fundó las escuelas sumerias.»** Había escuelas antes. Las impulsó y las puso a su servicio.
 - **«Creó una economía totalmente estatal.»** Hoy se piensa en un estado muy fuerte, con vida económica fuera de él.
-# Cierre
-## Legado
-Sus himnos se copiaron en las escuelas durante siglos. En crónicas muy posteriores, en cambio, aparece como un rey impío que ofendió a Marduk, el dios de Babilonia. Es un juicio de otra época: en tiempos de Shulgi, Babilonia era una ciudad de provincias.
+# Cómo lo sabemos
+## Las pistas de su época
+- **Los nombres de sus 48 años** forman una crónica resumida. Cada año se llamaba por un hecho: un templo, una boda, una guerra.
+- **Miles de tablillas,** abundantes sobre todo en la última parte de su reinado. Son recibos, listas de trabajadores y cuentas de ganado.
+- **Más de veinte himnos,** casi todos en copias escolares posteriores.
+Las tres voces no cuentan lo mismo. Los himnos hablan del rey que quería ser; las cuentas, del estado que tenía. Es como comparar un anuncio con una factura. Las dos cosas dicen algo, pero no de la misma manera.
+## Qué es seguro y qué no
+- **Seguro:** reinó 48 años; recibió culto en vida; hizo guerras repetidas en los Zagros.
+- **Discutido:** si sus reformas fueron un plan único; qué viaje hay detrás de la carrera; si Amar-Sin era su hijo.
+- **No lo sabemos:** qué edad tenía al empezar; si combatía en persona; de qué murió.
 ## Dónde verlo hoy
 - **Museo del Louvre, París, y Museo Metropolitano, Nueva York:** figuras de fundación con su nombre.
 - **Museo Británico, Londres:** pesas e inscripciones.
 - **Ur, Irak:** los mausoleos reales.
 ## Glosario
 - **Bala:** turno de aportaciones de las provincias.
+- **Escriba:** persona que sabía leer y escribir y trabajaba de ello.
 - **Himno real:** poema que alaba al rey, a menudo en primera persona.
+- **Lancero:** soldado de infantería armado con lanza.
+- **Mausoleo:** edificio construido sobre una tumba.
+- **Nombre de año:** frase con un hecho importante que servía para fechar los documentos.
+- **Puzrish-Dagan:** centro de reparto de ganado, cerca de Nippur. Hoy se llama Drehem.
+- **Ración:** cantidad fija de cebada, lana u otros bienes que se entregaba a los trabajadores.
 - **Zagros:** cordillera entre Irak e Irán.
 ## Documentos relacionados
 [III dinastía de Ur](iii-dinastia-de-ur) · [Ur-Nammu](ur-nammu) · [Amar-Sin](amar-sin) · [Reformas de Shulgi](reformas-de-shulgi) · [Ur](ur) · [Civilización sumeria](sumer)
