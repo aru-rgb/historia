@@ -41,9 +41,9 @@ relacionados: sumer girsu umma
 
 Los personajes tienen un esquema propio, que responde a las preguntas de quien no sabe nada:
 
-Quién fue · La historia contada · De dónde viene · Cómo llegó al poder · Qué hizo · Cómo era · Quién lo rodeaba · Cómo acabó · Qué dejó · Cómo lo sabemos · Para seguir
+1 Su historia contada · 2 Quién fue, en pocas palabras · 3 El mundo en que nació · 4 De dónde viene · 5 Cómo empezó · 6 Cómo llegó al poder (o a la fama) · 7 Lo que hizo · 8 Sus guerras y enemigos · 9 Cómo era · 10 Las personas de su vida · 11 Sus últimos años y su muerte · 12 Lo que dejó · 13 Leyenda y realidad · 14 Cómo lo sabemos
 
-«Cómo lo sabemos» termina con una lista de lo seguro, lo discutido y lo que no se sabe. Si de una pregunta no hay datos, se dice; no se rellena. Los bloques se adaptan a mujeres, héroes de leyenda y personas que no gobernaron.
+El último bloque reúne las pistas de su época, lo seguro, lo discutido y lo que no se sabe, dónde verlo hoy, el glosario y las fuentes consultadas. Si de una pregunta no hay datos, se dice; no se rellena: los apartados se juntan o se quitan. Los bloques se adaptan a mujeres, héroes de leyenda y personas que no gobernaron.
 
 ## Reglas
 

@@ -1,34 +1,7 @@
 resumen: Fundó la III dinastía de Ur, levantó el gran zigurat y dio nombre a las leyes más antiguas que se conservan.
 relacionados: sumer ur iii-dinastia-de-ur utu-hengal shulgi construccion-del-zigurat-de-ur codigo-de-ur-nammu nanna-sin-dios-de-la-luna gudea-de-lagash
 ---
-# Quién fue
-## Ficha rápida
-!entrada Un poema lo imagina en el mundo de los muertos, repartiendo regalos entre los dioses de abajo y protestando: hizo todo lo que se esperaba de un buen rey, y nadie lo ayudó. Es una queja extraña para el fundador de un reino. Quizá por eso se copió tanto.
-: Nombre = Ur-Nammu, también leído Ur-Namma, «servidor de Nammu»
-: Época = c. 2112 – 2095 a. C.
-: Cargo = Gobernador de Ur y después rey de Ur, de Sumer y de Acad
-: Familia = Se le ha supuesto pariente de Utu-hegal, sin prueba decisiva
-: Hijo y sucesor = Shulgi
-: Obras = Zigurats de Ur, Uruk, Eridu y Nippur; canales; murallas
-: Leyes = La colección que lleva su nombre, atribuida por algunos a Shulgi
-: Muerte = Causa desconocida. Se ha propuesto que cayó en combate
-## En pocas palabras
-Ur-Nammu fue rey de [Ur](ur), en el sur del actual Irak, hace unos 4.100 años. Empezó como gobernador a las órdenes de otro rey, el de Uruk, y acabó mandando sobre todas las ciudades del sur. La familia de reyes que empieza con él se llama [tercera dinastía de Ur](iii-dinastia-de-ur).
-Se le recuerda por dos cosas. Una es el gran **zigurat** de Ur, una torre escalonada con un templo en lo alto, que todavía sigue en pie en parte. La otra es una colección de leyes, la más antigua que se conserva en el mundo.
-No dejó relatos largos de batallas brillantes, sino ladrillos con su nombre. Gobernó unos 18 años, suficientes para que el reino sobreviviera a su muerte.
-## Por qué importa
-- **Volvió a unir el país** después de décadas en que cada ciudad iba por su cuenta.
-- **Dio su nombre a las leyes más antiguas que conservamos,** unos tres siglos anteriores a las de Hammurabi.
-- **Fijó la forma del zigurat,** la torre escalonada que hoy todo el mundo asocia con Mesopotamia.
-- **Fundó una familia de cinco reyes** que gobernó algo más de un siglo y dejó decenas de miles de documentos.
-## Línea de su vida
-> Antes de 2112 a. C. = Gobernador militar de Ur con Utu-hegal.
-> c. 2112 a. C. = Se proclama rey.
-> Primeros años = Se impone en Lagash y en Uruk. Es coronado en Nippur.
-> Durante su reinado = Expulsa del norte a las tropas elamitas. Construye zigurats y canales.
-> c. 2095 a. C. = Muere. Le sucede Shulgi.
-!nota Se conocen nombres para 17 de sus años, pero el orden de muchos es inseguro.
-# La historia contada
+# Su historia contada
 ## El ladrillo con nombre
 !nota Escena imaginaria. Los ladrillos sellados, el betún, las capas de caña y la dedicatoria a Nanna están comprobados. Los personajes son inventados.
 El molde era un marco de madera sin fondo. El hombre lo llenó de barro mezclado con paja, lo alisó con la mano mojada y lo levantó. Quedó un ladrillo blando, uno más en una fila que llegaba hasta el canal.
@@ -47,6 +20,42 @@ Lo reciben bien. Le dan un asiento y un trabajo: juzgará a los muertos.
 Pero pasan unos días y le llega el sonido del llanto de su ciudad. Entonces se acuerda de todo a la vez. La muralla de Ur, sin terminar. El palacio nuevo, que no llegó a disfrutar. Su esposa, sola. Los hijos a los que ya no sentará en sus rodillas.
 Y el rey se queja. Había servido a los dioses. Les había construido casas. ¿De qué le había servido?
 El poema no le da una respuesta.
+# Quién fue, en pocas palabras
+## Quién fue
+Ur-Nammu fue rey de [Ur](ur), en el sur del actual Irak, hace unos 4.100 años. Empezó como gobernador a las órdenes de otro rey, el de Uruk, y acabó mandando sobre todas las ciudades del sur. La familia de reyes que empieza con él se llama [tercera dinastía de Ur](iii-dinastia-de-ur).
+Se le recuerda por dos cosas. Una es el gran **zigurat** de Ur, una torre escalonada con un templo en lo alto, que todavía sigue en pie en parte. La otra es una colección de leyes, la más antigua que se conserva en el mundo.
+No dejó relatos largos de batallas brillantes, sino ladrillos con su nombre. Gobernó unos 18 años, suficientes para que el reino sobreviviera a su muerte.
+## Ficha rápida
+!entrada Un poema lo imagina en el mundo de los muertos, repartiendo regalos entre los dioses de abajo y protestando: hizo todo lo que se esperaba de un buen rey, y nadie lo ayudó. Es una queja extraña para el fundador de un reino. Quizá por eso se copió tanto.
+: Nombre = Ur-Nammu, también leído Ur-Namma, «servidor de Nammu»
+: Época = c. 2112 – 2095 a. C.
+: Cargo = Gobernador de Ur y después rey de Ur, de Sumer y de Acad
+: Familia = Se le ha supuesto pariente de Utu-hegal, sin prueba decisiva
+: Hijo y sucesor = Shulgi
+: Obras = Zigurats de Ur, Uruk, Eridu y Nippur; canales; murallas
+: Leyes = La colección que lleva su nombre, atribuida por algunos a Shulgi
+: Muerte = Causa desconocida. Se ha propuesto que cayó en combate
+## Por qué importa
+- **Volvió a unir el país** después de décadas en que cada ciudad iba por su cuenta.
+- **Dio su nombre a las leyes más antiguas que conservamos,** unos tres siglos anteriores a las de Hammurabi.
+- **Fijó la forma del zigurat,** la torre escalonada que hoy todo el mundo asocia con Mesopotamia.
+- **Fundó una familia de cinco reyes** que gobernó algo más de un siglo y dejó decenas de miles de documentos.
+## Línea de su vida
+> Antes de 2112 a. C. = Gobernador militar de Ur con Utu-hegal.
+> c. 2112 a. C. = Se proclama rey.
+> Primeros años = Se impone en Lagash y en Uruk. Es coronado en Nippur.
+> Durante su reinado = Expulsa del norte a las tropas elamitas. Construye zigurats y canales.
+> c. 2095 a. C. = Muere. Le sucede Shulgi.
+!nota Se conocen nombres para 17 de sus años, pero el orden de muchos es inseguro.
+# El mundo en que nació
+## Un país por recomponer
+Unos dos siglos antes, los reyes de **Acad**, en el centro del actual Irak, habían creado un gran imperio. Se deshizo, y el sur vivió décadas de poderes locales. Parte del país estuvo dominada por los **gutis**, un pueblo llegado de las montañas del este.
+En Lagash gobernaba la familia de [Gudea](gudea-de-lagash), rica y casi independiente. En el norte, el rey Puzur-Inshushinak de **Elam**, un país del actual Irán, ocupaba varias ciudades.
+Un país dividido se nota en cosas muy concretas. Los canales cruzaban el territorio de varias ciudades: si una no limpiaba su tramo, la siguiente se quedaba sin agua. Los caminos eran inseguros y el comercio se desviaba. Quien lograra unir todo aquello tendría mucho trabajo, y mucho poder.
+## Cómo vivía la gente
+Casi todo se hacía con lo que había a mano: barro, cañas y agua. De barro eran las casas, las vasijas y las tablillas. Se comía pan de cebada, cebollas, pescado y dátiles, y se bebía cerveza espesa.
+En el centro de cada ciudad estaba el templo, que era mucho más que un lugar para rezar. Tenía campos, rebaños, almacenes y talleres, y daba trabajo y comida a mucha gente. Quien quisiera gobernar tenía que entenderse con los templos.
+La lluvia apenas contaba. Todo dependía del agua de los ríos, y por eso dependía también de que los vecinos se pusieran de acuerdo para repartirla.
 # De dónde viene
 ## Su nombre
 En sumerio, los nombres de persona eran a menudo frases. *Ur-Nammu* quiere decir «servidor de Nammu» u «hombre de Nammu». No tiene nada que ver con la ciudad de Ur, aunque en español se escriban igual.
@@ -56,17 +65,14 @@ Los especialistas dudan entre *Ur-Nammu* y *Ur-Namma*. Es el mismo rey: lo que s
 No sabemos quiénes fueron. Ninguna inscripción nombra a su padre, y eso llama la atención, porque los reyes que heredaban el trono solían decirlo con orgullo. Quizá su familia no era real, o quizá la prueba se ha perdido.
 Se ha propuesto que fuera hermano, hijo o yerno de [Utu-hegal](utu-hengal), el rey de Uruk. Explicaría por qué le confió una ciudad como Ur. Ninguna de esas opciones está demostrada.
 La poesía sí le da una madre: la diosa **Ninsun**. Era también la madre del héroe [Gilgamesh](gilgamesh), de modo que el rey resultaba ser hermano del personaje más famoso de Uruk. No hay que tomarlo como un dato de familia. Era una manera de decir que tenía derecho a reinar.
+# Cómo empezó
 ## Su infancia
 No hay ni una línea sobre ella. No sabemos dónde nació, en qué año ni si aprendió a leer. Cuando aparece por primera vez en los documentos ya es un adulto con mando.
-Sí podemos imaginar el país en que creció, porque ese lo conocemos algo mejor.
-## Un país por recomponer
-Unos dos siglos antes, los reyes de **Acad**, en el centro del actual Irak, habían creado un gran imperio. Se deshizo, y el sur vivió décadas de poderes locales. Parte del país estuvo dominada por los **gutis**, un pueblo llegado de las montañas del este.
-En Lagash gobernaba la familia de [Gudea](gudea-de-lagash), rica y casi independiente. En el norte, el rey Puzur-Inshushinak de **Elam**, un país del actual Irán, ocupaba varias ciudades.
-Un país dividido se nota en cosas muy concretas. Los canales cruzaban el territorio de varias ciudades: si una no limpiaba su tramo, la siguiente se quedaba sin agua. Los caminos eran inseguros y el comercio se desviaba. Quien lograra unir todo aquello tendría mucho trabajo, y mucho poder.
-# Cómo llegó al poder
+Del país en que creció sabemos algo más: era el que acabas de leer, dividido y con los canales a medio limpiar.
 ## El hombre de confianza
 Su carrera empieza a las órdenes de otro. [Utu-hegal](utu-hengal), rey de Uruk, había vencido a los gutis y necesitaba personas de fiar en las demás ciudades. Una inscripción muestra a Ur-Nammu como general y gobernador de Ur en su nombre.
 No era un puesto cualquiera. Un gobernador dirigía los trabajos, repartía el agua, cobraba y juzgaba. Un general tenía hombres armados. Él era las dos cosas, y en una ciudad con puerto. Tenía soldados, dinero y barcos.
+# Cómo llegó al poder
 ## El salto al trono
 Utu-hegal reinó unos siete años y murió. Una tradición posterior dice que se ahogó mientras inspeccionaba una presa. Después, el que aparece como rey es Ur-Nammu.
 No sabemos qué ocurrió en medio. Hay tres posibilidades, y las tres son razonables:
@@ -78,10 +84,7 @@ Si hubo una traición, el vencedor no iba a dejarla por escrito.
 Convirtió Ur en capital y adoptó un título nuevo: «rey de Sumer y Acad». Sumer era el sur, donde se hablaba sobre todo sumerio. Acad era la zona al norte, donde se hablaba **acadio**, una lengua distinta. El título reconocía las dos mitades del país, y otros reyes lo usaron durante siglos.
 Fue coronado en [Nippur](nippur), que no tenía un gran ejército, pero sí el templo de Enlil, el dios que según los sumerios concedía la realeza. Coronarse allí era como recibir la aprobación de todo el país.
 !fig sumer-12
-# Qué hizo
-## Unir el sur y mirar al norte
-Se impuso en Lagash y en Uruk, la ciudad de su antiguo señor. También importaba el dinero. El prólogo de las leyes presume de haber recuperado para Nanna, el dios de Ur, el comercio con **Magan**, la zona de Omán, de donde llegaba el cobre. Hasta entonces lo controlaba Lagash.
-En el norte, otra inscripción cuenta que liberó varias ciudades del dominio de Puzur-Inshushinak, el rey de Elam. Un nombre de año recuerda la devastación del país de los gutis. Son frases cortas, escritas por el vencedor. No tenemos la versión de los otros.
+# Lo que hizo
 ## Levantar torres
 Rehízo los santuarios más importantes siguiendo un modelo común: una plataforma escalonada, con el interior de **adobe**, que es barro secado al sol, y la cara exterior de ladrillo cocido, más caro y resistente al agua. Levantó zigurats en Ur, Uruk, Eridu y Nippur. El de Ur se cuenta en [Construcción del zigurat](construccion-del-zigurat-de-ur).
 ¿Por qué tanta obra? Para un rey sumerio, cuidar la casa de los dioses era su primer deber. Además, reparar el templo de una ciudad recién sometida era una forma de decirle que ahora también era su rey, y su protector.
@@ -105,6 +108,17 @@ Tampoco hay que imaginar igualdad. La ley distinguía entre libres y esclavos, y
 !caja ¿Son realmente suyas?
 El prólogo nombra a Ur-Nammu, pero Samuel Noah Kramer defendió en 1983 que las promulgó Shulgi. Otros mantienen la atribución tradicional. No está resuelto.
 !fin
+# Sus guerras y enemigos
+## Unir el sur y mirar al norte
+Se impuso en Lagash y en Uruk, la ciudad de su antiguo señor. También importaba el dinero. El prólogo de las leyes presume de haber recuperado para Nanna, el dios de Ur, el comercio con **Magan**, la zona de Omán, de donde llegaba el cobre. Hasta entonces lo controlaba Lagash.
+En el norte, otra inscripción cuenta que liberó varias ciudades del dominio de Puzur-Inshushinak, el rey de Elam. Un nombre de año recuerda la devastación del país de los gutis. Son frases cortas, escritas por el vencedor. No tenemos la versión de los otros.
+## Aliados y rivales
+| Quién | Qué relación tuvo con él |
+| [Utu-hegal](utu-hengal), rey de Uruk | Su superior. Quizá su pariente |
+| Gobernantes de [Lagash](lagash) | Rivales ricos. Perdieron el control del comercio del golfo |
+| Puzur-Inshushinak, rey de Elam | Enemigo en el norte |
+| Los gutis | Enemigos de las montañas |
+| [Nanna](nanna-sin-dios-de-la-luna), dios de la Luna | Señor divino de Ur. Todo se hacía en su nombre |
 # Cómo era
 ## El rey albañil
 No sabemos cómo era su cara ni su carácter. Sabemos cómo quiso que lo vieran.
@@ -117,17 +131,14 @@ Su carácter no lo conocemos. Conocemos el retrato que encargó, y tiene tres ra
 - **Justo.** El prólogo de las leyes afirma que acabó con la violencia y los abusos, y que protegió a quien no podía defenderse.
 - **Trabajador.** Se hace representar cargando barro, no solo sentado en un trono.
 Es propaganda, desde luego. Pero la propaganda también informa: nos dice qué esperaba la gente de un buen rey hace cuatro mil años.
-# Quién lo rodeaba
+## En qué creía
+Para Ur-Nammu y su gente, los dioses no eran una idea lejana. Vivían en sus templos, comían las ofrendas y podían enfadarse. Una mala cosecha o una derrota significaban que algo no se había hecho bien.
+El rey era el responsable de ese trato. Si cuidaba las casas de los dioses, ellos cuidarían del país. Por eso *La muerte de Ur-Namma* resulta tan triste: él había cumplido su parte.
+Ningún documento nos cuenta un día corriente de su vida. No sabemos qué comía, a qué hora se levantaba ni qué lo hacía reír.
+# Las personas de su vida
 ## Su familia
 Se conoce el nombre de su esposa, **Watartum**. Una hija, **En-nirgal-ana**, fue gran sacerdotisa de Nanna en Ur, un cargo que ya había ocupado [Enheduanna](enheduanna), hija del rey Sargón de Acad. Así, la familia mandaba en el palacio y también en el templo principal. Su hijo [Shulgi](shulgi) heredó el trono.
-## Aliados y rivales
-| Quién | Qué relación tuvo con él |
-| [Utu-hegal](utu-hengal), rey de Uruk | Su superior. Quizá su pariente |
-| Gobernantes de [Lagash](lagash) | Rivales ricos. Perdieron el control del comercio del golfo |
-| Puzur-Inshushinak, rey de Elam | Enemigo en el norte |
-| Los gutis | Enemigos de las montañas |
-| [Nanna](nanna-sin-dios-de-la-luna), dios de la Luna | Señor divino de Ur. Todo se hacía en su nombre |
-# Cómo acabó
+# Sus últimos años y su muerte
 ## La muerte
 !caja Se discute: ¿murió en la guerra?
 El poema dice que fue abandonado «como una vasija rota» y habla de soldados que lloran. Muchos estudiosos lo han entendido como una muerte en combate, tal vez dejado atrás por su propia tropa. Pero en la versión de Nippur el rey enferma y muere en su palacio. El texto está dañado y es un poema. **No se puede afirmar con seguridad.**
@@ -135,15 +146,16 @@ El poema dice que fue abandonado «como una vasija rota» y habla de soldados qu
 Tampoco se ha identificado su tumba. Lo sorprendente es que alguien escribiera algo así. Los poemas reales solían celebrar victorias. Este plantea una pregunta incómoda: si los dioses premian al buen rey, ¿por qué murió este antes de tiempo? En el texto, la diosa Inanna reprocha a los dioses mayores que hayan roto su palabra.
 ## El día siguiente
 Shulgi subió al trono y el reino no se rompió. Parece poca cosa, pero no lo era. Muchos reinos de la región se deshacían al morir el fundador, porque las ciudades obedecían a una persona y no a un estado. Este aguantó. Quizá sea el mejor elogio de lo que Ur-Nammu había construido, y no solo en ladrillo.
-# Qué dejó
+# Lo que dejó
 ## Legado
 Ur-Nammu dejó un modelo de rey que duró siglos: constructor, justo y protector de los débiles, al menos sobre el barro. No sabemos cuántas viudas recibieron de verdad esa protección. Sí sabemos que, desde entonces, muchos reyes de la región quisieron presentarse así.
 Quince siglos después, el rey Nabónido de Babilonia encontró el zigurat en ruinas, lo reconstruyó y dejó escrito quién lo había empezado. El nombre seguía allí, en los ladrillos.
-## Mito y realidad
+# Leyenda y realidad
+## Lo que se cuenta y lo que está probado
 - **«Escribió el primer código de leyes.»** Es la colección más antigua conservada. Pudo haber otras, y no era un código completo como los modernos.
 - **«Fue divinizado.»** Su hijo sí lo fue en vida. En su caso no parece que ocurriera.
 # Cómo lo sabemos
-## Las fuentes
+## Las pistas de su época
 - **Sus edificios:** ladrillos, clavos de arcilla y tablillas de piedra con su nombre.
 - **Los nombres de año.** Los sumerios no numeraban los años: los llamaban por un hecho importante, como «el año en que el rey enderezó el camino».
 - **La estela de Ur,** una gran losa tallada que apareció hecha pedazos.
@@ -157,7 +169,6 @@ Kramer la pidió. Estaba muy gastada y costaba leerla. Cuando por fin entendió 
 - **Seguro:** fue gobernador de Ur antes que rey; empezó el zigurat de Ur; Shulgi le sucedió.
 - **Discutido:** si era pariente de Utu-hegal; si las leyes son suyas o de Shulgi; si murió en combate.
 - **No lo sabemos:** quiénes fueron sus padres; cómo llegó al trono; dónde está enterrado.
-# Para seguir
 ## Dónde verlo hoy
 - **Ur, Irak:** el zigurat, con ladrillos que llevan su nombre.
 - **Museo Penn, Filadelfia:** la estela atribuida a él.
