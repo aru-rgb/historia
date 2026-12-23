@@ -37,6 +37,14 @@ relacionados: sumer girsu umma
 | `**negrita**`, `*cursiva*` | |
 | `[texto](id)` | Enlace a otro documento; `arboles/lagash1` lleva a un árbol |
 
+## Índice de los personajes
+
+Los personajes tienen un esquema propio, que responde a las preguntas de quien no sabe nada:
+
+Quién fue · La historia contada · De dónde viene · Cómo llegó al poder · Qué hizo · Cómo era · Quién lo rodeaba · Cómo acabó · Qué dejó · Cómo lo sabemos · Para seguir
+
+«Cómo lo sabemos» termina con una lista de lo seguro, lo discutido y lo que no se sabe. Si de una pregunta no hay datos, se dice; no se rellena. Los bloques se adaptan a mujeres, héroes de leyenda y personas que no gobernaron.
+
 ## Reglas
 
 - Los bloques son los del esquema aprobado de cada tipo. Un apartado sin fuentes se quita, no se rellena.
