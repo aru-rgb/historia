@@ -1,30 +1,7 @@
 resumen: Una gran ciudad del centro de Sumer, famosa por un rey de leyenda y por una estatua de verdad.
 relacionados: sumer dinastia-de-adab lugal-anne-mundu conquistas-de-lugal-anne-mundu mesilim-de-kish nippur umma shuruppak ninhursag-la-diosa-madre revuelta-del-sur-contra-samsu-iluna
 ---
-# Apertura
-## Ficha rápida
-!entrada En 1904, un equipo sacó de la tierra de Bismaya un hombre de piedra con falda de flecos y las manos juntas. Alguien había escrito en su brazo quién era: Lugal-dalu, rey de Adab. Casi nadie se acuerda de él. De Adab se recuerda a otro rey, uno que quizá no hizo nada de lo que se cuenta.
-: Nombre antiguo = Adab; en sumerio también Udnun
-: Nombre actual = Bismaya, provincia de Al-Qadisiya, Irak
-: Vida = Desde c. 3000 a. C. o antes hasta mediados del II milenio
-: Tamaño = Unas 400 hectáreas de yacimiento, con doble muralla
-: Dioses = Digirmah o Ninhursag, la diosa madre, y Parag'ellilegarra
-: Reyes conocidos = Lugal-dalu, E-iginimpa'e, Meskigal; en la tradición, Lugal-Anne-Mundu
-: Excavaciones = Edgar J. Banks, 1903 – 1905; prospección ítalo-iraquí, 2016 – 2019
-: Estado actual = Muy destruida por el saqueo
-## En pocas palabras
-Adab fue una ciudad grande de Sumer, el antiguo país del sur de Irak. Estaba en el centro de todo, entre [Nippur](nippur), [Umma](umma) y [Shuruppak](shuruppak). Tuvo reyes propios, una doble muralla, un puerto y un templo muy querido, dedicado a la diosa que daba forma a los niños antes de nacer.
-Hace unos 4.300 años pasó a formar parte del imperio de Acad, el primero bien documentado de la historia. Sus oficinas dejaron miles de tablillas.
-Su historia tiene dos caras. En una está lo que se ha encontrado: estatuas, vasijas, cuentas. En la otra, una leyenda enorme, la del rey [Lugal-Anne-Mundu](lugal-anne-mundu), que habría dominado el mundo entero desde aquí. Este documento cuenta las dos y explica cómo se distinguen.
-## Línea del tiempo
-> c. 3000 – 2900 a. C. = La ciudad crece.
-> c. 2600 a. C. = Mesilim de Kish hace ofrendas en su templo.
-> c. 2500 a. C. = Época de Lugal-dalu.
-> c. 2340 a. C. = Meskigal gobierna y se somete a Sargón.
-> 2112 – 2004 a. C. = Provincia del reino de Ur.
-> c. 1375 a. C. = Última construcción fechada, de un rey casita.
-> 1903 – 1905 = Excavaciones de la Universidad de Chicago.
-# La historia contada
+# Su historia contada
 ## La estatua y el excavador
 Edgar James Banks quería excavar en Mesopotamia más que ninguna otra cosa. Era estadounidense, y el actual Irak pertenecía entonces al Imperio otomano, gobernado desde Estambul. Hacía falta un permiso. Pensaba conseguirlo en dos semanas. Tardó tres años.
 Pidió Babilonia, y le dijeron que no. Pidió otros lugares, y tampoco. Al final le dieron Bismaya, unas colinas de las que casi nadie había oído hablar. Empezó por Navidad, en 1903.
@@ -45,16 +22,77 @@ Había tres amigos en Adab. Uno tenía un buey; otro, una vaca, y el tercero, un
 Fueron los tres juntos. Al volver, el buey había montado a la vaca, la vaca había tenido un ternero y el ternero se estaba comiendo la carga del carro. ¿De quién era el ternero? Como no se ponían de acuerdo, fueron a preguntárselo al rey.
 Y el rey no supo qué contestar. Tuvo que pedir consejo a una mujer sabia que vivía apartada. Su respuesta está en la parte dañada. Parece que a cada uno le anunció que perdería justo lo que no había querido arriesgar.
 No es historia, desde luego. Pero alguien, hace cuatro mil años, se reía con esto.
-# El lugar
+# La ciudad, en pocas palabras
+## Qué fue Adab
+Adab fue una ciudad grande de Sumer, el antiguo país del sur de Irak. Estaba en el centro de todo, entre [Nippur](nippur), [Umma](umma) y [Shuruppak](shuruppak). Tuvo reyes propios, una doble muralla, un puerto y un templo muy querido, dedicado a la diosa que daba forma a los niños antes de nacer.
+Hace unos 4.300 años pasó a formar parte del imperio de Acad, el primero bien documentado de la historia. Sus oficinas dejaron miles de tablillas.
+Su historia tiene dos caras. En una está lo que se ha encontrado: estatuas, vasijas, cuentas. En la otra, una leyenda enorme, la del rey [Lugal-Anne-Mundu](lugal-anne-mundu), que habría dominado el mundo entero desde aquí. Este documento cuenta las dos y explica cómo se distinguen.
+## Ficha rápida
+!entrada En 1904, un equipo sacó de la tierra de Bismaya un hombre de piedra con falda de flecos y las manos juntas. Alguien había escrito en su brazo quién era: Lugal-dalu, rey de Adab. Casi nadie se acuerda de él. De Adab se recuerda a otro rey, uno que quizá no hizo nada de lo que se cuenta.
+: Nombre antiguo = Adab; en sumerio también Udnun
+: Nombre actual = Bismaya, provincia de Al-Qadisiya, Irak
+: Vida = Desde c. 3000 a. C. o antes hasta mediados del II milenio
+: Tamaño = Unas 400 hectáreas de yacimiento, con doble muralla
+: Dioses = Digirmah o Ninhursag, la diosa madre, y Parag'ellilegarra
+: Reyes conocidos = Lugal-dalu, E-iginimpa'e, Meskigal; en la tradición, Lugal-Anne-Mundu
+: Excavaciones = Edgar J. Banks, 1903 – 1905; prospección ítalo-iraquí, 2016 – 2019
+: Estado actual = Muy destruida por el saqueo
+## Línea del tiempo
+> c. 3000 – 2900 a. C. = La ciudad crece.
+> c. 2600 a. C. = Mesilim de Kish hace ofrendas en su templo.
+> c. 2500 a. C. = Época de Lugal-dalu.
+> c. 2340 a. C. = Meskigal gobierna y se somete a Sargón.
+> 2112 – 2004 a. C. = Provincia del reino de Ur.
+> c. 1375 a. C. = Última construcción fechada, de un rey casita.
+> 1903 – 1905 = Excavaciones de la Universidad de Chicago.
+# Dónde estaba
 ## Un cruce de canales
 La ciudad estaba a unos 35 kilómetros al sudeste de Nippur, en una llanura cruzada por canales. Doce colinas bajas marcan hoy sus barrios. No son colinas naturales: son restos de casas de barro, unas encima de otras.
 Entre 2016 y 2019, un equipo italiano e iraquí la estudió sin apenas tocarla, con imágenes de satélite y recorriéndola a pie. Reconoció un palacio desconocido, varios canales y algo que sorprende en medio de un desierto: un **puerto** en el centro de la ciudad, de unas 24 hectáreas, tan grande como más de treinta campos de fútbol. Un canal de unos cien metros de ancho lo unía con el río Tigris.
 !fig sumer-mapa-da
-## Cómo lo sabemos
-Banks publicó en 1912 un libro de aventuras, pero nunca el informe científico, ese texto pesado y necesario que explica qué se halló, dónde y junto a qué. Durante un siglo se pensó que su excavación había sido un desastre.
-En 2012, la investigadora Karen Wilson lo escribió por él, a partir de sus diarios y cartas. Descubrió que había trabajado con más cuidado de lo que se pensaba. Queda una duda que ya no tiene remedio: Banks también compraba piezas a la gente de la zona, y no siempre se sabe cuáles desenterró él y cuáles no.
-!nota Desde 1991 y, sobre todo, desde 2003, los saqueadores han destruido casi todo el yacimiento. Unas mil tablillas acadias salidas de allí acabaron en colecciones privadas.
-# Su historia
+# Cómo nació
+## Una ciudad de barro y canales
+No se conserva ningún relato sobre su fundación. Por los restos se sabe que ya crecía hacia el 3000 a. C. En el lugar del templo se han contado diez niveles, uno encima de otro. Es decir, generación tras generación rehízo la casa de la diosa en el mismo sitio.
+La ciudad dependía del **Iturungal**, uno de los grandes canales del país. Había que limpiarlo a menudo, porque el agua traía arena y barro. Dos de las colinas que se ven hoy no son ruinas: son montones de la arena que aquellos hombres sacaron del canal a fuerza de brazos.
+# Un paseo por la ciudad
+## Del puerto a las oficinas
+!nota Paseo imaginario hacia el 2300 a. C. El puerto, la doble muralla, el templo, las oficinas y el tablero de juego están documentados. El recorrido y las personas son inventados.
+Entramos por el agua. El canal es tan ancho que las barcas se cruzan sin tocarse, y desemboca en pleno centro.
+Desde allí se ve el templo, con las paredes recién enlucidas. Una mujer embarazada sube despacio con una torta de pan en las manos. Va a pedirle a la diosa que todo salga bien.
+En las oficinas no hay tanta calma. Cestos y más cestos de tablillas, cada uno con su etiqueta. Un funcionario busca una cuenta del año pasado y no la encuentra. Dos compañeros, en un rincón, esconden un tablero de juego cuando oyen pasos.
+Al salir cruzamos dos murallas, una detrás de otra. Hay montones de bolas de barro junto a la puerta. Ojalá no hagan falta.
+## Barrios con oficio
+Cada una de las colinas de Bismaya conserva una parte distinta de la vida:
+- **Un barrio de templos**, con un pozo lleno de fragmentos de vasijas de piedra. Había trozos tallados con animales y figuras, llegados quizá del golfo o de Irán, y otros con incrustaciones. Cuando una vasija sagrada se rompía, no se tiraba a la calle. Se enterraba cerca del dios.
+- **Una zona de oficinas** de época acadia, con más de 2.000 tablillas. Se guardaban en cestos de caña con etiqueta, como nuestras carpetas.
+- **Casas y palacios**, uno de ellos con un pozo grande forrado de ladrillo.
+Las tablillas hablan de cereal, ganado, barcos y personas que viajaban. Y no todo era trabajo: entre las oficinas apareció un tablero de juego de barro cocido.
+En una puerta de la muralla, Banks encontró miles de bolas para lanzar con **honda**, una tira de cuero o de tela con la que se arrojaban proyectiles. Pensó que allí se había librado una batalla. Puede ser. También podían estar guardadas por si hacían falta.
+# Su dios y sus templos
+## La diosa que daba forma a los niños
+En Adab se veneraba a una diosa a la que llamaban **Digirmah**, «gran diosa», o **Ninhursag**, «señora de la montaña». Daba forma a los niños en el vientre, como un alfarero da forma a la arcilla. En un tiempo en que muchos partos acababan mal, pocas divinidades se sentían más cerca. Más sobre ella, en [Ninhursag, la diosa madre](ninhursag-la-diosa-madre).
+Su templo se llamó Esar y Emah según las épocas, y pudieron ser dos edificios.
+## Otros dioses
+La diosa no estaba sola. En los textos aparecen también **Ashgi**, su hijo, y **Parag'ellilegarra**, cuyo nombre significa «el soberano nombrado por Enlil». Hubo además templos de Inanna, Enki e Ishkur, el dios de la tormenta.
+Entre los himnos a los templos que la tradición atribuye a la princesa Enheduanna, hija de Sargón, hay uno dedicado al de Adab.
+# Quién mandaba
+## Reyes, gobernadores y administradores
+Primero hubo reyes locales, como Lugal-dalu. Unos se llamaban *lugal*, rey, y otros *ensi*, gobernador. Después, la ciudad obedeció a señores de fuera, primero Acad y luego Ur, y al frente quedó un gobernador que respondía ante ellos.
+No se conocen **leyes** propias de Adab. Lo que hay son cuentas y cartas de la administración, que enseñan cómo se cumplían las órdenes, no cómo se escribían las normas.
+## El hombre de las manos juntas
+La estatua de Lugal-dalu muestra al rey de pie, sin barba ni cabello, con las manos unidas ante el pecho. Es una de las estatuas completas con nombre más antiguas de Mesopotamia.
+No era un monumento para la plaza. Se colocaba en el templo, delante de la diosa, para rezar por el rey cuando él no estaba. Los sumerios creían que la imagen lo representaba de verdad. Por eso llevaba escrito el nombre: para que la diosa supiera de quién era la oración.
+# La vida de su gente
+## Trabajar, rezar y jugar
+La mayoría de los habitantes trabajaba la tierra, cuidaba animales, remaba o hacía ladrillos. Comían pan de cebada, cebollas y pescado del canal, como en el resto de Sumer. Los que servían a una institución cobraban en grano.
+Tener hijos era lo más deseado y lo más peligroso. Por eso la diosa de Adab, la que formaba a los niños, importaba tanto.
+El tablero de juego que apareció entre las oficinas añade algo que las cuentas callan. También había ratos para divertirse.
+De nombres propios de gente corriente hay muchos en las tablillas. De sus vidas, casi nada.
+# De qué vivía
+## Un puerto tierra adentro
+Un puerto de 24 hectáreas en el centro de una ciudad no se excava para cuatro barcas. Por Adab pasaba mucha carga.
+De sus campos salía cereal, y de sus rebaños, lana, leche y carne. Lo que no tenía llegaba por el agua: piedra, madera y metal. Los trozos de vasijas de piedra del templo, traídos quizá del golfo o de Irán, son la prueba de hasta dónde llegaban sus contactos.
+# Su historia, etapa por etapa
 ## Reyes sobre piedra (c. 2600 – 2400 a. C.)
 Mesilim, rey de Kish, una ciudad del norte, dejó una vasija con su nombre en el templo de Adab. Era un regalo a la diosa y también un mensaje: aquí se me respeta. Varios reyes locales hicieron lo mismo.
 Son algunas de las inscripciones históricas más antiguas de Sumer, y son cortísimas: un nombre, un título, a veces el nombre del templo. Es como conocer a alguien solo por su tarjeta de visita. Sabemos que Lugal-dalu y E-iginimpa'e fueron reyes. De lo que hicieron, casi nada.
@@ -69,33 +107,47 @@ Años después, cuando murió Sargón y reinaba su hijo Rimush, varias ciudades 
 ## Bajo Acad y bajo Ur (c. 2334 – 2004 a. C.)
 Adab no quedó vacía. De la época acadia proceden unas 2.300 de las 9.000 tablillas publicadas de aquel imperio: una de cada cuatro. Con la [III dinastía de Ur](iii-dinastia-de-ur), el último gran reino sumerio, un hombre llamado Habaluge fue su gobernador durante muchos años.
 Después perdió importancia poco a poco. La última construcción con fecha la encargó un rey **casita**, de la dinastía que gobernaba Babilonia hacia el 1375 a. C.
-# Vivir en la ciudad
-## Barrios con oficio
-Cada una de las colinas de Bismaya conserva una parte distinta de la vida:
-- **Un barrio de templos**, con un pozo lleno de fragmentos de vasijas de piedra. Había trozos tallados con animales y figuras, llegados quizá del golfo o de Irán, y otros con incrustaciones. Cuando una vasija sagrada se rompía, no se tiraba a la calle. Se enterraba cerca del dios.
-- **Una zona de oficinas** de época acadia, con más de 2.000 tablillas. Se guardaban en cestos de caña con etiqueta, como nuestras carpetas.
-- **Casas y palacios**, uno de ellos con un pozo grande forrado de ladrillo.
-Las tablillas hablan de cereal, ganado, barcos y personas que viajaban. Y no todo era trabajo: entre las oficinas apareció un tablero de juego de barro cocido.
-En una puerta de la muralla, Banks encontró miles de bolas para lanzar con **honda**, una tira de cuero o de tela con la que se arrojaban proyectiles. Pensó que allí se había librado una batalla. Puede ser. También podían estar guardadas por si hacían falta.
-# Monumentos y cultura
-## El hombre de las manos juntas
-La estatua de Lugal-dalu muestra al rey de pie, sin barba ni cabello, con las manos unidas ante el pecho. Es una de las estatuas completas con nombre más antiguas de Mesopotamia.
-No era un monumento para la plaza. Se colocaba en el templo, delante de la diosa, para rezar por el rey cuando él no estaba. Los sumerios creían que la imagen lo representaba de verdad. Por eso llevaba escrito el nombre: para que la diosa supiera de quién era la oración.
-## La diosa madre
-En Adab se veneraba a una diosa a la que llamaban **Digirmah**, «gran diosa», o **Ninhursag**, «señora de la montaña». Daba forma a los niños en el vientre, como un alfarero da forma a la arcilla. En un tiempo en que muchos partos acababan mal, pocas divinidades se sentían más cerca. Más sobre ella, en [Ninhursag, la diosa madre](ninhursag-la-diosa-madre).
-Su templo se llamó Esar y Emah según las épocas, y pudieron ser dos edificios.
-# Cierre
-## Mito y realidad
+# Sus guerras, su ejército y sus rivales
+## Dos derrotas contra Acad
+De las guerras de Adab conocemos sobre todo las que perdió. Se levantó contra Rimush y fue vencida. Una generación después se unió a la **gran rebelión** contra el rey Naram-Sin, con otras muchas ciudades, y volvió a perder.
+De su ejército sabemos poco. Hay hombres de Adab en las listas de tropas que se reunieron en [Shuruppak](shuruppak) hacia el 2500 a. C. Y están las miles de bolas de honda de la puerta. Es un arma barata, que cualquiera aprende de niño, y muy peligrosa desde lo alto de una muralla.
+## Amigos y rivales
+| Ciudad o reino | Qué relación tuvo |
+| [Kish](kish) | Su rey Mesilim hizo ofrendas en el templo de Adab |
+| [Umma](umma) | Lugalzagesi mandó sobre la ciudad |
+| Zabala | Aliada en la rebelión contra Rimush |
+| Acad | La venció dos veces y la gobernó |
+| Los gutis | Se piensa que la tomaron y la usaron como capital |
+# Sus personajes
+## Los que tienen nombre
+- **Lugal-dalu**, el rey de la estatua.
+- [Lugal-Anne-Mundu](lugal-anne-mundu), el emperador de la leyenda.
+- **Meskigal**, el que cambió de bando dos veces.
+- **Habaluge**, gobernador en tiempos de los reyes de Ur.
+- **Edgar J. Banks**, que la devolvió al mapa cuatro mil años después.
+# Cómo cayó
+## Tres finales
+El primero fue el de Rimush, con un año llamado «Adab fue destruida». No lo fue del todo, porque siguió llena de escribas.
+El segundo fue lento. Después de la caída de Ur, la ciudad perdió peso. Hacia el 1375 a. C., un rey casita aún mandó poner allí ladrillos con su nombre. Después no hay nada seguro.
+El tercero es de nuestra época. El saqueo que siguió a las guerras de 1991 y 2003 ha destruido casi todo lo que quedaba. Es el único de los tres del que no podrá recuperarse.
+# Lo que dejó
+## Legado
+Adab es una lección doble. Los antiguos podían inventarse un pasado glorioso, y nosotros podemos perder el verdadero en pocos años si nadie lo protege.
+De Lugal-Anne-Mundu, el gran conquistador, no queda ni una piedra segura. De Lugal-dalu, que no presumía de nada, queda el retrato entero, con su nombre en el brazo. De los dos, solo uno sigue de pie.
+# Leyenda y realidad
+## Lo que se cuenta y lo que está probado
 - **«Adab tuvo el primer imperio del mundo.»** Se apoya en un texto muy posterior. El primero bien documentado es el de Acad.
 - **«Banks destruyó el yacimiento.»** Sus métodos eran los de su tiempo. Lo que lo ha destruido es el saqueo reciente.
 - **«La estatua es del rey David.»** Fue un error de lectura de los primeros días. Lugal-dalu vivió unos mil quinientos años antes que el David de la Biblia.
+# Cómo lo sabemos
+## Un informe con un siglo de retraso
+Banks publicó en 1912 un libro de aventuras, pero nunca el informe científico, ese texto pesado y necesario que explica qué se halló, dónde y junto a qué. Durante un siglo se pensó que su excavación había sido un desastre.
+En 2012, la investigadora Karen Wilson lo escribió por él, a partir de sus diarios y cartas. Descubrió que había trabajado con más cuidado de lo que se pensaba. Queda una duda que ya no tiene remedio: Banks también compraba piezas a la gente de la zona, y no siempre se sabe cuáles desenterró él y cuáles no.
+!nota Desde 1991 y, sobre todo, desde 2003, los saqueadores han destruido casi todo el yacimiento. Unas mil tablillas acadias salidas de allí acabaron en colecciones privadas.
 ## Dónde verlo hoy
 - **Museo del Instituto de Culturas Antiguas, Chicago:** más de mil objetos de Bismaya.
 - **Museo del Antiguo Oriente, Estambul:** la estatua de Lugal-dalu.
 !nota El yacimiento no está preparado para visitas.
-## Legado
-Adab es una lección doble. Los antiguos podían inventarse un pasado glorioso, y nosotros podemos perder el verdadero en pocos años si nadie lo protege.
-De Lugal-Anne-Mundu, el gran conquistador, no queda ni una piedra segura. De Lugal-dalu, que no presumía de nada, queda el retrato entero, con su nombre en el brazo. De los dos, solo uno sigue de pie.
 ## Glosario
 - **Boyero:** persona que guía o cuida bueyes.
 - **Casitas:** dinastía que gobernó Babilonia entre los siglos XVI y XII a. C.
@@ -112,6 +164,7 @@ De Lugal-Anne-Mundu, el gran conquistador, no queda ni una piedra segura. De Lug
 - Wikipedia en inglés, «Adab (city)» y «Lugal-Anne-Mundu», para el yacimiento, las tablillas y el debate sobre la inscripción.
 - «Edgar James Banks». *Harvard Magazine*, 2021, para la historia del permiso y de la estatua.
 - *Los tres boyeros de Adab* (5.6.5). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
+- Wikipedia en inglés, «Gutian rule in Mesopotamia», para Adab como capital de los gutis.
 **Citadas a través de las anteriores**
 - Güterbock, H. G. Estudio de 1934 sobre la tradición histórica en Mesopotamia.
 - Marchetti, N. et al. Prospección QADIS, 2016 – 2019.
