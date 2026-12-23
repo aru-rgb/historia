@@ -3,7 +3,7 @@ relacionados: sumer lagash umma primera-dinastia-de-lagash segunda-dinastia-de-l
 ---
 # Apertura
 ## Ficha rápida
-!entrada En 1877, un diplomático francés empezó a cavar en unas colinas del sur de Irak. Salieron estatuas de piedra negra y arcillas cubiertas de signos. Eran de un pueblo del que casi nadie sabía nada, los sumerios. Hoy, en los mismos montículos, se sigue buscando lo que aquellas prisas dejaron atrás.
+!entrada Girsu es la ciudad donde el mundo moderno descubrió la cara de los sumerios. Era la casa de Ningirsu, un dios guerrero, y la capital religiosa de un pequeño país llamado Lagash. De sus colinas, en el sur de Irak, salieron las estatuas de Gudea, la Estela de los Buitres y decenas de miles de tablillas.
 : Nombre antiguo = Girsu
 : Nombre actual = Tello, o Telloh, en la provincia de Dhi Qar, Irak
 : Vida = Del V milenio al siglo XVII a. C.; ocupada de nuevo en época helenística
@@ -14,7 +14,13 @@ relacionados: sumer lagash umma primera-dinastia-de-lagash segunda-dinastia-de-l
 : Tablillas = Unas 50.000 recuperadas, según un cálculo
 : Estado actual = En excavación
 ## En pocas palabras
-Girsu fue la ciudad santa del estado de [Lagash](lagash). Allí tenía su casa Ningirsu, dios de la guerra y de las tormentas, y allí colocaron sus gobernantes estelas, relieves y estatuas. En la época de Gudea fue la capital. Bajo la III dinastía de Ur, un gran centro de administración. Sus archivos figuran entre los más ricos de Mesopotamia y también entre los más saqueados.
+Los **sumerios** fueron el pueblo que creó las primeras ciudades del sur de Mesopotamia, en el actual Irak. Su territorio estaba dividido en pequeños estados independientes. Uno de ellos se llamaba [Lagash](lagash) y tenía tres ciudades. Girsu era la más sagrada.
+Allí vivía, según creían, **Ningirsu**, dios de la guerra y de las tormentas, y dueño de todo el país. Por eso los gobernantes llevaban a su templo lo mejor que tenían: piedras talladas con sus victorias, vasos de plata, retratos en los que aparecen rezando.
+En tiempos de Gudea, hacia el 2120 a. C., se convirtió en la capital. Después fue el gran centro de cuentas de una provincia del reino de Ur. Sus archivos son de los más ricos de Mesopotamia. También de los más saqueados: muchas de sus tablillas las robaron antes de que nadie pudiera estudiarlas.
+!caja Una ciudad con el nombre equivocado
+**El error.** Las inscripciones encontradas allí hablaban sin parar de «Lagash». Los primeros investigadores pensaron que aquel era el nombre de la ciudad.
+**La solución.** Los propios textos, leídos con más calma, mostraron que Lagash era el nombre de todo el estado y también de otra ciudad, situada a unos 25 kilómetros, en Tell al-Hiba. El lugar que excavaban, llamado hoy Tello, era Girsu.
+!fin
 ## Línea del tiempo
 > V milenio a. C. = Primeros habitantes.
 > c. 2500 a. C. = Ur-Nanshe reconstruye el templo de Ningirsu.
@@ -26,67 +32,99 @@ Girsu fue la ciudad santa del estado de [Lagash](lagash). Allí tenía su casa N
 > Siglo II a. C., aproximadamente = Palacio de Adad-nadin-ahhe sobre las ruinas.
 > 1877 = Empiezan las excavaciones de Sarzec.
 > 2016 = Vuelven los arqueólogos, con el Museo Británico.
+# La historia contada
+## El cónsul y las estatuas
+!nota Los hechos de este relato están documentados en las publicaciones de la excavación.
+En 1877, **Ernest de Sarzec** era vicecónsul de Francia en Basora, un puerto del sur de Irak, que entonces formaba parte del Imperio otomano. Tenía poco trabajo y mucha curiosidad. Le habían hablado de unas colinas, a varios días de camino, donde los campesinos encontraban piedras con figuras.
+Fue a verlas. En el suelo asomaba un trozo de estatua, de una piedra muy oscura y pulida, con signos grabados en el hombro. No se parecía a nada de lo que se guardaba en los museos. No era egipcia. Tampoco era asiria, que era lo que entonces buscaba todo el mundo.
+Empezó a excavar por su cuenta. Encontró un edificio con un patio, y en el patio, estatuas. Eran hombres, o más bien el mismo hombre repetido una y otra vez, de pie o sentado, con las manos juntas y un aire sereno. A casi todas les faltaba la cabeza.
+Cuando las piezas llegaron al Louvre, en París, causaron asombro. Los estudiosos llevaban años discutiendo si había existido un pueblo anterior a los babilonios, con una lengua propia. Unos decían que sí. Otros, que era una fantasía. Y ahora tenían delante sus estatuas, con su escritura y el nombre de su gobernante: **Gudea**.
+Nadie volvió a imaginar a los sumerios sin aquella cara tranquila.
+## La ciudad de un dios
+Mucho antes de todo eso, hace unos siete mil años, alguien se instaló en aquel lugar, junto al agua. Con el tiempo hubo un templo, y el templo se fue haciendo más grande que las casas.
+Los gobernantes de Lagash lo reconstruyeron una y otra vez. Cada uno enterraba su nombre en los cimientos. Uno se retrató con una cesta de ladrillos sobre la cabeza. Otro colocó allí una piedra enorme, en la que los buitres se llevan a los enemigos muertos. Otro le regaló al dios un vaso de plata.
+Hubo un año terrible en que el enemigo entró. Los hombres de Umma quemaron los santuarios y se llevaron la plata y las piedras preciosas. Un escriba hizo la lista. No pidió venganza a ningún rey: se la pidió a los dioses.
+Siglos más tarde, Gudea tuvo un sueño. Se le apareció un hombre tan grande como el cielo, con alas, y con una tormenta a los pies. Era Ningirsu, y quería una casa nueva. La obra ocupó a todo el país. Se midió, se rezó, se cocieron ladrillos, llegaron barcos con cedro y con piedra. El día en que el dios entró en su templo hubo siete días de fiesta, y Gudea cuenta que en ellos la criada fue igual que su señora y el esclavo caminó junto a su dueño.
+Después llegó el olvido. Y dos mil años más tarde, un señor que hablaba arameo y escribía en griego se construyó un palacio sobre aquellas ruinas. Encontró las estatuas, las sacó de la tierra y las puso en su patio. Allí las encontró Sarzec.
 # El lugar
 ## Un rosario de colinas
-La ciudad estaba en el extremo noroeste del estado, a unos 25 kilómetros de la ciudad de Lagash. Un canal las unía con Nigin y con el puerto de Guabba. Lo que se ve hoy son montículos, dos de ellos de más de quince metros. Los arqueólogos los llaman con letras, de la A a la Y.
+Girsu estaba en el extremo noroeste del estado de Lagash, a unos 25 kilómetros de la ciudad del mismo nombre. Un canal las unía con Nigin, otra ciudad del mismo estado, y con el puerto de Guabba, cerca del mar.
+Lo que se ve hoy es una serie de montículos en una llanura seca. Los más altos pasan de quince metros. Cada uno es un **tell**, una colina artificial formada por siglos de edificios de barro caídos y vueltos a construir. Como son muchos, los arqueólogos les pusieron letras, de la A a la Y.
 !fig sumer-mapa-da
 ## Cómo lo sabemos
-- **Ernest de Sarzec** trabajó entre 1877 y 1900. Le siguieron Gaston Cros, Henri de Genouillac y André Parrot, hasta 1933.
-- **Los saqueadores** aprovecharon las pausas. Se calcula que entre 35.000 y 40.000 tablillas acabaron en el mercado.
-- **El Proyecto Girsu,** del Museo Británico con el organismo iraquí de antigüedades, dirigido por Sébastien Rey, trabaja desde 2016 y revisa también las zanjas antiguas.
-!caja Una ciudad confundida
-Al leer «Lagash» en tantas inscripciones, los primeros investigadores creyeron haber encontrado esa ciudad. Los propios textos y el trabajo posterior demostraron que Lagash era Tell al-Hiba y que Tello era Girsu.
-!fin
+Girsu es un buen ejemplo de cómo ha cambiado la arqueología.
+- **1877 – 1933. La época de los tesoros.** Tras Ernest de Sarzec, que trabajó hasta 1900, excavaron Gaston Cros, Henri de Genouillac y André Parrot. Buscaban sobre todo obras de arte. Se cavaba deprisa y se atravesaban muros de adobe sin reconocerlos, porque se confundían con la tierra.
+- **Los saqueadores.** Cada vez que los arqueólogos se marchaban, otros excavaban de noche. Se calcula que entre 35.000 y 40.000 tablillas acabaron en el mercado de antigüedades. Por eso hay textos de Girsu en museos de medio mundo.
+- **Desde 2016. La época de las preguntas.** El Proyecto Girsu, del Museo Británico y el organismo iraquí de antigüedades, dirigido por Sébastien Rey, excava con métodos actuales. Una parte de su trabajo es curiosa: volver a abrir las zanjas de hace un siglo y revisar los montones de tierra que se tiraron.
 # Su historia
-## La casa del dios
-El templo de Ningirsu se levantó una y otra vez en el mismo sitio, desde mucho antes de que hubiera reyes con nombre. [Ur-Nanshe](ur-nanshe) lo rehízo hacia el 2500 a. C. y enterró clavos y tablillas en los cimientos. Allí colgaron probablemente los relieves en los que aparece con su familia.
+## La casa del dios (hasta c. 2500 a. C.)
+El templo de Ningirsu se levantó siempre en el mismo sitio, desde mucho antes de que hubiera gobernantes con nombre. Mudar a un dios de casa era impensable. Lo que se hacía era derribar el edificio viejo, alisar los restos y construir encima otro mejor.
+Hacia el 2500 a. C. lo hizo [Ur-Nanshe](ur-nanshe), el fundador de la primera dinastía de Lagash. Enterró en los cimientos unas figuras de cobre en forma de clavo y unas tablillas con su nombre. Y dejó unas placas de piedra en las que se le ve dos veces: arriba, con una cesta de ladrillos en la cabeza; abajo, sentado, bebiendo para celebrar el fin de la obra. A su alrededor están sus hijos, cada uno con su nombre escrito.
 !fig foto-ur-nanshe
-## Victorias en piedra
-Su nieto [Eannatum](eannatum-de-lagash) venció a Umma y lo contó en la Estela de los Buitres. Enmetena ofreció a Ningirsu un vaso de plata grabado con águilas y leones.
+## Victorias en piedra (c. 2450 – 2400 a. C.)
+Su nieto [Eannatum](eannatum-de-lagash) venció a la vecina Umma, que disputaba a Lagash una llanura fértil. Lo contó en la **Estela de los Buitres**, una losa de casi dos metros de alto que se colocó en el recinto del dios. En una cara, los soldados avanzan en bloque sobre los muertos. En la otra, Ningirsu sostiene una red llena de enemigos.
+El mensaje era claro para cualquiera, supiera leer o no: la guerra la había ganado el dios.
 !fig foto-buitres
-## El último refugio
-En los años de [Urukagina](urukagina), el estado perdió terreno ante Umma. El rey dejó de llamarse «rey de Lagash» y pasó a ser «rey de Girsu». Después también la ciudad cayó, y una tablilla enumeró los santuarios quemados y saqueados.
-## La capital de Gudea
-Con Acad, Girsu fue sede de un gobernador. Dos siglos después, [Gudea](gudea-de-lagash) la convirtió en capital y reconstruyó el Eninnu. Dos grandes cilindros de arcilla cuentan la obra como un poema, desde el sueño del príncipe hasta la fiesta de inauguración.
+Un sobrino de Eannatum, Enmetena, ofreció después a Ningirsu un vaso de plata grabado con un águila de cabeza de león. Es una de las piezas de metal más bellas que nos han llegado de aquella época.
+## El último refugio (c. 2340 a. C.)
+En los años de [Urukagina](urukagina), el estado fue perdiendo terreno. Se nota en un detalle: el gobernante dejó de titularse «rey de Lagash» y pasó a llamarse «rey de Girsu». El país se había encogido hasta quedar reducido a la ciudad santa.
+Al final, tampoco ella resistió. Lugalzagesi, de Umma, la tomó. Una tablilla enumera los santuarios quemados y saqueados, y acaba echándole la culpa a él y a su diosa. Es uno de los pocos textos de la Antigüedad que cuenta una guerra desde el lado de los vencidos.
+## La capital de Gudea (siglo XXII a. C.)
+Girsu pasó por el Imperio acadio, que instaló allí a un gobernador. Cuando el imperio cayó, una nueva familia recuperó la independencia. Su miembro más famoso, [Gudea](gudea-de-lagash), hizo de la ciudad su capital y reconstruyó el gran templo, el **Eninnu**.
+Dejó dos versiones de aquella obra. Una es de piedra: sus estatuas. La otra es de palabras: dos grandes **cilindros de arcilla**, que cuentan la construcción como un poema, desde el sueño del príncipe hasta la fiesta de inauguración. Es uno de los textos más largos y hermosos de la literatura sumeria.
 !fig foto-gudea-cilindros
 !fig sumer-55
-## Provincia de Ur
-La III dinastía de Ur hizo de la región su provincia más grande. Decenas de miles de tablillas anotan aquí cebada, lana, barcos y trabajadores. Más de 15.000 personas, sobre todo mujeres, trabajaban la lana en la provincia de Girsu y Lagash.
+## Provincia de Ur (2112 – 2004 a. C.)
+Los reyes de Ur unieron todo el sur y convirtieron la región en su provincia más grande. Girsu se llenó de oficinas. Decenas de miles de tablillas anotan cebada, lana, barcos, cañas y trabajadores.
+La cifra que más impresiona es la de los talleres de tejidos. Más de 15.000 personas, sobre todo mujeres, trabajaban la lana en la provincia. Recibían a cambio una ración de cebada. De la mayoría no sabemos nada más que una línea en una lista.
 !fig sumer-36
-## Un palacio entre ruinas
-Tras más de mil años de abandono, un señor llamado Adad-nadin-ahhe construyó un palacio sobre el antiguo templo. Marcó ladrillos con su nombre en arameo y en griego y colocó en un patio estatuas de Gudea, que tenían ya dos mil años. Puede que sea uno de los primeros coleccionistas de antigüedades conocidos. Quizá quería, sencillamente, heredar la santidad del lugar.
+Cuando el reino de Ur se hundió, Girsu perdió su razón de ser. Hacia el 1600 a. C. estaba abandonada.
+## Un palacio entre ruinas (siglo II a. C., aproximadamente)
+Pasaron más de mil años. Un señor llamado **Adad-nadin-ahhe** eligió precisamente la colina del antiguo templo para construirse un palacio. Mesopotamia había sido conquistada por Alejandro Magno, y él marcó sus ladrillos con su nombre en dos escrituras, la aramea y la griega.
+Al hacer los cimientos tuvo que encontrar las estatuas de Gudea. Para él eran tan antiguas como lo son para nosotros los romanos. En lugar de romperlas o reutilizar la piedra, las colocó en un patio.
+¿Por qué? Quizá fue uno de los primeros coleccionistas de antigüedades que conocemos. Quizá quería presentarse como heredero de aquellos reyes, o aprovechar la santidad del lugar. No lo dejó escrito.
 # Vivir en la ciudad
 ## Fiestas, cuentas y raciones
-Las fiestas de Ningirsu y de su esposa Baba duraban varios días y reunían procesiones, ofrendas y banquetes. En 2020, el equipo del Museo Británico anunció una zona de culto con más de trescientos recipientes rotos a propósito y restos de animales sacrificados.
-El archivo de la casa de la esposa del gobernante, del siglo XXIV a. C., muestra la otra cara: cuánto recibía cada tejedora, cada pescador y cada portero.
+**Las fiestas.** Las de Ningirsu y su esposa, la diosa **Bau**, duraban varios días. Había procesiones, ofrendas y banquetes. En 2020, el equipo del Museo Británico anunció el hallazgo de una zona de culto con más de trescientos recipientes rotos y restos de animales sacrificados. Parece que, después de beber en honor del dios, las copas se rompían a propósito.
+**Las cuentas.** El otro lado de la ciudad aparece en un archivo del siglo XXIV a. C. Pertenecía a la casa de la diosa Bau, que dirigía la esposa del gobernante. Allí está anotado cuánto recibía cada tejedora, cada pescador, cada portero y cada huérfano. Son textos áridos, y a la vez muy humanos: detrás de cada línea hay alguien que cada mes iba a buscar su cebada.
 ## El puente
-A las afueras se conserva una construcción de ladrillo cocido y betún de unos 40 metros de largo, con paredes curvas como dos paréntesis. Los ladrillos llevan inscripciones dirigidas a Ningirsu, puestas hacia abajo para no pisar el nombre del dios.
+A las afueras hay una construcción que ha desconcertado a los arqueólogos durante casi un siglo. Es de ladrillo cocido, pegado con **betún**, un alquitrán natural que no deja pasar el agua. Mide unos 40 metros de largo, y sus paredes se curvan como dos paréntesis. Los ladrillos llevan inscripciones para Ningirsu, puestas hacia abajo, para que nadie pisara el nombre del dios.
 !caja Se discute: ¿para qué servía?
-Los excavadores franceses la llamaron «la construcción enigmática», y se interpretó como templo o presa. Después se la presentó como **el puente más antiguo conocido**, por el que se entraba en la zona sagrada. En 2023, el equipo del Museo Británico propuso que era además, o ante todo, **un canalizador**: estrechaba el canal para que el agua corriera más deprisa hacia campos lejanos.
+**Primero, un enigma.** Los excavadores franceses la llamaron «la construcción enigmática». Se pensó en un templo o en una presa.
+**Después, un puente.** Al estudiar el antiguo canal se la presentó como el puente más antiguo conocido, por el que se entraba en la zona sagrada.
+**Ahora, algo más.** En 2023, el equipo del Museo Británico propuso que era además, o ante todo, un canalizador. Al estrechar el paso, el agua corre más deprisa y llega a campos más lejanos. Sería una obra de ingeniería muy avanzada.
 !fin
 # Monumentos y cultura
 ## El Eninnu
-Su nombre significa «casa cincuenta». Gudea lo describe con cedro, piedra y metales traídos de países remotos. Los trabajos recientes han localizado su recinto bajo el palacio helenístico.
+El nombre del gran templo significa «casa cincuenta». El cincuenta era un número sagrado, ligado al dios Enlil, padre de Ningirsu. Gudea lo describe hecho con cedro, piedra y metales traídos de países remotos, y dice que su resplandor llenaba de temor las tierras extranjeras.
+Durante mucho tiempo se dio por perdido. Los trabajos recientes han localizado su recinto debajo del palacio de Adad-nadin-ahhe.
 !fig foto-gudea-b
+En la estatua de la imagen, Gudea aparece sentado con una tabla sobre las rodillas. En ella está grabado el **plano** de un recinto, con sus puertas y sus torres. No es un guerrero ni un cazador. Quiso que lo recordaran como arquitecto.
 ## Un palacio encontrado con un dron
-En 2023 se anunció el hallazgo de un palacio en la Colina de las Tablillas. Las fotos tomadas desde el aire guiaron la zanja. Apareció un muro de hacia el 2000 a. C. y, más abajo, otro de mediados del III milenio, junto a más de doscientas tablillas que los excavadores antiguos habían dejado.
+En 2023 se anunció el hallazgo de un palacio en la llamada Colina de las Tablillas. La pista la dieron unas fotos tomadas desde el aire, en las que se distinguían en el suelo líneas demasiado rectas. Al excavar apareció un muro de hacia el 2000 a. C. y, más abajo, otro de mediados del III milenio.
+Había también más de doscientas tablillas. Estaban entre la tierra que los excavadores antiguos habían apartado sin mirar.
 # Cierre
 ## Mito y realidad
 - **«Girsu es otro nombre de Lagash.»** Eran dos ciudades del mismo estado.
 - **«Ya se había excavado todo.»** Se excavó mucho y mal. Aún guarda edificios enteros.
-- **«Los franceses descubrieron a los sumerios aquí.»** Los filólogos ya sospechaban su existencia por la lengua. Tello les puso rostro.
+- **«Los franceses descubrieron a los sumerios aquí.»** Los estudiosos de la lengua ya sospechaban su existencia. Tello les puso rostro.
+- **«Es el puente más antiguo del mundo.»** Puede que lo sea, entre los que se conservan. Su función principal todavía se discute.
 ## Dónde verlo hoy
 - **Museo del Louvre, París:** estatuas y cilindros de Gudea, Estela de los Buitres, relieve de Ur-Nanshe y vaso de Enmetena.
 - **Museos Arqueológicos de Estambul:** miles de tablillas y relieves.
 - **Museo de Irak, Bagdad:** hallazgos posteriores.
 - **Tello, Irak:** el puente, con trabajos de conservación recientes.
 ## Legado
-Casi todo lo que imaginamos al pensar en los primeros reyes sumerios (la falda de mechones, la falange, el gobernante con un plano en las rodillas) salió de Girsu. También una lección: un yacimiento excavado con prisa pierde para siempre parte de su historia.
+Casi todo lo que imaginamos al pensar en los primeros reyes sumerios salió de Girsu: la falda de mechones de lana, los soldados en formación, el gobernante con un plano en las rodillas.
+También salió de allí una lección. Un yacimiento es como un libro del que solo hay un ejemplar y que se destruye al leerlo. Si se lee con prisa, las páginas arrancadas no vuelven. Los arqueólogos que hoy criban la tierra que otros tiraron están intentando recuperar algunas.
 ## Glosario
 - **Betún:** alquitrán natural usado como mortero impermeable.
 - **Eninnu:** gran templo de Ningirsu.
 - **Época helenística:** la que sigue a las conquistas de Alejandro Magno.
+- **Estela:** piedra plantada en vertical con imágenes o texto.
 - **Ningirsu:** dios guerrero, patrono de Girsu, hijo de Enlil.
+- **Ración:** cantidad fija de comida que recibía un trabajador.
+- **Tell:** colina artificial formada por ruinas acumuladas.
 ## Documentos relacionados
 [Lagash](lagash) · [Ur-Nanshe](ur-nanshe) · [Gudea](gudea-de-lagash) · [Urukagina](urukagina) · [Ningirsu](ningirsu-dios-de-lagash) · [Civilización sumeria](sumer)
 ## Fuentes
