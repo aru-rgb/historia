@@ -1,33 +1,7 @@
 resumen: La primera ciudad de reyes tras el Diluvio, según la tradición, y el título que todos quisieron llevar.
 relacionados: sumer primera-dinastia-de-kish agga-de-kish mesilim-de-kish etana-de-kish kubaba ur-zababa guerra-entre-kish-y-uruk segunda-dinastia-de-kish tercera-dinastia-de-kish cuarta-dinastia-de-kish akshak batalla-de-kish-703-a-c
 ---
-# Apertura
-## Ficha rápida
-!entrada Durante siglos, el título más deseado de Mesopotamia fue «rey de Kish». Lo usaban incluso reyes que no eran de Kish. Esta ciudad del norte, muy cerca de donde después crecería Babilonia, tuvo tanto prestigio en los primeros tiempos que su nombre acabó significando «rey de todo».
-: Nombre actual = Tell al-Uhaymir, Tell Ingharra y otros montículos, cerca de Hilla, Irak
-: Situación = A 12 kilómetros al este de Babilonia
-: Vida = Del V milenio a. C. a época islámica
-: Tamaño = Alrededor de 230 hectáreas en su apogeo, repartidas entre muchos montículos
-: Dioses principales = Zababa e Ishtar
-: Reyes célebres = Enmebaragesi, Agga, Mesilim, Kubaba (legendaria)
-: Apogeo = c. 2900 – 2350 a. C.
-: Población = De lengua sumeria y, sobre todo, acadia
-: Estado actual = Yacimiento muy disperso, poco visitado
-## En pocas palabras
-Hacia el 2900 a. C., la llanura entre los ríos Tigris y Éufrates, en el actual Irak, estaba llena de ciudades independientes. En el sur se hablaba sobre todo **sumerio**. En el norte, **acadio**, una lengua pariente del árabe y del hebreo. Kish era la gran ciudad del norte.
-Los propios antiguos la ponían en primer lugar. Según una lista de reyes escrita mucho después, cuando terminó el Diluvio el poder volvió a bajar del cielo, y bajó a Kish. Un rey suyo hizo de juez entre otras dos ciudades enfrentadas, y las dos aceptaron su decisión.
-¿Fue de verdad la capital de un gran estado? No lo sabemos, y los especialistas no se ponen de acuerdo. Lo que sí es seguro es que su nombre se convirtió en sinónimo de poder. Y que en su corte, según la tradición, trabajó un copero que cambiaría la historia: **Sargón**, fundador del primer imperio.
-## Línea del tiempo
-> V milenio a. C. = Primeros poblados en la zona.
-> c. 2900 a. C. = Inundación que deja una capa de limo.
-> c. 2700 a. C. = Época de Enmebaragesi y de su hijo Agga.
-> c. 2600 a. C. = Mesilim arbitra entre Lagash y Umma.
-> Hacia 2500 a. C. = Palacios y tumbas con carros.
-> c. 2340 a. C. = Sargón, según la leyenda, sirve al rey Ur-Zababa.
-> Siglo XVIII a. C. = Hammurabi y su hijo restauran sus templos.
-> Siglo V d. C. = Residencias de los reyes sasánidas.
-> 1923 – 1933 = Gran expedición de Oxford y Chicago.
-# La historia contada
+# Su historia contada
 ## Tres historias de Kish
 !nota Las tres son relatos antiguos, escritos siglos después de la época en que ocurren. Dicen mucho de cómo se recordaba a la ciudad, pero no son crónicas.
 **El rey que voló.** Etana era rey de Kish y no tenía hijos. Un día encontró en un pozo a un águila herida. La había castigado el dios del Sol, porque se había comido las crías de una serpiente que era su amiga. Etana la alimentó durante meses, hasta que pudo volar otra vez, y el águila le ofreció pagarle el favor. En el cielo, le dijo, crece la planta del nacimiento.
@@ -40,7 +14,33 @@ También aquí se rompe la tablilla. Pero todo el que escuchaba el relato sabía
 Kish creció junto a un brazo del Éufrates, sobre muchas colinas pequeñas. Se hizo grande, construyó palacios fortificados y enterró a sus poderosos con carros. Sus reyes mandaban, o al menos eran escuchados, muy lejos de sus murallas.
 Luego el centro del mundo se movió. Sargón fundó otra capital. Cuando el imperio que creó se hundió, el poder pasó a Ur, y más tarde a una población vecina que hasta entonces no había sido nada, a solo doce kilómetros. Se llamaba Babilonia.
 Kish siguió viva durante más de dos mil años, a la sombra de su vecina. Los reyes arreglaban sus templos, la gente seguía con sus campos. Y mientras la ciudad se hacía pequeña, su nombre seguía creciendo en los títulos de los reyes.
-# El lugar
+# La ciudad, en pocas palabras
+## Qué fue Kish
+Hacia el 2900 a. C., la llanura entre los ríos Tigris y Éufrates, en el actual Irak, estaba llena de ciudades independientes. En el sur se hablaba sobre todo **sumerio**. En el norte, **acadio**, una lengua pariente del árabe y del hebreo. Kish era la gran ciudad del norte.
+Los propios antiguos la ponían en primer lugar. Según una lista de reyes escrita mucho después, cuando terminó el Diluvio el poder volvió a bajar del cielo, y bajó a Kish. Un rey suyo hizo de juez entre otras dos ciudades enfrentadas, y las dos aceptaron su decisión.
+¿Fue de verdad la capital de un gran estado? No lo sabemos, y los especialistas no se ponen de acuerdo. Lo que sí es seguro es que su nombre se convirtió en sinónimo de poder. Y que en su corte, según la tradición, trabajó un copero que cambiaría la historia: **Sargón**, fundador del primer imperio.
+## Ficha rápida
+!entrada Durante siglos, el título más deseado de Mesopotamia fue «rey de Kish». Lo usaban incluso reyes que no eran de Kish. Esta ciudad del norte, muy cerca de donde después crecería Babilonia, tuvo tanto prestigio en los primeros tiempos que su nombre acabó significando «rey de todo».
+: Nombre actual = Tell al-Uhaymir, Tell Ingharra y otros montículos, cerca de Hilla, Irak
+: Situación = A 12 kilómetros al este de Babilonia
+: Vida = Del V milenio a. C. a época islámica
+: Tamaño = Alrededor de 230 hectáreas en su apogeo, repartidas entre muchos montículos
+: Dioses principales = Zababa e Ishtar
+: Reyes célebres = Enmebaragesi, Agga, Mesilim, Kubaba (legendaria)
+: Apogeo = c. 2900 – 2350 a. C.
+: Población = De lengua sumeria y, sobre todo, acadia
+: Estado actual = Yacimiento muy disperso, poco visitado
+## Línea del tiempo
+> V milenio a. C. = Primeros poblados en la zona.
+> c. 2900 a. C. = Inundación que deja una capa de limo.
+> c. 2700 a. C. = Época de Enmebaragesi y de su hijo Agga.
+> c. 2600 a. C. = Mesilim arbitra entre Lagash y Umma.
+> Hacia 2500 a. C. = Palacios y tumbas con carros.
+> c. 2340 a. C. = Sargón, según la leyenda, sirve al rey Ur-Zababa.
+> Siglo XVIII a. C. = Hammurabi y su hijo restauran sus templos.
+> Siglo V d. C. = Residencias de los reyes sasánidas.
+> 1923 – 1933 = Gran expedición de Oxford y Chicago.
+# Dónde estaba
 ## Una ciudad de muchas colinas
 Quien imagine una ciudad con un centro y una muralla alrededor se perderá en Kish. Son unas cuarenta colinas repartidas en un óvalo de ocho kilómetros por tres. Cada una es un **tell**, un montículo formado por las ruinas de edificios de barro construidos unos sobre otros.
 Un antiguo cauce del Éufrates separaba dos zonas principales:
@@ -48,17 +48,56 @@ Un antiguo cauce del Éufrates separaba dos zonas principales:
 - **Ingharra**, al este, llamada en la Antigüedad Hursagkalama, con el templo de Ishtar, la diosa del amor y de la guerra a la que los sumerios llamaban Inanna.
 Es muy posible que en origen fueran dos poblaciones vecinas que acabaron formando una sola.
 !fig sumer-mapa-da
-## Cómo lo sabemos
-- **1872.** George Smith identifica la ciudad gracias a un ladrillo con inscripción.
-- **1912.** Excava Henri de Genouillac.
-- **1923 – 1933.** La gran expedición de la Universidad de Oxford y el Museo Field de Chicago.
-- **Desde 1988.** Trabaja un equipo japonés.
-La campaña más importante, la de los años veinte, dejó también el mayor dolor de cabeza. Se anotó mal dónde aparecía cada cosa, y los hallazgos se repartieron entre Irak, el Reino Unido y Estados Unidos. Es como recibir un rompecabezas en tres cajas y sin la foto de la tapa. Los investigadores todavía intentan reconstruir qué salió de cada tumba.
-# Su historia
-## La realeza baja otra vez (c. 2900 – 2600 a. C.)
+# Cómo nació
+## Dos pueblos y un río
+Hubo poblados en la zona desde el V milenio a. C. Estaban cerca del agua y en un punto por el que se pasaba al ir del sur al norte. Con el tiempo, dos de ellos, uno a cada lado del cauce, crecieron más que el resto.
+En sumerio y en acadio la ciudad se llamaba **Kish**. No sabemos qué quería decir al principio. La lista de reyes contaba su nacimiento de otra manera.
+## La realeza baja del cielo
 La *Lista real sumeria* es un texto antiguo que enumera ciudades y reyes desde el principio de los tiempos. Dice que, después del Diluvio, la **realeza**, el derecho a gobernar, bajó de nuevo del cielo, y que bajó a Kish.
 Sus primeros reyes no parecen de este mundo. Gobiernan cientos de años cada uno, y algunos tienen nombres de animales, como «escorpión» o «perro». Uno, [Etana](etana-de-kish), sube al cielo.
 Con **Enmebaragesi** pisamos por fin suelo firme. De él hay vasos de piedra con su nombre escrito, hechos en su época o muy poco después. Es de los primeros gobernantes de Mesopotamia de los que podemos decir algo así. Su hijo, [Agga](agga-de-kish), es el del poema de Gilgamesh.
+# Un paseo por la ciudad
+## De una orilla a otra
+!nota Paseo imaginario hacia el 2500 a. C. Los palacios, las torres y las tumbas están excavados. El cauce del río se conoce por el estudio del terreno.
+Empezamos en la orilla oeste. En lo alto está la casa de Zababa. Un guerrero necesita ver lejos.
+Cruzamos el río en una barca de cañas y betún. Al otro lado se alzan dos torres gemelas de ladrillo, y no hay nada tan alto en muchos días de camino. Son de Ishtar.
+Hacia el sur aparece un edificio de muros gruesos y entrada estrecha: el palacio. Los guardias miran las manos de quien se acerca. Al pasar junto a un solar, alguien señala el suelo y baja la voz. Ahí abajo hay enterrado un señor con su carro y con los animales que tiraban de él.
+En la calle se oyen dos lenguas. Un vendedor cuenta en una y regaña a su hijo en la otra.
+## Los dos palacios
+Se conocen dos grandes edificios de mediados del III milenio, y los dos hablan de un mundo inseguro.
+El primero era un recinto fortificado, construido con ladrillos abombados por un lado, los que se usaban en la época. Parece que dentro había talleres de cerveza, tejidos y aceite. No era solo una residencia, sino una pequeña fábrica protegida por muros. Fue destruido dos veces.
+El segundo, llamado **Palacio A**, tenía paredes muy gruesas. Entre sus restos aparecieron placas de concha y piedra que habían decorado una pared. En ellas se ve a un rey que castiga a un prisionero. Quien entrara en aquella sala entendía enseguida dónde estaba. Cuando el palacio se abandonó, la gente enterró allí a sus muertos.
+# Su dios y sus templos
+## Zababa e Ishtar
+**Zababa** era un dios guerrero. Su templo se llamaba Emeteursag, algo así como «casa digna del héroe», y estaba en la parte oeste.
+En la parte este mandaba **[Ishtar](inanna-ishtar-diosa-del-amor-y-la-guerra)**, señora del amor y de la batalla. Con el tiempo se los tuvo por marido y mujer. Es fácil ver en ello la unión de dos barrios que habían sido pueblos distintos.
+## Torres gemelas
+En Ingharra se alzaban dos torres escalonadas, hechas con ladrillos pequeños colocados en espiga, como las espinas de un pez. Se suelen fechar a mediados del III milenio. Son de las construcciones de este tipo más antiguas que se conocen, varios siglos anteriores al gran **zigurat** de Ur, la torre escalonada más célebre de Mesopotamia.
+!fig sumer-54
+# Quién mandaba
+## Reyes de piedra y reyes de cuento
+Kish es una de las primeras ciudades donde está claro que mandaba un **rey**, *lugal* en sumerio, y no solo el encargado de un templo. Tenía un palacio separado de los santuarios, y eso ya dice algo.
+Conocemos a unos por objetos de su época, como Enmebaragesi y Mesilim. A otros, solo por relatos, como Etana, que voló, o [Kubaba](kubaba), la tabernera que reinó.
+De sus **leyes** no se conserva nada. Pero dos ciudades del sur aceptaron que un rey de Kish decidiera su pleito, y eso es una forma de justicia.
+## Un título que viaja
+Un rey sureño podía presumir de mandar en su ciudad. Si se proclamaba «rey de Kish», decía otra cosa: mando también sobre los demás. Lo hicieron [Mesannepada](mesannepada) de Ur y [Eannatum](eannatum-de-lagash) de Lagash, entre otros.
+Los reyes de Acad lo adoptaron, y entonces ocurrió un feliz accidente. En acadio, el nombre de la ciudad sonaba parecido a la palabra *kishshatu*, «totalidad». «Rey de Kish» empezó a entenderse como **«rey de la totalidad»**, algo parecido a «rey del mundo». Un nombre de lugar se había convertido en una idea.
+# La vida de su gente
+## Un norte que hablaba otra lengua
+Muchos nombres de Kish son acadios, incluso los de algunos de sus primeros reyes en la lista. Era una ciudad de encuentro, en la que se cruzaban dos lenguas.
+Eso tuvo una consecuencia enorme. La escritura **cuneiforme** había nacido en el sur, para el sumerio. En el norte empezó a usarse para escribir también acadio, una lengua completamente distinta. Fue como adaptar un traje hecho a la medida de otro. Una vez que se comprobó que se podía, el cuneiforme sirvió para una lengua tras otra, durante casi tres mil años.
+## Tumbas con carros
+En una zona de Ingharra, algunas personas poderosas fueron enterradas con vehículos y con los animales que tiraban de ellos. Un carro era entonces lo más caro que se podía tener. Llevárselo a la tumba era una manera de decir quién había sido uno, y de seguir siéndolo.
+Son algo anteriores a las famosas tumbas reales de [Ur](ur), y es posible que la costumbre pasara de una ciudad a la otra.
+!fig sumer-20
+## Lo que se sabe de los demás
+En los cementerios de Kish hay también tumbas sencillas, con unas vasijas, algún alfiler de cobre y un sello. Eran vecinos con algo que dejar, no reyes.
+Por lo demás vivían como en otras ciudades de la llanura: casas de adobe con patio, pan de cebada, cerveza, cebollas y ropa de lana. De sus nombres e historias de esa época conocemos poquísimo, en parte porque las notas de la excavación se perdieron o se confundieron.
+# De qué vivía
+## Un cruce de caminos
+Kish estaba donde los dos grandes ríos, el Tigris y el Éufrates, más se acercan. Quien iba del golfo a Siria, o de los montes del este al desierto del oeste, pasaba por allí o muy cerca. Controlar un cruce así daba dinero y noticias.
+Además tenía campos de cebada y rebaños. En el edificio fortificado del norte se han reconocido trabajos de **cerveza, tejidos y aceite**, tres productos que servían para pagar a los trabajadores y para comerciar.
+# Su historia, etapa por etapa
 ## El árbitro (c. 2600 – 2550 a. C.)
 Dos ciudades del sur, Lagash y Umma, se disputaban una llanura. Un rey de Kish, [Mesilim](mesilim-de-kish), también llamado Mesalim, midió el terreno, trazó la frontera y puso una piedra. Las dos partes lo aceptaron, al menos por un tiempo.
 Piénsalo un momento. ¿Por qué dos ciudades independientes, a unos doscientos kilómetros, aceptarían lo que decide un rey ajeno? Tuvo que tener una autoridad que los demás reconocían, por su fuerza, por su prestigio o por ambas cosas. Curiosamente, la lista de reyes no lo menciona. Es un buen aviso de que aquella lista no lo cuenta todo.
@@ -67,41 +106,53 @@ Piénsalo un momento. ¿Por qué dos ciudades independientes, a unos doscientos 
 **Quien cree que no.** Aage Westenholz responde que la placa prueba guerras, no un estado. Los cautivos podían venir de muchas incursiones distintas.
 **Lo que está claro.** Kish era poderosa y temida. Hasta dónde llegaba su gobierno no se puede demostrar.
 !fin
-## Un título que viaja
-Un rey sureño podía presumir de mandar en su ciudad. Si se proclamaba «rey de Kish», decía otra cosa: mando también sobre los demás. Lo hicieron [Mesannepada](mesannepada) de Ur y [Eannatum](eannatum-de-lagash) de Lagash, entre otros.
-Los reyes de Acad lo adoptaron, y entonces ocurrió un feliz accidente. En acadio, el nombre de la ciudad sonaba parecido a la palabra *kishshatu*, «totalidad». «Rey de Kish» empezó a entenderse como **«rey de la totalidad»**, algo parecido a «rey del mundo». Un nombre de lugar se había convertido en una idea.
 ## A la sombra de Babilonia (desde c. 2334 a. C.)
 Sargón, que según la tradición había empezado en la corte de Kish, siguió usando el título de su antigua ciudad, pero gobernó desde una capital nueva. Kish pasó a ser una ciudad importante de provincias, y se rebeló al menos una vez contra los reyes de Acad.
 En el siglo XVIII a. C., Hammurabi de Babilonia y su hijo restauraron sus templos. Para entonces, Babilonia ya la había eclipsado. Pero el lugar no se abandonó: todavía en el siglo V d. C. los reyes persas **sasánidas** tenían allí residencias decoradas con estucos.
-# Vivir en la ciudad
-## Barro, cerveza y lana
-Se conocen dos grandes edificios de mediados del III milenio, y los dos hablan de un mundo inseguro.
-El primero era un recinto fortificado, construido con ladrillos abombados por un lado, los que se usaban en la época. Parece que dentro había talleres de cerveza, tejidos y aceite. No era solo una residencia, sino una pequeña fábrica protegida por muros. Fue destruido dos veces.
-El segundo, llamado **Palacio A**, tenía paredes muy gruesas. Entre sus restos aparecieron placas de concha y piedra que habían decorado una pared. En ellas se ve a un rey que castiga a un prisionero. Quien entrara en aquella sala entendía enseguida dónde estaba. Cuando el palacio se abandonó, la gente enterró allí a sus muertos.
-## Tumbas con carros
-En una zona de Ingharra, algunas personas poderosas fueron enterradas con vehículos y con los animales que tiraban de ellos. Un carro era entonces lo más caro que se podía tener. Llevárselo a la tumba era una manera de decir quién había sido uno, y de seguir siéndolo.
-Son algo anteriores a las famosas tumbas reales de [Ur](ur), y es posible que la costumbre pasara de una ciudad a la otra.
-!fig sumer-20
-# Monumentos y cultura
-## Torres gemelas
-En Ingharra se alzaban dos torres escalonadas, hechas con ladrillos pequeños colocados en espiga, como las espinas de un pez. Se suelen fechar a mediados del III milenio. Son de las construcciones de este tipo más antiguas que se conocen, varios siglos anteriores al gran **zigurat** de Ur, la torre escalonada más célebre de Mesopotamia.
-!fig sumer-54
-## Un norte que hablaba otra lengua
-Muchos nombres de Kish son acadios, incluso los de algunos de sus primeros reyes en la lista. Era una ciudad de encuentro, en la que se cruzaban dos lenguas.
-Eso tuvo una consecuencia enorme. La escritura **cuneiforme** había nacido en el sur, para el sumerio. En el norte empezó a usarse para escribir también acadio, una lengua completamente distinta. Fue como adaptar un traje hecho a la medida de otro. Una vez que se comprobó que se podía, el cuneiforme sirvió para una lengua tras otra, durante casi tres mil años.
-# Cierre
-## Mito y realidad
+# Sus guerras, su ejército y sus rivales
+## Una ciudad temida
+La placa con miles de prisioneros y las escenas de cautivos del palacio cuentan lo mismo: Kish hacía la guerra, y la hacía lejos. Las tumbas con carros enseñan el arma más cara de su tiempo.
+No sabemos cuántos soldados tenía ni cómo los reunía. Las cifras de la placa son de vencidos, no de su ejército, y quizá exageren.
+## Los rivales
+| Rival | Qué pasó |
+| [Uruk](uruk) | El poema cuenta que Gilgamesh venció a Agga. Más tarde, otros reyes de Uruk también derrotaron a Kish |
+| [Lagash](lagash) | Eannatum dice que la venció y tomó su título |
+| Akshak y otras ciudades del norte | Vecinas y competidoras |
+| Acad | Heredó su título. Iphur-Kish encabezó una rebelión contra Naram-Sin y fue derrotado |
+| Babilonia | Uno de sus primeros reyes, Sumu-la-El, derribó sus murallas |
+# Sus personajes
+## Los que tienen nombre
+- [Etana](etana-de-kish), el rey que voló con un águila.
+- **Enmebaragesi**, el primero con nombre escrito en su época.
+- [Agga](agga-de-kish), el rey perdonado.
+- [Mesilim](mesilim-de-kish), el árbitro.
+- [Kubaba](kubaba), la tabernera de la lista de reyes.
+- **Ur-Zababa**, el rey asustado, y su copero **Sargón**.
+# Cómo cayó
+## Eclipsada
+A Kish no la borró una derrota. La borró una vecina. Babilonia creció a doce kilómetros y se quedó con el gobierno, los viajeros y la fama.
+Perdió sus murallas y siguió habitada. Hubo casas y templos en época babilónica, persa y parta, y un palacio sasánida. Los últimos vecinos se marcharon en época islámica, cuando hacía más de tres mil años de sus grandes reyes.
+# Lo que dejó
+## Legado
+Dos mil años después, los reyes de Asiria y de Babilonia seguían llamándose «reyes de la totalidad». Muy pocos recordaban ya que aquella totalidad había empezado siendo una ciudad de adobe junto a un río.
+Pasa a menudo con los nombres del poder. «Káiser» y «zar» vienen de César, que era solo el apellido de una familia romana. Kish es un ejemplo mucho más antiguo de lo mismo.
+# Leyenda y realidad
+## Lo que se cuenta y lo que está probado
 - **«La capa de limo es el Diluvio.»** Es una inundación del Éufrates, distinta de la que se encontró en Ur.
 - **«Kish gobernó a todos los sumerios.»** No hay prueba. Tuvo prestigio y, a veces, autoridad para arbitrar.
 - **«Kubaba fue su reina.»** La lista de reyes cuenta que una tabernera llamada Kubaba reinó en Kish, y es la única mujer que aparece en ella. Pero no hay ningún documento de su época. Véase [Kubaba](kubaba).
 - **«Sargón era de Kish.»** La tradición lo sitúa en su corte, no dice que naciera allí. Su origen real se desconoce.
+# Cómo lo sabemos
+## Las excavaciones
+- **1872.** George Smith identifica la ciudad gracias a un ladrillo con inscripción.
+- **1912.** Excava Henri de Genouillac.
+- **1923 – 1933.** La gran expedición de la Universidad de Oxford y el Museo Field de Chicago.
+- **Desde 1988.** Trabaja un equipo japonés.
+La campaña más importante, la de los años veinte, dejó también el mayor dolor de cabeza. Se anotó mal dónde aparecía cada cosa, y los hallazgos se repartieron entre Irak, el Reino Unido y Estados Unidos. Es como recibir un rompecabezas en tres cajas y sin la foto de la tapa. Los investigadores todavía intentan reconstruir qué salió de cada tumba.
 ## Dónde verlo hoy
 - **Museo Field, Chicago:** una gran colección de hallazgos de la expedición conjunta.
 - **Museo Ashmolean, Oxford:** cerámica, tablillas y objetos.
 - **Museo de Irak, Bagdad:** placas del palacio y materiales de las tumbas.
-## Legado
-Dos mil años después, los reyes de Asiria y de Babilonia seguían llamándose «reyes de la totalidad». Muy pocos recordaban ya que aquella totalidad había empezado siendo una ciudad de adobe junto a un río.
-Pasa a menudo con los nombres del poder. «Káiser» y «zar» vienen de César, que era solo el apellido de una familia romana. Kish es un ejemplo mucho más antiguo de lo mismo.
 ## Glosario
 - **Acadio:** lengua del norte de Mesopotamia, pariente del árabe y del hebreo.
 - **Cuneiforme:** escritura con signos en forma de cuña sobre barro.
