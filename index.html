@@ -243,6 +243,7 @@ a.ezban:hover>.zth img{transform:scale(1.04)}.ezban>.zth img{transition:transfor
 #pdfav{border:1px solid var(--gold);background:#0E1726;color:var(--ink);padding:0;width:min(460px,calc(100vw - 32px))}#pdfav::backdrop{background:rgba(5,9,15,.72)}
 #pdfav>div{padding:28px 28px 26px}#pdfav h2{font-size:24px;color:#fff;margin:0 0 14px}#pdfav p{margin:0 0 14px;color:var(--soft)}#pdfav .d{color:var(--gold);font-weight:600}#pdfav .btn{margin-top:6px}
 .rel{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.rel a{padding:6px 12px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}.rel a:hover{border-color:var(--gold)}
+.relt{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px}.relt button{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:none;color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer}.relt i{width:10px;height:10px;border-radius:50%;background:var(--c)}.relt small{color:var(--mute);font-weight:500}.relt button:hover{border-color:var(--c)}.relt button[aria-pressed=true]{border-color:var(--c);background:color-mix(in srgb,var(--c) 28%,transparent);color:#fff}.relt button[aria-pressed=true] small{color:#fff}.relciv a{color:var(--gold)}
 #docrel .rel{margin-top:0}.relciv{margin:6px 0 0;color:var(--mute);font-size:16px}#docrel .prep{color:#BDB6A7}#docrel .rel i{font-style:normal;font-size:12px;color:#9A9384}
 .motto{font:italic 500 clamp(17px,2vw,22px)/1.5 Outfit,sans-serif;color:#F3ECDD;max-width:760px;margin:0 auto;text-shadow:0 2px 12px rgba(0,0,0,.8)}
 footer{position:relative;z-index:1;border-top:1px solid var(--line);margin-top:72px;padding:28px max(4vw,16px);color:var(--mute);font-size:14px;text-align:center}
@@ -1162,6 +1163,7 @@ const I18N_T={
 "La administración del reino de Ur":["The administration of the kingdom of Ur","L’administració del regne d’Ur","L’administration du royaume d’Ur"],
 "La Lista real y el derecho a reinar":["The King List and the right to rule","La Llista reial i el dret a regnar","La Liste royale et le droit de régner"],
 "La expansión de la III dinastía de Ur":["The expansion of the Third Dynasty of Ur","L’expansió de la III dinastia d’Ur","L’expansion de la IIIe dynastie d’Ur"],
+"Temas":["Topics","Temes","Thèmes"],
 "Todo lo relacionado":["Everything related","Tot el que hi està relacionat","Tout ce qui s’y rapporte"],
 "Mapa de batallas":["Map of battles","Mapa de batalles","Carte des batailles"],
 "Campaña":["Campaign","Campanya","Campagne"],
@@ -2492,7 +2494,8 @@ function epResumen(e){
 function mixW(h,k){const n=parseInt(h.slice(1),16),r=n>>16,g=n>>8&255,b=n&255,f=v=>Math.round(v+(255-v)*k).toString(16).padStart(2,"0");return "#"+f(r)+f(g)+f(b)}
 function tintDoc(body,C){body.querySelectorAll("section.hoja").forEach((h,i)=>{h.dataset.c=C.c;h.style.setProperty("--hc",C.d);h.style.setProperty("--h",HOJAS[i%HOJAS.length])})}
 const HOJAS=["#FBF7EC","#EDF4FB","#F3EEFA","#ECF7F0","#FCF0EA","#F1F1EC"];
-/* Bloque «Todo lo relacionado» bajo cada documento: todo lo de su civilización, por temas. La civilización sale de
+/* Bloque «Todo lo relacionado» bajo cada documento: todo lo de su civilización, por temas. Los temas son botones y
+   solo se ve uno; al abrir sale el del propio documento. La civilización sale de
    niveles/civilizaciones.json y, si no está ahí, de los relacionados («r») del catálogo. Sin civilización conocida
    queda el bloque de la época («otros»). */
 const relDot=c=>`<span class="dot" style="display:inline-block;background:${c};margin-right:6px"></span>`;
@@ -2504,23 +2507,28 @@ async function docRel(it,otros){
   const civ=civs.find(x=>x.id===it.id)||civs.find(x=>(M[x.id]||[]).includes(it.id))||civs.find(tiene);
   if(!civ){box.innerHTML=otros;return}
   const ids=new Set([civ.id,...(M[civ.id]||[]),...(civ.r||[])]),L=[...ids].map(i=>byId[i]).filter(Boolean),año=x=>x.y?x.y[0]:0;
-  const grupo=(n,c,X)=>X.length?`<div class="mrg"><h3><span class="dot" style="background:${c}"></span><span>${esc(n)}</span> <small>${X.length}</small></h3><div class="rel">${X.join("")}</div></div>`:"";
   const enlace=(h,t,c,prep)=>`<a href="${h}"${prep?' class="prep"':""}>${relDot(c)}<span>${esc(t)}</span>${prep?" <i>en preparación</i>":""}</a>`;
-  box.innerHTML=`<h2 class="sec" style="font-size:26px;margin-top:40px">Todo lo relacionado</h2><p class="relciv">${esc(civ.t)}</p>${["civ","ciu","per","acc","din","rel"].map(c=>grupo(CATS[c].n,CATS[c].c,L.filter(x=>x.c===c&&x.id!==it.id).sort((a,b)=>año(a)-año(b)).map(x=>enlace("#doc-"+x.id,x.t,CATS[c].c,x.s!==2)))).join("")}<div id="docrelx"></div>`;
+  const T=[["civ","ciu","per","acc","din","rel"].map(c=>[c,CATS[c].n,CATS[c].c,L.filter(x=>x.c===c&&x.id!==it.id&&x.id!==civ.id).sort((a,b)=>año(a)-año(b)).map(x=>enlace("#doc-"+x.id,x.t,CATS[c].c,x.s!==2))])].flat();
+  let sel=it.c;
+  const pinta=()=>{const V=T.filter(t=>t[3].length),t=V.find(t=>t[0]===sel)||V[0],q=s=>box.querySelector(s),foco=document.activeElement?.dataset?.rt;
+    q(".relt").innerHTML=V.map(v=>`<button type="button" data-rt="${v[0]}" aria-pressed="${v===t}" style="--c:${v[2]}"><i></i><span>${esc(v[1])}</span> <small>${v[3].length}</small></button>`).join("");
+    q(".rel").innerHTML=t?t[3].join(""):"";if(foco)q(`[data-rt="${foco}"]`)?.focus({preventScroll:true})};
+  box.innerHTML=`<h2 class="sec" style="font-size:26px;margin-top:40px">Todo lo relacionado</h2><p class="relciv">${it.id===civ.id?esc(civ.t):`<a href="#doc-${civ.id}">${esc(civ.t)}</a>`}</p><div class="relt" role="group" aria-label="Temas"></div><div class="rel"></div>`;
+  box.querySelector(".relt").onclick=e=>{const b=e.target.closest("[data-rt]");if(b){sel=b.dataset.rt;pinta()}};pinta();
   /* Lo que vive fuera de los documentos se pide al acercarse al final de la página: el archivo de batallas es grande. */
   const extra=async()=>{
-    const [B,mil,pol,geo,cam]=await Promise.all(["batallas.json","militar.json","politica.json","geopolitica.json","campanas/indice.json"].map(relJ)),x=document.getElementById("docrelx");if(!x||!box.contains(x))return;
+    const [B,mil,pol,geo,cam]=await Promise.all(["batallas.json","militar.json","politica.json","geopolitica.json","campanas/indice.json"].map(relJ));if(!box.isConnected)return;
     /* Una batalla es de la civilización si ya es uno de sus documentos o si lucha una de sus ciudades mientras existía. */
     const ciu=new Set(L.filter(y=>y.c==="ciu").map(y=>y.tes||y.t)),enÉpoca=b=>b.y&&civ.y&&b.y[0]>=civ.y[0]&&b.y[0]<=civ.y[1];
     const bat=B?Object.entries(B.batallas).filter(([k,b])=>byId[k]&&([k,...(b.o||[])].some(i=>ids.has(i))||(enÉpoca(byId[k])&&(b.b||[]).some(l=>(l[0]||[]).some(i=>ciu.has(B.civs[i])))))).map(([k])=>byId[k]).sort((a,b)=>año(a)-año(b)):[];
     const docs=(j,h,c)=>(j?j.docs:[]).filter(d=>d.civ.includes(civ.id)).map(d=>enlace(`#${h}/${d.k}`,d.t,c,true)),R="#F0613E",G="#F5C451",A="#3B7BF0";
-    x.innerHTML=grupo("Árboles genealógicos","#22B37A",ARB.filter(T=>T.civ===civ.id).map(T=>enlace("#arboles/"+T.id,T.n,"#22B37A")))
-      +grupo("Mapa de batallas",R,bat.map(b=>enlace("#mapa/batallas/"+b.id,b.t,R)))
-      +grupo("Militar",R,docs(mil,"militar",R))
-      +grupo("Política y Geopolítica",A,[...(geo?geo.casos:[]).filter(c=>c.civ===civ.id).map(c=>enlace("#politica/atlas/"+c.id,"Geopolítica interactiva",A)),...docs(pol,"politica",A)])
-      +grupo("Campaña",G,(cam||[]).filter(c=>(c.civ||[]).includes(civ.id)).map(c=>enlace("#juegos/campana/"+c.id,c.titulo,G)));
+    T.push(["arb","Árboles genealógicos","#22B37A",ARB.filter(a=>a.civ===civ.id).map(a=>enlace("#arboles/"+a.id,a.n,"#22B37A"))],
+      ["bat","Mapa de batallas",R,bat.map(b=>enlace("#mapa/batallas/"+b.id,b.t,R))],
+      ["mil","Militar",R,docs(mil,"militar",R)],
+      ["pol","Política y Geopolítica",A,[...(geo?geo.casos:[]).filter(c=>c.civ===civ.id).map(c=>enlace("#politica/atlas/"+c.id,"Geopolítica interactiva",A)),...docs(pol,"politica",A)]],
+      ["cam","Campaña",G,(cam||[]).filter(c=>(c.civ||[]).includes(civ.id)).map(c=>enlace("#juegos/campana/"+c.id,c.titulo,G))]);pinta();
   };
-  const o=new IntersectionObserver(E=>{if(E.some(e=>e.isIntersecting)){o.disconnect();extra()}},{rootMargin:"1200px"});o.observe(document.getElementById("docrelx"));
+  const o=new IntersectionObserver(E=>{if(E.some(e=>e.isIntersecting)){o.disconnect();extra()}},{rootMargin:"1200px"});o.observe(box);
 }
 async function doc(id){
   let anc=null;[id,anc]=id.split("@");const it=byId[id];if(!it)return home();
