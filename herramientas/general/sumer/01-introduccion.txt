@@ -1,0 +1,124 @@
+=== I. Introducción
+@@1
+## de-un-vistazo|1.1 De un vistazo
+! Los sumerios fueron un pueblo que vivió hace entre 6.000 y 4.000 años en el sur del actual Irak. Construyeron algunas de las primeras ciudades del mundo, inventaron una de las primeras escrituras y organizaron la vida en común con templos, palacios, archivos, escuelas y leyes. Los pueblos que vinieron después copiaron casi todo lo que ellos empezaron.
+
+Si es la primera vez que oyes hablar de Sumer, basta con quedarse con cuatro ideas:
+
+- **Dónde estaba.** En una llanura muy seca y muy plana, entre dos ríos, el Tigris y el Éufrates. A toda esa región se la llama **Mesopotamia**. Sumer era solo su extremo sur, una zona pequeña, de unos 200 km de largo.
+- **Cuándo existió.** Sus ciudades empezaron a crecer hacia el año 4000 a. C., y su último reino cayó en el 2004 a. C. Cuando los sumerios empezaron a escribir faltaban unos siete siglos para que se levantaran las grandes pirámides de Egipto, y más de dos mil quinientos años para la Atenas de los filósofos.
+- **Qué era.** No fue un imperio ni un país con un solo rey. Fue un grupo de ciudades independientes que hablaban la misma lengua, creían en los mismos dioses y luchaban a menudo entre ellas.
+- **Por qué se la recuerda.** Porque allí aparecieron muy pronto, y a veces por primera vez, cosas que hoy nos parecen normales: la ciudad, la escritura, la contabilidad, la escuela o las leyes escritas.
+
+%% Cómo leer las fechas
+**«a. C.» significa «antes de Cristo».** Esos años se cuentan hacia atrás: el 3000 a. C. es más antiguo que el 2000 a. C. Para saber cuántos años han pasado, suma unos 2.000. Algo del 2100 a. C. ocurrió hace unos 4.100 años.
+**«c.» quiere decir «hacia».** Viene del latín *circa*. Se pone cuando no se conoce el año exacto, que en una historia tan antigua es casi siempre.
+**Los siglos y los milenios también van al revés.** El «III milenio a. C.» son los mil años que van del 3000 al 2001 a. C. Es la época central de este documento.
+%%
+
+### ficha-rapida|Ficha rápida
+Esta ficha reúne los datos básicos para consultarlos cuando haga falta. No hay que aprenderla: cada punto se explica con calma más adelante.
+
+@@3
+### mapa-de-situacion|Mapa de situación
+Para situarse, conviene buscar primero el golfo Pérsico, abajo a la derecha. Sumer es la franja de llanura que hay justo encima. Al norte tenía al país de **Acad**, que era llano como ella pero donde se hablaba otra lengua. Al este, ya en las montañas del actual Irán, estaba **Elam**, vecino, cliente y enemigo durante siglos.
+
+El mapa dibuja los ríos por donde pasan hoy, pero entonces no iban por el mismo sitio. En época sumeria, el Éufrates pasaba junto a Nippur, Uruk y Ur, que ahora están en pleno desierto. Tampoco la costa era la misma: el agua llegaba más al norte, hasta la línea discontinua, que es aproximada. Ur, que hoy queda muy lejos del mar, tenía entonces un puerto.
+
+@@4
+### linea-del-tiempo|Línea del tiempo
+La historia de Sumer dura unos dos mil años, tantos como los que nos separan del Imperio romano. En ese tiempo cambió muchísimo, y por eso los historiadores la dividen en periodos. Los nombres suenan raros porque casi todos vienen de lugares donde se excavó. No importa memorizarlos; lo útil es entender la idea que hay detrás de cada uno:
+
+- Primero hubo **aldeas** (El Obeid).
+- Después, las aldeas se convirtieron en **ciudades** y nació la escritura (Uruk y Yemdet Nasr).
+- Luego, las ciudades tuvieron **reyes** y guerrearon entre ellas (Dinástico Arcaico, es decir, «primeras dinastías»).
+- Vino entonces un **imperio extranjero** que las dominó a todas (Imperio acadio).
+- Tras su caída hubo unos años de **desorden** (los gutis).
+- Y al final, un **último gran reino** sumerio, gobernado desde la ciudad de Ur (III dinastía de Ur).
+
+En el dibujo, la época de las aldeas aparece comprimida, porque duró más que todas las demás juntas.
+
+@@5
+La tabla recoge los mismos periodos con sus fechas. Sirve para volver a ella cada vez que aparezca un nombre en el resto del documento.
+
+@@6
+~ ¿Por qué otras páginas dan fechas distintas? Porque los mesopotámicos no contaban los años desde un punto fijo, como hacemos nosotros, y hay que calcularlos. Existen varias maneras de hacerlo. Aquí se usa la más extendida, llamada «cronología media», que sitúa al rey Hammurabi de Babilonia entre 1792 y 1750 a. C. Otras adelantan o retrasan todo lo anterior al 1500 a. C. hasta en un siglo. Las fechas anteriores al 2900 a. C. proceden del radiocarbono, un método que mide la edad de restos como la madera o las semillas, y son aproximadas. El Dinástico Arcaico se subdivide en I, II y III, pero esos límites se discuten.
+
+=== I. Introducción
+## por-que-importa|1.2 Por qué importa
+Quien busque en Sumer un gran imperio conquistador se llevará una decepción. Durante casi toda su historia ni siquiera fue un país unido. Era un territorio de un tamaño parecido al de Bélgica, repartido entre una docena larga de ciudades que discutían por el agua.
+
+Su importancia es de otro tipo. Allí un grupo de personas tuvo que resolver, antes que casi nadie, un problema que hoy nos parece cotidiano: **cómo pueden vivir juntas miles de personas que no se conocen**. ¿Quién reparte la comida? ¿Cómo se demuestra que alguien ya ha pagado? ¿Quién decide si dos vecinos se pelean? ¿Cómo se organiza a quinientos hombres para limpiar un canal? Las respuestas que encontraron fueron los almacenes, los recibos, los jueces, los funcionarios, las leyes. Seguimos usándolas.
+
+@@7
+La tabla resume las principales aportaciones. La última columna es importante, porque sobre los sumerios se exagera mucho: explica en qué sentido fueron los primeros y en qué sentido no.
+
+@@8
+**Un legado que llegó por otros.** Nadie en Europa aprendió nada directamente de un sumerio. Sus inventos viajaron como en una carrera de relevos. Primero los recogieron sus vecinos y herederos: los acadios, los babilonios y los asirios, que adoptaron su escritura, sus dioses, sus historias y su manera de gobernar. De ellos pasaron a otros pueblos de Oriente Próximo, como los hititas, y a los habitantes de Siria y Canaán. Y desde allí, de forma muy indirecta, algunos llegaron a los griegos y a la Biblia. El relato del diluvio es un buen ejemplo: los sumerios ya contaban la historia de un hombre justo que se salva de una gran inundación construyendo un barco.
+
+**Aquí empieza la historia escrita.** De los pueblos anteriores conocemos sus casas, sus vasijas y sus huesos, pero no sus nombres ni sus pensamientos. Con los sumerios eso cambia. Por primera vez, junto a Egipto, podemos leer lo que la gente escribió: cómo se llamaba, qué le preocupaba, a quién debía dinero. Por eso se ha dicho que «la historia empieza en Sumer».
+
+**Tampoco desaparecieron de golpe.** Tras la caída de su último reino se fueron mezclando con otros pueblos, y su lengua dejó de hablarse. Pero siguió escribiéndose en templos y escuelas durante casi dos mil años más, como el latín en la Europa medieval. Esa continuación se cuenta en [[babilonia-de-hammurabi|Babilonia de Hammurabi]], y el nacimiento de la escritura, en [[invencion-de-la-escritura|Invención de la escritura]].
+
+=== I. Introducción
+## las-fuentes|1.3 Las fuentes: cómo lo sabemos
+Hace doscientos años nadie sabía que los sumerios habían existido. Ningún autor griego ni romano los menciona. La Biblia solo guarda un eco lejano: habla de la «tierra de Sinar» y de la ciudad de «Ur de los caldeos». Entonces, ¿de dónde sale todo lo que se cuenta aquí?
+
+Sale de lo que se ha encontrado bajo tierra en poco más de siglo y medio. Los historiadores llaman **fuentes** a esas pistas, y trabajan con ellas como un detective: ninguna lo cuenta todo, algunas mienten y hay que comparar unas con otras. En el caso de Sumer son de tres tipos.
+
+@@9
+### un-pueblo-descubierto|Un pueblo descubierto en los libros
+Los sumerios no se descubrieron cavando, sino leyendo. A mediados del siglo XIX, varios estudiosos europeos lograron descifrar la escritura de las tablillas de Babilonia y Asiria, llamada **cuneiforme** porque sus signos tienen forma de cuña. La lengua de aquellas tablillas era el **acadio**, de la misma familia que el árabe y el hebreo.
+
+Pero algo no cuadraba. Muchos signos se usaban para sonidos que no tenían ninguna relación con el acadio. Es como si nosotros dibujáramos una casa y la leyéramos «jaus»: cualquiera sospecharía que ese dibujo lo inventó alguien que hablaba inglés. El irlandés Edward Hincks llegó a esa conclusión: la escritura la había creado un pueblo anterior, con otra lengua. Además, en las ruinas de la ciudad asiria de Nínive aparecieron tablillas escritas en dos idiomas, el acadio y otro desconocido.
+
+En 1869, Jules Oppert propuso un nombre para aquel pueblo misterioso. Los antiguos reyes se titulaban «rey de Sumer y Acad». Si Acad era el país de los acadios, los otros tenían que ser los **sumerios**. No todos lo aceptaron. Durante décadas, un prestigioso investigador, Joseph Halévy, defendió que el sumerio no era una lengua de verdad, sino un código secreto de los sacerdotes.
+
+### las-grandes-excavaciones|Las grandes excavaciones
+La discusión se resolvió con el pico y la pala. Cuando se empezó a excavar en el sur de Irak, aparecieron ciudades enteras llenas de textos en aquella lengua. Cuatro lugares fueron decisivos:
+
+- **Tello**, la antigua Girsu (1877 – 1900). La excavó el cónsul francés Ernest de Sarzec. De allí salieron las estatuas del gobernante Gudea y miles de tablillas, hoy en el Louvre.
+- **Nippur** (1889 – 1900). La Universidad de Pensilvania encontró decenas de miles de tablillas, entre ellas buena parte de los poemas y relatos sumerios que conocemos.
+- **Uruk**. Equipos alemanes trabajan allí desde 1912 y, con interrupciones, desde 1928. Aparecieron los textos escritos más antiguos y los grandes templos de la primera ciudad.
+- **Ur** (1922 – 1934). El británico Leonard Woolley descubrió el Cementerio Real, con sus tesoros de oro, y la ciudad del último gran reino sumerio ({f3}).
+
+@@10
+Desde los años cincuenta los arqueólogos empezaron a hacerse otras preguntas. Ya no bastaba con encontrar tesoros: querían saber cómo vivía la gente corriente y dónde estaban las aldeas. Investigadores como Robert McC. Adams recorrieron la llanura a pie y en coche, recogiendo trozos de cerámica del suelo. Como cada época hacía sus vasijas de una manera, esos trozos permiten saber cuándo estuvo habitado cada lugar. Así localizaron cientos de poblados y antiguos canales. Hoy se añaden las fotografías de satélite, el análisis de semillas, huesos y sedimentos, y bases de datos en internet con decenas de miles de textos traducidos.
+
+### leer-el-barro|Los textos: leer el barro
+Con la escritura sumeria tuvimos muchísima suerte, y la razón es el material. Los egipcios escribían a menudo sobre papiro, que es una planta y se pudre. Los sumerios escribían sobre **arcilla**. Una tablilla de barro seco puede durar miles de años bajo tierra. Y si el edificio se incendiaba, mejor para nosotros: el fuego la cocía, como un ladrillo, y la volvía casi indestructible. Una catástrofe para ellos es a veces un regalo para el historiador.
+
+Por eso conservamos una cantidad enorme de documentos. Solo del último reino, el de Ur (2112 – 2004 a. C.), se conocen más de 100.000 tablillas de oficina. El mayor catálogo en línea, la *Cuneiform Digital Library Initiative* (CDLI), reúne cientos de miles de textos cuneiformes de todas las épocas.
+
+**Qué hay escrito en ellas.** No lo que uno esperaría. Las tablillas más antiguas, las de Uruk, son casi todas **cuentas**: tanta cebada, tantas ovejas, tantos trabajadores. Las demás son listas de palabras que servían para aprender a escribir, como un cuaderno escolar. Los poemas, las cartas y las leyes llegaron siglos después.
+
+@@11
+@@12
+**Cómo se aprendió a leer el sumerio.** Leer una lengua muerta que no se parece a ninguna otra parece imposible. La solución la dieron los propios antiguos. Cuando el sumerio dejó de hablarse, los escribas de Babilonia y Asiria siguieron estudiándolo, y para ello copiaban textos **bilingües**: una línea en sumerio y, debajo, su traducción al acadio. También hacían listas de vocabulario. Muchas aparecieron en la biblioteca del rey asirio Asurbanipal, en Nínive (siglo VII a. C.). Como el acadio ya se entendía, los investigadores usaron aquellas tablillas igual que un estudiante de hace tres mil años: como diccionario.
+
+Aun así costó mucho. François Thureau-Dangin publicó en 1905 las primeras traducciones fiables de inscripciones de reyes, y Arno Poebel, una gramática completa en 1923. Desde los años cincuenta, Samuel Noah Kramer y otros reconstruyeron los poemas como quien hace un rompecabezas: una mitad de la tablilla podía estar en Filadelfia y la otra en Estambul. Hoy muchas traducciones pueden leerse gratis en internet, en proyectos como el *Electronic Text Corpus of Sumerian Literature* (ETCSL) o el ORACC ({f4}).
+
+@@13
+### el-arte-como-fuente|El arte como fuente
+Los textos casi nunca describen lo que para ellos era evidente. Nadie escribe «hoy llevaba una falda de lana». Para saber cómo vestían, qué armas usaban o cómo era un carro hay que mirar sus **imágenes**: relieves de piedra, estatuas, cajas decoradas y miles de pequeños sellos grabados. Estas son las obras que más se citarán en este documento:
+
+- El **Vaso de Warka**, de Uruk (finales del IV milenio a. C.): un gran vaso de piedra con una procesión de personas que llevan ofrendas a una diosa.
+- La **Estela de la caza del león**, también de Uruk: una losa donde un jefe mata leones con lanza y con arco. Una **estela** es una piedra plantada en vertical, con imágenes o texto, para que la vea todo el mundo.
+- El **Estandarte de Ur** (c. 2600 – 2450 a. C.): una caja de madera cubierta de mosaico, con una escena de guerra en una cara y un banquete en la otra.
+- La **Estela de los Buitres** (c. 2450 a. C.): celebra la victoria de la ciudad de Lagash sobre su vecina Umma.
+- Las **estatuas de Gudea** (c. 2120 a. C.): retratos en piedra oscura de un gobernante en actitud de rezar.
+
+Pero hay que saber mirarlas, porque no son fotografías. Siguen unas reglas. El personaje más importante se dibuja más grande que los demás, aunque no fuera más alto. Los enemigos aparecen desnudos o derrotados. Las escenas van en franjas, una encima de otra, y se leen como una tira de cómic. Y sobre todo, muestran lo que el poderoso quería que se viera: que era piadoso, que ganaba siempre y que su pueblo vivía en la abundancia. Nadie encargaba una piedra para recordar una derrota.
+
+~ Las ilustraciones de este documento son reconstrucciones generadas con inteligencia artificial a partir de esas fuentes, y cada una lo indica en su pie. Cuando una ilustración y las fuentes no coinciden, mandan las fuentes: el texto explica la diferencia.
+
+### las-dificultades-de-la-arqueologia-en-irak|Por qué quedan tantos huecos
+A lo largo del documento se repetirá mucho una frase: «no lo sabemos». No es falta de interés. Excavar en el sur de Irak es difícil, y conocer los motivos ayuda a entender por qué de unas épocas lo sabemos casi todo y de otras, casi nada.
+
+El primer problema es que las ciudades eran **de barro**. Una casa de adobe dura unas décadas; después se derrumba, se alisa y se construye otra encima. Repetido durante miles de años, el resultado es una colina artificial, que los arqueólogos llaman **tell**. Excavar un tell es como pasar las páginas de un libro mojado: cada capa es una época y se confunde con la siguiente.
+
+El segundo es que lo más antiguo está **abajo del todo**, y en el sur de Irak el agua subterránea queda muy cerca de la superficie. Las primeras aldeas están, literalmente, bajo el agua. El tercero es la política: décadas de guerras impidieron trabajar, y en los momentos de caos muchos yacimientos fueron saqueados. Una tablilla robada pierde la mitad de su valor para la historia, porque ya no sabemos en qué casa estaba ni qué había a su lado.
+
+@@14
+@@15
+**Una nueva etapa.** Desde la década de 2010, los equipos iraquíes y extranjeros han vuelto con fuerza a Ur, Lagash, Girsu, Eridu y otros lugares. Y ahora buscan otra cosa: la vida corriente. En Lagash, un equipo del Museo Penn y de la Universidad de Pisa excavaba un barrio normal cuando encontró en 2022 una especie de **taberna** de hacia el 2700 a. C. Tenía un horno, bancos, cientos de cuencos, algunos todavía con restos de comida, y una «nevera» antigua: una vasija enterrada dentro de otra, llamada *zeer*, que mantenía frescos los alimentos y la bebida ({f5}). Durante un siglo habíamos buscado reyes. Resulta que también se podía encontrar el sitio donde la gente comía.

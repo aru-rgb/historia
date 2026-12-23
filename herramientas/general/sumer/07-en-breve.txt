@@ -1,0 +1,72 @@
+=== VII. En breve
+@@114
+## personajes-importantes|7.1 Personajes importantes
+La historia de Sumer está llena de nombres difíciles que se parecen entre sí. Es normal perderse. Un truco ayuda: muchos empiezan por *Ur-*, que significa «hombre de» o «servidor de», y siguen con el nombre de un dios. *Ur-Nammu* es el servidor de Nammu; *Ur-Nanshe*, el de la diosa Nanshe. Y *lugal*, que aparece en *Lugalzagesi* o *Lugalbanda*, significa «rey».
+
+Si solo vas a recordar a cinco personas, que sean estas:
+
+- **Gilgamesh**, el héroe. Rey de Uruk en las leyendas y protagonista de la historia más famosa de la Antigüedad oriental: la del hombre que no quería morir. No sabemos si existió.
+- **Enheduanna**, la escritora. Hija de Sargón y gran sacerdotisa en Ur. Es la primera autora de la historia con nombre conocido.
+- **Sargón**, el conquistador. No era sumerio, sino acadio. Acabó con la independencia de las ciudades y creó el primer imperio.
+- **Gudea**, el constructor. Gobernante de Lagash que prefirió ser recordado por un templo.
+- **Shulgi**, el organizador. Rey de Ur que convirtió un montón de ciudades en un Estado con provincias, correos y funcionarios.
+
+La tabla reúne a los demás; muchos tienen documento propio en HISTORIA.
+
+@@115
+@@116
+
+=== VII. En breve
+## religion-y-mitologia|7.2 Religión y mitología
+Para un sumerio, preguntar si los dioses existían habría sido tan raro como preguntar si existía el viento. Los dioses estaban detrás de todo: de la crecida del río, de la fiebre de un niño, de la victoria en la guerra. Entenderlos y tenerlos contentos no era una cuestión de fe privada, sino de supervivencia. Aquí se explica lo esencial; el desarrollo completo está en [[religion-sumeria|Religión sumeria]].
+
+**Muchos dioses, cada uno con su casa.** La religión sumeria era **politeísta**: había cientos de dioses. Se parecían a las personas. Tenían padres, hermanos y esposas, se enamoraban, se enfadaban, bebían demasiado y se hacían trampas. Lo que los distinguía era su poder y que no morían de viejos. Cada ciudad pertenecía a uno de ellos.
+
+**Un dios que desayuna.** El templo no era como una iglesia o una mezquita, un lugar donde se reúnen los fieles. Era la casa del dios, y casi nadie podía pasar a la sala principal. Allí estaba su estatua, y se creía que él habitaba en ella. Los sacerdotes la despertaban con música, la lavaban, la vestían y le servían de comer varias veces al día. Lo que el dios «dejaba» se repartía después entre el personal del templo.
+
+**Para qué servimos.** Los mitos sumerios dan una respuesta bastante cruda a la gran pregunta. Al principio los dioses tenían que trabajar: cavaban canales, cargaban tierra, y se quejaban. Entonces decidieron crear a alguien que lo hiciera por ellos. Mezclaron arcilla e hicieron a los seres humanos. Vivimos, pues, para alimentar a los dioses.
+
+**Qué hay después.** Nada bueno. Los muertos bajaban a un mundo subterráneo, oscuro y polvoriento, gobernado por la diosa **Ereshkigal**. Iban todos, los buenos y los malos, los reyes y los mendigos. No había cielo ni infierno. Lo único que aliviaba un poco aquella existencia era que los hijos siguieran llevando agua y comida a la tumba.
+
+**Cómo hablaban los dioses.** Enviaban señales, y había que saber leerlas: un sueño, un eclipse, el aspecto del hígado de un cordero sacrificado. Consultar esas señales se llama **adivinación**, y ningún rey tomaba una decisión importante sin hacerlo.
+
+@@117
+Estos eran los dioses más importantes. Entre paréntesis va el nombre que les daban los acadios y los babilonios, que a veces es el más conocido:
+
+@@118
+Dos de ellos merecen una presentación aparte. **Enki** es el dios listo. Vive en las aguas dulces que hay bajo la tierra y resuelve con ingenio los problemas que los demás dioses crean con su mal genio; casi siempre está del lado de los humanos ({f56}). **Inanna** es la diosa más apasionante y la más temible. Lo es del amor y de la guerra a la vez, dos cosas que para los sumerios tenían mucho en común: ninguna de las dos se puede controlar ({f57}).
+
+@@119
+@@120
+**El culto.** Además de la comida diaria, a los dioses se les ofrecían **libaciones**, que consisten en derramar un líquido, como agua, cerveza o leche, ante la estatua o sobre un altar ({f58}). Los fieles dejaban en el templo estatuillas que rezaban por ellos. Y al construir un edificio sagrado se enterraban bajo los muros unas figuras, a menudo con la imagen del rey llevando una cesta de barro, para que el dios supiera siempre quién le había hecho la casa ({f59}).
+
+@@121
+@@122
+### los-grandes-mitos|Los grandes mitos
+Un **mito** es una historia sagrada que explica por qué el mundo es como es. Estos son los más conocidos:
+
+- **El descenso de Inanna.** La diosa decide bajar al mundo de los muertos, el reino de su hermana Ereshkigal. En cada una de las siete puertas le quitan una prenda o una joya, hasta que llega desnuda y sin poder. Muere. Enki consigue que vuelva a la vida, pero nadie sale de allí gratis: tiene que entregar a alguien en su lugar. Al regresar encuentra a su marido, el pastor **Dumuzi**, sentado en el trono tan tranquilo, sin llorarla, y lo elige a él. Al final, Dumuzi y su hermana se turnarán, medio año cada uno (véase [[el-descenso-de-inanna-al-inframundo|El descenso de Inanna]] y [[dumuzi-tammuz-el-dios-que-muere|Dumuzi]]).
+- **El diluvio.** Los dioses deciden acabar con la humanidad mediante una inundación. Enki no está de acuerdo, pero ha jurado guardar el secreto. Encuentra la manera de no romper su juramento: se lo cuenta a una pared, detrás de la cual escucha un hombre justo, **Ziusudra**. Este construye un gran barco y se salva. La historia pasó después a los babilonios y se parece mucho a la de Noé (véase [[ziusudra|Ziusudra]]).
+- **Enki y el orden del mundo.** El dios recorre la tierra repartiendo tareas: a un dios le encarga los ríos, a otro el arado, a otro los ladrillos, a otra el tejido. Es una manera de decir que cada oficio tiene algo de sagrado.
+- **Gilgamesh y el bosque de los cedros.** Al ver pasar los muertos por el río, el héroe comprende que él también morirá, y decide hacer algo por lo que lo recuerden. Viaja con su compañero **Enkidu** hasta un bosque lejano y se enfrenta a su guardián, el monstruoso Huwawa, llamado Humbaba en la versión babilónica ({f60}; véase [[redaccion-de-la-epopeya-de-gilgamesh|Epopeya de Gilgamesh]]).
+
+@@123
+
+=== VII. En breve
+## inventos-y-aportaciones|7.3 Inventos y aportaciones
+«Los sumerios lo inventaron todo» es una frase que se repite mucho, y no es verdad. A veces fueron los primeros. Otras, fueron los primeros **de los que tenemos noticia**, que no es lo mismo: como escribían en barro, sus cosas se han conservado mejor que las de otros pueblos. Y otras veces perfeccionaron una idea ajena. La tabla indica en qué caso estamos.
+
+@@124
+**Un ejemplo: la rueda.** Solemos imaginar la rueda en un carro, pero en Mesopotamia una de sus primeras utilidades fue hacer vasijas. El **torno** es una plataforma que gira. El alfarero pone el barro en el centro, lo hace dar vueltas y lo va levantando con las manos. En el tiempo que antes costaba modelar una pieza salen ahora varias, y todas parecidas ({f61}, {f62}). Es una de las primeras formas de producción en serie. En cuanto a la rueda de los carros, aparece casi a la vez en Mesopotamia, en el Cáucaso y en Europa central, y nadie sabe quién fue el primero.
+
+@@125
+@@126
+**Otro ejemplo: la hoz.** Pocas veces se ve tan bien cómo avanza la técnica. Sirve siempre para lo mismo, segar, y tiene siempre la misma forma curva. Lo que cambia es el material: piedra afilada en las primeras aldeas, barro cocido donde no había piedra, cobre cuando el comercio lo trajo y, mucho después de los sumerios, hierro ({f63}).
+
+@@127
+
+=== VII. En breve
+## grandes-acontecimientos|7.4 Grandes acontecimientos
+Estos son los doce momentos que marcan la historia de Sumer. Cada uno tiene, o tendrá, su propio documento.
+
+@@128
