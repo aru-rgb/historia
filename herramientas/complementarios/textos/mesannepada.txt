@@ -1,27 +1,7 @@
 resumen: El primer rey de la primera dinastía de Ur, conocido por un sello, una cuenta azul y el templo de su hijo.
 relacionados: sumer ur primera-dinastia-de-ur meskalamdug cementerio-real-de-ur puabi primera-dinastia-de-uruk mesilim-de-kish ninhursag-la-diosa-madre
 ---
-# Apertura
-## Ficha rápida
-!entrada En Mari, a unos ochocientos kilómetros de Ur, apareció una jarra llena de objetos preciosos. Dentro había una cuenta de lapislázuli con unas pocas líneas de escritura. Gracias a ella sabemos quién fue el padre de Mesannepada. Así se reconstruye esta época: con un nombre aquí y otro a semanas de camino.
-: Nombre = Mesannepada, «el joven elegido por An»
-: Época = c. 2550 – 2525 a. C., fechas aproximadas
-: Cargo = Rey de Ur, con el título de rey de Kish
-: Padre = Meskalamdug
-: Hijos = A-annepada y Meskiagnun
-: Reinado = 80 años según la Lista real, cifra inverosímil
-: Se le recuerda por = Ser el primer rey de Ur en la Lista real
-## En pocas palabras
-Mesannepada fue rey de [Ur](ur), una ciudad del sur del actual Irak, hace unos 4.550 años. Es la misma época de las famosas tumbas llenas de oro que los arqueólogos encontraron allí. Ur era entonces un puerto riquísimo.
-No conocemos ninguna historia sobre él. No hay relatos de batallas ni retratos. Lo que tenemos cabe en una mano: la huella de su sello, una cuenta de piedra azul y las obras de sus hijos. En su sello se llama «rey de Kish», un título que usaban los reyes que pretendían mandar sobre otras ciudades.
-Siglos después, los sumerios lo recordaban como el primer rey de Ur que había gobernado todo el país. Este documento cuenta qué hay de cierto y enseña cómo se saca una vida de tan pocas pistas.
-## Línea de su vida
-> Antes de él = Su padre, Meskalamdug, es rey.
-> c. 2550 a. C. = Mesannepada gobierna Ur.
-> En su reinado = Adopta el título de rey de Kish.
-> Tradición posterior = Construye un santuario de Enlil en Nippur.
-> c. 2525 a. C. = Le siguen sus hijos A-annepada y Meskiagnun.
-# La historia contada
+# Su historia contada
 ## La jarra de Mari
 En 1965, los arqueólogos franceses que dirigía André Parrot excavaban en **Mari**, una ciudad antigua del este de Siria. Bajo un edificio encontraron una jarra enterrada. Alguien la había escondido allí a propósito hacía más de cuatro mil años.
 Estaba llena: brazaletes, alfileres, sellos, figuras, cuentas de colores. El estilo no era del todo de Mari. Se parecía mucho al de las tumbas de Ur, a muchos días de viaje río abajo.
@@ -35,50 +15,115 @@ El rey no bajó al muelle. Lo hizo un funcionario, con el sello. Cerraron la pue
 Un chico que miraba preguntó por qué ponía Kish, si aquello era Ur.
 —Porque suena más grande —le dijo alguien.
 Miles de años más tarde, un trozo de aquel barro seguía llevando el nombre. El oro del rey, si es que está en alguna de las tumbas, no lo lleva.
-# Su mundo
+# Quién fue, en pocas palabras
+## Quién fue
+Mesannepada fue rey de [Ur](ur), una ciudad del sur del actual Irak, hace unos 4.550 años. Es la misma época de las famosas tumbas llenas de oro que los arqueólogos encontraron allí. Ur era entonces un puerto riquísimo.
+No conocemos ninguna historia sobre él. No hay relatos de batallas ni retratos. Lo que tenemos cabe en una mano: la huella de su sello, una cuenta de piedra azul y las obras de sus hijos. En su sello se llama «rey de Kish», un título que usaban los reyes que pretendían mandar sobre otras ciudades.
+Siglos después, los sumerios lo recordaban como el primer rey de Ur que había gobernado todo el país. Este documento cuenta qué hay de cierto y enseña cómo se saca una vida de tan pocas pistas.
+## Ficha rápida
+!entrada En Mari, a unos ochocientos kilómetros de Ur, apareció una jarra llena de objetos preciosos. Dentro había una cuenta de lapislázuli con unas pocas líneas de escritura. Gracias a ella sabemos quién fue el padre de Mesannepada. Así se reconstruye esta época: con un nombre aquí y otro a semanas de camino.
+: Nombre = Mesannepada, «el joven elegido por An»
+: Época = c. 2550 – 2525 a. C., fechas aproximadas
+: Cargo = Rey de Ur, con el título de rey de Kish
+: Padre = Meskalamdug
+: Hijos = A-annepada y Meskiagnun
+: Reinado = 80 años según la Lista real, cifra inverosímil
+: Se le recuerda por = Ser el primer rey de Ur en la Lista real
+## Por qué importa
+- **Es uno de los primeros reyes de Ur que conocemos por objetos de su tiempo,** y no solo por leyendas escritas después.
+- **Une dos mundos:** el de las tumbas llenas de oro y el de las listas de reyes.
+- **Usó el título de «rey de Kish»,** señal de que ya había quien soñaba con mandar sobre muchas ciudades.
+## Línea de su vida
+> Antes de él = Su padre, Meskalamdug, es rey.
+> c. 2550 a. C. = Mesannepada gobierna Ur.
+> En su reinado = Adopta el título de rey de Kish.
+> Tradición posterior = Construye un santuario de Enlil en Nippur.
+> c. 2525 a. C. = Le siguen sus hijos A-annepada y Meskiagnun.
+# El mundo en que nació
 ## Ur entre el oro y el mar
 En aquel tiempo no había un país llamado Sumer con un solo rey. Había ciudades independientes, como Uruk, Kish o Lagash, que comerciaban y peleaban entre sí.
 Ur tenía una ventaja: estaba cerca del golfo Pérsico, que entonces llegaba más al norte que hoy. Por mar recibía cobre. De Oriente le llegaban oro, **cornalina**, una piedra roja, y **lapislázuli**. En la llanura no había nada de eso, solo barro, caña y grano. Con aquellos materiales, sus artesanos hicieron cascos, puñales y liras que todavía asombran.
 !fig foto-estandarte-paz
-## Cómo lo sabemos
-- **Su sello**, conocido por la impresión hallada en Ur: «Mesannepada, rey de Kish».
-- **La cuenta de Mari**, dedicada a un dios, que lo nombra hijo de Meskalamdug.
-- **Las inscripciones de su hijo** en Tell al-Ubaid.
-- **La Lista real y el texto de Tummal**, escritos siglos después.
-Las tres primeras son de su época. Las dos últimas, no. Un historiador se fía más de un sello pequeño y contemporáneo que de un relato largo y tardío, igual que un juez prefiere a un testigo que estuvo allí.
-# Su vida
+# De dónde viene
+## Su nombre
+*Mesannepada* es una frase entera en sumerio: «el joven elegido por An». [An](an-anu-dios-del-cielo) era el dios del cielo, el más antiguo y el más alto de todos. Un nombre así anunciaba que el niño, o el rey, contaba con el favor divino. No sabemos si lo recibió al nacer o al subir al trono.
+Sus hijos llevaban nombres parecidos. El de A-annepada también habla de ser elegido por An. En aquella familia, la elección del cielo parecía cosa de herencia.
 ## Hijo de rey
 La cuenta llama rey de Ur a Mesannepada y rey de Kish a su padre, [Meskalamdug](meskalamdug). Es un nombre que también aparece en el cementerio de Ur, en objetos de una tumba con un casco de oro magnífico.
 !fig foto-casco-meskalamdug
 !caja Se discute: ¿cuántos Meskalamdug hubo?
 La tumba del casco, la PG 755, no tiene la forma ni los sacrificios de las tumbas reales. Puede ser la de un príncipe del mismo nombre, y no la del padre de Mesannepada. En muchas familias reales, los nombres se repetían.
 !fin
+# Cómo empezó y llegó al poder
+## Su infancia
+No sabemos nada de ella: ni quién fue su madre, ni cuándo nació, ni cómo lo educaron. Es lo normal en esta época. La escritura se usaba sobre todo para cuentas, ofrendas y nombres de propietarios. A nadie se le ocurría todavía escribir la vida de una persona.
+Lo que sí conocemos es la ciudad en la que creció: aquella Ur del oro y de los barcos.
+## Una herencia, no una conquista
+Su padre ya era rey, así que lo más sencillo es pensar que heredó. Sin embargo, la tradición lo contó de otra manera.
 ## La realeza cambia de ciudad
 La *Lista real sumeria* es un texto antiguo que enumera, ciudad por ciudad, a los reyes que habrían gobernado el país. Cuenta que Uruk fue derrotada y que la realeza pasó a Ur, con Mesannepada como primer rey.
 La lista ordena en fila dinastías que en realidad convivieron, así que no prueba una conquista. Tampoco menciona a su padre ni a su hijo A-annepada, que sí fueron reyes. Es un buen ejemplo de por qué no basta con leer una fuente: hay que preguntarse qué se ha dejado fuera.
-## Rey de Kish
+# Lo que hizo
+## Llamarse rey de Kish
 [Kish](kish) era una gran ciudad del norte. Pero el título de «rey de Kish» ya no significaba solo gobernarla. Expresaba un poder superior, algo así como «rey de reyes». No sabemos si Mesannepada llegó a dominar Kish o si solo lo reclamaba.
 Padre e hijo lo usaron. Por lo menos en dos generaciones, la familia de Ur aspiró a mandar más allá de su ciudad.
+## Honrar a los dioses
+La cuenta azul de Mari es una ofrenda suya a un dios. Y un texto posterior le atribuye una obra en el templo de Enlil en [Nippur](nippur), la ciudad santa. Son las dos únicas acciones que se le pueden poner, y las dos son religiosas.
+No quiere decir que solo se dedicara a rezar. Quiere decir que aquello que se grababa en piedra era lo que se ofrecía a los dioses. Las guerras, los pactos y las comidas no dejaron rastro.
+## Lo que hacía un rey de su tiempo
+!nota Este apartado describe a los reyes sumerios de la época en general. No hay documentos que lo cuenten de Mesannepada en concreto.
+Un rey de ciudad dirigía el ejército y resolvía disputas. Organizaba a la gente para limpiar canales, porque sin agua no había cosecha. Mantenía el templo principal y presidía las fiestas. Y cuidaba los intercambios con países lejanos, de los que dependían el cobre de las herramientas y el oro de la corte.
+Ur, con su puerto, tenía más que ganar que nadie en ese último punto.
+## Sus guerras, si las hubo
+La Lista real habla de una derrota de Uruk, pero ningún documento de su época cuenta una batalla suya ni nombra a un enemigo. Por eso este personaje no lleva un apartado de guerras: habría que inventarlo.
+# Cómo era
+## Un rey sin rostro
+No hay ninguna imagen que se pueda identificar con él. No sabemos si era alto o bajo, severo o amable. Cualquier retrato que veas con su nombre es inventado.
+Podemos acercarnos un poco por su ciudad. Los objetos de las tumbas de Ur muestran cómo vestía aquella corte: faldas de lana con mechones, cintas y hojas de oro, collares azules y rojos. Había banquetes con música de liras. Es el ambiente en que vivió, no su retrato.
+## La firma del rey
+Lo más personal que queda de él es la huella de un sello. Un **sello cilíndrico** era un rodillo pequeño de piedra grabada. Se hacía rodar sobre el barro que cerraba una puerta o una jarra, y dejaba siempre el mismo dibujo. Era su firma.
+El suyo muestra héroes que luchan con leones y toros. Era una imagen muy querida entonces: el orden venciendo a lo salvaje. Debajo, cuatro corredores forman una rueda. Quien veía ese dibujo sabía a quién pertenecía lo que había detrás de la puerta.
+# Las personas de su vida
+## Su familia
+| Quién | Qué sabemos |
+| **[Meskalamdug](meskalamdug)** | Su padre, según la cuenta de Mari |
+| **Nintur** | Su esposa y reina, también leída Ninbanda. Su sello apareció en Ur |
+| **A-annepada** | Hijo. Construyó en Tell al-Ubaid. No está en la Lista real |
+| **Meskiagnun** | Hijo y sucesor, según la Lista real |
 ## Los hijos constructores
 **Meskiagnun** le sucedió, según la Lista real. Otro hijo, **A-annepada**, levantó o renovó el templo de [Ninhursag](ninhursag-la-diosa-madre) en Tell al-Ubaid, a pocos kilómetros de Ur.
 Allí se encontraron un gran relieve de cobre con un águila de cabeza de león entre dos ciervos y **frisos**, bandas decoradas, con escenas de ordeño: hombres sentados detrás de las vacas, otros que filtran la leche. En una tablilla de piedra, A-annepada dejó escrito de quién era hijo. Es la otra gran pista sobre Mesannepada.
 !fig sumer-foto-cono
-# La persona
-## Un rey sin rostro
-No hay ninguna imagen que se pueda identificar con él. Se ha sugerido que fue enterrado en una de las grandes tumbas del cementerio de Ur, la PG 1232 o la PG 1237, llamada «el gran pozo de la muerte» por las decenas de personas que acompañaron al difunto. Es una hipótesis: ninguna inscripción lo confirma.
-Si fuera cierta, su muerte habría costado más vidas que muchas batallas. No lo sabemos, y no conviene darlo por hecho.
-# Su huella
+## La gente de las tumbas
+El cementerio de Ur guarda también a personas de aquella corte: músicas con sus liras, mozos con sus bueyes, guardias con sus cascos. Muchas murieron para acompañar a un señor o a una señora. La más conocida es [Puabi](puabi). No sabemos cuál fue su parentesco con Mesannepada, si lo hubo.
+# Su muerte
+## Una muerte sin noticia
+Ningún texto cuenta cómo ni cuándo murió. La Lista real solo dice que reinó ochenta años y que le siguió su hijo.
+Se ha sugerido que fue enterrado en una de las grandes tumbas del cementerio de Ur, la PG 1232 o la PG 1237, llamada «el gran pozo de la muerte» por las decenas de personas que acompañaron al difunto. Es una hipótesis: ninguna inscripción lo confirma.
+Si fuera cierta, su muerte habría costado muchas vidas. No lo sabemos, y no conviene darlo por hecho.
+# Lo que dejó
 ## La memoria de Tummal
 Un texto escolar enumera a los reyes que cuidaron el santuario de Tummal, cerca de Nippur, la ciudad sagrada. Dice que Mesannepada construyó el Burshushua, el templo de Enlil, y que su hijo Meskiagnun hizo prosperar Tummal.
 Indica que siglos después se le recordaba como rey piadoso, no que la noticia sea exacta. Para un sumerio, un buen rey era ante todo el que cuidaba la casa de los dioses.
-## Mito y realidad
-- **«Reinó ochenta años.»** La cifra pudo sumar su reinado y el de su hijo A-annepada.
-- **«Es el mismo que Mesilim de Kish.»** Se propuso porque los dos fueron «rey de Kish». Hoy se rechaza.
-- **«Mandó un tesoro al rey de Mari.»** Era la primera lectura de la cuenta. Se corrigió: es una ofrenda a un dios. Cómo llegó a Mari sigue sin saberse.
-# Cierre
 ## Legado
 Es uno de los primeros reyes de Ur que podemos sacar de la leyenda con objetos de su tiempo. Con él, la Lista real y la arqueología empiezan a hablar de las mismas personas.
 Su caso enseña algo más. Lo que sabemos de alguien no depende de lo importante que fue, sino de lo que por azar se ha conservado. Un rey que quizá dominó medio país nos ha llegado gracias a una cuenta que alguien metió en una jarra.
+# Leyenda y realidad
+## Lo que se cuenta y lo que está probado
+- **«Reinó ochenta años.»** La cifra pudo sumar su reinado y el de su hijo A-annepada.
+- **«Es el mismo que Mesilim de Kish.»** Se propuso porque los dos fueron «rey de Kish». Hoy se rechaza.
+- **«Mandó un tesoro al rey de Mari.»** Era la primera lectura de la cuenta. Se corrigió: es una ofrenda a un dios. Cómo llegó a Mari sigue sin saberse.
+# Cómo lo sabemos
+## Las pistas de su época
+- **Su sello**, conocido por la impresión hallada en Ur: «Mesannepada, rey de Kish».
+- **La cuenta de Mari**, dedicada a un dios, que lo nombra hijo de Meskalamdug.
+- **Las inscripciones de su hijo** en Tell al-Ubaid.
+- **La Lista real y el texto de Tummal**, escritos siglos después.
+Las tres primeras son de su época. Las dos últimas, no. Un historiador se fía más de un sello pequeño y contemporáneo que de un relato largo y tardío, igual que un juez prefiere a un testigo que estuvo allí.
+## Qué es seguro y qué no
+- **Seguro:** fue rey de Ur; era hijo de Meskalamdug; usó el título de rey de Kish.
+- **Discutido:** si dominó de verdad Kish; si su padre es el de la tumba del casco; cuántos años reinó.
+- **No lo sabemos:** qué aspecto tenía; cómo murió; dónde está enterrado.
 ## Dónde verlo hoy
 - **Museo Nacional de Damasco, Siria:** el tesoro hallado en Mari.
 - **Museo Británico, Londres:** relieve de cobre y piezas del templo de Tell al-Ubaid.
@@ -94,6 +139,7 @@ Su caso enseña algo más. Lo que sabemos de alguien no depende de lo importante
 **Consultadas para este documento**
 - *Lista real sumeria* (2.1.1) e *Historia de Tummal* (2.1.3). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 - Wikipedia en inglés, «Mesannepada», «Meskalamdug» y «Royal Cemetery at Ur».
+- «Cylinder Seal», objeto 56630. Museo Penn, Filadelfia, para el sello de su esposa.
 **Citadas a través de las anteriores**
 - Frayne, D. *Presargonic Period (2700–2350 BC)*. RIME 1, 2008.
 - Woolley, C. L. *Ur Excavations II: The Royal Cemetery*, 1934.
