@@ -3,7 +3,7 @@ relacionados: sumer fundacion-de-eridu primeros-templos-de-eridu templo-de-eridu
 ---
 # Apertura
 ## Ficha rápida
-!entrada Cuando la realeza bajó del cielo, dice la Lista real, bajó a Eridu. No a Uruk, la más grande, ni a Ur, la más rica. A Eridu, un lugar que en la época en que se escribió aquello era casi solo un templo rodeado de arena. Los sumerios sabían, o creían saber, que allí había empezado todo.
+!entrada Los sumerios, el pueblo que levantó las primeras ciudades en el sur de Irak, tenían una respuesta clara a la pregunta de dónde empezó todo: en Eridu. Allí vivía Enki, el dios sabio del agua dulce. Y allí los arqueólogos encontraron algo que parece darles parte de razón: unos dieciocho edificios construidos uno encima de otro a lo largo de más de dos mil años.
 : Nombre antiguo = Eridu, Eridug en sumerio
 : Nombre actual = Tell Abu Shahrain, provincia de Dhi Qar, Irak
 : Vida = Desde el VI milenio a. C. hasta c. 600 a. C., con largos periodos de abandono
@@ -13,7 +13,14 @@ relacionados: sumer fundacion-de-eridu primeros-templos-de-eridu templo-de-eridu
 : Hallazgo clave = Dieciocho niveles de edificios superpuestos
 : Estado actual = Patrimonio Mundial desde 2016
 ## En pocas palabras
-Eridu empezó como una aldea junto a lagunas. Durante más de dos mil años, sus habitantes levantaron un edificio especial sobre los restos del anterior, cada vez mayor. Luego la ciudad se fue vaciando, pero nunca perdió su prestigio. Los reyes seguían llevando ladrillos a la casa de Enki cuando a su alrededor ya casi no vivía nadie.
+Eridu nunca fue la ciudad más grande ni la más rica. Empezó como una aldea junto a unas lagunas, hace más de siete mil años. Sus vecinos levantaron un edificio pequeño y especial, distinto de las casas. Cuando se hizo viejo, construyeron otro encima, algo mayor. Y después otro. Lo repitieron durante más de dos mil años.
+Luego la gente se fue marchando, porque el agua y los campos se estropearon. Pero la ciudad no perdió su prestigio. Al contrario: cuanto más vacía estaba, más sagrada parecía. Los reyes seguían llevando ladrillos a la casa de Enki cuando a su alrededor ya casi no vivía nadie.
+Por eso Eridu interesa por dos motivos distintos. Uno es lo que **creían** los sumerios: que fue la primera ciudad del mundo. El otro es lo que **se ha encontrado**: la secuencia más larga que conocemos de cómo una capilla de aldea acabó siendo un gran templo.
+!caja Tres palabras para empezar
+**Sumer** es el nombre del extremo sur de la antigua Mesopotamia, en el actual Irak. No era un reino, sino un grupo de ciudades independientes con la misma lengua y los mismos dioses.
+**El Obeid** es la época de las aldeas, anterior a las ciudades: más o menos del 6500 al 4000 a. C. El nombre lo pusieron los arqueólogos.
+**«Nivel»** es cada una de las capas de una excavación. Como lo nuevo se construye sobre lo viejo, cuanto más abajo, más antiguo. En Eridu se numeran al revés de lo que uno esperaría: el nivel I es el último y el XVIII, el primero.
+!fin
 ## Línea del tiempo
 > c. 5400 a. C. = Primeros edificios conocidos.
 > c. 4500 – 4000 a. C. = Primera gran plataforma y edificios de tres naves.
@@ -24,49 +31,96 @@ Eridu empezó como una aldea junto a lagunas. Durante más de dos mil años, sus
 > c. 1860 a. C. = Nur-Adad de Larsa restaura el templo.
 > c. 600 a. C. = Abandono definitivo.
 > 1946 – 1949 = Excavaciones de Fuad Safar y Seton Lloyd.
+# La historia contada
+## Lo que contaban los sumerios
+!nota Este relato resume varios poemas sumerios y babilonios. Es lo que ellos creían, no lo que ocurrió.
+Al principio, dice un antiguo poema, no había nada. No había cañas, ni árboles, ni ladrillos, ni casas. No había ninguna ciudad. Todas las tierras eran mar. Entonces se hizo Eridu.
+Después la **realeza**, es decir, el derecho a gobernar, bajó del cielo como si fuera un objeto, y el primer lugar donde se posó fue Eridu. Reinó allí Alulim durante veintiocho mil ochocientos años. Lo siguió Alalngar, que reinó treinta y seis mil. Eran tiempos en que los hombres no se parecían a los de ahora.
+Bajo la ciudad había un mar oculto de agua dulce, el **Abzu**. En él tenía su palacio Enki, el más listo de los dioses. Él guardaba los *me*, los poderes que hacen posible una vida civilizada: el oficio del escriba y el del carpintero, la música, la justicia, la realeza, incluso la mentira y el miedo. Quien los tuviera, tendría una gran ciudad.
+Un día llegó de visita Inanna, la diosa de Uruk. Enki la recibió con cerveza. Bebieron los dos. Bebieron mucho. Y Enki, cada vez más contento, empezó a regalarle los *me*, uno detrás de otro, hasta que no quedó ninguno. A la mañana siguiente, con la cabeza despejada, preguntó dónde estaban. Su criado tuvo que decírselo: los había regalado. Navegaban ya hacia Uruk en la barca de Inanna. Enki mandó monstruos a detenerla, uno en cada parada, y no lo consiguió. Uruk celebró una fiesta.
+Así explicaban los sumerios algo que todos sabían: que la ciudad más poderosa era Uruk, pero que la más antigua, la que lo había tenido todo primero, había sido Eridu.
+## Lo que encontraron los arqueólogos
+En 1946, dos arqueólogos, el iraquí **Fuad Safar** y el británico **Seton Lloyd**, empezaron a excavar junto a una torre de ladrillo en ruinas, en medio de un desierto donde no vivía nadie. Debajo de ella apareció un templo. Lo dibujaron, lo midieron y siguieron bajando.
+Había otro debajo. Y otro más. Cada uno era un poco más pequeño y más sencillo que el de arriba, como si la historia corriera hacia atrás. Los muros gruesos se volvieron finos. Las salas largas se quedaron en una habitación. En el fondo, apoyado sobre arena limpia, encontraron un cuartito de unos tres metros de lado, con un hueco en la pared y un pequeño bloque de barro en el centro con señales de fuego.
+Nadie había vivido debajo. Era el principio. Una familia, o unas cuantas, había construido allí un lugar para algo que no era dormir ni guardar el grano. No podían saber que sus descendientes iban a repetir el gesto durante más de dos mil años.
 # El lugar
 ## Donde se juntan las aguas
-Está a unos 24 kilómetros al sudoeste de Ur, en una depresión que en la estación de lluvias se inunda. En sus primeros siglos tenía cerca el agua dulce, las marismas y el golfo. Era un buen lugar para pescar, criar ganado y cultivar.
+Hoy Eridu es un montículo en el desierto, a unos 24 kilómetros al suroeste de [Ur](ur). El terreno está hundido, y en la época de lluvias se inunda. Esa pequeña molestia es una pista de cómo era antes.
+Hace siete mil años se juntaban cerca de allí tres mundos. Estaba el **agua dulce** de un brazo del Éufrates, con la que se regaban los campos. Estaban las **marismas**, llenas de cañas, peces y aves. Y no quedaba lejos el **mar**, el golfo Pérsico, cuya costa estaba más al norte que ahora. Una familia podía cultivar cebada, pescar y criar ganado sin alejarse mucho de casa. Si fallaba una cosa, quedaban las otras dos.
 !fig sumer-01
-Debajo del suelo, los sumerios imaginaban un mar de agua dulce, el Abzu. De él salían las fuentes y los ríos, y en él vivía Enki.
+**El mar de abajo.** En esa llanura, si se cava un pozo, el agua aparece enseguida. Los sumerios sacaron una conclusión lógica: debajo del mundo tenía que haber un mar de agua dulce. Lo llamaron Abzu. De él salían las fuentes, los pozos y los ríos. Y en él vivía Enki. El templo de Eridu se llamaba **E-abzu**, «la casa del Abzu». Si el agua era la vida, aquella era la casa más importante del mundo.
 ## Cómo lo sabemos
-John George Taylor reconoció el lugar en la década de 1850 por sus ladrillos. En 1918 y 1919 trabajaron allí Campbell Thompson y Hall. La gran excavación fue iraquí: entre 1946 y 1949, Fuad Safar y Seton Lloyd bajaron nivel a nivel bajo el zigurat. Desde 2019 han vuelto equipos italianos, franceses e iraquíes. Un informe de 2025 corrige errores de aquellos planos y revisa la fecha de varias terrazas.
+- **Década de 1850.** John George Taylor, un diplomático británico, visita las ruinas y las identifica gracias a unos ladrillos con inscripciones.
+- **1918 y 1919.** Trabajan brevemente Reginald Campbell Thompson y Henry Hall.
+- **1946 – 1949.** La gran excavación, organizada por el servicio de antigüedades de Irak y dirigida por Fuad Safar y Seton Lloyd. Encuentran los templos superpuestos y el cementerio.
+- **Desde 2019.** Vuelven equipos italianos, franceses e iraquíes. Un informe de 2025 corrige errores de los planos antiguos y revisa la fecha de varias terrazas.
+Ese último punto es importante. Una excavación no se termina cuando se cierran las zanjas: otros investigadores vuelven, miden otra vez y descubren que algunas cosas no eran como se había dicho.
 # Su historia
-## La aldea de El Obeid
-Las casas eran de caña y de adobe. La gente usaba hoces de arcilla cocida, cerámica pintada y barcas. En el cementerio aparecieron un modelo de barca de arcilla y una figura con rasgos de lagarto, como otras de Ur. Nadie sabe con seguridad qué representan esas figuras.
+## La aldea de El Obeid (c. 5400 – 4000 a. C.)
+Los primeros vecinos vivían en casas de caña y de **adobe**, que es barro mezclado con paja y secado al sol. Casi no tenían metal, y en la zona no hay piedra. Así que lo hacían casi todo de barro: las vasijas, decoradas con dibujos oscuros, y hasta las hoces para segar, de arcilla cocida muy dura y con el borde afilado.
 !fig sumer-04
-La historia de los edificios superpuestos se cuenta en [Fundación de Eridu](fundacion-de-eridu).
-## La ciudad santa
-En la época de Uruk, la plataforma se convirtió en una gran terraza. Después, el poder se fue a otras ciudades. En el III milenio hubo todavía un gran edificio, quizá un palacio, pero nunca una dinastía que podamos seguir por sus inscripciones.
-[Ur-Nammu](ur-nammu) y [Amar-Sin](amar-sin) empezaron allí un zigurat. Una leyenda decía que Amar-Sin no consiguió acabarlo por no tener el favor de Enki.
+Navegaban. En el cementerio apareció una pequeña **barca de arcilla**, con un hueco donde podría haber ido un mástil. Hay quien la considera una de las pruebas más antiguas de la navegación a vela, y quien piensa que el hueco servía para otra cosa.
+También se encontró una figura extraña: un hombre delgado con la cabeza alargada y rasgos de lagarto. En Ur hay otras parecidas. En internet se presentan a veces como retratos de extraterrestres. Los arqueólogos no saben qué representan. Pueden ser seres imaginarios, personas con máscara o simplemente una manera de dibujar que hoy no entendemos.
+## Un templo sobre otro
+¿Por qué construir siempre en el mismo sitio? La respuesta práctica es que un edificio de adobe dura poco. Al cabo de unas décadas se agrieta, y lo más cómodo es derribarlo, alisar los restos y usarlos como base.
+Pero una casa se puede volver a levantar en cualquier parte. Aquí se eligió siempre el mismo punto. Eso indica que lo que importaba era **el lugar**. Con cada reconstrucción, el edificio quedaba un poco más alto, y al final se alzaba sobre una plataforma que había que subir por una escalera. De esa costumbre nacerían, mucho tiempo después, las grandes torres llamadas **zigurats**.
+| Etapa | Cómo era el edificio |
+| Los primeros (desde c. 5400 a. C.) | Una habitación pequeña, con un hueco en la pared y un bloque de barro para dejar ofrendas |
+| Los intermedios (hacia el V milenio a. C.) | Más grandes, con varias habitaciones y muros con salientes que los refuerzan y adornan |
+| Los últimos de El Obeid (c. 4500 – 4000 a. C.) | Una gran sala central con habitaciones a los lados, sobre una plataforma |
+| Época de Uruk (c. 3800 – 3200 a. C.) | Grandes terrazas |
+| Época de Ur (c. 2100 a. C.) | Un zigurat |
+En algunos niveles quedaban muchas espinas de pescado cerca del altar. Lo más probable es que fueran restos de comidas ofrecidas. Es una imagen bonita: a un dios del agua, sus vecinos pescadores le llevaban pescado. Se cuenta con más detalle en [Fundación de Eridu](fundacion-de-eridu).
+!caja Se discute: ¿eran todos templos, y siempre de Enki?
+**Lo seguro.** Los edificios están uno encima de otro, y los últimos se dedicaron a Enki, porque hay inscripciones que lo dicen.
+**Lo que no se puede probar.** Que el primero, de miles de años antes, fuera ya un templo y del mismo dios. Entonces no existía la escritura.
+**Lo prudente.** Hablar de edificios especiales, quizá para reuniones y ofrendas, que con el tiempo acabaron siendo un gran templo.
+!fin
+## La ciudad santa (c. 3800 – 2000 a. C.)
+En la época en que Uruk se convertía en la mayor ciudad del mundo, la plataforma de Eridu creció hasta formar una gran terraza. Después, el poder se fue a otra parte. En el III milenio a. C. hubo todavía un gran edificio, quizá un palacio, pero no conocemos ninguna familia de reyes de Eridu que haya dejado inscripciones.
+¿Por qué se vació? No hay una respuesta única. Se suele pensar en el agua. Si el río cambia de camino o la tierra se llena de sal, que es lo que pasa cuando se riega durante siglos un suelo que no drena bien, los campos dejan de producir. La gente se muda. El dios, en cambio, se queda.
+Hacia el 2100 a. C., [Ur-Nammu](ur-nammu), rey de la vecina Ur, y su nieto [Amar-Sin](amar-sin) levantaron allí un zigurat. Una leyenda posterior decía que Amar-Sin no consiguió terminarlo porque Enki le había negado su favor. Era una manera de explicar por qué aquella torre parecía a medio hacer.
 !fig sumer-58
-## Reyes que restauran
-Reyes de Isin y Larsa dijeron haber devuelto a Eridu su antiguo plan. Quenet y su equipo advierten que esas frases son también propaganda: un rey bueno restaura, se haya hecho mucha obra o poca. En el I milenio a. C. todavía hubo trabajos en el templo.
+## Reyes que restauran (c. 2000 – 600 a. C.)
+Cuando cayó el reino de Ur, los reyes de las ciudades de Isin y Larsa se apresuraron a cuidar Eridu. Decían haberle devuelto su antiguo esplendor. ¿Era verdad? Philippe Quenet y su equipo, que excavan allí ahora, piden cautela: esas frases son también propaganda. En Mesopotamia se esperaba que un buen rey restaurara templos, así que todos lo afirmaban, hubieran hecho mucha obra o poca.
+Con altibajos, los trabajos siguieron durante más de mil años. Todavía en el I milenio a. C. se arreglaba el templo de una ciudad en la que apenas vivía nadie. Hacia el 600 a. C. se abandonó para siempre.
 # Vivir en la ciudad
 ## Un pueblo de tumbas parecidas
-Al final de El Obeid se enterró a muchas personas en cajas de adobe, con vasijas y adornos sencillos. Las diferencias entre unas y otras son pequeñas. Se ha pensado por ello en una sociedad sin grandes desigualdades, aunque los ricos pueden mostrar su posición de formas que no dejan rastro.
+Al final de la época de El Obeid hubo en Eridu un cementerio. Se calcula que tenía unas mil tumbas, de las que se excavó una parte. Cada una era una caja de adobes, con una o varias personas, algunas vasijas y pocos adornos. En una de ellas, un adolescente estaba enterrado con su perro.
+Lo que más llama la atención es lo que no hay. No hay ninguna tumba con montones de oro junto a otras vacías. Compárese con [Ur](ur) mil quinientos años después, donde una reina se enterraba con miles de joyas y decenas de sirvientes.
+¿Vivían entonces todos igual? Es posible que las diferencias fueran pequeñas. Pero una tumba no lo cuenta todo. Una familia podía tener más ganado, más tierra o más influencia y que nada de eso quedara en el cementerio.
+## Un día cualquiera
+!nota Reconstrucción a partir de los objetos, las semillas y los huesos hallados en los yacimientos de esta época.
+De madrugada, alguien sale a recoger las redes en una barca de cañas. En la aldea, una mujer muele cebada arrodillada sobre una piedra traída de muy lejos, y por eso muy valiosa. Un hombre revisa la zanja que lleva el agua al campo; si se atasca, la cosecha se pierde. Los niños vigilan las cabras. Por la tarde alguien camina hasta el edificio de la plataforma con un pescado. No sabemos qué decía al dejarlo.
 # Monumentos y cultura
 ## Enki, el dios listo
-En los mitos, Enki resuelve lo que los otros estropean. Avisa al héroe del Diluvio, organiza los oficios del mundo y salva a Inanna.
+En la mayoría de los relatos sumerios, los dioses crean problemas y Enki los resuelve. No vence por la fuerza, sino con ingenio, y suele ponerse del lado de los humanos. Cuando los demás dioses deciden ahogar a la humanidad con un diluvio, él avisa en secreto a un hombre para que construya un barco. Cuando [Inanna](el-descenso-de-inanna-al-inframundo) queda atrapada en el mundo de los muertos, es él quien encuentra la manera de sacarla.
 !fig sumer-38
-En uno de esos relatos, [Inanna](inanna-y-enki) visita Eridu, bebe con él y se lleva en barca a Uruk los *me*, los poderes que hacen posible la vida civilizada. Muchos leen ahí una forma de contar que Uruk heredó la grandeza de Eridu.
-## Adapa, el sabio
-Era un sacerdote de Eridu que rompió las alas del viento del sur. Llamado al cielo, rechazó por un consejo de Ea el alimento que lo habría hecho inmortal.
+En las imágenes se le reconoce fácilmente: de sus hombros brotan dos chorros de agua en los que nadan peces. En acadio, la lengua de los vecinos del norte, se llamaba **Ea**. Su historia completa está en [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria), y la de su borrachera, en [Inanna y Enki](inanna-y-enki).
+## Adapa, el hombre que pudo ser inmortal
+Uno de los relatos más bonitos de Mesopotamia tiene como protagonista a un vecino de Eridu. **Adapa** era sacerdote de Ea y pescaba para su templo. Un día, el viento del sur le volcó la barca, y él, furioso, lo maldijo con tanta fuerza que le rompió las alas. Dejó de soplar.
+El dios del cielo, Anu, quiso saber quién se había atrevido y lo mandó llamar. Ea aconsejó a Adapa: «Te ofrecerán comida y bebida de muerte. No las tomes». Adapa obedeció. Pero Anu, que se había encariñado con él, le estaba ofreciendo en realidad el pan y el agua de la **vida eterna**. Al rechazarlos, perdió la inmortalidad, y volvió a la tierra a morir como todos.
+¿Se equivocó Ea o lo engañó para no perder a su sacerdote? El relato no lo aclara. Como el de Gilgamesh, intenta explicar lo mismo: por qué los seres humanos, que sabemos tantas cosas, tenemos que morir (véase [Mito de Adapa](mito-de-adapa)).
 # Cierre
 ## Mito y realidad
-- **«Es la ciudad más antigua del mundo.»** Es la primera en la tradición sumeria. Hay asentamientos grandes anteriores en otros lugares, y durante mucho tiempo Eridu fue una aldea.
-- **«Sus primeros reyes gobernaron miles de años.»** Alulim, 28.800 y Alalngar, 36.000, según la Lista real. Son figuras legendarias.
-- **«La Biblia la llama Babel.»** Es una conjetura moderna sin prueba.
+- **«Es la ciudad más antigua del mundo.»** Es la primera **según la tradición sumeria**. Hay asentamientos grandes anteriores en otros lugares, y durante mucho tiempo Eridu fue una aldea, no una ciudad.
+- **«Sus primeros reyes gobernaron miles de años.»** Lo dice la *Lista real sumeria*, una lista de reyes escrita mucho después. Esos dos primeros reyes son figuras legendarias.
+- **«La Biblia la llama Babel.»** Es una conjetura moderna, sin pruebas.
+- **«Sus figuras de lagarto son extraterrestres.»** No hay nada que lo indique. No sabemos qué representan, y no saberlo no obliga a inventarlo.
 ## Dónde verlo hoy
 - **Tell Abu Shahrain, Irak:** el montículo del zigurat, muy desgastado.
 - **Museo de Irak, Bagdad:** la barca de arcilla, cerámica y figurillas.
 - **Museo Británico, Londres:** objetos de las primeras exploraciones.
 ## Legado
-Eridu nos deja la secuencia más larga de edificios sagrados, o al menos comunitarios, de Mesopotamia. También la idea de que una ciudad puede morir como lugar donde vivir y seguir viva como lugar al que volver.
+Eridu nos deja la secuencia más larga de edificios sagrados, o al menos comunitarios, de Mesopotamia. En ella se puede ver, capa a capa, cómo una sociedad de aldeas se fue convirtiendo en otra capaz de levantar torres.
+También nos deja una idea. Una ciudad puede morir como lugar donde vivir y seguir viva como lugar al que volver. Muchos pueblos tienen un sitio así: aquel donde creen que empezó su historia. Para los sumerios fue este.
 ## Glosario
 - **Abzu:** mar subterráneo de agua dulce, morada de Enki.
+- **Adobe:** ladrillo de barro y paja secado al sol.
 - **El Obeid:** cultura del sur de Mesopotamia, c. 6500 – 4000 a. C.
+- **Marisma:** terreno inundado, poco profundo y lleno de cañas.
 - **Me:** poderes o normas divinas de la civilización.
+- **Nivel:** cada una de las capas de una excavación.
 - **Zigurat:** torre escalonada con un templo en lo alto.
 ## Documentos relacionados
 [Fundación de Eridu](fundacion-de-eridu) · [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria) · [Inanna y Enki](inanna-y-enki) · [Mito de Adapa](mito-de-adapa) · [Ur](ur) · [Civilización sumeria](sumer)
