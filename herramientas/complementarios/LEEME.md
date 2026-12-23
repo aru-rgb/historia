@@ -45,6 +45,12 @@ Los personajes tienen un esquema propio, que responde a las preguntas de quien n
 
 El último bloque reúne las pistas de su época, lo seguro, lo discutido y lo que no se sabe, dónde verlo hoy, el glosario y las fuentes consultadas. Si de una pregunta no hay datos, se dice; no se rellena: los apartados se juntan o se quitan. Los bloques se adaptan a mujeres, héroes de leyenda y personas que no gobernaron.
 
+## Índice de las ciudades
+
+1 Su historia contada · 2 La ciudad, en pocas palabras · 3 Dónde estaba · 4 Cómo nació · 5 Un paseo por la ciudad · 6 Su dios y sus templos · 7 Quién mandaba · 8 La vida de su gente · 9 De qué vivía · 10 Su historia, etapa por etapa · 11 Sus guerras, su ejército y sus rivales · 12 Sus personajes · 13 Cómo cayó · 14 Lo que dejó · 15 Leyenda y realidad · 16 Cómo lo sabemos
+
+En las ciudades poco conocidas, los apartados se juntan o se quitan.
+
 ## Reglas
 
 - Los bloques son los del esquema aprobado de cada tipo. Un apartado sin fuentes se quita, no se rellena.
