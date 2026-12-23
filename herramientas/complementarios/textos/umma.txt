@@ -3,7 +3,7 @@ relacionados: sumer lagash girsu dinastia-de-umma ush-de-umma ur-lumma-de-umma i
 ---
 # Apertura
 ## Ficha rápida
-!entrada Durante mucho tiempo, Umma tuvo la mala suerte de perder la guerra de las palabras. Los textos de Lagash la llaman ladrona de campos y violadora de juramentos. Pero hubo un día en que un hombre de Umma mandó sobre casi todo Sumer. Y hubo otro, siglos después, en que sus escribas apuntaron la vida entera de una provincia.
+!entrada Umma es la «mala» de la primera guerra que conocemos con detalle. Eso, al menos, es lo que dejaron escrito sus enemigos. Fue una ciudad grande y rica de Sumer, el antiguo país del sur de Irak, y tuvo dos momentos extraordinarios: uno en que su gobernante dominó casi todo el país, y otro en que sus escribas apuntaron la vida entera de una provincia.
 : Nombre antiguo = Umma; también Gisha, según el lugar y la época
 : Nombre actual = Tell Jokha y, cerca, Umm al-Aqarib, en el sur de Irak
 : Vida = Del IV milenio a principios del II a. C.
@@ -13,7 +13,13 @@ relacionados: sumer lagash girsu dinastia-de-umma ush-de-umma ur-lumma-de-umma i
 : Tablillas = Más de 30.000 de la III dinastía de Ur
 : Estado actual = Muy dañada por el saqueo
 ## En pocas palabras
-Umma fue una ciudad grande y rica junto a un brazo del Tigris. Disputó a Lagash una franja de tierra y agua durante más de un siglo. Perdió muchas veces, y al final ganó con [Lugalzagesi](lugalzagesi), que duró poco. Bajo los reyes de Ur fue capital de provincia. De esa época quedan tantas cuentas que conocemos a sus pastores, molineras y barqueros mejor que a sus reyes.
+Hace unos 4.500 años, el sur de Mesopotamia estaba dividido en **ciudades-estado**: ciudades independientes, cada una con su gobernante, su dios y sus campos. Umma era una de ellas. Su vecina se llamaba [Lagash](lagash). Entre las dos había una llanura muy fértil, el **Gu-edena**, y las dos aseguraban que era suya.
+Lucharon por ella durante unos dos siglos. Umma perdió muchas veces. Al final ganó, con un gobernante llamado [Lugalzagesi](lugalzagesi), que llegó a dominar casi todo Sumer. Le duró muy poco, porque un conquistador del norte, Sargón de Acad, se lo quitó todo.
+Trescientos años después, Umma era la capital de una provincia tranquila dentro del reino de Ur. No hacía la guerra: hacía cuentas. De aquella época se conservan más de 30.000 tablillas, y por eso conocemos a sus pastores, molineras y barqueros mejor que a sus reyes.
+!caja Un consejo para leer este documento
+**Casi todo lo que se sabe de la guerra lo escribió Lagash.** Es como si de un partido solo tuviéramos la crónica del equipo rival.
+**No significa que mienta en todo.** Las fechas, los nombres y los tratados pueden ser ciertos. Pero cuando un texto llama a los de Umma ladrones o perjuros, conviene recordar quién lo firma.
+!fin
 ## Línea del tiempo
 > c. 2500 a. C. = Pabilgagaltuku gobierna Umma.
 > c. 2450 a. C. = Derrota ante Eannatum de Lagash.
@@ -25,65 +31,108 @@ Umma fue una ciudad grande y rica junto a un brazo del Tigris. Disputó a Lagash
 > Hacia 1880 a. C. = Un rey de Larsa celebra su destrucción.
 > 1999 – 2002 = Excavaciones iraquíes en Jokha.
 > Desde 2003 = Saqueo masivo tras la invasión de Irak.
+# La historia contada
+## La misma guerra, vista desde el otro lado
+!nota Este relato imagina cómo pudo contar la historia un vecino de Umma. Los hechos proceden de las inscripciones. Su punto de vista es una suposición, porque ese texto no se ha encontrado.
+Mi abuelo cultivaba en el Gu-edena. Su abuelo, también. La tierra era de Shara, nuestro dios, desde siempre. Eso lo sabía cualquiera en Umma.
+Luego vino un rey de muy lejos, Mesalim, de Kish. Nadie nos había preguntado. Estiró una cuerda, midió, plantó una piedra escrita y dijo: de aquí para allá, de Lagash. De aquí para acá, vuestro. La mejor parte quedó al otro lado.
+Nuestro gobernante, Ush, arrancó la piedra. Bien hecho, dijimos todos. Y entonces llegaron ellos. Eran muchos y venían juntos, hombro con hombro, detrás de unos escudos enormes. Murió mucha gente. Después nos hicieron jurar por todos los dioses, uno a uno, que no volveríamos a cruzar.
+Nos dejaron cultivar un trozo, eso sí. Pero había que pagarles cebada por trabajar nuestra propia tierra. El que no podía pagar un año, debía más al siguiente. Mi padre decía que aquella deuda no la hubiera saldado ni juntando todo el grano del mundo.
+El agua también era suya. O eso decían. Cuando el gobernante Ur-Lumma desvió el canal, volvieron las lanzas. Ur-Lumma no regresó.
+Pasaron los años, y a nosotros nos llegó nuestro día. Lugalzagesi entró en sus ciudades. Dicen que quemó los templos, y que eso no se hace. Quizá no. Pero en Lagash nadie escribió nunca cuántas casas se quemaron en Umma.
+## Un día de cuentas
+!nota Reconstrucción basada en las tablillas de Umma de hacia el 2040 a. C. El escriba es imaginario; las tareas y las cantidades son las habituales en esos textos.
+Cuatro siglos después ya nadie habla de aquello. El Gu-edena, la frontera y los escudos son cosas de los poemas. Ahora manda el rey de Ur, y en Umma lo que hace falta es que cuadren las cuentas.
+El escriba se levanta antes que el sol y coge un puñado de barro. Primero, las molineras: treinta y seis mujeres, un día, tanta harina. Falta una. Pregunta. Está enferma, le dicen, y lo apunta. Después, los hombres que arrastran una barca cargada de caña. Van por la orilla, con cuerdas, contra la corriente. Cuatro días para subir, uno para bajar.
+En el almacén entregan a cada uno su cebada: a los hombres, dos litros por día; a las mujeres, uno. Un trabajador lleva una semana sin aparecer. El escriba añade una palabra detrás de su nombre: «huido».
+Al final de la jornada pone la fecha, hace rodar su sello y guarda la tablilla en un cesto con una etiqueta. Mañana hará otra igual. No se le ocurre que alguien vaya a leerla nunca más.
 # El lugar
 ## Agua, caña y cebada
-La ciudad vivía del Idigna, un brazo del antiguo Tigris, y del canal Iturungal, que llevaba hacia Uruk. Las barcazas cargaban decenas de toneladas y hacían viajes de hasta un mes. Al sudeste empezaban las marismas, con cañas para construir, trenzar y quemar.
+Umma estaba en el centro del sur de Mesopotamia. Vivía de un brazo del antiguo río Tigris, al que llamaban Idigna, y de un gran canal, el Iturungal, que llevaba hacia Uruk. Eran sus carreteras. Una barcaza podía transportar decenas de toneladas, algo imposible para una caravana de asnos, aunque los viajes largos duraban hasta un mes.
+Al sudeste empezaban las **marismas**, extensiones de agua poco profunda cubiertas de cañas. Con la caña se hacían paredes, techos, barcas, cestos y esteras, y además ardía bien. En una tierra casi sin árboles era un tesoro.
 !fig sumer-mapa-da
 !fig sumer-57
+El problema era que el agua que llegaba a Umma seguía después hacia los campos de Lagash. Quien está río arriba puede cortar el paso a quien está río abajo. Buena parte de la guerra entre las dos ciudades se explica con esa frase.
 ## ¿Una ciudad o dos?
 !caja Se discute: dónde estaba Umma
-Se la identificó con Tell Jokha por las tablillas que salían de allí. A pocos kilómetros está Umm al-Aqarib, con palacios y templos más antiguos. Hoy se piensa que fue la antigua Gisha, y que la capital pudo pasar de un lugar a otro. También se ha propuesto que el nombre se usara para los dos.
+**La respuesta clásica.** En el yacimiento de Tell Jokha, porque de allí salían las tablillas que la mencionan.
+**El problema.** A pocos kilómetros está Umm al-Aqarib, con palacios y templos más antiguos y muy grandes.
+**La propuesta actual.** Umm al-Aqarib sería la antigua Gisha, y la capital pudo pasar de un lugar a otro. También se ha pensado que el nombre se usara para los dos.
 !fin
 ## Cómo lo sabemos
-Hay tres miradas y ninguna es completa. Las inscripciones de Lagash cuentan la guerra desde el otro lado. Unas pocas de Umma, entre ellas un vaso del Museo Británico, describen su propia frontera. Y las tablillas de la III dinastía de Ur hablan de trabajo, no de política. La mayoría se vendió sin que nadie anotara de dónde salía.
+Tenemos tres ventanas a la historia de Umma, y ninguna lo enseña todo.
+- **Los textos de Lagash.** Cuentan la guerra con detalle, desde el otro lado.
+- **Las pocas inscripciones de la propia Umma.** Entre ellas hay un vaso, hoy en el Museo Británico, en el que un gobernante describe por dónde pasa la frontera. Según su versión, naturalmente.
+- **Las tablillas de la época de Ur.** Son decenas de miles, pero hablan de trabajo y no de política. La mayoría se vendió a coleccionistas, sin que nadie anotara de qué edificio salía.
+Los arqueólogos iraquíes excavaron en Jokha entre 1999 y 2002. Un año después llegó la guerra, y con ella los saqueadores.
 # Su historia
-## Los vecinos del Gu-edena
-Un antiguo rey de Kish, Mesalim, había fijado el límite entre Umma y Lagash. Ush arrancó la piedra que lo marcaba. Enakalle tuvo que jurar ante los dioses que respetaría la frontera después de la victoria de Eannatum.
+## Los vecinos del Gu-edena (c. 2550 – 2350 a. C.)
+El conflicto con Lagash duró generaciones. Estos son sus protagonistas del lado de Umma:
+| Gobernante | Qué hizo |
+| [Ush](ush-de-umma) | Arrancó la piedra que marcaba la frontera fijada por Mesalim de Kish y ocupó la llanura |
+| Enakalle | Tras la victoria de Eannatum de Lagash, tuvo que jurar ante los dioses que respetaría el límite |
+| [Ur-Lumma](ur-lumma-de-umma) | Se negó a pagar la renta, desvió el agua y prendió fuego a las estelas. Murió en la guerra |
+| [Il](il-de-umma) | Administrador de un templo en Zabala, tomó el poder y siguió reclamando los canales |
+| Lugalzagesi | Saqueó Lagash y sometió casi todo el sur |
 !fig sumer-23
-Ur-Lumma prendió fuego a las estelas y murió en la guerra. Il, administrador de un templo en Zabala, tomó el poder y siguió reclamando los canales. Toda la historia está en [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma).
-!nota Umma no figura como sede de la realeza en la Lista real sumeria. Lugalzagesi sí aparece, pero como rey de Uruk.
-## Un hombre de Umma en lo más alto
-Lugalzagesi heredó Umma, gobernó en Uruk y afirmó que Enlil le había dado todas las tierras entre los dos mares. Saqueó Lagash. Sargón de Acad lo derrotó y, según copias de sus inscripciones, lo llevó prisionero a Nippur.
+La guerra completa, paso a paso, está en [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma).
+!nota La *Lista real sumeria*, un texto antiguo que enumera las ciudades que habían gobernado el país, no menciona a Umma. Lugalzagesi sí aparece, pero como rey de Uruk.
+## Un hombre de Umma en lo más alto (c. 2340 a. C.)
+[Lugalzagesi](lugalzagesi) heredó el gobierno de Umma. No se conformó. Venció a Lagash, se instaló en Uruk, la ciudad más prestigiosa del sur, y dedicó vasos al dios Enlil en los que afirmaba que le había dado todas las tierras entre el mar Inferior y el mar Superior, es decir, del golfo Pérsico al Mediterráneo. Era una exageración. Pero nadie había reunido antes tantas ciudades sumerias.
+Mientras tanto, en el norte crecía otro poder. Sargón de Acad lo derrotó y, según copias de sus inscripciones, lo llevó prisionero hasta Nippur, a la puerta del mismo Enlil al que había dedicado sus vasos.
 !fig sumer-08
-## Bajo Acad y Ur
-Acad la incorporó a su imperio. En tiempos de los gutis tuvo gobernantes que los reconocían como señores. Con la [III dinastía de Ur](iii-dinastia-de-ur) se convirtió en una de las provincias más importantes del reino, con unos 2.000 kilómetros cuadrados.
-## El final
-Tras la caída de Ur perdió peso. Sumuel, rey de Larsa, llamó a uno de sus años «el año en que Umma fue destruida». Las dunas fueron cubriendo los campos.
+## Bajo Acad y bajo Ur (c. 2334 – 2004 a. C.)
+Acad incorporó Umma a su imperio. Cuando ese imperio cayó, en la época de los **gutis**, un pueblo llegado de las montañas, los gobernantes de Umma los reconocieron como señores. No todos los sumerios los vieron como monstruos: algunos pactaron con ellos.
+Con la [III dinastía de Ur](iii-dinastia-de-ur), el último gran reino sumerio, Umma se convirtió en una de las provincias más importantes, de unos 2.000 kilómetros cuadrados. Durante unos meses al año debía entregar a la corona sus productos y su trabajo. Ese turno se llamaba *bala*.
+## El final (hacia 1880 a. C.)
+Cuando cayó el reino de Ur, Umma perdió peso. Sumuel, rey de la ciudad de Larsa, llamó a uno de los años de su reinado «el año en que Umma fue destruida». Después las aguas cambiaron de camino y las dunas fueron cubriendo los campos por los que se había peleado tanto.
 # Vivir en la ciudad
 ## Una provincia por escrito
-Robert McC. Adams reunió en 2008 lo que cuentan las tablillas. Sus cifras son estimaciones, pero permiten imaginar el lugar:
+En 2008, el arqueólogo Robert McC. Adams reunió lo que cuentan las tablillas para imaginar cómo era aquella provincia. Sus cifras son estimaciones, no un censo:
 | Tema | Estimación |
 | Personas inscritas por el gobierno provincial | Unas 20.000 |
 | Habitantes de la ciudad | Entre 15.000 y 20.000 como máximo |
 | Ovejas | Unas 25.000 |
 | Tierra pública cultivada al año | Unas 5.000 hectáreas, y otras tantas en descanso |
 | Aldeas y pueblos citados | Alrededor de 150 |
+Para hacerse una idea: había más ovejas que vecinos en la ciudad, y la mitad de la tierra descansaba cada año para que no se agotara.
 ## Dos litros al día
-Los hombres con derechos completos debían trabajar para el Estado la mitad del año y recibían unos dos litros de cebada al día. Los más favorecidos tenían además una parcela. Las mujeres y los porteadores recibían un litro y ninguna tierra. Muchas molían grano durante jornadas enteras. Otras tejían lana.
+La provincia estaba llena de gente que trabajaba para el Estado, y no todos en las mismas condiciones.
+- **Los hombres con derechos completos** debían trabajar para el Estado la mitad del año. Recibían unos dos litros de cebada al día, y los más favorecidos, también una parcela de tierra. El resto del tiempo podían dedicarlo a lo suyo.
+- **Los porteadores** recibían un litro y ninguna tierra.
+- **Las mujeres** recibían también un litro. Muchas molían grano, arrodilladas, durante jornadas enteras. Otras tejían lana.
 !fig sumer-36 Tejedoras de la III dinastía de Ur. En Umma se registran entre 500 y 700 trabajadoras.
-Los registros anotan también fugas y encarcelamientos. No todo el mundo aceptaba su suerte.
+Un litro de cebada da para vivir, y para poco más. Los registros anotan también fugas y encarcelamientos. No todo el mundo aceptaba su suerte, y la administración lo sabía.
 ## Una familia de gobernadores
-Varios altos cargos de la provincia pertenecieron a la misma familia. Ur-Lisi, Ayakala y Dadaga gobernaron uno detrás de otro. Jacob Dahl propuso que los puestos pasaban de hermano a hermano antes que de padre a hijo. Hasta los hombres que cebaban los animales del dios Shara heredaban el oficio.
+El rey de Ur nombraba al gobernador de la provincia, pero en Umma los nombramientos quedaban en casa. Ur-Lisi, Ayakala y Dadaga gobernaron uno detrás de otro, y eran de la misma familia. El investigador Jacob Dahl propuso que los puestos pasaban de hermano a hermano antes que de padre a hijo.
+No era solo cosa de los poderosos. Hasta los hombres que cebaban los animales para el dios Shara heredaban el oficio. En Sumer, tu apellido, por así decirlo, era tu trabajo.
 # Monumentos y cultura
 ## El templo de Shara
-Shara era un dios guerrero, hijo de Inanna. Su templo de Jokha medía unos 90 por 130 metros. Se empezó al final del reinado de [Amar-Sin](amar-sin) y se terminó en el de [Shu-Sin](shu-sin), que dio a un año el nombre de esa obra.
+El dios de Umma se llamaba **Shara**. Era un guerrero, hijo de Inanna, la diosa del amor y de la guerra. Fuera de su ciudad tenía poca fama. En ella lo era todo: las tierras, los rebaños y las guerras se hacían en su nombre.
+Su gran templo, en Jokha, medía unos 90 por 130 metros, más que un campo de fútbol. Se empezó al final del reinado de [Amar-Sin](amar-sin), rey de Ur, y se terminó en el de [Shu-Sin](shu-sin), que se sentía tan orgulloso que puso a un año el nombre de esa obra. Las tablillas permiten seguir la construcción desde dentro: los ladrillos, las cañas, los equipos de trabajadores.
 ## Un calendario viajero
-Los nombres de los meses cambiaban de una ciudad a otra. El calendario de Umma se cuenta entre los antecedentes del que más tarde se extendió por Babilonia.
+Los sumerios contaban los meses por la Luna, y cada ciudad les daba nombres distintos, relacionados con sus fiestas y sus cosechas. El calendario de Umma se cuenta entre los antecedentes del que más tarde se extendió por Babilonia.
 # Cierre
 ## Mito y realidad
 - **«Umma era la agresora.»** Eso dice Lagash. No sabemos qué diría un cono de Umma sobre el mismo siglo.
 - **«Fue una ciudad menor.»** Tuvo cientos de hectáreas y llegó a mandar en el sur.
-- **«Solo quedan tablillas.»** Hay templos y palacios, pero el saqueo ha destruido buena parte antes de estudiarla.
+- **«Solo quedan tablillas.»** Hay templos y palacios, pero el saqueo ha destruido buena parte antes de que se pudiera estudiar.
 ## Dónde verlo hoy
 - **Museo Británico, Londres:** vaso con la descripción de la frontera.
 - **Museo del Louvre, París, y muchas otras colecciones:** tablillas de Umma.
 - **Museo de Irak, Bagdad:** hallazgos de Jokha y Umm al-Aqarib.
 !nota Los dos yacimientos se han excavado en condiciones difíciles y no están preparados para visitas.
 ## Legado
-Umma recuerda dos cosas incómodas. La historia que nos llega suele ser la de quien escribió más y mejor. Y cada tablilla robada sin contexto es una página arrancada: en 2011, las fosas de los saqueadores sumaban más de un kilómetro cuadrado.
+Umma recuerda dos cosas incómodas.
+La primera es que la historia que nos llega suele ser la de quien escribió más y mejor. Lagash perdió la última batalla y ganó el relato.
+La segunda es lo que cuesta el saqueo. Tras la invasión de Irak de 2003, cientos de personas excavaron el yacimiento sin control para vender lo que saliera. En 2011, sus fosas sumaban más de un kilómetro cuadrado. Una tablilla robada todavía se puede leer, pero ya no puede decirnos en qué casa estaba, ni junto a qué. Es una página arrancada de un libro que nadie podrá volver a ordenar.
 ## Glosario
 - **Bala:** turno en que una provincia entregaba bienes al reino de Ur.
+- **Ciudad-estado:** ciudad que se gobierna sola, como un país pequeño.
+- **Estela:** piedra plantada en vertical con imágenes o texto; servía, entre otras cosas, para marcar fronteras.
 - **Gu-edena:** llanura disputada entre Lagash y Umma.
+- **Gutis:** pueblo de los montes Zagros, al este.
+- **Marisma:** terreno inundado, poco profundo y lleno de cañas.
 - **Shara:** dios patrono de Umma.
 ## Documentos relacionados
 [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma) · [Lugalzagesi](lugalzagesi) · [Lagash](lagash) · [Girsu](girsu) · [III dinastía de Ur](iii-dinastia-de-ur) · [Civilización sumeria](sumer)
