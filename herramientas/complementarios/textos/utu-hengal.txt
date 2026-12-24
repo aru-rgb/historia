@@ -1,69 +1,192 @@
-resumen: El rey de Uruk que expulsó a los gutis y devolvió la realeza a Sumer.
+resumen: Todo lo que se sabe de Utu-hegal, de principio a fin: el rey de Uruk que venció a los gutis en seis días, reinó siete años y murió junto a una presa.
 relacionados: sumer uruk ur-nammu iii-dinastia-de-ur gutis tirigan derrota-de-tirigan inanna-ishtar-diosa-del-amor-y-la-guerra
 ---
-# Apertura
-## Ficha rápida
-!entrada «Tirigan se arrojó a los pies de Utu-hegal, y él le puso el pie sobre el cuello.» Con esa escena termina el relato de una guerra que duró pocos días y que los sumerios recordaron durante siglos. El vencedor reinó poco. Le bastó para cambiar la historia del sur.
-: Nombre = Utu-hegal, también escrito Utu-hengal
-: Época = c. 2119 – 2112 a. C.
-: Cargo = Rey de Uruk; después, «rey de las cuatro partes del mundo»
-: Familia = Desconocida
-: Enemigo = Tirigan, último rey de los gutis
-: Sucesor = Ur-Nammu, su gobernador en Ur
-: Reinado = Alrededor de siete años
-: Se le recuerda por = La derrota de los gutis
-## En pocas palabras
-Tras la caída del imperio de Acad, los [gutis](gutis), gente de los montes Zagros, dominaron parte de Mesopotamia. Utu-hegal salió de Uruk con su ejército, los venció cerca de Adab y capturó a su rey. Se proclamó heredero de la realeza sumeria. Pocos años después murió, según la tradición, en una presa que estaba inspeccionando.
-## Línea de su vida
-> c. 2119 a. C. = Aparece como rey de Uruk.
-> Poco después = Campaña contra Tirigan.
-> Tras la victoria = Devuelve a Lagash unas tierras de frontera que reclamaba Ur.
-> c. 2112 a. C. = Muere. Ur-Nammu toma el poder.
-# Su mundo
-## Un país con demasiados dueños
-Los gutis controlaban sobre todo zonas del centro. En el sur, ciudades como Lagash o Uruk tenían gobernantes propios. Los textos sumerios describen el dominio guti como el tiempo en que la hierba creció en los caminos. Es la versión de los vencedores.
+# Su historia contada
+## Capítulo 1. Cuando la hierba creció en los caminos
+!entrada Una crónica babilónica dice que era pescador. Una inscripción dice que puso el pie en el cuello de un rey. La tradición dice que murió en una presa. De Utu-hegal conocemos seis días casi hora a hora, y de los demás no sabemos prácticamente nada.
+Hace unos 4.150 años, el sur del actual Irak era un país sin dueño, o con demasiados.
+Dos siglos antes, los reyes de la ciudad de **[Acad](imperio-acadio)** habían levantado un imperio enorme. Se había venido abajo. Una lista antigua de reyes se ríe del desorden que siguió con una pregunta: ¿quién era rey?, ¿quién no era rey?
+Una parte del país la dominaban los **[gutis](gutis)**. Venían de los montes **Zagros**, al este, y tenían sus propios reyes. Los sumerios no los soportaban. Decían que cortaban los caminos, que no sabían honrar a los dioses y que, con ellos, la hierba había crecido alta en las calzadas del país. Un texto los llama «serpiente con colmillos de las montañas».
+Hay que tomarlo con cuidado. Todo eso lo escribieron sus enemigos, y de los gutis no nos ha llegado casi ni una palabra. Mientras ellos mandaban en el centro, algunas ciudades del sur vivían bastante bien. En [Lagash](lagash), por ejemplo, [Gudea](gudea-de-lagash) construía templos y mandaba traer cedros de Siria.
+Pero había una cosa que sí hacía daño de verdad. En aquella llanura no llueve casi nunca. Se vive del agua de los ríos, que se reparte con canales. Quien controla la orilla del Tigris decide quién come.
 !fig sumer-mapa-gutis
-## Cómo lo sabemos
-La fuente principal es un relato de su victoria conservado en copias posteriores a los hechos. Imita una inscripción real, aunque algunos lo consideran una obra literaria. Aparte hay unas pocas inscripciones suyas, que confirman que existió y qué títulos usó.
-# Su vida
-## Una orden del cielo
-Según el relato, Enlil le encarga borrar el nombre de los gutis, «serpiente con colmillos de la montaña». El rey va al templo de Inanna y le pide que lo acompañe. Después habla a los ciudadanos de Uruk, que lo siguen «como un solo hombre».
-## Seis días de marcha
-El relato cuenta los días. Al cuarto, el ejército acampa junto a un canal. Al quinto llegan dos generales de Tirigan como enviados, y Utu-hegal los apresa. Al sexto reza en Karkar al dios de la tormenta, se pone en marcha en plena noche y al amanecer está por encima de Adab.
-!nota El relato no dice cuántos soldados había ni cómo se combatió. Solo habla de una trampa preparada durante la noche.
-## Un rey a pie
-Tirigan huye solo y a pie hasta Dabrum. Los habitantes, que saben quién ha vencido, no lo dejan escapar y lo entregan con su mujer y sus hijos. El texto acaba con la realeza de vuelta en Sumer. No cuenta qué fue de los prisioneros.
-## La frontera de Lagash
-En una inscripción dedicada a la diosa Nanshe, Utu-hegal dice que devolvió a Lagash un territorio de frontera reclamado por «el hombre de Ur». Muestra que el nuevo rey arbitraba entre ciudades, y que Ur ya era ambiciosa.
-## Una muerte junto al agua
-La tradición cuenta que murió en un accidente mientras inspeccionaba una presa. Algunos han sospechado que no fue un accidente. No hay pruebas.
-# La persona
-## Un hombre detrás de una victoria
-No hay retrato suyo identificado. Conocemos su voz a través de un texto que lo presenta obediente con los dioses, elocuente con su pueblo e implacable con el enemigo. Son las tres virtudes que se esperaban de un rey.
-# Su huella
-## El hombre que venía detrás
-[Ur-Nammu](ur-nammu) era su gobernador militar en Ur y le dedicó una inscripción. Al morir Utu-hegal se quedó con todo.
-!caja Se discute: ¿eran familia?
-Se ha propuesto que Ur-Nammu fuera su hermano, su hijo o su yerno, y también que se rebelara. Ninguna de las pruebas es definitiva.
+## Capítulo 2. El rey nuevo
+Hacia el 2120 a. C., los gutis cambiaron de rey. El nuevo se llamaba **[Tirigan](tirigan)**.
+Según la **Lista real**, el texto que ordena a los reyes de Sumer, reinó cuarenta días. El relato de sus enemigos dice que le bastaron para ponerse a todo el país en contra. Ocupó las dos orillas del Tigris. Al sur, cerró el agua de los campos. Al norte, cerró los caminos. Y la hierba volvió a crecer.
+En **[Uruk](uruk)**, una ciudad vieja y orgullosa a orillas del Éufrates, reinaba **Utu-hegal**. Su nombre quiere decir algo como «el dios Sol es abundancia». No sabemos quién era su padre, ni cómo había llegado al trono, ni cuántos años tenía.
+Uruk había sido la ciudad más grande del mundo mil años antes. De allí era, según las leyendas, el héroe [Gilgamesh](gilgamesh). Hacía mucho que no mandaba en nadie. Y tenía un rey que había decidido que aquello se acababa.
+!fig sumer-05 El Templo Blanco de Uruk, mucho más antiguo que Utu-hegal. La ciudad llevaba más de mil años siendo un lugar sagrado.
+## Capítulo 3. Una visita a la diosa
+Conocemos lo que pasó después por un relato breve, *La victoria de Utu-hegal*. Está escrito como una inscripción real y se conserva en copias posteriores. Puede que esté adornado. Pero cuenta los días, los pueblos y los nombres, y eso lo hace raro y valioso. **Esto es lo que cuenta.**
+**[Enlil](enlil-senor-del-viento)**, el dios que da y quita los reinos, le encarga al rey de Uruk borrar el nombre de los gutis.
+Utu-hegal no sale corriendo. Va al templo de **[Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra)**, la diosa de su ciudad, que es la del amor y también la de la guerra. Señora, le dice, leona de la batalla. Enlil me ha encargado devolver la realeza a Sumer. Ayúdame tú.
+Le explica la situación, como quien informa a un superior: Tirigan se ha declarado rey, nadie se atreve a hacerle frente, ha cortado el agua y los caminos.
+La diosa lo elige. El rey sale de Uruk y acampa ante el templo del dios de la tormenta. Y allí reúne a la gente.
+!fig sumer-42 Inanna, diosa del amor y de la guerra, patrona de Uruk.
+## Capítulo 4. Como un solo hombre
+El discurso es corto. Enlil me ha entregado a los gutis. Inanna me ayuda. Dumuzid me ha prometido un buen destino. Y Gilgamesh, el hijo de Ninsun, viene conmigo de guardaespaldas.
+Era un golpe perfecto. A la gente de Uruk, que llevaba generaciones oyendo que ya no eran lo que habían sido, el rey les estaba diciendo que el héroe de los cuentos marchaba con ellos.
+La ciudad se llenó de alegría, dice el relato. Los hombres de Uruk y los de **Kulaba**, que era el barrio más antiguo, lo siguieron como un solo hombre. Él eligió a los mejores.
+No dice cuántos eran. No dice qué llevaban en las manos. Solo que salieron.
+## Capítulo 5. Seis días
+A partir de aquí, el relato lleva la cuenta.
+**El cuarto día** de marcha acamparon en un lugar llamado Nagsu, junto a un canal. El ejército avanzaba hacia el norte siguiendo el agua, como hacían todos.
+**El quinto día** acamparon ante un santuario, en Ili-tappê. Y ocurrió algo inesperado. Llegaron dos generales de Tirigan, **Ur-Ninazu** y **Nabi-Enlil**, enviados a Sumer como embajadores. Los nombres llaman la atención: uno es sumerio y el otro, acadio. Los jefes del ejército guti eran gente del país. Utu-hegal no quiso escuchar el mensaje. Les puso esposas.
+**El sexto día** llegaron a Karkara, la ciudad del dios de la tormenta. El rey entró en su templo y le pidió: Enlil me ha dado sus armas, ponte tú a mi lado.
+No esperaron a dormir. En mitad de la noche levantaron el campo y siguieron. Al amanecer estaban más arriba de **[Adab](adab)**. El rey rezó al sol, que salía en ese momento. **Utu** era el dios del Sol, el de la justicia, y el que llevaba en su nombre. Luego preparó una trampa detrás de los gutis, soltó a sus hombres y derrotó a los generales.
+Es una sola frase. No hay carros, ni duelos, ni sangre. El escriba, que ha contado cada campamento, despacha la batalla en una línea.
+!fig foto-estandarte-guerra
+## Capítulo 6. Un rey a pie
+**Tirigan**, el rey de los gutis, huyó solo y a pie.
+Es el detalle más humano del relato. Un rey no va andando. Llegó a un pueblo llamado **Dabrum**, donde pensó que estaría a salvo y donde, dice el texto, hasta entonces lo habían tratado bien.
+Pero los de Dabrum ya sabían quién había ganado. Sabían que Enlil estaba con el otro. No lo dejaron marchar. Los enviados de Utu-hegal lo encontraron allí con su mujer y sus hijos, y le ataron las manos y le vendaron los ojos.
+Lo llevaron ante el vencedor, delante de la imagen del dios Sol. Tirigan se tiró a sus pies. Utu-hegal le puso el pie en el cuello.
+!fig foto-prisionero
+Devolvió la realeza a Sumer. Así termina. No dice qué fue de Tirigan, de su mujer ni de los niños. Según una de las lecturas del final, que está roto, le permitieron volver a su tierra. No es seguro.
+## Capítulo 7. Rey de las cuatro partes
+El vencedor empezó a llamarse «**rey de las cuatro partes del mundo**». Era el título que habían llevado los grandes reyes de Acad. Quería decir rey de todo, y era una exageración colosal. Aunque también decía algo cierto: por primera vez en mucho tiempo, un sumerio mandaba sobre más de una ciudad.
+En las demás puso a gente de confianza. En **[Ur](ur)**, el puerto del sur, a un hombre que era general y gobernador a la vez. Se llamaba **[Ur-Nammu](ur-nammu)**. En una inscripción lo trata de señor suyo. Fue el mejor nombramiento de su vida, o el peor.
+También hizo de juez. Lagash y Ur se disputaban una franja de tierra en la frontera. Utu-hegal cuenta, en un texto dedicado a la diosa Nanshe, que se la devolvió a Lagash, contra lo que reclamaba «el hombre de Ur». No sabemos si ese hombre era ya su gobernador. Si lo era, tuvo que tragárselo.
+Hizo poco más que nos conste. En el Museo Británico hay un vaso de cobre con su nombre y una maldición para quien lo borre. Nadie lo ha borrado.
+## Capítulo 8. La presa
+Llevaba siete años y medio de rey, según la Lista real, cuando murió. **Esto es lo que contaban**: estaba inspeccionando una presa, y el agua se lo llevó. Los adivinos de siglos después lo recordaban de otra forma parecida: mientras se cerraba un río con una presa, le cayó encima un montón de tierra.
+Era una muerte posible. Las presas se hacían con tierra, cañas y betún, se abrían con las crecidas, y el rey tenía que ir a verlas. En aquel país, revisar una orilla formaba parte del oficio de gobernar.
+Era también una muerte muy cómoda para alguien. El trono no pasó a un hijo. Pasó a Ur-Nammu, el gobernador de Ur, y con él se fue la capital. Uruk no volvió a mandar nunca sobre todo el sur.
+Hay historiadores que sospechan. Otros recuerdan que en una inscripción Ur-Nammu parece llamar «hermano» a Utu-hegal, y que en ese caso la herencia pudo ser natural. Un texto que hablara claro resolvería la cuestión en un minuto, y no lo tenemos.
+## Capítulo 9. El pescador
+Más de mil años después, los sacerdotes de Babilonia escribieron su propia versión en la llamada **Crónica Weidner**. En ella, todos los reyes antiguos ganan o pierden según cómo se porten con **Marduk**, el dios de Babilonia.
+**Esto es lo que cuentan.** Los gutis eran gente mala que no sabía honrar a los dioses. Un día, Utu-hegal, un pescador, pescó en la orilla del mar un pez para ofrecérselo a Marduk. Los gutis se lo quitaron de las manos. El dios se enfadó, les quitó el reino y se lo dio al pescador. Pero Utu-hegal, cuando fue rey, trató mal a la ciudad de Babilonia. Y el río se llevó su cadáver.
+Es un cuento con moraleja. En tiempos de Utu-hegal, Babilonia apenas existía. Pero hay un hilo de verdad que ha resistido mil años: el hombre que echó a los gutis acabó en el agua.
+## Capítulo 10. Lo que hizo posible
+Los gutis no desaparecieron. Ur-Nammu tuvo que atacarlos otra vez, y su hijo [Shulgi](shulgi) también. Pero no volvieron a tener un rey en Sumer.
+Sobre lo que Utu-hegal había juntado en unos pocos años, Ur-Nammu construyó un reino que duró más de un siglo, la [tercera dinastía de Ur](iii-dinastia-de-ur). Zigurats, leyes, escuelas, decenas de miles de tablillas. Todo eso empezó en una madrugada, cerca de Adab, de la que solo sabemos que hubo una trampa y que salía el sol.
+# Quién fue, en pocas palabras
+## En un minuto
+Utu-hegal fue un rey de Uruk que, hacia el 2119 a. C., venció a los gutis, un pueblo de las montañas que dominaba parte del país. Capturó a su rey y anunció que el poder volvía a Sumer. Reinó solo unos siete años. Su gobernador en Ur, Ur-Nammu, se quedó con todo y fundó el último gran reino sumerio.
+## Ficha rápida
+: Nombre = Utu-hegal, también Utu-hengal o Utu-hejal
+: Reinado = c. 2119 – 2112 a. C.; siete años y medio según la Lista real
+: Capital = Uruk
+: Familia = Desconocida
+: Enemigo = Tirigan, el último rey de los gutis
+: Sucesor = Ur-Nammu, su gobernador en Ur
+: Muerte = En una presa, según la tradición
+: Es famoso por = La derrota de los gutis
+## Por qué importa
+- **Terminó con el poder de los gutis** en Sumer.
+- **Abrió la puerta a la tercera dinastía de Ur,** que sin él no habría existido.
+- **Su relato es uno de los primeros que cuentan una campaña día a día,** con lugares y nombres.
+## Línea de su vida
+> c. 2119 a. C. = Reina en Uruk.
+> Poco después = Campaña de seis días contra Tirigan.
+> Tras la victoria = Toma el título de rey de las cuatro partes del mundo.
+> Durante su reinado = Devuelve a Lagash unas tierras que reclamaba Ur.
+> c. 2112 a. C. = Muere. Ur-Nammu toma el poder.
+!nota Las fechas son aproximadas. Algunos libros usan otro cálculo y las ponen unos sesenta años más tarde.
+# El mundo en que nació
+## Un país a trozos
+Cada ciudad tenía su gobernante, su dios y su propia manera de llamar a los años. Unas pagaban a los gutis, otras no, y casi todas comerciaban entre ellas. El desorden no era igual en todas partes. En el centro y en el norte se notaba más. En el sur, algunas familias se habían hecho ricas.
+## Los que se repartían el poder
+| Quién | Qué controlaba |
+| Los gutis | Zonas del centro y del Tigris |
+| Uruk | Su ciudad y las tierras cercanas |
+| Lagash | El sudeste y el comercio del golfo |
+| Ur | El puerto. Pasó a depender de Uruk |
+| Elam | Varias ciudades del norte, además del sudoeste de Irán |
+# De dónde viene
+## Lo que no nos dijeron
+No nombra a su padre en ninguna inscripción conocida, y la Lista real tampoco lo hace. Es el único rey de la **quinta dinastía de Uruk**. Una dinastía de una sola persona quiere decir que no heredó de nadie conocido y que no dejó heredero.
+La versión del pescador puede ser un recuerdo de que venía de una familia humilde. También puede ser un cuento sin más.
+## Un nombre de sol
+Llevaba en el nombre a **[Utu](utu-shamash-dios-del-sol-y-la-justicia)**, el Sol, que lo ve todo y juzga a todos. En el relato, la batalla empieza cuando el Sol sale, y el enemigo es humillado ante su imagen. Quien lo escribió sabía jugar con eso.
+# Cómo llegó al poder
+## La oportunidad
+Los gutis tenían un rey recién llegado y poco querido. Las ciudades estaban hartas de los cortes de agua. Uruk tenía un nombre antiguo que todavía impresionaba. **Se cree** que Utu-hegal aprovechó justo ese momento, antes de que Tirigan pudiera afianzarse. Los cuarenta días de la Lista real encajan con esa idea.
+# Lo que hizo
+## La campaña, día a día
+| Día | Qué ocurrió |
+| Salida | Reza a Inanna. Acampa ante el templo de Ishkur y habla a la gente |
+| 4 | Campamento en Nagsu, junto a un canal |
+| 5 | Campamento en Ili-tappê. Captura a los dos generales enviados |
+| 6 | Karkara. Reza al dios de la tormenta y sale de noche |
+| Amanecer | Más arriba de Adab. Reza al Sol, tiende la trampa y vence |
+| Después | Tirigan es entregado en Dabrum |
+De Uruk a Adab hay algo más de cien kilómetros, así que el ritmo que cuenta es creíble para un ejército a pie.
+## Su gobierno
+De él se conocen pocas inscripciones. Muestran a un rey que reparte cargos, decide sobre fronteras y hace regalos a los templos. No dejó grandes obras que hayamos identificado con seguridad.
+# Cómo era
+## El retrato del vencedor
+No hay ninguna imagen suya identificada. El relato lo pinta con tres virtudes, que eran las que se pedían a un rey.
+- **Piadoso.** Reza cuatro veces en seis días.
+- **Buen orador.** Convence a la ciudad con unas pocas frases.
+- **Implacable.** Apresa a unos embajadores, algo que tampoco entonces estaba bien visto.
+Lo que no cuenta también dice algo. No hay heridos ni muertos propios. No hay dudas.
+# Las personas de su vida
+## Con él y contra él
+- **[Tirigan](tirigan).** El rey guti, con cuarenta días de reinado.
+- **Ur-Ninazu y Nabi-Enlil.** Los generales capturados al quinto día.
+- **[Ur-Nammu](ur-nammu)**, c. 2112 – 2095 a. C. Su gobernador en Ur y su sucesor.
+- **Gobernantes de [Lagash](lagash).** Recibieron de él unas tierras de frontera.
+!nota Los documentos de Tirigan, los gutis y la derrota de Tirigan están todavía en preparación. Los enlaces llevan a su ficha.
+# Sus últimos años y su muerte
+## ¿Accidente?
+| Un accidente | Algo más |
+| Revisar presas era trabajo de reyes | El trono salió de su ciudad |
+| Las orillas de barro ceden con facilidad | Lo ocupó un general con soldados propios |
+| La tradición habla solo del agua | La tradición la escribieron otros |
+No hay pruebas de un crimen. Tampoco se conoce su tumba.
+# Lo que dejó
+## Un comienzo para otros
+Le tocó el papel del que abre la puerta y no entra. Sin su victoria, Ur-Nammu habría sido gobernador de un puerto en un país dividido. Los sumerios consideraban que su reinado y los de Ur eran una misma historia, y las listas los ponen seguidos.
+Su relato se siguió copiando siglos después. Explicaba algo que a cualquier reino le gusta oír: que los malos tiempos se acaban y que un rey justo puede terminar con ellos.
+# Leyenda y realidad
+## Lo que se cuenta y lo que hay detrás
+- **«Era pescador.»** Lo dice una crónica de más de mil años después, para explicar una moraleja.
+- **«Echó a los gutis de todo el país.»** No dominaban todo el país, y hubo que volver a combatirlos.
+- **«Gilgamesh luchó a su lado.»** Es lo que dijo a sus hombres para darles valor.
+- **«Fundó la tercera dinastía de Ur.»** La hizo posible. El fundador fue Ur-Nammu.
+- **«Se ahogó.»** Una tradición habla del agua y otra, de un derrumbe de tierra. Las dos coinciden en la presa.
+- **«Lo mató Ur-Nammu.»** Es una sospecha moderna.
+# Cómo lo sabemos
+## Las pistas de su época
+- **Unas pocas inscripciones suyas,** que confirman que existió y qué títulos usó.
+- **La inscripción de Ur-Nammu** en la que lo llama señor.
+- ***La victoria de Utu-hegal*,** en copias posteriores.
+- **La Lista real** y las crónicas de Babilonia, más tardías.
+!caja Se discute: ¿historia o literatura?
+**Historia.** Tiene la forma de una inscripción real, da nombres y lugares, y probablemente se copió de una losa que estuvo en Uruk.
+**Literatura.** La marcha contada por días, las plegarias y el rey que huye a pie parecen obra de alguien que sabía contar.
+Puede ser las dos cosas.
 !fin
-## Mito y realidad
-- **«Echó a los gutis él solo.»** Los gutis ya no dominaban todo el país, y Ur-Nammu siguió combatiéndolos.
-- **«Fundó la III dinastía de Ur.»** La hizo posible. El fundador fue Ur-Nammu.
-# Cierre
-## Legado
-Su relato se siguió copiando siglos después porque explicaba algo importante: los malos tiempos no son eternos y un rey justo puede acabar con ellos.
+## Lo que es seguro
+- Que fue rey de Uruk y que se tituló rey de las cuatro partes del mundo.
+- Que Ur-Nammu gobernó Ur a sus órdenes.
+- Que se le atribuyó la derrota de los gutis.
+## Lo que se cree, pero no está probado
+- **Que la campaña fue como se cuenta.**
+- **Que murió en una presa.**
+- **Que Ur-Nammu era su hermano.** Lo apoya una inscripción. También se ha propuesto que fuera hijo o yerno.
+## Lo que no sabemos
+- Quiénes eran sus padres y si tuvo hijos.
+- Cuántos hombres lo siguieron.
+- Qué fue de Tirigan.
 ## Dónde verlo hoy
-- **Museo del Louvre, París:** copia del relato de la victoria hecha en la época de Isin (AO 6018).
+- **Museo del Louvre, París:** una copia antigua del relato de la victoria (AO 6018).
+- **Museo Británico, Londres:** un vaso de cobre con su inscripción.
 ## Glosario
-- **Adab:** ciudad sumeria, hoy Bismaya.
-- **Gutis:** pueblo de los Zagros que dominó parte de Mesopotamia tras Acad.
-- **Realeza:** en los textos sumerios, un don divino que pasa de ciudad en ciudad.
-## Documentos relacionados
-[Uruk](uruk) · [Ur-Nammu](ur-nammu) · [III dinastía de Ur](iii-dinastia-de-ur) · [Gutis](gutis) · [Civilización sumeria](sumer)
+- **Crónica Weidner:** texto babilónico tardío que juzga a los reyes antiguos.
+- **Gutis:** pueblo de los Zagros que dominó parte del país después de Acad.
+- **Ishkur:** dios de la tormenta.
+- **Lista real sumeria:** texto antiguo que ordena a los reyes por ciudades.
+- **Realeza:** en los textos sumerios, un don de los dioses que pasa de una ciudad a otra.
+- **Zagros:** cordillera entre Irak e Irán.
 ## Fuentes
 **Consultadas para este documento**
-- *La victoria de Utu-hegal* (2.1.6). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
-- Inscripción de Utu-hegal para Nanshe. Cuneiform Digital Library Initiative (CDLI), n.º 2193729.
-- Wikipedia en inglés, «Utu-hengal», para la cronología, la copia del Louvre y la relación con Ur-Nammu.
+- *La victoria de Utu-hegal* (2.1.6). The Electronic Text Corpus of Sumerian Literature (ETCSL), Universidad de Oxford.
+- Inscripción de Utu-hegal para Nanshe (2193729). Cuneiform Digital Library Initiative.
+- Wikipedia en inglés: «Utu-hengal», «Tirigan» y «Gutian people».
+- «Utuhegal». *Reallexikon der Assyriologie* 14, para la duración del reinado, los presagios y la Crónica Weidner.
 **Citadas a través de las anteriores**
+- *Crónica Weidner* (ABC 19).
+- De Zorzi, N. «The Death of Utu-hegal and Other Historical Omens». *Journal of Cuneiform Studies* 68, 2016.
 - Frayne, D. *Sargonic and Gutian Periods (2334–2113 BC)*. RIME 2, 1993.
