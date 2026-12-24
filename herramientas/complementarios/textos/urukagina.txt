@@ -1,107 +1,221 @@
-resumen: El último rey de la primera Lagash: puso por escrito los abusos de su tiempo y las medidas para corregirlos.
+resumen: Todo lo que se sabe de Urukagina, de principio a fin: el rey de Lagash que puso por escrito los abusos de los poderosos, prometió proteger a la viuda y al huérfano y vio arder sus templos.
 relacionados: sumer lagash girsu reformas-de-urukagina primera-dinastia-de-lagash lugalanda lugalzagesi guerra-entre-lagash-y-umma saqueo-de-lagash-por-lugalzagesi entemena ningirsu-dios-de-lagash codigo-de-ur-nammu
 ---
-# Apertura
-## Ficha rápida
-!entrada Barqueros que se quedan con las barcas, funcionarios que cobran por enterrar a los muertos, poderosos que talan el huerto del pobre. Hacia el 2350 a. C., un rey sumerio hizo escribir en conos de arcilla la lista de los abusos de su ciudad y declaró que había terminado con ellos.
-: Nombre = Urukagina. También se lee Uruinimgina e Irikagina: el signo central tiene varias lecturas posibles y los especialistas no se ponen de acuerdo
-: Época = c. 2350 – 2340 a. C. en la cronología de esta biblioteca; c. 2316 – 2307 a. C. en la de Sallaberger y Schrakamp
-: Duración = Unos 10 años
-: Cargo = *Ensi* (gobernante) el primer año; *lugal* (rey) de Lagash desde el segundo; al final, «rey de Girsu»
-: Familia = No dice de quién es hijo. Su esposa fue Shasha (también leída Sagsag)
-: Antes que él = Lugalanda
-: Después = Conquista de Lugalzagesi y, enseguida, de Sargón de Acad
-: Se le recuerda por = Los textos llamados «reformas»
-## En pocas palabras
-Urukagina llegó al poder en Lagash sin pertenecer, que sepamos, a la familia de su antecesor. Se presentó como el hombre elegido por el dios Ningirsu para restablecer el orden antiguo. Rebajó tasas, retiró a ciertos inspectores, perdonó deudas y dijo haber protegido al huérfano y a la viuda. Mientras tanto, [Lugalzagesi](lugalzagesi) de Umma apretaba el cerco. Después de unos diez años, los santuarios de Lagash ardieron.
-## Línea de su vida
-!nota Los años son los de su reinado, que se pueden contar gracias a las tablillas administrativas.
-> Antes = Según el asiriólogo Piotr Steinkeller, ocupaba un alto mando militar con Lugalanda.
-> Año 1 = Gobierna con el título de *ensi*.
-> Año 2 = Se proclama rey (*lugal*). Cambia la cuenta de los años.
-> Año 3 = Grandes funerales por Baranamtara, la viuda de Lugalanda.
-> Años 4 – 5 = Busca el reconocimiento de Nippur y reconstruye el Antasura. La guerra con Umma se agrava.
-> Hacia el año 7 = Sus textos ya no lo llaman rey de Lagash, sino rey de Girsu.
-> Final = Lugalzagesi saquea los templos del territorio. No sabemos cómo ni cuándo murió Urukagina.
-# Su mundo
-## Una ciudad gobernada como una gran casa
-En la Lagash del siglo XXIV a. C., una parte enorme de la economía pasaba por unas pocas «casas»: la del gobernante, la de su esposa y las de los dioses. Cada una tenía campos, rebaños, barcas, almacenes y cientos de personas que recibían raciones de cebada. Conocemos muy bien la de la esposa, llamada *é-mí*, «casa de la mujer», porque se encontró su archivo.
-Los dos gobernantes anteriores, Enentarzi y su hijo Lugalanda, habían concentrado mucha riqueza. Enentarzi había sido administrador del templo de Ningirsu antes de gobernar. La esposa de Lugalanda, Baranamtara, dirigía tierras y talleres y enviaba lana y plata a Dilmun, en el golfo, a cambio de cobre.
-## Cómo lo sabemos
-Hay dos clases de fuentes que se corrigen mutuamente, y eso es una suerte rara:
-- **Las inscripciones**, que dicen lo que el rey quería que se supiera.
-- **Las tablillas de cuentas** de la casa de la reina, que muestran lo que se hacía de verdad.
-Las «reformas» se conservan en unos catorce ejemplares fragmentarios de al menos cinco versiones, casi todos conos de arcilla y uno en una tablilla ovalada de piedra. En 2025 se publicaron tres fragmentos nuevos hallados en Girsu.
+# Su historia contada
+## Capítulo 1. Una ciudad que era una casa
+!entrada Barqueros que se quedan con las barcas, funcionarios que cobran por enterrar a los muertos, poderosos que entran en el huerto del pobre. Hacia el 2350 a. C., un rey sumerio hizo escribir en conos de arcilla la lista de los abusos de su ciudad y declaró que había terminado con ellos. Es la denuncia de este tipo más antigua que conservamos.
+Para entender a Urukagina hay que olvidarse por un momento de cómo funciona un país de hoy. En **[Lagash](lagash)**, un estado del sudeste del actual Irak con varias ciudades, casi no había dinero, ni tiendas, ni sueldos. Lo que había eran grandes casas.
+Una de esas casas era la del gobernante. Otra, la de su mujer. Otras, las de los dioses. Cada una tenía campos, rebaños, barcas, almacenes y talleres, y cientos de personas que trabajaban para ella a cambio de cebada, aceite y lana. Si pertenecías a una casa, comías. Si no, tenías que apañártelas.
+Los campos de los dioses eran los mejores. La gente los trabajaba pensando que eran de **[Ningirsu](ningirsu-dios-de-lagash)**, el dios guerrero de la ciudad de [Girsu](girsu), o de su esposa, la diosa **Baba**. Quien los administraba era una persona de carne y hueso, y ahí empezaron los problemas.
+!fig sumer-26
+## Capítulo 2. Lugalanda y Baranamtara
+La familia que había fundado Ur-Nanshe un siglo largo antes se había acabado. En su lugar mandaba un antiguo administrador del templo de Ningirsu, **Enentarzi**, y después su hijo, **[Lugalanda](lugalanda)**.
+La esposa de Lugalanda se llamaba **Baranamtara**, y era una mujer de negocios. Dirigía sus propias tierras y las de la diosa Baba. Mandaba lana y plata a Dilmun, en el golfo, y recibía cobre. Compraba ganado en Elam. Intercambiaba regalos con la mujer del gobernante de Adab. Todo quedaba apuntado en tablillas de barro, y por suerte se han encontrado muchas.
+Leyéndolas se ve crecer la casa del gobernante. Se ve también cómo los bueyes de los dioses acababan arando los campos de cebollas de la familia que mandaba. Entre lo de Baba y lo de Baranamtara ya nadie habría sabido poner una valla.
+## Capítulo 3. El hombre elegido entre la multitud
+Lugalanda llevaba unos siete años en el poder cuando apareció otro en su sitio.
+Se llamaba **Urukagina**. No dice de quién era hijo. En un mundo en el que todos lo decían, es una forma de confesarlo: no era de la familia. Según el especialista Piotr Steinkeller, había tenido un alto mando militar con Lugalanda.
+Durante mucho tiempo se contó que había dado un golpe y derribado a un tirano. Las tablillas de cuentas dicen otra cosa. Lugalanda siguió vivo, en Lagash, al menos un año más. Y cuando murió su viuda, Baranamtara, la esposa del nuevo rey le organizó un entierro inmenso, con más de seiscientas personas, entre ellas 164 cantores de lamentos. Eso no se hace por la mujer de un enemigo.
+!fig sumer-76
+**Esto es lo que se cree**: que hubo un relevo sin sangre, quizá pactado. Por qué se fue Lugalanda, nadie lo sabe.
+Urukagina lo explicó a su manera. Dijo que Ningirsu lo había tomado de la mano entre la multitud y le había dado la realeza. El primer año se llamó gobernante, como los anteriores. El segundo se llamó rey.
+## Capítulo 4. Las cosas de antes
+Entonces mandó escribir. En conos de arcilla del tamaño de un jarrón, con letra apretada, dando la vuelta. El texto empieza como un cuento: desde tiempos remotos, desde que la semilla brotó, las cosas eran así.
+Y sigue una lista. El jefe de los barqueros se quedaba con las barcas. El jefe de los pastores, con los asnos y las ovejas. El de las pesquerías, con la pesca. Si un pastor llevaba una oveja blanca, tenía que pagar en plata.
+El administrador del templo entraba en el huerto de una madre pobre, cortaba los árboles y se llevaba la fruta.
+A los trabajadores más bajos, los que el texto llama ciegos, los sacaban para cavar canales. No les dejaban ni agua para beber, ni agua para el burro.
+Si un hombre se divorciaba, el gobernante cobraba cinco siclos de plata, unos cuarenta gramos, y su visir, uno.
+Y si se te moría alguien, el que se encargaba del entierro se llevaba siete jarras de cerveza y 420 panes. Había que elegir entre enterrar a tu padre y dar de comer a tus hijos.
+Desde la frontera hasta el mar, dice el cono, había inspectores. Estas eran las costumbres de antes.
 !fig foto-cono-urukagina
-# Su vida
-## Un ascenso sin violencia aparente
-Se ha repetido mucho que Urukagina derrocó a Lugalanda. Las tablillas cuentan otra cosa. Lugalanda siguió vivo un tiempo durante el nuevo reinado, y cuando murió su viuda, Baranamtara, la nueva reina le organizó unos funerales inmensos: Manuel Molina cuenta al menos 617 participantes, entre ellos 164 cantores de lamentaciones. No es lo que se hace con la familia de un tirano expulsado.
-Quizá fue un relevo pactado, quizá una toma del poder disimulada. No lo sabemos. Está claro, en cambio, que necesitaba legitimidad. Sus textos insisten en que Ningirsu lo eligió «entre la multitud» y le dio la realeza.
-## Los abusos de «los días de antes»
-Los conos empiezan por describir lo que iba mal. No atacan a la monarquía, sino a personas con cargo que se habían acostumbrado a cobrar:
-- El encargado de los barqueros se quedaba con las barcas, y otros jefes con asnos, ovejas y pesca.
-- Los pastores tenían que pagar en plata por ciertas ovejas.
-- Los campos de cebollas y pepinos del gobernante ocupaban las mejores tierras de los dioses, y los bueyes de los templos las araban.
-- El administrador de un templo entraba en el huerto de una madre pobre, cortaba árboles y se llevaba la fruta.
-- Enterrar a un muerto salía carísimo.
-- Las casas del gobernante, de su esposa y de sus hijos se extendían pegadas unas a otras, y había inspectores «hasta la orilla del mar».
-## Las medidas
-| Asunto | Antes | Después |
-| Entierro corriente: cerveza para el oficiante | 7 jarras | 3 jarras |
-| Entierro corriente: panes | 420 | 80 |
-| Entierro en las «cañas de Enki»: cerveza y panes | 7 jarras y 420 panes | 4 jarras y 240 panes |
-| Divorcio | El gobernante cobraba 5 siclos de plata y su visir, 1 | Se suprime el cobro |
-| Barcas, rebaños y pesca | Controlados por jefes que se los apropiaban | Se aparta a esos jefes |
-| Casa del gobernante, de la mujer y de los hijos | A nombre de la familia reinante | A nombre de Ningirsu, de la diosa Baba y de su hijo Shulshagana |
-| Compra al inferior | El poderoso podía presionarlo | Si el dueño no quiere vender, el poderoso no debe golpearlo ni forzarlo |
-Además, limpió las cárceles de personas presas por deudas, por medidas falsas o por robo, según su texto. Y resumió todo en una frase que se haría famosa: hizo un pacto con Ningirsu para que el huérfano y la viuda no fueran entregados al poderoso.
-!nota Las cantidades de los entierros proceden de la traducción y comentario de Manuel Molina (1995).
+## Capítulo 5. Las cosas de ahora
+Y luego viene la otra mitad. Cuando Ningirsu dio la realeza a Urukagina, él restableció las costumbres de siempre.
+Quitó de las barcas al jefe de los barqueros. Quitó de los asnos y las ovejas al jefe de los pastores. Quitó a los inspectores. El del entierro se llevaría tres jarras y 80 panes, y ya está. El administrador no volvería a entrar en el huerto de la madre pobre. El gobernante no cobraría por un divorcio.
+Los campos de la familia que mandaba dejaron de estar a su nombre. La casa del gobernante pasó a ser de Ningirsu. La de la mujer, de Baba. La de los hijos, de un hijo de los dioses.
+Hay un pasaje que casi se oye. Un trabajador humilde tiene un burro bueno, y su jefe le dice: quiero comprártelo. Si me lo compras, contesta el otro, págame lo que me parezca bien. Y si no me lo compras, no me puedes pegar por eso. Lo mismo con una casa que está al lado de la de un poderoso. Lo que Urukagina ponía por escrito era el derecho a decir que no.
+Después abrió las cárceles. Soltó a los que estaban presos por deudas, por medir mal el grano, por robo y hasta por matar.
+Y acabó con una frase que sobrevivió a todo lo demás. Pactó con Ningirsu que no entregaría la viuda ni el huérfano al poderoso.
+## Capítulo 6. Lo que dicen las cuentas
+¿Lo cumplió? Aquí la historia tiene una suerte rarísima. Además de lo que el rey quería que se supiera, tenemos las cuentas de lo que pasaba.
+La nueva reina se llamaba **Shasha**. En las tablillas, la «casa de la mujer» cambia de nombre y se convierte en «casa de Baba». Hasta ahí, lo prometido. Pero quien la dirige es Shasha, con la misma gente y de la misma manera que Baranamtara. Había cambiado el cartel de la puerta.
+Otra promesa salió mejor. En 2025, dos investigadores, **Ingo Schrakamp** y **Gábor Zólyomi**, compararon los conos con los archivos. Buscaban a los inspectores. En las tablillas de antes salen. En las de Urukagina, el cargo desaparece.
+Cuatro mil trescientos años después, alguien había comprobado que en eso, al menos, el rey había dicho la verdad.
+!fig sumer-36 Un taller textil. Las grandes casas de Lagash daban trabajo y raciones a cientos de personas, muchas de ellas mujeres.
+## Capítulo 7. El vecino
+Mientras el rey arreglaba los entierros, en **[Umma](umma)** gobernaba **[Lugalzagesi](lugalzagesi)**.
+Umma y Lagash llevaban un siglo peleando por la misma llanura. Los abuelos se habían matado por ella, habían jurado la paz y la habían roto. Pero esta vez era distinto, porque Lugalzagesi mandaba también en **[Uruk](uruk)**, la ciudad más grande del sur, y estaba juntando a las demás.
+En su tercer año, Urukagina envió ofrendas a Nippur, la ciudad santa del dios Enlil. **Se cree** que buscaba apoyo, o que alguien hiciera de juez. No le sirvió. Al año siguiente la guerra ya era seria.
+Unos fragmentos encontrados en Girsu en 2023 dejan ver cómo fue. Son frases que se repiten. El enemigo vino. El rey lo venció y lo echó hasta su ciudad. El enemigo volvió. El rey lo echó. Así hasta cinco veces. Leído de un tirón, uno se da cuenta de quién iba ganando. El que tiene que defenderse cinco veces no es el que ataca.
+Un trozo de otro texto habla de un combate junto a la muralla de Girsu. Ya no peleaban por el campo. Peleaban en la puerta.
+## Capítulo 8. Un título que encoge
+Hay una manera muy silenciosa de contar una derrota.
+Al principio, Urukagina firmaba como **rey de Lagash**. Hacia su séptimo año, los textos empiezan a decir **rey de Girsu**. Girsu era una de las ciudades del estado, la de Ningirsu, la suya. Pero solo una.
+Las cuentas también encogen. Hay menos comercio y menos contactos con otras ciudades.
+## Capítulo 9. La lista de los templos quemados
+Después de unos diez años, llegó el final. Lo cuenta una tablilla que está hoy en París, y no se parece a ninguna otra. No la firma nadie. No es un himno ni una carta. Es una lista.
+El hombre de Umma prendió fuego al Antasura. Se llevó su plata y su lapislázuli. Saqueó el palacio de Tirash. Saqueó el estrado de Enlil y el estrado del Sol. Prendió fuego al templo de Gatumdug, se llevó su plata y su lapislázuli y destrozó las estatuas. Prendió fuego al Eanna de Inanna, y destrozó las estatuas.
+Siguen unos veinte nombres. En uno de los santuarios arrancaron la plata y las piedras a la imagen de una diosa y la tiraron a un pozo. En los campos de Ningirsu arrancaron la cebada que estaba creciendo.
+Todos esos lugares están fuera de Girsu o en otras ciudades. Eran capillas de campo y templos mal defendidos. Es posible que Girsu resistiera.
+## Capítulo 10. Este pecado no es mío
+La tablilla no termina con una venganza. Termina con una frase de abogado, o de hombre desesperado.
+El hombre de Umma, al saquear Lagash, ha pecado contra Ningirsu. La mano que levantó contra él le será cortada. Urukagina, rey de Girsu, no tiene culpa. Que **[Nisaba](nisaba-diosa-de-la-escritura)**, la diosa de Lugalzagesi, le haga cargar ese pecado sobre el cuello.
+Hacía falta decirlo, porque todo el mundo pensaba lo mismo. Si los templos ardían, era que los dioses se habían enfadado con el rey. El que había devuelto las tierras a los dioses y rebajado los entierros no entendía qué había hecho mal.
+Es lo último que sabemos de él. No sabemos si murió en la muralla, si lo capturaron o si envejeció en una Girsu más pequeña.
+## Capítulo 11. El cuello del otro
+La maldición se cumplió, aunque no por la mano que él esperaba. Pocos años después, un rey del norte, **[Sargón de Acad](sargon-de-acad)**, venció a Lugalzagesi y lo llevó hasta la puerta de Enlil con un cepo al cuello.
+También tomó Lagash. La ciudad se convirtió en una provincia. Ningún otro rey independiente volvería a mandar allí en más de un siglo, hasta los tiempos de [Gudea](gudea-de-lagash).
+Dos siglos y medio más tarde, en la época de los reyes de Ur, en Girsu todavía se llevaban ofrendas a una estatua de Shasha, la reina.
+## Capítulo 12. Los conos
+En 1877 empezaron las excavaciones francesas en Tello, la antigua Girsu, y en los años siguientes salieron los conos. Cuando pudieron leerse, causaron asombro. Había quien veía en Urukagina al primer reformador, al primer defensor de los pobres y hasta al primer revolucionario.
+El asombro se ha ido calmando, y el rey ha ganado con ello. Ya no es un héroe de otro siglo disfrazado de sumerio. Es un gobernante en apuros que, por convicción o por necesidad, mandó escribir que a un pobre no se le puede quitar el burro.
+# Quién fue, en pocas palabras
+## En un minuto
+Urukagina fue el último rey independiente de la antigua Lagash, hacia el 2350 a. C. No era de familia de reyes. Al llegar al poder denunció por escrito los abusos de los funcionarios, rebajó cobros, perdonó deudas y prometió proteger a los débiles. Mientras tanto perdía una guerra contra Lugalzagesi de Umma, que saqueó los templos de su país. Sus textos se conocen como «las reformas de Urukagina».
+## Ficha rápida
+: Nombre = Urukagina. También se lee Uruinimgina o Irikagina
+: Época = c. 2350 – 2340 a. C.; otros la sitúan c. 2316 – 2307 a. C.
+: Duración = Unos 10 años
+: Cargo = Gobernante el primer año, rey de Lagash desde el segundo y, al final, rey de Girsu
+: Familia = No dice quién fue su padre
+: Esposa = Shasha, también leída Sagsag
+: Antes que él = Lugalanda
+: Después = Lugalzagesi y, enseguida, Sargón de Acad
+: Es famoso por = Los textos llamados «reformas»
+!nota El signo del centro de su nombre se puede leer de varias maneras. Los especialistas no se ponen de acuerdo, y por eso aparece escrito de forma distinta en cada libro.
+## Por qué importa
+- **Escribió la primera denuncia de abusos de poder que conocemos.**
+- **Puso por escrito que el fuerte no puede obligar al débil** a venderle lo suyo.
+- **Se puede comprobar lo que dijo,** porque se conserva el archivo de su propia administración.
+## Línea de su vida
+> Antes = Ocupa, según Steinkeller, un alto mando militar con Lugalanda.
+> Año 1 = Gobierna con el título de *ensi*.
+> Año 2 = Se proclama rey. Muere Lugalanda.
+> Año 3 = Funerales de Baranamtara. Ofrendas en Nippur.
+> Años 4 y 5 = La guerra con Umma se agrava.
+> Hacia el año 7 = Firma como rey de Girsu.
+> Final = Lugalzagesi saquea los templos. No se sabe cómo murió Urukagina.
+# El mundo en que nació
+## Vivir de una ración
+Una familia corriente trabajaba para una casa grande parte del año. Recibía cebada cada mes, lana una vez al año y, si tenía suerte, un trozo de tierra. Un mal año obligaba a pedir prestado. Los intereses eran muy altos. Quien no podía devolverlo daba a un hijo o se daba a sí mismo, y trabajaba para el acreedor hasta pagar.
+!fig sumer-35
+Con el tiempo, mucha gente dejaba de ser libre. Los reyes lo sabían. Una ciudad de siervos ajenos no da soldados ni impuestos.
+## Los vecinos
+| Quién | Qué hacía entonces |
+| Umma | Preparaba el golpe final contra Lagash |
+| Uruk | Estaba en manos del mismo rey que Umma |
+| Nippur | Ciudad santa. Su reconocimiento valía mucho |
+| Acad | En el norte, a punto de aparecer |
+# De dónde viene
+## Un nombre sin padre
+No hay ninguna pista segura sobre su familia. Un monumento posterior, el Obelisco de Manishtushu, cita a un Urukagina hijo de Engilsa, y se pensó que podía ser él. Hoy se considera que era otra persona.
+La lista de gobernantes de Lagash, con los parientes que se conocen, está en el [árbol de la primera dinastía](arboles/lagash1).
+# Cómo empezó
+## De los soldados al palacio
+Si Steinkeller tiene razón, conocía bien a los hombres que nombran sus textos. Los trabajadores humildes de los conos son en parte soldados, gente que recibía un campo a cambio de servir al rey. Un comandante sabía qué pasaba cuando un superior les quitaba el burro.
+# Cómo llegó al poder
+## Lo que sabemos del cambio
+| Pista | Qué indica |
+| Lugalanda siguió vivo | No hubo una matanza |
+| Baranamtara tuvo un gran funeral | La familia anterior conservó su honor |
+| Los mismos administradores siguieron trabajando | No hubo una ruptura |
+| Insiste en que lo eligió el dios | Necesitaba justificarse |
+# Lo que hizo
+## Las medidas, una por una
+| Asunto | Lo que cambió |
+| Entierro corriente | De 7 jarras de cerveza a 3. De 420 panes a 80 |
+| Entierro en las «cañas de Enki» | De 420 panes a 240. De 7 jarras a 4 |
+| Divorcio | Se suprimen los pagos al gobernante y a su visir |
+| Barcas, rebaños y pesca | Se aparta a los jefes que se los quedaban |
+| Tierras de la familia reinante | Pasan a nombre de Ningirsu, Baba y Shulshagana |
+| Casa o burro del humilde | Nadie puede obligarle a vender ni pegarle por negarse |
+| Presos | Se vacían las cárceles |
+| Huérfanos y viudas | No se entregan al poderoso |
+El estudio detallado del texto está en [Reformas de Urukagina](reformas-de-urukagina).
+## Lo que ya se había hecho antes
+Medio siglo antes, [Enmetena](entemena) había anunciado una **amargi**, una «vuelta a la madre»: los que servían por deudas volvían a su casa. Urukagina seguía una costumbre de los buenos reyes. Lo nuevo es que diera tantos detalles.
+## Una parte menos amable
+Una de las versiones tiene unas líneas sobre las mujeres. Dice que las de antes tomaban dos hombres y que eso se ha acabado. Dice también que a la mujer que falte al respeto a un hombre se le aplastará la boca con un ladrillo. Son frases difíciles de traducir, y se discute lo que significan. Bastan para saber que aquella justicia no era para todos igual.
 !caja Se discute: ¿reformador, restaurador o político hábil?
-**Lo que se creyó.** A principios del siglo XX, Anton Deimel vio en Lagash una «ciudad-templo» en la que toda la tierra era de los dioses, y en Urukagina al rey que se la devolvió.
-**Lo que muestran las cuentas.** La casa de la mujer pasó a llamarse «casa de Baba», pero la siguió dirigiendo la reina, con la misma organización. Cambió el nombre del propietario, no la gestión.
-**Cómo se ve hoy.** Molina interpreta las medidas como un intento de ganar apoyo de sacerdotes y población en plena amenaza exterior, y de frenar el endeudamiento que quitaba la libertad a muchos. Los editores de los últimos fragmentos creen que «reformas» es un mal nombre y prefieren hablar de reajuste.
+**Hacia 1920,** Anton Deimel creyó que en Lagash toda la tierra era de los dioses y que Urukagina se la devolvió.
+**Manuel Molina (1995)** ve un intento de ganar apoyos en plena amenaza y de frenar las deudas que quitaban la libertad.
+**Los estudios de 2025** creen que «reformas» es un mal nombre y prefieren hablar de reajuste.
 !fin
-## ¿Fue original?
-No del todo. Medio siglo antes, Enmetena ya había proclamado una «vuelta a la madre» (*amargi*), la liberación de personas retenidas por deudas. Es la primera aparición conocida de esa palabra, que suele traducirse por «libertad». Urukagina se movía dentro de una tradición: el buen gobernante restablece cada cierto tiempo la justicia que el paso de los años estropea. Lo nuevo es el detalle con el que lo cuenta. El análisis de los textos corresponde a [Reformas de Urukagina](reformas-de-urukagina).
-## La guerra que perdió
-Umma llevaba generaciones disputando la frontera con Lagash. Con Lugalzagesi la disputa cambió de escala, porque él mandaba también en Uruk. Lagash fue perdiendo contactos y comercio, como muestran los archivos. Un texto roto describe combates junto a la muralla de Girsu. Cuando Urukagina deja de llamarse rey de Lagash y firma como rey de Girsu, el propio título cuenta la derrota.
-La última noticia es la lista de templos quemados. No tiene el tono de un rey triunfante: acusa, se declara inocente y deja el castigo a los dioses. La historia completa está en [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma).
-# La persona
-## Lo que se puede decir
-No hay ningún retrato seguro. Sus textos muestran a alguien preocupado por las cosas pequeñas de la vida corriente: el precio de un entierro, un asno, un pozo. También a un gobernante que sabía usar esas cosas para defenderse. Las dos lecturas no se excluyen.
-Su esposa Shasha dirigió la casa de Baba, que amplió su personal y sus actividades. Una estatua suya seguía recibiendo ofrendas siglos después, en la época de la III dinastía de Ur.
-# Su huella
+## Sus construcciones
+Levantó o reparó templos de Ningirsu y de Baba, reconstruyó el Antasura, el santuario de la frontera que después ardería, y trabajó en varios canales, uno de ellos el que llevaba a la ciudad de Nina.
+# Sus guerras y enemigos
+## Cómo se perdió la guerra
+No conocemos ninguna batalla por su nombre. El asiriólogo Aage Westenholz propuso que la guerra abierta duró unos cuatro años y que los ataques a santuarios indefensos fueron el último recurso de un enemigo que no conseguía tomar Girsu. Otros piensan que Girsu cayó también.
+La historia entera del conflicto está en [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma).
+# Cómo era
+## Sin retrato
+Ninguna estatua lleva su nombre. No sabemos nada de su aspecto.
+## Lo que se ve en sus textos
+**Se fijaba en lo pequeño.** Cuántos panes, cuántas jarras, qué burro.
+**Sabía explicarse.** «Antes» y «ahora» es una manera de contar que cualquiera entiende.
+**Creía en la justicia de los dioses,** y al final no entendió lo que habían hecho con él.
+# Las personas de su vida
+## Su casa y su ciudad
+- **Shasha.** Su esposa. Dirigió la casa de Baba, con cientos de trabajadores.
+- **[Lugalanda](lugalanda).** Su antecesor. Murió en el segundo año del nuevo reinado.
+- **Baranamtara.** La viuda de Lugalanda, enterrada con honores.
+- **[Enmetena](entemena)**, c. 2400 a. C. Había perdonado deudas antes que él.
+## Sus enemigos
+- **[Lugalzagesi](lugalzagesi)**, c. 2340 a. C. Rey de Umma y de Uruk. Saqueó sus templos.
+- **[Sargón de Acad](sargon-de-acad)**, c. 2334 a. C. Venció a Lugalzagesi y se quedó con todo.
+!nota Los documentos de Lugalanda, Enmetena y Sargón, y el del saqueo de Lagash, están todavía en preparación. Los enlaces llevan a su ficha.
+# Lo que dejó
 ## Luces y sombras
-| A su favor | En su contra |
-| Rebajó tasas y persiguió apropiaciones concretas | No tenemos pruebas de que todas las medidas se cumplieran |
-| Reconoció por escrito que los débiles necesitan protección | Mantuvo intacta la concentración de tierras, ahora a nombre de los dioses |
+| A su favor | En contra |
+| Rebajó cobros y persiguió abusos concretos | No hay pruebas de que todo se cumpliera |
+| Escribió que los débiles necesitan protección | La tierra siguió en las mismas manos, con otro nombre |
 | Resistió unos diez años a un rival más fuerte | Su reinado acabó en desastre |
-## Mito y realidad
-- **«Escribió el primer código de leyes.»** No son leyes con casos y penas, sino un relato de abusos corregidos. La colección de leyes más antigua conservada es la de [Ur-Nammu](codigo-de-ur-nammu), unos dos siglos y medio posterior.
-- **«Fue un revolucionario que derrocó a un tirano.»** Las cuentas apuntan a un relevo sin ruptura visible.
-- **«Abolió el poder de los ricos.»** El propio texto lo presenta como una restauración, no como un cambio social.
-# Cierre
-## Legado
-La protección de la viuda y del huérfano se convirtió en el lema del rey justo. Aparece en Gudea, en el prólogo de las leyes de Ur-Nammu y, siglos más tarde, en el Código de Hammurabi. No sabemos si esos reyes conocían a Urukagina. Lo que demuestran sus conos es que la idea ya estaba escrita hacia el 2350 a. C.
+## La viuda y el huérfano
+La fórmula se repetirá en los textos de Gudea, en las leyes de Ur-Nammu y en las de Hammurabi, casi seis siglos después. Proteger a la viuda y al huérfano fue, desde entonces, lo que tenía que decir un rey justo. No sabemos si alguno de ellos había oído hablar de Urukagina.
+# Leyenda y realidad
+## Lo que se cuenta y lo que hay detrás
+- **«Escribió el primer código de leyes.»** No hay casos ni penas ordenadas. El código más antiguo que se conserva es el de [Ur-Nammu](codigo-de-ur-nammu), más de dos siglos posterior.
+- **«Derrocó a un tirano.»** Las cuentas apuntan a un relevo tranquilo.
+- **«Quitó el poder a los ricos.»** Dice que restauró las costumbres antiguas, no que cambió la sociedad.
+- **«Inventó la palabra libertad.»** *Amargi* aparece antes, con Enmetena.
+# Cómo lo sabemos
+## Las pistas de su época
+- **Los textos de las reformas,** en unos catorce ejemplares rotos de al menos cinco versiones.
+- **El archivo de la casa de la mujer,** con sus tablillas de cuentas.
+- **La tablilla de los templos saqueados.**
+- **Tres fragmentos nuevos,** hallados en Girsu en 2023 y 2025.
+## Lo que es seguro
+- Que gobernó unos diez años después de Lugalanda.
+- Que denunció abusos y anunció medidas concretas.
+- Que Umma saqueó los templos de su territorio.
+## Lo que se cree, pero no está probado
+- **Que había sido jefe militar.**
+- **Que los inspectores desaparecieron gracias a él.** Las cuentas lo apoyan.
+- **Que buscaba sobre todo ganar apoyos ante la guerra.**
+## Lo que no sabemos
+- Quiénes eran sus padres.
+- Por qué dejó el poder Lugalanda.
+- Cómo murió.
 ## Dónde verlo hoy
-- **Museo del Louvre, París:** conos con el texto de las reformas (AO 3149 y AO 3278) y la tablilla del saqueo (AO 4162).
-- **Museos Arqueológicos de Estambul:** la versión sobre tablilla ovalada.
+- **Museo del Louvre, París:** conos con las reformas (AO 3149 y AO 3278) y la tablilla del saqueo (AO 4162).
+- **Museos Arqueológicos de Estambul:** la versión en tablilla ovalada.
 ## Glosario
-- **Amargi:** literalmente, «vuelta a la madre». Liberación de deudas o de servidumbre.
-- **Baba:** diosa de Girsu, esposa de Ningirsu. Su nombre se lee también Bau o Babu.
-- **É-mí:** «casa de la mujer», la gran unidad económica dirigida por la esposa del gobernante.
+- **Amargi:** «vuelta a la madre». Liberación de deudas o de servidumbre.
+- **Baba:** diosa de Girsu, esposa de Ningirsu. También se lee Bau.
+- **Ensi:** gobernante de una ciudad en nombre de su dios.
+- **Lapislázuli:** piedra azul muy valiosa, traída del actual Afganistán.
 - **Siclo:** unidad de peso de unos 8 gramos, usada para la plata.
-## Documentos relacionados
-[Primera dinastía de Lagash](primera-dinastia-de-lagash) · [Lagash](lagash) · [Lugalzagesi](lugalzagesi) · [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma) · [Reformas de Urukagina](reformas-de-urukagina) · [Código de Ur-Nammu](codigo-de-ur-nammu) · [Árbol de la I dinastía de Lagash](arboles/lagash1)
+- **Visir:** el principal ayudante de un gobernante.
 ## Fuentes
 **Consultadas para este documento**
 - Molina, M. «Las “Reformas” de Urukagina». Universidad de Murcia, 1995.
 - Maiocchi, M., Husain y Rey, S. «Three New IriKAgina “Reform” Fragments from Girsu». *Archiv Orientální* 93, 2025, pp. 469-484.
 - Cooper, J. S. *Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict*. Undena, 1983.
 - Sallaberger, W. y Schrakamp, I. (eds.). *History & Philology*. ARCANE 3. Brepols, 2015.
-- Texto de las reformas: CDLI, P431154 (RIME 1.09.09.01).
-- Wikipedia en inglés, «Urukagina», «Lugalanda», «Baranamtarra» y «Entemena», para datos de familia, comercio y números de inventario.
+- Texto de las reformas: CDLI, P431154. Lista de los templos saqueados: CDLI, P431158.
+- Wikipedia en inglés: «Urukagina», «Lugalanda», «Baranamtarra» y «Entemena».
 **Citadas a través de las anteriores**
+- Schrakamp, I. y Zólyomi, G., 2025, sobre los inspectores en los conos y en los archivos.
 - Steinkeller, P. «Urukagina's Rise to Power», 2022.
+- Westenholz, A., 1977, sobre la guerra con Lugalzagesi.
 - Frayne, D. *Presargonic Period (2700–2350 BC)*. RIME 1. University of Toronto Press, 2008.
 - Deimel, A. Estudios sobre la economía del templo sumerio, 1920 y 1931.
