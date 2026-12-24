@@ -47,9 +47,13 @@ El último bloque reúne las pistas de su época, lo seguro, lo discutido y lo q
 
 ## Índice de las ciudades
 
-1 Su historia contada · 2 La ciudad, en pocas palabras · 3 Dónde estaba · 4 Cómo nació · 5 Un paseo por la ciudad · 6 Su dios y sus templos · 7 Quién mandaba · 8 La vida de su gente · 9 De qué vivía · 10 Su historia, etapa por etapa · 11 Sus guerras, su ejército y sus rivales · 12 Sus personajes · 13 Cómo cayó · 14 Lo que dejó · 15 Leyenda y realidad · 16 Cómo lo sabemos
+1 Su historia contada · 2 La ciudad de un vistazo · 3 Dónde estaba · 4 Cómo era por dentro · 5 Cómo vivía la gente · 6 En qué creían · 7 Quién mandaba y de qué vivía · 8 Sus personajes · 9 Lo que dejó · 10 Cómo lo sabemos
 
-En las ciudades poco conocidas, los apartados se juntan o se quitan.
+- «Su historia contada» es el bloque más largo. Cuenta seguido, por capítulos y en orden, todo lo que se sabe de la ciudad: antes de ella, cómo nació, cómo creció y quién la gobernó, su mejor momento, sus guerras, su caída y cómo la encontraron.
+- No hay escenas inventadas. Si algo no se sabe con seguridad, se escribe «esto es lo que se cree» y se explica.
+- Los bloques 2 a 10 completan la historia y no la repiten.
+- «Sus personajes» dice solo quién, cuándo y qué hizo, en una línea, con el enlace a su documento.
+- El modelo es `textos/uruk.txt`. En las ciudades poco conocidas, los apartados se juntan o se quitan.
 
 ## Reglas
 
