@@ -72,12 +72,12 @@
   "mb": 0.6
  },
  "kutha": {
-  "paginas": 11,
+  "paginas": 12,
   "mb": 0.7
  },
  "larsa": {
-  "paginas": 13,
-  "mb": 1.6
+  "paginas": 17,
+  "mb": 2.1
  },
  "sippar": {
   "paginas": 17,
@@ -105,7 +105,7 @@
  },
  "isin": {
   "paginas": 16,
-  "mb": 1.1
+  "mb": 1.4
  },
  "enmerkar": {
   "paginas": 9,
@@ -128,11 +128,11 @@
   "mb": 1.0
  },
  "marad": {
-  "paginas": 12,
-  "mb": 1.1
+  "paginas": 14,
+  "mb": 1.3
  },
  "kisurra": {
-  "paginas": 11,
+  "paginas": 13,
   "mb": 0.9
  },
  "nisaba-diosa-de-la-escritura": {
@@ -168,7 +168,7 @@
   "mb": 1.1
  },
  "akshak": {
-  "paginas": 10,
+  "paginas": 11,
   "mb": 0.6
  },
  "ningirsu-dios-de-lagash": {
