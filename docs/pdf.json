@@ -4,8 +4,8 @@
   "mb": 22.5
  },
  "lagash": {
-  "paginas": 22,
-  "mb": 1.9
+  "paginas": 26,
+  "mb": 4.7
  },
  "ur": {
   "paginas": 27,
@@ -16,8 +16,8 @@
   "mb": 4.6
  },
  "nippur": {
-  "paginas": 19,
-  "mb": 2.0
+  "paginas": 23,
+  "mb": 3.0
  },
  "eanna-el-recinto-sagrado-de-uruk": {
   "paginas": 10,
@@ -48,20 +48,20 @@
   "mb": 1.7
  },
  "shuruppak": {
-  "paginas": 20,
-  "mb": 2.1
+  "paginas": 19,
+  "mb": 2.3
  },
  "girsu": {
-  "paginas": 21,
-  "mb": 2.7
+  "paginas": 23,
+  "mb": 3.9
  },
  "umma": {
-  "paginas": 19,
-  "mb": 2.4
+  "paginas": 21,
+  "mb": 3.3
  },
  "adab": {
-  "paginas": 16,
-  "mb": 0.9
+  "paginas": 18,
+  "mb": 1.7
  },
  "ninhursag-la-diosa-madre": {
   "paginas": 8,
@@ -81,7 +81,7 @@
  },
  "sippar": {
   "paginas": 17,
-  "mb": 1.1
+  "mb": 1.3
  },
  "enki-ea-dios-de-las-aguas-y-la-sabiduria": {
   "paginas": 9,
