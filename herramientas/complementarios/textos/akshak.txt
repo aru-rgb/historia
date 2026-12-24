@@ -1,111 +1,118 @@
-resumen: Una ciudad que fue sede de la realeza y que todavía nadie ha encontrado.
+resumen: La ciudad perdida, contada con todo lo que se sabe de ella: un rey que huyó, seis nombres en una lista y un lugar que nadie encuentra.
 relacionados: sumer dinastia-de-akshak eannatum-de-lagash kish kubaba batalla-de-opis damasco-upi lugalzagesi
 ---
-# Apertura
-## Ficha rápida
-!entrada Sabemos cómo se llamaban sus reyes. Sabemos que uno, Zuzu, tuvo que huir hasta sus propias murallas. Sabemos quién la saqueó. Lo que no sabemos es dónde está. Akshak es una de las grandes ciudades perdidas de Mesopotamia.
+# Su historia contada
+## Capítulo 1. Una ciudad sin dirección
+!entrada Sabemos cómo se llamaban sus reyes, quién la venció y quién la saqueó. Lo que no sabemos es dónde está. Akshak es una de las grandes ciudades perdidas de Mesopotamia.
+Hace unos 4.500 años, la llanura entre los ríos Tigris y Éufrates, en el actual Irak, estaba repartida entre ciudades independientes. Cada una tenía su rey, su dios y sus murallas. Akshak era la del extremo norte, seguramente junto al Tigris, cerca de donde hoy está Bagdad.
+De cómo nació no sabemos nada. **Esto es lo que se cree:** creció porque estaba en un buen cruce. Allí se juntan el Tigris y uno de sus afluentes, el Diyala, y de allí salían los caminos hacia las montañas de Irán, de donde venían el metal y la piedra que faltaban en la llanura.
+Fue una ciudad conocida. La nombran tablillas de **Ebla**, en la actual Siria, a cientos de kilómetros. Y aparece en un poema sumerio, *El sueño de Dumuzi*, en el que hombres de Akshak forman parte del grupo que persigue al dios pastor. No quedan muy bien parados.
+## Capítulo 2. La derrota de Zuzu
+Hacia el 2450 a. C. tenía un rey llamado **Zuzu**. Es el único del que habla un texto de su propia época, y ese texto lo escribió su enemigo.
+El enemigo era **[Eannatum](eannatum-de-lagash)**, rey de [Lagash](lagash), una ciudad del sur, a unos doscientos cincuenta kilómetros. Había vencido a casi todos sus vecinos. En algún momento, varias ciudades del norte se unieron contra él: Kish, Mari y Akshak. Zuzu reunió a sus hombres y marchó hacia el sur.
+Le salió mal. Eannatum cuenta que lo rechazó en un lugar de su territorio llamado Antasurra y que lo persiguió hasta la misma Akshak. Allí lo aplastó. Es la versión del ganador, y puede exagerar. Pero indica algo que ningún otro texto nos dice: que Akshak era capaz de enviar un ejército muy lejos.
+!fig sumer-18 La infantería de Lagash, enemiga de Akshak, en formación cerrada.
+## Capítulo 3. Las estatuas robadas
+Akshak se recuperó de aquello, porque hacia el 2400 a. C. todavía merecía la pena atacarla. Esa vez vino **Enshakushanna**, rey de [Uruk](uruk). Venció a Kish y a Akshak y se llevó como botín las estatuas, los metales preciosos, el lapislázuli y la madera. Lo ofreció todo a Enlil, el dios más poderoso, en su templo de [Nippur](nippur).
+Lo sabemos por unos trozos de un vaso de piedra que él mismo regaló al templo. Quizá alguna de aquellas estatuas llevaba escrito el nombre de un rey de Akshak. Si apareciera, sería la primera vez que la ciudad nos habla con su propia voz.
+## Capítulo 4. Seis reyes en una lista
+La **Lista real sumeria** es un texto antiguo que enumera ciudades y reyes, como si solo una hubiera mandado cada vez. En ella le toca el turno a Akshak: seis reyes y 99 años en total, según una de las copias. El primero se llamaba Unzi, y el último, Shu-Suen.
+¿Mandó de verdad Akshak en todo Sumer durante un siglo? No. La lista pone en fila a ciudades que vivieron al mismo tiempo. Lo que sí indica es que los antiguos la recordaban como una de las importantes. Lo curioso es que falta Zuzu, el único rey del que estamos seguros.
+A uno de los seis le tocó un papel de malo. **Esto es lo que contaban** siglos después en Babilonia: en tiempos de **Puzur-Nirah** de Akshak, los oficiales del rey quitaron a unos pescadores el pescado que llevaban al templo del dios Marduk. Los pescadores llegaron luego a la taberna de una mujer, **[Kubaba](kubaba)**, y ella les dio pan y agua. Marduk castigó al rey y entregó el gobierno a la tabernera.
+La historia tiene truco. En aquella época, Babilonia no era nada y a Marduk no lo conocía casi nadie. Quien la escribió quería avisar a los reyes de su propio tiempo: cuidado con tocar lo que es del templo.
+## Capítulo 5. Un campo de batalla
+Hacia el 2340 a. C., Akshak dejó de ser independiente. Primero la dominó [Lugalzagesi](lugalzagesi) y después el imperio de **Acad**.
+Volvió a ser noticia hacia el 2200 a. C., por culpa de su situación. Los **elamitas**, llegados del actual Irán, avanzaron por allí, y el rey de Acad, Shar-kali-sharri, tuvo que luchar contra ellos en Akshak. La batalla fue tan importante que dio nombre a un año.
+## Capítulo 6. Un nombre que se borra
+Las últimas menciones son del siglo XIX a. C. Un pequeño rey, Itur-Shamash, probablemente de [Kisurra](kisurra), presumió de haber construido un templo en Akshak. Después, casi nada más.
+¿Qué le pasó? Se han propuesto tres respuestas: que la destruyeran, que se abandonara cuando el río cambió de sitio, o que siguiera viva con otro nombre. La que más se ha defendido es la tercera. En el mismo lugar, o muy cerca, había después una ciudad llamada **Upi**, la **Opis** de los griegos, donde los persas ganaron una [gran batalla](batalla-de-opis) en el 539 a. C. Si son la misma, Akshak nunca murió. Solo cambió de nombre.
+## Capítulo 7. La búsqueda
+¿Cómo se pierde una ciudad entera? Es más fácil de lo que parece. Se construía con barro, y el barro vuelve a ser tierra. Los ríos cambian de cauce y la cubren. Y encima puede crecer otra: la zona donde se busca es la de Bagdad, donde viven millones de personas.
+El primer candidato fue Tell Omar. Se excavó, y resultó ser Seleucia, una ciudad griega dos mil años más moderna. Después se han propuesto Tulul Mujaili, Tell Sinker, Tell Mohammad y otras colinas. Ninguna ha dado la prueba.
+Y la prueba sería muy pequeña. Bastaría un ladrillo. Los reyes solían grabar en ellos su nombre y el del templo que construían, y así se han identificado casi todas las demás ciudades.
+# La ciudad de un vistazo
+## Datos básicos
 : Nombre antiguo = Akshak
 : Nombre actual = Desconocido
-: Situación probable = Junto al Tigris, en la zona de Bagdad y la desembocadura del Diyala
-: Vida = Documentada desde c. 2500 a. C.
-: Reyes = Zuzu; en la Lista real, Unzi, Undalulu, Urur, Puzur-Nirah, Ishu-Il y Shu-Suen
-: Apogeo = c. 2500 – 2350 a. C.
-: Excavaciones = Ninguna segura
-: Se le recuerda por = Su guerra con Eannatum y su breve dinastía
-## En pocas palabras
-Hace unos 4.500 años, la llanura entre los ríos Tigris y Éufrates, en el actual Irak, estaba repartida entre ciudades independientes. Akshak era una de las más fuertes del extremo norte, vecina y rival de [Kish](kish).
-Se enfrentó a [Lagash](lagash), una ciudad del sur, y perdió. Aun así, la *Lista real sumeria*, un texto antiguo que enumera a los reyes del país, dice que gobernó todo Sumer durante casi un siglo. Después aparece cada vez menos en los documentos, y un día deja de aparecer.
-Nadie la ha encontrado todavía. Este documento cuenta lo poco que se sabe, cómo se sabe y por qué es tan difícil dar con una ciudad entera.
+: Situación probable = Junto al Tigris, en la zona de Bagdad
+: Vida = Documentada entre c. 2500 y c. 1850 a. C.
+: Mejor momento = c. 2500 – 2350 a. C.
+: Es famosa por = No haberse encontrado
+: Hoy = Sin localizar
 ## Línea del tiempo
-> c. 2450 a. C. = Zuzu de Akshak ataca Lagash y es vencido por Eannatum.
-> c. 2400 a. C. = Época en que la tradición sitúa su dinastía.
-> c. 2340 a. C. = Entra en la órbita de Lugalzagesi y después de Acad.
-> c. 2200 a. C. = Una batalla contra Elam en Akshak da nombre a un año de Shar-kali-sharri.
-> Siglo XIX a. C. = Últimas menciones conocidas.
-# La historia contada
-## Los pescadores y la tabernera
-!nota Es una leyenda. Procede de la llamada Crónica Weidner, un texto religioso babilonio escrito muchos siglos después. Aquí se resume; la tablilla está dañada en algunos puntos.
-Reinaba en Akshak un hombre llamado Puzur-Nirah. En aquel tiempo, unos pescadores llevaban cada día su pesca al templo de Marduk, el gran dios de Babilonia, para que no le faltara comida en la mesa.
-Un día, los oficiales del rey les quitaron el pescado.
-Los pescadores volvieron al agua, y al cabo de unos días llegaron a la taberna de una mujer que se llamaba [Kubaba](kubaba). Ella no les quitó nada. Les dio pan, les dio agua y les pidió que llevaran el pescado al templo cuanto antes.
-Marduk lo vio. Al rey que robaba a los dioses le quitó el poder. Y a la tabernera le entregó el gobierno del mundo entero.
-La historia tiene truco. En tiempos de Puzur-Nirah, Babilonia no era nada y Marduk era un dios casi desconocido. Quien la escribió vivía mucho más tarde y quería advertir a los reyes de su propia época: cuidado con tocar lo que es del templo. Akshak le servía de ejemplo porque ya era solo un nombre.
-## La historia que sí ocurrió
-Unas cuantas generaciones antes de aquel rey de leyenda hubo otro de carne y hueso. Se llamaba **Zuzu**. Reunió un ejército y marchó hacia el sur, contra Lagash, a unos doscientos kilómetros. Era una apuesta enorme.
-Al otro lado estaba Eannatum, el rey más temible de su tiempo. Zuzu perdió. Y no solo perdió: tuvo que retroceder hasta su propia ciudad, con el enemigo detrás. Lo sabemos porque Eannatum mandó escribirlo en piedra.
-Más tarde llegó desde Uruk otro rey, Enshakushanna. Venció a Kish y a Akshak, y se llevó como botín las estatuas, los metales preciosos, el lapislázuli y la madera. Lo ofreció todo a Enlil en su templo de [Nippur](nippur).
-Quizá alguna de esas estatuas tenía escrito el nombre de un rey de Akshak. Si apareciera, sería la primera vez que la ciudad nos habla con su propia voz.
-# El lugar
-## Una ciudad sin mapa
-¿Cómo se pierde una ciudad? Es más fácil de lo que parece. Se construía con barro, y el barro vuelve a ser tierra. Los ríos cambian de sitio y la cubren de limo. Y encima puede crecer otra ciudad. La zona donde se busca Akshak es la de Bagdad, donde viven millones de personas.
-!caja Se discute: ¿dónde estaba?
-**Cerca de Opis.** En listas y textos, el nombre de Akshak se relaciona con el de Upi, la Opis de los griegos. Podrían ser la misma ciudad o dos vecinas.
-**Tell Omar** fue el primer candidato. Las excavaciones mostraron allí la ciudad helenística de Seleucia.
-**Tulul Mujaili y otros montículos** entre Bagdad y el Diyala, un afluente del Tigris, se han propuesto después. Michael Astour la situó al sur de la actual Bagdad, sobre el Tigris.
-**En la región del Diyala.** Un estudio de la Universidad de Pisa que reúne las menciones más antiguas de Opis, Akshak y otras ciudades vecinas defiende esa zona, sin fijar un punto.
-**No hay ninguna inscripción hallada en el sitio** que cierre el debate.
-!fin
-Bastaría un ladrillo. Los reyes solían grabar en ellos su nombre y el del templo que construían. Así se identificaron casi todas las demás ciudades.
+> c. 2450 a. C. = Eannatum de Lagash vence a Zuzu.
+> c. 2400 a. C. = Enshakushanna de Uruk la saquea.
+> c. 2400 a. C., según la tradición = Los seis reyes de la Lista real.
+> c. 2340 a. C. = Pierde la independencia.
+> c. 2200 a. C. = Batalla entre Acad y Elam.
+> Siglo XIX a. C. = Últimas menciones.
+# Dónde estaba
+## Las propuestas
+| Lugar | Qué se sabe |
+| Tell Omar | Descartado: era Seleucia |
+| Tulul Mujaili | Al nordeste de Ctesifonte, con restos de la época |
+| Sur de Bagdad | Propuesta de Michael Astour |
+| Tell Sinker | Al noroeste de Bagdad, junto a un antiguo cauce del Tigris |
+| Región del Diyala | La defiende un estudio de la Universidad de Pisa |
 !nota El punto del mapa de HISTORIA es orientativo por este motivo.
-## Cómo lo sabemos
-Akshak se conoce solo por lo que otros escribieron de ella:
-- **Inscripciones de sus enemigos**, los reyes de Lagash y de Uruk.
-- **La *Lista real sumeria***, con seis de sus reyes.
-- **Textos administrativos** de otras ciudades.
-- **Tablillas de Ebla**, en Siria, a cientos de kilómetros, que la mencionan. Era, por tanto, una ciudad conocida lejos de casa.
-# Su historia
-## La derrota de Zuzu (c. 2450 a. C.)
-[Eannatum](eannatum-de-lagash) de Lagash cuenta que el rey de Akshak se levantó contra él. Lo rechazó y lo persiguió desde un lugar de su territorio, el Antasurra, hasta la misma Akshak. También dice haber vencido a Kish y a Mari. Es la versión del ganador, pero indica que Akshak podía enviar un ejército a doscientos kilómetros.
-!fig sumer-18 La infantería de Lagash, enemiga de Akshak, en formación cerrada.
-## Seis reyes en una lista (c. 2400 a. C., según la tradición)
-| Rey | Años según la Lista real |
+# Cómo era y cómo vivía su gente
+## Lo que podemos decir y lo que no
+**No sabemos** cómo eran sus calles, sus casas ni sus templos, ni siquiera cuál era su dios principal. **Se cree** que allí convivían hablantes de sumerio y de **acadio**, la lengua del norte, como en la vecina [Kish](kish).
+Del botín de Enshakushanna se deduce que tenía templos con estatuas y cosas de mucho valor. El **lapislázuli**, una piedra azul, venía del actual Afganistán, a más de dos mil kilómetros. No era una ciudad pobre.
+# Quién mandaba y de qué vivía
+## El gobierno
+Tuvo reyes propios hasta hacia el 2340 a. C. Estos son los de la Lista real:
+| Rey | Años según la lista |
 | Unzi | 30 |
 | Undalulu | 6 o 12 |
 | Urur | 6 |
 | Puzur-Nirah | 20 |
 | Ishu-Il | 24 |
 | Shu-Suen | 7 o 24 |
-Las cifras cambian de una copia a otra. Son mucho más verosímiles que las de los primeros reyes de la lista, a los que se atribuyen miles de años, pero casi ninguno está confirmado por documentos de su época. Zuzu, el que sí conocemos, ni siquiera aparece.
-En unas versiones, la dinastía va antes de Kubaba; en otras, después.
-## Bajo Acad (c. 2340 – 2200 a. C.)
-Dejó de ser independiente con Lugalzagesi, que unió buena parte del sur, o con Sargón, que creó el imperio de **Acad**. En el reinado de Shar-kali-sharri, uno de los últimos reyes acadios, los **elamitas**, llegados del actual Irán, alcanzaron su zona y hubo una batalla. Fue tan importante que dio nombre a un año.
-## Un nombre que se borra
-Desde el siglo XIX a. C. no se la vuelve a nombrar. ¿La destruyeron? ¿Se abandonó? ¿Cambió de nombre y siguió viva? Las tres cosas son posibles. La tercera, que se convirtiera en Opis, es la que más se ha defendido.
-# Vivir en la ciudad
-## Lo que se puede suponer
-Una ciudad en ese punto controlaba el paso entre el Tigris, el Diyala y las rutas hacia Irán, de donde venían metales y piedras que en la llanura no había. Allí debieron de cruzarse hablantes de sumerio y de **acadio**, la lengua del norte.
-Más allá de eso, cualquier descripción de sus calles o sus templos sería inventada.
-# Monumentos y cultura
-## Un vacío honrado
-No hay ningún edificio, escultura o archivo que se pueda atribuir con certeza a Akshak. Algunos objetos comprados en el mercado de antigüedades podrían venir de allí. Sin saber dónde se encontraron, no se puede demostrar.
-Es uno de los daños del saqueo. Quien desenterró esas piezas quizá estuvo de pie sobre la ciudad perdida, y no se lo dijo a nadie.
-# Cierre
-## Mito y realidad
-- **«Akshak gobernó Sumer un siglo.»** Es la idea de la Lista real, que coloca en fila ciudades que convivían.
-- **«Está bajo Bagdad.»** Es una posibilidad. Buena parte de esa zona está construida o cubierta por sedimentos.
-- **«Si no se ha encontrado, quizá no existió.»** Existió. La mencionan enemigos, vecinos y contables que no tenían motivo para inventarla.
+Las cifras cambian de una copia a otra, y casi ningún nombre está confirmado por textos de su época.
+## Los ingresos
+Se supone que vivía de sus campos y, sobre todo, del paso de mercancías entre la llanura y las montañas.
+# Sus personajes
+## Los que gobernaron
+- **Zuzu**, c. 2450 a. C. El rey que huyó de Eannatum.
+- **Puzur-Nirah**, c. 2400 a. C. El malo de la leyenda de los pescadores.
+## Los de fuera
+- **[Eannatum](eannatum-de-lagash)**, c. 2450 a. C. Rey de Lagash que la venció.
+- **[Enshakushanna](enshakushana)**, c. 2400 a. C. Rey de Uruk que la saqueó.
+- **[Kubaba](kubaba)**, c. 2400 a. C. La tabernera que, según la tradición, reinó en Kish.
+!nota El documento de Enshakushanna está todavía en preparación. El enlace lleva a su ficha. Los reyes de Akshak no tienen documento propio.
+# Lo que dejó
+## Un hueco en el mapa
+No hay ningún edificio, escultura o archivo que se pueda atribuir con certeza a Akshak. Algunos objetos comprados en el mercado de antigüedades podrían venir de allí. Quien los desenterró quizá estuvo de pie sobre la ciudad perdida, y no se lo dijo a nadie.
+Recuerda que el mapa de la Antigüedad sigue incompleto.
+# Cómo lo sabemos
+## Lo que es seguro
+- Que existió y que fue importante hacia el 2450 a. C.
+- Que tuvo un rey llamado Zuzu, vencido por Eannatum.
+- Que Enshakushanna se llevó sus tesoros.
+## Lo que se cree, pero no está probado
+- **Que se convirtiera en Opis.** Los nombres se relacionan en algunos textos.
+- **Que esté en la zona de Bagdad.** Es lo que indican casi todas las pistas.
+## Lo que no es cierto
+- **«Gobernó Sumer durante un siglo.»** Es la idea de la Lista real, no un hecho.
+- **«Si no se ha encontrado, quizá no existió.»** La mencionan enemigos, vecinos y contables que no tenían motivo para inventarla.
 ## Dónde verlo hoy
 - **Museo del Louvre, París:** inscripciones de Eannatum que mencionan a Zuzu.
 - **Museo Ashmolean, Oxford:** el Prisma de Weld-Blundell, con la lista de sus reyes.
-## Legado
-Akshak recuerda que el mapa de la Antigüedad sigue incompleto. Hay ciudades enteras esperando a que alguien encuentre un ladrillo con su nombre.
 ## Glosario
 - **Acadio:** lengua del norte de Mesopotamia, pariente del árabe y del hebreo.
-- **Diyala:** afluente oriental del Tigris.
+- **Diyala:** río que desemboca en el Tigris por el este.
 - **Elamitas:** pueblo del sudoeste del actual Irán.
-- **Lapislázuli:** piedra azul muy apreciada, traída desde el actual Afganistán.
-- **Lista real sumeria:** texto antiguo que enumera ciudades y reyes, mezclando historia y leyenda.
-- **Opis o Upi:** ciudad babilónica junto al Tigris, escenario de una batalla en el 539 a. C.
-## Documentos relacionados
-[Dinastía de Akshak](dinastia-de-akshak) · [Eannatum](eannatum-de-lagash) · [Kish](kish) · [Kubaba](kubaba) · [Civilización sumeria](sumer)
+- **Lapislázuli:** piedra azul muy apreciada.
+- **Lista real sumeria:** texto antiguo que mezcla historia y leyenda.
 ## Fuentes
 **Consultadas para este documento**
 - *Lista real sumeria* (2.1.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
-- Wikipedia en inglés, «Akshak» y «Kubaba», para las propuestas de localización y las menciones en los textos.
+- Wikipedia en inglés: «Akshak» y «Kubaba».
 - Inscripción de Enshakushanna (RIME 1.14.17.01). ETCSRI, Oracc.
 - Crónica Weidner (ABC 19). Livius.org (presentación del texto).
 - «Opis e le altre». *Studi Classici e Orientali*, Universidad de Pisa (resumen).
-!nota **Qué está contrastado.** Los reyes y sus años vienen de la Lista real, y la guerra con Lagash, de las inscripciones de Eannatum. Las propuestas de localización, las menciones de Ebla, la batalla bajo Shar-kali-sharri y las últimas noticias solo se han podido comprobar en una enciclopedia general. No existe ningún hallazgo de la propia Akshak con el que contrastarlas.
+!nota Las propuestas de localización, las menciones de Ebla y las últimas noticias solo se han podido comprobar en una enciclopedia general.
 **Citadas a través de las anteriores**
 - Astour, M. C. Estudio sobre la localización de Akshak.
 - Frayne, D. *Presargonic Period (2700–2350 BC)*. RIME 1, 2008.
