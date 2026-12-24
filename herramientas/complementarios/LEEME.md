@@ -43,6 +43,9 @@ Los personajes tienen un esquema propio, que responde a las preguntas de quien n
 
 1 Su historia contada · 2 Quién fue, en pocas palabras · 3 El mundo en que nació · 4 De dónde viene · 5 Cómo empezó · 6 Cómo llegó al poder (o a la fama) · 7 Lo que hizo · 8 Sus guerras y enemigos · 9 Cómo era · 10 Las personas de su vida · 11 Sus últimos años y su muerte · 12 Lo que dejó · 13 Leyenda y realidad · 14 Cómo lo sabemos
 
+- «Su historia contada» es el bloque más largo: toda su vida seguida, por capítulos y en orden, desde el mundo que encontró hasta lo que hicieron con su nombre. Sin escenas inventadas. Lo dudoso se cuenta como «esto es lo que contaban» o «esto es lo que se cree».
+- Los otros 13 bloques se desarrollan con datos que completan la historia, sin repetirla. El modelo es `textos/shulgi.txt`, de unas 7.500 palabras. Los personajes poco conocidos salen más cortos.
+
 El último bloque reúne las pistas de su época, lo seguro, lo discutido y lo que no se sabe, dónde verlo hoy, el glosario y las fuentes consultadas. Si de una pregunta no hay datos, se dice; no se rellena: los apartados se juntan o se quitan. Los bloques se adaptan a mujeres, héroes de leyenda y personas que no gobernaron.
 
 ## Índice de las ciudades
