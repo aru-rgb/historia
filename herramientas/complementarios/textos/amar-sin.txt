@@ -1,72 +1,266 @@
-resumen: Nueve años de campañas y ganado en el momento de mayor movimiento del reino, con una corte inquieta.
+resumen: Todo lo que se sabe de Amar-Sin, de principio a fin: el rey que salió de la nada, mantuvo el reino en lo más alto y pasó a la leyenda por morir de un zapato.
 relacionados: sumer ur iii-dinastia-de-ur shulgi shu-sin abisimti archivo-de-puzrish-dagan-drehem eridu
 ---
-# Apertura
-## Ficha rápida
-!entrada Según una crónica babilónica, murió por la «mordedura» de su propio zapato. La historia es muy posterior y casi cómica. Detrás hay un rey del que tenemos miles de documentos y del que, aun así, no sabemos ni quién era su padre.
-: Nombre = Amar-Sin o Amar-Suen, «ternero del dios Luna»
-: Época = c. 2046 – 2038 a. C.
-: Cargo = Rey de Ur y de las cuatro partes del mundo
-: Padre = Shulgi, según la Lista real. Se discute
-: Sucesor = Shu-Sin
-: Reinado = Nueve años
-: Culto = Divinizado en vida
-: Se le recuerda por = Las campañas del norte y del este y las obras de Eridu
-## En pocas palabras
-Heredó el estado de Shulgi en pleno rendimiento. Bajo su mando, Puzrish-Dagan alcanzó cifras enormes de ganado, y los ejércitos llegaron a la zona de Erbil. También hay señales de tensión: gobernadores destituidos, cambios en la guardia y sellos dedicados a su sucesor cuando él todavía reinaba.
-## Línea de su vida
-> c. 2046 a. C. = Sube al trono con un nombre nuevo.
-> Año 2 = Campaña contra Urbilum, la actual Erbil.
-> Año 5 = Se consagra una gran sacerdotisa de Inanna. Las cuentas de ganado son enormes.
-> Años 6 – 7 = Campañas contra Shashrum, Bitum-rabium y Huhnuri.
-> Año 7 = Relevo en la guardia y juramento de lealtad.
-> c. 2038 a. C. = Muere en su noveno año.
-# Su mundo
-## Una herencia difícil de igualar
-[Shulgi](shulgi) había gobernado 48 años. Casi nadie recordaba a otro rey. Su sucesor recibió provincias ordenadas, enemigos en las montañas y una familia real numerosa, con varias ramas y varias reinas.
-## Cómo lo sabemos
-Hay nombres para sus nueve años e inscripciones en ladrillos y umbrales. Y hay sobre todo cuentas: su reinado es uno de los mejor documentados de toda la Antigüedad oriental.
-# Su vida
-## Un desconocido que llega al trono
-Su nombre no aparece en ningún documento anterior a su coronación. Es probable que lo adoptara al reinar.
-!caja Se discute: ¿de quién era hijo?
-**La Lista real** lo hace hijo de Shulgi.
-**Otra propuesta** lo considera sobrino suyo, lo que explicaría las tensiones del principio y del final.
-**Otra más** hace hermanos a Amar-Sin, Shu-Sin e Ibbi-Sin.
-!fin
-## Campañas
-Los nombres de año celebran la destrucción de Urbilum, Shashrum y Huhnuri. Eran zonas de paso hacia el metal y el ganado de los Zagros. Asur, en el norte, tenía un gobernador que respondía ante él, llamado Zariqum.
+# Su historia contada
+## Capítulo 1. Cuarenta y ocho años son muchos
+!entrada Una crónica babilónica dice que murió por la mordedura de su propio zapato. Es una historia muy posterior y casi cómica. Detrás hay un rey del que tenemos miles de documentos y del que, aun así, no sabemos ni quién era su padre.
+Hacia el 2047 a. C., en el sur del actual Irak, se murió el rey. No había pasado nada parecido en mucho tiempo.
+**[Shulgi](shulgi)** llevaba 48 años en el trono de [Ur](ur). Casi nadie vivo recordaba a otro. Había convertido un puñado de ciudades en un estado que lo apuntaba todo, había hecho la guerra en las montañas del este durante media vida y se había declarado dios. En las escuelas, los niños aprendían a escribir copiando poemas sobre lo bueno que era.
+Ahora ese dios estaba muerto. Dos de sus esposas desaparecieron de los documentos casi a la vez que él. No sabemos si fue una enfermedad, una casualidad o algo peor.
+Dejaba más de treinta hijos de varias mujeres. Muchos eran generales, con soldados a sus órdenes. Y en un palacio con tantos hijos, tantas madres y tantos soldados, la pregunta de quién iba a ser el siguiente no era tranquila.
+## Capítulo 2. El rey que nadie había visto
+El siguiente se llamó **Amar-Sin**. Y aquí empieza el misterio.
+De los últimos años de Shulgi se conservan miles de tablillas de cuentas. En ellas aparecen los príncipes, las princesas, sus regalos, sus ovejas y hasta sus cocineros. El nombre de Amar-Sin no aparece. Ni una vez. Es como si el heredero del hombre más vigilado del mundo hubiera llegado de otro planeta.
+Hay varias explicaciones. La más sencilla es que se llamara de otra manera. *Amar-Sin* quiere decir «ternero del dios Luna», un nombre perfecto para un rey de Ur, la ciudad de la Luna, y muchos piensan que lo eligió al ser coronado. En ese caso, quizá lo hayamos leído cien veces con su nombre de antes sin saber que era él.
+Otra explicación es que estuviera lejos o apartado, y que no fuera el candidato previsto.
+La **Lista real**, un texto antiguo que ordena a los reyes de Sumer, dice que era hijo de Shulgi. Algunos investigadores creen que era sobrino suyo. Otros, que él y los dos reyes que vinieron después eran hermanos. Ninguna versión se ha podido demostrar, y las tres dicen lo mismo por debajo: aquella familia tenía varias ramas, y alguna se había quedado mirando.
+!fig sumer-12 Un rey de Ur. La imagen representa a Ur-Nammu, el fundador de la familia. De Amar-Sin no se conserva ningún retrato.
+## Capítulo 3. Un trono para el dios que da los tronos
+Un rey nuevo tenía que hacer dos cosas: convencer a los dioses y convencer a los soldados. Amar-Sin empezó por los dos a la vez.
+En aquella época los años no tenían número. Se llamaban por un hecho importante, que elegía la corte. Su segundo año recuerda una guerra. El tercero, un regalo: un trono magnífico para **[Enlil](enlil-senor-del-viento)**.
+Enlil era el dios de [Nippur](nippur), y según los sumerios era él quien repartía la realeza. Regalarle el asiento al dios que decide quién se sienta en los tronos era una manera bastante clara de pedir que no cambiara de opinión.
+!fig sumer-73
+También siguió la costumbre más atrevida de Shulgi. Escribió su nombre con una estrella delante, el signo que se ponía a los dioses. Tuvo estatuas que recibían comida y que se bañaban en ciertas fiestas, como las de las divinidades. En Nippur, dentro del templo de Enlil, había una que se llamaba «Amar-Sin en el templo de Enlil». Otra tenía un nombre todavía mayor: «el rey instalado en las cuatro partes del mundo».
+## Capítulo 4. Hacia Erbil
+La guerra del segundo año fue contra **Urbilum**. Es la actual **Erbil**, en el norte de Irak, una ciudad que nunca ha dejado de estar habitada.
+No era un capricho. Al este y al norte de la llanura están los montes **Zagros**. De sus valles y de los países que había detrás llegaban el metal, la madera, las piedras y mucho ganado. De allí habían bajado también, un siglo antes, los pueblos que habían arruinado el país. Shulgi había peleado por esos pasos durante más de veinte años, y había destruido algunas ciudades tres, cuatro y hasta nueve veces.
+Su sucesor heredó aquella guerra como quien hereda una casa con goteras. En el año 6 destruyó **Shashrum**, y el nombre oficial reconoce que era la segunda vez. En el 7, **Bitum-rabium**, **Jabru** y **Huhnuri**, que estaba en el sudoeste del actual Irán.
+Se ganaba siempre, según los nombres de los años. Pero nunca se terminaba.
 !fig sumer-mapa-ur3
-## Setenta mil ovejas
-En su quinto año, la oficina de Puzrish-Dagan anotó unas 70.000 ovejas y cabras, 5.700 vacas, 750 équidos y 900 animales salvajes, sobre todo gacelas. Iban a los templos, a la mesa del rey, a los soldados y a los mensajeros. Pocas cifras dan mejor idea de lo que movía el reino.
-## Problemas en la corte
-Varios gobernadores fueron apartados a mitad de su reinado, y algunos volvieron al cargo cuando murió. En el año 7 la guardia real fue sustituida, y los funcionarios juraron lealtad en un banquete en Ur. En los últimos tiempos hay sellos dedicados a Shu-Sin como si ya fuera rey. Se ha visto detrás una lucha por la sucesión, un reinado compartido o una costumbre administrativa que aún no entendemos. Con Shu-Sin e Ibbi-Sin ocurre algo parecido. Si hubo un asesinato, los textos no lo dicen.
-# La persona
-## Entre dioses y ladrillos
-Como Shulgi, escribió su nombre con el signo divino. Trabajó en el santuario de Enki en [Eridu](eridu), cuyo zigurat quedó sin terminar. Un ladrillo suyo en Ur anuncia que hizo una estatua de sí mismo y la llamó «Amar-Sin es el amado de Ur».
-# Su huella
-## Una mala fama tardía
-La llamada Crónica Weidner, escrita muchos siglos después, le reprocha haber cambiado las ofrendas de una fiesta en Babilonia, y cuenta la muerte por el zapato. Algunos estudiosos han pensado en una infección en el pie. Es solo una conjetura: la crónica castiga a los reyes que no honraron a Marduk, un dios que en tiempos de Amar-Sin apenas contaba.
-## Mito y realidad
-- **«Fue un rey débil.»** Sus cuentas y campañas indican lo contrario.
-- **«Lo mató su zapato.»** Es una leyenda con intención moral.
-# Cierre
-## Legado
-Mantuvo el estado en su punto más alto. También se adivinan en su tiempo las grietas que después lo romperían: rivalidad dentro de la familia, provincias con intereses propios y fronteras que exigían guerra constante.
+## Capítulo 5. Los que venían a comer
+Con los países más lejanos se prefería hablar. **Marhashi**, en el actual Irán, a más de mil kilómetros, era un aliado desde que Shulgi había casado allí a una hija. Sus embajadores aparecen una y otra vez en las tablillas de Ur, porque a un embajador había que darle de comer, y en aquel estado toda comida dejaba un recibo.
+En el norte, la ciudad de **Asur** no era todavía la capital de nada. Tenía un gobernador llamado **Zariqum**, y una inscripción suya dedica un templo a una diosa por la vida de Amar-Sin. Mil años después, los reyes de Asur dominarían medio Oriente Próximo. En aquel momento, su ciudad ponía el nombre de otro en la puerta.
+Así se veía el mundo desde el palacio de Ur. Provincias que pagaban por turno. Un cinturón de tierras sometidas que mandaban animales. Y más allá, reyes con los que convenía llevarse bien.
+## Capítulo 6. Setenta mil ovejas
+A unos diez kilómetros de Nippur había un lugar que Shulgi había fundado al final de su vida, **[Puzrish-Dagan](archivo-de-puzrish-dagan-drehem)**. Era el centro del ganado del estado. Con Amar-Sin funcionó como nunca.
+Tenemos las cuentas de su quinto año. Entraron unas 70.000 ovejas y cabras, 5.700 vacas y bueyes, 750 burros y animales parecidos, y unos 900 animales salvajes, sobre todo gacelas. Son más de doscientos animales cada día, contados uno a uno, al entrar y al salir.
+Iban a los altares de los dioses, a la mesa del rey, a los soldados, a los mensajeros y a los invitados. De cada animal muerto se apuntaba también la piel.
+!fig sumer-34
+Detrás de cada una de esas líneas hay un escriba con una caña en la mano y un trozo de barro húmedo. No sabía que estaba haciendo historia. Solo no quería que le faltara una oveja al final del mes. Por ese miedo conocemos el año 5 de Amar-Sin mejor que muchos años de reyes mil veces más famosos.
+## Capítulo 7. Las mujeres de los dioses
+Tres de sus nueve años llevan el nombre de una persona, y nunca es él. Son los nombres de la gente que nombró para servir a los dioses.
+En el año 4 fue elegida **Enmahgalanna**, gran sacerdotisa de **[Nanna](nanna-sin-dios-de-la-luna)**, la Luna. No la escogió el rey, según decía la fórmula oficial. La escogió el dios, y su voluntad se leía en las entrañas de una oveja. En el año 5 hubo un nuevo gran sacerdote para la diosa [Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra) en [Uruk](uruk).
+Aquellas mujeres vivían en una casa propia, el **gipar**, y eran en los ritos la esposa del dios. Solían ser de la familia real. Tenían tierras, sirvientes y archivos. Dos siglos antes, una de ellas, [Enheduanna](enheduanna), había escrito himnos que todavía se leen.
+!fig sumer-40 Enheduanna, gran sacerdotisa de la Luna en Ur dos siglos antes. Enmahgalanna ocupó el mismo cargo.
+Cerca de Ur, en un lugar llamado **Karzida**, la Luna tenía otro santuario. Una inscripción del rey cuenta que allí nunca había habido una casa para la sacerdotisa, ni había vivido ninguna, y que él la construyó y puso en ella a la suya, **En-aga-zi-ana**. A cambio pedía al dios una sola cosa: que le alargara la vida. En el último año de su reinado se nombró a otra. Su nombre oficial metía el del rey dentro. Venía a decir «la sacerdotisa a la que ama el Amar-Sin de Nanna». Se podía servir a la Luna y hacer propaganda del rey a la vez.
+## Capítulo 8. El templo que no quería levantarse
+El lugar donde más se empeñó fue **[Eridu](eridu)**.
+Eridu era, según los sumerios, la primera ciudad del mundo. Allí vivía **[Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria)**, el dios de la sabiduría y del agua dulce que hay debajo de la tierra. Pero la ciudad se estaba quedando sin gente. El agua se había ido alejando y la arena se acercaba. Quedaban el dios y sus sacerdotes.
+!fig sumer-58
+Los ladrillos con el nombre de Amar-Sin aparecen allí por todas partes. Reanudó la gran torre escalonada que había empezado [Ur-Nammu](ur-nammu), y en el año 8 instaló a un nuevo gran sacerdote de Enki. La torre, según parece, no llegó a terminarse nunca.
+De aquello se guardó memoria, y no fue amable. **Esto es lo que cuenta** un poema sumerio del que solo quedan trozos.
+El templo de Enki está en ruinas, y el rey no lo levanta. El primer año renuncia a los poderes sagrados de la realeza. El segundo se quita la ropa de rey y se viste de luto. El tercero, el templo le da una señal, y él no la entiende. El cuarto, un sabio le aconseja, y sigue sin encontrar los planos. El quinto, el santuario sufre daños. El sexto busca el proyecto divino y no lo halla. El séptimo, Enki en persona le habla de una casa que todavía no existe.
+El octavo año empieza a construir. El noveno, termina.
+Es una historia extraña y triste: un rey que pregunta año tras año qué debe hacer y al que el dios no acaba de contestar. Otro trozo dice que leyó las entrañas de un animal para saber si podía empezar, y que la respuesta no hablaba de ninguna obra. No sabemos cuánto hay de verdad. Quizá alguien quiso explicar así por qué la torre de Eridu se quedó a medias.
+!fig sumer-38
+## Capítulo 9. Los gobernadores desaparecen
+Hacia la mitad del reinado, en las tablillas empieza a pasar algo.
+Las provincias llevaban generaciones en manos de las mismas familias. El gobernador era del lugar, su padre había sido gobernador y su hijo esperaba serlo. La gente los conocía y los obedecía. Al rey le convenía, porque el país funcionaba. Y a la vez le inquietaba, porque aquellos hombres tenían seguidores que no eran suyos.
+En el año 4 murió el gobernador de [Girsu](girsu), la provincia más rica, y no le siguió nadie de su casa. En el año 7 cambió casi todo. En Nippur, la familia que llevaba décadas en el cargo fue sustituida por gente de fuera. En Irisagrig, el gobernador fue apartado y su puesto pasó a otro, luego a otro y luego otra vez al anterior. En Kazallu y en Babilonia, lo mismo.
+Un gobernador que cae es una noticia. Media docena en unos meses es otra cosa. Alguien tenía miedo de alguien.
+## Capítulo 10. Un banquete con juramento
+Por entonces cambió también la guardia. En los documentos, los soldados que protegían al rey se llamaban de una manera. Hacia el año 6 o 7, esa palabra casi desaparece y ocupa su lugar otra: los **gardu** de Amar-Sin. Eran tropas con su nombre puesto.
+En el décimo mes del año 7, una tablilla recoge algo que no se conoce en ningún otro momento de la historia de aquel reino. Los generales fueron llamados a Ur. Hubo un banquete. Y hubo un juramento de lealtad.
+No tenemos el menú ni las palabras. Solo el recibo de lo que se gastó. Pero hay cosas que se entienden sin explicación. A nadie se le pide que jure lo que se da por hecho.
+!fig sumer-33 Un banquete en Ur, varios siglos antes. Comer y beber con el rey era también una forma de comprometerse con él.
+## Capítulo 11. Los sellos del otro
+Para firmar se usaba un **sello**, un cilindro pequeño de piedra que se hacía rodar sobre el barro. El de un funcionario importante llevaba el nombre del rey al que servía. Cambiar de sello era cambiar de señor.
+Los investigadores han encontrado algo que no debería existir. Tablillas con fecha del reinado de Amar-Sin, selladas por hombres que en su sello se declaran servidores de **[Shu-Sin](shu-sin)**, «rey poderoso, rey de Ur».
+Shu-Sin era el siguiente. Todavía no reinaba. Algunas de esas tablillas son de los meses posteriores a la muerte de Amar-Sin, cuando el año aún llevaba su nombre, y esas no tienen misterio. Pero al menos cinco son de cuando estaba vivo.
+**Esto es lo que se cree.** Unos piensan en una conspiración: parte de la corte había elegido ya a otro y lo decía con el sello. Otros imaginaron que los dos reinaron juntos los últimos años, y hoy esa idea convence poco. Otros recuerdan que esas cosas aparecen también en los reinados siguientes, y sospechan que no entendemos bien cómo se fechaban o se guardaban aquellos documentos.
+Lo que ocurrió después da que pensar. En el año 9, la guardia antigua volvió a su sitio y los gardu desaparecieron. Al gobernador de Irisagrig le devolvieron el cargo. Con el rey siguiente, las familias apartadas regresaron.
+## Capítulo 12. El noveno año
+Hacia el 2038 a. C., en su noveno año, Amar-Sin murió. Por las cuentas de los funerales se calcula que fue hacia el noveno día del segundo mes.
+Eso es todo. No hay relato, ni causa, ni un poema como el que se escribió para Ur-Nammu. No sabemos qué edad tenía. No sabemos si fue una enfermedad, una herida o la gente de los sellos. Si alguien lo mató, no iba a dejarlo por escrito, y quienes sospechan de su sucesor reconocen que solo tienen indicios.
+En Ur, junto al palacio de Shulgi, hay unas grandes cámaras subterráneas con techo de bóveda. Encima se levantaba un edificio donde se llevaba comida a los muertos. Shulgi había construido la parte principal. Los ladrillos de dos ampliaciones llevan el nombre de Amar-Sin. Lo más probable es que descansara allí, al lado del hombre al que había sucedido y que quizá era su padre.
+Cuando los arqueólogos llegaron, hacia 1930, no quedaba nadie dentro. Las habían saqueado hacía cuatro mil años.
+## Capítulo 13. El zapato
+Sus estatuas siguieron recibiendo ofrendas con los dos reyes siguientes. Después cayó Ur, y Amar-Sin se convirtió en un personaje de cuento.
+Más de mil años más tarde, los sacerdotes de Babilonia escribieron la **Crónica Weidner**, que repasa a los reyes antiguos y les pone nota. El criterio es muy simple: a los que trataron bien al dios **Marduk** les fue bien, y a los demás, no. De Amar-Sin dice que cambió las ofrendas de bueyes y ovejas de la gran fiesta de Año Nuevo en el templo de Babilonia. Y sigue así: le habían anunciado que moriría corneado por un buey, y murió por la mordedura de su zapato.
+Es un chiste con moraleja. El rey que se guarda de los bueyes y no mira dónde pone el pie. En sumerio y en acadio, además, los nombres se prestaban al juego, porque el suyo llevaba dentro un ternero.
+La frase ha hecho trabajar a los estudiosos. ¿Una infección en el pie? ¿Un escorpión dentro del zapato? Es posible, porque en Irak hay escorpiones y la gente sensata sacude el calzado. Pero la crónica se escribió muchísimo después, para castigar a un rey que no honró a un dios del que, en su época, casi nadie hablaba.
+## Capítulo 14. El hombre al que llamaron Bur-Sin
+Hace algo más de un siglo, cuando se volvió a leer su nombre, se leyó mal. Los primeros libros lo llaman **Bur-Sin**. Todavía hay cajones de museo con esa etiqueta.
+En Ur apareció una piedra en la que el rey hablaba. Contaba que había hecho una estatua de sí mismo, llamada «Amar-Sin es el amado de Ur», y maldecía a quien la quitara de su sitio o arrancara su pedestal.
+La estatua no está. Queda la maldición.
+# Quién fue, en pocas palabras
+## En un minuto
+Amar-Sin fue el tercer rey de la [tercera dinastía de Ur](iii-dinastia-de-ur). Reinó nueve años, hace algo más de cuatro mil, sobre el sur del actual Irak y una franja de tierras del norte y del este. Mantuvo el estado que había construido [Shulgi](shulgi) en su mejor momento. A la vez, los documentos dejan ver una corte llena de desconfianza. No sabemos de dónde salió ni cómo murió.
+## Ficha rápida
+: Nombre = Amar-Sin o Amar-Suen, «ternero del dios Luna»; en libros antiguos, Bur-Sin
+: Reinado = c. 2046 – 2038 a. C., nueve años
+: Capital = Ur
+: Padre = Shulgi, según la Lista real; se discute
+: Esposa = Quizá Abi-simti; se discute
+: Sucesor = Shu-Sin
+: Culto = Adorado como dios en vida
+: Es famoso por = Las cuentas de su reinado, sus obras en Eridu y la leyenda del zapato
+## Por qué importa
+- **Su reinado es de los mejor documentados de la Antigüedad.** Para muchos meses se sabe qué animales entraron y salieron de los corrales del estado.
+- **Muestra el reino en su punto más alto,** antes de que empezara a fallar.
+- **Enseña cómo se rompen los estados por dentro:** gobernadores que caen, guardias que cambian y juramentos.
+## Línea de su vida
+> c. 2046 a. C. = Sube al trono con un nombre que no aparece antes.
+> Año 2 = Destruye Urbilum, la actual Erbil.
+> Año 3 = Regala un trono al dios Enlil.
+> Año 4 = Enmahgalanna, gran sacerdotisa de la Luna.
+> Año 5 = Las cuentas de las setenta mil ovejas.
+> Año 6 = Destruye Shashrum por segunda vez.
+> Año 7 = Huhnuri. Caen varios gobernadores. Juramento en Ur.
+> Año 8 = Nuevo gran sacerdote de Enki en Eridu.
+> c. 2038 a. C. = Muere en su noveno año.
+# El mundo en que nació
+## Un reino que funcionaba como una máquina
+Había unas veinte provincias. Cada una ponía cereal, ganado, cañas o trabajo durante una parte del año, y después le tocaba a la siguiente. A ese turno se le llamaba **bala**. En cada provincia mandaban un gobernador, casi siempre de una familia del lugar, y un general, casi siempre enviado por el rey.
+Todo se medía con las mismas pesas y se apuntaba en barro. Miles de mujeres tejían en talleres del estado a cambio de cebada y lana. Miles de hombres segaban, remaban y limpiaban canales.
+!fig sumer-36
+## Los vecinos
+| Quién | Qué relación tenía con él |
+| Urbilum y Shashrum | Norte. Atacados y destruidos |
+| Huhnuri | Sudoeste de Irán. Atacada en el año 7 |
+| Marhashi | Más al este. Aliado lejano |
+| Asur | Norte. Tenía un gobernador que le obedecía |
+| Los amorreos | Pastores del oeste. Todavía no eran una amenaza grave |
+# De dónde viene
+## Las tres versiones de su familia
+| Versión | En qué se apoya |
+| Hijo de Shulgi | Lo dice la Lista real, escrita después |
+| Sobrino de Shulgi | Explicaría que no aparezca antes y que lo discutieran |
+| Hermano de Shu-Sin y de Ibbi-Sin | Un poema llama a Shu-Sin «hijo de Shulgi» |
+Las versiones no se excluyen del todo. Si él y Shu-Sin eran hijos de Shulgi, eran hermanos, y entonces la Lista real se equivoca al presentar a Shu-Sin como hijo suyo.
+## Su madre
+No se conoce. Se ha propuesto a **Taram-Uram**, la princesa de Mari que fue la primera esposa de Shulgi, según se cree.
+## Qué quería decir su nombre
+*Amar* es ternero. *Sin* o *Suen* es el nombre acadio de la Luna. La luna nueva, en Irak, se ve tumbada, como unos cuernos, y los poetas la comparaban con un toro joven. Llamarse así era presentarse como el cachorro del dios de la ciudad.
+!fig sumer-74
+# Cómo empezó
+## Lo que no se sabe de su juventud
+Todo: dónde se crió, qué cargos tuvo, si había mandado tropas. En el reino de Ur, los príncipes solían pasar por el ejército o por el gobierno de una ciudad. **Se cree** que él también, con otro nombre.
+# Cómo llegó al poder
+## Una sucesión poco clara
+Tres detalles no encajan con una herencia tranquila. Shulgi y dos de sus esposas mueren casi a la vez. El heredero es alguien a quien los documentos no nombran. Y varios años después sigue pidiendo juramentos.
+Por separado, cada cosa tiene una explicación inocente. Juntas han hecho pensar que hubo pelea. Nadie ha encontrado la prueba.
+# Lo que hizo
+## Su reinado contado por los años
+| Año | Qué recordaba |
+| 1 | Amar-Sin es rey |
+| 2 | Destruyó Urbilum |
+| 3 | Un trono magnífico para Enlil |
+| 4 | Enmahgalanna, gran sacerdotisa de Nanna |
+| 5 | Un gran sacerdote de Inanna en Uruk |
+| 6 | Destruyó Shashrum por segunda vez |
+| 7 | Destruyó Bitum-rabium, Jabru y Huhnuri |
+| 8 | Un gran sacerdote de Enki en Eridu |
+| 9 | Una gran sacerdotisa de la Luna en Karzida |
+Son cinco nombramientos y regalos para los dioses y tres guerras. Ese era el retrato que quería dejar.
+## Sus obras
+- **Eridu.** Continuó la gran torre y el recinto de Enki.
+- **Ur.** Amplió el edificio de las tumbas reales, colocó umbrales y ladrillos con su nombre en el recinto de la Luna y trabajó en la casa de la gran sacerdotisa.
+- **Karzida.** Una casa para la sacerdotisa, que no existía.
+- **Nippur.** El trono de Enlil y una estatua suya en el templo.
+## Cómo era un año de cuentas
+| Animal | Cuántos entraron en el año 5 |
+| Ovejas y cabras | Unas 70.000 |
+| Vacas y bueyes | Unos 5.700 |
+| Burros y animales parecidos | Unos 750 |
+| Animales salvajes, casi todos gacelas | Unos 900 |
+# Sus guerras y enemigos
+## Las tres campañas
+| Año | Contra quién y dónde |
+| 2 | Urbilum, la actual Erbil, en el norte de Irak |
+| 6 | Shashrum y Shurudhum, en las montañas del nordeste |
+| 7 | Bitum-rabium, Jabru y Huhnuri, en el actual Irán |
+No conocemos el tamaño de sus ejércitos ni las bajas. Tampoco está claro si iba él en persona. En los países vencidos, los que sobrevivían pasaban a pagar un tributo en animales, que acababa en los corrales de Puzrish-Dagan.
+!fig sumer-22
+## El enemigo de dentro
+Los nombres de los años hablan de Irán. Las tablillas hacen pensar que el peligro estaba más cerca, entre los generales, los gobernadores y la propia familia. El investigador Lance Allred, que ha estudiado los cambios de gobernadores, cree que Amar-Sin tuvo problemas graves al final de su reinado y que el origen más probable fue Shu-Sin. Él mismo avisa de que es una suposición a partir de indicios.
+# Cómo era
+## Lo que se puede decir
+No hay himnos que presuman de sus carreras ni de sus cacerías, como los de Shulgi. O no se escribieron, o no gustaron a los maestros que decidían qué se copiaba.
+**Era devoto, o quería parecerlo.** Dedica más años a los dioses que a las guerras.
+**Desconfiaba.** Lo dicen los relevos y el juramento. No sabemos si tenía razón.
+**Le importaba su nombre.** Lo dio a estatuas, a sacerdotisas y a una guardia.
+# Las personas de su vida
+## Familia y corte
+- **[Shulgi](shulgi)**, c. 2094 – 2047 a. C. El rey anterior. Quizá su padre y quizá su tío.
+- **[Abi-simti](abisimti).** La reina madre del reinado siguiente. Se discute si había sido esposa de Shulgi o de Amar-Sin.
+- **[Shu-Sin](shu-sin)**, c. 2037 – 2029 a. C. Su sucesor. Hijo suyo según la Lista real, y hermano según muchos investigadores.
+- **[Arad-Nanna](arad-nanna).** El gran visir, una especie de primer ministro. Sirvió a los tres reyes.
+- **Enmahgalanna**, desde el año 4. Gran sacerdotisa de la Luna en Ur.
+- **Zariqum.** Gobernador de Asur.
+- **Ur-Mes de Irisagrig.** Gobernador apartado en el año 7 y repuesto en el 9.
+!nota Los documentos de Abi-simti, Arad-Nanna, Enheduanna y el archivo de Puzrish-Dagan están todavía en preparación. Los enlaces llevan a su ficha.
+# Sus últimos años y su muerte
+## Qué señales hay
+| Señal | Cuándo |
+| Cambian gobernadores en varias provincias | Sobre todo en el año 7 |
+| Una guardia nueva, los gardu | Años 6 o 7 a 9 |
+| Banquete y juramento de los generales en Ur | Décimo mes del año 7 |
+| Sellos dedicados a Shu-Sin | Últimos años |
+| Vuelve la guardia antigua | Año 9 |
+## Qué explican y qué no
+!caja Se discute: ¿lo derribaron?
+**Sí, o lo intentaron.** Shu-Sin preparó su llegada mientras él vivía, y por eso devolvió el cargo a los que Amar-Sin había echado.
+**No necesariamente.** Los sellos pueden deberse a alguna costumbre de oficina que no entendemos. Con Shu-Sin e Ibbi-Sin ocurre algo parecido.
+!fin
+La fecha se calcula por las ofrendas: hacia el noveno día del segundo mes de su año 9. La causa de la muerte no consta en ningún documento de la época.
+# Lo que dejó
+## Un reino entero, con grietas
+A su muerte, las provincias pagaban y las fronteras aguantaban. [Shu-Sin](shu-sin) recibió un estado que seguía siendo el más poderoso de su mundo. Pero ya se veían los problemas que lo romperían unos treinta años después, con [Ibbi-Sin](ibbi-sin): una familia dividida, provincias con intereses propios y una frontera que solo se sostenía a base de campañas.
+## Luces y sombras
+| A su favor | En contra |
+| Mantuvo en marcha un sistema muy complicado | No arregló lo que lo hacía frágil |
+| Cuidó santuarios antiguos, como el de Eridu | La gran obra se quedó sin acabar |
+| Nueve años sin perder territorio | Ciudades destruidas una y otra vez |
+# Leyenda y realidad
+## Lo que se cuenta y lo que hay detrás
+- **«Lo mató su zapato.»** Lo dice una crónica de más de mil años después, con intención de moraleja.
+- **«Fue un rey débil.»** Las cuentas y las campañas dicen lo contrario.
+- **«Tardó siete años en atreverse a construir.»** Es lo que cuenta un poema. Sus ladrillos están en Eridu.
+- **«Ofendió al dios de Babilonia.»** En su tiempo, Babilonia era una ciudad de provincias.
+- **«Lo asesinó Shu-Sin.»** Es una sospecha moderna. No hay prueba.
+# Cómo lo sabemos
+## Las pistas de su época
+- **Los nombres de sus nueve años.**
+- **Miles de tablillas de cuentas,** sobre todo de Puzrish-Dagan, [Umma](umma) y Girsu.
+- **Ladrillos, umbrales y estatuas** con su nombre, de Ur, Eridu y Nippur.
+- **Los sellos de los funcionarios,** que dicen a quién servía cada uno.
+- **Un poema roto** sobre el templo de Enki, en copias posteriores.
+## Lo que es seguro
+- Que reinó nueve años después de Shulgi y antes de Shu-Sin.
+- Que fue adorado en vida.
+- Que hizo al menos tres campañas y obras en Ur y Eridu.
+- Que hacia el año 7 hubo un relevo grande de gobernadores.
+## Lo que se cree, pero no está probado
+- **Que era hijo de Shulgi.**
+- **Que cambió de nombre al ser coronado.**
+- **Que Shu-Sin conspiró contra él.**
+- **Que lo enterraron en Ur,** junto a Shulgi.
+## Lo que no sabemos
+- Qué hizo antes de ser rey.
+- Quién fue su madre.
+- Cómo murió y a qué edad.
 ## Dónde verlo hoy
-- **Museo Británico, Londres:** ladrillos con su nombre procedentes de Ur y Eridu.
-- **Ur, Irak:** restos de los mausoleos reales y del recinto de la gran sacerdotisa.
+- **Museo Británico, Londres:** ladrillos con su nombre, de Ur y de Eridu.
+- **Museo Metropolitano, Nueva York:** tablillas de cuentas de su reinado.
+- **Ur, Irak:** las tumbas reales y los restos de la casa de la gran sacerdotisa.
 ## Glosario
-- **Équido:** animal de la familia del asno y el caballo.
-- **Mausoleo:** edificio funerario.
+- **Bala:** turno de aportaciones de las provincias.
+- **Gardu:** soldados de la guardia de Amar-Sin.
+- **Gipar:** residencia de la gran sacerdotisa de la Luna.
+- **Gran sacerdotisa:** mujer con el cargo religioso más alto de un templo, elegida por el dios según se creía.
+- **Lista real sumeria:** texto antiguo que ordena a los reyes por ciudades.
 - **Nombre de trono:** el que adopta un rey al empezar a reinar.
-## Documentos relacionados
-[III dinastía de Ur](iii-dinastia-de-ur) · [Shulgi](shulgi) · [Shu-Sin](shu-sin) · [Ur](ur) · [Civilización sumeria](sumer)
+- **Sello:** cilindro de piedra que se hacía rodar sobre el barro para firmar.
+- **Zagros:** cordillera entre Irak e Irán.
 ## Fuentes
 **Consultadas para este documento**
-- Wikipedia en inglés, «Amar-Sin» y «Puzrish-Dagan», para los nombres de año, las cifras de ganado y los indicios de crisis.
+- *Amar-Suena y el templo de Enki* (2.4.3.1) y *Canción de amor de Shu-Suen* A (2.4.4.1). The Electronic Text Corpus of Sumerian Literature (ETCSL), Universidad de Oxford.
+- *Lista real sumeria* (2.1.1). ETCSL.
+- Nombres de año de Amar-Sin e inscripciones de Karzida (P432271 y P432272). Cuneiform Digital Library Initiative.
+- Allred, L. «The Tenure of Provincial Governors: Some Observations», 2013.
+- Pitts, A. Tesis sobre el culto a los reyes de Ur. Universidad de Harvard, 2015 (consulta parcial).
 - «More Šu-Suen Seals During the Reign of Amar-Suen». *Cuneiform Digital Library Notes* 2010:3.
-- *Lista real sumeria* (2.1.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
+- Wikipedia en inglés: «Amar-Sin», «Third Dynasty of Ur» y «Puzrish-Dagan».
 **Citadas a través de las anteriores**
 - Frayne, D. *Ur III Period (2112–2004 BC)*. RIME 3/2, 1997.
-!nota Este documento se apoya sobre todo en obras de consulta general. La mayoría de los estudios especializados sobre la crisis de la corte no se han podido leer directamente.
