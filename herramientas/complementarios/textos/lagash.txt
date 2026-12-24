@@ -1,214 +1,226 @@
-resumen: Una de las mayores ciudades sumerias, cabeza de un estado de tres ciudades unidas por un canal.
+resumen: Una de las mayores ciudades sumerias, contada de principio a fin: del barro a la muralla, de la guerra con Umma al sueño de Gudea.
 relacionados: sumer girsu nina umma primera-dinastia-de-lagash segunda-dinastia-de-lagash ur-nanshe eannatum-de-lagash entemena urukagina gudea-de-lagash guerra-entre-lagash-y-umma estela-de-los-buitres reformas-de-urukagina reconstruccion-del-eninnu-por-gudea ningirsu-dios-de-lagash
 ---
 # Su historia contada
-## Una tarde en la taberna
-!nota Escena imaginaria, construida sobre un hallazgo real de 2022: una sala con bancos, horno, vasija para enfriar y cuencos con restos de comida, de hacia el 2700 a. C. Los personajes son inventados.
-El alfarero ha apagado el horno. Lleva desde el amanecer metiendo y sacando vasijas y tiene la garganta seca. Vive en un barrio de artesanos, en el que cada pocas casas hay un taller. No hay palacio a la vista. Los grandes templos quedan en el borde de la ciudad.
-Entra en un patio que conoce bien. A lo largo de la pared hay unos bancos de barro, y ya están casi llenos: dos vecinos, un barquero que viene de la marisma, un hombre que hace cuchillos. Huele a pescado. En un rincón arde el horno. En otro, medio hundida en el suelo, está la vasija de las bebidas. Es doble: una tinaja dentro de otra, con el hueco siempre húmedo. El aire caliente seca el agua y la tinaja de dentro se mantiene fresca, incluso en verano.
-Le ponen delante un cuenco. Es igual que los de todos, hecho deprisa y sin adornos. Hablan del agua del canal, que este año baja floja. Hablan de la gente de Umma, los vecinos del otro lado de la llanura, que han vuelto a meter el ganado donde no deben. Alguien dice que habrá guerra. Otro contesta que siempre dicen lo mismo.
-Cuando se va, la dueña lleva los cuencos a la despensa, donde ya está preparada la comida del día siguiente. Una noche, los estantes se vienen abajo y todo cae boca abajo en un montón. Nadie lo recoge. No sabemos por qué.
-Pasan cuatro mil setecientos años. Una arqueóloga retira la tierra con un pincel, muy cerca de la superficie, y encuentra un cuenco. Dentro todavía hay algo.
-## La historia de un pequeño país
-Al principio allí solo hubo agua. El mar llegaba más al norte que ahora, y los ríos lo fueron empujando con su barro. Primero hubo costa, luego marisma y, por fin, tierra. La gente ocupó los terrenos más altos y la ciudad creció deprisa.
-Un hombre llamado Ur-Nanshe se hizo con el poder y lo dejó a sus hijos. Se hizo retratar llevando en la cabeza un cesto de barro, como un albañil más, porque para aquella gente el mejor rey era el que construía.
-Su nieto Eannatum venció a Umma. Otro descendiente, Enmetena, tuvo que volver a vencerla. Ganar aquella guerra no servía de mucho, porque el campo seguía allí y los vecinos también. Mientras tanto, los impuestos subían y los funcionarios se aprovechaban.
-Urukagina prometió acabar con los abusos. Escribió que no dejaría a la viuda y al huérfano en manos del poderoso. Pocos años después, un rey de Umma, Lugalzagesi, quemó los templos del país. Un escriba anotó los daños uno por uno, y terminó con una maldición.
-Vinieron los reyes de Acad, y se fueron. Entonces apareció Gudea, que casi no habla de batallas. Soñó que un dios le pedía una casa, y dedicó su vida a construirla. Hizo traer cedros de las montañas y piedra de más allá del mar.
-La última etapa fue la de los contables. Lagash se convirtió en una provincia del reino de Ur, y miles de tablillas apuntaron cada saco y cada jornada. Cuando ese reino se hundió, la gente se fue marchando. Nadie conquistó la vieja ciudad en un gran asalto final. Simplemente, un día ya no quedaba casi nadie.
-# La ciudad, en pocas palabras
-## Qué fue Lagash
-Hace unos 4.900 años, en un terreno que poco antes había sido agua y barro, creció una ciudad gigantesca. Cuatro siglos después era una de las más extensas de Mesopotamia, llena de barrios, hornos y talleres. No estaba sola: encabezaba un pequeño **estado**, es decir, un territorio con gobierno propio, formado por tres ciudades y un puerto unidos por un canal.
-Sus gobernantes pelearon durante generaciones con la vecina Umma por una llanura fértil. De esa guerra nació una de las obras más famosas del arte antiguo, la **Estela de los Buitres**. También escribieron sobre otra cosa menos corriente: los abusos de los poderosos y la necesidad de corregirlos.
-Más tarde la conquistaron unos reyes del norte, los de Acad. Cuando ese imperio cayó, el país de Lagash vivió una segunda edad de oro con un gobernante tranquilo, **Gudea**. Pero la capital ya era otra ciudad, Girsu, y la vieja Lagash se fue apagando sin ruido.
-!caja Lagash y Girsu: una confusión de casi cien años
-**Son dos ciudades distintas**, separadas por unos 25 kilómetros, dentro del mismo estado. Es como confundir un país con su capital cuando los dos se llaman parecido.
-**De dónde viene el error.** Los primeros excavadores encontraron en un lugar llamado Tello muchísimas inscripciones de los «gobernantes de Lagash». Creyeron, con toda lógica, que estaban en Lagash. Estaban en Girsu.
-**Cómo se resolvió.** En 1953, Thorkild Jacobsen y Fuad Safar recorrieron la zona, y la verdadera Lagash se identificó con otras ruinas, las de Tell al-Hiba. Todavía hay libros y museos que mezclan las dos.
-!fin
-## Ficha rápida
-!entrada Lagash fue dos cosas a la vez: una ciudad enorme y un pequeño país. Estaba en el sur del actual Irak, entre canales y marismas. Es la mejor manera de conocer por dentro una ciudad sumeria, porque sus gobernantes escribieron mucho sobre sí mismos y porque hoy los arqueólogos están excavando las calles donde vivía la gente corriente.
+## Capítulo 1. Una tierra que salió del agua
+!entrada Esta es la historia de una ciudad enorme y del pequeño país que llevaba su nombre. Es la mejor manera de conocer por dentro el mundo sumerio, porque sus gobernantes escribieron mucho y porque hoy se excavan las calles de la gente corriente.
+Hace seis mil años, el lugar donde estaría Lagash era agua. El golfo Pérsico llegaba mucho más al norte que ahora, y dos ríos, el Tigris y el Éufrates, lo iban empujando con el barro que arrastraban. Primero aquello fue costa. Después fue **marisma**, un terreno cubierto de agua poco profunda y de cañas. Y hacia el 3500 a. C. empezó a asomar la tierra firme.
+!fig sumer-01
+Era una tierra joven, y tenía tres cosas a la vez. Había campos que se podían regar para sembrar cebada. Había orillas buenas para plantar palmeras y verduras. Y había marismas llenas de peces y de aves. Además, por los canales se llegaba en barca al mar.
+No sabemos quiénes fueron los primeros vecinos ni de dónde vinieron. Esto es lo que se cree: cuando el agua se retiró quedaron libres unos terrenos muy fértiles, y mucha gente acudió a ocuparlos en poco tiempo, empezando por los más altos. Lo que sí sabemos es el resultado. Hacia el 2900 a. C. allí ya había una ciudad.
+## Capítulo 2. Una ciudad gigante sin nombres
+De los primeros siglos conocemos muros, hornos y cuencos, pero ni una sola persona. En la parte oeste se ha excavado un gran recinto rodeado por un **muro curvo**, con patios y suelos muy pisados. Aparecieron allí muchos vasos y cuencos juntos. Los arqueólogos creen que se celebraban comidas de mucha gente, quizá relacionadas con el culto. Nadie sabe quién las organizaba.
+La ciudad creció sin parar. Hacia el 2500 a. C. ocupaba unas **quinientas hectáreas**, que son unos setecientos campos de fútbol. Pudieron vivir en ella entre 60.000 y 120.000 personas. Es un cálculo hecho a partir de lo apretadas que estaban las casas, no un recuento, pero la coloca entre las mayores del mundo de su tiempo.
+No se parecía a la imagen típica de una ciudad sumeria, con un gran templo en el centro y las casas alrededor. Estaba hecha de barrios separados por muros y por canales, y los templos conocidos quedaban cerca de los bordes. En muchos barrios había **hornos**. En uno de ellos, los restos del trabajo de los alfareros cubren un espacio más grande que un campo de fútbol, y como leña usaban huesos de dátil.
+!fig sumer-50
+En ese mundo de talleres se encontró en 2022 algo que no esperaba nadie. A muy poca profundidad apareció una sala con bancos, un horno para cocinar, muchísimos cuencos con restos de comida y una vasija para mantener fresca la bebida, hecha con una tinaja dentro de otra. Los arqueólogos creen que era una **taberna** o un comedor público, de hacia el 2700 a. C. Allí comía pescado y bebía cerveza la gente del barrio, que no era ni rica ni miserable. De personas así no hablan casi nunca los textos.
+## Capítulo 3. La piedra de Mesalim
+Lagash no estaba sola. Formaba un pequeño **estado**, es decir, un territorio con gobierno propio, junto con otras dos ciudades y un puerto. [Girsu](girsu) era la ciudad del dios y acabaría siendo la capital. [Nigin](nina) era el santuario del sur. **Guabba** daba salida al mar. Las unía un canal largo, por el que iban las mercancías y también las procesiones.
+!fig sumer-56
+A menos de sesenta kilómetros estaba [Umma](umma), otra ciudad sumeria que hablaba la misma lengua y rezaba a los mismos dioses. Entre las dos quedaba una llanura muy fértil, el **Gu-edena**, «el borde de la estepa». Las dos decían que era suya.
+Hacia el 2550 a. C. aceptaron un árbitro. **Mesalim**, un rey de la ciudad de [Kish](kish) al que todos respetaban, midió el terreno, trazó la frontera y puso una piedra para señalarla. Es uno de los primeros acuerdos de frontera que conocemos. De la misma época es el primer gobernante de Lagash con nombre seguro, **Lugal-sha-engur**, que aparece escrito en una maza de piedra que Mesalim regaló al dios de Girsu.
+La paz duró lo que duró el respeto al árbitro. Con el tiempo, Umma arrancó la piedra.
+## Capítulo 4. El rey que llevaba el cesto
+Hacia el 2500 a. C. se hizo con el poder un hombre llamado [Ur-Nanshe](ur-nanshe). Cita el nombre de su padre, Gunidu, sin darle ningún título. Los reyes hijos de reyes lo dicen siempre, así que se cree que su familia no gobernaba antes.
+Quiso que lo recordaran construyendo. En un relieve de piedra aparece con un cesto de barro en la cabeza, como un albañil, delante de su mujer y de sus hijos, cada uno con su nombre escrito. Levantó o reparó una veintena de edificios, abrió canales y rodeó Lagash con una muralla. La que han encontrado los arqueólogos mide unos diez metros de ancho y tiene una puerta con torres.
+!fig foto-ur-nanshe
+Como en su país no había árboles grandes, hizo traer la madera por mar desde **Dilmun**, el actual Baréin. Lo repitió en muchas inscripciones, porque estaba orgulloso de ello. Una de ellas, muy dañada, habla de una guerra con Ur y con Umma. Se ha leído siempre como una victoria suya, aunque hay quien lo duda.
+Sus descendientes gobernaron durante cinco generaciones. Es la [primera dinastía de Lagash](primera-dinastia-de-lagash), la familia sumeria de su tiempo que mejor conocemos.
+## Capítulo 5. Los buitres
+A Ur-Nanshe lo siguió su hijo [Akurgal](akurgal), y con él Umma se metió en la llanura. El nieto, [Eannatum](eannatum-de-lagash), decidió recuperarla. Hacia el 2450 a. C. ganó una gran batalla. Él mismo cuenta que una flecha lo hirió, y que obligó al gobernante de Umma a jurar por varios dioses que nunca volvería a cruzar la frontera.
+!fig sumer-07
+Para recordarlo mandó tallar la **[Estela de los Buitres](estela-de-los-buitres)**, una losa de piedra más alta que una persona. En una cara, el dios Ningirsu tiene a los enemigos atrapados en una red. En la otra avanzan los soldados en bloque, con cascos, escudos y lanzas, por encima de los muertos. El nombre moderno le viene de unos buitres que se llevan cabezas cortadas.
+!fig foto-buitres
+Eannatum no se detuvo ahí. Asegura que venció a Uruk, a Ur, a Kish y a ejércitos llegados de Elam, en el actual Irán, y durante unos años nadie en el sur fue tan fuerte como él. Aquel poder era suyo y no de la ciudad. Cuando murió, se deshizo.
+## Capítulo 6. Una guerra heredada
+La frontera se rompió otra vez en cuanto faltó Eannatum. Le tocó defenderla a su hermano, [Enannatum I](enannatum-i). El nuevo gobernante de Umma, Ur-Lumma, dejó secas las zanjas, quemó las piedras de la frontera y cruzó con soldados pagados de otros lugares. Lagash cuenta que hubo combate, pero no presume de haber ganado. Por eso se cree que no fue bien.
+Quien lo resolvió fue el hijo, [Enmetena](entemena), hacia el 2400 a. C. Derrotó a Ur-Lumma y lo persiguió hasta Umma, donde murió. Después hizo algo nuevo: contó por escrito la historia entera del pleito, desde los tiempos de Mesalim, para demostrar que Lagash tenía razón. Es uno de los primeros relatos de historia que existen. Y lo escribió una de las partes, así que nos falta la versión de Umma.
+!fig foto-vaso-enmetena
+Enmetena también buscó amigos. Firmó con el rey de [Uruk](uruk) un pacto de hermandad. Y anunció que perdonaba deudas y que los hijos entregados como criados volvían con sus madres.
+Se conocen los detalles en [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma).
+## Capítulo 7. El que puso los abusos por escrito
+El hijo de Enmetena reinó poco, y con él termina la familia de Ur-Nanshe. No sabemos por qué. El poder pasó a **Enentarzi**, que administraba el templo de Ningirsu, y después a su hijo [Lugalanda](lugalanda).
+De esos años ya no tenemos solo palabras de reyes. Se ha conservado un archivo de unas 1.800 tablillas, casi todas de la casa que dirigía la esposa del gobernante. **Baranamtara**, la mujer de Lugalanda, tenía a su cargo tierras, talleres y cientos de trabajadores. Enviaba lana y plata a Dilmun para conseguir cobre, e intercambiaba regalos con la esposa del gobernante de [Adab](adab).
+Hacia el 2350 a. C. llegó al poder [Urukagina](urukagina). En unos conos de barro hizo escribir una lista de abusos: funcionarios que se quedaban con barcas y rebaños, tasas por divorciarse y por enterrar a un muerto, poderosos que entraban en el huerto del pobre. Declaró que todo eso se había acabado y que no dejaría a la viuda y al huérfano en manos del fuerte.
+¿Lo cumplió? No lo sabemos, porque la única fuente es él mismo. Pero son de los primeros textos del mundo en que un gobernante reconoce que el poder puede hacer daño. Se explican en [Reformas de Urukagina](reformas-de-urukagina).
+!fig foto-cono-urukagina
+## Capítulo 8. El día que ardieron los templos
+Mientras tanto, en Umma mandaba [Lugalzagesi](lugalzagesi), y era el rival más peligroso de todos. Atacó una y otra vez durante años. Urukagina, que había sido «rey de Lagash», empezó a llamarse «rey de Girsu», y muchos creen que ya no controlaba todo el país.
+Hacia el 2340 a. C. llegó el golpe final. Una tablilla lo cuenta sin adornos, templo por templo. «El hombre de Umma» prendió fuego a uno, se llevó la plata y el lapislázuli de otro, rompió las estatuas de otro más. En la lista están los tres grandes santuarios de la ciudad de Lagash: el Bagara de Ningirsu, el de la diosa Gatumdug y el de Inanna. También arrancó la cebada de los campos del dios.
+El texto termina con una acusación. Dice que no hay culpa en Urukagina y que el pecado es de Lugalzagesi: que su diosa Nisaba cargue con él sobre el cuello.
+En 2025, un equipo de geólogos y arqueólogos añadió algo inesperado. En una parte de la ciudad, los edificios de aquella época están cubiertos por más de un metro de barro dejado por una **inundación**. Los investigadores creen que Lugalzagesi pudo romper a propósito las orillas del canal principal para anegar Lagash. La inundación está comprobada. Que fuera él quien la provocó es, por ahora, una propuesta.
+## Capítulo 9. Bajo los reyes de Acad
+Lugalzagesi disfrutó poco de su victoria. Hacia el 2334 a. C. lo derrotó [Sargón de Acad](sargon-de-acad), un rey del norte que hablaba otra lengua, el acadio. Sargón conquistó todo el sur y cuenta que lavó sus armas en el mar.
+Lagash pasó a ser una parte de su imperio, y no lo aceptó. Cuando subió al trono su hijo **[Rimush](rimush)**, las ciudades se rebelaron. La respuesta fue feroz. Las inscripciones de Rimush dan para Ur y Lagash juntas 8.049 muertos y 5.460 prisioneros. Son las cifras del vencedor y pueden estar hinchadas, pero todo indica que fue una matanza.
+Hacia el 2200 a. C. el imperio se deshacía. Un gobernador, **Puzur-Mama**, aprovechó para llamarse rey de Lagash, y el país volvió a mandar sobre sí mismo.
+## Capítulo 10. El hombre que soñó un templo
+Muchas ciudades lo pasaron mal tras la caída de Acad, cuando los **gutis**, un pueblo de las montañas, dominaban parte del país. El estado de Lagash, en cambio, prosperó. Una segunda familia de gobernantes mantuvo abiertos los caminos del comercio. Pero ya no vivía en la vieja ciudad de Lagash. Su capital era Girsu.
+El más famoso fue [Gudea](gudea-de-lagash), hacia el 2130 a. C. Había llegado al poder al casarse con la hija del gobernante anterior, **Ur-Baba**. Un largo poema cuenta que vio en sueños a un ser tan grande como el cielo que le pedía una casa. No entendió qué quería, y viajó en barca a preguntárselo a la diosa Nanshe, la que explicaba los sueños. Era Ningirsu, y quería un templo nuevo.
+!fig sumer-11
+Gudea dedicó su vida a construirlo. Hizo traer cedros de las montañas de Siria, cobre, oro, y una piedra negra durísima de **Magan**, el actual Omán. Con ella le hicieron las estatuas que hoy están en los museos, sentado o de pie, con las manos juntas. En todos sus textos solo menciona una guerra. Es un caso raro entre los reyes de su mundo.
+Aquella época acabó mal. El último de la familia, [Nammahani](nammahani), se enfrentó a [Ur-Nammu](ur-nammu), el nuevo rey de Ur, y perdió. Muchas estatuas de la dinastía han aparecido sin cabeza, y no sabemos quién se las cortó.
+## Capítulo 11. La provincia de los contables y el final
+Entre el 2112 y el 2004 a. C., el país de Lagash fue una **provincia** del reino de [Ur](ur), y la más rica de todas. Decenas de miles de tablillas de Girsu apuntan cada saco de cebada y cada jornada. En los talleres de Guabba trabajaban miles de tejedoras, muchas con sus hijos. A cada una se le daba su ración, y otra más pequeña por cada niño.
+La antigua ciudad de Lagash casi no aparece. Seguía dando nombre a la provincia, pero la vida estaba en otra parte.
+En los primeros años del último rey de Ur, [Ibbi-Sin](ibbi-sin), ocurrió algo que parece un detalle. En las tablillas de la provincia dejó de usarse la fecha oficial del reino. Era como dejar de poner la bandera: el país ya no obedecía. Poco después, en el 2004 a. C., cayó Ur.
+**¿Cómo terminó Lagash?** Sin un gran final. Primero perdió a los gobernantes, luego los talleres y después a casi todos sus vecinos. Se cree que pudieron influir los destrozos de la guerra, la inundación y los cambios en los canales. Quedaron poblaciones pequeñas durante unos siglos. En el siglo II a. C. alguien levantó una fortaleza sobre una parte de las ruinas, y para entonces nadie recordaba ya cómo se llamaba aquel lugar.
+## Capítulo 12. Buscada en el sitio equivocado
+En 1877, unos excavadores franceses empezaron a sacar en un lugar llamado **Tello** estatuas y textos de los «gobernantes de Lagash». Pensaron, con toda lógica, que estaban en Lagash. Estaban en Girsu.
+A unos 25 kilómetros, las ruinas de **Tell al-Hiba** eran mucho mayores, pero nadie sabía su nombre. El alemán Robert Koldewey excavó allí seis semanas en 1887 y creyó que era un gran cementerio. La respuesta llegó en 1953, cuando Thorkild Jacobsen y Fuad Safar recorrieron la zona y comprendieron que aquella era la verdadera Lagash.
+Entre 1968 y 1990, un equipo de Nueva York dirigido por Vaughn Crawford y Donald Hansen encontró los grandes templos. Desde 2019 trabaja allí otro, dirigido por Holly Pittman, del Museo Penn de Filadelfia, que busca otra cosa: los barrios, los hornos y la gente.
+Tienen una ventaja poco común. Como casi nadie construyó después encima, las calles de hace más de cuatro mil años están a unos centímetros de la superficie. Con drones y con aparatos que miden el magnetismo del suelo se puede dibujar la ciudad sin excavarla.
+# La ciudad de un vistazo
+## Datos básicos
 : Nombre antiguo = Lagash
 : Nombre actual = Tell al-Hiba, provincia de Dhi Qar, sur de Irak
-: Tamaño = Unas 500 hectáreas de ruinas
-: Población = Entre 60.000 y 120.000 habitantes a finales del III milenio, según una estimación basada en densidades medias. No es un recuento
-: El estado = Girsu (Tello), capital religiosa y política; Lagash; Nigin (Zurghul), y el puerto de Guabba
-: Dios principal = Ningirsu, con templo mayor en Girsu
-: Gobierno = Un *ensi*, administrador en nombre del dios; algunos se llamaron *lugal*, rey
-: Apogeo = c. 2500 – 2340 a. C. (primera dinastía) y siglo XXII a. C. (segunda dinastía, con Gudea)
-: Final = Ocupación pequeña después del 2000 a. C.
-: Estado actual = Montículos arqueológicos en excavación
+: Vida = c. 2900 – 1750 a. C., muy poca gente en los últimos siglos
+: Tamaño = Unas 500 hectáreas hacia el 2500 a. C.
+: Población = Entre 60.000 y 120.000 habitantes, según una estimación
+: El estado = Girsu, Lagash, Nigin y el puerto de Guabba
+: Dios principal = Ningirsu, con su templo mayor en Girsu
+: Mejores momentos = c. 2500 – 2340 a. C. y el tiempo de Gudea, c. 2130 a. C.
+: Es famosa por = La guerra con Umma, la Estela de los Buitres, Urukagina y Gudea
+: Hoy = Yacimiento en excavación
 ## Línea del tiempo
-> Mediados del IV milenio a. C. = La zona es aún agua, marisma y delta.
-> c. 2900 a. C. = Lagash es ya una ciudad grande.
-> c. 2700 a. C. = Una taberna o comedor público funciona en un barrio corriente.
-> c. 2500 a. C. = Ur-Nanshe funda la primera dinastía y dice haber construido la muralla.
+> c. 2900 a. C. = Ya es una ciudad grande.
+> c. 2700 a. C. = Taberna o comedor público en un barrio de artesanos.
+> c. 2550 a. C. = Mesalim de Kish traza la frontera con Umma.
+> c. 2500 a. C. = Ur-Nanshe funda la primera dinastía.
 > c. 2450 a. C. = Eannatum vence a Umma.
-> c. 2340 a. C. = Lugalzagesi de Umma saquea los santuarios.
-> 2334 – 2154 a. C. = Dominio de Acad.
-> Siglo XXII a. C. = Segunda dinastía; Gudea reconstruye el Eninnu en Girsu.
-> 2112 – 2004 a. C. = Provincia de la III dinastía de Ur.
-> 1887 = Primera excavación, de Robert Koldewey.
-> 2019 – hoy = Proyecto Arqueológico de Lagash.
-# Dónde estaba
-## Entre el río y la marisma
-Lagash estaba en el sureste de Sumer, no muy lejos del golfo Pérsico, cuya orilla quedaba entonces más al norte que hoy. El terreno era joven. Hasta mediados del IV milenio a. C., hacia el 3500, buena parte de la zona estaba bajo el agua. Los ríos fueron depositando barro, y el lugar pasó de costa a delta, y de delta a llanura.
-Ese paisaje mixto le daba **tres despensas** a la vez:
-- **Los campos** de cebada, regados con canales.
-- **Los huertos y palmerales** de las orillas, con dátiles y verduras.
-- **Las marismas**, con peces, aves y cañas para construir.
-Y le daba algo más: **barcos**. El gobernante Ur-Nanshe presumía de que las naves de Dilmun, el actual Baréin, le traían madera de tierras lejanas. En un país sin bosques, un tronco era un lujo.
-!fig sumer-mapa-da
-## Tres ciudades y un canal
-Cuando se dice «estado de Lagash» no hay que imaginar un país grande. Se podía cruzar en pocos días. Era una cadena de poblaciones a lo largo de una vía de agua que los textos llaman «el canal que va a Nigin».
-| Ciudad | Yacimiento actual | Papel | Divinidad |
-| [Girsu](girsu) | Tello | Capital religiosa y política; archivos | Ningirsu |
-| Lagash | Tell al-Hiba | La más extensa; talleres | Ningirsu, Inanna y Gatumdug tenían allí templos |
-| [Nigin](nina) | Zurghul | Gran santuario del sur | Nanshe |
-| Guabba | Sin identificar con seguridad | Puerto, al final del canal | Ninmar |
-El canal era a la vez carretera, tubería y camino sagrado. En las grandes fiestas, las procesiones salían en barca de una ciudad a otra, con ofrendas para los dioses de cada parada. Así, una vez al año, todo el país se veía las caras.
-!fig sumer-56
-# Cómo nació
-## Antes de los reyes
-De los primeros siglos conocemos edificios, pero no personas. Se ha excavado una gran construcción rodeada por un muro curvo, y nadie sabe quién mandaba en ella. Los primeros nombres de gobernantes son figuras sueltas, como Lugal-sha-engur, que vivió en tiempos de **Mesalim**, un rey de la ciudad de Kish tan respetado que hizo de árbitro entre Lagash y Umma.
-## Un nombre para dos cosas
-**Lagash** era el nombre de la ciudad y también el de todo el país que la rodeaba. Pasa algo parecido con Luxemburgo, que es una capital y un estado. Hoy las ruinas se llaman **Tell al-Hiba**.
-Creció deprisa y mucho. Quizá influyó que el terreno era nuevo: al retirarse el agua quedó libre una tierra fértil, con campos, pesca y salida al mar. Pero nadie escribió por qué se instalaron allí las primeras familias.
-# Un paseo por la ciudad
-## De la puerta al horno
-!nota Paseo imaginario hacia el 2500 a. C. La muralla, la puerta con torres, los barrios, los hornos y los templos de los bordes están comprobados.
-La muralla mide unos diez metros de ancho. Se cruza por una puerta con torres, y al otro lado no hay una gran plaza, sino más muros. Lagash es una ciudad de ciudades: cada barrio está separado del siguiente.
-Lo que más se nota es el humo. Un horno aquí, otro dos calles más allá. En los patios se secan vasijas. Se oye golpear metal.
-Para ver un templo grande hay que ir hasta el borde. Por el camino se cruzan canales, muros y burros cargados de cañas. Y cuando hace calor, siempre hay algún sitio con bancos, cuencos y bebida fresca.
-## Una ciudad hecha de barrios
-La imagen típica de una ciudad sumeria es un gran templo en el centro y casas alrededor. Lagash no encaja. Se estudió con drones y con **magnetometría**, una técnica que mide pequeñas variaciones del magnetismo del suelo y permite ver muros y hornos sin excavar. Apareció una ciudad densa, de cientos de hectáreas, dividida en sectores, y cada sector tenía sus propios muros. Los dos grandes templos conocidos estaban en los bordes.
-Todo ello iba rodeado de una muralla de unos 10 metros de ancho, con refuerzos cada 20 metros y una puerta con torres.
-¿Qué nos dice ese plano? Quizá que la ciudad no la organizó una sola autoridad desde el centro, sino que estaba formada por barrios con vida propia, un poco como los distritos de una ciudad actual.
-!caja Se discute: ¿islas en la marisma?
-**La propuesta.** En 2022, la arqueóloga Emily Hammer interpretó las imágenes de dron como una ciudad de varios núcleos sobre terrenos elevados, separados por agua. Una especie de archipiélago.
-**La respuesta.** En 2023, el equipo que excava el yacimiento, dirigido por Holly Pittman, contestó que faltan datos geológicos y fechas para sostenerlo.
-**En qué están de acuerdo.** Lagash era muy grande, estaba dividida en partes y vivía en estrecho contacto con el agua.
+> c. 2400 a. C. = Enmetena vuelve a vencerla.
+> c. 2350 a. C. = Reformas de Urukagina.
+> c. 2340 a. C. = Lugalzagesi saquea los templos.
+> c. 2334 – 2200 a. C. = Dominio de Acad.
+> c. 2130 a. C. = Gudea construye el Eninnu en Girsu.
+> 2112 – 2004 a. C. = Provincia del reino de Ur.
+> c. 1750 a. C. = Últimos restos de población antigua.
+> 1953 = Se identifica Tell al-Hiba como Lagash.
+> Desde 2019 = Nuevas excavaciones.
+!caja Lagash y Girsu no son lo mismo
+**Lagash** era una ciudad y también el nombre de todo el país. Pasa algo parecido con Luxemburgo, que es una capital y un estado.
+**Girsu** era otra ciudad del mismo país, a unos 25 kilómetros, donde vivían el dios principal y los gobernantes.
+**La confusión** duró casi ochenta años, y todavía hay libros y museos que las mezclan.
 !fin
-# Su dios y sus templos
-## El dueño del país
-Los habitantes de Lagash creían que su tierra tenía un propietario, y que no era el gobernante. Era **[Ningirsu](ningirsu-dios-de-lagash)**, dios de la guerra y de las tormentas, y también del arado. Su templo principal estaba en [Girsu](girsu), pero en Lagash tenía otra casa.
-No estaba solo. **Bau** era su esposa, y se le pedía salud. **Nanshe**, su hermana, protegía a los pobres y entendía los sueños. **Gatumdug** era la diosa madre de la ciudad. **Inanna**, la del amor y la guerra, tenía un templo enorme.
-## El Ibgal de Inanna
-En el borde suroeste de la ciudad estaba el templo de **Inanna**, diosa del amor y de la guerra. Lo rodeaba un muro en forma de óvalo, de unos 130 metros de largo. Dentro había un patio, almacenes y, sobre una plataforma, el santuario.
-Bajo sus cimientos aparecieron **depósitos de fundación**: figuritas de cobre y tablillas de piedra enterradas por el constructor. No estaban hechas para que las viera la gente. Eran un mensaje para los dioses y para los reyes futuros: esto lo construí yo.
-## El Bagara de Ningirsu
-Al oeste se levantaba uno de los templos de Ningirsu. Junto a él se excavaron edificios que quizá fueron una cocina y una cervecería. Si es así, tenemos la parte práctica de la religión. A un dios sumerio había que servirle de comer y de beber todos los días, y alguien tenía que amasar el pan y preparar la cerveza.
-# Quién mandaba
-## Un administrador con un dios por jefe
-El dueño del país era Ningirsu. El gobernante era solo su administrador, y a eso se refiere el título que solía usar, *ensi*. Algunos se atrevieron a llamarse *lugal*, rey. A su lado estaban los responsables de los templos, los jefes de las cuadrillas de trabajo y los escribas.
-Una figura sorprende: la **esposa del gobernante**. Dirigía su propia institución, la casa de la diosa Bau, con tierras, talleres y cientos de trabajadores a los que había que alimentar. El archivo de esa casa se encontró en Girsu, y es una de las mejores ventanas que tenemos a la economía de aquella época.
-## Corregir los abusos
-Los textos de [Urukagina](urukagina) describen un país en el que los funcionarios cobraban por todo: por casarse, por divorciarse, por enterrar a un muerto. Él asegura que acabó con ello.
-No es un código de leyes, como los posteriores. Es una lista de males y de remedios, escrita por quien quería aparecer como el que los arregló. Aun así, es de los primeros textos del mundo en que un gobernante reconoce que el poder puede hacer daño. Se cuenta en [Reformas de Urukagina](reformas-de-urukagina).
-# La vida de su gente
-## La taberna de hace 4.700 años
-En 2022, el equipo excavaba en uno de esos barrios y encontró, casi a ras de suelo, un lugar que no era una casa. Tenía bancos, un horno, muchísimos cuencos, algunos todavía con restos de comida, y un ingenioso refrigerador de barro, del tipo que hoy se llama *zeer*.
-Los arqueólogos lo interpretan como una **taberna** o comedor público. Parece poca cosa al lado de una tumba llena de oro, y quizá sea más importante. Los libros hablan de reyes, sacerdotes y esclavos. Aquí tenemos a alguien distinto: personas que trabajaban, vivían sin lujos y salían a comer con sus vecinos. Su existencia apunta a que en Sumer había un grupo intermedio, ni muy rico ni muy pobre, del que sabíamos muy poco.
-## Comer, vestir y criar hijos
-En la mesa había pan, gachas, pescado y cerveza. Con el pescado no exageramos: la marisma estaba al lado, y en los restos de la taberna había restos de pescado.
-Se vestía sobre todo de **lana**. Las familias trabajaban juntas, y los oficios pasaban de padres a hijos.
-Los niños también aparecen en las cuentas. En los archivos de Girsu, las tejedoras reciben una ración para ellas y otra, más pequeña, para cada hijo. Es una forma muy seca de saber que una mujer sin nombre famoso tenía tres.
-# De qué vivía
-## Barrios de artesanos
-Durante mucho tiempo se pensó que en Sumer los talleres dependían siempre de un templo o de un palacio. Lagash pinta un panorama distinto. Hay hornos en muchos puntos de la ciudad, y restos de trabajo de cerámica, metal y piedra mezclados con las casas. El equipo de excavación cree posible que hubiera alrededor de un centenar de hornos, aunque avisa de que el cálculo es especulativo.
-Eso sugiere barrios capaces de producir y organizarse por su cuenta. Es probable que sus vecinos trabajaran también para el palacio o el templo cuando se les exigía, pero no toda su vida dependía de ellos.
-## Un puerto al final del canal
-El puerto de **Guabba** daba salida al golfo Pérsico. Por allí llegaban cobre y madera, y se marchaban telas, grano y aceite. Un archivo del siglo XXIV a. C. muestra a mercaderes que viajan por encargo de la esposa del gobernante.
-En el campo, lo principal era la cebada. Y lo más delicado, el agua: el mismo canal regaba, llevaba barcas y servía de frontera. Buena parte de la historia de Lagash es la historia de una discusión sobre un canal.
-# Su historia, etapa por etapa
-## La primera dinastía (c. 2500 – 2340 a. C.)
-Una **dinastía** es una serie de gobernantes de una misma familia o de un mismo lugar. La de Lagash tuvo nueve, y es la mejor documentada de su época. Estos son los que conviene recordar:
-- [Ur-Nanshe](ur-nanshe), el fundador. Construyó templos, canales y murallas.
-- [Eannatum](eannatum-de-lagash), su nieto. Venció a Umma y a otras ciudades y encargó la Estela de los Buitres.
-- [Enmetena](entemena), sobrino del anterior. Volvió a vencer a Umma, mandó escribir la historia del conflicto y firmó con Uruk un pacto de hermandad.
-- [Urukagina](urukagina), el último. Es famoso por haber denunciado y corregido abusos. Cayó ante [Lugalzagesi](lugalzagesi) de Umma.
-Su historia completa está en [Primera dinastía de Lagash](primera-dinastia-de-lagash), y la de la guerra, en [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma).
-!fig foto-ur-nanshe
-## Bajo Acad y la segunda dinastía (c. 2334 – 2112 a. C.)
-Sargón de Acad conquistó todas las ciudades sumerias, y Lagash pasó a ser una parte de su imperio. Los nuevos dueños nombraban a los gobernadores. Hubo una rebelión, y la castigaron con dureza.
-Cuando aquel imperio se deshizo, muchas zonas cayeron en el desorden. El país de Lagash, en cambio, prosperó. Una segunda familia de gobernantes, instalada en Girsu, mantuvo el comercio y se dedicó a construir. La figura central es [Gudea](gudea-de-lagash), de quien se conservan más de veinte estatuas.
-## Provincia de Ur (2112 – 2004 a. C.)
-Los reyes de la ciudad de Ur unificaron de nuevo el sur, y el país de Lagash se convirtió en una de sus **provincias** más ricas. Tenía campos, rebaños, miles de tejedoras y un puerto. Uno de los hombres más poderosos del reino, el gran visir, acabó siendo también su gobernador.
-En los primeros años del último rey de Ur, [Ibbi-Sin](ibbi-sin), ocurrió algo que parece un detalle. En las tablillas de Girsu dejó de aparecer la fecha oficial, que se escribía con el nombre de año elegido por el rey. Era como dejar de usar la bandera. El lazo se había roto.
-# Sus guerras, su ejército y sus rivales
-## Ciento cincuenta años por un campo
-Entre Lagash y [Umma](umma) había una llanura fértil, el **Gu'edena**, «el borde de la estepa». Las dos decían que era suya. Un rey de Kish trazó la frontera y puso una piedra. Umma la arrancó. A partir de ahí, hijos y nietos heredaron la pelea.
-Es uno de los primeros conflictos entre estados que podemos seguir por escrito, y casi siempre leemos la versión de Lagash. Se cuenta entero en [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma).
-## Cómo era su ejército
-La **Estela de los Buitres** muestra a los soldados en un bloque cerrado, con cascos, grandes escudos y lanzas que asoman por delante. Al frente va el gobernante.
-Es la imagen que quería dar el vencedor, así que no hay que tomarla como una fotografía. Pero enseña algo cierto: aquellos hombres luchaban juntos y ordenados, y eso exigía entrenar.
-## Los rivales
-| Rival | Qué pasó |
-| [Umma](umma) | Guerra durante generaciones. Al final, Lugalzagesi saqueó el país |
-| [Ur](ur), [Uruk](uruk) y [Kish](kish) | Eannatum dice que las venció. Con Uruk hubo después un pacto |
-| Elam | Enemigo al este, y también socio comercial |
-| Acad | Sargón conquistó Lagash. Su hijo Rimush aplastó una rebelión |
-| Ur, con Ur-Nammu | Convirtió el país en una provincia |
+# Dónde estaba
+## En el mapa
+En el sudeste de Sumer, no muy lejos del golfo Pérsico, cuya orilla quedaba entonces más al norte. Hoy es una llanura seca con restos de marisma cerca.
+!fig sumer-mapa-da
+## Sus vecinas
+| Ciudad | A qué distancia |
+| [Nigin](nina) | Unos 10 kilómetros al sudeste. Del mismo país |
+| [Girsu](girsu) | Unos 25 kilómetros al noroeste. Del mismo país |
+| [Umma](umma) | Algo menos de 60 kilómetros al noroeste. La gran rival |
+| [Ur](ur) | Algo menos de 60 kilómetros al sudoeste |
+| [Uruk](uruk) | Unos 75 kilómetros al oeste |
+| Guabba | El puerto. No se ha localizado con seguridad |
+# Cómo era por dentro
+## Los barrios
+En el sudoeste dominan los edificios grandes. En el nordeste, las casas, muy apretadas. Entre unas zonas y otras había muros y canales. En 2025 se reconoció junto a uno de esos canales un pequeño puerto, con un muelle y un edificio con cinco hornos.
+!caja Se discute: ¿islas en la marisma?
+**La propuesta.** En 2022, la arqueóloga Emily Hammer interpretó las imágenes de dron como varios núcleos sobre terrenos altos, separados por agua. Una especie de archipiélago.
+**La respuesta.** En 2023, el equipo que excava contestó que faltaban datos del suelo y fechas para afirmarlo.
+**En qué están de acuerdo.** Era una ciudad muy grande, dividida en partes y muy unida al agua.
+!fin
+## Los edificios conocidos
+| Lugar | Qué era |
+| Ibgal | Templo de Inanna, en el borde sudoeste. Lo rodeaba un muro ovalado de unos 130 metros de largo |
+| Bagara | Templo de Ningirsu. Al lado había edificios que quizá fueron cocina y cervecería |
+| Recinto del muro curvo | Edificios oficiales de los primeros siglos |
+| Muralla | Unos 10 metros de ancho, con refuerzos cada 20 y una puerta con torres |
+Bajo los cimientos del Ibgal aparecieron figuritas de cobre y tablillas de piedra con el nombre de Enannatum I. No se pusieron para que las viera la gente. Eran un mensaje para los dioses y para los reyes futuros.
+# Cómo vivía la gente
+## El trabajo
+Durante mucho tiempo se pensó que en Sumer todos los talleres dependían de un templo o de un palacio. En Lagash hay hornos y restos de trabajo de metal y de piedra mezclados con las casas. El equipo que excava cree que pudo haber alrededor de un centenar de hornos, aunque avisa de que es una estimación. Parece que muchos barrios se organizaban por su cuenta.
+## La comida
+Pan y gachas de cebada, dátiles, aves de la marisma, cerveza y, sobre todo, pescado. Se segaba con hoces de barro cocido y se pescaba con redes. De las dos cosas se han encontrado restos.
+!fig sumer-32
+## La ropa y los hijos
+Se vestía sobre todo de lana. Los niños aparecen en las cuentas porque recibían su propia ración. Es una forma muy seca de saber que una tejedora de la que no conocemos más que el nombre tenía tres.
+# En qué creían
+## Un dios como dueño
+**[Ningirsu](ningirsu-dios-de-lagash)**, dios de la guerra, de la tormenta y también del arado, era el propietario del país. La llanura en disputa era «su campo», y por eso perderla era ofenderlo.
+## Los demás dioses
+- **Bau**, su esposa. Se le pedía salud.
+- **Nanshe**, su hermana. Protegía a los pobres y entendía los sueños.
+- **Gatumdug**, la diosa madre de la ciudad de Lagash.
+- **[Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra)**, con el gran templo del borde de la ciudad.
+## Las fiestas
+En las grandes fiestas, la gente viajaba en barca por el canal de una ciudad a otra, con ofrendas para los dioses de cada parada. Así, todo el país se reunía.
+!fig sumer-75
+# Quién mandaba y de qué vivía
+## El gobierno
+El gobernante era solo el administrador del dios, y a eso se refiere el título que solía usar, *ensi*. Algunos se atrevieron a llamarse *lugal*, rey. A su lado estaban los jefes de los templos, los de las cuadrillas de trabajo y los escribas. La **esposa del gobernante** dirigía su propia institución, la casa de la diosa Bau.
+## El ejército
+Los soldados luchaban juntos y ordenados, con lanzas largas y grandes escudos, y eso exigía entrenar. La estela es la imagen que quería dar el vencedor, así que no hay que tomarla como una fotografía.
+!fig sumer-18
+## Los ingresos
+- **El campo.** Cebada, regada con los canales.
+- **La marisma.** Pescado, aves y cañas.
+- **El mar.** Por Guabba entraban cobre y madera, y salían telas, grano y aceite.
+- **La lana.** Fue la gran industria en tiempos de Ur.
 # Sus personajes
-## Los que tienen nombre
-- [Ur-Nanshe](ur-nanshe), el rey albañil.
-- [Eannatum](eannatum-de-lagash), el vencedor de la estela.
-- [Enmetena](entemena), que escribió la historia de la guerra.
-- [Urukagina](urukagina), el que denunció los abusos.
-- [Gudea](gudea-de-lagash), el que soñó un templo.
-Y una lista más larga, la de los que no lo tienen: la dueña de la taberna, el alfarero, quien dejó caer los cuencos.
-## Cómo contaron su poder
-Pocas ciudades sumerias inventaron tantas maneras de contar el poder:
-- El **relieve de Ur-Nanshe**, con el rey como albañil y su familia alrededor.
-- La **Estela de los Buitres**, con los soldados en formación y el dios que atrapa enemigos en una red.
-- El **cono de Enmetena**, un objeto de barro con la historia de una guerra, contada desde el principio.
-- La **lista de abusos** corregidos por Urukagina.
-- El **vaso de plata de Enmetena**, decorado con un águila con cabeza de león.
-Casi todo se encontró en Girsu. Y casi todo lo encargó un «gobernante de Lagash».
-!fig foto-vaso-enmetena
-# Cómo cayó
-## Una ciudad que se apaga
-No hay noticia de una destrucción final de Lagash. Fue perdiendo peso antes de perder a su gente. Primero, el poder se mudó a Girsu. Después, el país entero obedeció a Ur. Cuando Ur se hundió, nadie tenía ya motivos para sostener una ciudad tan grande.
-Quedaron poblaciones modestas y, más tarde, casi nada. En el siglo II a. C. se levantó una fortaleza sobre una parte de las ruinas. Para entonces, el nombre de Lagash llevaba siglos sin decirse.
+## Los que gobernaron
+- **[Ur-Nanshe](ur-nanshe)**, c. 2500 a. C. Fundó la primera dinastía y construyó la muralla.
+- **[Akurgal](akurgal)**, c. 2470 a. C. Perdió terreno ante Umma.
+- **[Eannatum](eannatum-de-lagash)**, c. 2450 a. C. Venció a Umma y encargó la Estela de los Buitres.
+- **[Enannatum I](enannatum-i)**, c. 2425 a. C. Construyó el templo de Inanna y luchó por la frontera.
+- **[Enmetena](entemena)**, c. 2400 a. C. Ganó la guerra y escribió su historia.
+- **[Lugalanda](lugalanda)**, c. 2365 a. C. Gobernó con su esposa, Baranamtara.
+- **[Urukagina](urukagina)**, c. 2350 – 2340 a. C. Denunció los abusos y perdió la ciudad.
+- **[Ur-Baba](ur-baba)**, c. 2164 – 2144 a. C. Suegro de Gudea y constructor de templos.
+- **[Gudea](gudea-de-lagash)**, c. 2144 – 2124 a. C. Reconstruyó el templo de Ningirsu.
+- **[Nammahani](nammahani)**, c. 2113 a. C. Último de la segunda dinastía. Lo venció Ur.
+## Otros nombres
+- **Baranamtara**, c. 2365 a. C. Dirigió tierras, talleres y comercio.
+- **[Lugalzagesi](lugalzagesi)**, c. 2340 a. C. Rey de Umma. Quemó los templos del país.
+!nota Los documentos de Akurgal, Enannatum I, Enmetena, Lugalanda, Ur-Baba y Nammahani están todavía en preparación. Los enlaces llevan a su ficha. Baranamtara no tiene documento propio.
 # Lo que dejó
-## Legado
-Lagash obliga a corregir dos ideas. La primera, que una ciudad antigua crece siempre alrededor de un único centro. La segunda, que de los sumerios solo podemos conocer a los poderosos.
-Durante más de un siglo se buscaron allí estatuas y palacios. Ahora se buscan bancos, cuencos y hornos. Con ellos se está escribiendo una historia distinta, la de la mayoría.
-# Leyenda y realidad
-## Lo que se cuenta y lo que está probado
-- **«Lagash y Girsu son lo mismo.»** Son dos ciudades separadas por unos 25 kilómetros, dentro del mismo estado.
-- **«Era una ciudad de templos.»** También de talleres, cocinas y comedores.
-- **«Umma la borró del mapa.»** El saqueo fue grave, pero el país siguió habitado y resurgió dos siglos después.
-- **«La nevera la inventaron los sumerios.»** La vasija que enfría por evaporación es muy antigua y se ha usado en muchos lugares. La de Lagash es uno de los ejemplos más antiguos que conocemos, no necesariamente la primera.
+## Historia escrita
+- **La Estela de los Buitres**, de las primeras imágenes de un ejército en formación.
+- **El cono de Enmetena**, con la historia de una guerra contada desde el principio.
+- **Los conos de Urukagina**, con una lista de abusos y de remedios.
+- **El vaso de plata de Enmetena**, con un águila con cabeza de león.
+Casi todo se encontró en Girsu. Y casi todo lo encargó un «gobernante de Lagash».
+## Otra forma de mirar
+Durante más de un siglo se buscaron en Sumer estatuas y palacios. En Lagash se buscan ahora bancos, cuencos y hornos. Con ellos se está escribiendo la historia de la mayoría.
 # Cómo lo sabemos
-## Las excavaciones
-- **1887.** Robert Koldewey, que después sería famoso por excavar Babilonia, trabaja allí seis semanas.
-- **1968 – 1976 y 1990.** Una misión del Museo Metropolitano y la Universidad de Nueva York, con Vaughn Crawford y Donald Hansen, encuentra los dos grandes templos y un conjunto de edificios administrativos.
-- **Desde 2019.** El Proyecto Arqueológico de Lagash, dirigido por Holly Pittman, del Museo Penn, con las universidades de Cambridge y Pisa, se concentra en los barrios y en la gente corriente.
-Los arqueólogos tienen aquí una ventaja poco común. Casi nadie volvió a construir encima de la ciudad antigua, así que las calles de hace más de cuatro mil años están muy cerca de la superficie. También hay un inconveniente: la mayor parte de los textos sobre Lagash no se han encontrado aquí, sino en Girsu.
+## Lo que es seguro
+- La lista de gobernantes, por sus propias inscripciones.
+- Que hubo una larga guerra de frontera con Umma.
+- El tamaño de la ciudad, su muralla y sus barrios de hornos.
+- Que en la época de Ur la capital de la provincia era Girsu.
+## Lo que se cree, pero no está probado
+- **Que Lugalzagesi inundó la ciudad.** Es una propuesta de 2025.
+- **Que la sala de los bancos era una taberna.** Es la explicación más aceptada.
+- **La población.** Depende de cuántas personas se calculen por hectárea.
+- **Las fechas de Gudea.** Pueden bajar varias décadas.
+## Lo que no es cierto
+- **«Umma la borró del mapa.»** El saqueo fue grave, pero el país siguió habitado y resurgió.
+- **«La nevera la inventaron en Lagash.»** La vasija que enfría es muy antigua y se usó en muchos lugares. Esta es una de las primeras que conocemos.
 ## Dónde verlo hoy
 - **Tell al-Hiba y Tello, Irak:** los yacimientos.
-- **Museo del Louvre, París:** la mayor colección de obras del estado de Lagash, casi todas de Girsu.
+- **Museo del Louvre, París:** la mayor colección del estado de Lagash, casi toda de Girsu.
 - **Museo de Irak, Bagdad:** la estatua de Enmetena, robada en 2003 y devuelta en 2010.
 ## Glosario
-- **Depósito de fundación:** objetos enterrados bajo un edificio para dejar constancia de quién lo construyó.
-- **Dinastía:** serie de gobernantes de una misma familia o lugar.
-- **Dinástico Arcaico:** época de las ciudades independientes, c. 2900 – 2334 a. C.
+- **Dinastía:** serie de gobernantes de una misma familia o ciudad.
 - **Ensi:** gobernante que administra la ciudad en nombre de su dios.
-- **Estela:** piedra plantada en vertical con imágenes o texto.
-- **Magnetometría:** técnica que mide pequeñas variaciones del campo magnético para detectar muros, zanjas y hornos enterrados.
+- **Estela:** piedra plantada en vertical, con imágenes o texto.
+- **Hectárea:** cuadrado de cien metros de lado, algo más que un campo de fútbol.
+- **Lapislázuli:** piedra azul con puntos dorados.
+- **Marisma:** terreno bajo cubierto de agua poco profunda y de cañas.
+- **Ración:** cantidad fija de comida que recibía un trabajador.
 - **Tell:** colina formada por las ruinas de siglos de casas de adobe.
-## Documentos relacionados
-[Girsu](girsu) · [Umma](umma) · [Primera dinastía de Lagash](primera-dinastia-de-lagash) · [Segunda dinastía de Lagash](segunda-dinastia-de-lagash) · [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma) · [Ningirsu](ningirsu-dios-de-lagash) · [Civilización sumeria](sumer)
 ## Fuentes
 **Consultadas para este documento**
-- McMahon, A., Pittman, H., al-Rawi, Z., Ashby, D., Burge, K., Goodman, R., Hammer, E. y Pizzimenti, S. «Dense urbanism and economic multi-centrism at third-millennium BC Lagash». *Antiquity*, 2023.
+- McMahon, A., Pittman, H., al-Rawi, Z. et al. «Dense urbanism and economic multi-centrism at third-millennium BC Lagash». *Antiquity*, 2023.
+- Goodman, R. et al., estudio sobre la inundación de Lagash y Lugalzagesi. *Geoarchaeology* 40 (5), 2025 (resumen).
+- Lagash Archaeological Project, Universidad de Pensilvania: informe de la campaña de primavera de 2025.
 - Pittman, H. «Back to Lagash». *Expedition* 65 (1), Museo Penn, 2023.
-- Pittman, H. et al. «Response to Emily Hammer's article: “Multi-centric, Marsh-based urbanism at the early Mesopotamian city of Lagash”». *Journal of Anthropological Archaeology* 71, 2023 (resumen).
+- Pittman, H. et al., respuesta a Emily Hammer. *Journal of Anthropological Archaeology* 71, 2023 (resumen).
+- Texto de la destrucción de Lagash (RIME 1.9.9.5). Cuneiform Digital Library Initiative.
 - Cooper, J. S. *Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict*. Undena, 1983.
-- Wikipedia en inglés, «Lagash» y «Girsu», para la historia de las excavaciones y las medidas del Ibgal.
 - «5,000-Year-Old Tavern Discovered in Iraq». *Smithsonian Magazine*, 2023.
-- Wikipedia en inglés, «Baranamtarra», para la casa de la esposa del gobernante.
+- Wikipedia en inglés: «Lagash», «Girsu» y «Baranamtarra».
 **Citadas a través de las anteriores**
 - Hammer, E. «Multi-centric, Marsh-based urbanism at the early Mesopotamian city of Lagash (Tell al Hiba, Iraq)». *Journal of Anthropological Archaeology*, 2022.
 - Hansen, D. P. «Royal Building Activity at Sumerian Lagash in the Early Dynastic Period», 1992.
