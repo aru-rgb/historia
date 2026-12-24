@@ -1,119 +1,278 @@
-resumen: Reconstruyó el templo de Ningirsu y lo contó en estatuas de diorita y en el poema sumerio más largo conservado.
+resumen: Todo lo que se sabe de Gudea, de principio a fin: el gobernante que tuvo un sueño que no entendió, trajo medio mundo a Lagash para construir un templo y sigue mirándonos desde sus estatuas.
 relacionados: sumer lagash girsu segunda-dinastia-de-lagash ur-baba ur-ningirsu-ii reconstruccion-del-eninnu-por-gudea cilindros-de-gudea ningirsu-dios-de-lagash ur-nammu gutis elam magan dilmun
 ---
-# Apertura
-## Ficha rápida
-!entrada Está sentado o de pie, con las manos juntas y los ojos muy abiertos. No lleva armas. Durante más de cuatro mil años, las estatuas de Gudea han seguido haciendo aquello para lo que se tallaron: estar delante de un dios, en su lugar, sin cansarse nunca.
-: Nombre = Gudea, «el llamado» o «el elegido»
-: Época = c. 2144 – 2124 a. C. en la cronología tradicional. Muchos especialistas lo sitúan algo más tarde, hacia 2125 – 2110 a. C.
-: Cargo = *Ensi* (gobernante) de Lagash. No usó el título de rey
-: Capital = Girsu, hoy Tello, en el sur de Irak
-: Familia = Se casó con Ninalla, hija del gobernante Ur-Baba. No nombra a sus padres
-: Hijo y sucesor = Ur-Ningirsu
-: Dios de la ciudad y dios personal = Ningirsu y Ningishzida
-: Se le recuerda por = El templo Eninnu, sus estatuas y los dos cilindros de arcilla
-## En pocas palabras
-Cuando el imperio de Acad se hundió, el país quedó repartido entre gobernantes locales y jefes gutis llegados de las montañas. En medio de esa fragmentación, Lagash prosperó. Gudea dedicó su gobierno a construir. Hizo traer cedros, piedra, cobre y oro de muy lejos para reconstruir la casa de Ningirsu y contó la obra, desde el primer sueño hasta la fiesta final, en el poema sumerio más extenso que se conserva.
-## Línea de su vida
-> Antes = Gobierna Lagash Ur-Baba, su suegro.
-> c. 2144 a. C. = Gudea llega al poder (cronología tradicional).
-> Año 6 = Nombre de año: «el año en que Anshan fue golpeada con las armas».
-> Durante su gobierno = Reconstrucción del Eninnu y de otros templos. Encarga las estatuas.
-> c. 2124 a. C. = Le sucede su hijo Ur-Ningirsu.
-> Más tarde = Recibe ofrendas como antepasado venerado en tiempos de la III dinastía de Ur.
-# Su mundo
-## Después del imperio
-El dominio de [Acad](imperio-acadio) sobre Sumer se había deshecho. Los [gutis](gutis), un pueblo de los Zagros, controlaban parte del centro. Uruk, Ur y Lagash se gobernaban solas. Los textos posteriores pintan esta época como un tiempo de desorden. Lagash lo desmiente: hacía falta paz, organización y dinero para lo que Gudea construyó.
+# Su historia contada
+## Capítulo 1. Una ciudad rica en un país roto
+!entrada Está sentado, con las manos juntas y los ojos muy abiertos. No lleva armas. Hace más de cuatro mil años que las estatuas de Gudea cumplen el encargo para el que se tallaron: estar delante de un dios, en su lugar, sin cansarse nunca.
+Hace unos 4.150 años, el sur del actual Irak pasaba una mala época.
+El imperio de **[Acad](imperio-acadio)**, que había mandado en todo el país, se había hundido. En su lugar habían quedado jefes locales y, en el centro, los reyes **[gutis](gutis)**, venidos de las montañas del este. Los textos de después recuerdan aquellos años como un desastre: caminos cortados, campos sin agua, hierba en las calzadas.
+En el sudeste había una excepción. Se llamaba **[Lagash](lagash)**. Era un pequeño estado con varias ciudades, y la más importante era **[Girsu](girsu)**, la del templo. Tenía buenos canales, mucha cebada, rebaños y una salida al golfo Pérsico. Los demás se peleaban. Lagash vendía, compraba y construía.
 !fig sumer-mapa-gutis
-## Cómo lo sabemos
-- **Los cilindros A y B**, que relatan la construcción y la inauguración del Eninnu.
-- **Las inscripciones de las estatuas**, que cuentan de dónde vino la piedra y qué debía hacer cada imagen.
-- **Ladrillos, clavos, vasos, sellos y tablillas** con su nombre, a menudo hallados donde él los dejó.
-!caja Se discute: ¿cuándo gobernó Gudea?
-**La fecha tradicional**, c. 2144 – 2124 a. C., lo coloca justo antes de la III dinastía de Ur.
-**La propuesta de Piotr Steinkeller** (1988) acerca su final a los primeros años de [Ur-Nammu](ur-nammu). Hoy tiene mucho apoyo, y por eso los museos dan fechas distintas: el Louvre, c. 2120 – 2110; el Metropolitano, c. 2150 – 2125 o 2090.
-**El orden de los gobernantes** se apoya en listas de ofrendas a los antepasados. La duración total de la dinastía sigue abierta.
-!fin
-# Su vida
-## El yerno del gobernante
-Gudea no menciona a su padre ni a su madre. En una oración del cilindro A le dice a la diosa Gatumdug, «madre de Lagash», que ella es su madre y su padre. Puede ser devoción, o la forma elegante de decir que no era de familia gobernante. Llegó al poder por su matrimonio con una hija de Ur-Baba. Otros dos yernos de Ur-Baba gobernaron también, como se ve en el [árbol de la II dinastía de Lagash](arboles/lagash2).
+La gobernaba **Ur-Baba**, un hombre piadoso que había reparado templos y que no tenía, que sepamos, un hijo que heredara. Tenía hijas. Se casaron bien, y tres de sus maridos acabaron gobernando.
+El que nos importa se llamaba **Gudea**.
+## Capítulo 2. El yerno
+Gudea se casó con una de aquellas hijas, **Ninalla**. De dónde venía él, no lo dice.
+Es raro. En aquella época, un gobernante recordaba siempre a su padre. Gudea, que nos dejó más palabras que ningún otro sumerio de su tiempo, no lo hace nunca. Hay una frase en la que le habla a una diosa, la madre protectora de Lagash, y le dice que no tiene madre, que su madre es ella, y que no tiene padre, que su padre es ella.
+Puede ser una forma de hablar. Puede ser, también, la manera más elegante que se ha escrito jamás de decir que uno no es de buena familia. Su propio nombre ayuda a la leyenda. *Gudea* significa «el llamado», «el elegido». Algunos creen que se lo puso al llegar al poder.
+Nunca se llamó rey. Usó el título de **ensi**, que era el del gobernante de una ciudad en nombre de su dios. El verdadero dueño de Lagash era **[Ningirsu](ningirsu-dios-de-lagash)**, un dios guerrero que también se ocupaba de los campos. Gudea era su administrador.
+Y un día el dueño quiso hablar con él.
 !fig sumer-11
-## El sueño
-El río no sube, el agua no llega. En sueños, Gudea ve a un hombre tan grande como el cielo y como la tierra, con cabeza de dios, alas de pájaro y un cuerpo que acaba en tempestad, con un león tumbado a cada lado. Le ordena construir algo, y él no entiende qué.
-En el sueño hay más: una mujer que consulta una tablilla de estrellas, un guerrero que dibuja un plano sobre lapislázuli, un molde de ladrillo, un asno que piafa impaciente. Gudea viaja en barco a preguntar a la diosa Nanshe, intérprete de sueños. Ella se lo explica. El gigante es Ningirsu. La mujer es Nisaba, que busca en las estrellas el buen momento. El guerrero, Nindub, traza el plano del templo. El asno impaciente eres tú.
-!caja Por qué importa este pasaje
-Es uno de los relatos de sueños más antiguos que se conservan, y uno de los pocos textos sumerios en los que un gobernante confiesa que no comprende. La duda forma parte del relato: antes de empezar, pide además una segunda señal y consulta las entrañas de un cabrito.
-!fin
-## La obra
-El poema convierte una construcción en un acontecimiento cósmico, pero deja ver cómo se trabajaba:
-- **La gente.** Se reclutó mano de obra por distritos, cada uno tras el estandarte de su dios.
-- **La paz de la obra.** Según la estatua B, durante la construcción nadie fue azotado, no se enterró a los muertos, callaron las plañideras y ningún acreedor entró en casa de nadie.
-- **La medida.** El gobernante midió el solar con cuerda y estacas.
-- **El primer ladrillo.** Gudea preparó el barro con miel, mantequilla y esencias, llenó el molde y levantó el ladrillo al sol. Después llevó la cesta en la cabeza «como una corona».
-- **Las estelas.** Cortar las grandes losas llevó un año y darles forma, otro.
-- **La inauguración.** Ningirsu y su esposa Baba entraron en su casa. Durante siete días, dice, la esclava fue igual que su señora y el esclavo caminó junto a su amo.
-!fig foto-gudea-cilindros
-## Materiales de medio mundo
-El sur de Mesopotamia no tenía piedra dura, metal ni grandes árboles. La inscripción de la estatua B enumera lo que Gudea hizo traer:
-| Material | Origen según el texto | Dónde suele situarse |
-| Cedro y boj | Amanus, «la montaña de los cedros» | Montes entre Siria y Turquía |
-| Vigas de otras maderas | Ursu, en la región de Ebla | Norte de Siria |
-| Bloques de piedra y alabastro | Montañas de los amorreos | Oeste, hacia Siria |
-| Cobre | Kimash | Zagros |
-| Ébano, oro y piedras | Meluhha y Hahhum | Valle del Indo; Anatolia, probablemente |
-| Betún | Madga | Mesopotamia, lugar discutido |
-| Diorita | [Magan](magan) | Omán |
-Afirma que Ningirsu le abrió los caminos «del mar Superior al mar Inferior». No significa que dominara esos países. Significa que podía comprar, intercambiar y transportar.
-## Una sola guerra
-Su única campaña conocida es contra Anshan, en Elam, cuyo botín ofreció a Ningirsu. Para un gobernante mesopotámico es muy poco. O combatió poco, o decidió que no era eso lo que quería contar.
-# La persona
-## Un hombre de piedra
-Se conocen más de veinte estatuas atribuidas a Gudea, casi todas de diorita, una piedra negra muy dura. Las mejores proceden de Girsu. Otras salieron del mercado de antigüedades después de 1924, y la autenticidad de algunas se ha discutido.
-!fig foto-gudea-b
-La inscripción de la estatua B explica por qué eligió esa piedra: no es plata ni lapislázuli, ni cobre, ni estaño, ni bronce, así que nadie querrá fundirla ni reutilizarla. La estatua tenía nombre propio, recibía raciones de cerveza, pan y harina, y hablaba al dios en lugar de Gudea. Dañarla era atacar a una persona, y de eso se ocupa la larga maldición final.
-!fig foto-gudea-plano
-Sobre las rodillas lleva un plano. No es el del templo entero, sino el de un recinto con sus puertas y contrafuertes, acompañado de una regla graduada y un punzón. Ningún otro gobernante antiguo se había retratado así, como arquitecto.
-## Su idea del buen gobierno
-Afirma haber perdonado deudas, protegido al huérfano del rico y a la viuda del poderoso, y permitido que la hija heredara en la casa donde no había hijo varón. El lenguaje recuerda al de [Urukagina](urukagina), dos siglos anterior. Es un ideal declarado. No tenemos archivos que permitan comprobar cuánto se cumplió.
-# Su huella
-## La obra: el Eninnu
-El nombre significa «Casa Cincuenta». Era el gran templo de Ningirsu en Girsu, con un nombre añadido que evoca al ave Anzu, blanca y resplandeciente. Los primeros excavadores creyeron que apenas quedaba nada, porque en época helenística se construyó encima un palacio que reutilizó estatuas de Gudea como adorno. Desde 2016, el equipo del Museo Británico dirigido por Sébastien Rey ha vuelto a localizar los restos del recinto.
-Cerca se conserva una construcción de ladrillo cocido y betún de unos 40 metros de largo que durante décadas se llamó «la construcción enigmática». Rey la interpreta como un puente monumental sobre un canal, que daba paso al recinto sagrado. Quince ladrillos llevan el nombre de Ur-Ningirsu, el hijo de Gudea.
+## Capítulo 3. El sueño
+Lo que viene ahora lo cuenta Gudea mismo, en un poema escrito sobre dos cilindros de barro del tamaño de un barril pequeño. Es el poema sumerio más largo que se conserva de su época. **Esto es lo que cuenta.**
+En el cielo se decide el destino de las ciudades. **[Enlil](enlil-senor-del-viento)**, el dios mayor, mira a Lagash con buenos ojos. Pero el agua no sube en los canales. El río no llega. Falta algo.
+Una noche, Gudea sueña.
+Ve a un hombre enorme, tan grande como el cielo, tan grande como la tierra. Tiene cabeza de dios y alas de pájaro, y de cintura para abajo es una tormenta. A cada lado hay un león tumbado. Le ordena construir su casa.
+Entonces sale el sol en el horizonte. Aparece una mujer. Lleva en la mano un punzón de plata y mira una tablilla con estrellas, muy concentrada. Luego un guerrero con el brazo doblado sostiene una placa de lapislázuli y dibuja en ella el plano de una casa. Delante de Gudea hay un cesto puro, un molde de ladrillo y un ladrillo dentro. Un árbol lleno de pájaros que no paran de cantar. Y a la derecha de su señor, un burro que golpea el suelo con las patas, impaciente.
+Gudea se despierta. No ha entendido nada.
+## Capítulo 4. Un viaje en barco para preguntar
+Es difícil exagerar lo raro que es esto. Los reyes de Mesopotamia lo sabían todo. Los dioses les hablaban claro y ellos obedecían. Gudea hizo escribir, para que se leyera siempre, que él no entendía.
+¿Qué hizo? Lo que haría cualquiera. Fue a preguntar.
+En la zona había una diosa especialista en sueños, **Nanshe**, hermana de Ningirsu. Vivía en otra ciudad del estado, **[Nina](nina)**. Gudea se subió a un barco y fue hacia allí por los canales. Paró dos veces por el camino, en dos templos, a ofrecer pan y agua fresca y a pedir que lo protegieran. Al llegar, atracó en el muelle, entró en el patio y se lo contó todo a la diosa, sin saltarse ni el burro.
+Nanshe le contestó punto por punto.
+El hombre enorme es mi hermano Ningirsu, que te ha mandado construir su templo. El sol que salía es tu dios personal, **Ningishzida**, que te acompaña. La mujer de las estrellas es Nisaba, la diosa de la escritura, que busca en el cielo la noche buena para empezar. El guerrero es Nindub, que traza el plano. El cesto y el ladrillo son los de la obra. Los pájaros que cantan en el árbol quieren decir que no vas a dormir mucho hasta que la termines.
+¿Y el burro que piafa? El burro eres tú. Estás deseando empezar.
+## Capítulo 5. Un regalo para que hable claro
+La diosa le dio además un consejo de hermana. A Ningirsu le gustan los regalos. Hazle un carro, adórnalo con metal y lapislázuli, engánchale un burro fuerte, ponle un estandarte y llévaselo junto con su tambor preferido, el que lo calma. Entonces te dirá cómo es la casa, por dentro y por fuera.
+Gudea abrió su almacén, sacó madera, hizo el carro y se lo llevó. Pero seguía sin estar tranquilo. Pasó noches rezando. No entiendo el corazón de mi señor, se quejaba, es profundo como el mar. Se acostó en el templo a esperar otro sueño.
+El dios vino y se puso a la cabecera. Esta vez habló largo. Le describió su propio templo, que se llamaba **Eninnu**, «casa cincuenta», y brillaba tanto que daba miedo a los países extranjeros. Y le hizo una promesa muy práctica. El día que pongas los cimientos, vendrá la lluvia. Los campos darán grano, el agua subirá en los canales, habrá aceite y habrá lana. Haré que sople viento fresco del norte sobre tus trabajadores, para que un hombre haga el trabajo de dos.
+Gudea se despertó temblando. Aun así, quiso una última comprobación. Sacrificó un cabrito blanco y miró las entrañas. La señal era buena.
+Ahora sí había entendido.
+## Capítulo 6. La ciudad se pone de acuerdo
+Antes de tocar un ladrillo, Gudea arregló la ciudad.
+Su relato y sus estatuas cuentan qué normas puso mientras durase la obra, y es una lista que no se parece a ninguna otra. El capataz guardó el látigo. Las madres dejaron de reñir a sus hijos. Nadie pegó a su esclavo. Ningún acreedor entró en casa de nadie. No se enterró a los muertos, no sonó ningún llanto fúnebre y las plañideras se quedaron en casa. A las mujeres no se las hizo cargar cestos. Se purificó la ciudad con fuego, y se quemó enebro, que huele bien.
+Después llamó a la gente. Cada distrito acudió detrás del estandarte de su dios, como en una romería. Unos vinieron de los campos regados, otros de las marismas, otros de los pastos.
+**¿Fue así?** Lo cuenta quien mandaba. Aquello era trabajo obligatorio, por mucho que el poema lo describa con música. Pero que un gobernante quisiera presumir de una obra en la que no se había azotado a nadie dice algo de él, o al menos de lo que se consideraba admirable.
+!fig sumer-46
+## Capítulo 7. El mundo llega a Lagash
+En el sur de Irak no hay piedra dura, ni metal, ni árboles grandes. Todo había que traerlo. Gudea estaba orgulloso de la lista, y la grabó en la espalda de una de sus estatuas.
+Mandó gente al monte **Amanus**, junto al Mediterráneo, a unos mil kilómetros. Cortaron cedros enormes, los ataron en balsas y los bajaron flotando por el Éufrates. Trajo grandes bloques de piedra de las montañas de los amorreos, en barcas. Trajo cobre y polvo de oro. De **Meluhha**, que era seguramente el valle del Indo, en los actuales Pakistán e India, vino la madera de ébano, el oro y la cornalina, una piedra roja. De **[Magan](magan)**, en el actual Omán, la **diorita**, casi negra y durísima. Vinieron elamitas a ayudar. Vinieron caravanas y vinieron barcos.
+Asegura que el dios le abrió los caminos desde el mar de arriba, el Mediterráneo, hasta el mar de abajo, el golfo. No quiere decir que hubiera conquistado todo eso. Quiere decir algo casi más difícil: que en plena época de desorden, podía comprar en todas partes.
+!fig sumer-24
+Los talleres empezaron a sonar. Gudea, dice el poema, no dormía de noche ni descansaba de día.
+## Capítulo 8. El primer ladrillo
+El momento más importante no fue el final de la obra. Fue el principio.
+El gobernante midió el terreno en persona, con una cuerda y unas estacas. Luego vino el ladrillo, y el poema se detiene en él como si fuera un nacimiento.
+Gudea echó agua limpia en el molde. Sonaban tambores. Preparó el barro y le mezcló miel, mantequilla, aceite bueno y esencias de árboles. Lo puso en el molde, lo alisó y lo dejó. La gente salpicaba perfume de cedro alrededor. Toda la ciudad pasó el día de fiesta. Después golpeó el molde, y el ladrillo salió a la luz. Lo levantó hacia el sol como si fuera una corona, y el Sol se alegró.
+Entonces se puso en la cabeza la cesta de barro, como el último de los obreros, y la llevó a los cimientos. El poema dice que la llevaba como una corona sagrada.
+Más de tres siglos después de [Ur-Nanshe](ur-nanshe), que había hecho lo mismo, aquel gesto seguía siendo el retrato perfecto de un gobernante en Sumer. No el que lleva la espada. El que lleva los ladrillos.
+## Capítulo 9. La casa cincuenta
+La obra creció. Los obreros aplanaban, medían, subían vigas. Cortar las grandes losas grabadas llevó un año, y colocarlas, siete días. Los nombres de las losas eran frases enteras, como «el rey ante cuyo nombre tiemblan los países conoce a Gudea».
+En la entrada puso los trofeos de Ningirsu, los monstruos que el dios había vencido en las leyendas: la serpiente de siete cabezas, el carnero de seis, el bisonte, el hombre pez. Las puertas eran de cedro, y al abrirse rugían como la tormenta. Los cerrojos tenían forma de víboras. En las vigas, dragones.
+Ese era el efecto que buscaba. Quien se acercara al Eninnu no tenía que pensar qué bonito. Tenía que pensar que allí vivía alguien muy peligroso, y que estaba de su lado.
 !fig sumer-55
+## Capítulo 10. Siete días iguales
+El segundo cilindro cuenta la mudanza.
+Gudea va casa por casa invitando a los dioses. A Ningirsu, que está de viaje, le pide que vuelva. A su esposa, **Baba**, le ha preparado la alcoba. Llega el Año Nuevo. El templo se barre con ramas de tamarisco. Hay silencio en la ciudad. Al amanecer, el dios entra en su casa como un huracán, y la diosa, como el sol cuando sale.
+Luego Gudea les presenta al personal. Un portero, un ayudante para lavarse las manos, dos generales, un consejero, un músico, un cuidador de burros, un pastor de cabras, un inspector de pesca, un guarda. Todos son dioses menores, y a cada uno se le dice lo que tiene que hacer. Es la casa de un señor importante, vista por dentro.
+Hubo banquete. An se sentó en el sitio de honor, Enlil a su lado. Y durante siete días pasó en la ciudad algo que Gudea consideró digno de quedar escrito para siempre: no se molió grano, la esclava fue igual que su señora y el esclavo caminó al lado de su amo. Se perdonaron deudas. No se entregó el huérfano al rico ni la viuda al poderoso. Y en las casas donde no había hijo varón, se permitió que heredara la hija.
+Al octavo día, se supone, todo volvió a ser como antes.
+!fig foto-gudea-cilindros
+## Capítulo 11. Una guerra, y pasar página
+También hizo la guerra. Una vez, que sepamos.
+Uno de sus años se llama «año en que Anshan fue golpeada con las armas». **Anshan** estaba en las montañas del actual Irán, en el país de **Elam**. En una estatua dice que la venció y que llevó el botín a Ningirsu. No cuenta nada más. En dos líneas ha despachado lo que otros habrían contado en veinte y con dibujos.
+O combatió muy poco, o decidió que no era eso lo que quería que recordáramos. Las dos cosas son posibles, y la segunda es la más interesante.
+## Capítulo 12. Hacerse de piedra
+Un templo necesita que alguien rece siempre en él, y un hombre no puede. Tiene que comer, dormir y gobernar. Pero una estatua sí puede.
+Gudea se hizo tallar muchas veces. Se conocen más de veinte, entre las seguras y las dudosas. Unas de pie, otras sentadas. Casi todas en diorita de Magan. Explica por qué escogió esa piedra. No es plata, no es lapislázuli, no es cobre ni estaño ni bronce. Nadie la fundirá, nadie la querrá para otra cosa. La puso por eso: para que no valiera la pena robarla.
+!fig foto-gudea-b
+Una vez terminada, cada estatua recibía un nombre y se le abría la boca con un rito. Desde entonces estaba viva, a su manera. Comía. La más famosa, la que hoy llamamos **estatua B**, tenía derecho a un litro de cerveza, un litro de pan y medio de harina al día. Su nombre es una petición: «he construido la casa de mi señor, que mi recompensa sea la vida». Y su encargo, hablarle al dios cuando Gudea no estuviera.
+Sobre las rodillas tiene una tablilla. Hay que inclinarse para verlo. Es el plano de un recinto con sus puertas y sus torres, dibujado con tanta precisión que un arquitecto de hoy lo entiende. Al lado, una regla graduada y un punzón. El gobernante de Lagash quiso presentarse ante su dios como el hombre que había dibujado su casa.
+!fig foto-gudea-plano
+Por si acaso, la inscripción termina con una maldición larguísima. A quien se lleve la estatua, borre su nombre o cambie sus sentencias, que los dioses, uno por uno, le tuerzan el destino. Que se siente en el polvo y no en su silla. Que en su tierra no llueva.
+## Capítulo 13. El abuelo de todos
+No sabemos cuándo murió ni cómo. Le sucedió su hijo, **[Ur-Ningirsu](ur-ningirsu-ii)**, que siguió construyendo. En unos quince o veinte años, Lagash había perdido su independencia y era una provincia del reino que [Ur-Nammu](ur-nammu) había fundado en [Ur](ur).
+Lo curioso es que a Gudea no lo olvidaron. Al contrario. En tiempos de los reyes de Ur, en Girsu, sus estatuas seguían recibiendo comida, y su nombre se escribía a veces como el de un dios. Los nuevos amos lo toleraron. Era un antepasado sin ejército y no le hacía sombra a nadie.
+Luego llegaron las guerras, y Girsu se fue vaciando. El Eninnu se hundió. Los dos cilindros cayeron en un desagüe y el barro los tapó.
+## Capítulo 14. El palacio de un desconocido
+Casi dos mil años después, en el siglo II a. C., un gobernante local con un nombre babilonio, **Adad-nadin-akhe**, se construyó un palacio sobre las ruinas. Escribía en griego y en arameo.
+Al cavar encontró aquellos hombres de piedra negra. No podía saber quiénes eran. Pero los sacó, los limpió y los colocó en el patio, como quien decora su casa con antigüedades. Así, por segunda vez, las estatuas de Gudea estuvieron de pie mirando a la gente.
+Después también aquel palacio se abandonó. En algún momento, a la mayoría les cortaron la cabeza.
+En 1877, el cónsul francés en Basora, **Ernest de Sarzec**, oyó hablar de unas estatuas en un sitio llamado **Tello**. Fue a ver. Aquel mismo año encontró los cilindros, y luego, en el patio del palacio enterrado, las estatuas. Se llevó una colección al Louvre. En Europa nadie había visto nada igual. Todavía se dudaba de que los sumerios hubieran existido. Y allí estaba uno, sentado, con las manos juntas.
+## Capítulo 15. Los otros visitantes
+Los arqueólogos no fueron los únicos. Mientras Sarzec volvía a Francia entre una campaña y otra, los buscadores de antigüedades entraban en Tello de noche. Sacaron decenas de miles de tablillas y las vendieron. En 1924, otro grupo dio con un templo entero, con siete u ocho estatuas de Gudea y de su hijo, casi intactas. Se repartieron entre anticuarios. Hoy están en París, Nueva York, Copenhague, Detroit, Bagdad y Filadelfia. De una, el cuerpo está en un país y la cabeza en otro. De alguna se sospecha que es falsa.
+Se había hecho de una piedra que nadie iba a querer robar. No contó con que un día lo querrían a él.
+Desde 2016 se excava otra vez en Tello, con arqueólogos iraquíes y del Museo Británico. Han encontrado los restos del templo de Ningirsu, que se daban por perdidos. Los ladrillos llevan el nombre de Gudea, y dicen lo mismo que hace cuatro mil años. Hizo todo lo que era debido. Construyó el Eninnu. Lo devolvió a su sitio.
+# Quién fue, en pocas palabras
+## En un minuto
+Gudea gobernó Lagash, en el sudeste del actual Irak, hace más de cuatro mil años, en una época de desorden. No se llamó rey ni conquistó un imperio. Trajo madera, piedra y metales de medio Oriente para reconstruir el templo del dios de su ciudad, y contó la obra en el poema sumerio más largo de su tiempo. Sus estatuas de piedra negra son la cara más conocida de Sumer.
+## Ficha rápida
+: Nombre = Gudea, «el llamado» o «el elegido»
+: Época = c. 2144 – 2124 a. C. en la cronología tradicional; muchos lo ponen algo más tarde
+: Cargo = *Ensi*, gobernante de Lagash en nombre de su dios
+: Capital = Girsu, hoy Tello
+: Padres = No los nombra
+: Esposa = Ninalla, hija de Ur-Baba; se conoce también a Gemeshulpae
+: Hijo y sucesor = Ur-Ningirsu
+: Dioses = Ningirsu, señor de la ciudad, y Ningishzida, su dios personal
+: Es famoso por = El templo Eninnu, sus estatuas y los dos cilindros
+## Por qué importa
+- **Nos enseña cómo se construía un templo,** desde el permiso del dios hasta el portero.
+- **Es una de las primeras personas de la historia que cuenta un sueño** con todos sus detalles.
+- **Sus estatuas están entre las obras maestras del arte antiguo.**
+- **Su descubrimiento probó a Europa que los sumerios habían existido.**
+## Línea de su vida
+> Antes = Gobierna Ur-Baba, su suegro.
+> c. 2144 a. C. = Gudea llega al poder, según la cronología tradicional.
+> Durante su gobierno = Reconstruye el Eninnu y otros templos. Encarga las estatuas.
+> Año 6 = Campaña contra Anshan.
+> c. 2124 a. C. = Le sucede su hijo Ur-Ningirsu.
+> Siglo XXI a. C. = Recibe ofrendas como antepasado venerado.
+> Siglo II a. C. = Sus estatuas adornan el palacio de Adad-nadin-akhe.
+> 1877 = Ernest de Sarzec empieza a excavar en Tello.
+> 1924 = Saqueadores encuentran más estatuas.
+> 2023 = Se anuncian los restos de su templo.
+# El mundo en que nació
+## Después del imperio
+Los reyes de Acad habían gobernado Lagash con mano dura. Cuando su poder se deshizo, la ciudad se quedó sola y le sentó bien. Las rutas del golfo Pérsico pasaban cerca. Los barcos traían cobre y piedra, y se llevaban cebada, lana y telas.
+Los textos posteriores pintan esos años como un tiempo de ruina. Lagash los desmiente. Para hacer lo que hizo Gudea hacían falta paz, organización y mucho dinero.
+## Los de alrededor
+| Quién | Qué relación tenía con él |
+| Los gutis | Mandaban en el centro. No consta que los combatiera |
+| Uruk y Ur | Ciudades vecinas, con gobernantes propios |
+| Anshan y Elam | Una guerra. También trabajadores para el templo |
+| Magan y Meluhha | Omán y valle del Indo. Le vendían piedra, metal y madera |
+| El Amanus y Ebla | Norte de Siria y sur de Turquía. De allí venían los cedros |
+## Lo que pensaban de los sueños
+Para los sumerios, un sueño podía ser un mensaje, y como todos los mensajes podía entenderse mal. Había especialistas en leerlos, y muchos eran mujeres. También se podía dormir en un templo para provocar uno. No era superstición de ignorantes. Era un método, y se comprobaba con otro, el de las entrañas del cordero.
+# De dónde viene
+## Una familia por matrimonio
+En la [segunda dinastía de Lagash](segunda-dinastia-de-lagash) hubo un turno curioso. A Ur-Baba lo siguieron los maridos de sus hijas. Eso da a entender que ellas transmitían el derecho a gobernar. El caso se ve con claridad en el [árbol de la familia](arboles/lagash2).
+Algunos investigadores creen que Gudea no era siquiera de Lagash. No hay prueba, solo su silencio.
+## Su dios personal
+Cada sumerio tenía un dios de confianza, que lo cuidaba y hablaba por él ante los grandes. El de Gudea era **Ningishzida**, un dios de la tierra y de las raíces, relacionado con serpientes. En un vaso de piedra verde que le dedicó, dos serpientes se enroscan en una vara. Se parece tanto al símbolo de las farmacias que cuesta creer que sea dos mil años más antiguo que el griego.
+# Cómo empezó
+## Antes de gobernar
+No sabemos nada de su infancia ni de su educación. Presume de ser sabio y de entender de planos, y la diosa de la escritura ocupa un lugar importante en su poema. **Se cree** que era un hombre instruido, quizá un funcionario de alto rango. Los cilindros los escribió, por supuesto, un poeta profesional, cuyo nombre no conocemos.
+# Cómo llegó al poder
+## Elegido entre una multitud
+En una estatua dice que Ningirsu lo eligió entre 216.000 personas y lo cogió de la mano. La cifra no es un censo. En el sistema sumerio, que contaba de sesenta en sesenta, es un número redondo y perfecto, como decir «entre un millón».
+Lo que hubo detrás fue, con toda probabilidad, un matrimonio, un suegro sin hijos y el apoyo de los templos. No hay señales de violencia.
+# Lo que hizo
+## De dónde vino cada cosa
+La lista está en la estatua B.
+| Material | De dónde venía |
+| Cedro y boj | Amanus, entre Siria y Turquía |
+| Vigas de otras maderas | Ursu, en el norte de Siria |
+| Bloques de piedra y alabastro | Montañas de los amorreos, hacia Siria |
+| Cobre | Montes Zagros, según se cree |
+| Ébano | Meluhha, el valle del Indo |
+| Oro en polvo | Meluhha y Hahhum, esta última quizá en Turquía |
+| Betún | Madga, lugar discutido |
+| Diorita | Magan, en Omán |
+## Los dos cilindros
+Miden 61 y 56 centímetros de alto y algo más de 30 de ancho. Están huecos y tienen un agujero en cada extremo, así que se podían montar en un eje y girar. El texto va en columnas, 30 en uno y 24 en otro. Algunos fragmentos sueltos hacen pensar que hubo un tercero, que iría delante y se ha perdido.
+Hay más detalles en [Cilindros de Gudea](cilindros-de-gudea).
+## Sus normas de justicia
+Dice haber perdonado deudas, haber protegido a huérfanos y viudas, y haber dejado heredar a las hijas donde no había hijos. Recuerda mucho a [Urukagina](urukagina), que gobernó la misma ciudad dos siglos antes. No tenemos los archivos que permitirían comprobar cuánto se cumplió.
+## Otras obras
+No solo hizo el Eninnu. Construyó o reparó templos para Baba, para Nanshe, para Gatumdug y para su dios personal, abrió canales y dejó cientos de ladrillos y clavos de barro con su nombre. En Tello es difícil dar una patada a una piedra sin que aparezca.
+# Sus guerras y enemigos
+## La campaña contra Anshan
+| Qué | Lo que se sabe |
+| Cuándo | Año 6, según el nombre de ese año |
+| Contra quién | Anshan, en Elam |
+| Resultado | Dice que la venció y ofreció el botín a Ningirsu |
+| Cómo fue | No lo cuenta |
+!caja Se discute: ¿era pacífico?
+**A favor.** Casi no habla de guerra, y sus estatuas no llevan armas.
+**En contra.** Hizo al menos una campaña. Los regalos a su dios eran mazas, puñales, un arco y un carro de combate, y el arma divina **Sharur** ocupa un lugar de honor en el templo.
+!fin
+# Cómo era
+## Un rostro que se repite
+Las estatuas se parecen mucho entre ellas: cara redonda, cejas unidas como espigas, ojos grandes, cuello corto, brazos con músculos marcados. A veces lleva un gorro de piel rizada, a veces la cabeza afeitada. No sabemos si era así. Cada rasgo decía algo. Los ojos grandes, que estaba atento a su dios. Los brazos fuertes, que el dios le había dado fuerza. Las orejas anchas, que sabía escuchar.
+## Lo que él cuenta de sí mismo
+- **Dudaba.** Pregunta, vuelve a preguntar y pide otra señal.
+- **Era minucioso.** Enumera cada madera y cada puerta.
+- **Le gustaba el trabajo.** No duerme hasta que está hecho.
+- **Quería ser recordado.** Una cuarta parte del texto de la estatua B es una amenaza a quien lo borre.
+Es su propia versión, claro. Pero, de todos los gobernantes de Sumer, es el único que se deja llamar burro en su propio poema.
+# Las personas de su vida
+## Su familia
+- **[Ur-Baba](ur-baba).** Su suegro y gobernante anterior.
+- **Ninalla.** Su esposa, hija de Ur-Baba.
+- **Gemeshulpae.** Otra esposa, conocida por inscripciones.
+- **[Ur-Ningirsu](ur-ningirsu-ii).** Su hijo y sucesor.
+## Dioses que trata como a personas
+- **[Ningirsu](ningirsu-dios-de-lagash).** El señor de la ciudad y dueño de la casa.
+- **Baba.** Su esposa divina.
+- **Nanshe.** La que interpreta el sueño.
+- **Ningishzida.** Su protector.
+## Los que lo encontraron
+- **Adad-nadin-akhe**, siglo II a. C. Puso sus estatuas en su palacio.
+- **Ernest de Sarzec**, 1877 – 1900. El primero en excavar Tello.
+!nota Los documentos de Ur-Baba, Ur-Ningirsu, los gutis, Magan y los cilindros están todavía en preparación. Los enlaces llevan a su ficha.
+# Sus últimos años y su muerte
+## Un final sin noticia
+Se conocen nombres para unos veinte de sus años, de modo que gobernó al menos ese tiempo. De su muerte no hay relato. Tampoco se ha encontrado su tumba con seguridad, aunque en Girsu hay unas cámaras de ladrillo que se han relacionado con su familia.
+## Cuándo vivió exactamente
+!caja Se discute: ¿antes o a la vez que Ur-Nammu?
+**La fecha tradicional**, c. 2144 – 2124 a. C., lo coloca antes de la tercera dinastía de Ur.
+**La propuesta de Piotr Steinkeller** (1988) acerca su final a los primeros años de [Ur-Nammu](ur-nammu). Hoy tiene mucho apoyo, y por eso los museos dan fechas distintas. El Louvre, c. 2120 – 2110. El Metropolitano, c. 2150 – 2125 o 2090.
+!fin
+# Lo que dejó
+## El templo y el puente
+El Eninnu se siguió usando con los reyes de Ur. Cerca se conserva una construcción de ladrillo cocido de unos 40 metros que durante décadas se llamó «la construcción enigmática». El arqueólogo Sébastien Rey la interpreta como un puente sobre un canal, por el que se entraba al recinto sagrado. Varios de sus ladrillos llevan el nombre de Ur-Ningirsu.
 ## Luces y sombras
-| A su favor | Con cautela |
-| Prosperidad y grandes obras en una época difícil | La obra exigió mucho trabajo obligatorio, aunque el texto lo presente como alegría |
-| Un arte de enorme calidad | Las estatuas representan a un ideal, no a un individuo |
-| Comercio a larga distancia | Casi todo lo cuenta él mismo |
-## Mito y realidad
+| A su favor | En contra |
+| Prosperidad en una época difícil | La obra exigió mucho trabajo obligatorio |
+| Un arte y una poesía de enorme calidad | Son su versión, y no hay otra |
+| Comercio con medio mundo conocido | El lujo fue para el templo |
+| Reglas para proteger al débil | La igualdad entre amos y esclavos duró siete días |
+## Lo que nos enseñó
+Gracias a sus cilindros se aprendió buena parte de la gramática sumeria. Muchos estudiantes de sumerio, todavía hoy, empiezan con las frases cortas de sus ladrillos. No es mala fama para alguien que quería, sobre todo, que se leyera su nombre.
+# Leyenda y realidad
+## Lo que se cuenta y lo que hay detrás
 - **«Fue rey de Sumer.»** Gobernó Lagash y nunca se tituló rey.
-- **«Era un pacifista.»** Llevó a cabo al menos una campaña, y el arma divina de Ningirsu ocupa un lugar central en su templo.
-- **«Las estatuas son retratos.»** Comparten rasgos fijos: ojos grandes, manos juntas, cuerpo compacto. Expresan atención, fuerza y piedad.
-# Cierre
-## Legado
-Los cilindros son la cima de la literatura sumeria de su tiempo y una de las mejores guías para entender qué era un templo para quien lo construía. Sus estatuas, descubiertas a partir de 1877, enseñaron a Europa que antes de Babilonia y Asiria había existido otro mundo. Pocos gobernantes antiguos han sido tan eficaces: pidió una vida larga y que su nombre no se borrara. Lo segundo lo consiguió.
+- **«Era un pacifista.»** Hizo al menos una campaña.
+- **«Conquistó Magan y Meluhha.»** Compraba allí. No hay prueba de conquistas.
+- **«Las estatuas son retratos.»** Muestran al gobernante ideal.
+- **«Fue un dios.»** En vida, no. Se le rindió culto después de muerto.
+- **«El plano es el del Eninnu.»** Muestra un recinto amurallado. No está claro cuál.
+# Cómo lo sabemos
+## Las pistas de su época
+- **Los cilindros A y B.**
+- **Las inscripciones de las estatuas.**
+- **Ladrillos, clavos, vasos, sellos y tablillas** con su nombre, a menudo encontrados donde él los dejó.
+- **Los restos del templo,** excavados desde 2016.
+## Lo que es seguro
+- Que gobernó Lagash y se casó con una hija de Ur-Baba.
+- Que reconstruyó el Eninnu.
+- Que le sucedió su hijo Ur-Ningirsu.
+- Que trajo materiales de muy lejos.
+- Que recibió ofrendas después de muerto.
+## Lo que se cree, pero no está probado
+- **Que venía de fuera de Lagash.**
+- **Que coincidió con Ur-Nammu.**
+- **Que hubo un tercer cilindro.**
+- **Que todas las estatuas son auténticas.** Algunas del mercado de antigüedades se discuten.
+## Lo que no sabemos
+- Quiénes fueron sus padres.
+- Qué pensaban los que cargaban los cestos.
+- Cuándo y cómo murió.
 ## Dónde verlo hoy
-- **Museo del Louvre, París:** la mayor colección, con las estatuas A a H y los cilindros.
-- **Museo Metropolitano, Nueva York:** estatua sentada (59.2).
+- **Museo del Louvre, París:** la mayor colección, con la estatua del plano y los dos cilindros.
+- **Museo Metropolitano, Nueva York:** una estatua sentada, completa.
 - **Museo Británico, Londres; Ny Carlsberg, Copenhague; Detroit y Boston:** otras estatuas y cabezas.
-- **Tello, Irak:** el recinto del Eninnu y el puente.
+- **Tello, Irak:** los restos del templo y el puente.
 ## Glosario
-- **Diorita:** piedra oscura muy dura, traída del actual Omán.
+- **Cornalina:** piedra de color rojo o naranja, muy apreciada en collares.
+- **Diorita:** piedra oscura y muy dura, traída del actual Omán.
 - **Eninnu:** templo principal de Ningirsu en Girsu.
 - **Ensi:** gobernante de una ciudad en nombre de su dios.
 - **Estatua votiva:** imagen ofrecida a un dios para que represente a quien la dedica.
-- **Nombre de año:** acontecimiento que servía para designar un año.
-## Documentos relacionados
-[Lagash](lagash) · [Girsu](girsu) · [Segunda dinastía de Lagash](segunda-dinastia-de-lagash) · [Cilindros de Gudea](cilindros-de-gudea) · [Reconstrucción del Eninnu](reconstruccion-del-eninnu-por-gudea) · [Ur-Nammu](ur-nammu) · [Civilización sumeria](sumer)
+- **Gutis:** pueblo de las montañas que dominó parte del país después de Acad.
+- **Lapislázuli:** piedra azul traída del actual Afganistán.
+- **Plañidera:** mujer que lloraba en los entierros por oficio.
 ## Fuentes
 **Consultadas para este documento**
-- *La construcción del templo de Ningirsu* (cilindros A y B de Gudea). Electronic Text Corpus of Sumerian Literature, Universidad de Oxford, texto 2.1.7.
-- Estatua B de Gudea: ETCSRI, Q001541 (RIME 3/1.01.07, St B).
+- *La construcción del templo de Ningirsu*, cilindros A y B (2.1.7). The Electronic Text Corpus of Sumerian Literature (ETCSL), Universidad de Oxford.
+- Estatua B de Gudea (Q001541; RIME 3/1.01.07, St B). ETCSRI, Oracc.
 - Museo del Louvre, ficha de la estatua AO 6; Museo Metropolitano, ficha de la estatua 59.2.
+- Thomas, A. y Colonna d'Istria, L. Estudio sobre el templo de Ningishzida en Girsu. *Akkadica* 140, 2019 (consulta parcial).
 - Rey, S. «Tello/Girsu: first results of the autumn 2019 archaeological season». *Sumer* 66, 2020 (resumen).
 - Weiss, D. «Girsu's Enigmatic Construction». *Archaeology*, 2020.
 - Sallaberger, W. y Schrakamp, I. (eds.). *History & Philology*. ARCANE 3. Brepols, 2015.
-- Wikipedia en inglés, «Gudea» y «Statues of Gudea», para el listado de estatuas y los museos.
+- Wikipedia en inglés: «Gudea», «Statues of Gudea», «Gudea cylinders» y «Girsu».
 **Citadas a través de las anteriores**
 - Edzard, D. O. *Gudea and His Dynasty*. RIME 3/1. University of Toronto Press, 1997.
 - Steinkeller, P. «The Date of Gudea and His Dynasty». *Journal of Cuneiform Studies*, 1988.
