@@ -8,12 +8,12 @@
   "mb": 1.9
  },
  "ur": {
-  "paginas": 23,
-  "mb": 3.4
+  "paginas": 27,
+  "mb": 6.3
  },
  "uruk": {
-  "paginas": 26,
-  "mb": 1.3
+  "paginas": 31,
+  "mb": 4.6
  },
  "nippur": {
   "paginas": 19,
@@ -297,7 +297,7 @@
  },
  "eridu": {
   "paginas": 19,
-  "mb": 1.8
+  "mb": 2.3
  },
  "expansion-de-uruk": {
   "paginas": 11,
