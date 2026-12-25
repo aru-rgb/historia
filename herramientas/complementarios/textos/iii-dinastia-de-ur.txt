@@ -1,142 +1,276 @@
-resumen: Cinco reyes, un siglo y más de cien mil tablillas: el último gran estado sumerio.
+resumen: Los cinco reyes que levantaron el último gran reino sumerio, explicados desde cero: su historia contada, cómo funcionaba su reino y por qué se hundió.
 relacionados: sumer ur ur-nammu shulgi amar-sin shu-sin ibbi-sin utu-hengal construccion-del-zigurat-de-ur codigo-de-ur-nammu reformas-de-shulgi sistema-bala-de-impuestos-de-ur-iii archivo-de-puzrish-dagan-drehem muralla-contra-los-amorreos caida-de-ur invasion-elamita-de-ur ishbi-erra amorreos abisimti shulgi-simti arad-nanna
 ---
-# Apertura
-## Ficha rápida
-!entrada Un pastor entrega una oveja y alguien lo apunta. Una mujer muele harina durante treinta días y alguien lo apunta. De ningún otro reino tan antiguo sabemos tanto por cosas tan pequeñas. Y cuando las tablillas dejan de llegar, vemos caer un estado casi mes a mes.
-: Época = 2112 – 2004 a. C. (cronología media)
+# I. Introducción
+## 1.1 De un vistazo
+!entrada La III dinastía de Ur fue una familia de cinco reyes que gobernó casi todo el sur y el centro del actual Irak durante poco más de un siglo, entre el 2112 y el 2004 a. C. Creó el Estado mejor organizado que se había visto hasta entonces en la región. Fue también el último gran reino de los sumerios.
+Si es la primera vez que lees sobre ella, quédate con cuatro ideas:
+- **Qué es una dinastía.** Una serie de reyes de la misma familia que se pasan el trono de unos a otros.
+- **Dónde mandaba.** Su capital era **[Ur](ur)**, una ciudad con puerto en el extremo sur. Desde allí gobernaba las ciudades de Sumer y las de Acad, un poco más al norte, y cobraba tributo a las tierras de la montaña, hacia Irán.
+- **Cuándo.** Hace unos 4.100 años. Las grandes pirámides de Egipto tenían ya más de cuatro siglos.
+- **Por qué se la recuerda.** Por el **zigurat** de Ur, por las leyes más antiguas que se conservan y por las decenas de miles de tablillas de sus oficinas, que nos permiten saber hasta lo que comió un mensajero un día concreto.
+!caja ¿Por qué «tercera»?
+Los sumerios tenían una lista de reyes ordenada por ciudades. En ella, Ur aparece tres veces como capital del país. A cada una de esas veces los historiadores la llaman **dinastía**.
+**La primera** es la de [Mesannepada](mesannepada), unos cuatro siglos antes. De **la segunda** no se sabe casi nada. **La tercera** es la de este documento. En los libros se abrevia **Ur III**.
+!fin
+### Ficha rápida
+: Fechas = 2112 – 2004 a. C.
 : Capital = Ur
 : Fundador = Ur-Nammu
 : Último rey = Ibbi-Sin
-: Reyes = Cinco
-: Título = «Rey de Ur, rey de Sumer y Acad»; desde Shulgi, también «rey de las cuatro partes del mundo»
-: Dios de la dinastía = Nanna, la Luna. Los reyes se decían hijos de Ninsun y hermanos de Gilgamesh
-: Documentos = Unas 120.000 tablillas halladas, según una estimación
-: Antes = Utu-hegal de Uruk
-: Después = Isin, con Ishbi-Erra
-## En pocas palabras
-Hace unos 4.100 años, las ciudades de Sumer, en el sur del actual Irak, estaban divididas y debilitadas. Un gobernador de la ciudad de [Ur](ur), **Ur-Nammu**, las reunió en un solo reino. Fue el último gran estado gobernado por reyes sumerios.
-Su hijo **Shulgi** reinó 48 años y convirtió aquello en una máquina: provincias, impuestos por turnos, ejército, escuelas y miles de escribas que lo apuntaban todo. Tres reyes más la mantuvieron en marcha.
-El último, **Ibbi-Sin**, la vio pararse. Las provincias dejaron de pagar, faltó el grano y un funcionario se hizo rey por su cuenta. En el 2004 a. C., un ejército llegado del actual Irán tomó la capital y se llevó al rey prisionero. Todo había durado poco más de un siglo.
-!caja ¿Por qué «tercera»?
-Los sumerios guardaban una lista de reyes, ciudad por ciudad. En ella, Ur aparece como capital del país tres veces. Los historiadores llaman a cada una **dinastía**.
-**La primera** es la de [Mesannepada](mesannepada), unos cuatro siglos antes. De **la segunda** apenas se sabe nada. **La tercera**, que en los libros se abrevia **Ur III**, es la de este documento.
-!fin
-## Línea del tiempo
-> c. 2112 a. C. = Ur-Nammu, gobernador de Ur, se proclama rey.
-> c. 2094 a. C. = Shulgi sube al trono.
-> c. 2074 a. C. = Empiezan las grandes reformas.
-> c. 2056 a. C. = Se construye el centro de Puzrish-Dagan.
-> c. 2046 a. C. = Amar-Sin.
-> c. 2037 a. C. = Shu-Sin. Poco después, la muralla contra los amorreos.
-> c. 2028 a. C. = Ibbi-Sin.
-> c. 2026 – 2020 a. C. = Las provincias dejan de enviar sus aportaciones.
-> 2004 a. C. = Caída de Ur.
-!nota Las fechas siguen la cronología media. Otras cronologías las bajan varias décadas; por eso algunos libros fechan la caída hacia el 1940 a. C.
-# La historia contada
-## El viaje de una oveja
-!nota Escena imaginaria, hacia el 2042 a. C. El centro de ganado, los registros, los destinos de los animales y las cantidades están documentados en las tablillas. Los personajes son inventados.
-La oveja no sabía que iba a hacerse inmortal.
-La trajo un pastor desde una provincia del este, con otras muchas, por un camino polvoriento. Tardaron días. Al llegar cerca de Nippur, el ruido se oyó antes de ver nada: miles de animales balando a la vez. Aquello era **Puzrish-Dagan**, el gran corral del reino. Ese año pasarían por allí unas setenta mil ovejas y cabras, y más de cinco mil vacas y bueyes. También algunas gacelas.
-Un funcionario contó el grupo. Un escriba apretó la caña sobre un trozo de barro del tamaño de una galleta: cuántas, de quién, qué día, quién las recibía. Al escriba aún le quedaban cuarenta anotaciones antes de comer.
-Al día siguiente se decidió el destino. Unas, al templo de Enlil. Otras, a la cocina del palacio. Otras, a la casa de una princesa casada en un país lejano, cuyos enviados estaban de visita. Las más flacas, a los perros.
-La nuestra fue al templo. Se la comieron los sacerdotes, y a nadie le importó más.
-Pero la tablilla se guardó en un cesto, y el cesto en un estante. Pasó el rey. Cayó el reino. Se hundió el techo. Cuatro mil años más tarde, alguien leyó en un museo: «Una oveja. Día doce».
-## Cinco reyes
-Al primero, **Ur-Nammu**, le tocó levantar. Había ruinas por todas partes, y las llenó de ladrillos nuevos. Construyó la gran torre de la Luna, hizo escribir leyes y murió, según un poema, abandonado en el campo de batalla.
-Al segundo, **Shulgi**, le tocó organizar. Tenía prisa, literalmente. Presumía de haber corrido de Nippur a Ur, y vuelta, en un solo día y bajo una granizada: más de trescientos kilómetros. Nadie está obligado a creerlo. Pero dice mucho de cómo quería que lo vieran: en todas partes a la vez. Se hizo llamar dios.
-Al tercero, **Amar-Sin**, y al cuarto, **Shu-Sin**, les tocó mantener. Hubo guerras cada pocos años, funcionarios sustituidos de golpe y una muralla larguísima contra los **amorreos**, los pastores del oeste. Un reino que construye un muro ya está pensando en lo que hay al otro lado.
-Al quinto, **Ibbi-Sin**, le tocó perder. Era quizá muy joven. En su segundo año dejaron de escribirse las tablillas del gran corral. Después callaron las de una provincia, y luego las de otra. En la capital, el grano se puso por las nubes. El hombre al que mandó a comprar cebada se quedó con ella y fundó su propio reino en [Isin](isin).
-Aguantó más de veinte años en una ciudad cada vez más sola. Cuando los elamitas entraron, se lo llevaron encadenado al este. No volvió. Los poetas de Sumer escribieron por Ur uno de los lamentos más hermosos de la Antigüedad.
-# Orígenes
-## De gobernador a rey
-Antes de Ur hubo un tiempo confuso. El imperio de Acad había caído, y parte del país estaba dominado por los **gutis**, un pueblo llegado de las montañas. [Utu-hegal](utu-hengal) de Uruk los expulsó. Ur-Nammu gobernaba Ur en su nombre.
-Cuando Utu-hegal murió, tras unos siete años de reinado, Ur-Nammu se hizo con el poder. No sabemos si fue una sucesión pactada, un acuerdo de familia o un golpe. Se le ha supuesto hermano, hijo o yerno de Utu-hegal, sin que ninguna opción esté demostrada.
-## Cómo lo sabemos
-- **Tablillas administrativas.** Son la gran fuente: recibos, listas de trabajadores, cuentas. La mitad proceden de Girsu y Umma. Otras muchas, de Puzrish-Dagan, Ur y Nippur.
-- **Nombres de año.** Los años no tenían número. Cada uno se llamaba por un hecho destacado: una guerra, un templo, una boda. Puestos en orden, forman una crónica del reino.
-- **Inscripciones, himnos y leyes.** Cuentan lo que los reyes querían que se supiera.
-- **Cartas reales y lamentos.** Se conocen por copias de escolares de dos o tres siglos después. Su valor histórico se discute mucho.
-!nota La abundancia engaña. Los archivos cubren sobre todo unos cuarenta años y solo unas pocas instituciones.
-# Organización
-## Los cinco reyes
-| Rey | Reinado aproximado | Lo esencial |
-| [Ur-Nammu](ur-nammu) | 2112 – 2095 a. C. | Fundación, zigurats, leyes |
-| [Shulgi](shulgi) | 2094 – 2047 a. C. | Reformas, conquistas, culto al rey |
-| [Amar-Sin](amar-sin) | 2046 – 2038 a. C. | Campañas al norte y al este; tensiones en la corte |
-| [Shu-Sin](shu-sin) | 2037 – 2029 a. C. | Muralla contra los amorreos, guerra en Irán |
-| [Ibbi-Sin](ibbi-sin) | 2028 – 2004 a. C. | Pérdida de las provincias; prisionero |
-!caja Se discute: ¿padres e hijos o hermanos?
-La Lista real presenta a cada rey como hijo del anterior. Los documentos de la época no son tan claros. Se ha propuesto que Shu-Sin fuera hermano de Amar-Sin, e incluso que los tres últimos fueran hermanos.
-!fin
-## Una máquina de gobierno
-Gobernar un territorio de cientos de kilómetros sin teléfono, sin moneda y casi sin caballos exigía mucha organización. Estas eran las piezas:
-- **Provincias.** Una veintena en el centro del reino. Cada una tenía dos jefes: un gobernador civil, a menudo de familia local, y un general nombrado por el rey y venido de fuera. Así se vigilaban el uno al otro.
-- **Gran visir (*sukkal-mah*).** Una especie de primer ministro. Coordinaba mensajeros, zonas fronterizas y diplomacia. El más conocido es [Arad-Nanna](arad-nanna).
-- **Bala, «turno».** Era el sistema de impuestos. Cada provincia aportaba bienes y trabajo durante uno o varios meses al año, y luego le tocaba a la siguiente.
-- **Puzrish-Dagan.** El centro del ganado, cerca de Nippur.
-- **Caminos.** Había posadas donde los mensajeros del rey recibían pan, cerveza y aceite.
-- **Escuelas.** Formaban a los escribas que hacían posible todo lo demás.
+: Número de reyes = Cinco
+: Título de los reyes = «Rey de Ur, rey de Sumer y Acad»
+: Dios de la familia = Nanna, el dios de la Luna
+: Lenguas = Sumerio en las oficinas; sumerio y acadio en la calle
+: Tablillas conocidas = Unas 120.000, según una estimación
+: Después = El reino de Isin, fundado por Ishbi-Erra
 !fig sumer-mapa-ur3
-## Vivir dentro de la máquina
-¿Qué suponía todo esto para la gente corriente? Dependía de quién fuera. Miles de personas trabajaban para el Estado o para los templos a cambio de **raciones**: cebada cada mes, lana una vez al año, a veces aceite, dátiles o cerveza.
-Solo en la provincia de Girsu, una oficina dirigía a unos 6.000 trabajadores textiles, en su mayoría mujeres y niños. Una trabajadora solía recibir la mitad de cebada que un hombre. Las listas anotan también a los enfermos, a los muertos y a los que habían huido.
-Otros tenían campos, talleres o negocios propios. Había tribunales, y se conservan unos doscientos cincuenta informes de juicios: divorcios, herencias, deudas, robos. No todo era obedecer. También se protestaba.
-!caja Se discute: ¿lo controlaba todo el Estado?
-Durante mucho tiempo se describió Ur III como una economía dirigida por completo por el rey. Trabajos posteriores, como los de Steven Garfinkle sobre mercaderes y préstamos, muestran negocios familiares que apenas dejaron rastro en los archivos oficiales. Vemos la oficina, no toda la ciudad.
-!fin
-## Mujeres de la corte
-Las reinas no eran figuras de adorno. [Shulgi-simti](shulgi-simti) dirigió una oficina de ofrendas con su propio ganado y sus funcionarios. [Abisimti](abisimti) aparece en los documentos durante varios reinados.
-Las hijas de los reyes fueron grandes sacerdotisas o se casaron con príncipes de Marhashi, Anshan y otros países del este. Eran bodas de Estado. Una princesa podía evitar una guerra, o al menos retrasarla.
-# Su historia
-## Construir (Ur-Nammu, 2112 – 2095 a. C.)
-En menos de dos décadas se levantaron **zigurats**, torres escalonadas con un templo arriba, en Ur, Uruk, Eridu y Nippur. Se abrieron canales y se redactó la colección de leyes más antigua que se conserva. En ella, muchos daños se pagan con plata en lugar de castigos físicos. No era lo habitual en leyes posteriores.
+### Los cinco reyes
+Son pocos y conviene tenerlos a mano. Los verbos ayudan a recordarlos: uno levanta, otro organiza, dos mantienen y el último pierde.
+| Rey | Reinado aproximado | En una frase |
+| [Ur-Nammu](ur-nammu) | 2112 – 2095 a. C. | Reúne el país y empieza el zigurat |
+| [Shulgi](shulgi) | 2094 – 2047 a. C. | Inventa la gran máquina del Estado |
+| [Amar-Sin](amar-sin) | 2046 – 2038 a. C. | Mantiene el reino en su mejor momento |
+| [Shu-Sin](shu-sin) | 2037 – 2029 a. C. | Construye un muro contra los pastores del oeste |
+| [Ibbi-Sin](ibbi-sin) | 2028 – 2004 a. C. | Pierde las provincias y acaba prisionero |
+### Línea del tiempo
+> c. 2112 a. C. = Ur-Nammu, gobernador de Ur, se proclama rey.
+> c. 2094 a. C. = Empieza el larguísimo reinado de Shulgi.
+> c. 2074 a. C. = Grandes reformas: ejército, templos, escuelas.
+> c. 2056 a. C. = Se construye el centro de ganado de Puzrish-Dagan.
+> c. 2034 a. C. = Muralla contra los amorreos.
+> c. 2026 – 2020 a. C. = Las provincias dejan de pagar.
+> 2004 a. C. = Cae Ur.
+!nota Se usa la «cronología media», la más extendida. Otras maneras de calcular bajan estas fechas varias décadas, y por eso algunos libros ponen la caída hacia el 1940 a. C.
+## 1.2 Por qué importa
+Antes de Ur ya había habido un gran imperio, el de Acad. Había conquistado ciudades y puesto soldados en ellas. Los reyes de Ur intentaron algo distinto y más difícil: que un territorio enorme funcionara **todos los días**, también cuando el rey no miraba.
+Para eso hicieron cosas que hoy nos resultan familiares. Dividieron el país en provincias, repartieron los impuestos, pusieron correos en los caminos, igualaron las pesas y las medidas y formaron a miles de funcionarios. Muchos reyes posteriores, incluido el famoso Hammurabi de Babilonia, trabajaron con herramientas afinadas aquí.
+También nos dejaron una advertencia. Un sistema así es muy fuerte mientras cada pieza cumple. Cuando empiezan a fallar unas cuantas, las demás no pueden con el peso.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de la familia contada entera y en orden, rey por rey, desde antes de que tuvieran poder hasta que lo perdieron. Está todo lo que se sabe de cada uno. Cuando algo lo dice solo un poema, una carta copiada o el propio rey, se avisa.
+### Antes de que fueran nadie
+Hace unos 4.150 años, el sur de Irak salía de una mala época. Primero había mandado sobre todas las ciudades un imperio del norte, el de **Acad**. Cuando se hundió, una parte del país quedó en manos de los **gutis**, un pueblo de las montañas del este. Los textos posteriores recuerdan caminos cortados, campos sin agua y hierba en las calzadas.
+Un rey de la ciudad de [Uruk](uruk), **[Utu-hegal](utu-hengal)**, reunió un ejército y los echó hacia el 2119 a. C. Se quedó con el título de rey y puso a hombres de confianza al frente de otras ciudades.
+En **[Ur](ur)** puso a un gobernador llamado **[Ur-Nammu](ur-nammu)**. Es la primera vez que oímos hablar de la familia. De su juventud no se sabe nada seguro: ni dónde nació, ni a qué se dedicaba antes. En una inscripción parece llamar «hermano» a Utu-hegal, y por eso muchos creen que lo era. Otros piensan que era su hijo o el marido de una hija suya.
+Ur era un buen destino. El golfo Pérsico llegaba entonces mucho más adentro que hoy, y la ciudad tenía puerto. Por él entraban el cobre, la piedra y la madera. Había sido cabeza del país unos cuatro siglos antes, y la gente no lo había olvidado.
+### Un accidente en una presa
+Utu-hegal reinó unos siete años. Los textos de después cuentan que murió mientras inspeccionaba una presa y que el agua se llevó su cuerpo. Después, el rey es Ur-Nammu. Era hacia el 2112 a. C.
+Entre una frase y otra hay un silencio enorme. Quizá heredó, porque de verdad eran familia. Quizá las ciudades aceptaron al hombre más fuerte. O quizá ya había dejado de obedecer antes de aquel accidente. Si hubo traición, el que ganó no iba a grabarla en piedra.
+### Un permiso y un título nuevo
+Hacerse rey de Ur era lo fácil. Lo difícil era que lo aceptaran los demás.
+El camino pasaba por **[Nippur](nippur)**. No tenía el mejor ejército, pero tenía el templo de **[Enlil](enlil-senor-del-viento)**, el dios que, según creían todos, daba y quitaba la realeza. Un himno cuenta que Enlil miró a su pueblo y, entre toda aquella gente, se fijó en uno solo, «el buen pastor». Le mandó reconstruir su templo y le entregó una maza, el arma de los reyes. Es poesía y la pagaba el rey, pero describe un trato real: él arregló el templo y Nippur lo reconoció.
+Con ese permiso estrenó un título que no había llevado nadie, **«rey de Sumer y Acad»**. Sumer era el sur, donde los templos hablaban sumerio. Acad era la zona de más arriba, donde casi todos hablaban acadio, una lengua tan distinta como el árabe del español. El título decía: soy el rey de los dos.
+!fig sumer-12
+### Las primeras guerras
+Quedaba [Lagash](lagash), la rica de la zona. Buena parte de su riqueza llegaba en barco desde **Magan**, en el actual Omán. Ur-Nammu presume en varios textos de que esos barcos volvieron al puerto de Ur. Lagash acabó siendo una provincia, la más grande y la más rica. Cómo ocurrió no está claro. El texto que lo cuenta nombra a su último gobernante, Namhani, y la palabra que dice qué hizo con él se ha leído de dos maneras opuestas: que lo mató o que lo nombró para el cargo. A las estatuas de aquel hombre alguien les cortó la cabeza.
+En el norte el problema era más serio. Un rey de **Elam**, en el sudoeste del actual Irán, había ocupado varias ciudades junto a los ríos Tigris y Diyala. Se llamaba **Puzur-Inshushinak**. Ur-Nammu cuenta que lo venció y que devolvió la libertad a aquellas ciudades. También dio a uno de sus años el nombre de «año en que fue devastado Gutium». Aunque Utu-hegal los hubiera derrotado, los gutis seguían ahí.
+Cuando terminó, mandaba desde el golfo hasta más arriba de la actual Bagdad. Nadie había reunido tanto en más de un siglo.
+### El rey que levantaba ladrillos
+Los reyes que solo saben ganar batallas duran poco. Ur-Nammu se puso a cavar. Un poema enumera sus canales uno por uno, y de uno de ellos dice que está lleno de peces y de pájaros. Otro himno asegura que los caminos volvieron a ser seguros, que la gente regresó a sus casas y que libró a los pobres de la obligación de ir a recoger leña. No es una hazaña, y por eso llama la atención.
+En Ur, el templo de la Luna estaba en mal estado. En vez de repararlo, mandó construir una torre maciza de ladrillo, con pisos cada vez más pequeños y un templo arriba. Es un **zigurat**. El de Ur medía en la base unos 64 metros por 45, y se subía por tres escaleras enormes. Levantó otros en Uruk, en [Eridu](eridu) y en Nippur. En una llanura sin montañas se veían desde muchísimos kilómetros. Cualquiera que mirara al horizonte recordaba que había dioses, y que había un rey que se ocupaba de ellos.
+Antes de empezar cada obra se enterraba en los cimientos una figurita de cobre: un hombre con el torso desnudo y un cesto de barro en la cabeza. El hombre era el rey.
 !fig sumer-09
-## Organizar y conquistar (Shulgi, 2094 – 2047 a. C.)
-La primera mitad de su reinado sigue la línea de su padre. Desde el año 20 todo se acelera: reforma del ejército, de los templos y de las escuelas, y campañas casi anuales hacia los montes Zagros y el norte. El rey empieza a escribir su nombre como el de un dios.
-Las guerras traían prisioneros, ganado y metales, y alimentaban la máquina. También la obligaban a seguir creciendo.
-## Mantener (Amar-Sin y Shu-Sin, 2046 – 2029 a. C.)
-Siguieron las campañas y las obras. Hubo relevos bruscos de gobernadores y un juramento de lealtad que hace sospechar una crisis en la corte. Shu-Sin construyó la fortificación que «mantiene alejado a Tidnum», un grupo amorreo.
-## Perder (Ibbi-Sin, 2028 – 2004 a. C.)
-En los primeros años del último rey se detienen los archivos de Puzrish-Dagan, y después los de otras provincias. No hubo una sola causa. Se juntaron malas cosechas o mala distribución, provincias que ya no obedecían, vecinos enemigos y grupos que cruzaban la frontera.
-Una organización tan grande funcionaba mientras cada pieza cumpliera su turno. Cuando unas dejaron de hacerlo, las demás no pudieron con el peso. El proceso se cuenta en [Caída de Ur](caida-de-ur).
+### Las leyes más antiguas que conocemos
+En cada ciudad se medía de una manera, y siempre perdía el mismo. Ur-Nammu mandó hacer medidas y pesas iguales para todos. Y hay un texto de leyes con su nombre, [el más antiguo que se conserva](codigo-de-ur-nammu). Algunos estudiosos creen que lo promulgó en realidad su hijo.
+En el prólogo, el rey dice que no entregó el huérfano al rico ni la viuda al poderoso. Luego vienen los casos, todos con la misma forma: si un hombre hace tal cosa, pagará tal otra. El que mata, muere. El que le saca un ojo a otro paga media **mina** de plata, un cuarto de kilo. El que inunda el campo del vecino le da cebada. La idea era grande: que el daño tuviera un precio conocido, y que no dependiera de cuántos primos armados tenía cada uno.
+¿Se cumplían? No lo sabemos. Pero otros reyes repitieron la promesa durante siglos.
+### El precio de un diente
+Merece la pena entrar en esas leyes, porque son lo más cerca que estamos de oír discutir a la gente de la calle.
+Romperle un hueso a alguien con un garrote costaba una mina de plata, medio kilo. Cortarle la nariz, dos tercios de mina. Un diente, dos **siclos**, unos dieciséis gramos. Quien devolvía a un esclavo huido cobraba otros dos. El que se divorciaba de su primera mujer tenía que darle una mina; si se había casado con ella siendo viuda, la mitad. El que mentía como testigo pagaba quince siclos.
+Con algunas acusaciones nadie podía tener pruebas. Si a un hombre lo acusaban de brujería, lo mandaban al río. Creían que el agua, que era un dios, sabía la verdad. Si salía bien, el que lo había acusado tenía que pagarle.
+Y no todos valían lo mismo. La ley da por normal que haya esclavos. A la esclava que insultaba a su señora le frotaban la boca con sal. Es una justicia más suave que otras posteriores, y sigue siendo la de un mundo con dueños.
+Estas leyes estuvieron perdidas casi cuatro mil años. Una tablilla rota de Nippur dormía en un museo de Estambul hasta que un especialista juntó los trozos y otro, **Samuel Noah Kramer**, los leyó en 1952.
+### La casa del rey
+De la familia asoman unos pocos nombres. La esposa se llamaba **Watartum**. Una hija, **En-nirgal-ana**, fue gran sacerdotisa de la Luna. Con el padre en el palacio y la hija en el santuario, la familia tenía las dos llaves de Ur.
+A un hijo, casi con seguridad el heredero, le buscaron novia muy lejos. **Taram-Uram** era hija del rey de **Mari**, una ciudad del Éufrates, en la actual Siria. Una boda así era un tratado: aseguraba el camino del río por el que bajaban la madera y la plata.
+### Como una vasija rota
+Hacia el 2095 a. C., después de dieciocho años, Ur-Nammu murió. Ningún documento dice cómo. Lo que tenemos es un poema, *La muerte de Ur-Namma*, y no se parece a nada de lo que se escribía sobre los reyes.
+Cuenta que el pastor justo está enfermo y que lo acuestan en su palacio. Un verso dice que lo abandonaron en un lugar de matanza como a una vasija rota, y por eso muchos creen que cayó en una batalla. No se puede saber.
+Luego el poema baja con él al país de los muertos. Llega con regalos para los dioses de abajo y le dan un asiento junto a [Gilgamesh](gilgamesh). Al cabo de unos días oye llorar a su ciudad. Piensa en la muralla que se quedó a medias, en su mujer, en los hijos que ya no sentará en sus rodillas. Y protesta. Había servido a los dioses y les había hecho sus casas. ¿De qué le había servido? Es una de las primeras veces en la historia escrita en que alguien pregunta por qué le va mal a quien se ha portado bien.
+### El muchacho que heredó un país
+En aquella época, muchos reinos se deshacían al morir quien los había juntado. Este aguantó. Subió al trono **[Shulgi](shulgi)**, muy joven, y reinó cuarenta y ocho años. Muchos de sus súbditos nacieron y murieron sin conocer otro rey.
+De su juventud tenemos lo que él mandó cantar. Un himno dice que de pequeño fue a la escuela, que aprendió con las tablillas antiguas y que nadie escribía ni calculaba como él. Presumir de saber leer era rarísimo en un rey, así que es posible que haya algo de verdad.
+Los primeros años fueron de templos. Terminó el zigurat de su padre y se construyó un palacio. En el año 8 botó una barca para **Ninlil**, la esposa de Enlil, y las estatuas de los dioses navegaron en ella con música, comieron fuera y volvieron al amanecer. Parecen cosas de cura, y no lo eran. Un joven que acababa de heredar un país de ciudades orgullosas necesitaba que los dioses de cada una estuvieran de su parte.
+### La carrera
+El año 6 se llamó por el arreglo de los caminos. El 7, por un viaje: el rey había ido de Nippur a Ur y había vuelto en un solo día.
+Un himno lo cuenta con su voz. Hizo medir los caminos, plantó jardines a los lados y levantó casas de descanso. Después se ató la ropa a la cintura y echó a correr. En Ur sacrificó bueyes, se bañó y comió. Al volver estalló una tormenta, y el granizo le golpeaba la espalda. Al ponerse el sol estaba otra vez en Nippur.
+Son unos trescientos kilómetros. Tal como lo cuenta, es prácticamente imposible. Pero el nombre del año es un documento oficial, así que algo ocurrió. Quizá fue con relevos de animales, o corrió solo una parte. El mensaje se entendía: el rey llega a todas partes.
+### El año en que todo cambió
+Hacia el año 20 de su reinado, casi de golpe, Shulgi empezó a cambiarlo todo.
+Ese año reclutó como lanceros a los hijos de Ur. Hasta entonces dependía de los hombres que cada ciudad quisiera enviarle. Al siguiente puso orden en los campos y las cuentas de los grandes templos, que eran la caja más llena del país. Dividió el reino en provincias y dio a cada una dos jefes: un gobernador de una familia del lugar y un general llegado de fuera, a menudo pariente suyo. Ninguno podía dar órdenes al otro. Así se vigilaban.
+Y se hizo dios. En la escritura sumeria, el nombre de un dios llevaba delante un signo con forma de estrella. Los escribas empezaron a ponerlo delante del suyo. Tuvo templos, estatuas que comían cada día y fiestas propias. Hubo gente a la que llamaron «Shulgi es mi dios». Solo un rey lo había intentado antes, [Naram-Sin](naram-sin) de Acad. ¿Se lo creía? No podemos saberlo. Para qué servía sí se entiende: cada ciudad tenía su dios y no quería obedecer al de otra, pero un rey que era también dios podía ser de todas.
+!fig sumer-28 Una escuela de escribas de Ur. La escena se basa en tablillas de unos siglos después de Shulgi.
+Para apuntarlo todo hacían falta muchos **escribas**, las personas que sabían escribir. Dice que fundó dos academias, en Ur y en Nippur. Los alumnos copiaban listas, cuentas y, cuando ya sabían, himnos sobre lo bueno que era Shulgi. Quien aprendía a escribir aprendía a la vez a admirar al rey.
+### El palacio de Shulgi
+Un rey así tenía una casa enorme. Se le conocen varias esposas y compañeras, y al menos treinta y un hijos: diecisiete varones y catorce mujeres. Son los que aparecen en las tablillas, así que pudo haber más.
+**[Shulgi-simti](shulgi-simti)** dirigía su propia oficina, con secretario y pastores. Reunía ovejas, bueyes y aves para las diosas que ella prefería, y lo apuntaba todo. **[Geme-Ninlila](geme-ninlila)** aparece a su lado en los últimos años. De la madre de uno de los hijos nos ha llegado algo que no encaja con tanto recibo: una nana. Le pide al sueño que venga deprisa. Le promete al niño queso y lechugas del huerto, y le desea una esposa, un hijo y una niñera alegre. En aquel palacio también había noches en que un niño no se dormía.
+A los hijos varones los envió a mandar tropas. Una hija, **Taram-Shulgi**, se casó con el gobernante de Pashime, en la costa de Irán. Así, a donde no llegaba un gobernador llegaba un yerno.
+### Las hijas que se iban lejos
+Shulgi tuvo al menos treinta hijos con varias mujeres. Los varones mandaban tropas y ciudades. Las hijas servían para algo más delicado.
+Dos fueron, una tras otra, grandes sacerdotisas de la Luna. Otra, **Liwwir-mittashu**, fue enviada en el año 18 a casarse con el rey de **Marhashi**, a más de mil kilómetros, en el actual Irán. Para su padre era un tratado, y salió bien: Marhashi no volvió a aparecer como enemigo. Para ella era irse para siempre. En el año 30 otra hija se casó con el gobernante de **Anshan**. Cuatro años después, el nombre del año dice que Shulgi destruyó Anshan. De la hija no se vuelve a hablar.
+### Nueve veces la misma ciudad
+Desde el año 21 casi todos los nombres hablan de guerra. Al este y al norte están los montes **Zagros**, y por sus valles llegaban el metal, la madera y el ganado. Quien quisiera un reino rico tenía que dominar esos pasos.
+Los nombres repiten siempre las mismas ciudades: Karahar, Simurrum, Harshi, Lullubum. Uno dice que Simurrum fue destruida por novena vez. Es una frase para presumir, y a la vez una confesión. Lo que hay que destruir nueve veces no está vencido. A su rey, Tabban-darah, lo capturaron y lo desterraron a vivir entre corrales y escribas.
+En el año 37 el rey construyó un muro «del país». Era para frenar a los **[amorreos](amorreos)**, los pastores del oeste.
+### Guerra a guerra
+Los nombres de los años permiten seguir aquellas campañas una por una.
+El 21, contra **Der**, al este del Tigris. El 24, contra Karahar. El 25 y el 26, contra Simurrum. El 27, contra Harshi. El 31 y el 33, otra vez contra Karahar. El 32, otra vez contra Simurrum. El 34, contra Anshan, la ciudad de la boda.
+Hay luego unos años sin guerra en los nombres, los del muro y el gran corral. Y vuelve a empezar. El 42 cae **Shashrum**. El 44, Simurrum y los lullubum. El 45 presume de haber golpeado cuatro países en una sola campaña. El 46, de haber destruido Kimash y Hurti. El 48, el último de su vida, otra vez Harshi, Kimash y Hurti. Tenía ya más de sesenta años.
+¿Quiénes luchaban? Los *erin*, hombres que debían servicio al rey una parte del año y que el resto trabajaban sus campos. Los mandaban capitanes, y a estos, los generales. Lo mismo servían para tomar una ciudad que para limpiar un canal.
+Con el botín venían las personas. Los prisioneros se repartían entre los templos y los talleres. Algunas de las mujeres que tejían en el sur habían nacido en la montaña.
+### El trono de oro
+Unas cartas que se copiaban en las escuelas cuentan un episodio de la frontera. No sabemos hasta qué punto son auténticas.
+Shulgi envía a su hombre de confianza, **Aradmu**, a ver qué hace **Apillasha**, un jefe destinado en el norte. Aradmu vuelve escandalizado. En la puerta nadie le preguntó por la salud del rey y nadie se levantó. Apillasha lo recibió sentado en un trono, con los pies en un escabel de oro, y no los movió. A la hora de comer le volcaron la mesa. Confiesa que pasó miedo.
+Esperaba que el rey castigara a aquel insolente. La respuesta es otra. Si no lo dejo darse importancia, viene a decirle, ¿cómo va a asegurar la frontera? No le guardes rencor. Poneos de acuerdo, que es urgente. Dentro de esa carta está todo el problema de aquel reino: para tener lejos a un hombre útil había que dejar que se creyera casi un rey.
+### La oveja apuntada
+Si alguien quiere ver aquel reino por dentro, el mejor sitio es un corral.
+Se llamaba **Puzrish-Dagan**, lo fundó Shulgi hacia el año 39 y estaba a unos diez kilómetros de Nippur. En un solo año podían pasar por allí unas setenta mil ovejas y cabras, 5.700 vacas y bueyes, 750 burros y 900 gacelas y otros animales salvajes. Venían de las provincias y de las tierras de la montaña. Un funcionario los contaba y un escriba anotaba en un trocito de barro cuántos eran, quién los traía y qué día. Al día siguiente, otra tablilla: tantos para el templo de Enlil, tantos para la cocina del palacio, tantos para unos embajadores de visita.
+Las provincias se turnaban para mandar lo suyo. Una enviaba cebada, otra cañas, otra trabajadores. Aquel turno se llamaba **bala**. Miles de mujeres tejían la lana en grandes talleres, muchas con sus hijos al lado, a cambio de una ración. Sus telas pagaban el cobre de fuera.
+Es lo menos heroico que se puede imaginar, y es lo que sostenía todo lo demás.
+### Los barcos
+No todo venía de la montaña. En la costa, en un lugar llamado **Gu’abba**, había un gran puerto con astilleros, donde se construían «barcos grandes» para ir a Magan. Allí trabajaban también más de cuatro mil tejedoras. Las telas salían por mar y volvían convertidas en cobre, el metal del que se hacían las herramientas.
+Los textos mencionan en aquella zona una aldea de **Meluhha**, el nombre que daban a la tierra del río Indo, entre los actuales Pakistán y la India. Sus vecinos llevaban ya nombres sumerios. Se cree que eran descendientes de comerciantes llegados de allí, que se habían quedado.
+### La deuda que nadie quiso jurar
+La gente corriente aparece cuando tiene un problema.
+En la ciudad de [Umma](umma), una mujer con dinero llamada **Geme-Suen** había prestado plata a la mujer de **Ur-lugal**, el jefe de los jardineros. Eran dos minas, un kilo, una fortuna. Pasó el tiempo y no se la devolvía entera.
+Fueron ante el juez. La deudora dijo que aquel asunto ya se había juzgado y que le habían dado la razón. Dio el nombre del funcionario que lo sabía. Llamaron al funcionario, y contestó que era mentira. Entonces el juez pidió a los cinco hijos de ella que juraran que su madre decía la verdad. Jurar en falso era atraer sobre uno la ira de los dioses. Los cinco se negaron.
+No hizo falta más. La mujer reconoció que aún debía diez siclos, y un hijo, que él debía cinco. Geme-Suen ganó. El nombre de la otra no lo escribió nadie. Para el documento es solo «la esposa de Ur-lugal».
+### El rey que nadie había visto
+Shulgi murió hacia el 2047 a. C. No hay ningún relato. Lo sabemos por un recibo: el segundo día del décimo mes se entregaron animales para su funeral. Otra tablilla dice que fue el día en que subió al cielo. Dos de sus esposas desaparecen de los documentos casi a la vez. No sabemos si fue una enfermedad, una casualidad o algo peor.
+El siguiente se llamó **[Amar-Sin](amar-sin)**, y con él llega un misterio. De los últimos años de Shulgi se conservan miles de tablillas con sus príncipes y sus princesas, y su nombre no aparece ni una vez. Quizá se llamaba de otra manera y se cambió el nombre al ser coronado. Quizá estaba lejos y no era el candidato previsto. Una lista antigua dice que era hijo de Shulgi. Algunos investigadores creen que era sobrino.
+Regaló un trono a Enlil, el dios que decide quién se sienta en los tronos. Nombró sacerdotisas, y para una de ellas construyó una casa donde nunca había habido ninguna. Se empeñó en terminar la torre de Eridu, y no lo consiguió. Un poema lo pinta preguntando año tras año qué debe hacer, mientras el dios no acaba de contestarle.
+### Las guerras de Amar-Sin
+Con él siguió la rutina de la montaña. El año 2 destruyó **Urbilum**, que es la actual Erbil. El 6, Shashrum por segunda vez, señal de que la primera no había bastado. El 7 le tocó a **Huhnuri**, a la que un texto posterior llama el cerrojo de Anshan, porque cerraba el camino hacia Irán.
+Entre campaña y campaña, el gran corral funcionaba mejor que nunca. Casi todo lo que sabemos sobre cuántas ovejas entraban y salían es de sus años. Si se mira solo el papel, fue el mejor momento del reino.
+### Un banquete con juramento
+Hacia el año 7 de Amar-Sin pasó algo en la corte. Varios gobernadores de familias muy antiguas fueron apartados en pocos meses. El rey tenía una guardia nueva con su propio nombre. Y una tablilla recoge que los generales fueron llamados a Ur, que hubo un banquete y que hubo un juramento de lealtad. A nadie se le pide que jure lo que se da por hecho.
+Hay algo todavía más raro. Para firmar se usaba un **sello**, un cilindro de piedra que se hacía rodar sobre el barro, con el nombre del rey al que uno servía. Se han encontrado tablillas de cuando Amar-Sin estaba vivo selladas por hombres que se declaran servidores de otro, **[Shu-Sin](shu-sin)**, «rey de Ur».
+Algunos ven una conspiración. Otros sospechan que no entendemos bien cómo se fechaban aquellos documentos. Amar-Sin murió en su noveno año, hacia el 2038 a. C., sin que nadie explique de qué. Muchos siglos más tarde se contaba que lo había matado la mordedura de su propio zapato.
+### El rey de las canciones
+Shu-Sin era de la familia, aunque no sabemos si hijo o hermano del anterior. Había mandado tropas en una ciudad de la frontera. Al llegar al trono devolvió los puestos a las familias apartadas.
+En su corte se cantaba. Se conservan canciones de amor en las que una mujer le habla al rey: tu encanto es dulce, dulce como la miel. Si te has enamorado de mí, habla con mi madre. No sabemos quién era ella. A menudo se dice que era **Kubatum**, una de las compañeras del rey, porque en Uruk apareció una cuenta de collar donde él la llama su amada. Es posible, pero no hay prueba.
+Fue el mismo rey de lo que viene ahora.
+### Una hija expulsada y un pueblo entero trasladado
+Lejos, en el alto Tigris, estaba **Simanum**. Ur la tenía de su parte gracias a una boda: allí vivía una hija de Shu-Sin, **Kunshi-matum**. Un día la ciudad se rebeló y la echó de su casa.
+El rey fue a buscarla. Venció, la devolvió a su residencia y puso a su servicio a los que la habían expulsado. Con el resto de la gente hizo algo que, al menos por escrito, no se había visto antes. La llevó en bloque hasta las afueras de Nippur, a cientos de kilómetros, y fundó un pueblo para ella. Las cuentas muestran a aquellos hombres trabajando vigilados a cambio de una ración. Es una de las deportaciones más antiguas que se conocen.
+### El muro de los doscientos ochenta kilómetros
+El cuarto año de Shu-Sin se llama por una obra: el muro que mantiene alejado a Tidnum. **Tidnum** era una tribu de amorreos. Según una carta, medía unos doscientos ochenta kilómetros.
+Las cartas que se copiaban en las escuelas dejan ver al hombre que lo construía, **Sharrum-bani**. Escribe que los amorreos están acampados delante, que tiene gente para cargar cestos y le falta gente para pelear. El rey le contesta muy enfadado y parece que lo quitó del puesto. No sabemos si esas cartas son auténticas. Pero un reino que levanta un muro así ya está pensando en lo que hay al otro lado.
+En el séptimo año llegó la mayor campaña, contra **Zabshali** y otros países de las tierras altas de Irán. El rey cuenta con orgullo que dejó ciegos a los hombres jóvenes para ponerlos a trabajar en los huertos de los templos, y que envió a las mujeres a los telares. Aquellos pueblos, que durante cien años se habían peleado entre ellos, descubrieron que tenían un enemigo común.
+Shu-Sin murió hacia el 2029 a. C. Para entonces, casi todo lo importante pasaba por un solo hombre, el gran visir **[Arad-Nanna](arad-nanna)**, que había servido a tres reyes y ya era muy mayor.
+### La finca de la princesa
+Mientras los reyes mandaban ejércitos, una princesa dirigía una obra.
+Se llamaba **Simat-Ishtaran** y era hija de un rey de Ur, probablemente de Shulgi. Se había casado con **Shu-Kabta**, que era a la vez general y médico, una mezcla rara entonces y ahora. Tenían una finca en **Garshana**, un lugar que no se ha localizado con seguridad. Cuando él murió, en el año 8 de Shu-Sin, ella se quedó al frente.
+Lo sabemos por unas mil quinientas tablillas. Cuentan, día por día, quién acarreaba ladrillos, quién mezclaba el barro, quién techaba y cuánto cobraba. Había hombres y mujeres, libres y esclavos. Entre la gente de la casa estaba una hermana del general, **Ubartum**, que también ejercía la medicina.
+Aquellas tablillas no las encontró ningún arqueólogo. Las sacaron unos saqueadores y se vendieron. Por eso podemos saber lo que comió un albañil cierto día de hace cuatro mil años y no podemos señalar en el mapa dónde se lo comió.
+### El rey que se quedó solo
+A **[Ibbi-Sin](ibbi-sin)** le tocó perder.
+A los dos o tres años de subir al trono, en el gran corral dejaron de llegar animales. Ciudades lejanas como Eshnunna y Susa dejaron de usar sus fechas, que era la manera de decir que ya no obedecían. El rey hizo lo que habían hecho todos antes que él. Atacó Simurrum. Casó a una hija con el gobernante de Zabshali, el país al que su antecesor había destrozado. Y en el año 6 levantó grandes murallas en Nippur y en Ur. Durante un siglo su familia había hecho la guerra lejos de casa. Ahora se fortificaba la propia capital.
+Después faltó la comida. En los años 7 y 8, la cebada costaba en Ur entre quince y sesenta veces más que antes. Un funcionario enviado a comprar grano, **[Ishbi-Erra](ishbi-erra)**, se quedó con él y fundó su propio reino en la ciudad de [Isin](isin). Los gobernadores se fueron pasando a su lado, uno detrás de otro.
+Ibbi-Sin aguantó todavía más de quince años en una ciudad cada vez más sola. Siguió nombrando sacerdotes y mandó algún ejército a Irán. Los nombres de sus últimos años hablan de huracanes y de un enemigo al que llaman mono.
+En el 2004 a. C. llegaron de Irán los ejércitos de **Elam** y de **Shimashki**. Tomaron Ur y se llevaron al rey encadenado. Un texto posterior dice que murió en Anshan, la misma ciudad a la que su familia había enviado una novia y que después había arrasado.
 !fig sumer-52
-# Mente y cultura
-## ¿Un renacimiento sumerio?
-Se ha llamado así porque la administración y la literatura usaron el sumerio, después de un imperio, el de Acad, que hablaba otra lengua. La etiqueta confunde: los reyes tenían nombres en sumerio y en acadio, y la gente hablaba las dos lenguas. Muchos piensan que el sumerio estaba ya desapareciendo de la calle.
-## Reyes poetas
-Los himnos hacen hablar a Shulgi en primera persona: corre, caza, toca instrumentos, conoce lenguas. Se copiaban en las escuelas, de modo que los niños aprendían a escribir leyendo lo maravilloso que era el rey. Como propaganda, es difícil de superar.
-A esta corte se atribuye también buena parte de los relatos sobre [Gilgamesh](gilgamesh), Enmerkar y Lugalbanda. Los reyes de Ur los presentaban como familia suya.
-# Cierre
-## Mito y realidad
-- **«Fue un imperio enorme.»** El núcleo era el sur y el centro de Irak. Más allá había territorios que pagaban tributo y aliados cambiantes.
-- **«Lo destruyeron los nómadas amorreos.»** El golpe final fue de Elam y Shimashki, y las causas fueron varias.
-- **«Con Ur acabó Sumer.»** Acabó su último estado. Su lengua se siguió estudiando durante casi dos mil años.
-## Dónde verlo hoy
-- **Ur, Irak:** el zigurat.
-- **Museo Penn, Filadelfia:** estela atribuida a Ur-Nammu.
-- **Museos Arqueológicos de Estambul:** tablillas con las leyes y miles de documentos.
-- **En línea:** las bases de datos CDLI y BDTNS reúnen la mayoría de las tablillas publicadas.
-## Legado
-Los reyes de Isin, Larsa y Babilonia copiaron de Ur la idea de rey justo, las leyes, los himnos y las oficinas. Hammurabi, tres siglos después, trabajaba con herramientas que se habían afinado aquí.
-Y queda otra cosa, que ningún rey de Ur se propuso. Querían ser recordados por las torres y las victorias. Nosotros los recordamos, sobre todo, por los recibos.
-## Glosario
-- **Amorreos:** pueblos de lengua semítica occidental, presentes en el país como soldados, pastores y vecinos.
-- **Bala:** turno de aportaciones de las provincias.
-- **Cronología media:** sistema de fechas más usado para el Bronce mesopotámico.
-- **Elamitas:** pueblo del sudoeste del actual Irán.
-- **Gutis:** pueblo de los montes Zagros.
-- **Nombre de año:** acontecimiento que daba nombre a cada año.
-- **Ración:** cantidad fija de alimento o lana que se entregaba a cambio de trabajo.
+La historia completa del final está en [Caída de Ur](caida-de-ur).
+### Lo que quedó
+La familia desapareció, pero no lo que había hecho. Los reyes de Isin copiaron sus títulos, sus himnos y hasta su forma de presumir. Los niños siguieron aprendiendo a escribir con las cartas y los poemas de la corte de Ur, cuando ya nadie hablaba sumerio en casa. Los adivinos usaron durante siglos el nombre de Ibbi-Sin como señal de desastre.
+La torre de Ur-Nammu se fue gastando. Unos mil quinientos años después, un rey de Babilonia, **[Nabónido](nabonido)**, la reparó, y encontró en ella los nombres de los que la habían empezado. Luego la cubrió la arena.
+En los años veinte y treinta del siglo pasado, el arqueólogo **Leonard Woolley** la dejó otra vez a la vista. Encontró también las grandes cámaras bajo tierra donde seguramente enterraron a los reyes. Estaban vacías. Alguien había llegado mucho antes.
+Aquellos hombres querían que los recordáramos por sus torres y sus victorias. Los recordamos sobre todo por sus recibos. Es una fama rara, pero es sólida: gracias a ella sabemos los nombres de miles de personas corrientes que no le importaban a ningún poeta.
+# III. Cómo funcionaba el reino
+## 3.1 El gobierno
+**En pocas palabras.** Arriba estaba el rey. Debajo, un gran visir. Y en cada provincia, dos jefes que se controlaban el uno al otro.
+Gobernar cientos de kilómetros sin teléfono, sin monedas y casi sin caballos obliga a pensar mucho. La mayor preocupación de un rey era que un gobernador lejano se hiciera demasiado fuerte. La solución de Shulgi fue ingeniosa:
+| Cargo | Quién era | Para qué servía |
+| Rey | Dios en vida desde Shulgi | Decidía la guerra, las obras y los nombramientos |
+| Gran visir (*sukkal-mah*) | Una especie de primer ministro | Mensajeros, fronteras y embajadores |
+| Gobernador (*ensi*) | A menudo, de una familia de la provincia | Campos, canales, templos y justicia |
+| General (*shagina*) | Alguien de confianza del rey, venido de fuera | Soldados y tierras de la corona |
+El gobernador conocía a la gente. El general no debía nada a nadie de allí. Para rebelarse habrían tenido que ponerse de acuerdo los dos.
+**Los caminos.** Los mensajeros del rey viajaban con un documento que les daba derecho a pan, cerveza y aceite en cada parada. Como los recibos se guardaban, hoy podemos seguir algunos de sus viajes.
+## 3.2 Los impuestos por turnos
+**En pocas palabras.** El sistema se llamaba *bala*, «turno». Cada provincia mantenía al Estado durante una parte del año, y después le tocaba a otra.
+No se pagaba con dinero, porque no había monedas. Se pagaba con lo que cada tierra daba mejor. Una enviaba cebada; otra, cañas y madera; casi todas, trabajadores. Las tierras de la frontera, en la montaña, entregaban ganado.
+La idea era buena: repartía la carga y obligaba a todas a colaborar. Tenía también un peligro. La capital consumía mucho más de lo que producía. Si los turnos se paraban, no había plan B.
+## 3.3 La gente corriente
+**En pocas palabras.** Miles de personas trabajaban para el Estado o para los templos a cambio de comida y lana. Otras tenían campos o negocios propios. De estas últimas sabemos mucho menos, porque no salen en los papeles oficiales.
+La paga era una **ración**: cebada cada mes, lana una vez al año y, a veces, aceite, dátiles o cerveza. Solo en la provincia de [Girsu](girsu), una oficina dirigía a unos seis mil trabajadores textiles, casi todos mujeres y niños. Una mujer solía recibir la mitad de cebada que un hombre.
+!fig sumer-36
+Las listas apuntan también quién estaba enfermo, quién había muerto y quién se había escapado. Esa última palabra dice mucho. Si hay que anotar a los que huyen, es que no todos estaban allí por gusto.
+**Los juicios.** Se conservan unos doscientos cincuenta. Hablan de divorcios, herencias, deudas y promesas rotas. Leerlos es comprobar que en cuatro mil años hemos cambiado menos de lo que creemos.
+!caja Se discute: ¿lo controlaba todo el Estado?
+**La imagen antigua.** Al encontrar tantas tablillas oficiales, se pensó en un reino donde todo pertenecía al rey y nadie hacía nada por su cuenta.
+**Lo que se piensa ahora.** Estudios como los de Steven Garfinkle muestran mercaderes y prestamistas con negocios familiares. Tenemos los papeles de la oficina, no los de toda la ciudad.
+!fin
+## 3.4 Las mujeres de la familia
+**En pocas palabras.** Las reinas dirigían oficinas y las princesas servían para sellar tratados. Unas y otras hacían política.
+**[Shulgi-simti](shulgi-simti)**, una de las esposas de Shulgi, tuvo su propia oficina de ofrendas, con ganado y funcionarios. **[Abisimti](abisimti)** aparece en los documentos durante varios reinados. Algunas hijas de reyes fueron grandes sacerdotisas. Otras se casaron con príncipes de Irán.
+!nota Los documentos de Shulgi-simti, Abisimti, Arad-Nanna y los amorreos están todavía en preparación. Los enlaces llevan a su ficha.
+## 3.5 El ejército y los vecinos
+**En pocas palabras.** Hubo campañas casi todos los años, sobre todo hacia los montes de Irán y el norte. Lo que no se conseguía con soldados se intentaba con regalos y bodas.
+La montaña interesaba por tres motivos: allí estaban los pasos, el metal y los rebaños. Las guerras traían riqueza y alimentaban la máquina. También la obligaban a no parar nunca.
+| Vecino | Relación con Ur |
+| Tierras de los Zagros | Campañas repetidas, tributo en ganado |
+| Elam y Susa | Sometidos durante décadas. Al final, vencedores |
+| Marhashi y Anshan | Reinos lejanos a los que se ganaba con bodas |
+| Amorreos | Unos presionaban en la frontera, otros trabajaban dentro del reino |
+## 3.6 Los dioses, los himnos y la escuela
+**En pocas palabras.** Los reyes se decían hijos de una diosa y hermanos de [Gilgamesh](gilgamesh). Hicieron de la escuela una fábrica de escribas y, de paso, de admiradores.
+A esta corte se debe buena parte de los relatos sumerios que hoy leemos. Los antiguos héroes de Uruk se presentaban como antepasados de la familia. Es algo muy habitual: quien acaba de llegar al poder necesita abuelos famosos.
+!caja ¿Fue un «renacimiento» sumerio?
+**Por qué se dijo.** Después de un imperio que hablaba acadio, la administración volvió al sumerio.
+**Por qué confunde.** Los propios reyes tenían nombres en las dos lenguas, y en la calle se hablaban ambas. Muchos creen que el sumerio ya se estaba perdiendo como lengua de casa. Fue el último gran momento de una lengua que se despedía.
+!fin
+# IV. El final y lo que queda
+## 4.1 Por qué cayó
+**En pocas palabras.** Se juntaron varias cosas: provincias que no pagaban, falta de grano, un funcionario que se independizó y enemigos en Irán.
+La toma de la ciudad en el 2004 a. C. fue solo el último golpe. El reino llevaba dos décadas vaciándose. Las causas, una por una y con lo que se discute de cada una, se explican en [Caída de Ur](caida-de-ur).
+## 4.2 Lo que nos dejó
+- **La idea del rey justo**, que protege al débil y lo deja por escrito.
+- **Leyes con multas.** Muchas heridas se pagaban con plata en lugar de con otra herida.
+- **La administración.** Provincias, correos, inventarios y balances.
+- **La literatura.** Muchos poemas sumerios sobrevivieron porque sus escuelas los copiaron.
+- **El zigurat de Ur**, que todavía está en pie.
+!fig foto-zigurat-ur
+## 4.3 Mito y realidad
+- **«Fue un imperio enorme.»** El corazón era el sur y el centro de Irak. Más allá había tierras que pagaban tributo y aliados que cambiaban de bando.
+- **«Lo destruyeron los nómadas.»** El golpe final vino de Irán, y las causas fueron varias.
+- **«A Amar-Sin lo mató un zapato.»** Lo dice una crónica de más de mil años después, escrita para dar una lección.
+- **«Con Ur desaparecieron los sumerios.»** Desapareció su último reino. Su lengua se siguió estudiando casi dos mil años.
+## 4.4 Cómo lo sabemos
+- **Tablillas de oficina.** Son la gran fuente: recibos, listas y cuentas de Girsu, Umma, Puzrish-Dagan, Ur y Nippur.
+- **Nombres de año.** Cada año se llamaba por un hecho importante. Puestos en orden forman una crónica.
+- **Inscripciones, himnos y leyes.** Cuentan lo que el rey quería que se supiera.
+- **Cartas y lamentos.** Los conocemos por copias escolares de dos o tres siglos después. Hay que leerlos con cuidado.
+!nota Tantos documentos pueden engañar. La mayoría cubre solo unos cuarenta años y unas pocas instituciones.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que hubo cinco reyes y su orden | Que Ur-Nammu era pariente de Utu-hegal | Cómo llegó exactamente al poder |
+| Que el reino funcionaba por provincias y turnos | Que los tres últimos reyes pudieron ser hermanos | Cuánta gente vivía en el reino |
+| Que Ur cayó y el rey fue apresado | Que Ibbi-Sin era muy joven al empezar | Cómo y cuándo murió |
+## 4.5 Dónde verlo hoy
+- **Ur, Irak.** El zigurat.
+- **Museo Penn, Filadelfia.** Una gran losa atribuida a Ur-Nammu.
+- **Museos Arqueológicos de Estambul.** Tablillas con las leyes y miles de documentos.
+- **En internet.** Las bases de datos CDLI y BDTNS reúnen casi todas las tablillas publicadas.
+# V. Apéndices
+## 5.1 Glosario
+- **Amorreos:** pueblos del oeste, muchos de ellos pastores.
+- **Bala:** turno en que cada provincia entregaba bienes y trabajo.
+- **Elam:** país del sudoeste del actual Irán.
+- **Ensi:** en esta época, gobernador de una provincia.
+- **Escriba:** persona que sabía escribir y vivía de ello.
+- **Gutis:** pueblo de los montes Zagros, al este.
+- **Ración:** cantidad fija de comida o lana que se daba a cambio de trabajo.
 - **Zigurat:** torre escalonada con un templo en lo alto.
-## Documentos relacionados
-[Ur](ur) · [Ur-Nammu](ur-nammu) · [Shulgi](shulgi) · [Amar-Sin](amar-sin) · [Shu-Sin](shu-sin) · [Ibbi-Sin](ibbi-sin) · [Caída de Ur](caida-de-ur) · [Civilización sumeria](sumer)
-## Fuentes
+## 5.2 Para seguir leyendo
+[Civilización sumeria](sumer) · [Ur](ur) · [Ur-Nammu](ur-nammu) · [Shulgi](shulgi) · [Amar-Sin](amar-sin) · [Shu-Sin](shu-sin) · [Ibbi-Sin](ibbi-sin) · [Construcción del zigurat de Ur](construccion-del-zigurat-de-ur) · [Caída de Ur](caida-de-ur)
+## 5.3 Fuentes
 **Consultadas para este documento**
-- *The Electronic Text Corpus of Sumerian Literature*, Universidad de Oxford: himnos, cartas y lamentos.
+- *The Electronic Text Corpus of Sumerian Literature*, Universidad de Oxford: himnos, cartas, lamentos y *La muerte de Ur-Namma*.
 - Salmanowicz, K. Reseña de P. Michalowski, *The Correspondence of the Kings of Ur* (2011).
 - Aytan, O. A. «Population Pressure, Climate Change and Grain Famine in the Process of Destruction of Third Dynasty of Ur». *Gaziantep University Journal of Social Sciences* 23, 2024.
-- Wikipedia en inglés, «Third Dynasty of Ur» y «Puzrish-Dagan», para las cifras de tablillas y ganado.
+- Wikipedia en inglés, «Third Dynasty of Ur», «Puzrish-Dagan», «Code of Ur-Nammu», «Garšana», «Gu’abba» y «Shulgi».
+- «Geme-Suen v. Ur-lugal’s Wife: A Court Case in Ancient Mesopotamia». *World History Encyclopedia*.
 **Citadas a través de las anteriores o del documento general**
 - Sallaberger, W. y Westenholz, A. *Mesopotamien: Akkade-Zeit und Ur III-Zeit*, 1999.
 - Frayne, D. *Ur III Period (2112–2004 BC)*. RIME 3/2, 1997.

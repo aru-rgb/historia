@@ -1,86 +1,245 @@
-resumen: Deseo, ambición, violencia y estrella de la tarde: la diosa más contradictoria y más presente de Mesopotamia.
+resumen: La diosa sumeria del amor y de la guerra, explicada desde cero: quién era, sus historias contadas, cómo se la adoraba y qué se dice de ella que no es verdad.
 relacionados: religion-sumeria uruk eanna-el-recinto-sagrado-de-uruk el-descenso-de-inanna-al-inframundo inanna-y-enki dumuzi-tammuz-el-dios-que-muere el-matrimonio-sagrado-sumerio himnos-de-enheduanna utu-shamash-dios-del-sol-y-la-justicia gilgamesh
 ---
-# Apertura
-## Ficha rápida
-!entrada «Yo soy la santa Inanna. ¿Dónde están mis funciones?» Así se queja en un poema. Los demás dioses tenían un oficio claro. Ella los quería todos, y con los siglos casi lo consiguió.
-: Nombre sumerio = Inana o Inanna
+# I. Introducción
+## 1.1 De un vistazo
+!entrada Inanna era la diosa sumeria del amor, del deseo y de la guerra. También era la estrella más brillante del cielo. Se la adoró durante unos tres mil años, primero con ese nombre y después con el de **Ishtar**. Es la diosa con más historias de toda Mesopotamia, y en casi ninguna se queda quieta.
+Si nunca has oído hablar de ella, basta con cuatro ideas:
+- **De quién era.** De los **sumerios**, el pueblo que creó algunas de las primeras ciudades del mundo en el sur del actual Irak. Creían en muchos dioses, y cada ciudad tenía el suyo.
+- **Cuál era su ciudad.** **[Uruk](uruk)**, la mayor de todas en su época. Su templo se llamaba **Eanna**, «casa del cielo».
+- **De qué se ocupaba.** Del amor y del combate a la vez. Para los sumerios tenían algo en común: ninguna de las dos cosas se puede controlar.
+- **Por qué tiene dos nombres.** Inanna es el nombre sumerio. Los pueblos vecinos que hablaban acadio adoraban a una diosa parecida, Ishtar. Con el tiempo se convirtieron en la misma.
+### Ficha rápida
+: Nombre sumerio = Inanna (o Inana), que se suele traducir «señora del cielo»
 : Nombre acadio = Ishtar
-: Significado = Se suele leer «señora del cielo»; se han propuesto otros
-: Ámbito = Sexualidad, conflicto, poder y el planeta Venus
-: Ciudad = Uruk; tuvo templos en casi todo el país
-: Templo = Eanna, «casa del cielo»
-: Padre = An, Nanna o Enki, según la tradición
-: Hermanos = Utu y Ereshkigal
-: Esposo = Dumuzi
-: Símbolos = El haz de cañas, la estrella de ocho puntas y el león
-## En pocas palabras
-Inanna no es una diosa madre ni una esposa ejemplar. Desea, conquista, se enfada y cambia el orden de las cosas. Los reyes se decían amados por ella. Al unirse con la Ishtar semítica reforzó su lado guerrero. Fue una de las divinidades más importantes de Mesopotamia durante unos tres mil años.
-## Cómo lo sabemos
-Su símbolo aparece en los primeros textos e imágenes de Uruk. Hacia el 2600 a. C. las listas de Fara la ponen en tercer lugar, tras An y Enlil. Tenemos además poemas largos, cantos de amor, himnos y sus templos.
-## Línea del tiempo
-> c. 3300 – 3000 a. C. = El Vaso de Uruk muestra sus haces de cañas.
-> c. 2600 a. C. = Tercera en las listas de dioses de Fara.
-> c. 2300 a. C. = Se une a Ishtar y crece su aspecto guerrero. Himnos atribuidos a Enheduanna.
-> c. 2100 – 1900 a. C. = Los reyes de Ur e Isin se presentan como sus esposos.
-> c. 1800 a. C. = Copias escolares del descenso y de otros poemas.
-> I milenio a. C. = Ishtar de Nínive y de Arbela, diosas de los reyes asirios.
-# La diosa
-## Lo que une sus contrastes
-La estrella de la mañana y la de la tarde son la misma, Venus, que aparece, desaparece y vuelve. Inanna cruza límites del mismo modo: entre el cielo y el mundo inferior, entre la paz y la guerra. Un himno dice que está en su mano convertir a un hombre en mujer y a una mujer en hombre.
+: Se ocupa de = El amor, el deseo, la guerra, el poder de los reyes
+: En el cielo = El planeta Venus
+: Ciudad = Uruk
+: Templo = Eanna
+: Hermanos = Utu, el sol, y Ereshkigal, la reina de los muertos
+: Marido = Dumuzi, un pastor
+: Señales para reconocerla = El haz de cañas, la estrella de ocho puntas y el león
 !fig sumer-42
-## Amor y poder
-La poesía la muestra como una joven enamorada, con madre, hermano y pretendientes. Otras veces es una fuerza política que da la corona, el trono y el cetro.
-!caja Se discute: ¿se casaba el rey con la diosa?
-Varios himnos describen la unión del rey, en el papel de Dumuzi, con Inanna. Durante mucho tiempo se tomó por una ceremonia real con una sacerdotisa. Hoy muchos especialistas son prudentes: **pudo ser un rito, una imagen poética o una idea política**. No hay ningún registro que describa el acto.
+### Línea del tiempo
+> c. 3300 – 3000 a. C. = Sus haces de cañas aparecen en el Vaso de Uruk.
+> c. 2600 a. C. = Una lista de dioses la pone en tercer lugar.
+> c. 2300 a. C. = Se une a Ishtar y crece su lado guerrero.
+> c. 2100 – 1900 a. C. = Los reyes de Ur y de Isin dicen ser sus esposos.
+> c. 1800 a. C. = Los estudiantes copian sus poemas. Gracias a ellos los conocemos.
+> c. 1350 a. C. = Una estatua de la Ishtar de Nínive viaja a Egipto.
+> Siglo VII a. C. = Es la gran diosa de los reyes asirios.
+> c. 570 a. C. = Babilonia le dedica su puerta azul.
+> Primeros siglos d. C. = Su culto se apaga.
+## 1.2 Por qué importa
+Estamos acostumbrados a que cada dios antiguo tenga un cajón: el del mar, el de la guerra, la del amor. Inanna no cabe en ninguno. En un poema se queja precisamente de eso. Los demás tienen su oficio, dice, ¿y el mío cuál es?
+Eso la hace muy útil para nosotros. A través de ella vemos qué pensaban los sumerios de las cosas que desordenan la vida: enamorarse, tener ambición, perder una guerra, morirse. No la hicieron buena. La hicieron parecida a nosotros, pero con mucho más poder.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la vida de Inanna contada entera, desde que era una muchacha. Los sumerios no la escribieron así, de un tirón. Cada historia es un poema distinto, y a veces se contradicen. Aquí van seguidas, en el orden que mejor se entiende, y se avisa cuando dos poemas no cuentan lo mismo. Al final está la otra historia, la de la gente que creyó en ella.
+### La hija de la Luna
+Inanna era joven, y lo fue siempre. En casi todos los poemas es una muchacha que está empezando a vivir, con mucha energía y poca paciencia.
+Era hija de grandes dioses, aunque no siempre de los mismos. En la versión más repetida, su padre es **[Nanna](nanna-sin-dios-de-la-luna)**, la luna, y su madre, **Ningal**. En Uruk se la llamaba también hija de **[An](an-anu-dios-del-cielo)**, el cielo. En otra historia trata de padre a **Enki**, el dios más listo. Para los sumerios no era un problema. Cada ciudad contaba la familia a su manera.
+Tenía un hermano, **[Utu](utu-shamash-dios-del-sol-y-la-justicia)**, el sol, que lo ve todo desde arriba. Se llevaban muy bien, y en los poemas es a él a quien acude cuando necesita algo. Y tenía una hermana, **[Ereshkigal](ereshkigal-y-el-inframundo-mesopotamico)**, que vivía en el sitio contrario, bajo la tierra, y mandaba sobre los muertos. De esa hermana se hablaba poco.
+!fig sumer-37
+### El árbol junto al río
+En sus primeros años no tenía gran cosa. Un poema cuenta que una tormenta arrancó un árbol joven a la orilla del Éufrates y que la corriente se lo llevaba. Ella lo recogió, lo plantó en su huerto de **[Uruk](uruk)** y lo cuidó con sus propias manos. Tenía un plan. Cuando creciera, se haría con la madera una silla y una cama. En realidad quería un trono.
+Pasaron los años y el árbol se hizo grande. Pero cuando fue a cortarlo no pudo. En las raíces había hecho su nido una serpiente a la que no asustaba ningún conjuro. En las ramas criaba a sus polluelos **Anzu**, un ave monstruosa. En el tronco vivía el espíritu de una muchacha.
+Inanna, a la que siempre le gustaba reír, lloró. Fue a contárselo a su hermano, y Utu no la ayudó. Entonces se lo contó a **[Gilgamesh](gilgamesh)**, el rey de la ciudad. Él se ciñó un cinturón pesado, cogió su hacha de bronce y mató a la serpiente. El ave se llevó a sus crías a las montañas. El espíritu huyó al desierto. Gilgamesh arrancó el árbol y le entregó la madera a la diosa para su silla y su cama.
+### ¿Y yo qué?
+Otro poema cuenta cómo se repartieron los trabajos del mundo. Enki va dando un oficio a cada dios. A uno, los ríos. A otro, los ladrillos. A otro, los rebaños.
+Cuando termina, llega Inanna enfadada y llorando. Todas las demás tienen algo, protesta. Una ayuda en los partos. Otra trabaja el metal. Nisaba tiene la escritura y la vara de medir. Nanshe se ocupa de los peces. ¿Y yo? Yo soy la santa Inanna. ¿Cuál es mi oficio?
+Enki le contesta que ya le ha dado mucho. Le ha dado la voz, la ropa, el cayado del pastor, las palabras que animan y las palabras que anuncian desgracia en la batalla. Y le echa algo en cara: tú amontonas cabezas como si fueran polvo y destruyes lo que no hay que destruir.
+Es el mejor retrato que hicieron de ella. Tiene poder, pero no cabe en ningún cajón. Y nunca le parece bastante.
+### Una visita con mucha cerveza
+Así que fue a buscar más.
+Enki vivía en la ciudad de [Eridu](eridu). Guardaba en su casa unos poderes que los sumerios llamaban **me**. Es una palabra difícil de traducir. Eran las cosas que hacen falta para que la gente pueda vivir junta: la realeza, los oficios, la música, el consejo, la escritura, la familia reunida. También la mentira, el miedo y la guerra, porque una ciudad las tiene.
+Inanna se puso guapa y fue a visitarlo. Enki mandó que la recibieran con pastel, agua fresca y cerveza. Bebieron, y compitieron a ver quién bebía más. Él se fue poniendo contento. Y cada vez que levantaba el vaso, le regalaba algo. Toma, el trono. Toma, el arte del carpintero. Toma, el arte de escribir. Fueron más de cien.
+!fig sumer-38
+Cuando se le pasó, miró alrededor y no encontró sus poderes. Preguntó a su ministro, y el ministro le fue contestando: se los has dado a tu hija. Iban en el barco de ella, camino de casa.
+Mandó a detenerla. Seis veces, en seis paradas del viaje, y cada vez con seres más temibles: cincuenta gigantes, cincuenta monstruos del agua, todos los peces grandes juntos. Inanna se indignaba. ¿Mi padre ha cambiado su palabra? Y llamaba a su ayudante, **Ninshubur**, para que defendiera el barco. A la séptima ya estaban en Uruk. Entraron por la Puerta de la Alegría, y la ciudad salió a recibirlos.
+Al descargar aparecieron incluso más poderes de los que le habían dado. El final está roto, pero parece que hicieron las paces. Así explicaban los sumerios por qué Uruk era una ciudad tan grande. Lo había conseguido su diosa.
+### Una casa bajada del cielo
+Le faltaba una casa a su altura, y le gustaba la de An.
+De esta historia solo quedan trozos. Cuenta que el **Eanna**, «la casa del cielo», era de An, y que Inanna decidió quedarse con ella. Se lo dijo a su hermano, y esta vez Utu prometió ayudarla. Un pescador la guio entre los cañaverales de las marismas, donde el viento del sur hundía las barcas. Ella venció a un escorpión cortándole la cola, y llegó.
+An se quedó desconcertado. Mi hija se ha hecho más poderosa que yo, dice. Se enfada, y al final lo acepta. Decreta que aquella casa será firme como el cielo y que nadie la derribará.
+Los arqueólogos no pueden decir nada de aquel viaje. Pero sí saben que el Eanna fue de verdad su templo durante casi tres mil años, y que en la misma ciudad se honraba también a An.
+### El hermano que preguntaba por la sábana
+Llegó el momento de casarse. Los poemas de esa época de su vida son de los más alegres que se escribieron en Sumer, y seguramente se cantaban.
+En uno, Utu le dice que le va a traer lino para una tela. Ella pregunta quién se lo preparará, y él contesta que lo traerá preparado. ¿Y quién lo hilará? Lo traeré hilado. ¿Y quién lo tejerá? Lo traeré tejido. ¿Y quién lo blanqueará? Lo traeré blanco. Entonces ella hace la única pregunta que le importaba: ¿y quién se acostará conmigo en esa sábana? Tu novio, le responde. Y le dice quién es.
+### El pastor y el labrador
+En otro poema tiene dos pretendientes. Uno era labrador y se llamaba **Enkimdu**. El otro, **[Dumuzi](dumuzi-tammuz-el-dios-que-muere)**, era pastor. Utu le aconseja al pastor: su mantequilla es buena, su leche es buena. A ella le gusta más el labrador y no quiere saber nada de lana áspera.
+Dumuzi no se rinde. ¿En qué es mejor que yo? Si él te da harina, yo te doy una oveja. Si él te da cerveza, yo te doy leche. Si él te da pan, yo te doy queso. Luego se encuentra con el otro a la orilla del río y busca pelea. El labrador, que era un hombre tranquilo, no quiere. Que tus ovejas pasten en mis campos, le dice, y que beban en mi canal. Hasta le ofrece trigo y habas para la novia.
+!fig sumer-34 El trabajo de los pastores, el mundo de Dumuzi.
+Ganó el pastor. Y ella acabó enamorada de él, porque los demás poemas no dejan ninguna duda.
+### La excusa para mamá
+Una de aquellas canciones podría cantarse hoy. Inanna ha pasado el día bailando y se ha encontrado con Dumuzi. Él la abraza. Ella le pide que la suelte, que tiene que volver a casa. ¿Qué mentira le voy a contar a mi madre?
+Yo te la enseño, contesta él. Dile que tu amiga te llevó a bailar a la plaza, que tocó el tambor y cantó para ti y que se os pasó el tiempo. Mientras se lo cuentas a tu madre, quédate conmigo a la luz de la luna.
+En el trozo siguiente, él está en la puerta de la casa y ella corre de un lado a otro sin saber qué hacer. Ha venido a pedirla.
+Se casaron, y con la boda el pastor se convirtió en rey de Uruk.
+### La montaña que no se inclinó
+Conviene no olvidar la otra mitad. La misma muchacha de las canciones era la diosa de la guerra.
+Un poema cuenta que un día, dando la vuelta al mundo, pasó junto a **Ebih**, una cordillera al nordeste de Sumer. La montaña no se inclinó ante ella. No pegó la nariz al suelo ni arrastró los labios por el polvo. Inanna decidió destruirla.
+Se vistió como una reina, cogió las armas y fue al atardecer a pedir permiso a An. El dios del cielo intentó quitárselo de la cabeza. Esa montaña da miedo hasta a los dioses, le dijo. Sus árboles llegan al cielo, sus leones van en parejas, sus jardines están llenos de fruta. No podrás con ella.
+No le hizo ningún caso. Afiló el puñal, agarró a la montaña por el cuello como quien arranca una mala hierba y le hundió la hoja. Quemó los bosques y secó los ríos. Cuando acabó, le habló al montón de piedras: por ser tan alta, por no postrarte, te he derribado.
+Muchos creen que detrás hay una guerra de verdad, en la época de los reyes de [Acad](imperio-acadio), contra la gente de aquellas montañas. No está demostrado.
+### El hortelano
+Hay otra historia muy dura, y los sumerios la contaron sin suavizarla.
+Inanna había recorrido el cielo y la tierra y estaba agotada. Se tumbó a la sombra de un álamo, al borde de un huerto, y se quedó dormida. El hortelano, un muchacho llamado **Shukaletuda**, la vio. Abusó de ella mientras dormía y volvió a su bancal.
+Al amanecer, ella se miró y entendió lo que había pasado. Quiso saber quién había sido. Llenó de sangre los pozos del país, y la gente no tuvo otra cosa que beber. Levantó tormentas de polvo. Cerró los caminos. Después de cada castigo lo buscaba, y no lo encontraba, porque el muchacho, por consejo de su padre, se había escondido entre la multitud de la ciudad.
+Entonces fue a Enki y exigió justicia. Él se la concedió. Cruzó el cielo como un arcoíris y lo encontró en las montañas, intentando hacerse pequeño. Morirás, le dijo. Pero tu nombre no se olvidará. Lo cantarán los pastores mientras baten la mantequilla.
+Es un poema extraño. No se burla de ella ni le echa la culpa. Cuenta que lo que le hicieron fue un crimen y que no paró hasta que se reconoció.
+### El viaje al país de los muertos
+Un día, Inanna decidió bajar al reino de su hermana, el lugar de donde nadie vuelve. El poema no explica bien por qué. Dice que iba al funeral de un cuñado, pero parece una excusa. Quizá quería mandar también allí.
+Dejó sus templos, ciudad por ciudad. Se puso el turbante, el collar de piedra azul, las cuentas del pecho, el anillo de oro y la ropa de reina, y cogió la vara de medir. Y avisó a Ninshubur: si no vuelvo, llora por mí, toca el tambor y pide socorro a tres dioses. Primero a **[Enlil](enlil-senor-del-viento)**. Si no te ayuda, a Nanna. Si tampoco, a Enki. Él sabrá qué hacer.
+Había siete puertas. En la primera le quitaron el turbante. En la segunda, el collar. Cada vez preguntaba qué significaba aquello, y cada vez le contestaban lo mismo: calla, Inanna, así son las normas de abajo. En la séptima le quitaron el vestido. Llegó ante su hermana desnuda y sin nada.
+Aun así, la hizo levantarse y se sentó en su trono. Los siete jueces de los muertos la miraron, y bastó. Inanna murió, y la colgaron de un gancho.
+### Los que se quejaron con ella
+Pasaron tres días y tres noches. Ninshubur se vistió de luto y fue de dios en dios. Enlil y Nanna le dijeron casi lo mismo: ha querido el cielo y ha querido también lo de abajo; quien llega allí, allí se queda.
+Enki sí se preocupó. Se limpió la suciedad de las uñas y con ella hizo dos seres diminutos. Le dio a uno la planta de la vida y al otro el agua de la vida, y les explicó cómo portarse.
+Se colaron por las rendijas como moscas. Abajo encontraron a Ereshkigal enferma, gimiendo de dolor. No la amenazaron ni le pidieron nada. Hicieron algo mucho más raro: se quejaron con ella. Ay, mis entrañas, decía. Ay, tus entrañas, decían ellos. Nadie la había acompañado nunca. Agradecida, les ofreció un río lleno de agua y un campo lleno de grano. No los quisieron. Pidieron el cuerpo colgado.
+Echaron sobre él la planta y el agua, e Inanna se levantó. Pero el país de los muertos no regala a nadie. Si ella salía, otro tenía que entrar.
+### El marido en el trono
+Subió rodeada de demonios que venían a buscar al sustituto. No comen, no beben y no aceptan regalos, dice el poema. No conocen los besos de una mujer ni los de un hijo.
+En la puerta estaba Ninshubur, vestida de luto. Nos la llevamos, dijeron. No, contestó Inanna. Es la que me ha salvado. En la ciudad de [Umma](umma) encontraron al dios **Shara**, tirado en el polvo por ella. Nos lo llevamos. No, es el que me canta y me peina. En Bad-tibira estaba **Lulal**. Tampoco.
+Entonces llegaron a Uruk, junto a un gran manzano. Allí estaba Dumuzi. No lloraba. Estaba sentado en un trono, muy bien vestido.
+Ella lo miró como la habían mirado abajo. Lleváoslo, dijo.
+### El sueño de Dumuzi
+Lo que le ocurrió a él se contó muchas veces, y cada poema tiene sus detalles.
+En uno, Dumuzi ha tenido una pesadilla. Cañas que se levantan a su alrededor, el fuego apagado, su vaso tirado, su cayado perdido y el redil vacío, barrido por el viento. Llama a su hermana, **Geshtinanna**, que sabe leer los sueños. Hermano, le dice ella, no me lo cuentes más. Es malo. Vienen a por ti.
+Se escondió en las zanjas del campo. Los demonios le ofrecieron a la hermana agua y grano si lo delataba, y se negó. Se los ofrecieron a un amigo, y aceptó.
+Lo atraparon. Él levantó las manos hacia el sol. Utu, soy tu cuñado, le dijo. Cámbiame las manos y los pies por los de una gacela. Utu se compadeció, y escapó corriendo. Lo volvieron a coger, y escapó otra vez. Se refugió en casa de una anciana, que le dio agua y harina, y también allí lo encontraron. Al final llegó al redil de su hermana. Los demonios entraron uno a uno. Uno pegó fuego al cerrojo, otro tiró el cayado, otro volcó el vaso. Todo quedó como en el sueño.
+### Medio año cada uno
+Entonces Inanna lloró.
+Puede sorprender, porque era ella quien lo había entregado. Los poetas no intentaron explicarlo. En varios poemas se arranca el pelo y lo busca por todas partes. En uno, una mosca le dice dónde está, y ella, en premio, le concede vivir para siempre en las tabernas. En otro, a Dumuzi lo han matado en casa de una vieja llamada **Bilulu**, e Inanna la castiga convirtiéndola en un odre de agua fresca para los que cruzan el desierto.
+La solución llegó por la hermana. Geshtinanna se ofreció a ocupar su lugar, y se repartieron la pena. Medio año abajo él, y medio año ella.
+Muchos lo han relacionado con el verano de Irak, cuando la hierba se quema y las ovejas dejan de dar leche. En ese mes, que llevaba su nombre, las mujeres de las ciudades lloraban a Dumuzi en voz alta. Lo siguieron haciendo durante siglos. La Biblia cuenta que algunas lo lloraban a la puerta del templo de Jerusalén.
+### El héroe que le dijo que no
+Siglos después, en la versión babilónica del poema de Gilgamesh, Inanna es ya **Ishtar**. Ve al héroe recién lavado y bien vestido, le gusta y le propone que se case con ella. Le ofrece un carro de oro y piedra azul.
+Gilgamesh le contesta con una lista: todos los que la amaron antes, y cómo acabó cada uno. El primero, Dumuzi, al que lloran todos los años.
+Ofendida, sube al cielo y consigue que su padre le preste un toro monstruoso. Lo suelta contra Uruk, su propia ciudad. Gilgamesh y su amigo Enkidu lo matan. Los dioses deciden que uno de los dos tiene que morir por ello, y muere Enkidu.
+Es una escena extraordinaria. Un hombre le echa en cara a una diosa lo que cuentan de ella los poemas. Quien la escribió se los sabía muy bien.
+### La otra historia: la de quienes creyeron en ella
+Todo lo anterior ocurre en el mundo de los relatos. Pero Inanna tiene también una historia que se puede fechar, la de las personas que le rezaron. Duró más de tres mil años.
+Empieza en Uruk, hacia el 3300 a. C. En los primeros vasos y tablillas aparece ya su señal, un haz de cañas con la punta doblada, como el poste de la puerta de una cabaña. En las tablillas más antiguas hay una Inanna de la mañana y otra de la tarde, como el planeta Venus. Cada una recibía sus ofrendas.
+### Una casa en cada ciudad
+No se quedó en Uruk. En **Zabalam**, una ciudad del sur, tenía un santuario muy antiguo. En [Kish](kish) la consideraban la esposa de Zababa, el dios guerrero del lugar, y un rey de allí, Agga, el mismo que en el poema cercó Uruk, aparece en una cuenta de piedra dedicada a ella. En [Nippur](nippur) su templo se reconstruyó una y otra vez en el mismo sitio, y en él apareció un cuenco de piedra con un felino que lucha contra una serpiente. Lleva escrito «Inanna y la serpiente».
+Por eso el poema del viaje al otro mundo empieza con la lista de las ciudades que deja atrás. Quien lo escuchaba esperaba oír el nombre de la suya.
+A su alrededor trabajaba gente muy particular. Los *gala* cantaban lamentos en **emesal**, una forma del sumerio que en los poemas usan las diosas y las mujeres. Los *kurgarra* desfilaban con puñales. De algunos se dice que no eran ni del todo hombres ni del todo mujeres. No sabemos cómo se veían ellos. Sabemos que la diosa que cruzaba todos los límites los quería cerca.
+### La ciudad que se quedó sin su diosa
+Hacia el 2300 a. C. los reyes de [Acad](imperio-acadio) unieron el país. Hablaban otra lengua y tenían su propia diosa guerrera, Ishtar. Las dos se fundieron. En las imágenes le salieron armas de los hombros y un león bajo el pie, y el rey [Naram-Sin](naram-sin) la nombraba antes que a casi nadie.
+Cuando aquel imperio se hundió, los sumerios buscaron una explicación, y ella estaba en el centro. Un poema, **[La maldición de Acad](la-maldicion-de-acad)**, cuenta que Inanna había hecho de Acad la ciudad más feliz del mundo. Los almacenes estaban llenos. Había monos y elefantes por las calles. Ella no dormía para que a nadie le faltara de nada.
+Un día llegó del templo de Enlil una palabra que nadie explica. Inanna se marchó, y se llevó las armas. Fue como si alguien apagara la luz. El rey se vistió de luto siete años, perdió la paciencia, atacó el templo de Enlil, y los dioses condenaron la ciudad.
+No ocurrió así. Los arqueólogos saben que aquel rey no destruyó el templo, sino que lo reconstruyó. Pero el poema enseña lo que se temía de verdad: no que los enemigos entraran, sino que la diosa se fuera.
+### La sacerdotisa expulsada
+De la misma época es la mujer que mejor la conoció. **[Enheduanna](enheduanna)**, hija del rey Sargón, era gran sacerdotisa de la Luna en [Ur](ur).
+En el poema *La exaltación de Inanna* habla ella misma. Un hombre llamado **Lugal-ane** se ha levantado contra su familia. La ha echado del templo donde llevaba años. Ha salido por la ventana como una golondrina, dice. Le han quitado la corona, y le han dado un puñal: esto te va bien. Ella reza a la Luna, el dios al que ha dedicado su vida, y la Luna no contesta.
+Entonces se vuelve hacia la hija. Le recuerda todo lo que es: la que ruge como la tormenta, la que devora países, la más grande de todos los dioses. El canto, dice, se le desbordaba por dentro. Lo que te recité a medianoche, dice, que el cantor te lo repita a mediodía.
+Al final la diosa escucha. Vuelve a ser luz, y ella recupera su puesto. Muchos estudiosos dudan de que lo escribiera Enheduanna, porque las copias son unos quinientos años posteriores. Si fue ella, es la primera persona del mundo que nos cuenta por escrito lo que le ha pasado y cómo se siente.
+### La fiesta del rey enamorado
+Hacia el 2100 a. C., los reyes de Ur, y después los de [Isin](isin), se presentaron como sus maridos, unos nuevos Dumuzi. Un himno del rey **Iddin-Dagan** deja ver cómo la celebraban.
+Es de noche y Venus brilla en el cielo como una antorcha. La gente la mira desde los tejados. Pasan los músicos con tambores y arpas. Pasa gente con ropa de hombre en el lado derecho y ropa de mujer en el izquierdo. Pasan los del puñal. Todos, dice el estribillo, desfilan ante la santa Inanna. Se le ofrecen cerveza, dátiles, queso, siete frutas y pan de muchas clases. A la luz de la estrella se juzga a los buenos y a los malos.
+En Año Nuevo se le prepara una cama de esparto perfumada con cedro, y encima una sábana. Ella se baña, y el rey se acerca con la cabeza alta. Al día siguiente hay banquete, y el país come hasta hartarse. Qué parte se hacía de verdad y qué parte solo se cantaba es algo que se sigue discutiendo.
+En los siglos siguientes el sumerio dejó de hablarse. Los estudiantes siguieron copiando sus poemas para aprender a escribir. Casi todo lo que has leído hasta aquí lo conocemos por sus ejercicios.
+### La diosa que viajó a Egipto
+Con el nombre de **Ishtar** se hizo internacional.
+En el norte, la gran ciudad de **Nínive** tenía la suya, a la que un pueblo vecino, los hurritas, llamaba **Shaushka**. Hacia el 1350 a. C., el rey de Mitanni, **Tushratta**, escribió al faraón, que era su yerno. La carta apareció en Egipto. Le cuenta que la diosa ha dicho que quiere ir a aquel país que ama, y que después volverá. La manda, es decir, manda su estatua. Recuerda que ya había ido una vez, en tiempos de su padre, y que la trataron muy bien. Le pide que la honre diez veces más. Y que no se la quede.
+¿Para qué fue? Se ha pensado que el faraón, **Amenhotep III**, era ya mayor y estaba enfermo, y que se esperaba que ella lo curase. La carta no lo dice. Otros creen que viajó para bendecir una boda. Imagina en todo caso el viaje: una estatua atravesando Siria con escolta, tratada como una reina que visita a otra corte.
+### No temas, rey
+Para los reyes de **Asiria** fue la diosa que gana las batallas. La más cercana era la de **Arbela**, la actual Erbil.
+Allí hablaba. Lo hacía por la boca de profetas, muchas veces mujeres, y los escribas lo apuntaban. Al rey **Asarhaddón**, que había tenido que pelear por el trono contra sus hermanos, le dijo: yo soy Ishtar de Arbela, la que pone a tus enemigos a tus pies. En otros mensajes le habla como una nodriza a un niño. No temas.
+Su hijo, **Asurbanipal**, cuenta que, antes de una guerra contra Elam, fue a llorar ante ella. Aquella noche un vidente la vio en sueños. Llevaba un arco en la mano y una espada desenvainada. Le hablaba al rey como una madre: quédate aquí, come, bebe y haz fiesta, que de la batalla me ocupo yo. El rey de Elam perdió la guerra y la cabeza.
+Es la misma muchacha que destrozó una montaña porque no la saludaba. Ahora tenía un imperio detrás.
+### Ciento veinte leones
+**Babilonia** le dedicó la puerta más hermosa que se había visto. La levantó el rey [Nabucodonosor II](nabucodonosor-ii), hacia el 570 a. C.
+Estaba cubierta de ladrillos vidriados de un azul muy profundo. Por ella subían filas de dragones, los del dios Marduk, y de toros, los del dios de la tormenta. El animal de Ishtar esperaba fuera. A los dos lados de la avenida que llevaba a la puerta caminaban unos ciento veinte leones con la boca abierta, sesenta en cada muro. En Año Nuevo, las estatuas de los dioses pasaban por en medio.
+Desde 1899 la excavó un equipo alemán dirigido por **Robert Koldewey**. Recogieron los trozos de ladrillo, uno por uno, y en Berlín volvieron a montar la parte de delante.
+### La Reina del Cielo
+La gente no la quería solo en los palacios. En Jerusalén, la Biblia se enfada porque las familias hacen pasteles para la **Reina del Cielo**: los hijos recogen la leña, los padres encienden el fuego y las mujeres amasan. No dice su nombre. Muchos especialistas creen que era Ishtar, o su pariente de aquellas tierras, **Astarté**, o una mezcla de las dos.
+Cuando el profeta les riñe, las mujeres le contestan algo que parece dicho ayer. Mientras le hacíamos ofrendas teníamos pan y nos iba bien. Desde que lo dejamos, nos falta de todo.
+En Uruk siguió teniendo templo cuando ya gobernaban reyes griegos. Por entonces, el planeta que los sumerios veían como Inanna era para los griegos la estrella de **Afrodita**. Los romanos lo llamaron Venus, y así lo llamamos todavía.
+### El silencio y la vuelta
+No hubo un último día. Llegaron otras religiones, los templos se quedaron sin quien los pagara y su culto se fue apagando durante los primeros siglos de nuestra era. En algún lugar, alguien le hizo la última ofrenda, y no sabemos quién ni cuándo.
+Durante mucho más de mil años nadie pudo leer sus historias. Volvieron a aparecer en trozos de barro excavados desde el siglo XIX, repartidos entre museos de varios países. Del viaje al mundo de los muertos se tardó décadas en conocer el final, porque la tablilla que decía quién pagaba la vuelta no aparecía. Por eso muchos libros viejos dicen que bajó a salvar a su marido. Hasta que alguien juntó los pedazos.
+Lo que contaban era que lo había entregado ella, y que después lloró.
+# III. Quién era Inanna
+## 3.1 El amor, la guerra y una estrella
+**En pocas palabras.** Lo que une sus dos caras es que cruza límites. Pasa de la noche al día, del cielo al mundo de los muertos, de la caricia al golpe.
+La pista está en el cielo. Los sumerios la veían en **Venus**, el astro que más brilla después del sol y de la luna. Venus aparece unas veces al anochecer y otras al amanecer. Entre medias desaparece unos días. Es la misma luz con dos vidas, y en Uruk había cultos distintos para la Inanna de la mañana y la de la tarde.
+Un himno le reconoce un poder que sorprende mucho a los lectores de hoy: el de convertir a un hombre en mujer y a una mujer en hombre. También en eso cruzaba la línea.
+**No era una diosa madre.** Se dice a menudo, y es un error. La maternidad apenas cuenta en sus historias. Para los partos estaba [Ninhursag](ninhursag-la-diosa-madre).
+## 3.2 Inanna e Ishtar
+**En pocas palabras.** Dos diosas de dos pueblos vecinos se fueron mezclando hasta ser una.
+En el sur se hablaba **sumerio**. Un poco más al norte, **acadio**, una lengua emparentada con el árabe y el hebreo. Los dos pueblos vivían mezclados, y compararon a sus dioses como quien compara palabras: tu Ishtar es mi Inanna. Hacia el 2300 a. C., cuando mandaban los reyes de Acad, el lado guerrero creció. En las imágenes le salen armas de los hombros y pisa un león.
+!caja Se discute: ¿cómo era antes de juntarse?
+**Algunos** creen que la Inanna más antigua era sobre todo una diosa del amor y que la guerra la trajo Ishtar.
+**El problema** es que casi todos sus poemas se copiaron después de la mezcla. No tenemos una Inanna «pura» con la que comparar.
 !fin
-## La guerrera
-Su aspecto militar se ve con claridad desde la época acadia, cuando los reyes invocan a la Ishtar belicosa. En las imágenes le salen armas de los hombros y pisa un león.
-# Sus historias
-## Los poderes robados
-En [*Inanna y Enki*](inanna-y-enki) bebe con el dios de la sabiduría, consigue los *me* y se los lleva en barco a Uruk. El poema explica por qué Uruk era una gran ciudad.
-## La bajada
-En [el descenso al mundo inferior](el-descenso-de-inanna-al-inframundo) atraviesa siete puertas, pierde un poder en cada una, muere y regresa. Alguien tiene que ocupar su sitio, y será su marido.
-## El árbol
-En otro poema cuida un árbol traído por el Éufrates para hacerse un trono y una cama. Una serpiente, un ave fabulosa y un espíritu se instalan en él. Su hermano Utu no la ayuda. Gilgamesh, sí.
-## El rechazo
-En la epopeya babilónica, Ishtar se ofrece a Gilgamesh y él le recuerda, uno por uno, el mal final de sus amantes. La diosa se venga enviando el toro del cielo.
-# Su culto
-## Uruk y el Eanna
-El Eanna de [Uruk](uruk) es uno de los conjuntos sagrados más antiguos y grandes que se conocen. Allí se han encontrado las primeras tablillas y el gran vaso con la fila de portadores que llevan ofrendas ante una mujer, quizá la diosa o su sacerdotisa.
+## 3.3 Los reyes que se decían sus maridos
+**En pocas palabras.** Varios reyes se presentaban como el nuevo Dumuzi, amado por la diosa. Era una manera de decir: el poder me lo ha dado ella.
+Un himno describe una fiesta de Año Nuevo. Se perfuma una cama. La diosa se baña. El rey se acerca con la cabeza alta. Después hay música y banquete, y ella decide un buen destino para el país.
+!caja Se discute: ¿pasaba de verdad?
+**Durante mucho tiempo** se dio por hecho que una sacerdotisa hacía el papel de la diosa y se unía al rey.
+**Hoy hay mucha más prudencia.** Pudo ser una ceremonia simbólica, una imagen de los poetas o una idea política. No hay ningún testigo, ningún nombre de mujer y ningún apunte en las cuentas, y eso que los sumerios lo apuntaban todo.
+**Se explica** en [El matrimonio sagrado](el-matrimonio-sagrado-sumerio).
+!fin
+# IV. Cómo se la adoraba
+## 4.1 Su casa en Uruk
+**En pocas palabras.** El **[Eanna](eanna-el-recinto-sagrado-de-uruk)** fue uno de los recintos sagrados más grandes y más duraderos del mundo antiguo. Era a la vez templo, almacén y empresa.
+La diosa vivía allí en forma de estatua. Cada día la vestían, le servían la comida y le cantaban. El templo tenía campos, talleres y rebaños. En sus terrenos aparecieron las tablillas escritas más antiguas que conocemos, que son cuentas.
+En el gran Vaso de Uruk, una fila de hombres lleva cestas llenas hasta una mujer que los espera en la puerta. Detrás de ella hay dos haces de cañas, la señal de Inanna. No sabemos si es la diosa o la sacerdotisa que la representa. Quizá esa pregunta a ellos les habría parecido rara.
 !fig foto-vaso-warka
-## Una fiesta en Nippur
-Bajo la III dinastía de Ur, su fiesta en Nippur llenaba la segunda mitad del sexto mes. La diosa visitaba los templos de Enlil y de Nanna. El rey participaba y le ofrecía un cabrito en la luna llena.
-## La voz de Enheduanna
+## 4.2 Sus fiestas
+En tiempos de los reyes de Ur se celebraba en [Nippur](nippur) una fiesta suya que duraba medio mes. La estatua salía de su templo y visitaba los de otros dioses, como quien va a ver a la familia. El rey le ofrecía un cabrito cuando había luna llena.
+La gente corriente casi nunca entraba en los templos. Las fiestas eran el momento de ver a la diosa de cerca.
+## 4.3 La mujer que le escribía
+Tres grandes himnos a Inanna llevan el nombre de **Enheduanna**. Era hija del rey Sargón de Acad y gran sacerdotisa de la Luna en Ur, hacia el 2300 a. C. En uno cuenta que un rebelde la ha echado de su templo. Ha pedido ayuda al dios al que servía, y él calla. Entonces se vuelve hacia Inanna y proclama que no hay nadie más grande.
 !fig sumer-40
-Tres grandes himnos a Inanna llevan el nombre de Enheduanna, hija de Sargón. En ellos la diosa está por encima de los demás dioses.
-!nota Enheduanna existió: lo prueban un disco y varios sellos de su época. Que escribiera estos himnos se discute, porque todas las copias son siglos posteriores.
-# Cierre
-## Mito y realidad
-- **«Es la diosa madre de la fertilidad.»** La maternidad es un rasgo secundario en ella. Para el nacimiento estaba Ninhursag.
-- **«En sus templos había prostitución sagrada.»** La idea viene sobre todo de Heródoto. Muchos especialistas la ponen en duda o la rechazan.
-- **«Toda figura femenina desnuda es Inanna.»** No se puede asegurar sin un símbolo o un texto.
-## Lo que no sabemos
-- Cuál era su carácter antes de unirse a Ishtar.
-- Si la Dama de Uruk es ella, otra diosa o una mujer.
-- Qué parte de sus cantos de amor se usaba en el culto.
-## Dónde verlo hoy
-- **Museo de Irak, Bagdad:** el Vaso y la Dama de Uruk.
-- **Penn Museum, Filadelfia:** el disco de Enheduanna.
-- **Instituto para el Estudio de las Culturas Antiguas, Chicago:** el sello de Ishtar con el león.
-- **Museo de Pérgamo, Berlín:** la puerta babilónica de Ishtar. El museo está cerrado por obras. Ha anunciado que reabre en junio de 2027, por partes: conviene consultar antes de ir.
-## Glosario
+!caja Se discute: ¿los escribió ella?
+**Que existió es seguro.** Se conserva un disco de piedra con su imagen y sellos de sus servidores.
+**Que escribiera los himnos** no se puede demostrar. Las copias son unos quinientos años posteriores. Si los escribió, es la primera persona de la historia que firma un poema.
+**Más en** [Himnos de Enheduanna](himnos-de-enheduanna).
+!fin
+# V. Lo que queda de ella
+## 5.1 Lo que vino después
+Con el nombre de Ishtar llegó a los imperios de Asiria y de Babilonia. La puerta azul de Babilonia, con sus toros y sus dragones, se llama de Ishtar. Los griegos veían en el planeta Venus a **Afrodita**, y los romanos le pusieron el nombre que usamos hoy. Se ha pensado muchas veces que la Afrodita griega heredó algo de las diosas de Oriente. Es probable, aunque no a través de un camino directo que podamos seguir.
+## 5.2 Mito y realidad
+- **«Era la diosa madre de la fertilidad.»** Es la diosa del deseo. La maternidad casi no aparece en sus historias.
+- **«En sus templos había prostitución sagrada.»** Viene sobre todo de un autor griego, Heródoto, que escribió muchos siglos después. La mayoría de los especialistas lo pone en duda o lo rechaza.
+- **«Bajó al mundo de los muertos a rescatar a su marido.»** Es al revés. Fue ella quien lo entregó.
+- **«Robó los poderes de Enki.»** Se los regaló, con testigos. Luego se arrepintió.
+- **«Toda figura antigua de una mujer desnuda es Inanna.»** Sin un símbolo o un texto no se puede saber.
+## 5.3 Cómo lo sabemos
+- **Los poemas.** Casi todos los conocemos por ejercicios de estudiantes de hacia el 1800 a. C. Muchas tablillas están rotas, y a algunas historias les falta un trozo.
+- **Las listas de dioses,** que los ordenaban por importancia.
+- **Las imágenes** con sus símbolos.
+- **Los restos de sus templos** y las cuentas de sus almacenes.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que era la gran diosa de Uruk | Que la guerra ganó peso al unirse a Ishtar | Cómo era antes de esa unión |
+| Que se la veía en el planeta Venus | Que Dumuzi se relaciona con el verano seco | Por qué baja al mundo de los muertos |
+| Que los reyes se decían amados por ella | Que hubo una ceremonia, al menos simbólica | Si alguna mujer hacía el papel de la diosa |
+## 5.4 Dónde verla hoy
+- **Museo de Irak, Bagdad.** El Vaso de Uruk.
+- **Museo Penn, Filadelfia.** El disco de Enheduanna y tablillas con sus poemas.
+- **Instituto para el Estudio de las Culturas Antiguas, Chicago.** Un sello donde pisa un león.
+- **Museo de Pérgamo, Berlín.** La puerta de Ishtar. El museo está cerrado por obras y ha anunciado que reabre por partes desde junio de 2027. Conviene consultarlo antes de ir.
+# VI. Apéndices
+## 6.1 Glosario
+- **Acadio:** lengua del norte de la llanura, emparentada con el árabe y el hebreo.
 - **Eanna:** recinto sagrado de Inanna en Uruk.
-- ***Me*:** poderes o normas de la vida civilizada.
-- **Sincretismo:** unión de dos divinidades en una.
-## Documentos relacionados
-[Religión sumeria](religion-sumeria) · [El descenso de Inanna](el-descenso-de-inanna-al-inframundo) · [Uruk](uruk) · [Utu](utu-shamash-dios-del-sol-y-la-justicia) · [Civilización sumeria](sumer)
-## Fuentes
+- **Himno:** poema que se canta en honor de un dios o de un rey.
+- **Me:** los poderes o normas que hacen posible la vida en sociedad.
+- **Sincretismo:** mezcla de dos dioses, o de dos religiones, en una sola cosa.
+## 6.2 Para seguir leyendo
+[Civilización sumeria](sumer) · [Religión sumeria](religion-sumeria) · [El descenso de Inanna](el-descenso-de-inanna-al-inframundo) · [Inanna y Enki](inanna-y-enki) · [Dumuzi](dumuzi-tammuz-el-dios-que-muere) · [Uruk](uruk)
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Heffron, Y. «Inana/Ištar (goddess)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - Barrett, C. E. «Was Dust Their Food and Clay Their Bread?». *Journal of Ancient Near Eastern Religions* 7, 2007, pp. 7 – 65.
 - Zettler, R. L. y Sallaberger, W. «Inana’s Festival at Nippur under the Third Dynasty of Ur». *Zeitschrift für Assyriologie* 101, 2011, pp. 1 – 71.
-- The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *Enki y el orden del mundo* (1.1.3), *Inana y Enki* (1.3.1), *El descenso de Inana* (1.4.1), *Inana C* (4.07.3) y *Gilgamesh, Enkidu y el mundo inferior* (1.8.1.4).
+- Stol, M. *Women in the Ancient Near East*. De Gruyter, 2016, capítulo sobre el matrimonio sagrado.
+- The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *Enki y el orden del mundo* (1.1.3), *Inana y Enki* (1.3.1), *El descenso de Inana* (1.4.1), *Inana C* (4.07.3), himno de Iddin-Dagan (2.5.3.1), *Gilgamesh, Enkidu y el mundo inferior* (1.8.1.4), *Inana y Ebih* (1.3.2), *Inana y Shu-kale-tuda* (1.3.3), *Inana y An* (1.3.5), *El sueño de Dumuzid* (1.4.3), *Inana y Bilulu* (1.4.4), *Dumuzid y Enkimdu* (4.08.33) dos cantos de Dumuzid e Inana (4.08.01 y 4.08.08), *La maldición de Agadé* (2.1.5) y *La exaltación de Inana* (4.07.2).
+- Wikipedia en inglés: «Inanna», «Ishtar of Arbela», «Amarna letter EA 23» e «Ishtar Gate».
+- La Biblia: Jeremías 7 y 44, para la Reina del Cielo, y Ezequiel 8, para Tammuz.
 **Citadas a través de las anteriores**
 - Selz, G. J. Estudio sobre Inanna e Ishtar, 2000.
 - Jones, P. «Embracing Inana», 2003.

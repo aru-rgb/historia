@@ -1,87 +1,192 @@
-resumen: Veinticinco años de grano caro, provincias perdidas y malas decisiones que acabaron con el último estado sumerio.
+resumen: Cómo se hundió en veinticuatro años el último gran reino sumerio, explicado desde cero: qué pasó, por qué, quién participó y qué cambió después.
 relacionados: sumer ur ibbi-sin ishbi-erra iii-dinastia-de-ur invasion-elamita-de-ur rebelion-de-ishbi-erra-contra-ibbi-sin captura-de-ibbi-sin muralla-contra-los-amorreos amorreos lamento-por-sumer-y-ur lamento-por-la-destruccion-de-ur evento-climatico-del-4-2-ka
 ---
-# Apertura
-## Ficha rápida
-!entrada Los reinos no suelen caer el día en que cae su capital. En Ur, el final empezó con algo casi invisible: en una oficina cercana a Nippur, por la que pasaban decenas de miles de ovejas al año, un día dejaron de escribir.
-: Fechas = c. 2026 – 2004 a. C.
-: Lugar = Sumer y las provincias de la III dinastía
-: Rey = Ibbi-Sin
-: Causas propuestas = Pérdida de provincias, escasez, guerras en Irán, rebelión de Isin, amorreos, clima
-: Golpe final = Toma de Ur por Elam y Shimashki
-: Consecuencia = Varios reinos en lugar de uno
-## En pocas palabras
-El reino de Ur dependía de que sus provincias enviaran grano, ganado y trabajadores. Cuando dejaron de hacerlo, la capital no pudo alimentarse ni pagar soldados. Un funcionario fundó otro reino en Isin. Ur resistió casi aislada hasta que la tomaron sus enemigos de Irán. No hubo una única causa: se rompieron muchas piezas que dependían unas de otras.
-## Línea del tiempo
+# I. Introducción
+## 1.1 De un vistazo
+!entrada En el año 2004 a. C., un ejército llegado del actual Irán tomó la ciudad de Ur y se llevó preso a su rey. Así acabó el último reino gobernado por los sumerios. Pero aquel día solo fue el final. El reino llevaba más de veinte años deshaciéndose, provincia a provincia, y podemos seguirlo casi mes a mes en los papeles de sus oficinas.
+Para entenderlo basta con cuatro ideas:
+- **Dónde.** En **[Ur](ur)**, una gran ciudad con puerto en el sur del actual Irak. Era la capital de un reino que llegaba hasta las montañas de Irán.
+- **Cuándo.** Entre el 2028 a. C., cuando sube al trono el último rey, y el 2004 a. C., cuando cae la ciudad.
+- **Qué pasó.** Las provincias dejaron de enviar comida a la capital. Hubo hambre. Un funcionario fundó otro reino. Y al final llegaron los enemigos.
+- **Por qué importa.** Porque es uno de los primeros hundimientos de un Estado que se puede seguir con documentos, y porque con él termina la historia política de los sumerios.
+### Ficha rápida
+: Fechas = c. 2028 – 2004 a. C.
+: Lugar = Sumer, en el sur del actual Irak
+: Reino que cae = La III dinastía de Ur
+: Rey = Ibbi-Sin, el quinto y último
+: Quién toma la ciudad = Gentes de Elam y de Shimashki, en Irán
+: Quién sale ganando = Ishbi-Erra, que funda un reino en Isin
+: Consecuencia = Varios reinos pequeños en lugar de uno grande
+!fig sumer-mapa-ur3
+### Paso a paso
+Los años no tenían número. Se cuentan por los del reinado: «año 6» quiere decir el sexto de Ibbi-Sin.
 > c. 2028 a. C. = Ibbi-Sin sube al trono.
-> Años 2 – 3 = Terminan los registros de Puzrish-Dagan. Eshnunna y Susa se separan.
-> Año 6 = Se refuerzan las murallas de Ur y Nippur. Faltan productos para las ofrendas.
-> Años 7 – 8 = La cebada alcanza precios desorbitados.
-> Desde el año 8, más o menos = Ishbi-Erra se hace fuerte en Isin.
-> Año 14 = El rey aún celebra una campaña contra Susa.
-> 2004 a. C. = Cae la ciudad.
-# Antes
-## Un éxito con una debilidad
-El sistema creado por [Shulgi](shulgi) reunía recursos de muy lejos y los repartía. Permitía mantener templos, talleres, ejércitos y una corte enorme. Pero todo pasaba por el mismo sitio. Un fallo en varias provincias a la vez no tenía repuesto.
+> Años 2 y 3 = Se cierran los registros del gran centro de ganado. Se separan las primeras provincias.
+> Año 6 = Se refuerzan las murallas de Ur y de Nippur.
+> Años 7 y 8 = El precio de la cebada se dispara.
+> Hacia el año 8 = Ishbi-Erra se hace fuerte en Isin.
+> Año 14 = El rey todavía celebra una campaña contra Susa, en Irán.
+> 2004 a. C. = Cae Ur. El rey es llevado preso a Irán.
+> Unos años después = Ishbi-Erra expulsa a los soldados que habían quedado en la ciudad.
+## 1.2 Por qué importa
+Los imperios antiguos suelen desaparecer en una frase: «y entonces fue destruido». Aquí no. Aquí tenemos los recibos.
+Eso nos enseña algo que vale para otras épocas. Un Estado no suele caer porque un enemigo muy fuerte derribe un muro. Cae porque antes, sin ruido, ha dejado de funcionar: no llegan los impuestos, nadie obedece desde lejos, falta lo básico. Cuando aparece el enemigo, empuja una puerta que ya estaba abierta.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de la caída contada entera y en orden, desde que nació el problema hasta que volvió la gente. No hace falta saber nada antes. Una parte se conoce por cuentas y fechas de la época. Otra, por cartas y poemas copiados después, y entonces se avisa.
+### Un reino joven
+Todo empezó unos cien años antes, cuando nadie pensaba en caídas.
+El sur de Irak era entonces un conjunto de ciudades, cada una con su dios, sus campos y su orgullo. Hacia el 2112 a. C., un hombre llamado **[Ur-Nammu](ur-nammu)** las reunió bajo una sola capital, **[Ur](ur)**. Abrió canales, levantó torres para los dioses y puso su nombre a unas leyes. Fue un reino construido deprisa sobre ciudades que habían sido libres, y que se acordaban de ello.
+Su hijo, **[Shulgi](shulgi)**, reinó casi medio siglo y lo convirtió en otra cosa. Le dio soldados propios, provincias, caminos con posadas, pesas iguales para todos y escuelas llenas de escribas. Se hizo adorar como un dios. Y organizó un sistema para que todo lo que producía el país pasara por las manos del rey.
+Ese sistema fue su gran obra. También fue el sitio por donde se rompió.
+### El reino que lo apuntaba todo
+Imagina un país donde se apunta cada oveja. No es una exageración. En el centro del reino, cerca de la ciudad de [Nippur](nippur), había un corral inmenso llamado **Puzrish-Dagan**. Allí llegaban animales de todas partes, unos doscientos cada día. Se contaban y se volvían a enviar: unos a los templos, otros a los soldados, otros a la cocina del rey. Cada entrada y cada salida quedaba escrita en un trocito de barro del tamaño de una galleta.
+El reino funcionaba por **turnos**. Un mes le tocaba a una provincia mandar lo suyo: cebada, cañas, madera, trabajadores. Al mes siguiente le tocaba a otra. Las tierras de la montaña pagaban en ganado. Todo se repartía desde el centro.
 !fig sumer-29
-## Fronteras caras
-Los reyes combatían casi cada año en los Zagros. También fortificaron el país contra los [amorreos](amorreos). Nada de eso resolvió el problema para siempre.
-# Protagonistas
-## Los que sostenían y los que soltaron
-- **[Ibbi-Sin](ibbi-sin),** el rey que heredó la máquina.
-- **[Ishbi-Erra](ishbi-erra),** hombre de Mari al servicio de Ur, que terminó fundando la dinastía de Isin.
-- **Los gobernadores,** que eligieron entre seguir enviando grano a la capital o guardarlo para los suyos.
-- **La gente de las raciones,** la primera en notar que la medida venía más vacía.
-# Lo que pasó
-## Primero: el silencio
-Las tablillas de cada provincia llevan la fecha del rey. Cuando una ciudad deja de usarla, ha dejado de obedecer. Una tras otra, así desaparecen Eshnunna, Susa, Umma, Girsu y Nippur.
-!nota Que se acabe un archivo no siempre significa rebelión. También pudo cerrarse una oficina. Lo revelador es que ocurriera en tantos lugares en tan poco tiempo.
-## Segundo: el hambre
+Funcionó durante unas tres generaciones, y funcionó muy bien. Un año malo en una provincia se tapaba con otra. Pero tenía un punto débil. La capital gastaba mucho más de lo que producía, y se había acostumbrado a vivir de lo que le enviaban. La ciudad más poderosa de su mundo no podía alimentarse sola. Mientras los turnos llegaran, no importaba.
+### Los enemigos que se fueron haciendo
+Había otro problema, y también era antiguo.
+Al este, detrás de la llanura, están los montes **Zagros** y las tierras altas de Irán. De allí venían el metal, la madera y el ganado, y los reyes de Ur fueron a buscarlos con soldados casi cada año. A una ciudad, Simurrum, la destruyeron nueve veces. A otros países les mandaron a sus hijas para casarlas con los príncipes. Shulgi casó a una en **Anshan** y cuatro años después arrasó la ciudad.
+El cuarto rey, **[Shu-Sin](shu-sin)**, fue más lejos. Contra un país llamado **Zabshali** hizo una campaña terrible, y la contó con orgullo. A los hombres jóvenes los dejó ciegos y los puso a trabajar en los huertos de los templos. A las mujeres las llevó a los talleres de tejer. Aquellos pueblos se habían pasado un siglo peleándose entre ellos. Ur les estaba dando un motivo para juntarse.
+Por el oeste llegaban los **[amorreos](amorreos)**, pastores que se movían con sus rebaños en busca de hierba. Muchos vivían ya dentro del reino, como soldados o trabajadores. Otros grupos presionaban en la frontera. Shu-Sin mandó levantar contra ellos una línea de defensa de unos doscientos ochenta kilómetros.
+Y no llovía mucho. Varios estudios señalan que aquellos fueron siglos más secos. El reino había crecido con ese clima, así que no basta para explicar el final. Pero dejaba menos margen para los errores.
+### El último de la familia
+En el 2028 a. C. subió al trono **[Ibbi-Sin](ibbi-sin)**. Su nombre significa «la Luna lo ha llamado». Era el quinto rey de su familia. Una lista antigua dice que era hijo de Shu-Sin. Algunos investigadores creen que era su hermano, y en ese caso ya no era joven.
+Heredó el mayor estado de su época. En el puerto se descargaba cobre. En los talleres tejían miles de mujeres. El viejo gran visir, **[Arad-Nanna](arad-nanna)**, que había servido a tres reyes, seguía en su puesto. Quien hubiera entrado en Ur aquel año no habría notado nada raro.
+### Las luces que se apagan
+Los grandes derrumbes no suelen empezar con un estruendo. Este empezó con un silencio.
+Hacia el segundo o tercer año, en el gran corral dejaron de escribir. No hay un incendio ni un ataque que lo explique. Dejaron de llegar animales y dejó de haber algo que apuntar.
+En algunas ciudades lejanas pasó algo más discreto todavía. En aquel tiempo los años se llamaban por algo que había hecho el rey, y todos los escribas usaban el mismo nombre. Usarlo era reconocerlo. Un día, en **Eshnunna**, al nordeste, los escribas pusieron otro. Su gobernador había sido tan fiel que había construido un templo para adorar al rey de Ur. El hijo de aquel gobernador, Shu-iliya, empezó a llamarse rey. En **Susa**, en Irán, también cambiaron las fechas. Era una forma muy silenciosa de decir: ya no eres nuestro rey.
+### Una boda y una muralla
+Ibbi-Sin reaccionó con las recetas de su familia.
+En el tercer año atacó Simurrum, la enemiga de siempre. En el quinto casó a una hija, **Tukin-hatti-migrisha**, con el gobernante de Zabshali. Era el país al que habían dejado sin jóvenes pocos años antes. De ella no sabemos nada más.
+El sexto año ya no habla de ataques. Se llama por las grandes murallas de Nippur y de Ur. Conviene leerlo despacio. Durante cien años, los reyes de Ur habían hecho la guerra a cientos de kilómetros de casa. Ese año, el rey fortificó su propia ciudad.
+Mientras tanto se iban las provincias de casa. [Umma](umma) y [Girsu](girsu), hacia los años 4 a 6. Nippur, poco después. No hubo batallas, o no nos han llegado noticias de ninguna. Cada gobernador tenía que elegir. Podía mandar su grano a una capital que cada vez daba menos a cambio, o guardarlo para su gente. Uno tras otro, lo fueron guardando.
+Es como mirar de noche un edificio grande y ver que se van apagando las ventanas.
+### El precio del pan
+En Ur lo notaron al ir a comer.
+No había monedas. La plata se pesaba, y desde siempre un **siclo**, que son unos ocho gramos, compraba unos trescientos litros de cebada. Con eso comía una persona varios meses. Era una costumbre tan fija que nadie la discutía. En los años 7 y 8 de Ibbi-Sin, la cebada pasó a costar entre quince y sesenta veces más, según los cálculos.
 !fig sumer-35 Un siclo de plata compraba en años normales unos 300 litros de cebada.
-En los años 7 y 8 de Ibbi-Sin, la cebada costaba en Ur muchas veces más. Los cálculos van de quince a sesenta veces el precio habitual. Los rebaños del templo de Nanna dieron de comer a la ciudad, y los talleres usaron sus materiales hasta el final.
-## Tercero: el hombre de Isin
-Según las cartas, Ibbi-Sin envió a Ishbi-Erra a comprar grano. Este lo compró, pidió barcos y defendió que lo mejor era guardarlo en Isin. Las cartas son copias posteriores, tal vez inventadas. Lo que sí confirman los documentos de la época es que Ishbi-Erra dejó de fechar con los años de Ibbi-Sin y empezó a contar los suyos.
-## Cuarto: el asalto
-En el 2004 a. C., tropas de Shimashki y Elam tomaron la capital y se llevaron al rey. El ataque se cuenta en [Invasión elamita de Ur](invasion-elamita-de-ur).
+Los primeros en sufrirlo fueron los que cobraban en comida, que eran muchísimos: tejedoras, remeros, albañiles, soldados. A algunos les dieron dátiles en lugar de cebada. El templo de la Luna fue entregando sus rebaños para alimentar a la gente. En los almacenes se echó mano de los objetos de valor, y los orfebres trabajaban con lo que iba quedando. Las tablillas de aquellos años se parecen a las cuentas de una casa que va vendiendo los muebles.
+Los años 7 y 8 ni siquiera tuvieron nombre propio. Se llamaron «año siguiente al de la muralla» y «segundo año después de la muralla». No había nada que celebrar.
+### El hombre que guardaba el grano
+Había en la corte un funcionario llamado **[Ishbi-Erra](ishbi-erra)**, que venía de Mari, en la actual Siria.
+Lo que pasó con él lo cuentan unas cartas que los estudiantes copiaron durante siglos. Los especialistas no se ponen de acuerdo en si son auténticas, retocadas o inventadas.
+Dicen que el rey le dio plata, unos seiscientos kilos, para comprar cebada en el norte. Él compró una cantidad enorme, 72.000 medidas de unos trescientos litros, y la metió en una ciudad con buena muralla, **[Isin](isin)**. Luego escribió al rey. No podía llevársela por tierra, porque los amorreos habían entrado en el país y tomaban las fortalezas una por una. Hacían falta seiscientas barcas. Tenía grano para el palacio y para todas las ciudades durante quince años. Y, casi de paso, pedía que le encargaran la defensa de Isin y de Nippur. Que se fiara de él. Mientras yo viva, le decía, tú serás rey en Ur.
+!fig sumer-59
+El rey contesta como quien acaba de entenderlo. Has comprado el grano a un precio y a mí me lo has cobrado al doble. ¿Y cómo es que el jefe de la fortaleza dejó pasar a los amorreos sin pelear? Pero lo que más le duele no es el dinero. El dios **[Enlil](enlil-senor-del-viento)** me odia, escribe, y está entregando Ur al enemigo.
+Si las cartas son exactas o no, da casi igual, porque el resultado está probado. Hacia el año 8, en Isin empezaron a contar los años por los de Ishbi-Erra. El encargado de traer la comida había fundado un reino con ella.
+### Todos se van con él
+Otra carta de la misma colección la firma **Puzur-Shulgi**, gobernador de Kazallu, uno de los últimos fieles.
+Cuenta que ha recibido a un enviado de Ishbi-Erra con un mensaje: Enlil le ha dado todo el país, y va a tomar también Kazallu. El gobernador repasa lo que ha ocurrido desde entonces, y todo lo que aquel hombre dijo lo ha hecho. Ha reconstruido la muralla de Isin. Ha ocupado Nippur. Ha metido en prisión a un gobernador, ha saqueado una ciudad y ha devuelto el cargo a otros tres, que ahora le deben el favor. Y ahora me mira a mí, termina. No tengo aliados.
+Ibbi-Sin le responde con amargura. ¿Por qué no salisteis contra él cuando podíais? Llama a Ishbi-Erra vendedor de especias y dice que no es de sangre sumeria. Y se agarra a una esperanza increíble: que los amorreos bajen de las montañas y capturen al traidor. Era justo la gente contra la que su familia había construido dos muros.
+### Una ciudad sola
+Lo más sorprendente viene ahora. Ur no cayó. Aguantó unos quince años más.
+Era ya poco más que una ciudad con su puerto y sus campos. Dentro seguía habiendo rey, sacerdotes, orfebres y ceremonias. En el año 9 salió un ejército hacia Irán. En el 10 y el 11 se nombraron dos grandes sacerdotes. En el 12 se regaló un trono al dios de la Luna. En el 14, el rey anunció que había caído sobre Susa y otras dos ciudades como una tormenta, en un solo día. Puede que exagerara. Pero un rey sin nada no llega a Susa.
+A partir de ahí, los nombres de los años se vuelven extraños. En el 15, la Luna se le aparece al rey y lo tranquiliza. En el 17 se le someten unos amorreos. En el 21 manda hacer un arpa para la diosa [Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra). El 22 recuerda un huracán enviado por los dioses que sacudió el mundo entero. No sabemos si fue una tormenta de verdad, una inundación o una manera de hablar de la guerra.
+El 23 se llama por «el mono estúpido del país extranjero» que atacó al rey. Es un insulto. Es lo que queda cuando ya no se puede contar una victoria.
+### Los que bajaron de la montaña
+En el 2004 a. C., en el año 24 de Ibbi-Sin, llegaron los ejércitos de **Elam** y de **Shimashki**. Elam era la región de Susa y de Anshan. Shimashki era un grupo de países más al norte, y Zabshali era uno de ellos. Es decir, venían de las tierras a las que Ur había hecho la guerra durante cien años.
+Los mandaba probablemente **[Kindattu](kindattu)**, rey de Shimashki. Los poemas no dan su nombre, pero reinaba en aquel tiempo, y un himno de Isin lo señala como enemigo. No sabemos cuántos eran, por dónde llegaron ni cuánto duró el cerco. Tampoco consta que Ishbi-Erra moviera un dedo.
+### Dentro de la muralla
+Nadie escribió un informe del asedio. Lo que tenemos son **lamentos**, poemas que lloran por la ciudad y que se escribieron no mucho después. Mezclan dioses y vecinos, así que no se pueden leer como un periódico. Esto es lo que cuentan:
+Fuera, el enemigo afilaba las hachas. Dentro, el hambre llenaba las calles como el agua. La gente decía que dentro de Ur había muerte y fuera de Ur había muerte. En la cocina del palacio, el cuchillo del carnicero estaba tirado en la hierba. El rey lloraba solo en su palacio.
+Luego se abrieron las puertas. No sabemos si fue por un asalto, por el hambre o por una traición. En las calles anchas donde antes se hacían las fiestas había cuerpos amontonados. Se separó a las madres de los hijos y a los maridos de las mujeres. Ardieron los almacenes. Los asaltantes entraron en el santuario con picos y se llevaron el tesoro.
 !fig sumer-52
-## Entonces, ¿por qué cayó?
-| Causa propuesta | A favor | En contra o por matizar |
-| Estado demasiado centralizado | Todo dependía de las aportaciones | Había economía fuera del Estado |
-| Malas cosechas y hambre | Precios documentados en Ur | Es un dato local; puede ser efecto y no causa |
-| Clima más seco | Indicios de aridez desde c. 2200 a. C. | El reino prosperó un siglo en ese clima |
-| Invasión amorrea | Cartas y murallas | Michalowski niega una invasión masiva |
-| Guerra con Irán | Quienes tomaron Ur venían de allí | No explica la pérdida temprana de provincias |
-!caja Lo que más se acepta hoy
-La mayoría combina varias causas. Se discute cuál pesó más. Michalowski insiste en la política y en los errores de la expansión hacia Irán. Otros dan más peso a la falta de grano y a la fragilidad del sistema. El clima se suele considerar un factor de fondo.
+Al rey lo sacaron encadenado hacia las montañas, y no volvió. Un texto posterior dice que murió en Anshan. Se llevaron también la estatua del dios de la Luna, el dueño de la ciudad. Y dejaron dentro una guarnición, un grupo de soldados para vigilarla.
+### La sentencia de los dioses
+Para un sumerio, una ciudad no podía caer mientras su dios estuviera en casa. Entonces, ¿dónde estaban los dioses? Los poetas contestaron con dos grandes historias.
+El *Lamento por Sumer y Ur* cuenta que los dioses mayores se reunieron y decidieron cambiar los tiempos. El poema recorre el país ciudad por ciudad, y en cada una el dios se marcha llorando. Al final, la Luna va a ver a su padre, Enlil, y le pregunta por qué. La respuesta es de las frases más duras que se escribieron en Sumer. A Ur se le dio la realeza, le dice, pero no se le dio un reinado eterno. Desde que se fundó el país, ¿quién ha visto uno que dure siempre?
+El *Lamento por Ur* lo cuenta de otra manera. **Ningal**, la esposa de la Luna, se entera de lo que se ha decidido. Va a pedir que no lo hagan. Lo pide una vez y otra, y no la escuchan. Entonces llega la tormenta. El poema la repite como un golpe, y después de cada golpe responde el mismo verso: el pueblo gime.
+Cuando todo termina, vuelve. Pero no entra. Se queda de pie fuera de los muros, como una extraña, haciendo la lista de lo que había tenido: las ovejas, los campos, las muchachas.
+!fig sumer-76
+Cualquiera que haya perdido su casa entiende ese poema, aunque hayan pasado cuatro mil años.
+### El que esperaba en Isin
+Ishbi-Erra esperó. Luchó con los elamitas, celebró una victoria y, bastantes años después de la caída, los echó de Ur. Un año de su reinado lleva ese nombre. Se presentó como el salvador, y como heredero de los reyes a los que había abandonado.
+Su hijo, **Shu-ilishu**, consiguió que volviera la estatua de la Luna. También ayudó a regresar a gente de Ur que estaba dispersa, algunos en Anshan. Para los vecinos de la ciudad, aquello quería decir que Ur volvía a existir.
+En Isin se cantaron himnos como los de Ur y se usaron los mismos títulos. A sus reyes les venía muy bien la explicación de los lamentos. Si los dioses pasan el poder de una ciudad a otra, nadie tiene la culpa, y el siguiente no es un aprovechado.
+### Un país con muchos reyes
+Pero ya no volvió a haber un solo rey para todos. Isin tuvo pronto una rival, [Larsa](larsa), y las dos pelearon durante generaciones. En varias ciudades subieron al trono familias amorreas, los antiguos pastores del oeste. De una de ellas, en un lugar entonces poco importante llamado **Babilonia**, saldría dos siglos después el famoso [Hammurabi](hammurabi).
+Ur se reconstruyó en pocas décadas. Volvieron los barcos, los comerciantes y las casas llenas. Pero nunca más fue la capital de un reino.
+En sus escuelas, los niños aprendían a escribir copiando, en una lengua que ya nadie hablaba en la calle, el poema que contaba cómo había caído su ciudad. Los adivinos usaban el nombre de Ibbi-Sin como señal de catástrofe. Gracias a esos alumnos lo sabemos nosotros. Sus tablillas quedaron enterradas en Ur y en Nippur, y los arqueólogos las encontraron hace poco más de un siglo, muchas rotas en pedazos que han acabado en museos distintos. Hubo que juntarlas línea a línea para volver a oír aquel llanto.
+# III. Entender lo que pasó
+## 3.1 El reino antes de caer
+**En pocas palabras.** Era el Estado más organizado que había existido en Mesopotamia. Su fuerza era que cada pieza dependía de las demás. Su debilidad, también.
+La familia que gobernaba en Ur se llama **[III dinastía](iii-dinastia-de-ur)** porque es la tercera de esa ciudad en las listas de reyes. La fundó [Ur-Nammu](ur-nammu) hacia el 2112 a. C. y la organizó su hijo [Shulgi](shulgi). Tenía provincias, gobernadores, generales, correos y miles de escribas.
+El sistema de turnos se llamaba *bala*. Para hacerse una idea, piensa en una comunidad de vecinos donde cada mes paga uno la comida de todos. Si un vecino falla, los demás ponen un poco más. Si fallan cuatro, nadie quiere ser el quinto.
+## 3.2 Por qué pasó
+**En pocas palabras.** No hubo una sola causa. Se juntaron el hambre, las provincias que se marchaban, los enemigos y un sistema que no sabía funcionar a medias.
+Durante mucho tiempo se buscó un culpable. Unos señalaban a los pastores amorreos, otros al traidor Ishbi-Erra, otros a la sequía. La tabla compara lo que apoya cada explicación y lo que la limita.
+| Causa propuesta | Lo que la apoya | Lo que la limita |
+| Todo dependía de la capital | Sin turnos no había reino | También existían negocios fuera del Estado |
+| Hambre y malas cosechas | Hay precios documentados | Solo en Ur, y pueden ser efecto y no causa |
+| Un clima más seco | Hay señales desde c. 2200 a. C. | El reino prosperó un siglo con ese clima |
+| Los amorreos | Aparecen en cartas y se construyeron muros contra ellos | No hay prueba de una invasión masiva |
+| Las guerras con Irán | De allí vinieron los vencedores | No explican que las provincias se fueran antes |
+!caja Se discute: ¿qué pesó más?
+**La mayoría** de los especialistas combina varias causas.
+**Piotr Michalowski** da más importancia a la política: los reyes de Ur se metieron demasiado en Irán y acabaron pagándolo.
+**Otros** miran sobre todo la falta de grano.
+**El clima** suele verse como un problema de fondo, que hizo más difícil todo lo demás.
 !fin
-# Después
-## Un país con varios reyes
-Isin heredó los títulos, los himnos y muchas costumbres de Ur. Pronto tuvo un gran rival en Larsa. En otras ciudades subieron al trono familias amorreas. De una de ellas saldría, dos siglos después, Hammurabi de Babilonia.
-## Llorar para volver a empezar
-Los lamentos cuentan la destrucción y la explican: los dioses lo decidieron, y ningún reinado es eterno. Terminan pidiendo que la ciudad se restaure. A los reyes de Isin les convenía esa idea, porque los convertía en sucesores legítimos y no en aprovechados.
-# Cierre
-## Mito y realidad
+## 3.3 Quién participó
+- **[Ibbi-Sin](ibbi-sin)**, c. 2028 – 2004 a. C. El último rey. Reinó veinticuatro años y los pasó casi todos perdiendo terreno.
+- **[Ishbi-Erra](ishbi-erra)**, c. 2017 – 1985 a. C. El funcionario que se quedó con el grano y fundó el reino de Isin.
+- **Los gobernadores de provincia.** No derribaron el reino. Dejaron de cumplir su turno.
+- **[Kindattu](kindattu).** Rey de Shimashki, probablemente el que dirigió la toma de la ciudad.
+- **Los amorreos.** Pastores del oeste. Unos presionaban en la frontera. Otros llevaban años viviendo y trabajando en el reino.
+!nota Los documentos de Ishbi-Erra, Kindattu y los amorreos están todavía en preparación. Los enlaces llevan a su ficha.
+## 3.4 La toma de la ciudad
+**En pocas palabras.** Sabemos quién la tomó y qué pasó con el rey. No sabemos cuánto duró el asedio, cuántos eran ni cuántos murieron.
+Los lamentos hablan de hambre dentro de los muros, de armas y de incendios. Pero los arqueólogos que excavan ahora en Ur no han encontrado hasta el momento una capa de cenizas de esa fecha. La derrota y el saqueo son seguros. Quizá la ciudad no quedó tan arrasada como dicen los poetas. Y ningún texto describe los movimientos de los ejércitos. Lo que se sabe se reúne en [Invasión elamita de Ur](invasion-elamita-de-ur).
+# IV. Las consecuencias
+## 4.1 Qué cambió
+**En pocas palabras.** Se acabó el reino. No se acabó la gente, ni los templos, ni la idea de que debía haber un solo rey.
+| Se acabó | Siguió |
+| Un solo rey para todo el país | La idea de que tenía que haberlo |
+| El sistema de turnos | Los canales, los templos y las escuelas |
+| El sumerio como lengua del Estado | El sumerio como lengua de estudio y de culto, casi dos mil años más |
+| El poder de Ur | La ciudad, unos mil quinientos años más |
+## 4.2 Un poema útil para el que venía después
+Los lamentos no solo lloran. También explican. En uno de ellos, el dios de la Luna pregunta por qué han destruido su ciudad. Su padre, Enlil, le contesta que a Ur se le dio el poder, pero no para siempre. Ningún reinado es eterno.
+A los reyes de Isin aquella respuesta les venía muy bien. Si el poder pasa de unos a otros por voluntad de los dioses, entonces ahora les tocaba a ellos. Muchos investigadores creen que por eso se escribieron, o al menos por eso se copiaron tanto. Una elegía puede ser también propaganda.
+## 4.3 Mito y realidad
 - **«Cayó en un día.»** La ciudad, quizá en poco tiempo. El reino, en más de veinte años.
-- **«Los sumerios desaparecieron.»** Desapareció su estado. La población siguió allí, y el sumerio pasó a ser lengua de escuela y de templo.
-- **«Fue culpa de un traidor.»** Es la imagen de las cartas, que son literatura.
-## Dónde verlo hoy
-- **Ur, Irak.**
-- **Museo del Louvre, París:** tablilla del *Lamento por Ur*.
-- **Museo Penn, Filadelfia:** tablillas de Nippur con los lamentos y cartas de los reyes.
-## Legado
-La caída de Ur es uno de los primeros derrumbes de un estado que se pueden seguir con documentos de oficina. Por eso interesa tanto: muestra que un sistema muy eficaz puede ser también muy frágil.
-## Glosario
-- **Amorreos:** pueblos de lengua semítica occidental, dentro y fuera del reino.
-- **Evento de 4,2 ka:** periodo de sequía propuesto para hace unos 4.200 años.
-- **Puzrish-Dagan:** centro del ganado del reino, cerca de Nippur.
-- **Siclo:** unidad de peso de unos 8 gramos de plata.
-## Documentos relacionados
-[Invasión elamita de Ur](invasion-elamita-de-ur) · [Ibbi-Sin](ibbi-sin) · [Ishbi-Erra](ishbi-erra) · [III dinastía de Ur](iii-dinastia-de-ur) · [Ur](ur) · [Civilización sumeria](sumer)
-## Fuentes
+- **«Los sumerios desaparecieron.»** Desapareció su Estado. La gente siguió viviendo allí y se fue mezclando con sus vecinos.
+- **«Fue culpa de un traidor.»** Es la imagen que dan las cartas, y las cartas son en parte literatura.
+- **«La destruyeron los nómadas.»** La tomaron ejércitos llegados de Irán.
+# V. Cómo lo sabemos
+## 5.1 Las pistas
+- **Las tablillas de las oficinas.** Son la mejor prueba, sobre todo por el momento en que se acaban.
+- **Los precios.** En Ur se conservan cuentas con el valor de la cebada.
+- **Los nombres de los años.** Dicen a qué rey obedecía cada ciudad.
+- **Las cartas de los reyes.** Solo las conocemos por copias escolares muy posteriores.
+- **Los lamentos.** Son poesía, escrita después de la caída.
+!nota Que se acabe un archivo no siempre significa rebelión. También pudo cerrarse una oficina, o quizá aún no hemos encontrado el resto. Lo que convence es que ocurriera en tantos lugares en tan pocos años.
+## 5.2 Lo seguro y lo dudoso
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que las provincias dejaron de usar las fechas de Ur | Que Ishbi-Erra retuvo el grano a propósito | Cuánto duró el asedio |
+| Que en Ur los precios subieron muchísimo | Que la sequía influyó | Cuánta gente murió |
+| Que la ciudad cayó y el rey fue apresado | Que Kindattu dirigió el ataque | Por qué se fue exactamente cada provincia |
+## 5.3 Dónde verlo hoy
+- **Ur, Irak.** El zigurat y los restos de la ciudad.
+- **Museo del Louvre, París.** Una tablilla del *Lamento por Ur*.
+- **Museo Penn, Filadelfia.** Tablillas de Nippur con los lamentos y las cartas.
+# VI. Apéndices
+## 6.1 Glosario
+- **Amorreos:** pueblos del oeste, muchos de ellos pastores.
+- **Bala:** turno en que cada provincia entregaba bienes y trabajo.
+- **Elam:** país del sudoeste del actual Irán.
+- **Lamento:** poema que llora la destrucción de una ciudad.
+- **Shimashki:** países de las tierras altas de Irán, aliados de Elam.
+- **Siclo:** unidad de peso, unos 8 gramos de plata.
+## 6.2 Para seguir leyendo
+[Civilización sumeria](sumer) · [III dinastía de Ur](iii-dinastia-de-ur) · [Ibbi-Sin](ibbi-sin) · [Isin](isin) · [Lamento por la destrucción de Ur](lamento-por-la-destruccion-de-ur) · [Lamento por Sumer y Ur](lamento-por-sumer-y-ur)
+## 6.3 Fuentes
 **Consultadas para este documento**
+- *Lamento por Ur* (2.2.2), *Lamento por Sumer y Ur* (2.2.3) y *Cartas entre Ishbi-Erra, Ibbi-Suen y Puzur-Shulgi* (3.1.17 a 3.1.20). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 - Aytan, O. A. «Population Pressure, Climate Change and Grain Famine in the Process of Destruction of Third Dynasty of Ur». *Gaziantep University Journal of Social Sciences* 23, 2024.
 - Salmanowicz, K. Reseña de P. Michalowski, *The Correspondence of the Kings of Ur* (2011).
-- *Lamento por Ur* (2.2.2), *Lamento por Sumer y Ur* (2.2.3) y *Carta de Ishbi-Erra a Ibbi-Suen* (3.1.17). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 **Citadas a través de las anteriores**
 - Jacobsen, T. «The Reign of Ibbī-Suen». *Journal of Cuneiform Studies* 7, 1953.
 - Gomi, T. Estudios sobre los precios de la cebada en Ur, 1980 y 1984.
