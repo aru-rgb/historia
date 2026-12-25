@@ -1,9 +1,15 @@
-resumen: La señora de los nacimientos, llamada con muchos nombres, que dio forma a las personas y curó a Enki.
+resumen: La señora de los nacimientos, llamada con muchos nombres, que dio forma a las personas, amamantó a reyes, curó a Enki y lloró a los ahogados del diluvio.
 relacionados: religion-sumeria adab enki-ea-dios-de-las-aguas-y-la-sabiduria enki-y-ninhursag-mito-de-dilmun an-anu-dios-del-cielo enlil-senor-del-viento atrahasis-y-el-mito-del-diluvio eannatum-de-lagash
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Ninhursag, Nintud, Ninmah, Aruru, Belet-ili. Una diosa con tantos nombres suele esconder una historia: la de muchas comunidades que rezaban a alguien parecido cuando llegaba un parto.
+Si nunca has oído hablar de ella, basta con cuatro ideas:
+- **De quién era.** De los **sumerios**. Fue una de las cuatro divinidades más altas, junto a [An](an-anu-dios-del-cielo), [Enlil](enlil-senor-del-viento) y [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria).
+- **Cuál era su ciudad.** **Kesh**, que se ha perdido, y [Adab](adab).
+- **De qué se ocupaba.** De que nacieran las cosas: niños, animales y reyes.
+- **Por qué importa.** Porque casi todo lo demás de Sumer lo cuentan los hombres, y ella estaba donde ellos no entraban.
+### Ficha rápida
 : Nombre = Ninhursag, «señora de la montaña» o de las colinas
 : Otros nombres = Nintud, Ninmah, Dingirmah, Aruru; en acadio, Belet-ili
 : Ámbito = El embarazo, el parto y la formación de los seres vivos
@@ -11,56 +17,120 @@ relacionados: religion-sumeria adab enki-ea-dios-de-las-aguas-y-la-sabiduria enk
 : Esposo = Cambia: Shulpae, Enki, Enlil o An
 : Hijos = Ashgi y muchos otros
 : Símbolo = Un signo en forma de omega, quizá un útero
-## En pocas palabras
-Fue una de las cuatro divinidades mayores de Sumer, junto a An, Enlil y Enki. Guiaba al niño dentro del vientre, ayudaba a nacer y alimentaba. En algunos relatos modela a los primeros seres humanos. Varios reyes dijeron haber mamado de ella. Con el paso de los siglos perdió importancia y Enki se quedó con su papel de creador.
-## Cómo lo sabemos
-Por listas de dioses, himnos a su templo de Kesh, mitos y ofrendas. La asirióloga Nicole Brisch avisa de que falta un estudio completo sobre las diosas madre.
-!caja ¿Una diosa o varias?
-Los nombres pudieron pertenecer al principio a diosas distintas que se fueron uniendo. En los textos conservados suelen intercambiarse. **Aquí las tratamos juntas por claridad**, sin dar por hecho que siempre fueran la misma.
-!fin
-## Línea del tiempo
+### Línea del tiempo
 > c. 2600 a. C. = El *Himno al templo de Kesh* ya se copia en Abu Salabikh.
 > c. 2450 a. C. = Eannatum de Lagash dice que Ninhursag lo amamantó.
 > III milenio a. C. = Templo en Adab.
 > c. 1800 a. C. = Copias escolares de *Enki y Ninhursag* y de *Enki y Ninmah*.
 > Finales del II milenio a. C. = Pierde importancia.
-# La diosa
-## Partera del mundo
-Uno de sus nombres, Nintud, se ha explicado como «señora de la cabaña del parto». La escena de fondo es real: una mujer que da a luz ayudada por otras, en un tiempo en que el parto era uno de los momentos más peligrosos de la vida.
-## Nodriza de reyes
-Que una diosa alimentara a un rey era una forma de decir que no era un hombre corriente. En la Estela de los Buitres, [Eannatum](eannatum-de-lagash) es engendrado por Ningirsu y criado por Ninhursag.
+## 1.2 Por qué importa
+Dar a luz era lo más peligroso que hacía una mujer en su vida. No había nada parecido a un hospital. Había otras mujeres, agua caliente, unos ladrillos para apoyarse y una diosa.
+**Ninhursag era la que estaba allí.** Las comadronas decían ser sus manos. Los reyes, que mandaban sobre todo, presumían de haber mamado de ella. Hasta los que no le rezaban nunca habían pasado una vez por su consulta.
+# II. La historia contada
+## La historia contada
+!entrada Esta es su historia contada entera y en orden, desde que dio forma a las personas. Cada episodio viene de un poema distinto, y en cada uno puede llamarse de otra manera. Al final está la historia de los que la adoraron.
+### La señora de los montes
+Al principio se llamaba **Ninmah**, «gran señora». O eso cuenta un poema.
+Su hijo, el guerrero **[Ninurta](ninurta-el-dios-guerrero)**, había vuelto de una guerra contra las montañas. Había matado a un monstruo y amontonado las piedras. Ella lo echaba de menos y fue a verlo, hasta aquel sitio horrible donde nadie quería ir.
+Él se emocionó. Le regaló lo que había conquistado. Que esta cordillera huela a cedro para ti, le dijo. Que te dé miel, vino, oro, cobre y cabras. Y desde hoy llámate **Ninhursag**, «señora de la montaña».
+Es un hijo que vuelve de la guerra y no sabe qué regalarle a su madre. Le regala el sitio.
+### Barro entre las manos
+Los dioses menores estaban agotados de cavar canales. Enki tuvo la idea de hacer a alguien que trabajara en su lugar. Pero las ideas no nacen solas.
+Hubo que amasar barro, darle forma y ayudarlo a salir. La madre de Enki, [Namma](nammu-la-madre-primordial), puso la arcilla. Ninmah, a su lado, hizo de comadrona, con siete diosas ayudando.
+En Babilonia se contaba con más detalle. La diosa, a la que llamaban **Mami** o **Nintu**, mezcló arcilla con la sangre de un dios sacrificado. Separó catorce trozos, siete a la derecha y siete a la izquierda, y puso un ladrillo en medio. Contaron los meses. Al décimo se cubrió la cabeza, se ciñó un delantal y asistió el parto. Lo he hecho yo, dijo. Lo han hecho mis manos.
+Los dioses le besaron los pies. Antes te llamábamos Mami, le dijeron. Ahora serás la señora de todos los dioses.
+### El juego que perdió
+Aquella noche celebraron. Ninmah bebió, y retó a Enki. Los cuerpos los hago yo. Que salgan bien o mal depende de mí.
+Hizo seis personas, y cada una tenía algo distinto. Uno no podía doblar las manos. Otro no cerraba los ojos. Otra no podía tener hijos. A todas les encontró Enki un trabajo y un sitio donde comer.
+Luego hizo una él, tan débil que no podía ni tomar el pan. Ella le habló, y nada. No supo qué destino darle. Se queja, en unas líneas muy rotas, de que ha perdido su ciudad y su casa.
+El poema dice al final que Ninmah no pudo igualar al gran Enki. Algunas investigadoras leen ahí algo más que un juego: el momento en que un dios se queda con un trabajo que había sido de una diosa.
+### La que se marchó de Dilmun
+En la tierra limpia de **[Dilmun](enki-y-ninhursag-mito-de-dilmun)**, Ninhursag fue la pareja de Enki. Nueve días duró su embarazo, uno por cada mes, y la niña nació suave como el aceite.
+Enki se fue después con la hija. Y con la nieta. Cuando iba a por la siguiente, **Uttu**, Ninhursag la avisó. No sirvió. Cuando Uttu gritó, fue ella quien la atendió y le sacó la semilla del cuerpo.
+Con esa semilla hizo crecer ocho plantas. Y Enki se las comió.
+Entonces se hartó. Pronunció su nombre y lo maldijo. No volveré a mirarte con ojos de vida. Y desapareció. No le pegó, ni lo echó. Dejó de cuidarlo. Resultó ser lo peor que se le podía hacer a nadie, hasta a un dios.
+### ¿Qué te duele?
+Él se moría. Los grandes dioses, tan poderosos, se sentaron en el suelo. Ninguno sabía curar.
+Un **zorro** se ofreció a buscarla. Se peinó, se puso pintura en los ojos y dio con ella.
+Volvió corriendo. Sentó a Enki junto a su regazo y le preguntó, parte por parte. Hermano, ¿qué te duele? El pelo. La nariz. La boca. La garganta. El brazo. Las costillas. Y para cada dolor hizo nacer un dios que lo curara. Cuando llegó a las costillas nació **Ninti**, la señora que da la vida.
+La historia empezó con un dios que no sabía parar y acabó con una diosa que sí sabía volver.
+### La que lloró por los ahogados
+Cuando los dioses decidieron el diluvio, ella estaba allí. En el poema sumerio, **Nintud** llora por su gente.
+En los babilónicos la escena es terrible. El agua se lo lleva todo. Flotan como libélulas, dice. Los he parido yo, y ahora llenan el río como huevos de pez. ¿Cómo pude decir que sí en la asamblea? Tiene los labios blancos de sed, porque ya nadie queda para darle de beber.
+Al terminar la tormenta tomó su collar de piedras azules. Que estas piedras me recuerden siempre estos días, dijo. Que no los olvide. Y no quiso que Enlil se acercara a comer.
+### La leche de los reyes
+Los reyes de Sumer la conocían, y no solo de los cuentos.
+Hacia el 2450 a. C., **[Eannatum](eannatum-de-lagash)** de Lagash cuenta en su gran estela que un dios lo engendró, que [Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra) lo cogió en brazos y lo puso en las rodillas de Ninhursag, y que ella le dio el pecho. Era un hombre que mandaba a miles de soldados. Y para explicar por qué, contaba que había sido un bebé.
 !fig sumer-07 Eannatum, que se presentaba como criado por Ninhursag, tras su victoria sobre Umma.
-# Sus historias
-## Las plantas de Dilmun
-En [*Enki y Ninhursag*](enki-y-ninhursag-mito-de-dilmun), Enki se une a la diosa y después a varias descendientes. Ninhursag hace crecer ocho plantas y él se las come. Ella lo maldice: no volverá a mirarlo con ojos de vida. Los dioses se quedan sentados en el polvo. Un zorro consigue que regrese. La diosa pregunta a Enki qué le duele y, por cada parte enferma, hace nacer una divinidad.
-!nota Una de ellas, Ninti, nace por la costilla. En sumerio *ti* significa a la vez «costilla» y «vida». Algunos autores lo han comparado con la Eva bíblica. Es una comparación sugerente, no una dependencia demostrada.
-## El reto
-En *Enki y Ninmah* ayuda a traer al mundo a las personas de arcilla. Después compite con Enki y pierde: no sabe qué destino dar al ser que él ha creado. Algunas investigadoras leen aquí el momento en que una diosa cede terreno a un dios.
-# Su culto
-## Kesh, la ciudad perdida
-Un himno muy antiguo recorre su templo casa por casa. Pregunta en cada estrofa quién podría dar a luz algo tan grande como Kesh. Nintud, dentro, ayuda en los partos. En la puerta hay leones. Nadie sabe con seguridad dónde estaba la ciudad.
-## Adab
+Enmetena, Lugalzagesi, Gudea y muchos otros dijeron cosas parecidas. Mamar de la misma leche convierte en hermanos. Ser rey era ser hermano de los dioses.
+### La casa de los toros de cobre
+Cerca de [Ur](ur), en **Tell al-Ubaid**, un rey de la época de [Mesannepada](mesannepada) le levantó un templo pequeño y precioso.
+En la entrada había leones de cobre con los ojos de piedra. Sobre la puerta, un águila enorme con las garras en dos ciervos. En la pared, una fila de vacas, y unos hombres ordeñando y colando la leche. Lo encontraron en 1919 y 1923 dos arqueólogos británicos, casi todo aplastado por el derrumbe, y hoy está en el Museo Británico.
+La leche está en todas partes. No es casualidad.
+### La ciudad que se perdió
+Su gran ciudad era Kesh. Sabemos que existía porque se conserva uno de los poemas más antiguos del mundo, el **Himno al templo de Kesh**. Se copiaba ya hacia el 2600 a. C., y ochocientos años después lo seguían copiando los niños.
+Recorre el templo como quien enseña una casa. Por dentro es tan grande como el cielo. Tiene dos alas: una, con un bisonte y el sol que sale; otra, con un ciervo y la luna. Muge como un toro. Dentro, los leones guardan la puerta, y Nintud ayuda a las que dan a luz. Y en cada estrofa vuelve la pregunta: ¿habrá otra madre que dé a luz algo tan grande como Kesh?
+Termina con un aviso. Acércate a la ciudad. Pero no te acerques demasiado.
+Nadie ha podido acercarse. No sabemos dónde está.
+### El apagarse
+A finales del segundo milenio a. C. ya casi no se la nombra entre los más grandes. Marduk, Ashur, Ishtar ocupan los primeros puestos. Enki se había quedado con el mérito de crear a las personas.
+Donde siguió fue en los partos. Los conjuros para que un niño saliera bien siguieron llamándola siglos más. Nadie escribió poemas sobre eso. Pero hubo muchísimos partos.
+# III. Quién era Ninhursag
+## 3.1 ¿Una diosa o varias?
+**En pocas palabras.** Probablemente varias que se fueron juntando.
+| Nombre | Qué quiere decir | Dónde aparece |
+| Ninhursag | Señora de la montaña o de las colinas | Inscripciones reales y mitos |
+| Nintud | Quizá, señora que da a luz | Kesh y el diluvio |
+| Ninmah | Gran señora | El poema de la apuesta con Enki |
+| Aruru | Sin explicación segura | Hermana de Enlil; crea a Enkidu en el *Gilgamesh* |
+| Belet-ili | Señora de los dioses, en acadio | Textos babilónicos |
+!caja Una cautela
+En los textos conservados, los nombres suelen intercambiarse. **Aquí las tratamos juntas por claridad**, sin dar por hecho que siempre fueran la misma.
+!fin
+## 3.2 Partera del mundo
+Uno de sus nombres, Nintud, se ha explicado como «señora de la cabaña del parto». La escena de fondo es real: una mujer que da a luz ayudada por otras, en un tiempo en que el parto era uno de los momentos más peligrosos de la vida.
+## 3.3 Una familia que cambia
+**En pocas palabras.** Tuvo muchos maridos, según quién lo contara.
+Shulpae, Enki, Enlil o An. En Adab, su hijo era **Ashgi**. Ningún texto dice quiénes eran sus padres. De la madre de todos, nadie se acordó de preguntar.
+# IV. Cómo se la adoraba
+## 4.1 Sus templos
+**En pocas palabras.** Tenía casa en muchas ciudades, y ninguna fue capital.
 En [Adab](adab) tenía un templo importante, el Emah. Recibió culto también en Lagash, Umma, Ur, Nippur y Mari, entre otros lugares.
-# Cierre
-## Mito y realidad
+## 4.2 Las que ayudaban a nacer
+**En pocas palabras.** Su culto más importante no dejó edificios.
+Las parturientas se apoyaban en unos **ladrillos**, y la diosa se relacionaba con ellos. Su símbolo, una especie de omega, se ha interpretado como un útero o como las vendas de un recién nacido. No es seguro.
+# V. Lo que queda de ella
+## 5.1 Lo que vino después
+Se ha comparado muchas veces a Ninti, que nace por una costilla y cuyo nombre significa también «vida», con la **Eva** de la Biblia, que sale de una costilla y cuyo nombre en hebreo suena como «vida». El juego de palabras solo funciona en sumerio. Es una comparación sugerente, no una dependencia demostrada.
+## 5.2 Mito y realidad
 - **«Prueba que antes gobernaban las mujeres.»** Una gran diosa no demuestra un matriarcado. No hay datos de ello en Sumer.
 - **«Todas las diosas eran diosas madre.»** Muchas no tenían nada que ver con la maternidad. Incluso la etiqueta es moderna y se discute.
-## Lo que no sabemos
-- Dónde estaba Kesh.
-- Quiénes eran sus padres. Ningún texto lo dice.
-- Cómo era su imagen: cuesta distinguirla de otras diosas.
-## Dónde verlo hoy
+- **«Era la Madre Tierra.»** Su terreno son los montes y los partos. La esposa del cielo, en los textos, es otra: Ki o Urash.
+## 5.3 Cómo lo sabemos
+Por listas de dioses, himnos a su templo de Kesh, mitos y ofrendas. La asirióloga Nicole Brisch avisa de que falta un estudio completo sobre las diosas madre.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que fue una de las cuatro divinidades mayores | Que reúne a varias diosas antiguas | Dónde estaba Kesh |
+| Que los reyes decían haber mamado de ella | Que Enki ocupó parte de su papel | Quiénes eran sus padres |
+| Que protegía los partos | Que su símbolo es un útero | Cómo era su imagen |
+## 5.4 Dónde verla hoy
 - **Museo del Louvre, París:** la Estela de los Buitres.
 - **Museo del Instituto de Chicago:** hallazgos de Adab.
-## Glosario
+- **Museo Británico, Londres:** el gran relieve de cobre del águila y los ciervos, de su templo de Tell al-Ubaid.
+# VI. Apéndices
+## 6.1 Glosario
 - **Adab:** ciudad sumeria al norte de Umma.
 - **Dilmun:** país del golfo Pérsico, en torno a la actual Baréin.
-## Documentos relacionados
+- **Comadrona:** mujer que ayuda en los partos.
+## 6.2 Para seguir leyendo
 [Religión sumeria](religion-sumeria) · [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria) · [Adab](adab) · [Eannatum](eannatum-de-lagash) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Brisch, N. «Mother Goddess (Ninmah, Nintud/r, Belet-ili)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *Enki y Ninhursaga* (1.1.1), *Enki y Ninmah* (1.1.2) y *Himno al templo de Kesh* (4.80.2).
+- *Las hazañas de Ninurta* (1.6.2) y *El diluvio* (1.7.4), en el mismo corpus de Oxford.
+- Wikipedia en inglés: «Atra-Hasis», para la versión babilónica de la creación y el diluvio.
 **Citadas a través de las anteriores**
 - Black, J. y Green, A. *Gods, Demons and Symbols of Ancient Mesopotamia*, 1998.
 - Krebernik, M. «Muttergöttin». *Reallexikon der Assyriologie*, 1993 – 1998.
+- Lambert, W. G. y Millard, A. R. *Atra-Hasis: The Babylonian Story of the Flood*, 1969.

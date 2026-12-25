@@ -1,9 +1,15 @@
-resumen: El dios de Nippur, el que daba y quitaba la realeza, y cuyo nombre quizá no signifique lo que siempre se ha dicho.
+resumen: El dios de Nippur, el que daba y quitaba la realeza, y cuyo nombre quizá no signifique lo que siempre se ha dicho. Su historia entera, desde el pico y la azada hasta el día en que otro ocupó su sitio.
 relacionados: religion-sumeria nippur ekur-el-templo-de-enlil-en-nippur ninlil-esposa-de-enlil nanna-sin-dios-de-la-luna ninurta-el-dios-guerrero an-anu-dios-del-cielo lugalzagesi caida-de-ur
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Sin su permiso no se fundaba una ciudad, no reinaba un rey y no ponían huevos los peces. Lo dice un himno. Enlil no era el dios más antiguo ni el más simpático. Era el que mandaba.
+Si nunca has oído hablar de él, basta con cuatro ideas:
+- **De quién era.** De los **sumerios**, y después de babilonios y asirios. En acadio se le llamaba **Ellil**.
+- **Cuál era su ciudad.** **[Nippur](nippur)**, en el centro del país. Nunca tuvo un imperio, y todos los imperios la querían.
+- **De qué se ocupaba.** De decidir. Fijaba el destino de las ciudades y entregaba el poder a los reyes.
+- **Por qué importa.** Porque durante mil años nadie fue rey de Sumer sin decir que se lo había dado él.
+### Ficha rápida
 : Nombre sumerio = Enlil; también Nunamnir
 : Nombre acadio = Ellil
 : Significado = Discutido; «señor del viento» es la traducción más repetida
@@ -13,64 +19,133 @@ relacionados: religion-sumeria nippur ekur-el-templo-de-enlil-en-nippur ninlil-e
 : Esposa = Ninlil
 : Hijos = Nanna, Ninurta, Nergal y otros, según el texto
 : Ministro = Nuska
-## En pocas palabras
-Enlil encabezó el panteón sumerio durante casi todo el III milenio a. C. Los reyes que dominaban el país decían haber recibido de él la autoridad. Podía dar abundancia o arrasar una ciudad entera. Su santuario de Nippur era el centro religioso de Sumer, aunque la ciudad nunca tuvo un imperio.
-## Cómo lo sabemos
-Por listas de dioses e himnos desde c. 2600 a. C., por inscripciones de reyes de todo el país y por decenas de miles de tablillas halladas en [Nippur](nippur). El edificio del Ekur más antiguo que se conoce con seguridad es de época acadia.
-## Línea del tiempo
+### Línea del tiempo
 > c. 2600 a. C. = Los himnos de Abu Salabikh lo presentan como dios supremo.
 > c. 2340 a. C. = Lugalzagesi dice que Enlil, «rey de todas las tierras», le dio el país.
 > c. 2200 a. C. = Shar-kali-sharri reconstruye el Ekur.
 > c. 2100 a. C. = Ur-Nammu levanta el zigurat de Nippur.
 > c. 1750 a. C. = Las leyes de Hammurabi todavía lo citan como fuente del poder.
 > Finales del II milenio a. C. = Marduk ocupa su lugar.
-# El dios
-## El nombre
+## 1.2 Por qué importa
+Los sumerios vivían en una llanura que se inundaba, entre ríos que cambiaban de sitio y vecinos que cambiaban de idea. Sabían que la vida puede torcerse en una tarde y sin motivo.
+Le pusieron nombre. **Enlil era lo que no se puede discutir**: la cosecha buena y la crecida que se lleva la casa, el rey que sube y la ciudad que cae. No era malo. Era el jefe, y casi nunca daba explicaciones.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Enlil contada entera y en orden, desde que separó el mundo con las manos hasta que perdió su puesto. Cada episodio viene de un poema distinto, y a veces no encajan entre sí. Al final está la otra historia, la de los reyes que lo necesitaban.
+### El que separó el cielo de la tierra
+Al principio no cabía nada. El cielo y la tierra estaban pegados.
+Enlil los separó. Quería que las semillas pudieran salir del suelo, dice un poema, y se dio prisa. Dejó una rendija en el centro del mundo, en Nippur, y allí puso el eje. Los sumerios llamaban a aquel lugar **Duranki**, «el lazo del cielo y la tierra». Era el ombligo del mundo.
+Luego hizo una **azada**. Era de oro, con piedra azul en lo alto y adornos de plata. Dio un golpe en la tierra, y del agujero fueron saliendo personas, como brota la hierba. Le gustaron. Les puso la azada en la mano.
+Es una de las explicaciones más cortas y más honradas que se han dado de para qué estamos aquí.
+### Un muchacho de Nippur
+Había una época, contaban, en que en Nippur solo vivían dioses. Tenía su río, su muelle, su pozo. Enlil era allí un joven más. **[Ninlil](ninlil-esposa-de-enlil)** era una muchacha.
+Su madre se lo tenía dicho. No te bañes en el río. No pasees por la orilla. El Gran Monte tiene los ojos brillantes, y te verá.
+Se bañó. Él la vio.
+### Junto al canal
+Este poema es incómodo, y no se puede contar de otra manera.
+Enlil le propuso acostarse con ella. Ella le dijo que no. Le dijo que era muy joven, que no sabía de esas cosas, que si su madre se enteraba le pegaría, que se quedaría sin amigas. Él mandó a su ministro, **Nuska**, que le acercara una barca. Y la forzó.
+De aquello quedó embarazada de **[Nanna](nanna-sin-dios-de-la-luna)**, la luna.
+### El juicio
+Entonces ocurrió algo que un lector de hoy no se espera.
+Enlil iba andando por el patio de su templo cuando lo detuvieron. Fueron los cincuenta grandes dioses y los siete que deciden los destinos. Le dijeron que era impuro. Que se marchara de la ciudad.
+Y se marchó. **El que mandaba en todos fue juzgado por los demás y obedeció.** Ningún rey de Sumer cuenta que le pasara algo así. Pero alguien pensó que debía poder pasar, y lo puso en un poema que copiaban los niños en la escuela.
+### Tres disfraces
+Ninlil lo siguió.
+Iba hacia el mundo de los muertos. Por el camino, Enlil se hizo pasar por el guardián de la puerta de la ciudad, después por el hombre del río de los muertos y después por el barquero. Las tres veces ella pregunta por Enlil, las tres veces él lo niega y las tres veces acaban juntos. De esos encuentros nacen tres dioses que se quedarán abajo: **[Nergal](nergal-senor-de-la-peste)**, **Ninazu** y **Enbilulu**.
+Se ha buscado una explicación. La luna es luz, y no podía quedarse en el mundo de los muertos. Harían falta tres hijos para ocupar su lugar. El poema no lo dice. Termina alabando a los dos, como si hubiera acabado bien.
+### Pedir las cosas bien
+Había otra manera de contar cómo se casaron, y es casi la contraria.
+Enlil aún no tenía esposa. Viajando por el país vio en la puerta de una casa, en la ciudad de **Eresh**, a una joven que se llamaba **Sud**. La tomó por lo que no era y le habló con descaro. Ella le contestó que con su madre delante no se atrevería, y le cerró la puerta.
+Esta vez pensó. Mandó a Nuska a hablar con la madre, **[Nisaba](nisaba-diosa-de-la-escritura)**, la diosa de la escritura. Soy un hombre soltero, le hizo decir. Quiero que tu hija sea mi esposa.
+La madre contestó que la ofensa quedaba olvidada. Y empezaron a llegar los regalos. Rebaños enteros, quesos con mostaza y con comino, miel, dátiles, higos, granadas, uvas tempranas, oro, plata. El polvo de la caravana llegaba al cielo como una nube de lluvia, y no cabía en la ciudad.
+Sud entró en Nippur con la cabeza alta. Al amanecer, él le dio un nombre nuevo, Ninlil, y parte de su poder. De ahora en adelante, dijo, habrá una mujer que mande aquí.
+### El hijo que venía en barca
+Los hijos crecieron. Nanna gobernaba [Ur](ur), en el sur, y decidió visitar a su padre.
+Se hizo construir una barca y la cargó con lo mejor de su tierra: bueyes, corderos, aves, carpas, huevos. Subió por el río parando en cada ciudad, y en cada una le pedían que se quedara. Voy a Nippur, contestaba.
+Llegó al muelle y llamó a la puerta. Ábreme, portero, que traigo de todo.
+El que hacía temblar las montañas se alegró. Dadle dulces a mi hijo, dijo, que le gustan mis dulces. Dadle pan de mi mesa y cerveza. Y cuando Nanna le pidió crecidas en el río, cebada en los campos y peces en las lagunas, se lo dio todo.
+### El ladrón de las tablillas
+Enlil guardaba la **Tablilla de los Destinos**. Quien la tuviera mandaba.
+Tenía de portero a **Anzu**, un águila con cabeza de león. Todos los días, el ave miraba a su señor bañarse en agua limpia, y pensaba. Una mañana, mientras Enlil se bañaba y su corona estaba en el trono, agarró la tablilla y voló a las montañas.
+Se hizo el silencio. Todo se paró. Los dioses buscaron un voluntario, y uno tras otro se excusaron. Lo hizo por fin un hijo, **[Ninurta](ninurta-el-dios-guerrero)**, que mató al ave y recuperó el poder de su padre.
+### El ruido
+En los poemas babilónicos hay una historia más oscura. Las personas se habían multiplicado. La tierra mugía como un toro. Enlil no podía dormir.
+Mandó una enfermedad. Mandó una sequía. Mandó hambre. Cada vez, **[Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria)** enseñaba a la gente a librarse. Entonces envió el **diluvio**, para acabar de una vez, e hizo jurar a todos que no avisarían.
+Enki avisó a uno. Cuando bajaron las aguas y Enlil vio el barco, se enfureció. ¿Cómo que hay un vivo? Los dioses, que llevaban siete días sin que nadie les diera de comer, no estaban de su parte. En la versión sumeria, los dos dioses mayores acaban dando al superviviente la vida eterna.
+!nota En el poema sumerio, muy roto, no se conserva el motivo del castigo. El del ruido está en el *Atrahasis*, babilónico.
+### La palabra que nadie entiende
+En los grandes poemas sobre ciudades caídas aparece siempre lo mismo. Todo va bien. Entonces, Enlil decide que se ha acabado.
+Contra Acad, porque su rey atacó su templo. Contra Ur, sin motivo. La diosa de Ur, **Ningal**, se tiró a sus pies y lloró para que no lo hiciera. Él no cedió. Cuando su propio hijo, la Luna, le preguntó por qué, le contestó: a Ur se le dio la realeza, pero no se le dio un reinado eterno. ¿Quién ha visto alguno que durara para siempre?
+!fig sumer-52
+Es una de las frases más frías que se escribieron en Sumer. También es difícil llevarle la contraria.
+### Los reyes en su puerta
+Hasta aquí, los poemas. Los reyes de verdad se tomaron muy en serio todo esto.
+Hacia el 2340 a. C., **[Lugalzagesi](lugalzagesi)** había reunido el sur del país. Llevó a Nippur decenas de vasos de piedra. En todos hizo grabar que Enlil, rey de todas las tierras, le había dado el reino y había puesto los países a sus pies.
+!fig foto-vaso-lugalzagesi Lugalzagesi dedicó estos vasos a Enlil en Nippur y grabó en ellos su versión de cómo recibió el poder.
+Poco después, **Sargón de Acad** lo derrotó. Y lo llevó a Nippur, atado por el cuello, a la puerta de Enlil. El mismo dios que se lo había dado todo miraba cómo se lo quitaban.
+!fig sumer-08
+### La montaña de ladrillo
+Todos quisieron arreglarle la casa.
+Los reyes de Acad rehicieron el **[Ekur](ekur-el-templo-de-enlil-en-nippur)**, «la casa montaña», con tanto metal y tanta madera que apuntaron cada kilo. [Ur-Nammu](ur-nammu) levantó allí un zigurat hacia el 2100 a. C. Los de [Isin](isin) se pelearon con los de [Larsa](larsa) por el control de Nippur, porque quien la tenía podía llamarse rey de Sumer.
+La ciudad cambió de manos muchas veces. A Enlil, por lo visto, le parecían todos bien.
+### El que heredó su nombre
+Hacia el 1750 a. C., **Hammurabi** de Babilonia empieza sus leyes diciendo que An y Enlil dieron el mando a **Marduk**, el dios de su ciudad. Era una manera educada de empezar a apartarlos.
+Con los siglos, Marduk se lo quedó todo. En su poema recibe el nombre de Enlil, «señor de las tierras», como quien recibe el despacho del director. En Asiria lo hizo el dios **Ashur**.
+La palabra siguió. Ser «el Enlil de los dioses» quería decir ser el primero. El título había sobrevivido al dios.
+En Nippur, los sacerdotes siguieron sirviéndole la mesa durante mucho tiempo. Su templo todavía se reparó en tiempos asirios. Cuando los partos levantaron una fortaleza encima del Ekur, ya nadie se acordaba de quién vivía debajo.
+# III. Quién era Enlil
+## 3.1 El nombre
+**En pocas palabras.** Se suele traducir «señor del viento». No es seguro.
 !caja Se discute: ¿«señor del viento»?
 **La explicación tradicional** une *en*, «señor», y *lil*, «viento» o «aire». De ahí salió la idea de un universo en tres pisos: An arriba, Enlil en el aire y Enki abajo.
 **El problema** es que esa lectura solo está clara en el I milenio a. C. El asiriólogo Adam Stone considera muy problemática la cosmología construida sobre ella.
 **Otras propuestas** relacionan *lil* con un espíritu o un fantasma, o parten del nombre de la propia Nippur. Ninguna convence a todos.
 !fin
-## Su carácter
-Es autoridad pura. Un himno dice que ningún dios se atreve a mirarlo de frente. En esa misma obra, Nippur es una red tendida contra los rebeldes, una ciudad donde no caben la calumnia ni la violencia. Bajo su protección, la tierra da grano, lino y peces.
-En otras obras, su orden es una catástrofe. El *Lamento por la destrucción de Ur* lo presenta decretando el fin de la ciudad, sin que las lágrimas de su diosa sirvan de nada.
-!fig sumer-52
-# Sus historias
-## Enlil y Ninlil
-En Nippur, el joven Enlil ve a Ninlil bañarse en el canal. Ella lo rechaza y él la fuerza. La asamblea de los dioses lo declara impuro y lo expulsa de la ciudad. Ninlil, embarazada del dios luna, lo sigue. En el camino hacia el mundo inferior, Enlil se disfraza tres veces, y de esos encuentros nacen Nergal, Ninazu y Enbilulu.
-!nota Es un relato incómodo. No lo suavizamos: el texto cuenta un abuso y también que hasta el dios más poderoso podía ser juzgado por la asamblea. Otra obra, *Enlil y Sud*, narra una boda negociada, con regalos y familia.
-## La visita del hijo
-Nanna viaja en barca desde Ur con las primicias del sur. Enlil lo recibe, come con él y le entrega a cambio crecidas, peces, cebada, miel, vino y larga vida. El poema explica con una familia cómo debía funcionar un país: las ciudades llevan lo suyo a Nippur y vuelven con prosperidad.
-# Su culto
-## El Ekur
-El [Ekur](ekur-el-templo-de-enlil-en-nippur) se describía como una montaña brillante. Reyes de Acad, Ur, Isin, Babilonia y Asiria lo repararon. Construir allí era una manera de decir a todos quién mandaba.
-!fig foto-vaso-lugalzagesi Lugalzagesi dedicó estos vasos a Enlil en Nippur y grabó en ellos su versión de cómo recibió el poder.
-## El que hace reyes
-Quien dominaba Sumer buscaba el reconocimiento de Enlil. No tenemos la descripción completa de una coronación en Nippur, pero sí títulos, himnos y ofrendas que apuntan a ese papel. Sargón llevó allí, a la puerta de Enlil, al vencido Lugalzagesi.
-!fig sumer-08
-# Cierre
-## El final de su reinado
-Cuando Babilonia se impuso, Marduk recibió los poderes de Enlil, y en Asiria los asumió Ashur. Su nombre se convirtió en un título: ser «el Enlil de los dioses» quería decir ser el primero.
-## Mito y realidad
+## 3.2 Su carácter
+**En pocas palabras.** Autoridad pura, para bien y para mal.
+Un himno dice que ningún dios se atreve a mirarlo de frente. Sus pensamientos son como un ovillo que nadie sabe desenredar. En esa misma obra, Nippur es una red tendida contra los rebeldes, una ciudad donde no caben la calumnia, la soberbia ni la violencia. Sin él, dice, no habría ciudades ni corrales, los peces no pondrían huevos en el cañaveral y las nubes no abrirían la boca.
+Es el mismo que decreta el fin de Ur. Para los sumerios no había contradicción.
+## 3.3 Su familia
+**En pocas palabras.** Casi todos los dioses importantes eran sus hijos.
+Nanna, la luna. Ninurta, el guerrero. Nergal, el de los muertos. Su padre era [An](an-anu-dios-del-cielo). Su ministro, Nuska, era quien daba la cara por él. En algunos textos, la diosa **[Ninhursag](ninhursag-la-diosa-madre)** es su hermana.
+# IV. Cómo se le adoraba
+## 4.1 El Ekur
+**En pocas palabras.** Una casa que se describía como una montaña brillante.
+Tenía patios, almacenes, cocinas y mucho personal. Reyes de Acad, Ur, Isin, Babilonia y Asiria lo repararon. Construir allí era una manera de decir a todos quién mandaba. El edificio más antiguo que se conoce con seguridad es de época acadia.
+## 4.2 El que hace reyes
+**En pocas palabras.** Nippur no tenía ejército. Tenía algo mejor: la firma.
+Quien dominaba Sumer buscaba el reconocimiento de Enlil. No tenemos la descripción completa de una coronación en Nippur, pero sí títulos, himnos y ofrendas que apuntan a ese papel. En tiempos de los reyes de Ur, las provincias se turnaban para mandar animales a sus altares.
+# V. Lo que queda de él
+## 5.1 Lo que vino después
+El dios supremo que preside una asamblea, decide el destino y se arrepiente a medias de un diluvio aparece después en muchas historias. La del diluvio llegó hasta la Biblia, donde quien manda las aguas y quien salva a Noé son el mismo. En Mesopotamia hacían falta dos.
+## 5.2 Mito y realidad
 - **«Era el dios del mal.»** Podía ser destructor, pero también era quien daba abundancia. Los sumerios no dividían a los dioses en buenos y malos.
 - **«Era simplemente el dios del viento.»** Su función segura es gobernar. El viento depende de una etimología discutida.
-## Lo que no sabemos
-- El origen de su nombre.
-- Desde cuándo encabezaba el panteón.
-- Qué ceremonia exacta unía a cada rey con Nippur.
-## Dónde verlo hoy
+## 5.3 Cómo lo sabemos
+Por listas de dioses e himnos desde c. 2600 a. C., por inscripciones de reyes de todo el país y por decenas de miles de tablillas halladas en [Nippur](nippur). El edificio del Ekur más antiguo que se conoce con seguridad es de época acadia.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que los reyes decían recibir de él el poder | Que Nippur era un centro neutral | Qué ceremonia unía a cada rey con Nippur |
+| Que encabezaba el panteón hacia el 2600 a. C. | Que su nombre tiene que ver con el viento | El origen de ese nombre |
+| Que Marduk y Ashur heredaron su papel | Que sus poemas reflejan rivalidades entre ciudades | Desde cuándo mandaba |
+## 5.4 Dónde verlo hoy
 - **Penn Museum, Filadelfia:** tablillas y objetos de Nippur.
 - **Museos Arqueológicos de Estambul:** hallazgos de las primeras excavaciones.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - **Destino:** decisión divina que fija el curso de las cosas.
 - **Panteón:** conjunto de dioses de una cultura.
-## Documentos relacionados
+- **Tablilla de los Destinos:** objeto que da a su dueño el poder sobre el mundo.
+## 6.2 Para seguir leyendo
 [Religión sumeria](religion-sumeria) · [Nippur](nippur) · [An](an-anu-dios-del-cielo) · [Nanna](nanna-sin-dios-de-la-luna) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Stone, A. «Enlil/Ellil (god)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - Brisch, N. «Ninlil (Mulliltu, Mullissu, Mylitta) (goddess)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *Enlil en el Ekur* (4.05.1), *Enlil y Ninlil* (1.2.1) y *El viaje de Nanna a Nippur* (1.5.1).
+- *Enlil y Sud* (1.2.2), *El canto de la azada* (5.5.4), *El diluvio* (1.7.4) y *Lamento por Sumer y Ur* (2.2.3), en el mismo corpus de Oxford.
+- Wikipedia en inglés: «Atra-Hasis», para la historia del ruido y las plagas.
 **Citadas a través de las anteriores**
 - Michalowski, P. «The Unbearable Lightness of Enlil», 1998.
 - Wang, X. *The Metamorphosis of Enlil in Early Mesopotamia*, 2011.
+- Lambert, W. G. y Millard, A. R. *Atra-Hasis: The Babylonian Story of the Flood*, 1969.

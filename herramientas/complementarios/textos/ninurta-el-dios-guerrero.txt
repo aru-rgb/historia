@@ -1,9 +1,15 @@
-resumen: Un héroe con arado: el hijo de Enlil que vencía monstruos en la montaña y enseñaba a sembrar en la llanura.
+resumen: El hijo de Enlil que vencía monstruos en la montaña y enseñaba a sembrar en la llanura: todas sus aventuras, su derrota ante una tortuga y su segunda vida en Asiria.
 relacionados: religion-sumeria lugal-e-las-hazanas-de-ninurta ningirsu-dios-de-lagash enlil-senor-del-viento nippur ninhursag-la-diosa-madre marad ekur-el-templo-de-enlil-en-nippur
 ---
-# Apertura
-## Ficha rápida
-!entrada Cuesta imaginar a un dios de la guerra dando consejos sobre cuántos granos poner en cada surco. Ninurta hacía las dos cosas, y para los sumerios eran casi la misma: vencer al caos.
+# I. Introducción
+## 1.1 De un vistazo
+!entrada Cuesta imaginar a un dios de la guerra dando consejos sobre cuántos granos poner en cada surco. Ninurta hacía las dos cosas, y para los sumerios eran casi la misma: poner orden donde no lo había.
+Si nunca has oído hablar de él, basta con cuatro ideas:
+- **De quién era.** De los **sumerios**, y mucho después de los reyes de Asiria.
+- **Cuál era su ciudad.** **[Nippur](nippur)**, la ciudad de su padre, **[Enlil](enlil-senor-del-viento)**.
+- **De qué se ocupaba.** De la guerra contra los monstruos y del campo.
+- **Por qué importa.** Porque es el héroe matador de monstruos más antiguo del que conservamos aventuras largas. Se parece a otros muchos que vinieron después.
+### Ficha rápida
 : Nombre = Ninurta
 : Ámbito = La guerra contra los monstruos y la agricultura
 : Ciudad = Nippur
@@ -12,46 +18,144 @@ relacionados: religion-sumeria lugal-e-las-hazanas-de-ninurta ningirsu-dios-de-l
 : Madre = Ninlil o Ninhursag, según el texto
 : Arma = Sharur, una maza que habla
 : Símbolos = El arado; más tarde, un ave sobre una percha
-## En pocas palabras
-Ninurta es el joven campeón de los dioses. En los poemas derrota a seres que amenazan el orden y convierte sus restos en algo útil. En los campos es el labrador divino. Se confundió con Ningirsu de Lagash y muchos siglos después fue uno de los dioses preferidos de los reyes asirios.
-## Línea del tiempo
+### Línea del tiempo
 > c. 2600 a. C. = Ya recibe culto a mediados del III milenio.
 > c. 2100 a. C. = Se suele situar en esta época la composición del *Lugal-e*.
 > c. 1800 a. C. = Las escuelas copian sus mitos y las *Instrucciones del labrador*.
 > Siglo IX a. C. = Asurnasirpal II le construye un gran templo en Kalhu.
-# El guerrero
-## Contra el Asag
-En [*Lugal-e*](lugal-e-las-hazanas-de-ninurta), un ser nacido del cielo y la tierra se hace fuerte en las montañas. Su maza le aconseja que no vaya. Va, sufre y vence. Con las piedras construye un dique y lleva el agua al Tigris.
-## Contra el Anzu
-El ave Anzu roba la Tablilla de los Destinos, que da poder sobre todas las cosas. Ninurta dispara, pero la tablilla deshace las flechas. Al final el viento arranca las alas del ave. En la versión de Girsu, el protagonista es [Ningirsu](ningirsu-dios-de-lagash).
+## 1.2 Por qué importa
+Todos conocemos la historia. Un monstruo amenaza el mundo, los mayores tienen miedo, y un joven con un arma especial se ofrece a ir. La primera vez le sale mal. La segunda, gana.
+La hemos visto en Hércules, en san Jorge y en el cine. **Los sumerios ya la contaban hace unos cuatro mil años.** No sabemos si unas historias vienen de otras. Sabemos que esta es de las primeras que se escribieron.
+La suya tiene algo propio: cuando el monstruo ha muerto, el héroe no se va a celebrarlo. Se pone a construir una presa.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Ninurta contada entera y en orden. Primero sus aventuras, tal como las contaban los poemas. Los poemas son independientes y nadie los puso en fila, así que el orden es nuestro. Después, la historia de quienes lo adoraron.
+### El hijo del jefe
+Era hijo de Enlil, el dios que mandaba en los demás. Su madre es **[Ninlil](ninlil-esposa-de-enlil)** en unos textos y **[Ninhursag](ninhursag-la-diosa-madre)**, con otro de sus nombres, en otros.
+Era joven, era fuerte y lo sabía. Los himnos lo comparan con una tormenta, con una inundación y con un toro. Tenía un arma que no tiene nadie más: **Sharur**, una maza que hablaba. Volaba, espiaba, traía noticias y daba consejos. Eran buenos consejos. Él no siempre los escuchaba.
+### El monstruo de piedra
+Estaba en un banquete cuando Sharur llegó con noticias de las montañas.
+Allí había nacido un ser al que llamaban **el Asag**. Era hijo del Cielo y de la Tierra, no había tenido miedo nunca y había engendrado un ejército de piedras. Las ciudades de la montaña lo habían nombrado su señor. Se decía que quería quitarle el puesto a Ninurta.
+Ninurta fue. La maza le pidió dos veces que se volviera. La segunda vez tenía razón, porque el primer choque lo perdió. El Asag levantó una nube de polvo que lo ahogaba todo, y los dioses, en casa, se echaron a temblar.
+Enlil mandó decirle cómo seguir. Ninurta volvió con lluvia y viento, asentó el polvo y machacó al monstruo como quien machaca cebada tostada. Lo que quedó de él era piedra.
+Es el argumento de **[Lugal-e](lugal-e-las-hazanas-de-ninurta)**, el gran poema de Ninurta, que tiene su propio documento.
+### El muro que trajo el agua
+Entonces se dio cuenta de otra cosa. En la llanura no había agua buena. La nieve de las montañas se deshacía y se perdía, el Tigris no crecía lo suficiente y la gente pasaba hambre.
+Con las piedras del ejército vencido hizo un muro en la montaña. El agua dejó de perderse y bajó al Tigris, y del Tigris pasó a los campos. Aquel año hubo grano y fruta.
+**El monstruo muerto se convirtió en una obra pública.** Es un final raro para una historia de guerra, y muy normal en un país que vivía de los canales.
+Su madre subió a verlo. Él le regaló la montaña que había levantado, y por eso ella se llama Ninhursag, «señora de las montañas».
+### El juicio de las piedras
+Faltaba decidir qué se hacía con los prisioneros, que eran las piedras.
+Las hizo pasar una a una. A las que lo habían atacado, las maldijo. El pedernal se rompería con un cuerno. Otras serían polvo, o tapones, o las que se gastan puliendo. A las que lo habían ayudado o se habían rendido les dio un destino bueno. La diorita, negra y durísima, sería la de las estatuas de los reyes.
+Es un poema que explica cosas pequeñas de cada día. ¿Por qué esta piedra corta y esta otra se deshace? Porque una se portó bien aquella vez.
+### El pájaro que robó el destino
+El segundo gran enemigo había trabajado para su padre.
+**Anzu** era un pájaro enorme con cabeza de león. Enlil lo había puesto a guardar su puerta, y desde allí lo veía todo. Veía sobre todo la **Tablilla de los Destinos**, el documento que daba a Enlil la autoridad sobre el mundo. Un día Enlil se quitó la ropa para bañarse y dejó la tablilla a un lado. El pájaro la cogió y se fue volando a la montaña.
+Fue como si alguien robara a la vez el sello, las llaves y las contraseñas. Los ríos se secaron. Los dioses se callaron. El consejo pidió voluntarios, y tres dioses fuertes, uno detrás de otro, dijeron que no.
 !fig foto-vaso-enmetena El ave de cabeza de león, enemiga vencida y emblema a la vez.
-# El labrador
-## Consejos para una cosecha
-Las *Instrucciones del labrador* explican el año agrícola: vigilar el agua, romper la tierra, sembrar a la profundidad de dos dedos, hacer los ritos contra los ratones, segar a tiempo. Al final se presentan como consejos de Ninurta, «el labrador de Enlil».
+### La flecha que volvió a ser caña
+Fue Ninurta.
+Disparó, y la flecha no llegó. Anzu tenía la tablilla en las manos y le hablaba a la flecha. Caña, vuelve al cañaveral. Madera, vuelve al bosque. Pluma, vuelve al ave. Y la flecha se deshacía en el aire y cada parte regresaba a lo que había sido.
+¿Cómo se vence a alguien que puede deshacer lo que le tiras? El consejo se lo dio **[Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria)**, el dios listo, que en ese poema se llama Ea. Cánsalo. Usa el viento del sur. Cuando deje caer las alas, dispara a las alas.
+Así lo hizo. El viento le arrancó las plumas, y la tablilla volvió a su dueño. Ninurta tuvo desde entonces un sitio entre los grandes.
+!nota Este poema está en acadio, la lengua de Babilonia y Asiria. En la versión más antigua que se conserva, de comienzos del II milenio a. C., el héroe no se llama Ninurta: se llama [Ningirsu](ningirsu-dios-de-lagash).
+### El héroe y la tortuga
+Había otra versión, sumeria, mucho menos gloriosa. Nos ha llegado rota.
+En esta, los poderes robados vuelven al agua profunda de Enki. Anzu mismo acompaña a Ninurta hasta allí. Enki lo felicita: ningún otro dios habría podido hacerlo, tu nombre será honrado siempre.
+A Ninurta no le bastó. Puso mala cara y empezó a pensar en quedarse con todo.
+Enki leyó lo que pensaba. No sacó ninguna arma. Cogió barro, modeló **una tortuga** y la puso en la puerta. Cuando el héroe pasó, la tortuga le mordió el tendón del pie. Forcejearon. La tortuga, mientras tanto, iba cavando un hoyo, y los dos cayeron dentro. Él no podía salir. Ella seguía mordiéndole los pies.
+Enki se asomó al borde. Tú, que ibas a matarme, le dijo. Tú, que derribabas montañas. ¿Dónde está ahora tu fuerza? Sal de ahí, a ver cómo sales.
+Su madre se rasgó la ropa. Y la tablilla se rompe. No sabemos cómo salió, aunque es evidente que salió.
+**A quien vence a todos los monstruos lo vence creérselo.** Se ve que alguien, en Sumer, estaba un poco cansado de tanto héroe.
+### No asustes a tu padre
+Otro poema cuenta su vuelta a casa después de la guerra.
+Traía el carro lleno de trofeos, colgados como en el salón de un cazador: un carnero de seis cabezas, un dragón, una sirena, un bisonte, una serpiente de siete cabezas, el pájaro Anzu. Cada uno tenía su historia. Se han perdido casi todas, y de muchos solo queda esa línea en la lista.
+El carro hacía temblar la tierra. Salió a su encuentro **Nuska**, el ministro de su padre, y le pidió una cosa con toda la educación del mundo: tu brillo cubre la casa de tu padre como un manto, no lo asustes, frena un poco. Tu padre te recompensará.
+Ninurta dejó el látigo y apoyó la maza. Entró andando. Enseñó el botín, y los dioses se quedaron con la boca abierta.
+Después pidió lo que quería. Que hicieran sitio a sus trofeos. Que su ciudad, Nippur, estuviera por encima de las demás. Cuando salió, ya de mejor humor, se fue a su casa y habló con cariño con su esposa.
+### El viejo labrador
+Hasta aquí el guerrero. Falta el otro.
+En las escuelas se copiaba un texto que empieza así: en otro tiempo, un viejo labrador dio consejos a su hijo. Son poco más de cien líneas, y siguen el año agrícola. Al acabar, el texto revela quién habla: **son las instrucciones de Ninurta, el labrador de Enlil**.
+Dicen cosas como estas:
+- Vigila el agua cuando inundes el campo. Que no suba demasiado, y que no entren las vacas a pisotearlo.
+- Ten un arado de repuesto y bueyes de repuesto.
+- Que tus herramientas estén arregladas antes de empezar.
+- Haz ocho surcos en cada seis metros. Siembra a dos dedos de profundidad, y no quites ojo al que echa el grano.
+- Cuando salga el brote, haz el rito contra los ratones y espanta a los pájaros.
+- Riega cuando la planta llene el surco. No riegues cuando esté en plena hoja, que se enferma.
+- Siega a tiempo, antes de que la espiga se doble. Un equipo de tres: uno corta, uno ata, uno reparte.
+Cualquier agricultor de hoy reconocería el tono. Es el de alguien que ha visto muchas cosechas echadas a perder por una tontería.
 !fig sumer-03
 !nota Es una obra que se estudiaba en la escuela. Describe buenas prácticas, no demuestra que todos cultivaran así.
-# Su culto
-## Nippur
-Su templo, el Eshumesha, estaba en la ciudad de su padre. Los archivos muestran ofrendas de comida que, después de servidas al dios, se repartían entre quienes trabajaban para el templo.
-# Cierre
-## Mito y realidad
+### La comida que volvía a la gente
+En Nippur tenía su propio templo, el **Eshumesha**, cerca del de su padre.
+Se conserva parte de su contabilidad, de comienzos del II milenio a. C. Cada día se ponía al dios comida en la mesa: pan, cerveza, carne. Cuando el dios había comido, a la manera en que comen los dioses, los platos volvían y **se repartían entre los que trabajaban para el templo**. El derecho a recibir una parte se heredaba, y hasta se vendía.
+Un héroe que machacaba monstruos daba de cenar a los barrenderos.
+### Una casa nueva en el norte
+Nippur fue perdiendo fuerza, y Ninurta encontró otros clientes.
+Los reyes de **Asiria**, en el norte de Irak, vivían de la guerra. Un dios joven que salía cada año a vencer a la montaña les venía muy bien, porque ellos hacían exactamente eso. Se ponían su nombre: Tukulti-Ninurta quiere decir «mi confianza es Ninurta».
+Hacia el 875 a. C., **Asurnasirpal II** trasladó su capital a **Kalhu** y empezó la ciudad por el templo de este dios. En la entrada puso una losa enorme: un dios con cuatro alas y un rayo en cada mano persigue a un monstruo con plumas y garras. Casi todo el mundo cree que es Ninurta detrás de Anzu.
+Durante generaciones, quien rompía un contrato en Kalhu tenía que pagar una multa de plata y oro y depositarla en el regazo del dios.
+### El último eco
+El imperio asirio cayó a finales del siglo VII a. C., y el templo cayó con él.
+Quedó la ruina, y a la ruina le quedó un nombre. En árabe se llama **Nimrud**, por **Nemrod**, el «cazador poderoso» de la Biblia. Muchos estudiosos creen que detrás de Nemrod está Ninurta. Otros no lo ven claro.
+En 2016, la torre de su templo en Kalhu, que seguía en pie como una colina, fue arrasada con máquinas por el grupo Estado Islámico. El relieve del monstruo estaba en Londres desde el siglo XIX.
+# III. Quién era Ninurta
+## 3.1 El nombre
+**En pocas palabras.** «Señor» de algo, quizá de la cebada.
+La primera parte es segura: *nin*, señor. La segunda se discute. Si es «cebada», el dios guerrero fue antes que nada un dios del campo.
+## 3.2 El guerrero y el labrador
+**En pocas palabras.** Dos oficios y una sola idea.
+Para quien vivía en la llanura, la montaña era el peligro: de allí venían los invasores y las riadas. Domar la montaña y domar el agua eran la misma tarea. **Un campo es un pedazo de caos al que alguien ha puesto surcos.**
+## 3.3 ¿Es el mismo que Ningirsu?
+**En pocas palabras.** Acabaron siéndolo.
+[Ningirsu](ningirsu-dios-de-lagash) era el dios de Girsu, en el estado de Lagash. También era hijo de Enlil, también llevaba a Sharur y también se las vio con Anzu. Quizá nacieron separados. En los textos posteriores son uno.
+## 3.4 Sus enemigos
+| Enemigo | Qué era | Cómo acabó |
+| El Asag | Un ser de piedra nacido de la Tierra | Convertido en roca |
+| Anzu | Un pájaro con cabeza de león | Sin alas, vencido por el viento del sur |
+| Los once o doce «héroes vencidos» | Serpiente de siete cabezas, carnero de seis, sirena, bisonte… | Colgados en el carro |
+| La tortuga | Una tortuga | Ganó ella |
+# IV. Cómo se le adoraba
+## 4.1 Nippur y Kalhu
+**En pocas palabras.** Un templo en el sur para los sumerios y otro en el norte para los asirios.
+El Eshumesha tenía sacerdotes, cantores, panaderos, cerveceros y porteros. En Kalhu había un sacerdote principal y un jefe de cantores. El poema de la vuelta a casa pudo cantarse mientras la estatua regresaba en procesión, aunque es solo una suposición.
+## 4.2 Su símbolo
+**En pocas palabras.** Un arado, y más tarde un pájaro en una percha.
+No es fácil reconocerlo. Muchas imágenes de dioses guerreros podrían ser suyas y no llevan nombre.
+# V. Lo que queda de él
+## 5.1 Lo que vino después
+En Babilonia, el joven que vence al monstruo y recibe a cambio el mando pasó a ser **Marduk**. El poema babilónico de la creación copia bastantes cosas de Ninurta, incluido el número de monstruos.
+También se lo ha comparado con **Hércules**, que mató a una serpiente de muchas cabezas y tuvo doce trabajos. Es posible que algo viajara hacia el oeste. No hay prueba directa.
+## 5.2 Mito y realidad
 - **«El disco alado asirio es Ninurta.»** Es una hipótesis que la mayoría de los especialistas no acepta.
 - **«Es el Nemrod de la Biblia.»** Se ha propuesto muchas veces. No está demostrado.
-## Lo que no sabemos
-- Si Ninurta y Ningirsu nacieron como un solo dios.
-- Cuándo se compusieron sus poemas. Las copias son más recientes.
-## Dónde verlo hoy
+- **«Era un dios bueno que siempre ganaba.»** Pregúntaselo a la tortuga.
+## 5.3 Cómo lo sabemos
+Por poemas en sumerio y en acadio, casi siempre en copias de escuela, y por los restos de Nippur y Kalhu.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que era hijo de Enlil, guerrero y labrador | Que su nombre habla de la cebada | Si Ninurta y Ningirsu nacieron como un solo dios |
+| Que se le atribuían las *Instrucciones del labrador* | Que la losa de Kalhu lo muestra con Anzu | Cuándo se compusieron sus poemas |
+| Que los reyes asirios lo preferían | Que inspiró al Nemrod bíblico | Cómo acaba la historia de la tortuga |
+## 5.4 Dónde verlo hoy
 - **Museo Británico, Londres:** relieves del templo de Kalhu con un dios que persigue a un monstruo. Se suele identificar con Ninurta.
-## Glosario
+- **Penn Museum, Filadelfia:** tablillas de Nippur con sus poemas.
+# VI. Apéndices
+## 6.1 Glosario
 - **Asag:** ser monstruoso de las montañas.
 - **Sharur:** maza de Ninurta, consejera y mensajera.
-## Documentos relacionados
+- **Anzu:** pájaro gigante con cabeza de león, ladrón de la Tablilla de los Destinos.
+- **Tablilla de los Destinos:** objeto que daba la autoridad sobre el mundo.
+## 6.2 Para seguir leyendo
 [Lugal-e](lugal-e-las-hazanas-de-ninurta) · [Ningirsu](ningirsu-dios-de-lagash) · [Enlil](enlil-senor-del-viento) · [Nippur](nippur) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - *Las hazañas de Ninurta* (1.6.2). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 - Wikipedia en inglés, «Ninurta», para el culto, los símbolos y las identificaciones discutidas.
 - Rey, S. *The Temple of Ningirsu*. Eisenbrauns, capítulo 1.
+- *El regreso de Ninurta a Nippur* (1.6.1), *Ninurta y la tortuga* (1.6.3) e *Instrucciones del labrador* (5.6.3), en el mismo corpus de Oxford.
+- Wikipedia en inglés: «Anzû».
 **Citadas a través de las anteriores**
 - Black, J. y Green, A. *Gods, Demons and Symbols of Ancient Mesopotamia*, 1992.
 - Robson, E. «Ninurta, God of Victory». *Nimrud*, 2015.

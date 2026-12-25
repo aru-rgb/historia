@@ -1,78 +1,111 @@
-resumen: Una ciudad mediana contada de principio a fin: un príncipe constructor, cinco reyes en treinta años y contratos de dátiles.
+resumen: Cómo era una ciudad sumeria normal, explicada desde cero: un príncipe que vino a gobernar, cinco reyes en treinta años y unos contratos de dátiles a los que les daba igual quién mandara.
 relacionados: sumer kish isin naram-sin gran-revuelta-contra-naram-sin lipit-ishtar kisurra
 ---
-# Su historia contada
-## Capítulo 1. Una ciudad de las normales
+# I. Introducción
+## 1.1 De un vistazo
 !entrada No todas las ciudades hicieron grandes cosas. Marad tenía un templo, palmeras, un canal y un gobernador, y de vez en cuando pasaba por allí un imperio. Contarla es acercarse a cómo vivió la mayoría.
-En el centro del actual Irak, junto a un brazo del río Éufrates, se fundó hacia el 2700 a. C. una ciudad llamada Marad o Marda. Quedaba entre dos vecinas mucho más famosas, [Kish](kish) al norte y [Nippur](nippur) al este.
-De sus primeros cuatro siglos no sabemos casi nada. Ni siquiera aparece en las listas antiguas de reyes y ciudades. Su dios tenía un nombre muy sencillo, **Lugal-Marada**, que quiere decir «el señor de Marad». Se ocupaba de los campos y del arado, que era justo de lo que vivía su gente.
-## Capítulo 2. El príncipe que vino a gobernar
-Hacia el 2334 a. C., Sargón de **Acad** creó el primer gran imperio de la región, y Marad quedó dentro. Unas décadas después reinaba su nieto, **[Naram-Sin](naram-sin)**, el hombre más poderoso de su tiempo. A Marad envió a un hijo suyo, **Lipit-ili**, como gobernador.
-Era una costumbre de la familia. Un hijo podía ser ambicioso, pero un desconocido lo era con más motivo. Y por Marad pasaba una ruta que convenía vigilar.
-El joven construyó allí el templo del dios. Lo sabemos por los **quicios**, las piedras sobre las que giraban las puertas, donde hizo grabar que era hijo de Naram-Sin. Cada vez que alguien abría, la puerta daba vueltas sobre su nombre.
-!fig sumer-mapa-acad
-## Capítulo 3. Liberada y vuelta a gobernar
-El imperio de Acad cayó hacia el 2154 a. C., y Marad acabó en manos de los **elamitas**, llegados del actual Irán. No duró mucho. Hacia el 2110 a. C., [Ur-Nammu](ur-nammu), el rey que fundó el nuevo reino de [Ur](ur), contó que había liberado de ellos a Marad y a otras ciudades cercanas. Lo dice en el prólogo de sus leyes, entre las cosas de las que estaba más orgulloso.
-Que te liberen no quiere decir que te dejen sola. Marad pasó a ser una provincia de Ur, con su gobernador. Conocemos a uno, **Lishanum**, por las cuentas de los animales que entregaba.
-## Capítulo 4. Cinco reyes en treinta años
-Ur cayó en el 2004 a. C., y la zona quedó bajo la influencia de [Isin](isin). Cuando Isin empezó a perder fuerza, hacia el 1890 a. C., un jefe de nombre **amorreo**, un pueblo llegado del oeste, se proclamó rey de Marad. Se llamaba **Halun-pi-umu**.
-Fue el momento de gloria de la ciudad, y no fue tranquilo. Hubo cinco reyes en menos de treinta años. De ellos conocemos sobre todo los nombres que daban a los años, porque entonces los años no tenían número. Se llamaban por lo más importante que había pasado. En Marad, lo más importante solía ser una muralla, un canal o la llegada de otro rey.
-En los mismos años crecía al norte una ciudad de la que nadie esperaba gran cosa, **Babilonia**. Hacia el 1861 a. C. se quedó con Marad. La época de los reyes propios había terminado, y no volvería.
-## Capítulo 5. Mientras tanto, los dátiles
-¿Qué hacía la gente mientras cambiaban los reyes? Lo sabemos por un hombre llamado **Ilum-bani**, que tenía huertos de palmeras. Se conservan contratos de su familia de entre el 1880 y el 1850 a. C., más o menos.
-El dueño cedía el huerto a un jardinero. Antes de la cosecha se contaban las palmeras, se calculaba cuánto iban a dar y se ponía por escrito. Si salía más, el jardinero se quedaba con lo que sobraba. Si salía menos, lo prometido era lo prometido. Se juraba por el dios Lugal-Marada y por el rey.
-En esos treinta años hubo varios reyes distintos en Marad, y al final mandó Babilonia. Los contratos siguieron haciéndose igual. Cambiaba el nombre del rey en el juramento, y poco más.
-## Capítulo 6. El rey que buscaba cimientos
-Marad fue desde entonces una ciudad más de Babilonia. Los reyes casitas arreglaron el templo hacia el 1270 a. C., y eso es casi todo lo que se sabe de aquellos siglos.
-Volvió a sonar en el siglo VI a. C. [Nabucodonosor II](nabucodonosor-ii) quiso restaurar el templo de Lugal-Marada y mandó buscar los cimientos más antiguos. Dejó escrito que había dado con los de Naram-Sin, de hacía más de mil seiscientos años, y que había puesto su inscripción encima.
-Puede ser verdad, porque los quicios de Lipit-ili existen. También es cierto que a los reyes babilonios les gustaba mucho anunciar hallazgos así. Unía su nombre al de un héroe.
-## Capítulo 7. Las últimas noticias
-Todavía hacia el 500 a. C., en tiempos del rey persa Darío, se escribía en Marad un documento sobre los ingresos del templo. Después la ciudad se fue haciendo pequeña. En época de los **partos**, hacia el cambio de era, había unos pocos habitantes y muchas tumbas. No se conoce un final violento.
-El nombre se recuperó en 1912, gracias a un cilindro de barro de Nabucodonosor encontrado por gente de la zona. Las excavaciones oficiales tardaron casi ochenta años más. Empezaron en 1991, y las guerras las interrumpieron. En 2005 y 2007, **Abbas al-Hussainy** trabajó allí en plena posguerra, detrás de los saqueadores, y encontró unos cuarenta objetos con escritura. En 2023 aparecieron más tablillas de la familia de Ilum-bani. Esta vez, los arqueólogos llegaron primero.
-# La ciudad de un vistazo
-## Datos básicos
+Si es la primera vez que oyes hablar de Marad, basta con cuatro ideas:
+- **Dónde estaba.** En el centro del actual Irak, al sur de Babilonia y al oeste de la ciudad sagrada de Nippur.
+- **Cuándo existió.** Desde el 2700 a. C., más o menos, hasta el cambio de era.
+- **Qué era.** Una ciudad mediana, de campesinos y hortelanos, casi siempre gobernada desde fuera.
+- **Por qué se la recuerda.** Porque un hijo del rey más poderoso de su tiempo construyó allí un templo.
+!caja Para no perderse con los nombres
+**Lugal-Marada** es el dios de la ciudad. Quiere decir, sencillamente, «el señor de Marad».
+**Acad** fue el primer gran imperio de la región, fundado hacia el 2334 a. C.
+**Kazallu** era una ciudad vecina que los textos nombran a menudo junto a Marad. No se ha encontrado.
+!fin
+### Ficha rápida
 : Nombre antiguo = Marad o Marda
 : Nombre actual = Tell Wannat es-Sadum, Irak
 : Vida = Desde c. 2700 a. C. hasta época parta
 : Tamaño = Unas 50 hectáreas
-: Dios principal = Lugal-Marada, «el señor de Marad»
+: Dios principal = Lugal-Marada
 : Templo mayor = E-igi-kalama, «casa, ojo del país»
 : Mejor momento = c. 1890 – 1861 a. C., con reyes propios
 : Hoy = En estudio
-## Línea del tiempo
+### Dónde estaba
+Junto a un canal que unía la zona de Babilonia con la de Isin.
+!fig sumer-mapa Marad no aparece en este mapa: estaba al oeste de Nippur, al sur de Kish.
+| Vecina | A qué distancia |
+| [Nippur](nippur) | Algo más de 40 kilómetros al este |
+| [Kish](kish) | Unos 50 kilómetros al norte |
+| [Isin](isin) | Unos 50 kilómetros al sudeste |
+| Babilonia | Unos 60 kilómetros al noroeste |
+### Línea del tiempo
 > c. 2700 a. C. = Se funda la ciudad.
 > c. 2230 a. C. = Lipit-ili construye el templo.
 > c. 2110 a. C. = Ur-Nammu la libera de los elamitas.
 > c. 1890 – 1862 a. C. = Reyes propios.
 > c. 1861 a. C. = Pasa a Babilonia.
-> Siglo VI a. C. = Nabucodonosor II restaura el templo.
+> c. 1270 a. C. = Un rey casita arregla el templo.
+> Siglo VI a. C. = Nabucodonosor II lo restaura.
 > 1912 = Se identifica el lugar.
 > 2005 – 2023 = Excavaciones iraquíes.
-# Dónde estaba
-## En el mapa
-En el centro del país, junto a un canal que unía la zona de Babilonia con la de Isin.
-!fig sumer-mapa Marad no aparece en este mapa: estaba al oeste de Nippur, al sur de Kish.
-## Sus vecinas
-| Ciudad | A qué distancia |
-| [Nippur](nippur) | Algo más de 40 kilómetros al este |
-| [Kish](kish) | Unos 50 kilómetros al norte |
-| [Isin](isin) | Unos 50 kilómetros al sudeste |
-| Babilonia | Unos 60 kilómetros al noroeste |
-# Cómo era por dentro
-## Lo que se ve hoy
-La colina principal tiene unos catorce metros de alto y guarda el templo, que tuvo un **zigurat**, una torre maciza escalonada. En otra colina, al oeste, una zanja mostró capas de casas de más de mil años seguidos. De calles y barrios se sabe todavía muy poco.
-# Cómo vivía la gente
-## Lo que daba una palmera
+## 1.2 Por qué importa
+Si dentro de cuatro mil años alguien quisiera entender nuestro mundo y solo encontrara París, Nueva York y Roma, se llevaría una idea equivocada. Le faltaría una ciudad de las que no salen en las noticias.
+Marad es esa ciudad. Entre Uruk, Ur y Babilonia había decenas como ella. Sin ellas, las grandes no habrían tenido dátiles, soldados ni a quién gobernar.
+Y tiene un archivo familiar que enseña algo que los reyes nunca contaron: que la gran historia y la vida diaria no siempre van al mismo paso.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Marad en orden, con todo lo que se sabe. Tiene pocos héroes. Tiene un señor muy ordenado que contaba palmeras.
+### Un dios sin nombre propio
+Hacia el 2700 a. C. se fundó una ciudad junto a un brazo del río Éufrates, en el centro del actual Irak. Quedaba entre dos vecinas mucho más famosas, [Kish](kish) al norte y [Nippur](nippur) al este.
+De sus primeros cuatro siglos no sabemos casi nada. Ni siquiera aparece en las listas antiguas de reyes y ciudades. Su dios se llamaba **Lugal-Marada**, «el señor de Marad». No hacía falta más. Se ocupaba de los campos y del arado, que era justo de lo que vivía su gente.
+### El príncipe que vino a gobernar
+Hacia el 2334 a. C., **[Sargón](sargon-de-acad)** de Acad creó un imperio, y Marad quedó dentro. Unas décadas después reinaba su nieto, **[Naram-Sin](naram-sin)**, el hombre más poderoso de su tiempo. A Marad envió a un hijo suyo, **Lipit-ili**, como gobernador.
+Era una costumbre de la familia. Un hijo podía ser ambicioso, pero un desconocido lo era con más motivo. Y por Marad pasaba una ruta que convenía vigilar.
+Para la ciudad debió de ser un acontecimiento. Un príncipe de verdad, con su séquito, viviendo allí.
+!fig sumer-mapa-acad
+### El nombre bajo la puerta
+El joven construyó el templo del dios. Lo sabemos por los **quicios**, las piedras sobre las que giraban las puertas. En ellas hizo grabar quién era, de quién era hijo y qué había construido.
+Estaban metidos en el suelo, casi sin verse. Cada vez que alguien abría, la puerta daba vueltas sobre su nombre. Los de Lipit-ili han llegado hasta nosotros. Son cuatro piedras, y gracias a ellas se sabe de qué ciudad son las ruinas.
+También de aquellos años sería un himno al templo de Marad que la tradición atribuye a la princesa **[Enheduanna](enheduanna)**, hija de Sargón y pariente, por tanto, de Lipit-ili. Reunió uno para cada gran santuario del país, y no se olvidó de este.
+### Liberada y vuelta a gobernar
+El imperio de Acad cayó hacia el 2154 a. C., y Marad acabó en manos de los **elamitas**, llegados del actual Irán. No duró mucho. Hacia el 2110 a. C., **[Ur-Nammu](ur-nammu)**, el rey que fundó el nuevo reino de [Ur](ur), contó que había liberado de ellos a Marad y a otras ciudades cercanas. Lo dice en el prólogo de sus leyes, entre las cosas de las que estaba más orgulloso.
+Que te liberen no quiere decir que te dejen sola. Marad pasó a ser una provincia de Ur, con su gobernador. Conocemos a uno, **Lishanum**, por las cuentas de los animales que entregaba al rey hacia el 2040 a. C. Es toda la memoria que queda de él: el número de sus ovejas.
+### Un rey salido de la nada
+Ur cayó en el 2004 a. C., y la zona quedó bajo la influencia de [Isin](isin). Cuando Isin empezó a perder fuerza, hacia el 1890 a. C., un jefe de nombre **amorreo**, un pueblo llegado del oeste, se proclamó rey de Marad. Se llamaba **Halun-pi-umu**.
+Fue el momento de gloria de la ciudad, y no fue tranquilo. Aquel primer rey quiso crecer y se apoderó de **Dilbat**, una vecina. Eso lo puso frente a otro jefe amorreo que también quería crecer, Sumu-la-El, el de Babilonia.
+### Los años tenían nombre
+Hubo cinco reyes en menos de treinta años. De ellos conocemos sobre todo los nombres que daban a los años, porque entonces los años no tenían número. Se llamaban por lo más importante que había pasado. En Marad, lo más importante solía ser una muralla, un canal o la llegada de otro rey.
+A Halun-pi-umu, los años lo despiden de forma seca. Uno de ellos se llama, más o menos, «el año en que fue herido por las armas». No dice quién las llevaba. No haría falta explicarlo.
+También sabemos que una hija suya se fue a [Sippar](sippar) para ser una de las ***naditu***, las mujeres consagradas al dios del Sol. Era lo que hacían entonces las familias importantes con una hija. Por una vez, un rey de Marad hizo lo mismo que los grandes.
+### La ciudad de la que nadie esperaba nada
+Babilonia era por entonces un reino joven, uno más entre muchos. Hacia el 1861 a. C. se quedó con Marad.
+La época de los reyes propios había terminado, y no volvería. En la ciudad seguramente pensaron que era un cambio de dueño como los de siempre. Duraría mil trescientos años.
+### Mientras tanto, los dátiles
+¿Qué hacía la gente mientras cambiaban los reyes? Lo sabemos por un hombre llamado **Ilum-bani**, que tenía huertos de palmeras. Se conservan contratos de su familia de entre el 1880 y el 1850 a. C., más o menos.
+El dueño cedía el huerto a un jardinero. Antes de la cosecha se contaban las palmeras, se calculaba cuánto iban a dar y se ponía por escrito. Si salía más, el jardinero se quedaba con lo que sobraba. Si salía menos, lo prometido era lo prometido. Se juraba por el dios Lugal-Marada y por el rey.
+En esos treinta años hubo varios reyes distintos en Marad, y al final mandó Babilonia. Los contratos siguieron haciéndose igual. Cambiaba el nombre del rey en el juramento, y poco más.
+### Un templo que se arregla cada quinientos años
+Marad fue desde entonces una ciudad más de Babilonia. Hacia el 1270 a. C., un rey **casita**, la dinastía que mandaba entonces, arregló el templo. Se llamaba **Kadashman-Turgu**. Eso es casi todo lo que se sabe de aquellos siglos.
+Volvió a sonar en el siglo VI a. C. **[Nabucodonosor II](nabucodonosor-ii)** quiso restaurar el templo de Lugal-Marada y mandó buscar los cimientos más antiguos. Dejó escrito que había dado con los de Naram-Sin, de hacía más de mil seiscientos años, y que había puesto su inscripción encima.
+Puede ser verdad, porque los quicios de Lipit-ili existen. También es cierto que a los reyes babilonios les gustaba mucho anunciar hallazgos así. Unía su nombre al de un héroe.
+### Las últimas noticias
+Todavía hacia el 500 a. C., en tiempos del rey persa **Darío**, se escribía en Marad un documento muy particular. Alguien vendía su turno. Trabajar en el templo daba derecho a una parte de las ofrendas, y ese derecho se podía comprar y vender como un puesto en el mercado.
+Después la ciudad se fue haciendo pequeña. En época de los **partos**, hacia el cambio de era, había unos pocos habitantes y muchas tumbas. No se conoce un final violento.
+### Llegar antes que los ladrones
+El nombre se recuperó en 1912, gracias a un cilindro de barro de Nabucodonosor encontrado por gente de la zona. Las excavaciones oficiales tardaron casi ochenta años más. Empezaron en 1991, y las guerras las interrumpieron.
+En 2005 y 2007, **Abbas al-Hussainy** trabajó allí en plena posguerra, detrás de los saqueadores, que habían destrozado el templo. Encontró unos cuarenta objetos con escritura. En 2019 y en 2023 aparecieron más tablillas, muchas de la familia de Ilum-bani. Esta vez, los arqueólogos llegaron primero.
+# III. La ciudad por dentro
+## 3.1 El lugar
+**En pocas palabras.** Dos colinas principales. En una estaba el dios, y en la otra, la gente.
+La mayor tiene unos catorce metros de alto y guarda el templo, que tuvo un **zigurat**, una torre maciza escalonada. En la otra, al oeste, una zanja mostró capas de casas de más de mil años seguidos.
+## 3.2 Un paseo por la ciudad
+**En pocas palabras.** De calles y barrios se sabe todavía muy poco. De sus alrededores, algo más.
+Lo primero que vería quien llegara en barca por el **Abgal**, su canal, serían las palmeras. Uno de los últimos reyes dio a un año el nombre de su limpieza. Era lo más importante que podía hacer por sus súbditos.
+## 3.3 La gente y su vida diaria
+**En pocas palabras.** Una palmera daba de comer, daba sombra, daba cuerda y daba trabajo.
 Los dátiles eran el azúcar de una tierra sin azúcar. Con las hojas se hacían cestos y esteras, con las fibras, cuerdas, y con el tronco, vigas. Bajo su sombra crecían cebollas, ajos y frutales que al sol directo se habrían secado.
 Cuidarlas tenía su ciencia. Unas palmeras son macho y otras hembra, y para que den muchos dátiles hay que llevar a mano el polen de unas a otras. El jardinero tenía que trepar a cada árbol.
 !fig sumer-32
-# En qué creían
-## Un dios de pueblo
-Lugal-Marada era el protector de la ciudad y tenía relación con la tierra y el arado. Con el tiempo se lo identificó con **[Ninurta](ninurta-el-dios-guerrero)**, un dios guerrero y agricultor mucho más famoso.
-Es algo muy común. El dios de un lugar pequeño se reconoce en uno grande sin perder su nombre. Algo parecido pasa hoy con la Virgen, que en cada pueblo se llama de una manera.
-# Quién mandaba y de qué vivía
-## El gobierno
-Casi siempre, un gobernador enviado por otros. Los reyes propios fueron estos, según el orden que propuso en 2013 el asiriólogo Rients de Boer:
+## 3.4 De qué vivía
+**En pocas palabras.** De lo que daba la tierra, y de estar junto a un canal.
+- **Los palmerales y los huertos.**
+- **La cebada** y los rebaños.
+- **El paso** de barcas.
+## 3.5 Quién mandaba
+**En pocas palabras.** Casi siempre, un gobernador enviado por otros. Los reyes propios fueron estos, según el orden que propuso en 2013 el **asiriólogo** Rients de Boer:
 | Rey | Fechas propuestas |
 | Halun-pi-umu | Desde c. 1890 o 1885 hasta 1879 a. C. |
 | Sumu-ditana | c. 1878 – 1871 a. C. |
@@ -80,44 +113,59 @@ Casi siempre, un gobernador enviado por otros. Los reyes propios fueron estos, s
 | Sumu-numhim | c. 1870 – 1864 a. C. |
 | Yamsi-El | c. 1864 – 1862 a. C. |
 !nota Las fechas son una propuesta. De Boer avisa de que parte de los textos atribuidos a Marad puede venir de otra ciudad cercana.
-## Los ingresos
-- **Los palmerales y los huertos.**
-- **La cebada** y los rebaños.
-- **El paso** de barcas por el canal.
-# Sus personajes
-## Los que gobernaron
+## 3.6 En qué creían
+**En pocas palabras.** En un dios de pueblo que con el tiempo se juntó con uno famoso.
+Lugal-Marada era el protector de la ciudad y tenía relación con la tierra y el arado. Más tarde se lo identificó con **[Ninurta](ninurta-el-dios-guerrero)**, un dios guerrero y agricultor mucho más conocido.
+Es algo muy común. El dios de un lugar pequeño se reconoce en uno grande sin perder su nombre. Algo parecido pasa hoy con la Virgen, que en cada pueblo se llama de una manera.
+# IV. Sus personajes
+## 4.1 Los que gobernaron
 - **Lipit-ili**, c. 2230 a. C. Hijo de Naram-Sin y constructor del templo.
+- **Lishanum**, c. 2040 a. C. Gobernador en tiempos de Ur.
 - **Halun-pi-umu**, c. 1890 – 1879 a. C. El primer rey propio.
-## Otros nombres
+## 4.2 Otros nombres
 - **[Naram-Sin](naram-sin)**, c. 2254 – 2218 a. C. El rey de Acad que envió a su hijo.
 - **Ilum-bani**, c. 1880 – 1850 a. C. El dueño de los palmerales.
-!nota El documento de Naram-Sin está todavía en preparación. El enlace lleva a su ficha. Los demás no tienen documento propio.
-# Lo que dejó
-## La vida de los demás
-Entre Uruk, Ur y Babilonia había decenas de ciudades como Marad. Sin ellas, las grandes no habrían tenido dátiles, soldados ni a quién gobernar.
-Los contratos de Ilum-bani enseñan otra cosa: que la gran historia y la vida diaria no siempre van al mismo paso.
-# Cómo lo sabemos
-## Lo que es seguro
-- Que Lipit-ili, hijo de Naram-Sin, construyó allí un templo.
-- Que tuvo reyes propios en el siglo XIX a. C.
-- Que la familia de Ilum-bani se dedicaba a los palmerales.
-## Lo que se cree, pero no está probado
-- **El orden y las fechas de sus reyes.**
-- **Que gobernara junto con la ciudad de Kazallu.** Se nombran juntas a menudo, pero De Boer ve pocas pruebas de que tuvieran el mismo rey.
-- **Que Nabucodonosor encontrara de verdad los cimientos de Naram-Sin.**
-## Lo que no es cierto
+!nota El documento de Naram-Sin está todavía en preparación. El enlace lleva a su ficha.
+# V. El final y lo que queda
+## 5.1 Por qué se quedó vacía
+**En pocas palabras.** Se fue apagando sin que nadie lo apuntara. Así acaban la mayoría de las ciudades.
+| Cuándo | Qué pasó | Qué vino después |
+| c. 2154 a. C. | Cae Acad | La ocupan los elamitas |
+| c. 1861 a. C. | Se acaban sus reyes | Mil trescientos años con Babilonia |
+| Después del 500 a. C. | Encoge | Unos pocos vecinos y un cementerio |
+## 5.2 Lo que nos dejó
+- **Cuatro quicios** con el nombre de un príncipe.
+- **El archivo de un hortelano,** que vale por muchas inscripciones de reyes.
+- **Una idea.** Que bajo cinco reinados puede haber una sola vida.
+## 5.3 Mito y realidad
 - **«Fue una gran capital olvidada.»** Fue una ciudad mediana con unas décadas de independencia.
-## Dónde verlo hoy
-- **Museo de Irak, Bagdad:** hallazgos de las excavaciones iraquíes.
-- **Varias colecciones europeas y norteamericanas:** quicios y tablillas.
+- **«Marad y Kazallu eran un mismo reino.»** Se nombran juntas a menudo, pero De Boer ve pocas pruebas de que tuvieran el mismo rey.
+- **«Si una ciudad no sale en las listas, no contaba.»** Marad no sale en la lista de los reyes, y estuvo habitada más de dos mil años.
+## 5.4 Cómo lo sabemos
+- **Los quicios** de Lipit-ili.
+- **Los nombres de los años.**
+- **Los contratos** de los palmerales.
+- **Las cuentas de Ur,** que apuntaba hasta la última oveja.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que Lipit-ili construyó allí un templo | Que ya había otro más antiguo | Cómo era |
+| Que tuvo reyes propios en el siglo XIX a. C. | El orden y las fechas que propone De Boer | Cómo acabó cada uno |
+| Que la familia de Ilum-bani cuidaba palmerales | Que era de las más ricas | Cuánta gente vivía en la ciudad |
+| Que Nabucodonosor II restauró el templo | Que encontró los cimientos de Naram-Sin | Si se lo creyeron |
+## 5.5 Dónde verlo hoy
+- **Museo de Irak, Bagdad.** Hallazgos de las excavaciones iraquíes.
+- **Varias colecciones europeas y norteamericanas.** Quicios y tablillas.
 !nota El yacimiento no está preparado para visitas.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - **Amorreos:** pueblos llegados del oeste de los que salieron muchas dinastías.
 - **Asiriólogo:** especialista en las lenguas y la historia de la antigua Mesopotamia.
+- **Casitas:** pueblo que gobernó Babilonia entre los siglos XVI y XII a. C.
 - **Elamitas:** pueblo del sudoeste del actual Irán.
 - **Partos:** pueblo que gobernó Irán e Irak entre el siglo II a. C. y el III d. C.
 - **Quicio:** pieza de piedra donde giraba el poste de una puerta.
-## Fuentes
+## 6.2 Para seguir leyendo
+[Civilización sumeria](sumer) · [Ur](ur) · [III dinastía de Ur](iii-dinastia-de-ur) · [Uruk](uruk)
+## 6.3 Fuentes
 **Consultadas para este documento**
 - De Boer, R. «Marad in the Early Old Babylonian Period: Its Kings, Chronology, and Isin's Influence». *Journal of Cuneiform Studies* 65, 2013, pp. 73 – 90.
 - «Two Old Babylonian Texts from Marad». *Adab Al-Rafidayn*, Universidad de Mosul (resumen).

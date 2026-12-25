@@ -1,134 +1,181 @@
-resumen: La ciudad del Diluvio, contada de principio a fin: lo que dice la leyenda y lo que apuntaron sus escribas hace 4.500 años.
+resumen: La ciudad del Diluvio, explicada desde cero: lo que apuntaron sus escribas hace 4.500 años, los soldados que comieron en ella y la leyenda que la hizo famosa cuando ya estaba vacía.
 relacionados: sumer gran-inundacion-de-shuruppak ziusudra ubara-tutu atrahasis-y-el-mito-del-diluvio ninlil-esposa-de-enlil gilgamesh nippur adab
 ---
-# Su historia contada
-## Capítulo 1. Cerveza en una tumba
-!entrada «Hombre de Shuruppak, derriba tu casa, construye un barco.» Con esas palabras avisa un dios al héroe en el *Poema de Gilgamesh*. La ciudad del Diluvio existió de verdad. No se ha encontrado en ella ningún arca, sino algo que cuenta mucho más sobre sus vecinos.
-Hacia el 3000 a. C., un grupo de gente vivía a la orilla de un brazo del Éufrates, en el sur del actual Irak. Ese país antiguo se llama **Sumer**. Por allí llovía muy poco, así que el río era a la vez la fuente, la despensa y la carretera.
-De los primeros vecinos sabemos poco, porque sus casas están debajo de todo lo demás. En los últimos años, los arqueólogos encontraron una tumba muy antigua con un adulto y un niño enterrados juntos. Alguien les había dejado cuencos y una jarra con pico. Al analizarlos, aparecieron restos de **cerveza**. No sabemos quiénes eran. Sí sabemos que alguien quiso que no les faltara de beber.
-## Capítulo 2. El día que se desbordó el río
-Hacia el 2900 a. C. hubo una **inundación** muy grande. Lo sabemos porque dejó una capa de **limo**, el barro fino que arrastra el río, por encima de las casas más antiguas y por debajo de las siguientes.
-Cuando se descubrió, en 1931, mucha gente pensó en el Diluvio. No es extraño, porque justo aquí situaban los sumerios al héroe de esa historia. Pero en [Ur](ur) y en [Kish](kish) hay capas parecidas, y son de otras fechas. No fue una sola inundación que lo cubrió todo, sino muchas, cada una en su sitio.
-En aquella llanura, tan plana, un río que se salía de su cauce podía llevarse una ciudad entera. **Esto es lo que se cree:** el recuerdo de varios desastres así, contados de padres a hijos, pudo dar origen al relato de un diluvio que acabó con el mundo.
-En Shuruppak, la gente volvió y construyó encima.
-## Capítulo 3. La ciudad de los graneros
-En los siglos siguientes creció mucho. Hacia el 2600 a. C. ocupaba unas cien hectáreas en la parte alta, y quizá hasta doscientas cincuenta contando los barrios bajos. Tenía una muralla gruesa, un puerto con su muelle, un barrio de talleres y, en el centro, un edificio enorme que probablemente era el templo de su diosa, **Sud**.
-Las casas se apretaban unas contra otras, y las calles eran tan estrechas que dos asnos cargados se cruzarían con dificultad.
-Lo más llamativo está en el norte de la colina. Hay más de treinta **silos** redondos hundidos en el suelo, unos almacenes de grano de entre dos y seis metros y medio de ancho. En 1931 se vaciaron dos y se bajó hasta los ocho metros, la altura de una casa de casi tres pisos. Estaban hechos de ladrillo cocido y forrados de **betún**, un alquitrán natural que no deja pasar la humedad.
-!fig sumer-59
-Tantos silos juntos hacen pensar en reservas para toda la ciudad. Es la interpretación de los arqueólogos, porque ninguna tablilla los menciona. Pero encaja muy bien con lo que viene ahora.
-## Capítulo 4. Los que lo apuntaban todo
-Entre el 2600 y el 2500 a. C., los **escribas** de Shuruppak, los profesionales de la escritura, llenaron de cuentas cerca de mil tablillas de barro. Son de las más antiguas del mundo que se pueden leer con cierta seguridad.
-!fig sumer-25
-Hablan de cebada, asnos, carros, barcas y campos. Más de cien anotan **raciones**, la comida que recibía cada trabajador. En un mundo sin monedas, la cebada era el sueldo. Otras son contratos de compra de casas y de tierras, con sus testigos.
-Lo sorprendente es quién estaba en la cola del grano. En las listas aparecen, junto a los vecinos, personas de [Uruk](uruk), [Adab](adab), [Nippur](nippur), [Lagash](lagash) y [Umma](umma), y correos que iban y venían entre todas ellas. Shuruppak daba de comer a gente de medio Sumer.
-**¿Qué hacían allí?** Las tablillas dicen a quién se alimentó. No explican por qué, porque quien las escribía ya lo sabía. Se ha propuesto que las seis ciudades formaban una alianza, y que Shuruppak era el lugar de reunión. Los investigadores la llaman **hexápolis**, que en griego significa «seis ciudades».
-## Capítulo 5. Los que van a la batalla
-Algunas listas son distintas. Una apunta a **670 hombres** llegados de las seis ciudades. Otra les da comida y los llama «los que van a la batalla». Una tercera reparte a 680 en once grupos de sesenta y uno de veinte.
-!fig sumer-22
-Son números de oficina, no de poema, y por eso valen tanto. Nadie presumía de ellos. Había que darles pan. Es una de las primeras veces en la historia que podemos contar a unos soldados sin tener que creer a un rey.
-!caja Se discute: ¿contra quién iban?
-**Contra Kish.** En 2024, Piotr Steinkeller propuso que las ciudades del sur, con Uruk a la cabeza, preparaban una gran campaña contra Kish, la potencia del norte.
-**A las órdenes de Kish.** Eric Cripps y otros habían pensado justo lo contrario: que Kish dirigía aquella unión.
-**Lo que dicen las tablillas.** Que se reunió y se alimentó a esos hombres. El nombre del enemigo no aparece.
+# I. Introducción
+## 1.1 De un vistazo
+!entrada La historia del Diluvio tiene una dirección. En el *Poema de Gilgamesh*, un dios susurra a un hombre: «Hombre de Shuruppak, derriba tu casa, construye un barco». Shuruppak existió de verdad. No se ha encontrado en ella ningún arca. Se ha encontrado algo que cuenta mucho más sobre sus vecinos: quién comía, cuánto y a cargo de quién.
+Si es la primera vez que oyes hablar de Shuruppak, basta con cuatro ideas:
+- **Dónde estaba.** En el sur del actual Irak, junto a un brazo del río Éufrates, a medio camino entre las ciudades de Nippur y Uruk.
+- **Cuándo existió.** Entre el 3000 y el 2000 a. C., más o menos. Su gran momento fue hacia el 2600 a. C.
+- **Qué era.** Una ciudad de **Sumer**, la región donde nacieron las primeras ciudades. Guardaba grano y daba de comer a gente de otras cinco.
+- **Por qué se la recuerda.** Porque los sumerios decían que era la última ciudad de antes del Diluvio.
+!caja Tres nombres que se confunden
+**Shuruppak, la ciudad.** Un lugar real, excavado.
+**Shuruppak, el padre.** Un personaje de la literatura que se llama igual y da consejos a su hijo.
+**Fara.** El nombre árabe del lugar. Los historiadores llaman a veces «época de Fara» a los años de sus tablillas, hacia el 2600 a. C.
 !fin
-Tampoco sabemos si volvieron. Hacia el 2500 a. C. los archivos se interrumpen, y los arqueólogos creen que la ciudad sufrió una **destrucción**. No está claro quién la causó.
-## Capítulo 6. Una ciudad entre otras
-Shuruppak se recuperó, pero ya no fue un centro. Hacia el 2334 a. C. pasó a formar parte del imperio de **Acad**, el primero que reunió casi toda Mesopotamia. Cuando muchas ciudades se rebelaron contra el rey Naram-Sin, hacia el 2240 a. C., ella estuvo del lado de Uruk, y perdieron.
-Conocemos a dos de sus gobernadores, **Dada** y su hijo **Hala-adda**. Hala-adda dejó escrito en un cono de barro que había hecho obras en el templo de Sud. Es una de las pocas personas de Shuruppak a las que podemos llamar por su nombre.
-Entre el 2112 y el 2004 a. C. la ciudad obedeció a los reyes de Ur, que nombraban a su gobernador. Uno de ellos fue un hijo del rey [Shulgi](shulgi), señal de que el puesto todavía contaba. Las últimas tablillas con fecha son del reinado de [Shu-Sin](shu-sin), hacia el 2030 a. C.
-## Capítulo 7. El río se marcha
-Poco después del 2000 a. C., el brazo del Éufrates que pasaba junto a la ciudad se secó. Es lo que indican los estudios del terreno, y coincide con unos años de sequía que se notaron en todo el sur.
-Sin río no había campos, ni barcas, ni barro para los ladrillos. La gente se fue marchando. Quedaron unos pocos durante un tiempo, y después nadie.
-La ciudad a la que todo el mundo recordaría por haber tenido demasiada agua desapareció porque le faltó.
-## Capítulo 8. La ciudad del Diluvio
-Cuando ya solo era una colina vacía, Shuruppak se hizo famosa. Hacia el 1700 a. C., los escribas de otras ciudades copiaban su historia más conocida. La tablilla sumeria está rota y le falta más de la mitad. **Esto es lo que contaban:**
-Al principio, los dioses repartieron cinco ciudades. La primera fue [Eridu](eridu). La última, Shuruppak. Reinaba en ella [Ziusudra](ziusudra), un hombre humilde que cada día estaba pendiente de los dioses. Mientras tanto, en el cielo se tomaba una decisión terrible: un diluvio iba a acabar con la humanidad. No todos los dioses estaban de acuerdo, y la diosa madre lloraba por su gente. Pero habían jurado guardar el secreto.
-El dios [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria) encontró la manera. Había jurado no contárselo a ningún hombre, pero no había dicho nada de las paredes. Ziusudra, de pie junto a un muro, oyó una voz: «Pared, escucha mis palabras». Y la voz lo contó todo.
-Durante siete días y siete noches, el agua barrió la tierra y las olas zarandearon el gran barco. Después salió el Sol. Ziusudra abrió un hueco y la luz entró. Se inclinó, tocó el suelo con la frente y ofreció animales a los dioses. Ellos le dieron una vida sin fin y lo enviaron a vivir a **Dilmun**, una tierra lejana por donde sale el Sol.
-!fig foto-tablilla-diluvio
-La historia se siguió contando durante más de mil años, y el héroe cambió de nombre: Ziusudra en sumerio, Atrahasis y Utnapishtim en acadio. Siglos después aparece otra muy parecida en la Biblia, con Noé. La mayoría de los estudiosos cree que las dos tradiciones están relacionadas, y las versiones de Mesopotamia son más antiguas.
-## Capítulo 9. Cómo la encontramos
-El lugar se llama hoy **Tell Fara**. En 1902, un equipo alemán excavó durante ocho meses. Abrió zanjas larguísimas que cruzaban la colina de lado a lado y encontró 847 tablillas y otros 133 trozos. Trabajaron deprisa. Se parece a leer un libro arrancando una página de cada veinte.
-En 1931, el estadounidense Erich Schmidt pasó allí unas semanas y encontró los silos y la capa de la inundación. En 1973, Harriet Martin recorrió la superficie durante tres días y sacó muchísima información solo con lo que asomaba.
-Después de 2003 llegaron los saqueadores. Cuando un equipo de la Universidad de Múnich empezó a trabajar en 2016, se encontró miles de agujeros. Usaron drones y **magnetómetros**, unos aparatos que notan diferencias muy pequeñas en el suelo y permiten ver muros enterrados, como una radiografía. Así aparecieron la muralla y el puerto. Entre 2022 y 2024 han excavado casas, una cocina llena de huesos y un centenar largo de sellos.
-Como nadie volvió a construir encima, la ciudad de hace 4.500 años está casi a ras de suelo. Para los arqueólogos es una suerte. Para los ladrones, también.
-# La ciudad de un vistazo
-## Datos básicos
-: Nombre antiguo = Shuruppak, o Shuruppag
+### Ficha rápida
+: Nombre antiguo = Shuruppak o Shuruppag
 : Nombre actual = Tell Fara, provincia de Al-Qadisiya, Irak
 : Vida = c. 3000 – 2000 a. C.
 : Tamaño = Unas 100 hectáreas; hasta 250 con la parte baja, según el último estudio
 : Diosa principal = Sud, identificada después con Ninlil
 : Mejor momento = c. 2600 – 2500 a. C.
-: Archivos = Unas mil tablillas
-: Es famosa por = El Diluvio, sus archivos y las *Instrucciones de Shuruppak*
+: Archivos = Cerca de mil tablillas
 : Hoy = Muy dañada por el saqueo; se investiga desde 2016
-## Línea del tiempo
-> c. 3000 a. C. = Primeros habitantes conocidos.
-> c. 2900 a. C. = Gran inundación.
-> c. 2600 – 2500 a. C. = Los grandes archivos.
-> c. 2500 a. C. = Destrucción.
-> c. 2334 – 2154 a. C. = Dominio de Acad.
-> 2112 – 2004 a. C. = Gobernadores nombrados por Ur.
-> c. 2000 a. C. = El río se seca y la ciudad se vacía.
-> 1902 – 1903 = Excavación alemana.
-> Desde 2016 = Trabajos de la Universidad de Múnich.
-!caja Tres nombres que se confunden
-**Shuruppak, la ciudad.** Un lugar real, excavado.
-**Shuruppak, el padre.** Un personaje de la literatura que se llama igual y da consejos a su hijo.
-**Fara.** El nombre árabe del lugar. Los historiadores lo usan también para la época de sus tablillas.
-!fin
-# Dónde estaba
-## En el mapa
-A medio camino entre Nippur y Uruk. Hoy es un desierto, y el río corre lejos.
+### Dónde estaba
+En el mapa queda en el centro del sur. Era buen sitio para reunirse, porque ninguna de las otras grandes ciudades le caía lejos. Hoy es un desierto y el río corre a muchos kilómetros.
 !fig sumer-mapa-da
-## Sus vecinas
-| Ciudad | A qué distancia |
+| Vecina | A qué distancia |
+| [Kisurra](kisurra) | Unos 7 kilómetros al norte |
 | [Adab](adab) | Algo más de 20 kilómetros al nordeste |
 | [Isin](isin) | Unos 25 kilómetros al noroeste |
 | [Umma](umma) | Unos 40 kilómetros al sudeste |
 | [Nippur](nippur) | Unos 45 kilómetros al noroeste |
 | [Uruk](uruk) | Unos 50 kilómetros al sur |
-# Cómo era por dentro
-## Las partes de la ciudad
+### Línea del tiempo
+> c. 3000 a. C. = Primeros habitantes conocidos.
+> c. 2900 a. C. = Una gran inundación cubre la ciudad de barro.
+> c. 2600 – 2500 a. C. = Los grandes archivos.
+> c. 2500 a. C. = Destrucción.
+> c. 2334 – 2154 a. C. = Dominio de Acad.
+> 2112 – 2004 a. C. = Gobernadores nombrados por Ur.
+> c. 2000 a. C. = El río se seca y la ciudad se vacía.
+> c. 1700 a. C. = Se copia en otras ciudades el relato del Diluvio.
+> 1902 – 1903 = Excavación alemana.
+> Desde 2016 = Trabajos de la Universidad de Múnich.
+## 1.2 Por qué importa
+De casi todas las ciudades antiguas conocemos a los reyes. De Shuruppak conocemos la cola del pan.
+Sus tablillas no presumen de nada. Dicen que tal día se dio tanta cebada a tal hombre de tal sitio. Son tan aburridas que resultan creíbles, y por eso son un tesoro. Por ellas sabemos que hace 4.500 años varias ciudades que solían llevarse mal fueron capaces de organizarse juntas.
+Y luego está lo otro. Aquí situaron los sumerios una historia que se ha seguido contando hasta hoy, en la Biblia, en el Corán y en el cine. Pocas ciudades tan pequeñas han tenido un recuerdo tan largo.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Shuruppak en orden, desde su primera tumba conocida hasta los drones que la estudian ahora. El Diluvio aparece hacia el final. Es donde le toca, porque se escribió cuando la ciudad ya había muerto.
+### Cerveza para dos
+Hacia el 3000 a. C. vivía gente a la orilla de un brazo del Éufrates. Llovía muy poco, así que el río era a la vez la fuente, la despensa y la carretera.
+De aquellos primeros vecinos sabemos poco, porque sus casas están debajo de todo lo demás. En los últimos años, los arqueólogos encontraron una de sus tumbas. Había en ella un adulto y un niño, enterrados juntos. Alguien les había dejado cuencos y una jarra con pico. Al analizarlos aparecieron restos de **cerveza**.
+No sabemos quiénes eran ni qué les pasó. Sabemos que alguien no quiso que se fueran con sed.
+### El barro que lo cubrió todo
+Hacia el 2900 a. C. el río se salió. No fue una crecida cualquiera. Dejó una capa de **limo**, el barro fino que arrastra el agua, por encima de las casas más antiguas y por debajo de las siguientes.
+En una llanura tan plana, un río desbordado no tiene nada que lo pare. Puede llevarse en una noche los graneros, los animales y los muros de adobe.
+Cuando aquella capa se descubrió, en 1931, muchos pensaron en el Diluvio. Era difícil no hacerlo, porque justo allí situaban los sumerios al héroe de esa historia. Pero en [Ur](ur) y en [Kish](kish) hay capas parecidas, y son de otras fechas. No hubo una inundación que lo cubriera todo. Hubo muchas, cada una en su sitio.
+**Esto es lo que se cree:** el recuerdo de varios desastres así, contado de padres a hijos, pudo acabar convertido en el relato de uno solo, enorme, que terminó con el mundo.
+En Shuruppak, la gente volvió y construyó encima.
+### Una ciudad con treinta despensas
+En los siglos siguientes creció sin parar. Hacia el 2600 a. C. ocupaba unas cien **hectáreas** en la parte alta, y quizá hasta doscientas cincuenta contando los barrios bajos. Tenía una muralla muy gruesa, un puerto con su muelle y un barrio de talleres. En el centro se levantaba un edificio enorme, probablemente la casa de su diosa, **Sud**.
+Lo más llamativo estaba al norte. Allí había más de treinta **silos**, almacenes redondos de grano hundidos en el suelo, de entre dos y seis metros y medio de ancho. En 1931 se vaciaron dos, y hubo que bajar hasta los ocho metros, la altura de una casa de casi tres pisos. Estaban forrados de ladrillo cocido y de **betún**, un alquitrán natural que no deja pasar la humedad.
+!fig sumer-59
+Tantos silos juntos no son para una familia. Hacen pensar en la reserva de toda una ciudad, o de más de una. Ninguna tablilla los menciona, así que es una interpretación. Pero encaja con lo que viene ahora.
+### Los que lo apuntaban todo
+Entre el 2600 y el 2500 a. C., los **escribas**, los profesionales de la escritura, llenaron de cuentas cerca de mil tablillas de barro. La escritura llevaba inventada más de quinientos años, pero la de antes cuesta mucho leerla. Estas son de las más antiguas del mundo que se entienden con cierta seguridad.
+!fig sumer-25
+Hablan de cebada, de asnos, de carros, de barcas y de campos. Más de cien anotan **raciones**, la comida fija que recibía cada trabajador. No había monedas. La cebada era el sueldo. Otras son contratos: alguien vende una casa o un campo, se dice cuánto cuesta y se escriben los nombres de los testigos, para que nadie pudiera desdecirse.
+Debió de ser un trabajo muy pesado. Y gracias a él, un hombre que hace 4.500 años recibió su medida de cebada y se fue a casa todavía tiene nombre.
+### Una cola con gente de seis ciudades
+Lo sorprendente es quién estaba en la cola. En las listas aparecen, junto a los vecinos, personas de [Uruk](uruk), [Adab](adab), [Nippur](nippur), [Lagash](lagash) y [Umma](umma). También hay correos que iban y venían entre todas ellas.
+Lagash y Umma se odiaron durante generaciones por una llanura. Aquí comían del mismo grano.
+¿Qué hacían en Shuruppak? Las tablillas dicen a quién se alimentó. No explican por qué, ya que quien las escribía lo sabía de sobra. Se ha propuesto que las seis ciudades formaban una alianza, y que Shuruppak era el lugar de reunión. Los investigadores la llaman **hexápolis**, que en griego quiere decir «seis ciudades». Es un nombre moderno. El suyo, si lo tuvo, no lo conocemos.
+### Los que van a la batalla
+Algunas listas son distintas. Una apunta a 670 hombres llegados de las seis ciudades. Otra les da comida y los llama «los que van a la batalla». Una tercera reparte a 680 en once grupos de sesenta y uno de veinte.
+!fig sumer-22
+Los reyes antiguos hablaban de decenas de miles de muertos, y nunca sabemos si creerlos. Estos números son de otra clase. Los escribió un contable que tenía que darles de comer, y a un contable no le sirve de nada exagerar. Es una de las primeras veces en la historia que podemos contar soldados.
+!caja Se discute: ¿contra quién iban?
+**Contra Kish.** En 2024, Piotr Steinkeller propuso que las ciudades del sur, con Uruk a la cabeza, preparaban una gran campaña contra Kish, la potencia del norte.
+**A las órdenes de Kish.** Eric Cripps y otros habían pensado justo lo contrario: que Kish dirigía aquella unión.
+**Lo que dicen las tablillas.** Que se reunió y se alimentó a esos hombres. El nombre del enemigo no aparece.
+!fin
+Tampoco sabemos si volvieron. Hacia el 2500 a. C. los archivos se interrumpen, y los arqueólogos creen que la ciudad sufrió una **destrucción**. No está claro quién la causó. Quizá aquellas cuentas se conservan precisamente porque un día nadie pudo seguir escribiéndolas.
+### Una más entre las demás
+Shuruppak se recuperó, pero ya no fue el lugar donde se reunían los otros.
+Hacia el 2334 a. C. pasó a formar parte del imperio de **Acad**, el primero que reunió casi toda Mesopotamia. Unos cien años después, cuando muchas ciudades se rebelaron contra el rey Naram-Sin, estuvo del lado de Uruk. Perdieron.
+De aquella época conocemos a dos gobernadores, **Dada** y su hijo **Hala-adda**. El hijo dejó escrito en un cono de barro que había hecho obras en la puerta del templo de Sud. No es una gran hazaña. Pero de los miles de personas que vivieron allí, es una de las pocas que consiguió que supiéramos su nombre a propósito.
+### El hijo del rey viene de gobernador
+Entre el 2112 y el 2004 a. C. todo el sur obedeció a los reyes de [Ur](iii-dinastia-de-ur). Ellos elegían a los gobernadores. Conocemos a cinco, y uno se llamaba **Ur-nigar** y era hijo del rey [Shulgi](shulgi). Es una señal de que el puesto todavía contaba.
+Las últimas tablillas con fecha son del comienzo del reinado de [Shu-Sin](shu-sin), hacia el 2035 a. C. Después, los escribas de la ciudad que más cuentas había escrito se callan.
+### Y entonces faltó el agua
+Hacia el 2000 a. C., el brazo del Éufrates que pasaba junto a la ciudad se secó. Es lo que indican los estudios del terreno. Coincide con unos años de sequía que se notaron en todo el sur y que ayudaron a hundir el reino de Ur.
+Sin río no había campos, ni barcas, ni barro para los ladrillos. La gente se fue marchando. Algunos pudieron mudarse a [Kisurra](kisurra), que estaba a dos horas a pie. Es una suposición razonable.
+Quedaron unos pocos durante un tiempo. Un texto médico del siglo XIX a. C. habla de unos remedios que un sabio de Nippur había dejado allí, como si aún hubiera a quien curar. Luego, nadie.
+La ciudad que todo el mundo recordaría por haber tenido demasiada agua murió porque le faltó.
+### La fama llega tarde
+Cuando ya solo era una colina, Shuruppak se hizo célebre. Hacia el 1700 a. C., los escribas de otras ciudades copiaban la historia que la hizo inmortal. La tablilla sumeria está rota y le falta más de la mitad. **Esto es lo que contaban.**
+Al principio, los dioses repartieron cinco ciudades. La primera fue [Eridu](eridu). La última, Shuruppak. Reinaba en ella **[Ziusudra](ziusudra)**, un hombre humilde que cada día estaba pendiente de los dioses. Su nombre viene a decir «vida de largos días».
+En el cielo se había tomado una decisión terrible. Un diluvio iba a acabar con la humanidad. No todos los dioses estaban de acuerdo, y la diosa madre lloraba por su gente. Pero habían jurado guardar el secreto.
+### Un secreto contado a una pared
+El dios [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria) también había jurado no decírselo a ningún hombre. De las paredes no había dicho nada.
+Ziusudra, de pie junto a un muro, oyó una voz. «Pared, escucha mis palabras», decía. Y la voz lo contó todo.
+Durante siete días y siete noches, el agua barrió la tierra y las olas zarandearon el gran barco. Después salió el Sol. Ziusudra abrió un hueco y la luz entró. Se inclinó, tocó el suelo con la frente y ofreció animales a los dioses. Ellos le dieron una vida sin fin y lo enviaron a **Dilmun**, una tierra lejana por donde sale el Sol.
+!fig foto-tablilla-diluvio
+La historia se siguió contando durante más de mil años, y el héroe cambió de nombre. En **acadio**, la lengua del norte, se llamó Atrahasis y también Utnapishtim. Es a este último a quien visita [Gilgamesh](gilgamesh), al final de su viaje, para preguntarle cómo se hace para no morir. Siglos después aparece otro relato muy parecido en la Biblia, con Noé.
+### Zanjas de lado a lado
+El lugar se llama hoy **Tell Fara**. En 1902 llegó un equipo alemán, con Walter Andrae y Robert Koldewey, los mismos que excavaban Babilonia y Asur. Trabajaron ocho meses. Abrieron zanjas larguísimas, una de unos novecientos metros, que cruzaban la colina de lado a lado, y encontraron 847 tablillas y otros 133 trozos. Un clavo de barro con una inscripción les dijo en qué ciudad estaban.
+Trabajaron deprisa. Se parece a leer un libro arrancando una página de cada veinte.
+En 1931, el estadounidense **Erich Schmidt** pasó allí seis semanas y encontró los silos y la capa de la inundación. Lo acompañaba un joven que leía las tablillas, **Samuel Noah Kramer**. Con los años sería quien más hizo por dar a conocer la literatura sumeria. En 1973, **Harriet Martin** recorrió la superficie durante tres días y averiguó muchísimo solo con lo que asomaba.
+### Una radiografía de la ciudad
+Después de la guerra del 2003 llegaron los saqueadores. Cuando un equipo de la Universidad de Múnich, dirigido por **Adelheid Otto** y **Berthold Einwag**, empezó a trabajar en 2016, se encontró miles de agujeros. En la colina principal se habían perdido los metros de arriba.
+Usaron drones y **magnetómetros**, unos aparatos que notan diferencias muy pequeñas en el suelo y dibujan los muros enterrados, como una radiografía. Así aparecieron la muralla y el puerto. Entre 2022 y 2024 han excavado casas, una cocina llena de huesos y un par de centenares de cierres de barro con dibujos.
+Como nadie construyó encima, la ciudad de hace 4.500 años está casi a ras de suelo. Para los arqueólogos es una suerte. Para los ladrones, también.
+# III. La ciudad por dentro
+## 3.1 El lugar
+**En pocas palabras.** Dos colinas separadas por un antiguo canal, y alrededor una ciudad baja que durante un siglo nadie vio.
 | Zona | Qué había |
 | Centro | Un edificio muy grande, probablemente el templo de Sud |
 | Norte | Los silos |
 | Parte baja | Talleres con hornos |
 | Orilla | El puerto y el muelle |
+| Colina pequeña | Un cementerio, según un visitante de 1903 |
 | Muralla | Muy gruesa, detectada sin excavar |
-# Cómo vivía la gente
-## La cocina
-En 2022 se estudiaron más de 1.800 huesos de animales de una sola zona. La mayoría eran de **cerdo**, y después, de oveja y cabra. Los habían partido para sacar el tuétano, y algunos los habían roído los perros. Es la basura de una casa, y cuenta más que muchos himnos.
+## 3.2 Un paseo por la ciudad
+**En pocas palabras.** Calles muy estrechas, casas pegadas y mucho ir y venir hacia el puerto.
+**Las calles.** Dos asnos cargados se cruzarían con dificultad. Es bueno en un sitio donde el verano pasa de los cuarenta y cinco grados: siempre hay una pared que da sombra.
+**Las casas.** Eran de **adobe**, ladrillos de barro secados al sol, y se abrían a un patio.
+**El agua.** Se han encontrado un pozo de ladrillo de unos seis metros de ancho y un desagüe cubierto con una bóveda.
+**El puerto.** Allí llegaban las barcas de las otras ciudades. En las tablillas aparecen mercaderes y constructores de barcos.
+## 3.3 La gente y su vida diaria
+**En pocas palabras.** Comían cerdo, cobraban en cebada y cerraban las puertas con barro.
+**La cocina.** En 2022 se estudiaron más de 1.800 huesos de animales de una sola zona. La mayoría eran de cerdo, y después, de oveja y cabra. Los habían partido para sacar el tuétano, y algunos los habían roído los perros. Es la basura de una casa, y cuenta más que muchos himnos.
 !fig sumer-32
-## La escuela
-Junto a las cuentas había textos para aprender. Son listas: de dioses, de peces, de oficios. También hay problemas de cálculo. Se aprendía a escribir copiando el mundo por orden, una palabra debajo de otra. Es lo más parecido a un diccionario que existía entonces.
-## Los sellos
-Eran cilindros pequeños de piedra grabada que se hacían rodar sobre barro fresco para cerrar una puerta o una jarra. Si el barro estaba roto, alguien había entrado. De Shuruppak se conocen más de mil de esas huellas, con héroes y animales que luchan.
-# En qué creían
-## Sud, la señora de la ciudad
-Su nombre se escribía con los mismos signos que el de Shuruppak, como si ciudad y diosa fueran una sola cosa. Más tarde se la identificó con [Ninlil](ninlil-esposa-de-enlil), la esposa del gran dios Enlil.
-Un poema cuenta aquella boda. Enlil, todavía soltero, ve a Sud a la puerta de su casa y le habla con descaro. Ella le contesta que se quite de su vista y entra. El dios tiene que hacer las cosas bien: manda un mensajero a la madre y una caravana de regalos, con animales, quesos, miel, fruta y joyas. El poema sitúa la escena en Eresh, la ciudad de la madre, [Nisaba](nisaba-diosa-de-la-escritura).
-# Quién mandaba y de qué vivía
-## El gobierno
-Al frente había un gobernador, llamado *ensi*. De los de la gran época casi no sabemos nada. El trabajo diario lo llevaban varias casas grandes: el **palacio**, la **ciudad** y las casas de los dioses. Cada una tenía sus campos, su gente y sus escribas.
-## Los ingresos
+**La escuela.** Junto a las cuentas había textos para aprender. Son listas de dioses, de peces y de oficios, y también problemas de cálculo. Se aprendía a escribir copiando el mundo por orden, una palabra debajo de otra. Era lo más parecido a un diccionario que existía.
+**Los sellos.** Eran cilindros de piedra grabada que se hacían rodar sobre barro fresco para cerrar una puerta o una jarra. Si el barro estaba roto, alguien había entrado. De Shuruppak se conocen más de mil huellas así, con héroes y animales que luchan.
+**Lo que no sabemos.** De las mujeres y los niños de la ciudad, casi nada. Las cuentas solo apuntan a quien cobra.
+## 3.4 De qué vivía
+**En pocas palabras.** Del campo, y de saber repartir.
 - **La cebada** de los campos regados.
-- **Los talleres** de cerámica y metal.
-- **Los barcos.** Por los textos pasan mercaderes y constructores de barcas.
-- **La organización.** Reunir, alimentar y repartir a gente de otras ciudades fue su gran negocio.
-# Sus personajes
-## Los de la tradición
-- **[Ziusudra](ziusudra)**, legendario. Sobrevivió al Diluvio en un barco.
-- **[Ubara-Tutu](ubara-tutu)**, legendario. Último rey antes del Diluvio, según la Lista real.
-- **Shuruppak**, legendario. El padre que da consejos.
-## Los de verdad
-- **Dada y Hala-adda**, siglo XXIII a. C., aproximadamente. Padre e hijo, gobernadores. El segundo hizo obras en el templo.
-!nota Los documentos de Ziusudra y Ubara-Tutu están todavía en preparación. Los enlaces llevan a su ficha. Los demás no tienen documento propio.
-# Lo que dejó
-## Consejos para un hijo
-Las *Instrucciones de Shuruppak* son una de las obras literarias más antiguas que se conocen. Un padre habla a su hijo Ziusudra. No le explica cómo ser un héroe, sino cómo no meterse en líos:
+- **Los talleres** de cerámica y de metal.
+- **Los barcos** y el comercio por el río.
+- **La organización.** Reunir, alimentar y mover a gente de otras ciudades fue su gran especialidad.
+## 3.5 Quién mandaba
+**En pocas palabras.** Un gobernador, y varias casas grandes que se repartían el trabajo. De los hombres que ocuparon el cargo en la gran época casi no sabemos nada.
+Al frente había un *ensi*, que es como se llamaba al gobernador de una ciudad. El trabajo diario lo llevaban el palacio, la **ciudad** y las casas de los dioses. Cada una tenía sus campos, su gente y sus escribas. Se parece un poco a un país con varios ministerios que se vigilan entre sí.
+| Época | Quién mandaba |
+| c. 2600 a. C. | Gobernadores propios, quizá dentro de una alianza |
+| c. 2334 – 2154 a. C. | Gobernadores del imperio de Acad, como Dada y Hala-adda |
+| 2112 – 2004 a. C. | Gobernadores nombrados por Ur |
+La **Lista real sumeria**, un texto que mezcla historia y leyenda, da a la ciudad un único rey, anterior al Diluvio: [Ubara-Tutu](ubara-tutu), con 18.600 años de reinado.
+## 3.6 En qué creían
+**En pocas palabras.** En una diosa que se llamaba casi como la ciudad y que acabó casándose muy bien.
+El nombre de **Sud** se escribía con los mismos signos que el de Shuruppak, como si fueran una sola cosa. Más tarde se la identificó con [Ninlil](ninlil-esposa-de-enlil), la esposa del gran dios Enlil.
+Un poema cuenta aquella boda. Enlil, todavía soltero, ve a Sud a la puerta de su casa y le habla con descaro. Ella le contesta que se quite de su vista, y entra. El dios más poderoso del mundo tiene que hacer las cosas bien. Manda un mensajero a la madre y una caravana de regalos, con animales, quesos, miel, fruta y joyas. Solo entonces hay boda.
+El poema sitúa la escena en Eresh, la ciudad de la madre, [Nisaba](nisaba-diosa-de-la-escritura), que era la diosa de la escritura. No es mala suegra para una ciudad de escribas.
+# IV. Sus personajes
+## 4.1 Los de la tradición
+- **[Ziusudra](ziusudra)**. Sobrevivió al Diluvio en un barco.
+- **[Ubara-Tutu](ubara-tutu)**. Último rey antes del Diluvio, según la Lista real.
+- **Shuruppak**, el padre que da consejos a su hijo.
+## 4.2 Los de verdad
+- **Dada y Hala-adda**, siglo XXIII a. C., aproximadamente. Padre e hijo, gobernadores.
+- **Ur-nigar**, siglo XXI a. C. Gobernador, hijo del rey Shulgi de Ur.
+!nota Los documentos de Ziusudra y Ubara-Tutu están todavía en preparación. Los enlaces llevan a su ficha.
+# V. El final y lo que queda
+## 5.1 Por qué se quedó vacía
+**En pocas palabras.** El río se fue, y nadie puede vivir en esa llanura sin río.
+| Cuándo | Qué pasó | Qué vino después |
+| c. 2900 a. C. | Una inundación | Se reconstruye encima |
+| c. 2500 a. C. | Una destrucción | Se recupera, con menos importancia |
+| c. 2000 a. C. | El río se seca | No vuelve casi nadie |
+Se había levantado de una inundación y de una guerra. De quedarse sin agua, no.
+## 5.2 Lo que nos dejó
+**Consejos para un hijo.** Las *Instrucciones de Shuruppak* son una de las obras literarias más antiguas que se conocen. Un padre habla a su hijo Ziusudra. No le explica cómo ser un héroe, sino cómo no meterse en líos:
 - No compres un burro que rebuzna.
 - No robes nada.
 - No avales a nadie, porque ese hombre te tendrá atrapado.
@@ -137,49 +184,56 @@ Las *Instrucciones de Shuruppak* son una de las obras literarias más antiguas q
 - El hermano mayor es como un padre, y la hermana mayor, como una madre.
 !nota Están dichos con palabras de hoy, a partir de la traducción inglesa del ETCSL.
 Algunos podrían haberse dicho ayer. Otros no: la misma obra explica qué esclavos conviene comprar, sin ver en ello nada extraño.
-## El relato del Diluvio
+**El relato del Diluvio.** Se parece mucho al de la Biblia, y la mayoría de los estudiosos cree que están relacionados. Las versiones de Mesopotamia son más antiguas.
 | En Mesopotamia | En la Biblia |
 | Los dioses deciden destruir a la humanidad | Dios decide destruir a la humanidad |
 | Un dios avisa a un hombre a escondidas | Dios avisa a Noé |
 | Construye un gran barco y salva a los animales | Construye el arca y salva a los animales |
-| La tormenta dura siete días, o seis días y siete noches | La lluvia dura cuarenta días y cuarenta noches |
+| La tormenta dura unos siete días | La lluvia dura cuarenta días y cuarenta noches |
 | Al salir, ofrece un sacrificio | Al salir, ofrece un sacrificio |
 Más detalles, en [Mito del Diluvio](atrahasis-y-el-mito-del-diluvio).
-# Cómo lo sabemos
-## Lo que es seguro
-- Que Shuruppak existió y está en Tell Fara.
-- Que hacia el 2900 a. C. sufrió una inundación.
-- Que sus escribas alimentaron a gente de seis ciudades, soldados incluidos.
-- Que se abandonó hacia el 2000 a. C.
-## Lo que se cree, pero no está probado
-- **Que seis ciudades formaban una alianza.** Se conocen las listas, no el tratado.
-- **Que los silos guardaban la reserva de toda la ciudad.** Su fecha tampoco es segura.
-- **Que las crecidas del río inspiraron el relato del Diluvio.** Es una explicación razonable, nada más.
-## Lo que no es cierto
+**Un archivo.** Con él se ha podido estudiar cómo funcionaba una ciudad sumeria por dentro, persona a persona.
+## 5.3 Mito y realidad
 - **«La capa de limo prueba el Diluvio.»** Prueba una crecida en Shuruppak.
 - **«Ziusudra fue un rey histórico.»** No hay ninguna inscripción suya.
 - **«Aquí se inventó la escritura.»** Los primeros textos son de Uruk, más de quinientos años anteriores.
-## Dónde verlo hoy
-- **Museo del Próximo Oriente, Berlín, y Museos Arqueológicos de Estambul:** tablillas y sellos de Fara.
-- **Museo Penn, Filadelfia:** objetos de 1931.
-- **Museo Británico, Londres:** la tablilla del Diluvio, encontrada en Nínive.
-## Glosario
-- **Betún:** alquitrán natural que brota del suelo; servía para impermeabilizar.
-- **Dilmun:** tierra del golfo Pérsico, identificada con Baréin y su entorno; en los mitos, un lugar maravilloso.
+- **«La destruyó el agua.»** La inundación fue mil años antes de que se abandonara. La acabó la sequía.
+## 5.4 Cómo lo sabemos
+- **Las tablillas de contabilidad,** la mejor fuente.
+- **Los huesos, las semillas y los restos de comida,** que se empiezan a estudiar ahora.
+- **Los aparatos que ven bajo tierra.**
+- **Los poemas,** útiles para saber qué se contaba, no qué ocurrió.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que está en Tell Fara | Que el gran edificio era el templo de Sud | Cómo era por dentro |
+| Que hacia el 2900 a. C. se inundó | Que crecidas así inspiraron el relato del Diluvio | Si hubo una en especial |
+| Que alimentó a gente de seis ciudades, con soldados | Que formaban una alianza | Contra quién iban |
+| Que se abandonó hacia el 2000 a. C. | Que parte de su gente fue a Kisurra | Quién la destruyó hacia el 2500 a. C. |
+## 5.5 Dónde verlo hoy
+- **Museo del Próximo Oriente, Berlín, y Museos Arqueológicos de Estambul.** Tablillas y sellos de Fara.
+- **Museo Penn, Filadelfia.** Objetos de 1931.
+- **Museo Británico, Londres.** La tablilla del Diluvio, encontrada en Nínive.
+!nota El yacimiento no está preparado para visitas.
+# VI. Apéndices
+## 6.1 Glosario
+- **Acadio:** lengua del norte de Mesopotamia, pariente del árabe y del hebreo.
+- **Betún:** alquitrán natural que brota del suelo y sirve para impermeabilizar.
+- **Dilmun:** tierra del golfo Pérsico, identificada con Baréin y su entorno. En los mitos es un lugar maravilloso.
 - **Ensi:** gobernador de una ciudad.
 - **Escriba:** persona cuyo oficio era leer, escribir y llevar las cuentas.
 - **Hectárea:** cuadrado de cien metros de lado, algo más que un campo de fútbol.
 - **Limo:** barro muy fino que deja el río al desbordarse.
 - **Ración:** cantidad fija de comida que recibía un trabajador.
 - **Silo:** almacén de grano, aquí excavado en el suelo.
-## Fuentes
+## 6.2 Para seguir leyendo
+[Civilización sumeria](sumer) · [Uruk](uruk) · [Ur](ur) · [III dinastía de Ur](iii-dinastia-de-ur)
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Otto, A. y otros. Informe de las campañas en Fara. *Mitteilungen der Deutschen Orient-Gesellschaft* 156, 2024, pp. 77 – 96.
 - Otto, A., Einwag, B. y otros. Informe sobre Fara. *Mitteilungen der Deutschen Orient-Gesellschaft* 157, 2025.
 - Cripps, E. L. «Messengers from Šuruppak». *Cuneiform Digital Library Journal* 2013:3.
 - Steinkeller, P. «A Campaign of Southern City-States against Kiš». *Journal of Cuneiform Studies* 76, 2024 (resumen).
 - Martin, H. P. «Settlement Patterns at Shuruppak». *Iraq* 45, 1983 (resumen).
-- «Šuruppag». *Reallexikon der Assyriologie*, para el nombre, los gobernadores y las instituciones.
+- «Šuruppag». *Reallexikon der Assyriologie*.
 - *Instrucciones de Shuruppag* (5.6.1), *El relato del Diluvio* (1.7.4), *Enlil y Sud* (1.2.2) y *Lista real sumeria* (2.1.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 - Wikipedia en inglés, «Shuruppak».
 **Citadas a través de las anteriores**

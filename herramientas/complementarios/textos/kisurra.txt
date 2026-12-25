@@ -1,35 +1,20 @@
-resumen: Un pequeño reino entre dos grandes, contado de principio a fin gracias a sus tablillas y a 33 días de excavación.
+resumen: La ciudad llamada Frontera, explicada desde cero: un pequeño reino entre dos grandes, sus reyes de bolsillo, sus préstamos de cebada y el día en que eligió mal de bando.
 relacionados: sumer isin larsa shuruppak rim-sin-i rim-sin-ii samsu-iluna revuelta-del-sur-contra-samsu-iluna marad
 ---
-# Su historia contada
-## Capítulo 1. La ciudad llamada Frontera
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Su nombre quiere decir «frontera». Le quedaba bien. Kisurra vivió entre reinos más fuertes, comerciando con todos y cambiando de bando, hasta que un día eligió mal.
-Hacia el 2700 a. C. se formó una población en el sur del actual Irak, en un sitio muy práctico: el lugar donde el canal que venía de [Isin](isin) desembocaba en un brazo del río Éufrates. Era un cruce, como una estación donde se cambia de tren. Se descargaba grano, se guardaba y se volvía a cargar.
-A pocos kilómetros estaba [Shuruppak](shuruppak), mucho más importante. De aquella primera Kisurra quedan trozos de vasijas en un barrio al norte, de unas 17 hectáreas. No sabemos quién la gobernaba.
-## Capítulo 2. Tranquila dentro de un reino grande
-Pasaron por allí los reyes de **Acad** y después los de **[Ur](iii-dinastia-de-ur)**, que gobernaron todo el país entre el 2112 y el 2004 a. C. Kisurra creció entonces más que nunca, hasta unas 46 hectáreas, más de sesenta campos de fútbol. Ser una pieza de un reino grande y en paz le sentaba bien.
-Su vecina, en cambio, se apagaba. Shuruppak se quedó sin río y sin gente hacia el 2000 a. C. Se cree que parte de sus vecinos pudo mudarse a Kisurra. Es razonable, pero nadie lo ha demostrado.
-## Capítulo 3. Un reino de bolsillo
-Cuando cayó Ur, dos ciudades se disputaron el sur, [Isin](isin) y [Larsa](larsa). Kisurra quedó en medio. Hacia el 1923 a. C. la tenía Gungunum, rey de Larsa. Y en los años siguientes, aprovechando que los grandes estaban ocupados peleándose, tuvo reyes propios.
-El más conocido se llamaba **Itur-Shamash**. Gobernó al menos catorce años y construyó templos a varios dioses, uno de ellos en la lejana [Akshak](akshak). Después vino **Manna-balti-El**, y más tarde su hijo, **Ibni-shadum**. Hubo otros, de los que a veces solo queda el nombre de un año.
-Un rey pequeño hacía lo mismo que uno grande, a otra escala: construir templos, levantar murallas y casarse bien. Ibni-shadum se casó con una hija de Sumu-El, el rey de Larsa. Era una buena boda. También era una manera de pedir que no lo invadieran.
-## Capítulo 4. ¿Quién manda este año?
-Para un escriba de Kisurra, poner la fecha en un contrato no era fácil. Los años no tenían número. Se llamaban por algo que había hecho el rey, así que había que saber quién era el rey.
-Las tablillas de la ciudad llevan fechas de Larsa, de Isin, de Uruk, de Babilonia y de sus propios reyes. Es la historia política de todo el sur, contada sin querer en recibos de cebada.
-A la gente que pedía el préstamo le importaba poco. Lo que quería saber era si subiría el río y si tendría con qué pagar.
-## Capítulo 5. Los grandes vuelven
-Hacia el 1803 a. C., [Rim-Sin](rim-sin-i) de Larsa conquistó la ciudad, y se acabó el tiempo de los reinos pequeños. En 1763 a. C., Hammurabi de Babilonia venció a Rim-Sin y se quedó con todo, Kisurra incluida.
-De aquellos años hay cada vez menos tablillas y menos restos. La ciudad perdía fuerza antes de que llegara la desgracia.
-## Capítulo 6. La vez que eligió mal
-Cuando murió Hammurabi, el sur se levantó contra su hijo, **[Samsu-iluna](samsu-iluna)**. Dirigía la rebelión un hombre que se hacía llamar [Rim-Sin](rim-sin-ii), como el gran rey de Larsa. Se unieron unas 26 ciudades, y Kisurra fue una de ellas. Había pasado dos siglos eligiendo con cuidado de qué lado ponerse. Aquella vez se equivocó.
-Hacia el 1738 a. C., Samsu-iluna la destruyó, y dio a uno de sus años el nombre de aquella victoria. En Uruk se han encontrado listas de prisioneros de guerra de aquellos años, y entre ellos hay gente de Kisurra. Así, la última vez que la ciudad apareció en una fecha fue en la de su propia destrucción.
-Un siglo más tarde, un rey de Babilonia la nombró todavía en una orden sobre deudas. Después, nada.
-## Capítulo 7. Treinta y tres días
-**Robert Koldewey**, el arqueólogo alemán que poco antes había empezado a excavar Babilonia, trabajó en Kisurra entre 1902 y 1903. Le dedicó 33 días. Un ladrillo con una inscripción le dio el nombre del lugar, y encontró tablillas que hoy están en Berlín y en Estambul.
-Otras habían salido por su cuenta. El Museo Británico tenía 260, compradas en el mercado de antigüedades, y nadie había apuntado de dónde venían. La investigadora **Anne Goddeeris** las publicó en 2009 y demostró que eran de Kisurra. Fue un trabajo de detective: qué dioses se nombran, qué personas se repiten, cómo se escribe cada fórmula.
-En 2016, un equipo italiano e iraquí recorrió el terreno y vio que la ciudad era bastante más antigua que sus tablillas. Pero nadie ha vuelto a excavarla a fondo.
-# La ciudad de un vistazo
-## Datos básicos
+Si es la primera vez que oyes hablar de Kisurra, basta con cuatro ideas:
+- **Dónde estaba.** En el sur del actual Irak, a menos de dos horas a pie de Shuruppak, la ciudad del Diluvio.
+- **Cuándo existió.** Entre el 2700 y el 1738 a. C., más o menos.
+- **Qué era.** Un puerto de río y un mercado. Durante unas décadas, también un reino muy pequeño.
+- **Por qué se la recuerda.** Por cientos de tablillas de préstamos, compras y herencias de gente corriente.
+!caja Para no perderse con los nombres
+**Isin y Larsa** eran las dos potencias del sur. Se pelearon durante más de un siglo, y Kisurra estaba en medio.
+**Rim-Sin** hubo dos. El primero fue un gran rey de Larsa. El segundo, un rebelde que usó su nombre.
+**Samsu-iluna** era rey de Babilonia, hijo de Hammurabi.
+!fin
+### Ficha rápida
 : Nombre antiguo = Kisurra, «frontera»
 : Nombre actual = Abu Hatab, provincia de Al-Qadisiya, Irak
 : Vida = c. 2700 – 1738 a. C.
@@ -37,7 +22,15 @@ En 2016, un equipo italiano e iraquí recorrió el terreno y vio que la ciudad e
 : Mejor momento = c. 2100 – 1870 a. C.
 : Es famosa por = Sus tablillas de préstamos
 : Hoy = Casi sin excavar; un cementerio moderno cubre el extremo sur
-## Línea del tiempo
+### Dónde estaba
+En el lugar donde el canal que venía de Isin desembocaba en un brazo del Éufrates.
+!fig sumer-mapa Kisurra no aparece en este mapa: estaba justo al norte de Shuruppak.
+| Vecina | A qué distancia |
+| [Shuruppak](shuruppak) | Unos 7 kilómetros al sur |
+| [Isin](isin) | Unos 20 kilómetros al oeste |
+| [Nippur](nippur) | Unos 40 kilómetros al noroeste |
+| [Larsa](larsa) | Unos 70 kilómetros al sudeste |
+### Línea del tiempo
 > c. 2700 a. C. = Se forma la ciudad.
 > 2112 – 2004 a. C. = Época de Ur, la de mayor tamaño.
 > Siglos XX – XIX a. C. = Reyes propios.
@@ -46,79 +39,127 @@ En 2016, un equipo italiano e iraquí recorrió el terreno y vio que la ciudad e
 > c. 1738 a. C. = Destrucción.
 > 1902 – 1903 = Excavación de Robert Koldewey.
 > 2009 = Se publican las tablillas del Museo Británico.
-# Dónde estaba
-## En el mapa
-En el centro del sur de Mesopotamia, junto a Shuruppak.
-!fig sumer-mapa Kisurra no aparece en este mapa: estaba justo al norte de Shuruppak.
-## Sus vecinas
-| Ciudad | A qué distancia |
-| [Shuruppak](shuruppak) | Unos 7 kilómetros al sur |
-| [Isin](isin) | Unos 20 kilómetros al oeste |
-| [Nippur](nippur) | Unos 40 kilómetros al noroeste |
-| [Larsa](larsa) | Unos 70 kilómetros al sudeste |
-# Cómo era por dentro
-## Lo poco que se sabe
-Se conocen restos de casas y dos zonas distintas, la antigua al norte y la de la época de Ur en la colina principal. Los reyes dicen haber construido templos, pero apenas se han encontrado. Con 33 días de excavación no se podía pedir más.
-# Cómo vivía la gente
-## Pedir prestado
+## 1.2 Por qué importa
+La historia de aquellos siglos se suele contar desde los palacios de Isin, de Larsa y de Babilonia. Desde allí parece una partida de ajedrez. Kisurra permite verla desde una de las casillas.
+Y desde la casilla se ve otra cosa. Se ve a un escriba que no sabe a qué rey poner en la fecha. Se ve a un hombre que pide cebada y promete devolverla. Se ve que las guerras de los grandes llegaban a los pequeños en forma de recibo.
+Un mes de excavación y unos cientos de tablillas han bastado para saberlo.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Kisurra entera y en orden, con lo que se sabe de ella. Es la de alguien que durante dos siglos supo de qué lado ponerse.
+### Una estación donde se cambia de tren
+Hacia el 2700 a. C. se formó una población en un sitio muy práctico, el cruce de un canal y un río. Se descargaba grano, se guardaba y se volvía a cargar. Es lo que hoy sería una estación donde se cambia de tren: nadie va allí a quedarse, y sin embargo alguien tiene que vender los bocadillos.
+A dos pasos estaba [Shuruppak](shuruppak), mucho más importante. De aquella primera Kisurra quedan trozos de vasijas en un barrio al norte, de unas 17 **hectáreas**. No sabemos quién la gobernaba. Puede que la frontera de su nombre fuera la que la separaba de su vecina, pero tampoco eso es seguro.
+### A la sombra de un reino grande
+Pasaron por allí los reyes de **Acad**, el primer imperio, y después los de **[Ur](iii-dinastia-de-ur)**, que gobernaron todo el país entre el 2112 y el 2004 a. C. Kisurra creció entonces más que nunca, hasta unas 46 hectáreas, más de sesenta campos de fútbol. Ser una pieza de un reino grande y en paz le sentaba bien.
+Su vecina, en cambio, se apagaba. Shuruppak se quedó sin río y sin gente hacia el 2000 a. C. Se cree que parte de sus vecinos pudo mudarse a Kisurra. Es razonable, pero nadie lo ha demostrado.
+### Un reino de bolsillo
+Cuando cayó Ur, dos ciudades se disputaron el sur, [Isin](isin) y [Larsa](larsa). Kisurra quedó en medio. Durante el reinado de **[Gungunum](gungunum)**, el rey de Larsa que tomó Ur, sus escribas ponían en las tablillas las fechas de él. Son las más antiguas que se conocen de la ciudad.
+Y en los años siguientes, aprovechando que los grandes estaban ocupados peleándose, tuvo reyes propios. Si alguien hubiera caminado un día en cualquier dirección, se habría salido del reino.
+### El rey que escribió en un ladrillo
+El más conocido se llamaba **Itur-Shamash**. Conocemos catorce nombres de sus años, así que gobernó al menos ese tiempo. Construyó templos a varios dioses, uno de ellos en la lejana [Akshak](akshak), una ciudad del norte que hoy sigue perdida.
+¿Cómo llegó hasta allí el rey de un sitio tan pequeño? No lo sabemos. Quizá por un pacto, quizá por una campaña con suerte. Quizá era menos pequeño de lo que creemos.
+Es el único rey de Kisurra del que se conserva una inscripción. Está en un ladrillo. En ella se llama gobernador de la ciudad, con bastante modestia. Aquel ladrillo haría, casi cuatro mil años después, algo que él no podía imaginar.
+### Una boda muy conveniente
+Después vino **Manna-balti-El**, que construyó un templo a Ninurta. Más tarde reinó su hijo, **Ibni-shadum**. Hubo otros, de los que a veces solo queda el nombre de un año. De uno, **Sallum**, sabemos que hizo una muralla lejos de allí, junto al Tigris, y que murió. Dos tablillas llevan por fecha su muerte, como si fuera lo más importante que había pasado.
+Un rey pequeño hacía lo mismo que uno grande, a otra escala: construir templos, levantar murallas y casarse bien. Ibni-shadum se casó con una hija de **[Sumu-El](sumuel)**, el rey de Larsa. Era una buena boda. También era una manera de pedir que no lo invadieran.
+### ¿Quién manda este año?
+Para un escriba de Kisurra, poner la fecha en un contrato no era fácil. Los años no tenían número. Se llamaban por algo que había hecho el rey, así que había que saber quién era el rey.
+Las tablillas de la ciudad llevan fechas de Larsa, de Isin, de [Uruk](uruk), de Babilonia y de sus propios reyes. Es la historia política de todo el sur, contada sin querer en recibos de cebada.
+A la gente que pedía el préstamo le importaba poco. Lo que quería saber era si subiría el río y si tendría con qué pagar.
+### Los grandes vuelven
+Hacia el 1803 a. C., **[Rim-Sin](rim-sin-i)** de Larsa conquistó la ciudad. Era su año veinte de reinado, y quería todo el sur. Se acabó el tiempo de los reinos pequeños. En 1763 a. C., **[Hammurabi](hammurabi)** de Babilonia venció a Rim-Sin y se quedó con todo, Kisurra incluida.
+De aquellos años hay cada vez menos tablillas y menos restos. La ciudad perdía fuerza antes de que llegara la desgracia. Una frontera solo tiene sentido cuando hay dos lados. Con un único rey desde el golfo hasta más allá de Babilonia, quizá ya no hacía falta parar allí.
+### La vez que eligió mal
+Cuando murió Hammurabi, el sur se levantó contra su hijo, **[Samsu-iluna](samsu-iluna)**. Dirigía la rebelión un hombre que se hacía llamar [Rim-Sin](rim-sin-ii), como el gran rey de Larsa. Se unieron unas 26 ciudades, entre ellas Uruk, Ur e Isin.
+Kisurra fue una de ellas. Había pasado dos siglos eligiendo con cuidado de qué lado ponerse. Aquella vez todos sus vecinos iban en la misma dirección, y fue con ellos. Se equivocó.
+### La última fecha
+Hacia el 1738 a. C., Samsu-iluna la destruyó, y dio a uno de sus años el nombre de aquella victoria. En Uruk se han encontrado listas de prisioneros de guerra de aquellos años, y entre ellos hay gente de Kisurra.
+Así, la última vez que la ciudad apareció en una fecha fue en la de su propia destrucción.
+Un siglo más tarde, un rey de Babilonia, **Ammi-saduqa**, la nombró todavía en una orden sobre deudas. Decía que quedaban libres los vecinos de varias ciudades que se hubieran vendido por no poder pagar, y una era Kisurra. O bien quedaba alguien allí, o bien el escriba copió una lista antigua. Después, nada.
+### Treinta y tres días
+**Robert Koldewey**, el arqueólogo alemán que poco antes había empezado a excavar Babilonia, trabajó en Kisurra entre 1902 y 1903. Le dedicó 33 días. Entre los ladrillos apareció uno con una inscripción. Era el de Itur-Shamash, y decía el nombre de la ciudad. El rey pequeño había firmado su obra, y con eso bastó.
+Koldewey encontró además tablillas y sellos, que hoy están en Berlín y en Estambul. Luego se marchó a Babilonia, que era mucho más grande. También en eso Kisurra perdió frente a su vieja enemiga.
+### Una detective entre cajones
+Otras tablillas habían salido por su cuenta. El Museo Británico tenía 260, compradas en el mercado de antigüedades, y nadie había apuntado de dónde venían. La investigadora **Anne Goddeeris** las publicó en 2009 y demostró que eran de Kisurra. Fue un trabajo de detective: qué dioses se nombran, qué personas se repiten, cómo se escribe cada fórmula.
+En 2016, un equipo italiano e iraquí recorrió el terreno y vio que la ciudad era bastante más antigua que sus tablillas. Pero nadie ha vuelto a excavarla a fondo.
+# III. La ciudad por dentro
+## 3.1 El lugar
+**En pocas palabras.** Una zona antigua al norte y otra, más grande, de la época de Ur. Con 33 días de excavación no se podía pedir más.
+Se conocen restos de casas. Los reyes dicen haber construido templos, pero apenas se han encontrado.
+## 3.2 Un paseo por la ciudad
+**En pocas palabras.** Había que empezar por el muelle, porque la ciudad existía gracias a él.
+De un lado llegaban las barcas del canal de **Isin**. Del otro, las del río. Alguien tenía que pesar, contar, guardar y dar un recibo. Por eso, en un sitio de este tamaño había tantos escribas.
+## 3.3 La gente y su vida diaria
+**En pocas palabras.** Se pedía prestado para llegar a la cosecha. A veces no se llegaba.
 Las tablillas hablan de préstamos de cebada y de plata, ventas y herencias de casas y campos, y entregas de ganado.
 !fig sumer-35
-Un préstamo de cebada podía salvar a una familia hasta la cosecha. También podía hundirla. Si el año venía malo, la deuda crecía. Quien no podía pagar entregaba su campo, y a veces a un hijo o a sí mismo, para trabajar en casa del **acreedor**, la persona a la que debía.
+Un préstamo de cebada podía salvar a una familia. También podía hundirla. Si el año venía malo, la deuda crecía. Quien no podía pagar entregaba su campo, y a veces a un hijo o a sí mismo, para trabajar en casa del **acreedor**, la persona a la que debía.
 Era tan frecuente que los reyes tenían que intervenir. De vez en cuando dictaban un **edicto**, una orden pública que anulaba deudas de ese tipo.
-## Los que no dejaron nombre
-Quienes guardaban las tablillas eran los que prestaban, porque eran su prueba. De los que pedían solo conocemos el nombre y la cantidad. No sabemos para qué querían la cebada ni qué fue de ellos.
-# En qué creían
-## Dioses de paso
-En una ciudad de frontera se juntaban dioses de todas partes:
-- **Ninisina**, la diosa que curaba, de Isin.
-- **Inanna** de Zabala, diosa del amor y de la guerra.
-- **Annunitum**, una diosa guerrera del norte.
-- **Ningishzida**, un dios del mundo de abajo.
-- **Gal-ga-eri**, del que no se sabe casi nada, salvo que era de aquí.
-# Quién mandaba y de qué vivía
-## El gobierno
+**Los que no dejaron nombre.** Quienes guardaban las tablillas eran los que prestaban, porque eran su prueba. De los que pedían solo conocemos el nombre y la cantidad. No sabemos para qué querían la cebada ni qué fue de ellos.
+## 3.4 De qué vivía
+**En pocas palabras.** De estar en medio.
+- **El paso de mercancías** entre el canal de Isin y el Éufrates.
+- **Los campos** de cebada y los rebaños.
+- **Los préstamos**, para quienes podían darlos.
+## 3.5 Quién mandaba
+**En pocas palabras.** Casi siempre otros. Estos fueron los propios:
 | Rey | Lo que recuerdan sus años o inscripciones |
 | Itur-Shamash | Templos para Annunitum, Enki y Adad |
 | Manna-balti-El | Un templo para Ninurta |
 | Sallum | Una muralla cerca del Tigris |
 | Ibni-shadum | Su boda con una hija del rey de Larsa |
 !nota El orden de estos reyes no es seguro, y hubo otros cuatro casi desconocidos. Algunos quizá obedecían a un rey más poderoso.
-## Los ingresos
-- **El paso de mercancías** entre el canal de Isin y el Éufrates.
-- **Los campos** de cebada y los rebaños.
-- **Los préstamos**, para quienes podían darlos.
-# Sus personajes
-## Los que gobernaron
-- **Itur-Shamash**, c. 1923 – 1896 a. C., con dudas. El rey de los templos.
+## 3.6 En qué creían
+**En pocas palabras.** En una ciudad de frontera se juntan dioses de todas partes.
+- **Ninisina**, la diosa que curaba, de Isin.
+- **[Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra)** de Zabala, diosa del amor y de la guerra.
+- **Annunitum**, una diosa guerrera del norte.
+- **Ningishzida**, un dios del mundo de abajo.
+- **Gal-ga-eri**, del que no se sabe casi nada, salvo que era de aquí.
+# IV. Sus personajes
+## 4.1 Los que gobernaron
+- **Itur-Shamash**, c. 1923 – 1896 a. C., con dudas. El rey de los templos y del ladrillo.
 - **Ibni-shadum**, c. 1880 a. C. El que se casó con una princesa de Larsa.
-## Los de fuera
+## 4.2 Los de fuera
 - **[Rim-Sin I](rim-sin-i)**, c. 1822 – 1763 a. C. Rey de Larsa que la conquistó.
 - **[Rim-Sin II](rim-sin-ii)**, c. 1742 – 1736 a. C. El jefe de la rebelión.
 - **[Samsu-iluna](samsu-iluna)**, c. 1749 – 1712 a. C. Rey de Babilonia que la destruyó.
-!nota Los documentos de estos tres reyes están todavía en preparación. Los enlaces llevan a su ficha. Los de Kisurra no tienen documento propio.
-# Lo que dejó
-## Mucho con muy poco
-Un mes de trabajo y unos cientos de tablillas han bastado para devolver el nombre a una ciudad. Kisurra permite ver desde abajo una época que casi siempre se cuenta desde los palacios de Isin, Larsa y Babilonia.
-# Cómo lo sabemos
-## Lo que es seguro
-- Que tuvo reyes propios entre los siglos XX y XIX a. C.
-- Que pasó por las manos de Larsa y de Babilonia.
-- Que se unió a la rebelión contra Samsu-iluna y fue destruida.
-## Lo que se cree, pero no está probado
-- **El orden de sus reyes.**
-- **Que acogiera a gente de Shuruppak.**
-- **Que Itur-Shamash fuera siempre independiente.**
-## Lo que no es cierto
+!nota Los documentos de estos tres reyes están todavía en preparación. Los enlaces llevan a su ficha.
+# V. El final y lo que queda
+## 5.1 Por qué se quedó vacía
+**En pocas palabras.** Una rebelión fracasada, una destrucción y unos canales que ya nadie limpió.
+| Cuándo | Qué pasó | Qué vino después |
+| c. 1803 a. C. | La toma Larsa | Se acaban sus reyes |
+| 1763 a. C. | Pasa a Babilonia | Va a menos |
+| c. 1738 a. C. | Samsu-iluna la destruye | No se recupera |
+## 5.2 Lo que nos dejó
+- **La vida de la gente que pedía prestado,** o al menos su nombre.
+- **Un calendario involuntario** de quién mandaba en el sur cada año.
+- **La prueba de que un ladrillo basta** para devolver el nombre a una ciudad.
+## 5.3 Mito y realidad
 - **«Fue la ciudad del Diluvio.»** Esa era Shuruppak, su vecina.
-## Dónde verlo hoy
-- **Museo del Próximo Oriente, Berlín, y Museos Arqueológicos de Estambul:** tablillas y objetos.
-- **Museo Británico, Londres:** 260 tablillas publicadas en 2009.
-## Glosario
+- **«Era un reino importante.»** Fue un reino de verdad, pero diminuto y por poco tiempo.
+- **«La destruyó Hammurabi.»** Fue su hijo.
+## 5.4 Cómo lo sabemos
+- **Las tablillas,** las de Koldewey y las del mercado de antigüedades.
+- **Los nombres de los años,** propios y ajenos.
+- **El recorrido de 2016** por la superficie.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que tuvo reyes propios | Que Itur-Shamash fue siempre independiente | El orden de todos ellos |
+| Que pasó por las manos de Larsa y de Babilonia | Que acogió a gente de Shuruppak | Cuánta |
+| Que se unió a la rebelión y fue destruida | Que sus canales se perdieron después | Qué fue de los prisioneros |
+## 5.5 Dónde verlo hoy
+- **Museo del Próximo Oriente, Berlín, y Museos Arqueológicos de Estambul.** Tablillas y objetos.
+- **Museo Británico, Londres.** 260 tablillas publicadas en 2009.
+# VI. Apéndices
+## 6.1 Glosario
 - **Acreedor:** persona a la que se le debe algo.
 - **Edicto:** orden pública de un rey.
 - **Hectárea:** cuadrado de cien metros de lado, algo más que un campo de fútbol.
 - **Nombre de año:** acontecimiento que daba nombre a cada año.
-## Fuentes
+## 6.2 Para seguir leyendo
+[Civilización sumeria](sumer) · [III dinastía de Ur](iii-dinastia-de-ur) · [Ur](ur) · [Uruk](uruk)
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Goddeeris, A. *Tablets from Kisurra in the Collections of the British Museum*. Santag 9. Harrassowitz, 2009 (presentación de la editorial).
 - Wikipedia en inglés: «Kisurra» y «Rîm-Anum».

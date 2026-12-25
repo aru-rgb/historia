@@ -1,11 +1,18 @@
-resumen: Cómo y para qué se levantó, hacia el 2100 a. C., la montaña de ladrillo del dios de la Luna.
+resumen: Cómo y para qué se levantó, hacia el 2100 a. C., la montaña de ladrillo del dios de la Luna, y todo lo que le ha pasado desde entonces.
 relacionados: sumer ur ur-nammu shulgi nanna-sin-dios-de-la-luna iii-dinastia-de-ur
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Si te fijas en los muros del zigurat verás agujeros pequeños, regulares, del tamaño de un ladrillo. No son daños ni ventanas. Son una pista de lo que sabían aquellos constructores: que una montaña de barro, si no respira, revienta.
+Para entenderlo basta con cuatro ideas:
+- **Dónde.** En **[Ur](ur)**, la capital del reino, en el sur del actual Irak.
+- **Cuándo.** Se empezó hacia el 2100 a. C. La Gran Pirámide de Egipto tenía ya unos quinientos años.
+- **Qué pasó.** El rey [Ur-Nammu](ur-nammu) mandó levantar una torre escalonada maciza, con un templo arriba para la Luna. La terminó su hijo.
+- **Por qué importa.** Porque es el zigurat mejor conservado de Irak, y porque enseña cómo se construye algo enorme en un país donde solo hay barro.
+### Ficha rápida
 : Fecha = Empezado hacia el 2100 a. C.
 : Lugar = Recinto de Nanna, Ur
+: Nombre antiguo = Etemenniguru, «casa cuyos cimientos infunden terror»
 : Promotor = Ur-Nammu
 : Terminado por = Shulgi
 : Dedicado a = Nanna, el dios de la Luna
@@ -13,76 +20,157 @@ relacionados: sumer ur ur-nammu shulgi nanna-sin-dios-de-la-luna iii-dinastia-de
 : Altura original = Desconocida. Se calcula que pasaba de 20 o 30 metros
 : Materiales = Adobe, ladrillo cocido, betún y esteras de caña
 : Estado actual = Primer nivel restaurado; parte del núcleo del segundo
-## En pocas palabras
-[Ur-Nammu](ur-nammu) mandó construir una torre escalonada en el santuario más importante de su capital. En lo alto había un templo para la Luna. No era una tumba ni un observatorio. Era una casa elevada para un dios y un mensaje visible desde muy lejos: aquí hay un rey capaz de hacer esto.
 !fig foto-zigurat-ur
-## Línea del tiempo
+### Paso a paso
 > Antes de 2100 a. C. = Hay una terraza anterior en el mismo lugar.
 > c. 2100 a. C. = Ur-Nammu empieza el zigurat.
 > Reinado de Shulgi = Se termina la obra.
+> 2004 a. C. = Ur es saqueada. Los reyes siguientes reparan el recinto.
 > Siglo VI a. C. = Nabónido rehace la parte superior.
 > 1850 – 1855 = Loftus y Taylor visitan y excavan la ruina.
 > 1922 – 1934 = Woolley la despeja y estudia.
-> Años ochenta = Se reconstruyen la fachada y la escalera.
+> Años setenta y ochenta = Se reconstruyen la fachada y la escalera.
 > 1991 = Daños durante la guerra del Golfo.
-# Antes
-## Una terraza cada vez más alta
-La idea no nació en Ur. Desde hacía más de mil años, los templos sumerios se levantaban sobre plataformas, a menudo encima de los restos del templo anterior. Lo nuevo de Ur-Nammu fue el diseño: varios pisos planificados desde el principio y grandes escaleras de frente.
-## Un reino que quería verse
-Se hicieron obras parecidas en Uruk, Eridu y Nippur. Reparar los santuarios de varias ciudades era una forma de unirlas bajo un mismo rey.
+> 2009 = Ur vuelve a manos de Irak tras seis años junto a una base estadounidense.
+## 1.2 Por qué importa
+En Egipto había piedra. Aquí no. Los constructores de Ur tenían barro, cañas y una sustancia negra que salía del suelo. Con eso hicieron una montaña que sigue en pie después de cuatro mil años.
+No era una tumba ni un observatorio. **Era la casa de un dios puesta muy alta.** Y era también un mensaje, que se veía a un día de camino: aquí hay un rey capaz de hacer esto.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia del zigurat contada entera y en orden, desde lo que había debajo hasta la arena que hoy lo va comiendo. De la obra no se conservan las cuentas ni el nombre de ningún albañil. Lo sabemos por el propio edificio, por los ladrillos escritos y por los que lo encontraron.
+### La Luna tenía casa
+Mucho antes de Ur-Nammu, en aquel punto de la ciudad ya vivía un dios.
+Se llamaba **[Nanna](nanna-sin-dios-de-la-luna)** y era la Luna. En una tierra de calor terrible, donde se viaja mejor de noche, la Luna es una buena amiga. Marcaba además los meses, y con ellos las fiestas y las cuentas. Los sumerios la veían navegar por el cielo como una barca.
+Su templo estaba en alto, sobre una **terraza**. Cada vez que se arreglaba, crecía un poco. Llevaban más de mil años haciéndolo así en todas las ciudades.
 !fig sumer-12
-# Protagonistas
-## El rey, el dios y los que cargaban
-- **Ur-Nammu** puso su nombre en miles de ladrillos.
-- **Nanna** era el dueño de la casa. El rey se presentaba como su servidor.
-- **Los trabajadores** no tienen nombre. Fueron con toda probabilidad gente obligada a trabajar por turnos y pagada con raciones. No se conservan las cuentas de esta obra.
-# Lo que pasó
-## Preparar el barro
+### Un rey nuevo con prisa
+Hacia el 2112 a. C., Ur-Nammu se proclamó rey.
+El país venía de un siglo muy malo. Había caído un imperio, habían mandado extranjeros y los canales estaban abandonados. El rey nuevo tenía que convencer a todos de que aquello se había acabado. No tenía periódicos. Tenía ladrillos.
+Limpió canales, puso orden en las pesas y las medidas, y empezó a construir en las ciudades más santas: Uruk, Eridu, Nippur. Arreglar la casa del dios de cada una era una manera de presentarse en todas. Pero la obra más grande la guardó para la suya.
+### La idea
+Hasta entonces, las terrazas habían ido subiendo solas, a base de reparar.
+Lo de Ur-Nammu era distinto. Una torre pensada entera desde el principio: un piso enorme, otro encima más pequeño, otro todavía menor, y arriba el templo. Con escaleras de frente que se vieran desde lejos.
+A esa clase de torre la llamamos **zigurat**, de una palabra acadia que quiere decir algo así como construir en alto. Un poema cuenta que en otra ciudad un gobernante vio en sueños el plano de su templo. En una estela de Ur, el dios entrega al rey una vara de medir y una cuerda, las herramientas del arquitecto. El encargo, decían, venía de arriba.
+### Primero, el barro
+Alguien tuvo que calcularlo. Harían falta millones de ladrillos.
+Se pisaba barro con agua y paja. Se llenaba un molde de madera, se quitaba el molde y se pasaba al siguiente. El sol hacía el resto. Al cabo de unos días se les daba la vuelta. Eran **adobes**, baratos, y servían para el interior.
 !fig sumer-46
-El barro se mezclaba con paja, se ponía en moldes y se secaba al sol. Para la cara exterior hacía falta ladrillo cocido, mucho más caro porque pedía combustible en un país con pocos árboles. Un cálculo da unos 720.000 ladrillos cocidos solo para el nivel inferior, de hasta 15 kilos cada uno. Algunos se sellaban con una inscripción: «Ur-Nammu, rey de Ur, el que construyó el templo de Nanna».
+Pero el adobe se deshace con la lluvia. Para la parte de fuera hacía falta **ladrillo cocido** en horno, que resiste el agua. Y ahí estaba el problema. En un país sin bosques, hay que quemar muchas cañas y mucha leña para cocer un ladrillo. Un cálculo da unos 720.000 ladrillos cocidos solo para el piso de abajo, algunos de quince kilos.
+### Un nombre en cada ladrillo
+Antes de que se secaran, a muchos se les apretaba un sello: «Ur-Nammu, rey de Ur, el que construyó el templo de Nanna».
+Es lo más parecido a una imprenta que hubo en mucho tiempo. Miles y miles de veces la misma frase.
+Lo curioso es que casi todos quedaron mirando hacia dentro, tapados por el ladrillo siguiente. Nadie los iba a leer. Ur-Nammu escribía para el dios, y para algún rey que, dentro de mucho, encontrara el edificio en ruinas. Pensaba en eso. Acertó.
 !fig sumer-43
-## Levantar la montaña
-El núcleo se hizo de adobe. Por fuera se le puso una cubierta de ladrillo cocido de unos dos metros y medio de grueso, unida con betún, que impermeabilizaba. Entre algunas capas se colocaron esteras de caña para repartir el peso.
+### Los que cargaban
+¿Quiénes fueron? No tenemos ni un nombre.
+Lo más probable es que fueran vecinos de la región, obligados a trabajar unas semanas al año y pagados con cebada, pan y cerveza. Así se hacían los canales y las murallas. En la época de sus sucesores hay cuentas de obras parecidas, con hombres y mujeres que acarrean barro, cañas y ladrillos.
+En la estela, el rey aparece con la cesta de albañil al hombro. Era una ceremonia, claro. El primer ladrillo. Los demás los llevaron otros.
+### Una montaña que respira
+Una torre maciza de barro tiene enemigos dentro. El adobe guarda humedad. Si se moja, se hincha y empuja las paredes hacia fuera hasta que revientan.
+Los constructores lo sabían, seguramente porque ya les había pasado. Y pusieron tres remedios.
+Por fuera hicieron una piel de ladrillo cocido de dos metros y medio de grueso. La pegaron con **betún**, una brea negra que en Mesopotamia brota del suelo y no deja pasar el agua. Entre algunas capas extendieron esteras de **caña** para repartir el peso. Y dejaron aquellos agujeros pequeños, que atraviesan la piel y llegan al barro de dentro, probablemente para que se fuera secando.
 !fig sumer-45
-Las paredes se inclinan hacia dentro. Hay agujeros que atraviesan la cubierta, y canales que bajaban el agua de lluvia. Los agujeros servían, probablemente, para que el interior de adobe perdiera humedad.
+También hicieron canales por los que bajaba la lluvia. Llueve poco en Ur. Pero cuando llueve, un edificio de barro no puede descuidarse.
+### Tres escaleras
+En la fachada nordeste pusieron tres escaleras, de unos cien peldaños cada una. Una sube de frente. Las otras dos, pegadas al muro, por los lados. Las tres se encuentran en una misma puerta.
+Las paredes no son verticales. Se inclinan un poco hacia dentro, y eso hace que la torre parezca aún más alta. Desde abajo, con el sol de cara, la escalera no parece acabarse.
+!fig sumer-44
+Desde la puerta se seguía al segundo piso, al tercero y al templo. De todo eso no queda casi nada. Los dibujos que muestran la torre completa son suposiciones, buenas o malas.
+### El rey que no la vio
+Ur-Nammu murió hacia el 2095 a. C., según la tradición en una batalla, abandonado como una vasija rota. La torre estaba sin acabar.
+La terminó su hijo **[Shulgi](shulgi)**, que reinó casi medio siglo y tenía tiempo para todo. O eso creemos. Quince siglos después, otro rey aseguraría que Shulgi tampoco la había terminado.
+### Lo que pasaba arriba, y lo que pasaba abajo
+Nadie describió nunca qué se hacía en lo alto. Se cree que subían solo los sacerdotes y muy poca gente más.
+Abajo, en cambio, no se paraba. Alrededor había patios, almacenes, talleres y cocinas enormes. El dios comía cada día, varias veces, y lo que él no se comía lo comían los demás. Al lado vivía su gran sacerdotisa, que solía ser hija de un rey. En la luna nueva y en la luna llena había fiesta.
+El vecino corriente veía la torre desde su calle. Probablemente no la subió en su vida.
+### Hachas en la casa de la Luna
+En el 2004 a. C., los ejércitos de las montañas de Irán [saquearon Ur](invasion-elamita-de-ur). Los poemas cuentan que entraron en el recinto con hachas, y que el dios se fue.
+La torre no se puede quemar. Se quedó allí. Los reyes de Isin y de Larsa, y después los de Babilonia, repararon lo que pudieron. Cada uno dejó su ladrillo con su nombre, junto al del primero.
+Pasaron los siglos. El piso de arriba se cayó. Luego, parte del segundo.
+### El rey anticuario
+A mediados del siglo VI a. C. gobernaba Babilonia un rey raro, **Nabónido**. Adoraba a la Luna por encima de todos los dioses, y le gustaba excavar edificios viejos para averiguar quién los había hecho.
+En Ur encontró el zigurat en ruinas. Leyó los ladrillos. Y rehízo la parte de arriba, quizá con siete pisos en lugar de tres.
+En las esquinas enterró unos **cilindros** de barro con un mensaje. Dicen que Ur-Nammu había empezado aquella torre, que Shulgi no la había acabado, y que él la devolvía a su estado antiguo. Pide a la Luna por su vida y por la de su hijo mayor, **Belsasar**, el mismo que en la Biblia ve una mano escribir en la pared.
+Pocos años después, los persas tomaron Babilonia. Fue el último rey que trabajó en la torre. Ur se fue quedando vacía cuando el río cambió de sitio.
+### La colina de la brea
+Los árabes de la zona la llamaron **Tell el-Muqayyar**, la colina de la brea, por el betún que asomaba entre los ladrillos.
+En 1850 pasó por allí el viajero inglés **William Loftus**. Pocos años después, el cónsul británico en Basora, **John George Taylor**, recibió el encargo de excavar. Empezó por arriba, y abrió agujeros en la torre buscando una entrada o una cámara. No la había. Era maciza.
+Pero en las esquinas aparecieron los cilindros de Nabónido. Cuando se pudieron leer, se supo dónde estaban. Aquello era Ur. El mensaje enterrado había llegado, aunque no fuera a otro rey.
+### Woolley y los árboles
+Entre 1922 y 1934, el arqueólogo **Leonard Woolley** quitó la arena y los escombros que la cubrían y la estudió ladrillo a ladrillo.
+Se fijó en los agujeros. Pensó que quizá servían para que saliera el agua de regar unos árboles plantados en las terrazas. Una montaña verde en medio de la llanura. Es una imagen muy bonita, y todavía se repite. No hay ninguna prueba.
+Le pareció también que las líneas de los muros estaban curvadas a propósito, como las de los templos griegos, para engañar al ojo. Se sigue discutiendo.
+### Cemento, balas y arena
+En los años setenta y ochenta, el Gobierno de Irak reconstruyó la fachada de abajo y las escaleras. Lo que sale en casi todas las fotos es eso.
+Al lado se construyó una base aérea. En 1991, durante la guerra del Golfo, las balas y la metralla dejaron unos cuatrocientos agujeros en los muros, y las bombas, varios cráteres cerca. Desde 2003, tras la invasión, el lugar quedó pegado a una gran base estadounidense y cerrado al público. Eso impidió también que lo saquearan, como a tantos otros. El 13 de mayo de 2009 volvió a manos de Irak.
+Ahora el enemigo es otro. En 2025, un arqueólogo de la provincia, **Abdullah Nasrallah**, avisaba de que el viento y la arena están comiéndose el lado norte, y de que el daño ha llegado ya al segundo piso.
+Los que la hicieron contaban con la lluvia. Con esto, no.
+# III. Entender la construcción
+## 3.1 De qué está hecho
+**En pocas palabras.** Barro por dentro, ladrillo cocido por fuera, brea para pegar y caña para repartir el peso.
+| Material | Dónde está | Para qué |
+| Adobe | En el interior | Hacer volumen con lo más barato |
+| Ladrillo cocido | En la cubierta de unos 2,5 metros | Resistir la lluvia |
+| Betún | Entre los ladrillos cocidos | Pegar e impermeabilizar |
+| Esteras de caña | Entre algunas capas | Repartir el peso |
+| Agujeros y canales | En la cubierta | Dejar salir la humedad y el agua de lluvia |
+## 3.2 Por qué se construyó
+**En pocas palabras.** Para el dios, y para el reino.
+- **Acercar el templo al cielo.** Es la explicación habitual, aunque ningún texto sumerio la desarrolla.
+- **Protegerlo.** En una llanura que se inunda, la altura salva.
+- **Mostrar poder.** Un reino recién nacido necesitaba algo que se viera.
+- **Unir ciudades.** Con torres parecidas en Uruk, Eridu y Nippur, el rey se presentaba como servidor de todos los dioses.
 !caja Se discute: líneas curvas
 Woolley creyó que los muros tenían una ligera curva hecha a propósito para que no parecieran hundidos, como en los templos griegos. Otros piensan que esa curva se debe a la deformación del edificio con el tiempo.
 !fin
-## Tres escaleras hacia el cielo
-En la fachada nordeste, tres escaleras de unos cien peldaños subían hasta encontrarse en una puerta. Desde allí se seguía al segundo piso, al tercero y al templo. De esa parte alta no queda casi nada, así que las reconstrucciones completas son hipótesis.
-!fig sumer-44
-## ¿Qué ocurría arriba?
-No tenemos una descripción de los ritos en este edificio. Se cree que solo subían sacerdotes y personas autorizadas. La vida del santuario ocurría sobre todo abajo, entre patios, almacenes y cocinas.
-# Después
-## Shulgi y los reyes siguientes
-Ur-Nammu no vio el conjunto terminado. Su hijo [Shulgi](shulgi) completó la obra. Tras el saqueo del 2004 a. C., los reyes de Isin y Larsa repararon el recinto.
-## Nabónido, rey y anticuario
-Quince siglos después, Nabónido de Babilonia encontró el zigurat en ruinas. Enterró en las esquinas cilindros de arcilla que cuentan que Ur-Nammu lo había empezado y Shulgi no lo había acabado, y que él lo rehízo. Taylor los descubrió en la década de 1850, y con ellos supo que aquel lugar era Ur.
-## Una ruina en guerra
-En los años ochenta, el gobierno de Sadam Husein reconstruyó la fachada baja y las escaleras. En 1991, metralla y balas dejaron unos cuatrocientos impactos en los muros y varios cráteres cerca.
-# Cierre
-## Mito y realidad
+## 3.3 Quién participó
+- **[Ur-Nammu](ur-nammu)** la empezó y puso su nombre en miles de ladrillos.
+- **[Shulgi](shulgi)**, su hijo, la terminó.
+- **[Nanna](nanna-sin-dios-de-la-luna)** era el dueño de la casa. El rey se presentaba como su servidor.
+- **Los trabajadores** no tienen nombre. No se conservan las cuentas de esta obra.
+- **Nabónido** la rehízo quince siglos después.
+# IV. Las consecuencias
+## 4.1 Qué cambió
+**En pocas palabras.** Fijó una forma que se copió durante mil quinientos años.
+| Cuándo | Qué pasó |
+| En el reino de Ur | El modelo se repitió en otras ciudades santas |
+| En los siglos siguientes | Babilonios, asirios y elamitas construyeron sus propios zigurats |
+| En el siglo XX | Su forma volvió a aparecer en edificios que buscaban parecer antiguos y poderosos a la vez |
+| Hoy | Es uno de los símbolos de Irak |
+## 4.2 Mito y realidad
 - **«Es una pirámide sumeria.»** Tiene escalones, pero no es una tumba y no guarda cámaras interiores.
 - **«Es la torre de Babel.»** Esa historia suele relacionarse con el zigurat de Babilonia.
 - **«Es el original de hace cuatro mil años.»** El núcleo sí. Lo que más se fotografía es, en buena parte, reconstrucción moderna.
 - **«En lo alto había jardines.»** Woolley imaginó árboles en las terrazas. No hay prueba.
-## Dónde verlo hoy
-- **Ur, cerca de Nasiriya, Irak.**
-- **Museo Británico, Londres:** ladrillos inscritos y cilindros de Nabónido.
-- **Museo Penn, Filadelfia:** la estela atribuida a Ur-Nammu, con una escena de construcción.
-## Legado
-Es el zigurat más conocido de Irak y un símbolo del país. Su forma volvió a aparecer en edificios del siglo XX que buscaban parecer antiguos y poderosos a la vez.
-## Glosario
+# V. Cómo lo sabemos
+## 5.1 Las pistas
+**En pocas palabras.** El edificio, sus ladrillos y los cilindros de un rey aficionado a la arqueología.
+Los ladrillos con sello dicen quién construyó cada parte. Los cilindros de Nabónido cuentan lo que él creía saber. Las excavaciones de Taylor y de Woolley dan las medidas. Las obras modernas han tapado parte de lo antiguo.
+## 5.2 Lo seguro y lo dudoso
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que lo empezó Ur-Nammu y era para Nanna | Que lo terminó Shulgi | Qué altura tenía |
+| Que es macizo | Que los agujeros eran para la humedad | Cómo era el templo de arriba |
+| Que Nabónido lo rehízo | Que tuvo tres pisos al principio | Qué ritos se hacían en lo alto |
+## 5.3 Dónde verlo hoy
+- **Ur, cerca de Nasiriya, Irak.** El zigurat y su recinto.
+- **Museo Británico, Londres.** Ladrillos inscritos y cilindros de Nabónido.
+- **Museo Penn, Filadelfia.** La estela atribuida a Ur-Nammu, con una escena de construcción.
+# VI. Apéndices
+## 6.1 Glosario
 - **Adobe:** ladrillo de barro secado al sol.
-- **Betún:** sustancia negra y pegajosa, natural en Mesopotamia, usada como mortero y para impermeabilizar.
+- **Betún:** sustancia negra y pegajosa, natural en Mesopotamia, usada para pegar e impermeabilizar.
+- **Cilindro de fundación:** texto de barro enterrado en un edificio para que lo lean los que vengan después.
 - **Nanna:** dios sumerio de la Luna.
 - **Zigurat:** torre escalonada con un templo en lo alto.
-## Documentos relacionados
+## 6.2 Para seguir leyendo
 [Ur](ur) · [Ur-Nammu](ur-nammu) · [Shulgi](shulgi) · [III dinastía de Ur](iii-dinastia-de-ur) · [Nanna](nanna-sin-dios-de-la-luna) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Wikipedia en inglés, «Ziggurat of Ur» y «Ur», para medidas, restauraciones y daños.
 - «Ziggurat of Ur». *Art History I*, Lumen Learning, para los ladrillos, los agujeros y las escaleras.
+- «The Ziggurat Endures». *Archaeology*, carta desde Irak, para la conservación y los años de la guerra.
+- Agencia AFP, 13 de mayo de 2009, sobre la devolución de Ur a Irak, y Reuters, 30 de octubre de 2025, sobre la erosión.
 - Documento general de la civilización sumeria de HISTORIA y las obras que cita.
 **Citadas a través de las anteriores**
 - Woolley, C. L. *Ur Excavations V: The Ziggurat and its Surroundings*, 1939.

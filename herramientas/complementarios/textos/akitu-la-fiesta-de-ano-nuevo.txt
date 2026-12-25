@@ -1,9 +1,15 @@
-resumen: Empezó en Ur como fiesta de la siembra y la cosecha, con el dios luna en barca, y acabó en Babilonia con un rey abofeteado.
+resumen: Empezó en Ur como fiesta de la siembra y la cosecha, con el dios luna en barca, y acabó en Babilonia con un rey abofeteado: tres mil años de la misma fiesta, contados en orden.
 relacionados: religion-sumeria ur nanna-sin-dios-de-la-luna marduk-dios-de-babilonia esagila-el-templo-de-marduk enuma-elish-el-poema-de-la-creacion el-matrimonio-sagrado-sumerio iii-dinastia-de-ur
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Una vez al año, el sumo sacerdote de Babilonia le quitaba la corona al rey, le daba una bofetada y le tiraba de las orejas. Si se le saltaban las lágrimas, era buena señal. Mil ochocientos años antes, en Ur, la fiesta del mismo nombre era muy distinta.
+Si nunca has oído hablar de ella, basta con cuatro ideas:
+- **Qué es.** Una **fiesta** en la que un dios sale de su casa, pasa unos días fuera de la ciudad y vuelve.
+- **Dónde se hacía.** Primero en [Ur](ur) y otras ciudades sumerias; después en Babilonia y en Asiria.
+- **Cuándo.** En primavera, y en Ur también en otoño.
+- **Por qué importa.** Porque es de las fiestas documentadas durante más tiempo de toda la historia.
+### Ficha rápida
 : Nombre sumerio = *Akiti*
 : Nombre acadio = *Akitu*
 : Lugares = Ur, Nippur, Uruk, Babilonia, Ashur, Harrán y otros
@@ -11,26 +17,81 @@ relacionados: religion-sumeria ur nanna-sin-dios-de-la-luna marduk-dios-de-babil
 : En Ur = Dos veces al año: primer y séptimo mes
 : En Babilonia = Primer mes, Nisannu, en primavera; hasta doce días
 : Elemento común = Un dios sale de su templo hacia una casa fuera de la ciudad y vuelve
-## En pocas palabras
-Akitu no fue una sola fiesta. En la Ur del siglo XXI a. C. marcaba la cosecha y la siembra, y el protagonista era Nanna. En la Babilonia del I milenio a. C. era el Año Nuevo de Marduk, con rezos secretos, una gran procesión y la renovación del poder del rey. Entre ambas hay un hilo: el dios sale y regresa, y todo vuelve a empezar.
-## Línea del tiempo
+### Línea del tiempo
 > III milenio a. C. = Primeras menciones en Sumer.
 > 2112 – 2004 a. C. = Dos *akiti* al año en Ur, con el rey presente.
 > I milenio a. C. = Gran fiesta de Marduk en Babilonia y versiones en Asiria.
 > 555 – 540 a. C. = No se celebra durante años por la ausencia de Nabónido.
 > Siglos III – II a. C. = Se copian las tablillas rituales que mejor la describen.
-# La fiesta en Ur
-## Cosecha y siembra
-La primera se celebraba en los siete días iniciales del primer mes, hacia abril, cuando se segaba. La segunda, en el séptimo, hacia octubre, cuando se sembraba, y duraba once o doce días. Las dos caían cerca de los equinoccios.
-## Nanna en barca
-[Nanna](nanna-sin-dios-de-la-luna) dejaba su templo y navegaba por el canal hasta Gaesh, fuera de la ciudad, donde estaba la casa del *akiti*. El rey lo acompañaba con su guardia. En la fiesta de la siembra trazaba el primer surco.
+## 1.2 Por qué importa
+Cada 31 de diciembre hacemos cosas que no sabríamos explicar a un extraterrestre: comer uvas a toda prisa, gritar una cuenta atrás, prometer que iremos al gimnasio. En el fondo decimos una sola cosa. Esto se acaba y vuelve a empezar, y nos gustaría que fuera mejor.
+**Los sumerios ya lo hacían.** Sin uvas, con un dios en una barca.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de la fiesta contada entera y en orden, desde las primeras cuentas de Ur hasta los que hoy la celebran el 1 de abril. No es una sola fiesta. Es un nombre que fue cambiando de dueño.
+### Una casa en el campo
+Hacia mediados del III milenio a. C., las tablillas sumerias empiezan a nombrar algo llamado **a-ki-ti**. No sabemos qué quiere decir.
+Era una fiesta y era también un lugar: una casa fuera de la ciudad, entre los campos, a la que iba el dios. Lo de dentro debía de ser secreto, o debía de ser tan sabido que nadie se molestó en explicarlo.
+### Dos veces al año
+En [Ur](ur), hacia el 2050 a. C., se celebraba **dos veces**. Las dos caían cerca de los días en que la noche y el día duran lo mismo.
+La primera era en el primer mes, hacia abril, cuando se segaba la cebada, y duraba unos siete días. La segunda era en el séptimo mes, hacia octubre, cuando se sembraba, y duraba once o doce.
+**Se cortaba el grano y había fiesta. Se enterraba el grano y había fiesta.** Entre una y otra, trabajar y mirar al cielo.
+### La luna se embarca
+El dueño de Ur era **[Nanna](nanna-sin-dios-de-la-luna)**, el dios de la luna.
+Los días de fiesta sacaban su estatua del templo, la subían a una barca y la llevaban por el canal hasta **Gaesh**, a las afueras. Allí estaba la casa del *akiti*. Cantaban por el camino. El rey iba detrás, con su guardia.
+La ciudad se quedaba unos días sin su dios. Es una sensación rara, y tiene su lógica: solo se puede celebrar que alguien vuelve si antes se ha ido.
 !fig sumer-29
+### El rey con el arado
+En la fiesta de la siembra, el rey de Ur cogía el arado sagrado y **abría el primer surco**.
+Era un rey que se hacía llamar dios. Uno se imagina a los labradores de verdad mirando en silencio si le salía recto.
+### La vuelta
+Nanna regresaba en su barca, brillante, como quien llega de viaje. Entraba en la ciudad como si la viera por primera vez, y elegía quedarse.
+Entonces se repartían cargos, se recibían embajadas y se comía. Sobre todo se comía.
 !fig sumer-74
-## Comer juntos
-Las provincias enviaban animales y alimentos. El asiriólogo Walther Sallaberger ha estudiado los registros de estas fiestas. Para otra gran celebración de Ur, la del décimo mes, un documento suma más de 1,4 millones de litros de cerveza y pan. Calcula que darían para unas 60.000 personas durante seis días.
-!nota Es un cálculo a partir de raciones, no un recuento de asistentes. Aun así, muestra que las fiestas alimentaban y unían a un reino entero.
-# La fiesta en Babilonia
-## Día a día
+### Pan y cerveza para un reino
+Las provincias mandaban bueyes, ovejas, cañas y harina. Para otra gran fiesta de Ur, la del décimo mes, se conserva una cuenta que suma más de **1,4 millones de litros** entre cerveza y pan.
+El especialista **Walther Sallaberger** ha calculado que alcanzaría para unas 60.000 personas durante seis días. Es una cuenta hecha con raciones, no una lista de invitados. Da una idea de lo que era aquello. Mucha gente vería carne ese día y no muchos más.
+!nota Aunque sea un cálculo, muestra que las fiestas alimentaban y unían a un reino entero.
+### Cambio de dueño
+Ur cayó en el 2004 a. C. La fiesta no.
+La tomaron otras ciudades, cada una con su dios. **[Uruk](uruk)** la hacía para Ishtar y para An. Y Babilonia, que entonces era poca cosa, la hizo para **[Marduk](marduk-dios-de-babilonia)**.
+Con el tiempo, Babilonia fue la capital del mundo conocido, y su Año Nuevo, el Año Nuevo. Se fijó en primavera, en el mes de **Nisannu**, y llegó a durar once o doce días.
+### El sacerdote que se levantaba de noche
+Lo que sigue es de las tablillas de Babilonia, copiadas en los siglos III y II a. C.
+El segundo día, cuando aún faltaban unas horas para amanecer, el sumo sacerdote se levantaba y se lavaba con agua del río. Entraba solo donde estaba Marduk, abría la cortina y le rezaba en voz baja. Señor sin igual en tu enfado. Ten compasión de tu ciudad. **Al final del texto dice que aquello era secreto.**
+Después abría las puertas y entraban los demás.
+### Dos muñecos de madera
+El tercer día llamaban a un carpintero y a un orfebre. Tenían que hacer dos figuritas de madera, de siete dedos de alto, vestidas de rojo y con piedras preciosas. Una llevaba en la mano una serpiente, y la otra, un escorpión.
+Tenían tres días de vida. El día seis, cuando llegaba el dios **Nabu**, se les cortaba la cabeza y se las echaba al fuego. No sabemos por qué.
+### El poema de la creación
+El cuarto día, al caer la tarde, el sacerdote recitaba a Marduk el **Enuma Elish** entero, de principio a fin.
+Cuenta cómo Marduk venció al mar, Tiamat, hizo el mundo con sus restos y puso a cada estrella en su sitio. **Se lo contaban a él, que estaba allí.** Era como leerle a alguien su propia hazaña el día de su cumpleaños. Y era también una manera de sujetar el mundo un año más.
+### La bofetada
+El quinto día se limpiaba el templo. Se mataba un carnero, se pasaba su cuerpo por las paredes para que recogiera la suciedad y se tiraba al río. Los que lo habían tocado no podían volver a la ciudad hasta que terminara la fiesta.
+Al atardecer llegaba el rey.
+El sacerdote le quitaba el cetro, el aro, la maza y la corona, y los dejaba sobre una silla delante del dios. Volvía. **Le daba una bofetada.** Lo hacía entrar, le tiraba de las orejas y lo hacía arrodillarse.
+El rey decía: no he pecado, señor de los países. No he descuidado a tu dios. No he destruido Babilonia. **No he pegado en la cara a quien estaba bajo mi protección.** No los he humillado.
+No tengas miedo, le contestaba el sacerdote. El dios ha escuchado tu oración. Y le devolvía todo.
+Entonces le daba una segunda bofetada. Si le caían las lágrimas, Marduk estaba contento. Si no le caían, Marduk estaba enfadado, y vendría un enemigo.
+Seguramente el sacerdote ponía de su parte.
+### La mano del dios
+Los días siguientes llegaban en barco los dioses de otras ciudades, con Nabu a la cabeza. Se reunían en una sala y **fijaban los destinos** del año.
+Y entonces salían todos a la calle. El rey tomaba a Marduk de la mano. Bajaban por la Vía de las Procesiones, entre muros azules con leones, pasaban por la **Puerta de Ishtar** y seguían en barca hasta la casa del *akitu*, fuera de las murallas.
+Era el único momento del año en que la mayoría de la gente veía al dios. Tuvo que ser impresionante. **Quien tomaba la mano de Marduk era el rey**, y con eso estaba dicho.
+### Los años en que no hubo fiesta
+Por eso, cuando no se hacía, alguien lo apuntaba.
+El último rey de Babilonia, **Nabónido**, se marchó a un oasis de Arabia y pasó allí diez años. Una crónica repite cada año, como una gotera: **el rey no vino a Babilonia; Nabu no vino; Bel no salió; no hubo fiesta de Akitu**.
+Cuando por fin volvió y la celebró, en el 539 a. C., quedaban pocos meses. En octubre entró el persa **Ciro**. Su hijo se apresuró a participar en la siguiente.
+### Asirios, griegos y romanos
+Los asirios la habían copiado hacía tiempo. El rey **Senaquerib**, que destruyó Babilonia en el 689 a. C., se construyó en Ashur su propia casa del *akitu*, y puso a su dios en el papel de Marduk.
+Los reyes griegos que heredaron el país también participaron alguna vez. Después las noticias se van espaciando. En el siglo III d. C., en Emesa, en Siria, parece que todavía se celebraba una fiesta relacionada.
+### El 1 de abril
+Hoy, cada 1 de abril, comunidades asirias de Irak, Siria y la emigración salen a la calle con ropa tradicional, música y comida. Lo llaman **Kha b-Nisan** o Akitu.
+No es una tradición sin cortes. Se recuperó en el siglo XX, y en algunos países se ha prohibido. **Quienes la recuperaron sabían lo que hacían**: buscaban una fiesta que dijera que seguían aquí.
+# III. Cómo era
+## 3.1 En Ur
+La primera se celebraba en los siete días iniciales del primer mes, hacia abril, cuando se segaba. La segunda, en el séptimo, hacia octubre, cuando se sembraba, y duraba once o doce días. Las dos caían cerca de los equinoccios.
+## 3.2 En Babilonia, día a día
 | Días | Qué se hacía, según las tablillas rituales |
 | 1 – 4 | Oraciones del sumo sacerdote al amanecer; lectura del *Enuma Elish* a Marduk |
 | 5 | Purificación del templo; el rey entrega sus insignias, es abofeteado y declara que no ha faltado a sus deberes |
@@ -38,29 +99,49 @@ Las provincias enviaban animales y alimentos. El asiriólogo Walther Sallaberger
 | 8 – 11 | Los dioses fijan los destinos; procesión a la casa del *akitu* y regreso |
 | 12 | Los dioses vuelven a sus ciudades |
 !nota Las tablillas conservadas cubren bien los días 2 a 5 y son de época helenística. El resto se reconstruye con otras fuentes y no todos los especialistas ordenan igual los días.
-## La bofetada
+## 3.3 Lo que tienen en común
+| Qué se compara | Ur, siglo XXI a. C. | Babilonia, I milenio a. C. |
+| Dios | Nanna, la luna | Marduk |
+| Cuándo | Primavera y otoño | Primavera |
+| Qué hace el rey | Acompaña y abre el surco | Es examinado y toma la mano del dios |
+| Qué se celebra | La cosecha y la siembra | El año, el mundo y el poder |
+| Qué no cambia | El dios sale y vuelve | El dios sale y vuelve |
+# IV. Entenderlo
+## 4.1 La bofetada, a debate
 !caja Se discute
 **¿Humillación o examen?** Muchos la entienden como una renovación: el rey deja de serlo un momento y recupera el cargo.
 **¿Era antigua?** Solo la describen textos tardíos. Se ha propuesto que refleje la época en que Babilonia tenía reyes extranjeros, y que los sacerdotes les recordaran así sus obligaciones con Marduk.
 !fin
-# Cierre
-## Mito y realidad
+## 4.2 Por qué salía el dios
+**En pocas palabras.** Para poder volver.
+Se han propuesto muchas razones: visitar los campos, repetir la batalla contra el mar, tomar posesión de la ciudad. Cada época pudo tener la suya.
+# V. Lo que queda de ella
+## 5.1 Mito y realidad
 - **«Marduk moría y resucitaba.»** Se creyó por un texto asirio mal interpretado. Hoy se entiende como propaganda contra Babilonia.
 - **«Se celebra igual desde hace 6.000 años.»** El Akitu actual de las comunidades asirias, el 1 de abril, es una recuperación moderna que se inspira en el antiguo.
-## Lo que no sabemos
-- El significado de la palabra *akiti*.
-- Qué se hacía dentro de la casa del *akitu*.
-## Dónde verlo hoy
+- **«En ella se hacía el matrimonio sagrado.»** Se ha dicho muchas veces. En las tablillas rituales conservadas de Babilonia no aparece.
+## 5.2 Cómo lo sabemos
+Por cuentas de animales y harina en Ur, y por unas pocas tablillas rituales en Babilonia. Las conservadas cubren sobre todo los días 2 a 5.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que en Ur se celebraba dos veces al año | Que nació ligada al campo | El significado de la palabra *akiti* |
+| Que un texto tardío describe la bofetada al rey | Que servía para renovar su cargo | Si se hacía ya en épocas antiguas |
+| Que el dios iba a una casa fuera de la ciudad | Que allí se celebraba su victoria | Qué se hacía dentro de la casa del *akitu* |
+## 5.3 Dónde verlo hoy
 - **Museos Estatales de Berlín:** la Puerta de Ishtar y la vía de las procesiones. El Museo de Pérgamo está en obras; conviene consultar antes de ir.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - **Equinoccio:** fecha en que el día y la noche duran lo mismo.
 - **Nisannu:** primer mes babilónico, entre marzo y abril.
-## Documentos relacionados
+- **Bel:** «señor», otro nombre de Marduk.
+- **Nabu:** hijo de Marduk, dios de los escribas.
+## 6.2 Para seguir leyendo
 [Religión sumeria](religion-sumeria) · [Nanna](nanna-sin-dios-de-la-luna) · [Ur](ur) · [III dinastía de Ur](iii-dinastia-de-ur) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Sallaberger, W. «Kulturelle Kohärenz durch Prestige: Die Feste der mesopotamischen Königsstadt Ur», pp. 9 – 28. Universidad de Múnich.
 - Wikipedia en inglés, «Akitu», para la fiesta babilónica.
+- «Akitu». Livius.org, y la traducción inglesa del ritual del Año Nuevo de Babilonia (en *Ancient Near Eastern Texts*), para los días 2 a 5.
 **Citadas a través de las anteriores**
 - Bidmead, J. *The Akītu Festival*, 2004.
 - Cohen, M. E. *The Cultic Calendars of the Ancient Near East*, 1993.

@@ -1,9 +1,15 @@
-resumen: De un cuarto de menos de tres metros a una gran terraza: cómo nació, hacia el 5400 a. C., la primera ciudad de la tradición sumeria.
+resumen: De un cuarto de menos de tres metros a una gran terraza: cómo nació, hacia el 5400 a. C., la primera ciudad de la tradición sumeria, y cómo se encontró debajo de sí misma.
 relacionados: sumer eridu primeros-templos-de-eridu templo-de-eridu-templos-superpuestos sacerdotes-de-los-templos-de-eridu enki-ea-dios-de-las-aguas-y-la-sabiduria gran-inundacion-de-shuruppak
 ---
-# Apertura
-## Ficha rápida
-!entrada Todo cabía en una habitación de menos de tres metros de lado. Alguien la levantó sobre arena limpia, con ladrillos hechos a mano. Cuando se estropeó, no la tiraron para olvidarla: la rellenaron y construyeron otra encima. Y otra. Y otra, durante dos mil años.
+# I. Introducción
+## 1.1 De un vistazo
+!entrada Todo cabía en una habitación de menos de tres metros de lado. Alguien la levantó sobre arena limpia, con ladrillos hechos a mano. Cuando se estropeó, no se fueron a otra parte: la rellenaron y construyeron otra encima. Y otra. Y otra, durante dos mil años.
+Para entenderlo basta con cuatro ideas:
+- **Dónde.** En **[Eridu](eridu)**, hoy una colina del desierto en el extremo sur de Irak. Entonces, un lugar entre lagunas.
+- **Cuándo.** Hacia el 5400 a. C. Faltaban dos mil años para la escritura y casi tres mil para las pirámides.
+- **Qué pasó.** Unas familias se instalaron allí, hicieron un pequeño edificio distinto de sus casas y sus descendientes lo rehicieron siempre en el mismo punto.
+- **Por qué importa.** Porque para los sumerios aquella fue la primera ciudad del mundo, y porque se puede ver, capa a capa, cómo un cuarto se convierte en un gran santuario.
+### Ficha rápida
 : Fecha = c. 5400 a. C.; fechas aproximadas y en revisión
 : Lugar = Tell Abu Shahrain, Irak
 : Protagonistas = Comunidades de la cultura de El Obeid
@@ -11,27 +17,84 @@ relacionados: sumer eridu primeros-templos-de-eridu templo-de-eridu-templos-supe
 : Excavadores = Fuad Safar y Seton Lloyd, 1946 – 1949
 : En la tradición = Primera ciudad a la que bajó la realeza
 : Documentos escritos = Ninguno de la época
-## En pocas palabras
-Nadie fundó Eridu en un día. Unas familias se instalaron en un lugar elevado entre aguas y construyeron un pequeño edificio distinto de las casas. Sus descendientes lo rehicieron una y otra vez, más grande y sobre una plataforma más alta. Mil quinientos años antes de la escritura ya había allí un centro que reunía a mucha gente.
-!nota Esto ocurrió en la prehistoria. No hay nombres ni relatos de entonces. Los textos sobre Eridu son de tres mil años después.
-## Línea del tiempo
+!nota Aquí se cuenta solo el nacimiento de la ciudad. Su historia completa, hasta el abandono, está en [Eridu](eridu).
+### Paso a paso
 > c. 5400 a. C. = Primeros muros sobre arena.
 > c. 5300 – 5000 a. C. = Habitación cuadrada de unos 2,8 metros (nivel XVII).
 > c. 5000 – 4500 a. C. = Edificio de unos 7 por 8 metros (nivel XV).
 > c. 4500 – 4000 a. C. = Primera plataforma (nivel XI); edificio de 18 por 11 metros (nivel VIII).
 > c. 4000 – 3800 a. C. = Edificio de unos 22 por 9 metros (nivel VI).
 > c. 3800 – 3200 a. C. = Solo quedan las grandes terrazas de los niveles V a I.
-# Antes
-## Un sur casi vacío
-Los primeros agricultores vivían más al norte, donde llovía lo bastante. En el sur, la lluvia no permitía cultivar sin riego. A cambio había peces, aves, cañas y suelos muy fértiles junto al agua. Los poblados más antiguos del sur pueden estar enterrados bajo metros de limo, así que Eridu es el principio que conocemos, no necesariamente el primero.
+> 1946 – 1949 = Se descubre toda la serie, de arriba abajo.
+## 1.2 Por qué importa
+Nadie fundó Eridu en un día. No hubo un rey que clavara una estaca, ni una fecha que celebrar. Así nacen casi todas las cosas grandes, sin que nadie se entere.
+Lo extraordinario es que aquí **se puede ver**. Los edificios se quedaron unos dentro de otros, como capas de una cebolla. Quien excava hacia abajo va hacia atrás en el tiempo. En el fondo está el comienzo, y es diminuto.
+Antes que murallas, palacios o reyes, las ciudades del sur tuvieron eso: un sitio al que muchos sentían que pertenecían.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia del nacimiento de Eridu contada entera y en orden. Ocurrió en la prehistoria: no hay nombres, ni frases, ni reyes. Solo muros, cacharros, huesos y espinas. Lo que los sumerios contaban de su primera ciudad lo escribieron tres mil años después, y aparece en su sitio.
+### Un país que estaba casi vacío
+Hace unos ocho mil años, los campesinos de Mesopotamia vivían en el norte. Allí llovía lo suficiente para que el trigo creciera solo.
+El sur era otra cosa. Una llanura sin piedras, sin lluvia y sin apenas árboles. Cualquier agricultor sensato habría dado media vuelta.
+Pero había agua, mucha, traída por los ríos. Había peces, tortugas, patos, cañas más altas que una persona. Y el barro que dejaban las crecidas era de los suelos más fértiles que existen. Era un país con todo, salvo instrucciones.
 !fig sumer-01
-# Protagonistas
-## Gente sin nombre
-Conocemos sus manos por la cerámica, pintada con líneas y dibujos oscuros. Pescaban, criaban animales y cultivaban cebada. No tenían metal corriente ni escritura. No sabemos qué lengua hablaban, ni si se les puede llamar sumerios.
-# Lo que pasó
-## El primer cuarto
-Los niveles más bajos, XIX y XVIII, apenas conservan restos de muros. En el XVII y el XVI aparece ya una habitación cuadrada, con un hueco en la pared y un pequeño pedestal. No parece una casa normal.
-## Dieciocho pisos de tiempo
+### La hondonada de las aguas
+Un brazo del Éufrates iba a morir a una hondonada, cerca del golfo Pérsico. Allí el agua dulce se quedaba en lagunas. Más allá empezaba el agua salada, y por el otro lado, los pastos secos.
+En un paseo se podía pescar, segar cañas, sembrar y llevar las cabras a comer. Se cree que por eso se juntaron allí gentes que vivían de maneras distintas. Es una idea razonable. No se puede probar.
+En medio había una duna, un poco más alta que lo demás. En una tierra que se inunda, un metro de altura es una casa segura.
+### Los que llegaron
+Hacia el 5400 a. C., unas familias se instalaron en la duna. Debajo de sus primeros muros no hay nada, solo arena limpia.
+No sabemos de dónde venían. Pudieron bajar del norte. Pudieron vivir ya en las marismas, y quizá sus aldeas anteriores sigan enterradas bajo metros de barro. **Eridu es el principio que conocemos, no necesariamente el primero.**
+Tampoco sabemos si eran sumerios. Los llamamos gente de **El Obeid**, por una colina cercana donde se encontraron por primera vez sus cacharros. Ellos se llamarían de otra forma.
+### Todo de barro
+No tenían piedra. No tenían metal. Hicieron el mundo de barro.
+De barro y paja eran las paredes. De barro, las jarras, pintadas con rayas y dibujos oscuros, algunas muy bonitas. De barro cocido eran hasta las hoces con que segaban, duras como un plato y con el filo de un cuchillo malo. Se rompían enseguida. Hacer otra costaba un rato.
+Llevaron el agua a los campos con zanjas. Una zanja no la cava una familia sola. Hay que ponerse de acuerdo en quién cava, quién riega primero y quién la limpia. Puede que las ciudades empezaran exactamente ahí, en una discusión sobre una zanja.
+### Un cuarto demasiado pequeño
+Los primeros muros, en lo más hondo, están muy estropeados. Poco después aparece ya entero un cuarto cuadrado, de 2,8 metros de lado.
+Tenía un hueco en la pared del fondo y un pequeño bloque de barro en medio, con señales de fuego. No servía para dormir, ni para guardar la cosecha. No era una casa.
+Se cree que era un lugar para los dioses, o para uno. Si es así, es la capilla más antigua del sur de Mesopotamia. Cabían cuatro o cinco personas, de pie y sin moverse mucho.
+### La primera vez que lo rehicieron
+El adobe dura poco. Unas decenas de inviernos, y empieza a deshacerse.
+Cuando aquel cuarto ya no se sostenía, los vecinos tenían toda la llanura para hacer otro. Lo hicieron en el mismo sitio. Rellenaron el viejo, aplanaron encima y levantaron uno nuevo, un poco más grande: tres metros y medio.
+Fue una decisión pequeña. Puede que la más importante de esta historia. Con ella, el lugar empezó a valer más que el edificio.
+### Generación tras generación
+Y siguieron. El cuarto pasó a tener siete metros, y luego más. Los albañiles del quinto edificio eran los tataranietos de los tataranietos de los del primero.
+Nadie había escrito nada. Nadie podía saber cuántos había debajo. Pero alguien le había dicho a alguien, que se lo había dicho a alguien, que era allí. Dieciocho veces, durante dos mil años.
+Para hacerse una idea, es como si hoy siguiéramos arreglando un edificio de tiempos de los romanos, sin haber tenido nunca un papel que dijera por qué.
+!fig sumer-04
+### El suelo que subía
+Los restos se amontonaban, y cada edificio quedaba un poco más alto que el anterior. Al principio fue sin querer.
+Hacia el 4500 a. C. dejó de serlo. Construyeron una **plataforma** y pusieron el edificio encima, con una rampa para subir. Ya se veía desde lejos. Había que levantar la cabeza.
+Es una de esas ideas que no se han ido nunca. Lo sagrado, y también el que manda, se pone en alto. Se cree que de aquellas plataformas nacieron, dos mil años después, los **[zigurats](templos-y-zigurats-mesopotamicos)**.
+### Una sala larga y sombras en la pared
+Hacia el 4000 a. C. el edificio medía veintidós metros por nueve. Una sala alargada en el centro, y habitaciones a los dos lados.
+Por fuera, los muros hacían entrantes y salientes. No servían para sostener nada importante. Servían para que el sol dibujara rayas de sombra. En un país donde todo es del mismo color marrón, la luz era la única pintura gratis.
+Ese plano y ese truco los repetirían los templos sumerios durante tres mil años. Alguien, en aquel pueblo de pescadores, había inventado el aspecto que debía tener la casa de un dios.
+### Las espinas
+Sobre una de las plataformas de dentro quedaban ceniza y espinas de pescado. Muchas. Hay suelos cubiertos.
+Alguien había quemado allí peces, o se los había comido, o las dos cosas. Los que las encontraron pensaron en ofrendas para **[Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria)**, el dios del agua dulce, que siglos después sería el señor de Eridu. Otros piensan en banquetes de los hombres importantes del pueblo.
+Es una de las cosas más vivas que se han encontrado en el yacimiento. Seis mil años después, sabemos qué había de comer.
+!fig sumer-58
+### Mil tumbas
+Alrededor del edificio había crecido un pueblo grande, y a su lado, un cementerio. Se calcula que tuvo unas mil tumbas.
+Eran cajas de adobe. En cada una había una persona, o una familia que se iba reuniendo. Les ponían un plato, una copa y una jarra, como si fueran a cenar. A un adolescente lo enterraron con su perro, y al perro le dejaron un hueso.
+Ninguna tumba es mucho más rica que las demás. Tenían un edificio enorme en común y nadie enterrado con tesoros. Parece que lo grande, allí, era de todos. Es lo que se cree, porque nadie nos lo dejó dicho.
+### El final del principio
+Después del 3800 a. C., en la época en que [Uruk](uruk) se convertía en la mayor ciudad del mundo, la vieja plataforma se amplió una y otra vez hasta ser una **terraza** inmensa. Todos los edificios anteriores quedaron dentro.
+El primer cuarto estaba allí, en el fondo, a oscuras, relleno de arena. Nadie sabía ya que existía.
+Hacia el 2100 a. C., el rey [Ur-Nammu](ur-nammu) puso un zigurat encima de todo. Tampoco él lo sabía.
+### Lo que recordaban
+¿Lo habían olvidado del todo? No exactamente.
+Los sumerios escribieron que cuando la realeza bajó del cielo, estuvo en Eridu. Allí empieza su **Lista real**, con un rey llamado **Alulim** que reinó 28.800 años. En otro relato, muy roto, los dioses fundan las ciudades y las reparten. La primera, Eridu, es para Nudimmud, otro nombre de Enki. Y un texto posterior, de Babilonia, cuenta que al principio todo era mar, y que entonces se hizo Eridu.
+Nadie había cavado para comprobarlo. Pero sabían, sin saber por qué, que nada en su país era más viejo. Acertaron bastante.
+### De arriba abajo
+En 1946, el arqueólogo iraquí **Fuad Safar**, con el británico **Seton Lloyd**, abrió un hoyo junto a las ruinas del zigurat.
+Encontraron un templo. Debajo había otro. Y debajo, otro más pequeño. Tuvieron que ir desmontando cada uno, después de dibujarlo, para ver el siguiente. Numeraron los niveles desde arriba, y por eso los números más altos son los más antiguos.
+Al fondo apareció el cuarto de 2,8 metros. Quitaron sus ladrillos. Debajo ya solo había arena limpia, la misma que pisaron los primeros que llegaron.
+# III. Entender lo que pasó
+## 3.1 Los edificios, uno por uno
+**En pocas palabras.** De una habitación en la que apenas se cabe a una sala de más de veinte metros.
 | Nivel | Fecha aproximada | Tamaño |
 | XVII | 5300 – 5000 a. C. | 2,8 × 2,8 m |
 | XVI | 5300 – 4500 a. C. | 3,5 × 3,5 m |
@@ -39,39 +102,54 @@ Los niveles más bajos, XIX y XVIII, apenas conservan restos de muros. En el XVI
 | XI | 4500 – 4000 a. C. | 4,5 × 12,6 m |
 | VIII | 4500 – 4000 a. C. | 18 × 11 m |
 | VI | 4000 – 3800 a. C. | 22 × 9 m |
-Los muros se hicieron más largos y se decoraron con entrantes y salientes. En los niveles tardíos hay un espacio central alargado con habitaciones a los lados. La misma planta tendrán después los templos de Uruk.
-!fig sumer-04
-## Fuego y peces
-Sobre una de las plataformas del interior quedaron señales de fuego y muchas espinas de pescado. Es uno de los detalles más vivos del yacimiento, y uno de los más discutidos.
-!caja Se discute: ¿eran templos?
+!nota Los niveles más bajos, XIX y XVIII, apenas conservan restos de muros. Cada nivel es una capa con los restos de una época.
+## 3.2 ¿Eran templos?
+**En pocas palabras.** Lo más repetido es que sí. No todos lo creen.
+!caja Se discute
 **Safar y Lloyd** creyeron que sí. Vieron altares, mesas de ofrendas y una tradición que lleva hasta el templo de Enki.
 **Olivier Aurenche y Jean-Daniel Forest** propusieron otra cosa: la plataforma sería una mesa donde se reunían los notables, y las espinas, los restos de sus comidas. Jean-Louis Huot habló de casas de huéspedes o de reunión.
 **Marcella Frangipane** recuerda que los objetos de culto pudieron ser de materiales que no se conservan.
 **Lo que no se discute** es que era un edificio especial, mantenido por la comunidad en el mismo lugar durante siglos.
 !fin
-!fig sumer-58
-# Después
-## De la aldea a la terraza
-Al final de El Obeid, el edificio dominaba un poblado grande, con un cementerio de unas mil tumbas. En la época de Uruk, las construcciones antiguas quedaron encerradas en una terraza enorme. Tres mil años después del primer cuarto, los reyes de Ur pusieron encima un zigurat.
-## Cómo lo recordaron
-Un relato sumerio, muy roto, cuenta que los dioses crearon las ciudades y las repartieron. La primera, Eridu, fue para Nudimmud, otro nombre de Enki. La Lista real empieza con la misma ciudad y con su rey Alulim. Ningún sumerio había excavado bajo el templo. Pero sabían que nada en su país era más viejo.
-# Cierre
-## Mito y realidad
+## 3.3 Quién participó
+**En pocas palabras.** Unas cien generaciones sin nombre.
+Pescaban, criaban animales y cultivaban cebada. No conocemos a ningún jefe, ni sabemos si los había. Mantener un lugar tanto tiempo, sin escritura ni reyes conocidos, exige acuerdos, y alguien que los recuerde.
+# IV. Las consecuencias
+## 4.1 Qué cambió
+**En pocas palabras.** El sur se llenó de ciudades con un santuario en el centro.
+| En qué | Qué pasó |
+| La arquitectura | La plataforma y la planta de sala larga pasaron a los templos de Uruk |
+| La vida en común | Un edificio de todos fue el centro del poblado |
+| La religión | El lugar quedó unido a Enki, el dios del agua dulce |
+| La tradición | Eridu fue para siempre la primera ciudad |
+## 4.2 Mito y realidad
 - **«Eridu nació ya como ciudad.»** Fue aldea durante mucho tiempo. La vida urbana llegó después.
 - **«Hay un templo dentro de otro desde el primer día.»** Hay edificios superpuestos. Que los más antiguos fueran templos es una interpretación.
+- **«Es la ciudad más antigua del mundo.»** Lo era para los sumerios. Fuera de su país hay poblados mucho más antiguos, como Jericó.
 - **«Las fechas son seguras.»** Dependen de la cerámica y de pocas dataciones. El equipo que excava desde 2022 está revisando también los niveles altos.
-## Dónde verlo hoy
-- **Tell Abu Shahrain, Irak:** el montículo. El sondeo profundo no está a la vista.
-- **Museo de Irak, Bagdad:** cerámica y objetos de los niveles de El Obeid.
-## Legado
-Mantener un lugar durante cien generaciones, sin escritura ni reyes conocidos, exige acuerdos y memoria. Antes que murallas o palacios, las ciudades del sur tuvieron eso: un sitio al que todos sentían que pertenecían.
-## Glosario
+# V. Cómo lo sabemos
+## 5.1 Las pistas
+**En pocas palabras.** Un solo hoyo muy profundo, hecho hace casi ochenta años.
+Casi todo procede del sondeo de Safar y Lloyd junto al zigurat. Fuera de él, del poblado más antiguo se conoce muy poco. Los resultados completos se publicaron en 1981. Desde 2019, equipos internacionales trabajan otra vez en el lugar con Irak.
+## 5.2 Lo seguro y lo dudoso
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que los primeros muros están sobre arena limpia | Que el primer cuarto era un lugar de culto | De dónde venían aquellas familias |
+| Que se construyó una y otra vez en el mismo punto | Que las espinas son ofrendas | Qué lengua hablaban |
+| Que el edificio creció y se elevó | Que de ahí vienen los zigurats | Si hubo poblados anteriores en la zona |
+## 5.3 Dónde verlo hoy
+- **Tell Abu Shahrain, Irak.** El montículo. El sondeo profundo no está a la vista.
+- **Museo de Irak, Bagdad.** Cerámica y objetos de los niveles de El Obeid.
+# VI. Apéndices
+## 6.1 Glosario
+- **Adobe:** ladrillo de barro y paja secado al sol.
 - **El Obeid:** cultura del sur de Mesopotamia, c. 6500 – 4000 a. C.
 - **Nivel:** capa con los restos de una época. Los números más altos son los más antiguos.
 - **Planta tripartita:** un espacio central largo con habitaciones a ambos lados.
-## Documentos relacionados
-[Eridu](eridu) · [Primeros templos de Eridu](primeros-templos-de-eridu) · [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria) · [Civilización sumeria](sumer)
-## Fuentes
+- **Zigurat:** torre escalonada con un templo en lo alto.
+## 6.2 Para seguir leyendo
+[Eridu](eridu) · [Primeros templos de Eridu](primeros-templos-de-eridu) · [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria) · [Uruk](uruk) · [Civilización sumeria](sumer)
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Aytan, O. A. «Evaluation of the Use of Tripartite Buildings Built in the Ubaid Culture» (en turco). *OANNES* 6/1, 2024, con las propuestas de Aurenche, Forest, Huot y Frangipane.
 - Quenet, P. et al. «Archaeological Mission at Eridu: The 2022 Campaign». *Iraq* 87, 2025.

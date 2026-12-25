@@ -1,0 +1,164 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Cuando los dioses se repartieron el mundo, a ella le tocó abajo. No consta que lo eligiera. Desde entonces reina donde nadie quiere ir y de donde no puede salir.</p>
+<p>Si nunca has oído hablar de ella, basta con cuatro ideas:</p>
+<ul><li><b>De quién era.</b> De los <b>sumerios</b>, y después de los babilonios y los asirios.</li><li><b>Cuál era su ciudad.</b> Ninguna de las de arriba. La suya estaba bajo tierra.</li><li><b>De qué se ocupaba.</b> De los muertos: recibirlos, contarlos y no dejarlos salir.</li><li><b>Por qué importa.</b> Porque a través de ella sabemos qué creía esta gente que pasaba al morir, y no se parece ni al cielo ni al infierno.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Ereshkigal, «señora de la gran tierra»</dd><dt>Reino</dt><dd>Kur, Ganzer o «la tierra sin retorno»</dd><dt>Hermana</dt><dd>Inanna</dd><dt>Esposos</dt><dd>Gugalanna; en la tradición posterior, Nergal</dd><dt>Hijos</dt><dd>Ninazu, Namtar y Nungal, según los textos</dd><dt>Personal</dt><dd>Neti, el portero; Namtar, el ministro; los jueces Anunna</dd><dt>Culto</dt><dd>Muy poco; se conocen templos en Kutha, Ashur y Umma</dd><dt>Imagen</dt><dd>Ninguna segura</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 2600 – 2500 a. C.</b>Las tumbas reales de Ur se llenan de comida, joyas y sirvientes.</li><li><b>c. 2100 a. C.</b>Muere Ur-Nammu; un poema cuenta su llegada al mundo de abajo.</li><li><b>c. 1800 a. C.</b>Las escuelas copian el descenso de Inanna y el de Enkidu.</li><li><b>Siglo XIV a. C.</b>Una copia hallada en Egipto cuenta su boda con Nergal.</li><li><b>Siglos III – IV d. C.</b>Un hechizo en griego todavía la invoca.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Nuestra idea del otro mundo suele tener dos puertas, una para los buenos y otra para los malos. La sumeria tenía una sola.</p>
+<p><b>Abajo iban todos.</b> El rey y el pastor, el justo y el ladrón. No era un castigo. Era el sitio donde se estaba cuando ya no se estaba aquí. Lo que hacía la diferencia no era cómo habías vivido, sino quién se acordaba de ti.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Ereshkigal y de su reino, contada entera y en orden. Ella sale en pocos poemas y casi siempre de secundaria, así que la seguiremos a través de quienes bajaron a verla.</p>
+<h3 id="el-reparto">El reparto</h3>
+<p>En los días antiguos, cuando se separaron el cielo y la tierra, An se quedó con lo de arriba y <b><a href="#doc-enlil-senor-del-viento">Enlil</a></b> con lo de en medio. A Ereshkigal le dieron el mundo de abajo.</p>
+<p>Un poema lo dice en una línea y no explica nada más. Durante un tiempo se pensó que la habían raptado, como a la Perséfone griega. Hoy se cree que la palabra se refiere a otra cosa: que se le dio como dote, o como regalo.</p>
+<p>Le dieran lo que le dieran, no podía subir a cambiarlo.</p>
+<h3 id="la-gran-ciudad-de-abajo">La gran ciudad de abajo</h3>
+<p>¿Cómo era? Cada texto lo cuenta a su manera, pero casi todos coinciden en una cosa. <b>Era una ciudad.</b></p>
+<p>Tenía murallas, tenía siete puertas y tenía un palacio llamado <b>Ganzer</b>. Se llegaba andando hacia el oeste, por donde se pone el sol, o por un río con barquero, o por un agujero en el suelo. Estaba a oscuras. Había polvo en las puertas.</p>
+<p>Tenía funcionarios, porque para un sumerio un sitio sin funcionarios no era un sitio. <b>Neti</b> guardaba la entrada y tenía la lista. <b>Namtar</b>, el ministro, traía a los que tocaban. Había jueces y un escriba.</p>
+<h3 id="la-hermana-de-arriba">La hermana de arriba</h3>
+<p>Un día llamaron a la puerta con malos modos. Era <b><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a></b>, su hermana, la reina del cielo, vestida con todas sus joyas.</p>
+<p>Dijo que venía al funeral del marido de Ereshkigal, <b>Gugalanna</b>, «el gran toro del cielo». La reina de los muertos se mordió el labio y dio una orden. Que pase. Pero que en cada puerta deje algo.</p>
+<p>En la primera se quedó la corona. En la última, el vestido. Son las normas de abajo, le iba diciendo el portero, y las normas no se discuten. Llegó desnuda, y aun así fue a sentarse en el trono.</p>
+<p>Los siete jueces la miraron. La convirtieron en un trozo de carne, y la colgaron de un gancho.</p>
+<p>Es una historia muy conocida, y tiene <a href="#doc-el-descenso-de-inanna-al-inframundo">su propio documento</a>. Casi siempre se cuenta del lado de Inanna. <b>Vista desde el trono es otra: alguien ha entrado en su casa el día del entierro, a quitarle la silla.</b></p>
+<h3 id="ay-mis-entranas">Ay, mis entrañas</h3>
+<p>Lo que pasa a continuación es lo más extraño que se cuenta de ella.</p>
+<p>La reina que acaba de matar a su hermana está en el suelo. No lleva nada puesto. Tiene el pelo revuelto como un manojo de puerros. Gime, y el poema dice que como una madre que pare, por sus hijos.</p>
+<p>El dios <b><a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a></b> mandó abajo a dos criaturas pequeñas, de las que nadie se fija. No llevaban armas. Tenían instrucciones: repetid lo que diga. Ay, mis entrañas, decía ella. Ay, tus entrañas, decían ellas. Ay, por fuera. Ay, por fuera.</p>
+<p>Se incorporó. ¿Quiénes sois? Nadie le había hecho caso nunca. Os daré un río lleno. Os daré un campo con grano.</p>
+<p>Queremos la carne del gancho, contestaron.</p>
+<p><b>A la señora de los muertos la convencieron dándole la razón.</b> Inanna volvió arriba. Y Ereshkigal exigió a otro a cambio, porque de allí nadie sale gratis.</p>
+<h3 id="lo-que-no-hay-que-hacer-si-se-baja">Lo que no hay que hacer si se baja</h3>
+<p>El segundo visitante fue un amigo.</p>
+<p>A <b><a href="#doc-gilgamesh">Gilgamesh</a></b> se le habían caído dos juguetes por un agujero que daba al mundo de abajo. <b>Enkidu</b> se ofreció a buscarlos. Gilgamesh le dio las reglas de quien quiere pasar desapercibido entre muertos. No te pongas ropa limpia. No te eches perfume. No tires palos. No lleves bastón ni sandalias. No grites. No beses a la mujer que querías ni pegues a la que no querías.</p>
+<p>Enkidu se puso ropa limpia. Se perfumó. Lo hizo todo mal, punto por punto.</p>
+<p>Y el sitio se lo quedó. No lo mató ningún monstruo, insiste el poema, ni murió en la batalla. <b>Se lo quedó la tierra.</b></p>
+<p>Allí estaba también la reina. Tumbada, sin ropa que le cubriera los hombros, con las uñas como azadas.</p>
+<h3 id="cuentame-como-es">Cuéntame cómo es</h3>
+<p>Enki consiguió que abrieran un hueco, y el espíritu de Enkidu subió como una brisa. Los amigos se abrazaron. Gilgamesh no paraba de preguntar.</p>
+<p>¿Has visto al que tuvo un solo hijo? Lo he visto. Llora ante un clavo de su pared. ¿Y al que tuvo tres? Bebe agua de un odre. ¿Y al que tuvo cinco? Entra en palacio como un buen escriba. ¿Y al que tuvo siete? Está sentado entre los dioses, oyendo sentencias.</p>
+<p>¿Y al que no tiene quien le lleve comida? <b>Come restos, migas, lo que tiran a la calle.</b></p>
+<p>¿Y al que murió en la batalla? Su padre no está para sostenerle la cabeza, y su mujer llora. ¿Y mis niños, los que nacieron muertos y no llegaron a tener nombre? Juegan en una mesa de oro y plata, con miel y mantequilla.</p>
+<p>¿Y al que murió quemado? No lo he visto. Su espíritu no está allí. Su humo subió al cielo.</p>
+<p>Una versión añade la última pregunta. ¿Has visto a mi padre y a mi madre? Los he visto. Los dos beben agua turbia.</p>
+<h3 id="un-rey-con-regalos">Un rey con regalos</h3>
+<p>Hacia el 2100 a. C. murió <b><a href="#doc-ur-nammu">Ur-Nammu</a></b>, el rey que había construido la torre de <a href="#doc-ur">Ur</a>. Un poema lo acompaña.</p>
+<p>Bajó en su carro, con los burros enterrados a su lado. Sabía cómo funcionaba aquello, y llevaba algo para cada uno. Siete regalos para los siete porteros. Una maza y un arco para Nergal. Un vestido y un frasco de aceite para Ereshkigal. Joyas para el ministro. Un peine para la mujer del ministro. Un estilete para la escriba.</p>
+<p>Le dieron un sitio de honor y un cargo de juez, junto a Gilgamesh.</p>
+<p>Pasaron unos días y le llegó el ruido de arriba. El muro de Ur, sin terminar. El palacio nuevo, sin estrenar. Su mujer, a la que ya no abrazaría; su niño, al que ya no subiría en las rodillas. Y el rey se echó a llorar. Yo os serví, dijo a los dioses, y no me ha valido de nada.</p>
+<p><b>Ni con regalos para todos.</b></p>
+<h3 id="el-invitado-que-no-se-levanto">El invitado que no se levantó</h3>
+<p>En un poema más tardío y escrito en acadio, la reina por fin tiene compañía.</p>
+<p>Mandó a su ministro a un banquete del cielo, y un dios no se levantó a saludarlo. Era <b><a href="#doc-nergal-senor-de-la-peste">Nergal</a></b>. Lo hizo bajar para matarlo. Se acostaron. Él se escapó.</p>
+<p>Entonces ella dijo algo que no había dicho en ningún poema sumerio. De niña no jugué como las demás. No sé lo que es que te quieran. Devolvédmelo, o abro las puertas, y <b>los muertos subirán y se comerán a los vivos</b>.</p>
+<p>Se lo devolvieron. Reinaron juntos.</p>
+<h3 id="el-agua-de-los-muertos">El agua de los muertos</h3>
+<p>Arriba, en las casas, la relación con ese mundo era de todos los días.</p>
+<p>A los muertos se les llevaba agua fresca, harina y cerveza. A menudo los tenían cerca: muchas familias enterraban bajo el suelo de su propia casa. En algunas tumbas hay tubos de barro que bajan desde la superficie. <b>Eran para echar el agua.</b></p>
+<p>El encargado solía ser el hijo mayor. Por eso, en el poema de Enkidu, el que tiene más hijos está mejor. No es un premio. Es que hay más gente llevando jarras.</p>
+<p>Si nadie las llevaba, el muerto se enfadaba. Podía volver, colarse por una rendija y ponerte enfermo. Había rituales para mandarlo de vuelta.</p>
+<h3 id="el-ultimo-hechizo">El último hechizo</h3>
+<p>Los templos se cerraron, y se dejó de escribir en arcilla. Ella siguió apareciendo donde menos se la esperaba.</p>
+<p>En un papiro mágico en griego de hacia el año 300 d. C., alguien que tiene miedo del castigo en el más allá pronuncia un nombre raro. <b>Hécate Ereschigal.</b> Quizá ya no sabía quién era. Sabía que abajo se la respetaba.</p>
+</section>
+<section class="hoja" data-blk="III. Quién era Ereshkigal">
+<span class="hb">III. Quién era Ereshkigal</span>
+<h2 id="3-1-el-nombre">3.1 El nombre</h2>
+<p><b>En pocas palabras.</b> «Señora de la gran tierra».</p>
+<p>«Gran tierra» es una forma educada de no decir «los muertos». También la llamaban <b>Irkalla</b>, que al principio era el nombre del lugar.</p>
+<h2 id="3-2-su-gente">3.2 Su gente</h2>
+<table class="sm-tab"><thead><tr><th>Nombre</th><th>Quién era</th></tr></thead><tbody><tr><td>Neti</td><td>El portero</td></tr><tr><td>Namtar</td><td>El ministro; su nombre quiere decir «destino» y a veces es su hijo</td></tr><tr><td>Gugalanna</td><td>Su primer marido, muerto</td></tr><tr><td>Nergal</td><td>Su marido en los textos posteriores</td></tr><tr><td>Ninazu y Nungal</td><td>Un hijo y una hija; Nungal llevaba la cárcel</td></tr><tr><td>Los Anunna</td><td>Los siete jueces, en el descenso de Inanna</td></tr></tbody></table>
+<h2 id="3-3-de-reina-sola-a-reina-casada">3.3 De reina sola a reina casada</h2>
+<p><b>En pocas palabras.</b> En sumerio manda ella; en acadio comparte el trono.</p>
+<p>A otras diosas les pasó lo mismo en el II milenio a. C. Dónde está la causa se discute.</p>
+</section>
+<section class="hoja" data-blk="IV. El mundo de abajo">
+<span class="hb">IV. El mundo de abajo</span>
+<h2 id="4-1-como-se-vive-alli">4.1 Cómo se vive allí</h2>
+<p><b>En pocas palabras.</b> Según quién te recuerde.</p>
+<table class="sm-tab"><thead><tr><th>Quién</th><th>Su suerte</th></tr></thead><tbody><tr><td>El que tuvo un hijo</td><td>Llora ante un clavo de su pared</td></tr><tr><td>El que tuvo siete</td><td>Se sienta entre los dioses y escucha sentencias</td></tr><tr><td>El que no recibe ofrendas</td><td>Come restos tirados en la calle</td></tr><tr><td>El que faltó al respeto a sus padres</td><td>Se queja sin descanso</td></tr><tr><td>Los niños que no llegaron a vivir</td><td>Juegan junto a mesas de oro y plata</td></tr><tr><td>El que murió quemado</td><td>Su espíritu no está. Se fue con el humo</td></tr></tbody></table>
+<p>Es un poema sobre la muerte que habla en realidad de la familia.</p>
+<figure class="ia" id="sumer-47" data-diseno="12 G · Religión · funerarias" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: El entierro de la reina Puabi en Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-47-1600.webp" srcset="img/civ/sumer/sumer-47-640.webp 640w, img/civ/sumer/sumer-47-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="El entierro de la reina Puabi en Ur. El entierro de la reina Puabi en el Cementerio Real de Ur."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="El entierro de la reina Puabi en Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-47-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>El entierro de la reina Puabi en Ur</b>. El entierro de la reina Puabi en el Cementerio Real de Ur.<span class="ia-fu">Fuentes: Tumba PG 800 de Puabi, Cementerio Real de Ur (Woolley, Ur Excavations II, 1934).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<h2 id="4-2-tan-triste-como-lo-pintan">4.2 ¿Tan triste como lo pintan?</h2>
+<p><b>En pocas palabras.</b> Las tumbas parecen más optimistas que los poemas.</p>
+<div class="box"><h4>Se discute</h4>
+<p>Los poemas insisten en el polvo y la oscuridad. Las tumbas muestran comida, joyas, muebles e instrumentos. <b>Caitlín Barrett</b> propuso en 2007 que mucha gente esperaba una vida parecida a la anterior, y que el tono sombrío es sobre todo literario.</p>
+</div>
+<h2 id="4-3-su-culto">4.3 Su culto</h2>
+<p><b>En pocas palabras.</b> Casi no tuvo.</p>
+<p>Se conocen templos en Kutha, Ashur y Umma. No se ha encontrado a nadie que llevara su nombre dentro del suyo, y era algo muy corriente con los demás dioses. Nadie llamaba así a un bebé.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de ella">
+<span class="hb">V. Lo que queda de ella</span>
+<h2 id="5-1-mito-y-realidad">5.1 Mito y realidad</h2>
+<ul><li><b>«Es la diosa del relieve Burney, la “Reina de la Noche”.»</b> Es una posibilidad entre varias. También se ha pensado en Ishtar y en un demonio femenino, y se ha llegado a dudar de la pieza.</li><li><b>«Es el infierno.»</b> No hay castigo por los pecados. Los jueces reparten lugares.</li></ul>
+<h2 id="5-2-como-lo-sabemos">5.2 Cómo lo sabemos</h2>
+<table class="sm-tab"><thead><tr><th>Fuente</th><th>Qué cuenta</th></tr></thead><tbody><tr><td><i>El descenso de Inanna</i></td><td>Las siete puertas, los jueces y la reina</td></tr><tr><td><i>Gilgamesh, Enkidu y el mundo inferior</i></td><td>Cómo viven los distintos muertos</td></tr><tr><td><i>La muerte de Ur-Nammu</i></td><td>Un rey que llega con regalos para los dioses de abajo</td></tr><tr><td>Tumbas de Ur y de otras ciudades</td><td>Lo que se enterraba con las personas</td></tr></tbody></table>
+<p class="nota">Los textos no forman un sistema. Cada uno describe el lugar a su manera.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que reinaba en el mundo de abajo</td><td>Que el tono triste es en parte literario</td><td>Qué pensaba de todo esto la gente que no escribía</td></tr><tr><td>Que a los muertos se les llevaba agua y comida</td><td>Que los tubos de las tumbas servían para eso</td><td>Si cada ciudad imaginaba el mismo lugar</td></tr><tr><td>Que en Babilonia estaba casada con Nergal</td><td>Que la boda juntó dos tradiciones</td><td>Cómo era su imagen</td></tr></tbody></table>
+<h2 id="5-3-donde-verlo-hoy">5.3 Dónde verlo hoy</h2>
+<ul><li><b>Museo Británico, Londres:</b> el relieve Burney y ajuares de las tumbas de Ur.</li><li><b>Penn Museum, Filadelfia:</b> ajuar de la reina Puabi.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Kur:</b> «montaña», «tierra extranjera» y también el mundo inferior.</li><li><b>Namtar:</b> «destino»; ministro de Ereshkigal.</li><li><b>Ganzer:</b> palacio o entrada del mundo de abajo.</li><li><b>Dote:</b> bienes que se entregan con la novia al casarse.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-el-descenso-de-inanna-al-inframundo">El descenso de Inanna</a> · <a href="#doc-nergal-senor-de-la-peste">Nergal</a> · <a href="#doc-gilgamesh">Gilgamesh</a> · <a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>«Ereškigal (goddess)». <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: <i>El descenso de Inana</i> (1.4.1) y <i>Gilgamesh, Enkidu y el mundo inferior</i> (1.8.1.4).</li><li>Barrett, C. E. «Was Dust Their Food and Clay Their Bread?». <i>Journal of Ancient Near Eastern Religions</i> 7, 2007, pp. 7 – 65.</li><li><i>La muerte de Ur-Namma</i> (2.4.1.1), en el mismo corpus de Oxford.</li><li>Wikipedia en inglés: «Ereshkigal» y «Nergal», para los mitos acadios y el papiro mágico.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Katz, D. <i>The Image of the Netherworld in the Sumerian Sources</i>, 2003.</li><li>Collon, D. <i>The Queen of the Night</i>, 2005.</li></ul>
+</section>

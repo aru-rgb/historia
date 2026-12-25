@@ -1,31 +1,93 @@
-resumen: El poema que explicó la caída del primer imperio con el pecado de un rey, y que la arqueología desmiente.
+resumen: El poema que explicó la caída del primer imperio con el pecado de un rey, contado verso a verso, y lo que la arqueología dice de aquel rey.
 relacionados: religion-sumeria ekur-el-templo-de-enlil-en-nippur naram-sin enlil-senor-del-viento inanna-ishtar-diosa-del-amor-y-la-guerra gutis nippur sargon-de-acad destruccion-del-ekur-de-nippur-por-naram-sin
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada «¿Quién ha visto nunca a un rey con la cabeza entre las manos durante siete años?» Pocas veces un poema antiguo ha mirado así a quien lo tenía todo.
+Si nunca has oído hablar de él, basta con cuatro ideas:
+- **Qué es.** Un **poema sumerio** de unos 280 versos.
+- **De qué trata.** De cómo **Acad**, la ciudad más rica del mundo, acabó maldita y vacía.
+- **Quién sale.** El rey **Naram-Sin**, el dios **[Enlil](enlil-senor-del-viento)** y la diosa **[Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra)**.
+- **Por qué importa.** Porque es una de las primeras veces que alguien se pregunta por escrito por qué caen los imperios.
+### Ficha rápida
 : Título = *La maldición de Acad* o *de Agadé*
 : Lengua = Sumerio
 : Extensión = Unos 280 versos
 : Fecha = Compuesto probablemente en época de la III dinastía de Ur; la mayoría de las copias son de c. 1800 a. C.
 : Autor = Desconocido, quizá del entorno de Nippur
 : Protagonistas = Naram-Sin, Enlil e Inanna
-## En pocas palabras
-Inanna hace de Acad la ciudad más próspera del mundo. De pronto la abandona, porque Enlil no la aprueba. El rey Naram-Sin guarda luto siete años, espera un presagio favorable y no llega. Furioso, asalta el templo de Enlil. El dios envía a los gutis y el hambre. Los demás dioses maldicen Acad para siempre.
-# El relato
-## La ciudad feliz
-Los almacenes rebosan. Hay monos, elefantes y perros raros por las calles. Los barcos llegan cargados. Las abuelas dan buenos consejos y los niños están contentos.
+### Línea del tiempo
+> c. 2300 a. C. = Sargón funda el imperio de Acad.
+> c. 2250 – 2200 a. C. = Reina Naram-Sin, que reconstruye el Ekur de Nippur.
+> c. 2150 a. C. = Se hunde el imperio.
+> Siglo XXI a. C. = Se compone probablemente el poema, bajo los reyes de Ur.
+> c. 1800 a. C. = Lo copian los estudiantes.
+> 1983 = Jerrold Cooper publica la edición de referencia.
+## 1.2 Por qué importa
+Cuando se hunde algo muy grande, todos queremos saber de quién fue la culpa.
+Los historiadores hablan de sequías, de revueltas y de fronteras. Es largo y nadie queda contento. **El poeta encontró una explicación mucho mejor: el rey faltó al respeto a un templo.** Es injusta y es falsa, hasta donde sabemos. Funcionó durante siglos.
+# II. La historia contada
+## La historia contada
+!entrada Este es el poema contado entero y en orden, y después lo que ocurrió de verdad. Las dos cosas no coinciden, y ahí está la gracia.
+### El gran toro
+Enlil frunció el ceño, y [Kish](kish) murió como un toro. Frunció el ceño, y [Uruk](uruk) cayó al polvo como un buey grande.
+Entonces dio el reino a **Sargón**, rey de Acad, de sur a norte. E Inanna eligió Acad para poner su casa.
+### Una ciudad que no dormía
+La diosa se instaló como una recién casada que arregla su primer piso. No dormía, dice el poema. Quería que los almacenes estuvieran llenos. Que la gente comiera cosas buenas y bebiera cosas buenas. Que los que se habían bañado bailaran en los patios. **Que los conocidos se sentaran a cenar juntos.**
+Por las plazas andaban monos, elefantes, búfalos, perros de raza y ovejas de lana larga. El oro, la plata, el cobre y el lapislázuli se guardaban como si fueran grano. Las viejas daban buenos consejos. Los viejos hablaban bien. Los jóvenes eran fuertes, y los niños estaban contentos.
+En el puerto se oían flautas. Los extranjeros llegaban con sus regalos, y las puertas no se cerraban.
 !fig sumer-mapa-acad
-## El silencio
-Llega del Ekur una palabra que no se explica. Inanna se va y se lleva las armas. Ninurta, Utu, Enki y An retiran la corona, la elocuencia, la sabiduría. Naram-Sin lo entiende en sueños. Se viste de luto.
-## El asalto
-Pide permiso para reconstruir el [Ekur](ekur-el-templo-de-enlil-en-nippur) y los presagios dicen que no. Entonces moviliza a sus tropas y ataca el templo con hachas y picos. Los tesoros se van en barco, y con ellos el juicio de la ciudad.
-## El castigo
-Enlil hace bajar de las montañas a los [gutis](gutis). Los mensajeros dejan de viajar. No hay grano, ni pescado, ni aceite. Quien duerme en el tejado muere en el tejado.
-## La maldición
-Para salvar al resto del país, los dioses calman a Enlil y condenan a Acad: que crezca hierba en sus caminos, que su agua sea salada. El verso final alaba a Inanna por la destrucción de la ciudad.
-# Lo que ocurrió de verdad
-## Contraste
+### Lo que no cabía
+Reinaba **Naram-Sin**, nieto de Sargón. Salía a su trono como sale el sol. Su muralla tocaba el cielo como una montaña.
+Traían tanto que Inanna **ya no sabía dónde meterlo**. No tenía sitio para tantas ofrendas. Quiso hacerse un templo más grande.
+Ese es el momento. En los cuentos, cuando ya no cabe nada más, algo se rompe.
+### El silencio
+**Del Ekur llegó una palabra como un silencio.**
+El poeta no dice cuál. Enlil no había dado permiso, o había dicho que no, o no había dicho nada. Acad empezó a temblar. Inanna tuvo miedo y se fue de la ciudad **como una muchacha que deja su cuarto de soltera**. Se llevó las armas y se las dio al enemigo.
+### Los dioses recogen sus cosas
+No habían pasado cinco días, ni diez, y empezaron a pasar los demás.
+**[Ninurta](ninurta-el-dios-guerrero)** se llevó la corona y el trono. **[Utu](utu-shamash-dios-del-sol-y-la-justicia)** se llevó la elocuencia. **[Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria)** se llevó la sabiduría. **[An](an-anu-dios-del-cielo)** se llevó el miedo que daba la ciudad, y Enki arrancó del agua el poste donde estaba amarrada.
+Por fuera no había cambiado nada. Acad seguía en pie. Pero agachaba la cabeza como un dragoncillo enfermo.
+### Siete años con la cabeza entre las manos
+Naram-Sin lo vio en un sueño. Entendió que su reino no tendría un futuro agradable. **Lo guardó en el corazón, no se lo contó a nadie.**
+Se quitó la ropa de rey. Cubrió su carro con esteras de caña y quitó el toldo a su barco. Y se quedó así, como un luchador esperando su turno, con la cabeza entre las manos, siete años.
+¿Quién ha visto nunca a un rey con la cabeza entre las manos durante siete años?
+### El hígado del cabrito
+Se levantó y fue a preguntar si podía construir el templo.
+Se preguntaba mirando el hígado de un cabrito. **No decía nada del templo.** Volvió a preguntar, con otro cabrito. No decía nada del templo.
+Hay pocas cosas que saquen tanto de quicio como que no te contesten. Para cambiar lo que le tocaba, Naram-Sin quiso cambiar lo que Enlil había dicho.
+### Las hachas
+Llamó a sus tropas. Como un luchador que entra en el patio, **levantó el puño contra el [Ekur](ekur-el-templo-de-enlil-en-nippur)**.
+Puso escaleras contra la casa, como el que asalta una ciudad. Mandó fundir hachas grandes, afilar otras, poner palas en los cimientos. El templo se dobló **como un soldado muerto**.
+Le arrancó los canalones, y la lluvia se volvió al cielo. Le quitó el dintel de la puerta. En la Puerta del Grano cortó el grano, y se cortó en las manos del país. Golpeó con el pico la Puerta de la Paz, y se acabó la paz en todas partes.
+La gente vio el dormitorio, el cuarto que no conoce la luz del día. Las estatuas de los guardianes ardieron.
+### Los barcos salen del muelle
+Metieron el oro en sacos y la plata en cueros. El cobre se amontonó en el puerto como si fuera grano.
+Grandes barcos atracaron junto al templo de Enlil, se cargaron y salieron. **Al salir los barcos, salió también el juicio de Acad.**
+Es una frase para quedarse con ella. Volvía con más oro que nunca y con la cabeza vacía.
+### El pueblo que no conocía rienda
+Enlil miró hacia las montañas y mandó venir a los **[gutis](gutis)**.
+El poeta los odia, y se nota. Dice que tienen cabeza de persona, instinto de perro y cara de mono. Es propaganda contra un pueblo de verdad, del que apenas sabemos nada, y conviene leerla como tal.
+Bajaron en bandadas, como pájaros. **Nada se les escapaba.** El mensajero dejó de ir por los caminos. La barca del correo dejó de ir por el río. Los bandidos se sentaban en las puertas de las ciudades. Se plantaban huertos dentro de las murallas, porque fuera no se podía.
+### Medio litro de aceite
+Los campos no dieron grano. Los estanques no dieron peces. Las nubes no dieron lluvia.
+Con un siclo de plata, unos ocho gramos, se compraba **medio litro de aceite, medio litro de grano, media medida de lana**. En tiempos buenos daba para unos trescientos litros de cebada. El que dormía en la azotea moría en la azotea. El que dormía dentro no recibía entierro.
+La gente se golpeaba de hambre. Los perros iban en grupos por las calles vacías, y se comían a los que se encontraban solos. Se mezcló la sangre del traidor con la del honrado.
+### Siete días de tambores
+Las viejas que quedaron, los viejos que quedaron y el jefe de los cantores que quedó pusieron **siete tambores en círculo** y tocaron siete días y siete noches. Ay, mi ciudad. Ay, mi gente. Las chicas se arrancaban el pelo.
+Enlil se metió en su cuarto y se acostó sin cenar. Él también había perdido su casa.
+### La maldición
+Los demás dioses fueron a calmarlo. Le echaron agua fresca en el corazón y prometieron castigar solo a la culpable. Que se destruya la ciudad que destruyó tu ciudad.
+Y se volvieron hacia Acad. **Que el que conocía a alguien no lo reconozca. Que tu barro vuelva a su abismo, que tu grano vuelva a su surco.** Que tus ricos muerdan el cuero de sus puertas. Que el zorro arrastre la cola por tus ruinas. Que cante en tus puertas el pájaro de la tristeza. Que en el camino de los barcos crezca la hierba larga. Que el agua dulce te salga salada. Que quien diga «voy a dormir en Acad» no encuentre dónde.
+Salió el sol, y era así.
+**Alabada sea Inanna, porque Acad está destruida.**
+### Lo que pasó de verdad
+Ahora, los hechos.
+Naram-Sin fue el rey más poderoso de su familia. Venció una revuelta enorme y se proclamó dios, cosa que quizá no le perdonaron nunca. En Nippur no derribó el Ekur para robarlo. **Lo reconstruyó, y gastó una fortuna.** Los ladrillos llevan su nombre.
+Lo sucedió su hijo **Shar-kali-sharri**, que reinó unos veinticinco años y terminó la obra. El imperio se fue encogiendo, con guerras en todos los frentes. Después de él, una lista de reyes pregunta con guasa: **¿quién era rey? ¿Quién no era rey?**
+Acad siguió existiendo, más pequeña. Todavía se la nombra siglos más tarde. Lo que se cumplió de la maldición es muy curioso: es la única capital de la época que **nadie ha conseguido encontrar**.
+# III. Entenderlo
+## 3.1 El poema y las pruebas
 | El poema | Las pruebas |
 | Naram-Sin destruyó el Ekur | Los ladrillos y tablillas muestran que lo reconstruyó |
 | Acad cayó con él | Le sucedió su hijo Shar-kali-sharri, que reinó unos veinticinco años |
@@ -34,24 +96,38 @@ Para salvar al resto del país, los dioses calman a Enlil y condenan a Acad: que
 !caja ¿Hubo una sequía?
 Varios estudios han detectado un periodo seco en torno al 2200 a. C. en el norte de Mesopotamia y otras regiones. Algunos ven en el hambre del poema un recuerdo de aquello. **Otros especialistas** advierten de que las fechas no encajan con precisión y de que el sur, con riego, sufrió de otra manera. Es un debate abierto.
 !fin
-## Por qué contarlo así
+!nota Las pruebas no aclaran de dónde salió la historia. Pudo ayudar que, para rehacer un templo, primero hubiera que derribar el viejo.
+## 3.2 Por qué contarlo así
 El poema viene de Nippur o le interesa mucho. Su lección es clara: ningún rey, ni siquiera uno que se hizo llamar dios, está por encima de Enlil. A los reyes de Ur, que reconstruyeron el Ekur, les favorecía.
-# Cierre
-## Mito y realidad
+## 3.3 El otro culpable
+**En pocas palabras.** El primero que calla es Enlil.
+Leído con atención, el poema es más incómodo de lo que parece. Los dioses se marchan **antes** de que el rey haga nada malo. Nadie le explica por qué. Pregunta y no le responden. El castigo viene después, y es justo. Lo de antes no se entiende, y el poeta no lo esconde.
+# IV. Lo que queda de él
+## 4.1 La mala fama de Naram-Sin
+**En pocas palabras.** Un gran rey convertido en ejemplo de lo que no hay que hacer.
+Otra leyenda posterior lo presenta desobedeciendo a los adivinos y perdiendo tres ejércitos. Su abuelo Sargón se quedó con la fama buena.
+## 4.2 Mito y realidad
 - **«Es una crónica de la caída de Acad.»** Es literatura y teología escritas después.
 - **«Naram-Sin fue un rey desastroso.»** Fue el más poderoso de su dinastía. La mala fama es posterior.
-## Lo que no sabemos
-- Qué recuerdo real hay detrás del sacrilegio.
-- Dónde estaba Acad.
-## Dónde verlo hoy
+- **«Los gutis destruyeron el imperio.»** Ayudaron. El imperio llevaba tiempo rompiéndose por dentro.
+## 4.3 Cómo lo sabemos
+Por más de cien tablillas y fragmentos, casi todos de escuela. Unas pocas copias son de la época de los reyes de Ur, y por eso sabemos que el poema es anterior al 2000 a. C.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que Naram-Sin reconstruyó el Ekur | Que el poema se compuso bajo los reyes de Ur | Qué recuerdo real hay detrás del sacrilegio |
+| Que Acad sobrevivió a Naram-Sin | Que se escribió en Nippur o para Nippur | Dónde estaba Acad |
+| Que hubo malos tiempos al final del imperio | Que la sequía influyó | Cuánto |
+## 4.4 Dónde verlo hoy
 - **Museo del Louvre, París:** la estela de la victoria de Naram-Sin.
 - **Penn Museum, Filadelfia:** tablillas del poema.
-## Glosario
+# V. Apéndices
+## 5.1 Glosario
 - **Gutis:** pueblo de los montes Zagros.
 - **Presagio:** señal que se interpreta como mensaje divino.
-## Documentos relacionados
+- **Dintel:** pieza horizontal que cierra por arriba una puerta.
+## 5.2 Para seguir leyendo
 [Ekur](ekur-el-templo-de-enlil-en-nippur) · [Enlil](enlil-senor-del-viento) · [Nippur](nippur) · [Religión sumeria](religion-sumeria) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 5.3 Fuentes
 **Consultadas para este documento**
 - *La maldición de Agadé* (2.1.5). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 - Stone, A. «Enlil/Ellil (god)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.

@@ -1,0 +1,162 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Está sentado en su fiesta, con la copa llena. Entonces habla su maza: en las montañas ha nacido algo que no le teme. Así empieza la aventura de Ninurta.</p>
+<p>Si nunca has oído hablar de él, basta con cuatro ideas:</p>
+<ul><li><b>Qué es.</b> Un <b>poema sumerio</b> de más de setecientos versos, uno de los más largos.</li><li><b>De qué trata.</b> De la guerra de un dios joven contra un monstruo de piedra, y de lo que hizo después de ganarla.</li><li><b>Quién sale.</b> <b><a href="#doc-ninurta-el-dios-guerrero">Ninurta</a></b>, su maza parlante <b>Sharur</b> y el <b>Asag</b>.</li><li><b>Por qué importa.</b> Porque junta una historia de monstruos con una explicación del mundo: por qué crece el río y por qué unas piedras valen más que otras.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Título antiguo</dt><dd><i>Lugal-e</i>, «¡Oh, rey!», por su primera palabra</dd><dt>Lengua</dt><dd>Sumerio; en el I milenio a. C. circuló con traducción acadia</dd><dt>Extensión</dt><dd>Más de 700 versos</dd><dt>Copias</dt><dd>Desde c. 1800 a. C.</dd><dt>Autor</dt><dd>Desconocido</dd><dt>Protagonistas</dt><dd>Ninurta, la maza Sharur y el Asag</dd><dt>Tema</dt><dd>El orden vence al desorden y lo hace útil</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 2120 a. C.</b>Gudea de Lagash encarga sus estatuas de diorita.</li><li><b>Finales del III milenio a. C.</b>Época en que se suele situar la composición.</li><li><b>c. 1800 a. C.</b>Lo copian los estudiantes de Nippur.</li><li><b>I milenio a. C.</b>Circula con traducción al acadio, línea por línea.</li><li><b>1983</b>J. J. A. van Dijk publica la edición de referencia.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>En la llanura de Sumer no hay piedras. Un niño podía crecer sin ver ninguna que no fuera un regalo o una herramienta. Todas venían de un sitio lejano y peligroso, y cada una hacía una cosa distinta. Una cortaba. Otra brillaba. Otra se deshacía.</p>
+<p><b>¿Por qué?</b> El poema contesta a esa pregunta de crío con setecientos versos de guerra. Es, a la vez, una película de acción y un libro de geología.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Este es el poema contado entero y en orden, sin saltarse el juicio de las piedras, que casi siempre se resume. Al final, qué fue de él.</p>
+<h3 id="oh-rey">Oh, rey</h3>
+<p><i>Lugal</i>, «rey», es la primera palabra, y por ella se conocía el poema. ¡Oh, rey! Tormenta de brillo terrible. Ninurta, el de la fuerza.</p>
+<p>Los primeros versos son un retrato a gritos: dragón con garras de león, rayo contra los rebeldes, el que con la diadema en la frente ilumina como un arcoíris.</p>
+<p>Y de golpe, silencio. <b>El héroe está sentado, bebiendo.</b> Es su fiesta. Compite con An y Enlil a ver quién bebe más. Su esposa, <b>Bau</b>, le presenta las peticiones de la gente. Él firma destinos, contento.</p>
+<h3 id="la-maza-que-hablaba">La maza que hablaba</h3>
+<p>Entonces su arma levantó la vista y le habló.</p>
+<p><b>Sharur</b> significa «la que aplasta a miles». Volaba, lo veía todo y hablaba cuando tenía algo que decir. Señor, tú que te sientas a gusto, escucha. El Cielo fecundó a la Tierra verde, y ha nacido uno que no tiene miedo. <b>El Asag.</b> No ha tenido nodriza. No ha conocido padre. Se crio solo, mamando fuerza.</p>
+<p>Se ha juntado con la montaña y ha tenido hijos. Son piedras. La piedra <i>u</i>, la diorita, el pedernal, el alabastro. Han elegido rey, y es él. Atacan las ciudades de la llanura. <b>Dicta sentencias como tú.</b> Pregunta cómo quitarte lo tuyo.</p>
+<p>¿Quién podrá con él? No le hace nada el hacha, no le entra la lanza.</p>
+<h3 id="no-vayas">No vayas</h3>
+<p>Ninurta se dio una palmada en el muslo. Se levantó, y al levantarse se puso oscuro el cielo.</p>
+<p>Fue. En el camino iba arrasando lo que encontraba, amigos y enemigos. Secó el agua. Quemó los cañaverales.</p>
+<p>Sharur, que había dado la alarma, vio de cerca al monstruo y cambió de opinión. Se abrazó a su dueño. <b>Señor, no vayas.</b> Has matado ya a muchos: al dragón, a la serpiente de siete cabezas, al bisonte, al carnero de seis cabezas. Este no es como ellos. Es una llaga que huele. No sigas.</p>
+<p>Ninurta le dio las gracias y siguió. Cualquiera que haya tenido un amigo sensato conoce la escena.</p>
+<h3 id="el-asag-se-mueve">El Asag se mueve</h3>
+<p>El monstruo arrancó el cielo de su sitio y lo cogió con la mano, como una porra.</p>
+<p>Se arrastraba por el suelo como una serpiente. Se desplomaba sobre él como una pared. Hacía un ruido que no se podía aguantar. Secó el agua, arrancó los árboles, le abrió heridas a la tierra. Ardían los cañaverales. El cielo se puso rojo como lana teñida, y <b>el día se convirtió en pez negra</b>.</p>
+<p>Ninurta retrocedió.</p>
+<p>En casa, An se sentó con la cabeza gacha. Los dioses se pegaban a las paredes como ratones. Arrullaban como palomas asustadas. ¿Dónde se ha metido Ninurta?</p>
+<h3 id="el-recado-de-enlil">El recado de Enlil</h3>
+<p>Sharur voló a Nippur a contárselo a <b><a href="#doc-enlil-senor-del-viento">Enlil</a></b>. No venía a pedir tropas. Venía a pedir consejo.</p>
+<p>El padre abrazó a la maza y mandó un mensaje. Hijo mío, a quien no he negado nada. Aguanta. <b>Cógelo por el hombro y atraviésale el hígado.</b> Tráelo a mi casa, y la gente hablará de ti.</p>
+<p>Cuando lo oyó, Ninurta abrió los brazos y se llenó de aire.</p>
+<h3 id="como-cebada-tostada">Como cebada tostada</h3>
+<p>Volvió al ataque con viento y agua. La tormenta asentó el polvo que lo ahogaba.</p>
+<p>Cayó sobre el Asag y lo rompió. <b>Lo aplastó como cebada tostada. Lo amontonó como ladrillos rotos.</b> Lo que había sido un rey se quedó en un montón. El sol se fue, y la noche encontró al héroe lavándose la sangre de la ropa en el río.</p>
+<p>Los dioses de las montañas vinieron a tocar el suelo con la nariz. Él dictó cómo se llamaría el muerto. Ya no será el Asag. Será <b>piedra</b>. Sus tripas serán el mundo de abajo.</p>
+<h3 id="cuando-el-agua-se-iba-al-monte">Cuando el agua se iba al monte</h3>
+<p>El poema podría haber acabado. Ahora empieza lo bueno.</p>
+<p>En aquellos días, cuenta, el agua buena de la tierra no llegaba a los campos. El agua fría que bajaba se perdía por la montaña. El Tigris no subía. <b>Nadie limpiaba los canales. Nadie sembraba. Había hambre</b>, y los dioses del país tenían que coger ellos mismos el pico y el capazo.</p>
+<p>Ninurta miró el montón de piedras. Hizo un muro con él, largo, alto, cerrando la montaña como una puerta.</p>
+<p>El agua que se perdía dejó de perderse. La juntó. La llevó al Tigris.</p>
+<h3 id="la-primera-crecida">La primera crecida</h3>
+<p>El Tigris pasó por los campos. Los surcos se llenaron de cebada. En los huertos hubo fruta. El grano se amontonó en los silos como colinas.</p>
+<p><b>Los reyes de la tierra, lejos, se alegraron. No entendían qué había pasado.</b></p>
+<figure class="ia" id="sumer-02" data-diseno="08 B · Paisajes · aéreo" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: El territorio de Sumer desde el aire"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-02-1600.webp" srcset="img/civ/sumer/sumer-02-640.webp 640w, img/civ/sumer/sumer-02-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="El territorio de Sumer desde el aire. Vista aérea de la llanura aluvial: ciudades, canales, campos y marismas hasta el golfo."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="El territorio de Sumer desde el aire"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-02-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>El territorio de Sumer desde el aire</b>. La llanura regada de Sumer, lo que el poema quiere explicar.<span class="ia-fu">Fuentes: Adams, Heartland of Cities (1981); prospecciones de Ur, Uruk y Eridu.</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="una-madre-en-la-montana">Una madre en la montaña</h3>
+<p>Su madre, <b>Ninmah</b>, lo echaba de menos. No podía dormir. Se cubrió con una piel de oveja y subió a la montaña por la que nadie subía.</p>
+<p>Mi hijo no viene a verme, había dicho. Pues iré yo.</p>
+<p>Él la vio llegar, y se le quitó de la cara el gesto de la guerra. Señora, ya que has venido hasta este sitio terrible, ya que no te apartaste de mí cuando la batalla me rodeaba, este montón que he levantado es tuyo. Que se llame <b>Hursag</b>, la montaña. Y tú, <b><a href="#doc-ninhursag-la-diosa-madre">Ninhursag</a></b>, la señora de la montaña.</p>
+<p>Le regaló también lo que habría en ella: hierbas olorosas, miel, cedros, cabras, oro y plata.</p>
+<h3 id="el-juicio-de-las-piedras">El juicio de las piedras</h3>
+<p>Y se sentó a juzgar a los prisioneros. Son casi doscientos versos, y va una por una. Cada castigo es un oficio.</p>
+<table class="sm-tab"><thead><tr><th>Piedra</th><th>Qué hizo</th><th>Su destino</th></tr></thead><tbody><tr><td>El esmeril</td><td>Se lanzó contra él y quiso atraparlo</td><td>Gastarse puliendo a otras; perforará la cornalina</td></tr><tr><td>La <i>shu</i> y la <i>gasura</i></td><td>Lo embistieron como toros</td><td>El orfebre hará moldes con ellas</td></tr><tr><td>La diorita</td><td>Cambió de bando y lo alabó</td><td>Será estatua en el templo</td></tr><tr><td>La hematites</td><td>No se le enfrentó</td><td>Valdrá como oro y será peso justo</td></tr><tr><td>El alabastro</td><td>Se rindió y se echó al suelo</td><td>Guardará el sello del tesoro</td></tr><tr><td>El lapislázuli y la cornalina</td><td>Lo apoyaron</td><td>Llevarán oro y plata</td></tr><tr><td>El pedernal</td><td>Fue falso con él</td><td>Se partirá en láminas; un cuerno lo golpeará</td></tr><tr><td>Otras, casi sin nombre</td><td>Se rieron de él</td><td>Nadie las querrá</td></tr></tbody></table>
+<p>Un orfebre que oyera esto se reconocía. Sabía que el esmeril se gasta y que el pedernal salta si le das con un asta de ciervo. <b>El poema le decía por qué: es su condena.</b></p>
+<h3 id="la-piedra-leal">La piedra leal</h3>
+<p>A la diorita le habló de una manera especial.</p>
+<p>Cuando un rey quiera que su nombre viva para siempre y mande hacer su estatua, tú serás la piedra. Vendrás de <b>Magan</b>, de lejos. Estarás en mi templo, el Eninnu, y ante ti se derramará agua.</p>
+<p>Hacia el 2120 a. C., <b><a href="#doc-gudea-de-lagash">Gudea</a></b> hizo exactamente eso. Trajo diorita de Magan, mandó tallar sus estatuas y las puso en el Eninnu. En una lo explica: esta estatua no es de plata ni de lapislázuli, ni de cobre ni de estaño. <b>Es de diorita.</b></p>
+<p>¿El poema copió a Gudea? ¿Gudea copió el poema? No es fácil que sea casualidad.</p>
+<figure class="ia med" id="foto-gudea-b" style="--ar:0.7500"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Gudea, «el arquitecto del plano» (estatua B)"><div class="ia-m"><img src="img/fotos/gudea-estatua-b-louvre-ao2.jpg" width="825" height="1100" loading="lazy" decoding="async" alt="Gudea, «el arquitecto del plano» (estatua B)"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Gudea, «el arquitecto del plano» (estatua B)"><div class="ia-m"><img src="img/fotos/gudea-estatua-b-louvre-ao2.jpg" width="825" height="1100" loading="lazy" decoding="async" alt="Gudea, «el arquitecto del plano» (estatua B)"></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Gudea, «el arquitecto del plano» (estatua B)</b>. Gudea, tallado en diorita para el Eninnu, el mismo destino que el poema da a esa piedra.<span class="ia-av ia-av-no">Fotografía real. Tangopaso · Wikimedia Commons, dominio público.</span></figcaption></figure>
+<h3 id="la-vuelta-en-barco">La vuelta en barco</h3>
+<p>Acabado el juicio, Ninurta bajó de la montaña. Cruzó el desierto entre la gente que lo aclamaba y llegó a su barca.</p>
+<p>Los barqueros le cantaron. ¿Qué dios se te puede comparar? Los dioses salieron a recibirlo y tocaron el suelo con la nariz.</p>
+<p>Enlil lo bendijo. Montaña que nadie ha subido, rey de la batalla. Has vencido al Asag. <b>Que tu reinado no acabe nunca.</b></p>
+<h3 id="la-que-lo-apunto">La que lo apuntó</h3>
+<p>Los últimos versos van a otra persona.</p>
+<p>Ninurta entregó a <b><a href="#doc-nisaba-diosa-de-la-escritura">Nisaba</a></b> el grano y la tablilla. Ella, la de la palabra buena, la que lo sabe todo, puso por escrito la historia.</p>
+<p>Es un detalle bonito. El que gana las guerras se lleva el poema. Pero quien lo escribe se guarda la última línea.</p>
+<h3 id="mil-quinientos-anos-de-deberes">Mil quinientos años de deberes</h3>
+<p>Los estudiantes lo copiaron en Nippur hacia el 1800 a. C. Cuando el sumerio ya no lo hablaba nadie, se le añadió debajo de cada verso su traducción al acadio. Así siguió pasando de mano en mano hasta la biblioteca del rey <b>Asurbanipal</b>, en el siglo VII a. C., y aún después.</p>
+<p>Se conocen unas doscientas tablillas y fragmentos. En el siglo XX, con los trozos repartidos por medio mundo, hubo que volver a juntar la montaña.</p>
+</section>
+<section class="hoja" data-blk="III. Entenderlo">
+<span class="hb">III. Entenderlo</span>
+<h2 id="3-1-el-monstruo">3.1 El monstruo</h2>
+<p><b>En pocas palabras.</b> Nadie lo describe bien, y es a propósito.</p>
+<p>Es hijo del cielo y de la tierra, tiene hijos de piedra, huele mal y no le entran las lanzas. <i>Asag</i> es también el nombre de un demonio que trae la enfermedad. No se conoce ninguna imagen segura.</p>
+<h2 id="3-2-el-agua">3.2 El agua</h2>
+<p><b>En pocas palabras.</b> El poema explica la crecida del Tigris.</p>
+<p>Cada primavera, la nieve de los montes se derretía y el río subía. De eso dependía la cosecha. Que la montaña soltara el agua en el momento justo parecía obra de alguien. <b>Era el muro de Ninurta.</b></p>
+<h2 id="3-3-que-puede-significar">3.3 Qué puede significar</h2>
+<div class="box"><h4>Lecturas</h4>
+<p><b>Un mapa del mundo.</b> La llanura no tiene piedra. Todo lo duro y valioso viene de unas montañas peligrosas, y el poema lo convierte en botín.</p>
+<p><b>Una alusión política.</b> El poema coloca la diorita en el Eninnu, el templo de Gudea, y sus estatuas son de esa piedra. Algunos sitúan por eso la obra en su época o poco después. Es una hipótesis.</p>
+<p><b>Una explicación del riego.</b> El orden del agua es una victoria que hay que mantener.</p>
+</div>
+</section>
+<section class="hoja" data-blk="IV. Lo que queda de él">
+<span class="hb">IV. Lo que queda de él</span>
+<h2 id="4-1-lo-que-vino-despues">4.1 Lo que vino después</h2>
+<p>El héroe que duda, pierde, recibe un mensaje de su padre y vuelve a ganar sigue siendo la estructura de medio cine. En Babilonia, Marduk hizo algo parecido con Tiamat: la venció, la partió y fabricó el mundo con los trozos.</p>
+<h2 id="4-2-mito-y-realidad">4.2 Mito y realidad</h2>
+<ul><li><b>«El Asag es un volcán.»</b> Se ha dicho por el fuego y las piedras. El texto no permite afirmarlo.</li><li><b>«Cuenta una guerra real contra los montañeses.»</b> Puede reflejar el miedo a los pueblos del Zagros, pero no narra una campaña concreta.</li></ul>
+<h2 id="4-3-como-lo-sabemos">4.3 Cómo lo sabemos</h2>
+<p>Por unas doscientas tablillas, casi todas de escuela, y por las copias bilingües asirias y babilónicas.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que Ninurta vence al Asag y desvía el agua al Tigris</td><td>Que explica la crecida anual</td><td>Qué piedras son muchas de las que nombra</td></tr><tr><td>Que la diorita se destina al Eninnu</td><td>Que alude a las estatuas de Gudea</td><td>Cuándo se compuso</td></tr><tr><td>Que se copió durante más de mil años</td><td>Que se cantaba en fiestas de Ninurta</td><td>Cómo imaginaban al Asag</td></tr></tbody></table>
+<h2 id="4-4-donde-verlo-hoy">4.4 Dónde verlo hoy</h2>
+<ul><li><b>Penn Museum, Filadelfia, y Museos Arqueológicos de Estambul.</b> Tablillas de Nippur con partes del poema.</li><li><b>Museo del Louvre, París.</b> Las estatuas de Gudea en diorita.</li></ul>
+</section>
+<section class="hoja" data-blk="V. Apéndices">
+<span class="hb">V. Apéndices</span>
+<h2 id="5-1-glosario">5.1 Glosario</h2>
+<ul><li><b>Asag:</b> monstruo de las montañas; también, un demonio de la enfermedad.</li><li><b>Diorita:</b> piedra oscura y muy dura, traída del golfo Pérsico.</li><li><b>Hematites:</b> mineral de hierro, denso, usado para pesas.</li><li><b>Esmeril:</b> piedra muy dura que se usa en polvo para pulir.</li><li><b>Magan:</b> país del cobre y la diorita, en el actual Omán.</li><li><b>Pedernal:</b> piedra que salta en láminas cortantes.</li></ul>
+<h2 id="5-2-para-seguir-leyendo">5.2 Para seguir leyendo</h2>
+<p><a href="#doc-ninurta-el-dios-guerrero">Ninurta</a> · <a href="#doc-ninhursag-la-diosa-madre">Ninhursag</a> · <a href="#doc-gudea-de-lagash">Gudea</a> · <a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="5-3-fuentes">5.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Las hazañas de Ninurta</i> (1.6.2). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés, «Ninurta», para el título y las interpretaciones.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Van Dijk, J. J. A. <i>Lugal ud me-lám-bi nir-gál</i>, 1983.</li><li>Black, J. y Green, A. <i>Gods, Demons and Symbols of Ancient Mesopotamia</i>, 1992.</li></ul>
+</section>

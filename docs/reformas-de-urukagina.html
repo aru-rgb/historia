@@ -1,0 +1,175 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Desde tiempos remotos, dice el texto, las cosas andaban así: un jefe se llevaba las barcas, otro los asnos, y enterrar a un padre costaba una fortuna en pan y cerveza. Alguien lo escribió en un cono de barro. Es la denuncia de abusos más antigua que conservamos, y la firmó un rey.</p>
+<p>Para entenderlo basta con cuatro ideas:</p>
+<ul><li><b>Dónde.</b> En <b><a href="#doc-lagash">Lagash</a></b>, un pequeño estado del sur del actual Irak. Los textos aparecieron en su ciudad principal, <a href="#doc-girsu">Girsu</a>.</li><li><b>Cuándo.</b> Hacia el 2350 a. C., pocos años antes de que la ciudad fuera saqueada.</li><li><b>Qué es.</b> Un texto oficial, repetido en varios conos, que compara cómo eran las cosas «antes» y cómo son «ahora».</li><li><b>Por qué importa.</b> Porque es la primera vez que alguien escribe que el poderoso no puede hacer lo que quiera con el débil.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Fecha</dt><dd>c. 2350 a. C.</dd><dt>Lugar</dt><dd>Estado de Lagash; los textos se hallaron en Girsu</dd><dt>Promotor</dt><dd>Urukagina, también leído Uruinimgina o Irikagina</dd><dt>Forma</dt><dd>Conos, vasijas y una tablilla ovalada</dd><dt>Versiones</dt><dd>Al menos cinco, en unos catorce ejemplares fragmentarios</dd><dt>Temas</dt><dd>Tasas, entierros, tierras de los dioses, deudas, protección de los débiles</dd><dt>Naturaleza</dt><dd>Inscripción real, no código de leyes</dd><dt>Aplicación</dt><dd>Solo comprobada en parte</dd></dl></div>
+<p class="nota">Este documento analiza el texto. La vida del rey está en <a href="#doc-urukagina">Urukagina</a>.</p>
+<figure class="ia " id="foto-cono-urukagina" style="--ar:1.3205"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: El texto de las reformas, copiado de un cono de arcilla"><div class="ia-m"><img src="img/fotos/cono-de-urukagina-copia.jpg" width="1100" height="833" loading="lazy" decoding="async" alt="El texto de las reformas, copiado de un cono de arcilla"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="El texto de las reformas, copiado de un cono de arcilla"><div class="ia-m"><img src="img/fotos/cono-de-urukagina-copia.jpg" width="1100" height="833" loading="lazy" decoding="async" alt="El texto de las reformas, copiado de un cono de arcilla"></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>El texto de las reformas, copiado de un cono de arcilla</b>. Copia de un cono con las reformas de Urukagina, publicada por el equipo de Ernest de Sarzec. El texto da la vuelta a la superficie del cono. Original en el Museo del Louvre, AO 3149.<span class="ia-av ia-av-no">Dibujo de la publicación de la excavación. Ernest de Sarzec · Wikimedia Commons, dominio público.</span></figcaption></figure>
+<h3 id="paso-a-paso">Paso a paso</h3>
+<ol class="lt"><li><b>c. 2400 a. C.</b>Enmetena proclama una liberación de deudas.</li><li><b>c. 2355 a. C.</b>Gobierna Lugalanda, el antecesor.</li><li><b>c. 2350 a. C.</b>Urukagina llega al poder y publica sus medidas.</li><li><b>c. 2340 a. C.</b>Lugalzagesi saquea Lagash.</li><li><b>1877 – 1900</b>Los conos salen a la luz en Tello, la antigua Girsu.</li><li><b>2025</b>Se publican tres fragmentos nuevos.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Los reyes antiguos escribían para los dioses y sobre sí mismos. De la gente corriente no se acordaban nunca.</p>
+<p>En estos conos salen un barquero, un pastor, una madre con un huerto, un hombre con un burro, un muerto al que hay que enterrar. <b>Es la primera vez que la vida de cada día entra en un texto oficial.</b> Y entra porque algo va mal.</p>
+<p>Además, <b>se puede comprobar</b>. Se conservan las cuentas de las oficinas de aquel mismo rey. Con ellas, cuatro mil años después, se le puede preguntar si cumplió.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de las reformas contada entera y en orden, desde los abusos que las provocaron hasta lo que se ha descubierto en los últimos años. Los abusos los cuenta el rey que se presentaba como la solución, así que conviene escucharlo con interés y con cuidado.</p>
+<h3 id="un-pais-sin-monedas">Un país sin monedas</h3>
+<p>En Lagash no había monedas ni sueldos. Había grandes casas: la del gobernante, la de su esposa, la de sus hijos y las de los dioses. Cada una tenía campos, barcas, rebaños y talleres.</p>
+<p>La gente trabajaba para una de ellas y a cambio recibía cebada, lana y aceite, o un trozo de tierra. Era una manera de vivir segura mientras la casa fuera justa.</p>
+<p>Entre el trabajador y la casa había gente en medio. Un jefe de barqueros. Un jefe de pastores. Un inspector. Y donde hay alguien en medio, siempre hay alguien que se queda algo.</p>
+<h3 id="las-cebollas-del-gobernante">Las cebollas del gobernante</h3>
+<p>Con el tiempo, los límites entre unas casas y otras se habían borrado.</p>
+<p>Los campos de <b><a href="#doc-ningirsu-dios-de-lagash">Ningirsu</a></b>, el dios de la ciudad, eran los mejores. El gobernante los administraba en su nombre. Según el texto, los bueyes de los templos labraban los huertos de cebollas y pepinos del gobernante, y esos huertos estaban en la mejor tierra de los dioses.</p>
+<p>Nadie había robado nada de golpe. Había sido una cebolla detrás de otra.</p>
+<h3 id="una-red-desde-la-frontera-hasta-el-mar">Una red desde la frontera hasta el mar</h3>
+<p>El texto describe una cadena de gente con derecho a cobrar. Por el ganado. Por la pesca. Por un divorcio. Por un funeral. Desde la frontera hasta el mar, dice, había inspectores.</p>
+<p>Quien no podía pagar pedía prestado. Quien no podía devolver el préstamo acababa trabajando para otro, o entregando a un hijo.</p>
+<p>Es la parte que mejor se entiende. No hace falta saber sumerio para saber lo que es una ventanilla detrás de otra.</p>
+<h3 id="la-palabra-de-enmetena">La palabra de Enmetena</h3>
+<p>La idea de poner remedio no era nueva.</p>
+<p>Hacia el 2400 a. C., medio siglo antes, otro gobernante de Lagash, <b><a href="#doc-entemena">Enmetena</a></b>, había anunciado una <b><i>amargi</b></i>. La palabra quiere decir «vuelta a la madre». Se usaba cuando alguien que servía en casa ajena por una deuda quedaba libre y volvía a la suya. Es una de las primeras palabras escritas que podemos traducir por libertad, y significa irse a casa.</p>
+<p>Los buenos reyes lo hacían de vez en cuando. Era como apretar el botón de volver a empezar.</p>
+<h3 id="llega-un-hombre-nuevo">Llega un hombre nuevo</h3>
+<p>Hacia el 2350 a. C. gobernaba <b><a href="#doc-lugalanda">Lugalanda</a></b>, y de pronto gobernó <b><a href="#doc-urukagina">Urukagina</a></b>.</p>
+<p>No dijo de quién era hijo. No venía de la familia de los reyes. Contó que Ningirsu lo había tomado de la mano entre la multitud.</p>
+<p>Un rey nuevo sin apellido necesita una buena razón. La suya fue esta: antes, las cosas estaban mal.</p>
+<h3 id="antes">Antes</h3>
+<p>Y las enumeró. El texto va de una en una, sin adjetivos, como quien lee una lista de cargos.</p>
+<p>El jefe de los barqueros se quedaba con las barcas. El de los pastores, con los asnos y las ovejas. El de las pesquerías, con la pesca. A los pastores se les pedía plata en lugar de una oveja blanca. El administrador de un templo entraba en el huerto de una madre pobre, cortaba los árboles y se llevaba la fruta.</p>
+<p>A los trabajadores más bajos se los llevaban a cavar canales y no les daban agua para beber, ni agua para el burro.</p>
+<p>Si enterrabas a tu padre, el que se ocupaba del entierro se llevaba siete jarras de cerveza y 420 panes. Si te divorciabas, el gobernante cobraba, y su visir también.</p>
+<p>Desde tiempos remotos, dice, desde que la semilla brotó, había sido así.</p>
+<h3 id="ahora">Ahora</h3>
+<p>Entonces Ningirsu dio la realeza a Urukagina, y todo cambia de tono. Lo que antes se cogía, ahora se aparta.</p>
+<p>Se apartó a los jefes de las barcas, de los rebaños y de la pesca. Se apartó a los inspectores. El del entierro se llevaría tres jarras y 80 panes. Nadie cobraría por un divorcio. Las tierras de la familia que mandaba pasaron a nombre de Ningirsu, de su esposa Baba y de su hijo Shulshagana.</p>
+<p>Y se abrieron las cárceles. Salieron los presos por deudas, por medir mal el grano, por robo y hasta por muerte.</p>
+<h3 id="no-quiero-venderlo">No quiero venderlo</h3>
+<p>Hay unas líneas que parecen una conversación.</p>
+<p>Un hombre humilde tiene un burro bueno. Su superior quiere comprárselo. Si me lo compras, págame lo que yo crea justo. Si no, no me pegues por eso. Y lo mismo si el poderoso quiere la casa de al lado.</p>
+<p>Hasta entonces, que sepamos, a nadie se le había ocurrido poner por escrito que alguien de abajo puede decir que no.</p>
+<h3 id="la-viuda-y-el-huerfano">La viuda y el huérfano</h3>
+<p>Al final, el rey hace un pacto con su dios. No entregará la viuda ni el huérfano al poderoso.</p>
+<p>No explica cómo. No hay una ley, ni un castigo, ni una oficina para reclamar. Pero convierte la protección del débil en una obligación del que manda. Ya no es un favor. Es algo que se le puede echar en cara.</p>
+<p>Esa frase la repetirán otros reyes durante siglos.</p>
+<h3 id="lo-que-dice-de-las-mujeres">Lo que dice de las mujeres</h3>
+<p>No todo el texto merece aplausos.</p>
+<p>Una de las versiones tiene unas líneas difíciles. Dice que las mujeres «de antes» tomaban dos hombres, y que eso se ha acabado. Dice también que a la que falte al respeto a un hombre se le aplastará la boca con un ladrillo.</p>
+<p>Se discute qué significa exactamente. Pero conviene no saltárselo. El mismo texto que protege a la viuda manda callar a la que contesta.</p>
+<h3 id="los-que-lo-leyeron">Los que lo leyeron</h3>
+<p>Se han encontrado unos catorce ejemplares rotos, de al menos cinco versiones distintas. No es que alguien lo escribiera un día inspirado. Se escribió, se cambió y se volvió a escribir.</p>
+<p>¿Quién lo leía? Casi nadie. Los conos se metían en los muros, y muy poca gente sabía leer. Es posible que se leyera en voz alta en alguna ceremonia, pero no lo sabemos. El primer lector al que iba dirigido era Ningirsu.</p>
+<h3 id="el-final-de-la-ciudad">El final de la ciudad</h3>
+<p>Mientras tanto, <a href="#doc-umma">Umma</a> atacaba. Su rey, <b><a href="#doc-lugalzagesi">Lugalzagesi</a></b>, estaba reuniendo todo el sur.</p>
+<p>Hay investigadores que leen las reformas a esa luz. Un país lleno de gente endeudada no tiene soldados. Perdonar deudas era también buscar brazos.</p>
+<p>Hacia el 2340 a. C., los santuarios de Lagash ardieron. El reinado había durado unos diez años. No sabemos qué quedó de las medidas. Quedaron los conos, dentro de los muros caídos.</p>
+<h3 id="los-conos-y-sus-lectores">Los conos y sus lectores</h3>
+<p>Salieron a partir de 1877, en las excavaciones francesas de Tello. Desde entonces, cada época ha leído en ellos lo que tenía en la cabeza.</p>
+<p>Hacia 1920, el jesuita <b>Anton Deimel</b> vio a un rey que devolvía la tierra a los templos. A mediados de siglo, unos lo creyeron un líder del pueblo, casi un revolucionario, y otros, una marioneta de los sacerdotes. En 1995, <b>Manuel Molina</b> lo situó ante la guerra y las deudas.</p>
+<p>Los conos no habían cambiado. Habían cambiado los que los leían.</p>
+<h3 id="la-comprobacion">La comprobación</h3>
+<p>En 2025 llegó la noticia más interesante en un siglo.</p>
+<p><b>Ingo Schrakamp</b> y <b>Gábor Zólyomi</b> compararon lo que dice el texto con las cuentas de las oficinas. Buscaron el cargo de <b><i>mashkim</b></i>, el inspector que según el rey había sido apartado. En las tablillas de antes aparece. En las suyas, ya no.</p>
+<p>No es la prueba de que todo se cumpliera. Pero es la prueba de que algo se cumplió. Y muy pocas promesas de hace cuatro mil años se pueden comprobar.</p>
+</section>
+<section class="hoja" data-blk="III. Entender las reformas">
+<span class="hb">III. Entender las reformas</span>
+<h2 id="3-1-medida-por-medida">3.1 Medida por medida</h2>
+<p><b>En pocas palabras.</b> Muchas cosas pequeñas y concretas, no un plan para cambiar la sociedad.</p>
+<table class="sm-tab"><thead><tr><th>Asunto</th><th>Lo que se denuncia</th><th>Lo que se ordena</th></tr></thead><tbody><tr><td>Barcas, asnos, ovejas, pesca</td><td>Los jefes se los quedaban</td><td>Se aparta a esos jefes</td></tr><tr><td>Ovejas y corderos</td><td>Se exigía plata en su lugar</td><td>Se retira a los cobradores</td></tr><tr><td>Entierro corriente</td><td>7 jarras de cerveza y 420 panes para el oficiante</td><td>3 jarras y 80 panes</td></tr><tr><td>Divorcio</td><td>Pago al gobernante y a su visir</td><td>Se suprime</td></tr><tr><td>Tierras de los dioses</td><td>En manos de la familia gobernante</td><td>A nombre de Ningirsu, Baba y Shulshagana</td></tr><tr><td>Venta forzada</td><td>El poderoso presionaba al débil</td><td>El dueño puede negarse sin que lo castiguen</td></tr><tr><td>Presos</td><td>Encerrados por deudas, medidas falsas, robo o muerte</td><td>Se vacían las cárceles</td></tr></tbody></table>
+<h2 id="3-2-leyes-propaganda-o-costumbre">3.2 ¿Leyes, propaganda o costumbre?</h2>
+<p><b>En pocas palabras.</b> No es un código. Se parece más a un discurso de toma de posesión con medidas dentro.</p>
+<div class="box"><h4>Cómo ha cambiado la lectura</h4>
+<p><b>Hacia 1920,</b> Anton Deimel vio a un rey que devolvía la tierra a los templos.</p>
+<p><b>A mediados del siglo XX,</b> unos lo creyeron líder del pueblo y otros, instrumento de los sacerdotes.</p>
+<p><b>Manuel Molina (1995)</b> lo situó ante la amenaza de Umma y el problema de las deudas.</p>
+<p><b>Los estudios de 2025</b> consideran «reformas» un nombre poco exacto. Hablan de reajuste y dan más peso a la justicia social y a la reciprocidad.</p>
+</div>
+<h2 id="3-3-las-lineas-sobre-las-mujeres">3.3 Las líneas sobre las mujeres</h2>
+<p><b>En pocas palabras.</b> No sirven para saber cómo vivían las sumerias.</p>
+<div class="box"><h4>Se discute: ¿una mujer con dos maridos?</h4>
+<p>Se ha entendido como prueba de que antes una mujer podía tener dos maridos. Otros piensan en segundas bodas, o en divorcios sin formalizar por no poder pagarlos. También se duda de una palabra que puede significar «crimen» o «servidumbre por deudas». No es una base segura para reconstruir nada.</p>
+</div>
+<h2 id="3-4-quien-aparece">3.4 Quién aparece</h2>
+<ul><li><b>El rey,</b> que habla en nombre de Ningirsu.</li><li><b>Los jefes</b> de los barqueros, de los pastores y de las pesquerías.</li><li><b>El oficiante de los entierros</b> y las mujeres que lloran a los muertos.</li><li><b>El inferior,</b> que no se atreve a decir que no a un vecino poderoso.</li><li><b>La madre pobre,</b> en cuyo huerto entra un administrador a llevarse la fruta.</li></ul>
+</section>
+<section class="hoja" data-blk="IV. Las consecuencias">
+<span class="hb">IV. Las consecuencias</span>
+<h2 id="4-1-se-cumplio">4.1 ¿Se cumplió?</h2>
+<p><b>En pocas palabras.</b> En parte. En unas cosas cambió el cartel. En otra, al menos, cambió de verdad.</p>
+<ul><li><b>Las tierras de los dioses.</b> La «casa de la mujer» pasó a llamarse «casa de Baba», pero la reina, <b>Shasha</b>, siguió dirigiéndola.</li><li><b>Los inspectores.</b> El cargo de <i>mashkim</i> desaparece de los archivos, como afirma el rey.</li><li><b>Lo demás.</b> No se puede comprobar.</li></ul>
+<h2 id="4-2-lo-que-dejo">4.2 Lo que dejó</h2>
+<p><b>En pocas palabras.</b> Una manera de presentarse ante el mundo.</p>
+<p>El rey que protege a la viuda y al huérfano aparecerá en <a href="#doc-gudea-de-lagash">Gudea</a>, en <a href="#doc-ur-nammu">Ur-Nammu</a> y en Hammurabi, y la misma fórmula resuena en la Biblia. No se puede trazar una línea directa desde estos conos. Sí decir que, hacia el 2350 a. C., alguien ya sabía que el poder debía justificarse.</p>
+<h2 id="4-3-mito-y-realidad">4.3 Mito y realidad</h2>
+<ul><li><b>«Es el primer código de leyes.»</b> No enumera delitos y penas de forma ordenada. El primero conservado es el de <a href="#doc-codigo-de-ur-nammu">Ur-Nammu</a>.</li><li><b>«Inventó la palabra libertad.»</b> Enmetena la usó antes.</li><li><b>«Bajó todos los impuestos.»</b> Eliminó o redujo cobros concretos. El sistema de raciones y trabajos siguió.</li><li><b>«Todo era propaganda.»</b> Al menos una medida dejó huella en los archivos.</li></ul>
+</section>
+<section class="hoja" data-blk="V. Cómo lo sabemos">
+<span class="hb">V. Cómo lo sabemos</span>
+<h2 id="5-1-las-pistas">5.1 Las pistas</h2>
+<p><b>En pocas palabras.</b> Lo que el rey dijo y lo que sus oficinas apuntaron.</p>
+<p>Los conos y la tablilla ovalada dan el discurso. El archivo de la casa de la reina, con sus cuentas de trabajadores y raciones, da la realidad de cada mes. Lo valioso es tener las dos cosas del mismo lugar y de los mismos años.</p>
+<h2 id="5-2-lo-seguro-y-lo-dudoso">5.2 Lo seguro y lo dudoso</h2>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que el texto es de Urukagina y tuvo varias versiones</td><td>Que buscaba apoyos ante la guerra</td><td>Si se leía en público</td></tr><tr><td>Que las tierras de la reina cambiaron de nombre</td><td>Que los inspectores desaparecieron por orden suya</td><td>Qué quedó después del saqueo</td></tr><tr><td>Que Enmetena ya había perdonado deudas</td><td>Que muchos beneficiados eran soldados</td><td>Qué significan las líneas sobre las mujeres</td></tr></tbody></table>
+<h2 id="5-3-donde-verlo-hoy">5.3 Dónde verlo hoy</h2>
+<ul><li><b>Museo del Louvre, París.</b> Conos AO 3278 y AO 3149.</li><li><b>Museos Arqueológicos de Estambul.</b> Tablilla ovalada (ES 1717).</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Amargi:</b> liberación de deudas o de servidumbre.</li><li><b>Casa de la mujer (<i>é-mí</i>):</b> gran propiedad dirigida por la esposa del gobernante.</li><li><b>Cono:</b> pieza de arcilla con texto, usada para conmemorar obras y decisiones.</li><li><b>Mashkim:</b> funcionario encargado de supervisar.</li><li><b>Visir:</b> el principal ayudante de un gobernante.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-sumer">Civilización sumeria</a> · <a href="#doc-urukagina">Urukagina</a> · <a href="#doc-primera-dinastia-de-lagash">Primera dinastía de Lagash</a> · <a href="#doc-girsu">Girsu</a> · <a href="#doc-codigo-de-ur-nammu">Código de Ur-Nammu</a> · <a href="#doc-lagash">Lagash</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Molina, M. «Las “Reformas” de Urukagina». Universidad de Murcia, 1995.</li><li>Maiocchi, M., Husain, F. y Rey, S. «Three New IriKAgina “Reform” Fragments from Girsu». <i>Archiv Orientální</i> 93, 2025, pp. 469-484.</li><li>Schrakamp, I. y Zólyomi, G. «Reevaluating the So-called “Reforms of Urukagina” (2)». <i>Altorientalische Forschungen</i> 52, 2025 (resumen).</li><li>Kunderewicz, C. «Reformy Urukaginy, władcy Lagasza». <i>Czasopismo Prawno-Historyczne</i> XVI, 1964.</li><li>Texto de las reformas: CDLI, P431154 (RIME 1.09.09.01).</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Deimel, A. Estudios sobre la economía del templo sumerio, 1920 y 1931.</li><li>Steinkeller, P. «Urukagina's Rise to Power», 2022.</li></ul>
+</section>

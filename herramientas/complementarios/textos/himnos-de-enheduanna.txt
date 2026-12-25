@@ -1,58 +1,137 @@
-resumen: Los poemas que llevan el nombre de la hija de Sargón: qué dicen, cómo nos llegaron y si pudo escribirlos ella.
+resumen: Los poemas que llevan el nombre de la hija de Sargón: quién fue, qué cuentan sus himnos uno por uno, cómo nos llegaron y si pudo escribirlos ella.
 relacionados: religion-sumeria enheduanna inanna-ishtar-diosa-del-amor-y-la-guerra nanna-sin-dios-de-la-luna ur sargon-de-acad
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada «Rey mío, se ha creado algo que nadie había creado antes.» La frase cierra una colección de himnos y va acompañada de un nombre: Enheduanna. Si es suya, es la primera firma de la literatura.
+Si nunca has oído hablar de ellos, basta con cuatro ideas:
+- **Qué son.** Un grupo de **poemas en sumerio** dedicados a dioses y a templos.
+- **Quién fue ella.** **Enheduanna**, hija del rey **Sargón de Acad** y gran sacerdotisa de la luna en **[Ur](ur)**.
+- **Cuándo vivió.** Hacia el 2300 a. C.
+- **Por qué importan.** Porque sería la primera persona de la que conservamos obras con su nombre. Nadie es anterior: ni Homero, ni la Biblia, ni ningún hombre.
+### Ficha rápida
 : Autora atribuida = Enheduanna, gran sacerdotisa de Nanna en Ur, c. 2300 a. C.
 : Lengua = Sumerio
 : Obras = *Himnos de los templos*, *La exaltación de Inanna*, *Inanna del gran corazón* y otras
 : Copias = De c. 1800 – 1700 a. C., unos quinientos años posteriores
 : Pruebas de que ella existió = Un disco de alabastro y varios sellos de su época
 : Autoría = Discutida
-## En pocas palabras
-Enheduanna fue hija de Sargón de Acad y sacerdotisa del dios luna en Ur. Varios poemas sumerios la nombran o hablan en su voz. En uno cuenta que un rebelde la expulsó de su templo y pide ayuda a Inanna. Las copias son muy posteriores, y por eso se discute si los compuso ella o si escribas de otra época le dieron su nombre.
-# La mujer
-## Un disco
+### Línea del tiempo
+> c. 2300 a. C. = Sargón la nombra gran sacerdotisa de Nanna en Ur.
+> c. 2250 a. C. = Revuelta contra Naram-Sin, en la que se suele situar su expulsión.
+> c. 1800 – 1700 a. C. = Los estudiantes copian los poemas que llevan su nombre.
+> 1927 = Leonard Woolley encuentra en Ur el disco con su retrato.
+> 1968 = William Hallo y J. J. A. van Dijk publican *La exaltación de Inanna*.
+## 1.2 Por qué importa
+Casi toda la literatura antigua es anónima. A nadie le parecía importante apuntar quién la había hecho.
+De repente, en medio de un poema, alguien dice **yo**. Yo soy Enheduanna. Me han echado de mi casa. Nadie me escucha. Aunque se discuta quién sujetaba la caña, esa voz está ahí, y no se parece a nada de lo que hay alrededor.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Enheduanna y de sus poemas contada entera y en orden. Lo que sabemos de su vida sale de unos pocos objetos y de los propios poemas. Lo segundo hay que tomarlo con cuidado, y se avisa.
+### La hija del conquistador
+**Sargón de Acad** había conquistado las ciudades de Sumer hacia el 2300 a. C. Venía del norte y hablaba otra lengua, el acadio. Mandar en el sur era una cosa. Que lo quisieran era otra.
+En Ur había un cargo muy antiguo y muy respetado: la **en**, la gran sacerdotisa del dios **[Nanna](nanna-sin-dios-de-la-luna)**, la luna. Era, en cierto modo, su esposa en la tierra.
+Sargón puso allí a su hija.
+### Un nombre para el cargo
+Dejó atrás su nombre de niña, y no lo conocemos. El nuevo era sumerio: ***en* – *hedu* – *anna***, más o menos «gran sacerdotisa, adorno del cielo».
+Vivía en el **Giparu**, una casa enorme pegada al templo, con sus patios, sus cocinas y las tumbas de las sacerdotisas anteriores. Tenía administrador, escriba y peluquero. Lo sabemos porque se han encontrado sus sellos, y en ellos presumen de jefa.
+### El disco
+En algún momento mandó hacer un disco de alabastro.
+En la parte de delante hay una fila de personas ante un altar. Un hombre desnudo vierte agua. Detrás, **una mujer más alta que los demás**, con un vestido de volantes y una especie de turbante, levanta la mano. Es ella. Es uno de los retratos más antiguos de una mujer con nombre.
+Por detrás dice quién es: esposa de Nanna, hija de Sargón, rey del mundo.
 !fig sumer-40
-En Ur apareció un disco de alabastro con una escena de ofrenda. La figura principal es una mujer con un vestido de volantes. Detrás, una inscripción la llama sacerdotisa de Nanna e hija de Sargón. También hay sellos de personas a su servicio, entre ellas un escriba y un peluquero.
-# Los poemas
-## La exaltación de Inanna
-Habla en primera persona. Un hombre, Lugal-ane, ha profanado el templo de An en Uruk y la ha echado del suyo. Le ha quitado la corona y le ha dado un puñal: «esto te queda bien». Pide a Nanna que actúe, y el dios calla. Entonces se dirige a [Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra) y proclama que ella es la más grande. La diosa la escucha.
-## Inanna del gran corazón
-Reúne todo lo que la diosa puede hacer: destruir, construir, consolar, asustar, cambiar a un hombre en mujer y a una mujer en hombre. Ni An ni Enlil deciden sin ella.
-## Los himnos de los templos
-Cuarenta y dos poemas breves, uno por templo, de Eridu a Eresh. Es un mapa religioso del país. Al final se dice que quien «trenzó la tablilla» fue Enheduanna.
+### Cuarenta y dos casas
+Una de sus tareas, según la tradición, fue juntar los templos de todo el país en una sola obra.
+Son **cuarenta y dos himnos** cortos, uno por templo. Empieza por [Eridu](eridu), la ciudad más antigua. Sigue por [Nippur](nippur), por Ur, por [Uruk](uruk). La casa de los siete rincones, con siete fuegos en la noche. Va a [Lagash](lagash) y a [Umma](umma), que se odiaban, y las pone una al lado de la otra. Sube hasta el norte, hasta Acad, la ciudad de su padre.
+Es un mapa. **Dice, templo a templo, que todo eso es un mismo país.** Al rey no podía venirle mejor. Termina en Eresh, la casa de [Nisaba](nisaba-diosa-de-la-escritura), la diosa de los que escriben.
 !fig sumer-mapa
-# El debate
-## ¿Los escribió ella?
+### Quien trenzó la tablilla
+Y al final, dos líneas. **La que trenzó esta tablilla fue Enheduanna. Rey mío, se ha creado algo que nadie había creado antes.**
+«Trenzar» es la palabra para componer. No dice inventar. Quizá reunió himnos que ya existían, los arregló y les dio un orden. Aun así, alguien estaba orgulloso de un libro.
+### La montaña que no se inclinó
+Otro poema que se le atribuye es una historia. **[Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra)** pasea por el mundo y todos se inclinan. Todos menos **Ebih**, una montaña verde, llena de árboles, leones y ciervos.
+La diosa va a pedir permiso a [An](an-anu-dios-del-cielo) para atacarla. No puedes con ella, le dice él. Es hermosa y da miedo hasta a los dioses.
+Inanna no contesta. Abre el arsenal, saca la tormenta y agarra a la montaña por el cuello **como quien arranca hierba**. La montaña se deshace. Cuando ha terminado, le habla. Por ser alta, por ser bonita, por vestirte de verde, por no agachar la cabeza.
+Ebih es la sierra de **Hamrin**, en el camino de Acad hacia el norte. Es probable que por debajo haya una guerra real.
+### La del gran corazón
+Otro himno intenta decir todo lo que es Inanna, y es una avalancha.
+Abrir caminos y cerrarlos. Destruir, construir, arrancar y plantar. **Convertir a un hombre en mujer y a una mujer en hombre.** Dar la corona, el trono y el cetro. La riqueza, la pérdida, la compasión, el terror. Es tuyo, Inanna. Es tuyo, Inanna.
+Los dioses se callan cuando ella habla. En la parte final asoma otra vez alguien que dice: soy Enheduanna, la gran sacerdotisa de Nanna. Casi todo lo que venía después está roto.
+### Me echaron
+La obra más famosa es ***La exaltación de Inanna***. Empieza con la diosa en plena tormenta. Señora de todos los poderes, luz resplandeciente. Los dioses huyen de ella como murciélagos.
+Hacia la mitad, el tono cambia.
+**Yo, Enheduanna, entré para ti en mi Giparu sagrado. Llevé el cesto de las ofrendas y canté con alegría.** Ahora me ponen comida de muerta, como si nunca hubiera vivido allí. Me acerqué a la luz y la luz me quemó. Me acerqué a la sombra y me tapó una tormenta. Mi boca de miel está llena de veneno.
+### Lugal-ane
+El culpable tiene nombre: **Lugal-ane**. Ha tomado el mando en Ur. Ha saqueado el templo de An. Entró como un compañero, dice ella, y se movía por envidia.
+Me echó por la ventana como a una golondrina. Me hizo andar entre los espinos de la montaña. Me quitó la corona de sacerdotisa. **Me dio un puñal. Esto te queda bien, me dijo.**
+Es un verso terrible, y nadie sabe del todo qué quiere decir. Muchos entienden que la invitaba a matarse.
+### El dios que no contesta
+Pidió ayuda a su dios, a Nanna, de quien era esposa. Llevaba toda la vida sirviéndole.
+**Mi Nanna no se ocupa de mí.** No ha dicho nada. Que lo diga o que no lo diga.
+Entonces cambió de destinatario. Se lo pidió a su hija. Y para convencerla le dijo lo que nadie había dicho: que ella, Inanna, está por encima de todos. Que se sepa que destruyes los países rebeldes. Que se sepa que eres alta como el cielo. Que se sepa.
+### Dar a luz a medianoche
+Al final cuenta cómo hizo el poema, y es el fragmento más extraordinario de todos.
+Amontoné las brasas y preparé el rito. Estaba lleno, demasiado lleno, y **lo he dado a luz para ti, señora. Lo que te dije a medianoche, que el cantor te lo repita al mediodía.**
+Quien escribió eso conocía muy bien ese momento.
+Y funcionó. La diosa aceptó la oración. Se vistió de belleza, como la luz de la luna. Todos la saludaron. Alabada sea.
+### Después de ella
+Los hechos encajan con una gran revuelta contra **Naram-Sin**, nieto de Sargón y sobrino de Enheduanna. En sus inscripciones aparece un rebelde de Ur con un nombre muy parecido. Naram-Sin ganó, y lo normal es que ella volviera a su puesto.
+Los reyes posteriores siguieron enviando a sus hijas al Giparu durante siglos. Sus tumbas estaban en la casa, y a algunas se les siguió llevando comida.
+### Los niños que la copiaban
+Quinientos años más tarde, hacia el 1800 a. C., en Nippur y en Ur, los aprendices de escriba copiaban *La exaltación*. Estaba entre las diez obras que estudiaban casi todos. Se han encontrado más de cien copias, llenas de faltas de principiante.
+En 1927, **Leonard Woolley** encontró en el Giparu el disco, roto en pedazos. En su informe la llamó sobre todo la hija de Sargón. **Tardaron cuarenta años más en llamarla autora.**
+# III. Los poemas
+## 3.1 Las obras que llevan su nombre
+| Obra | De qué trata | ¿Se la nombra? |
+| *Himnos de los templos* | Cuarenta y dos templos | Sí, al final |
+| *La exaltación de Inanna* | Su expulsión y su súplica | Sí, en primera persona |
+| *Inanna del gran corazón* | Los poderes de la diosa | Sí, en una parte rota |
+| *Inanna y Ebih* | La guerra contra una montaña | No; se le atribuye |
+| Himnos a Nanna | Su relación con el dios de Ur | En fragmentos |
+## 3.2 Lo que tienen de especial
+**En pocas palabras.** Hay alguien hablando de sí mismo.
+La primera persona, la queja, el enfado con un dios y la explicación de cómo se escribe son rarísimos en esa época.
+# IV. El debate
+## 4.1 ¿Los escribió ella?
 | A favor | En contra |
 | Los propios textos la nombran | Las copias son unos quinientos años posteriores |
 | Los escribas antiguos la consideraban autora | La lengua parece más reciente en algunos rasgos |
 | Conocía los hechos y los lugares que se cuentan | La colección incluye un himno a un templo de Shulgi, dos siglos posterior. El propio texto lo marca como añadido |
 **William Hallo y J. J. A. van Dijk** defendieron en 1968 que era la primera autora conocida. **Eleanor Robson** cree que los textos son demasiado tardíos y que los escribas usaron una figura admirada del pasado. **Sophus Helle**, su traductor reciente, considera que las obras importan igual: si no los escribió ella, los escribas quisieron que la primera autora de su tradición fuera una mujer.
 !nota Un punto intermedio es posible: poemas nacidos en su época y transformados después al copiarse. Hoy no se puede demostrar.
-# Cierre
-## Mito y realidad
+## 4.2 Entonces, ¿qué decimos?
+**En pocas palabras.** Que es la primera autora a la que se atribuyen obras.
+La mujer existió, y eso está probado. Los poemas existen. El hilo que los une son copias hechas quinientos años después por gente que no tenía ninguna duda.
+# V. Lo que queda de ellos
+## 5.1 Mito y realidad
 - **«Es la primera escritora de la historia, sin duda.»** Es la primera a la que una tradición atribuye obras. La duda existe y es razonable.
 - **«Su nombre propio era Enheduanna.»** Es un nombre de cargo. El suyo de nacimiento no se conoce.
-## Lo que no sabemos
-- Quién era Lugal-ane. Se lo ha relacionado con la revuelta contra Naram-Sin, su sobrino.
-- Qué parte del texto es antigua.
-## Dónde verlo hoy
+- **«Lo ocultaron por ser mujer.»** Se tardó en reconocerla, y es justo preguntarse por qué. Al mismo tiempo, las dudas sobre las fechas son serias, y se plantean igual con autores varones.
+## 5.2 Cómo lo sabemos
+Por el disco, por tres sellos de sus servidores y por las copias de escuela.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que Enheduanna existió y fue sacerdotisa en Ur | Que Lugal-ane era el rebelde de Ur contra Naram-Sin | Qué parte del texto es antigua |
+| Que era hija de Sargón | Que volvió a su cargo | Cuál era su nombre de nacimiento |
+| Que los escribas la tenían por autora | Que al menos parte de la obra viene de ella | Si la escribía ella o la dictaba |
+## 5.3 Dónde verlo hoy
 - **Penn Museum, Filadelfia:** el disco.
 - **Museo del Louvre y colección de Yale:** copias de *La exaltación*.
 - **Museo Británico, Londres:** sello de uno de sus servidores.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - ***En*:** título de la gran sacerdotisa o sacerdote de un dios.
 - **Nanna:** dios de la luna, señor de Ur.
-## Documentos relacionados
+- **Giparu:** residencia de la gran sacerdotisa de Ur.
+## 6.2 Para seguir leyendo
 [Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra) · [Nanna](nanna-sin-dios-de-la-luna) · [Ur](ur) · [Religión sumeria](religion-sumeria) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *La exaltación de Inana* (4.07.2), *Inana C* (4.07.3) y *Himnos de los templos* (4.80.1).
 - «Was Enheduanna the World’s First Author?». *AramcoWorld*, 2022, para las posiciones de los especialistas.
 - Stone, A. «Nanna/Suen/Sin (god)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
+- *Inana y Ebih* (1.3.2), en el mismo corpus de Oxford.
+- Wikipedia en inglés: «Enheduanna», para el hallazgo del disco, los sellos y el debate.
 **Citadas a través de las anteriores**
 - Hallo, W. W. y Van Dijk, J. J. A. *The Exaltation of Inanna*, 1968.
 - Helle, S. *Enheduana: The Complete Poems of the World’s First Author*, 2023.

@@ -1,0 +1,164 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Cuando los dioses se metían en un lío, bajaban a hablar con Enki. Vivía en el agua que hay debajo de la tierra, bebía más de la cuenta y casi siempre tenía una idea.</p>
+<p>Si nunca has oído hablar de él, basta con cuatro ideas:</p>
+<ul><li><b>De quién era.</b> De los <b>sumerios</b>. Los que hablaban acadio lo llamaban <b>Ea</b>.</li><li><b>Cuál era su ciudad.</b> <b><a href="#doc-eridu">Eridu</a></b>, la más antigua según ellos, junto a las lagunas del sur.</li><li><b>De qué se ocupaba.</b> Del agua dulce, y de todo lo que hace falta para arreglar algo: la inteligencia, los oficios, los conjuros.</li><li><b>Por qué importa.</b> Porque es el que salva a la humanidad, más de una vez, y casi siempre haciendo trampa.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre sumerio</dt><dd>Enki; también Nudimmud</dd><dt>Nombre acadio</dt><dd>Ea</dd><dt>Ámbito</dt><dd>Aguas dulces subterráneas, sabiduría, magia y oficios</dd><dt>Ciudad</dt><dd>Eridu</dd><dt>Templo</dt><dd>E-abzu, «casa del abzu», o E-engura</dd><dt>Madre o padre</dt><dd>Namma, o An</dd><dt>Esposa</dt><dd>Damgalnuna; en acadio, Damkina</dd><dt>Ministro</dt><dd>Isimud, el de las dos caras</dd><dt>Símbolos</dt><dd>Chorros de agua con peces, la cabra-pez, la tortuga</dd></dl></div>
+<figure class="ia med" id="sumer-38" data-diseno="12 A · Religión · dioses" style="--ar:0.6667"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Enki (Ea), dios de las aguas dulces y la sabiduría"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-38-1600.webp" srcset="img/civ/sumer/sumer-38-640.webp 640w, img/civ/sumer/sumer-38-1600.webp 1280w" sizes="(max-width: 760px) 100vw, 480px" width="1280" height="1920" loading="lazy" decoding="async" alt="Enki (Ea), dios de las aguas dulces y la sabiduría. Enki, dios de las aguas dulces y la sabiduría."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Enki (Ea), dios de las aguas dulces y la sabiduría"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-38-1600.webp" width="1280" height="1920" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Enki (Ea), dios de las aguas dulces y la sabiduría</b>. Enki, dios de las aguas dulces y la sabiduría.<span class="ia-fu">Fuentes: Sello de Adda (British Museum); himnos a Enki (ETCSL).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 2600 a. C.</b>Primeras menciones escritas seguras.</li><li><b>Siglo XXIV a. C.</b>Aparece el nombre Ea.</li><li><b>c. 2300 a. C.</b>El sello del escriba Adda lo muestra con agua y peces.</li><li><b>c. 2100 – 2000 a. C.</b>Los reyes de Ur construyen en Eridu.</li><li><b>c. 1800 a. C.</b>Las escuelas copian sus mitos.</li><li><b>Siglo III a. C.</b>Berosso lo presenta en griego con el nombre de Crono.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Hay dos maneras de mandar. Una es dar órdenes. Otra es saber cómo funcionan las cosas.</p>
+<p><a href="#doc-enlil-senor-del-viento">Enlil</a> representa la primera. Enki, la segunda. <b>Es el dios de la gente que arregla tuberías.</b> En una tierra que vivía de canales, eso era lo más sagrado que había. Y como suele pasar con los muy listos, también era un desastre en otras cosas.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Enki contada entera y en orden, desde que dormía en el fondo del agua. Cada episodio viene de un poema distinto. No siempre encajan, y en alguno se porta muy mal. Aquí van seguidos, y al final está la historia de los que creyeron en él.</p>
+<h3 id="agua-debajo-del-suelo">Agua debajo del suelo</h3>
+<p>En el sur de Irak basta con cavar un poco para encontrar agua. Los sumerios sacaron la conclusión: debajo de todo hay un mar. No el mar salado, sino uno dulce, oscuro y quieto. Lo llamaron <b>Abzu</b>.</p>
+<p>Allí vivía Enki. Se había construido la casa él mismo, de plata y piedra azul, flotando sobre el agua. Los ladrillos hablaban, dice un poema, y el cerrojo rugía como un león. Tenía jardines, peces y cañas. Y un ministro, <b>Isimud</b>, con dos caras, muy práctico para saber lo que pasa detrás.</p>
+<h3 id="el-que-no-se-despertaba">El que no se despertaba</h3>
+<p>Al principio, los dioses trabajaban. Los menores cavaban los canales y acarreaban la tierra. Se cansaron. Rompieron las herramientas y se quejaron en voz alta: la culpa es de Enki.</p>
+<p>Enki estaba durmiendo.</p>
+<p>Lo despertó su madre, <b><a href="#doc-nammu-la-madre-primordial">Namma</a></b>, con las lágrimas de todos en las manos. Hijo mío, levántate. Usa esa cabeza que tienes. Haz a alguien que trabaje en su lugar.</p>
+<p>Él pensó un rato y encontró la solución. Madre, le dijo, toma barro de lo alto del Abzu, amásalo y dale forma. Así nacieron las personas. Fueron un invento, y para librar a otros de un trabajo. Como casi todos los inventos.</p>
+<h3 id="la-apuesta">La apuesta</h3>
+<p>Hubo fiesta, y corrió la cerveza. <b>Ninmah</b>, la diosa de los nacimientos, que había ayudado, se picó. Soy yo quien decide si un cuerpo sale bien o mal, dijo. Pues yo le buscaré sitio, contestó Enki, salga como salga.</p>
+<p>Ella tomó barro. Hizo un hombre que no podía doblar las manos. Enki lo puso de servidor del rey: no podría robarle nada. Hizo a uno que no podía cerrar los ojos. Enki le dio la música. Hizo a uno con los pies estropeados. Enki le enseñó un oficio de manos, el de platero. Hizo una mujer que no podía tener hijos. Enki la colocó en la casa de la reina. Y así hasta seis.</p>
+<p>Entonces hizo él uno. Era tan débil que no podía comer, ni estar de pie, ni sentado, ni acostado. Ninmah le habló, y no contestó. Le ofreció pan, y no pudo alargar la mano. Ni vivo ni muerto, dijo ella. No sé qué hacer con él.</p>
+<p>El final está roto. Muchos creen que aquel ser era el primer <b>bebé</b>. O un anciano. La lección de lo anterior sí se lee bien. Todos ellos recibieron un trabajo y su pan de cada día.</p>
+<h3 id="agua-para-dilmun">Agua para Dilmun</h3>
+<p>Al otro lado del mar había una tierra limpia, <b><a href="#doc-enki-y-ninhursag-mito-de-dilmun">Dilmun</a></b>. No mataba el león, no lloraba la paloma y nadie decía me duelen los ojos. Tampoco tenía agua.</p>
+<p>Enki se la dio. De un día para otro brotó dulce del suelo, y Dilmun se llenó de campos y de barcos.</p>
+<p>Allí vivía con <b><a href="#doc-ninhursag-la-diosa-madre">Ninhursag</a></b>. Tuvieron una hija. Cuando creció, Enki se unió a ella. Y a la hija de esa hija. Y a la siguiente. Es la parte más oscura de sus historias, y el poema no la disimula.</p>
+<p>La última se llamaba <b>Uttu</b>, la tejedora. Ninhursag la avisó. Él se presentó disfrazado de hortelano, con pepinos, manzanas y uvas, y ella le abrió. Después gritó, y Ninhursag fue a ayudarla.</p>
+<h3 id="ocho-plantas">Ocho plantas</h3>
+<p>De la semilla de Enki, Ninhursag hizo crecer ocho plantas. Él pasó por allí. ¿Qué es esto? Y como un niño en una despensa, se las fue comiendo todas.</p>
+<p>Ella lo maldijo. Hasta que se muera, no volveré a mirarlo con ojos de vida. Y se fue.</p>
+<p>Enki enfermó de ocho males. Los grandes dioses se sentaron en el polvo sin saber qué hacer. Fue un <b>zorro</b> el que la encontró y la hizo volver. Ella sentó al enfermo a su lado. Hermano, ¿qué te duele? La mandíbula. Y nacía un dios para curarla. ¿Qué te duele? El brazo. Y nacía otro. Cuando dijo la costilla, nació <b>Ninti</b>, «la señora de la costilla», que también significa «la señora que da vida».</p>
+<p>Por una vez, el que arreglaba las cosas tuvo que dejarse arreglar.</p>
+<h3 id="el-mundo-en-orden">El mundo, en orden</h3>
+<p>Un día sacó la barca. Iba a dejarlo todo organizado.</p>
+<p>Fue pasando por los países y dando a cada uno lo suyo. A Sumer, una palabra de honor: país grande, que tus corrales se multipliquen. A Ur, que llegue al cielo. A <b>Meluhha</b>, en la India, maderas, pájaros y bronce. A los nómadas, el ganado.</p>
+<p>Se plantó junto al Éufrates como un toro impaciente y llenó de agua brillante el Tigris. Puso peces en la laguna y cañas en la orilla. Inventó el arado, el molde de ladrillos, los cimientos rectos.</p>
+<p>Y para cada cosa nombró a un responsable. Uno para los canales, otra para el grano, otro para los ladrillos. <b><a href="#doc-utu-shamash-dios-del-sol-y-la-justicia">Utu</a></b> para la justicia. Uttu, la de aquella historia, para las telas.</p>
+<p>Entonces llegó <b><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a></b> llorando. ¿Y yo?</p>
+<h3 id="la-peor-borrachera">La peor borrachera</h3>
+<p>Ella volvió otro día, y él la recibió con cerveza.</p>
+<p>Enki guardaba los <b><i>me</b></i>, los poderes que hacen falta para que haya civilización. Bebieron a ver quién aguantaba más. Con cada brindis le regalaba unos cuantos. El trono. La verdad. La mentira. El oficio de escriba. El de carpintero. El beso. El saqueo de las ciudades.</p>
+<p>Al despejarse, preguntó por ellos. Isimud se lo tuvo que decir, uno a uno: se los has dado a tu hija. Mandó monstruos detrás del barco, y no la alcanzaron. Se cuenta en <a href="#doc-inanna-y-enki">Inanna y Enki</a>.</p>
+<h3 id="las-moscas">Las moscas</h3>
+<p>Cuando Inanna bajó al reino de los muertos y no volvió, su ministra fue a pedir ayuda a tres dioses. Los dos primeros se enfadaron con ella. Se lo ha buscado.</p>
+<p>Enki se preocupó. Se sacó la suciedad de debajo de las uñas y con ella hizo dos seres pequeños, <b>kurgarra</b> y <b>galatura</b>. Les enseñó a colarse por la puerta como moscas y a quejarse con la reina de los muertos, que estaba sufriendo. Fue lo único que nadie había probado: compadecerla. Funcionó.</p>
+<h3 id="hablar-con-una-pared">Hablar con una pared</h3>
+<p>Y llegó lo más grave. Los dioses decidieron acabar con las personas. Le hicieron jurar, como a todos, que no diría nada a ningún hombre.</p>
+<p>Enki cumplió su palabra. No se lo dijo a ningún hombre. Se fue junto a la casa de uno, el rey <b>Ziusudra</b> o, en Babilonia, <b>Atrahasis</b>, y le habló a la pared. Pared, escúchame. Choza de cañas, haz caso. Derriba la casa. Construye un barco.</p>
+<p>Al otro lado de la pared, casualmente, había alguien escuchando.</p>
+<p>Todos los que estamos aquí, según esta historia, estamos por aquel truco. Cuando los demás dioses se lo reprocharon, dijo que era injusto castigar a todos por la culpa de algunos. Y propuso, a cambio, que hubiera límites: enfermedades, mujeres sin hijos, lobos. No era perfecto. Era un arreglo.</p>
+<h3 id="el-primer-templo">El primer templo</h3>
+<p>La otra historia, la de la gente, empieza hace siete mil quinientos años en <a href="#doc-fundacion-de-eridu">Eridu</a>, con un cuarto de tres metros de lado sobre una duna.</p>
+<figure class="ia" id="sumer-04" data-diseno="08 C · Paisajes · habitado" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-04-1600.webp" srcset="img/civ/sumer/sumer-04-640.webp 640w, img/civ/sumer/sumer-04-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.). Una aldea de la época de El Obeid junto a las marismas de Eridu, mil años antes de las primeras ciudades."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-04-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)</b>. Una aldea de la época de El Obeid junto a las marismas de Eridu, mil años antes de las primeras ciudades.<span class="ia-fu">Fuentes: Excavaciones de Eridu (Safar, Mustafa y Lloyd, 1981) y Tell el-Oueili.</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<p>Lo rehicieron dieciocho veces en el mismo sitio. En los suelos quedaron capas de espinas de pescado, que muy bien pudieron ser ofrendas. No sabemos si aquella gente ya lo llamaba Enki. Cuando la escritura nos deja oír su nombre, tres mil años después, la casa era suya y estaba allí.</p>
+<h3 id="los-que-pedian-ayuda">Los que pedían ayuda</h3>
+<p>Los reyes lo adoraron. <a href="#doc-ur-nammu">Ur-Nammu</a> y sus herederos le levantaron un zigurat en Eridu. Pero sus verdaderos fieles eran otros.</p>
+<p>Lo llamaban los que curaban. Un conjuro típico cuenta una pequeña escena. <b>Asalluhi</b>, su hijo, ve a un enfermo y no sabe qué hacer. Corre a preguntarle a su padre. Y Enki contesta siempre lo mismo: hijo mío, ¿qué sabes tú que no sepa yo? ¿Qué sé yo que no sepas tú? Ve, y haz esto. Y viene la receta.</p>
+<p>Se leyó en voz alta junto a miles de camas, durante dos mil años. Es una de las maneras más amables que ha tenido nunca un dios de decir que no lo sabe todo, pero que ayuda.</p>
+<h3 id="padre-del-rey-de-los-dioses">Padre del rey de los dioses</h3>
+<p>Con el nombre de <b>Ea</b> pasó a Babilonia. Allí lo hicieron padre de <b>Marduk</b>, el dios de la ciudad. En su gran poema, Ea duerme con un hechizo al viejo océano, <b>Apsu</b>, que quería matar a los dioses jóvenes por el ruido que hacían, y se construye la casa encima. Luego crea a las personas con la sangre de un dios vencido.</p>
+<p>Hacia el 280 a. C., un sacerdote de Babilonia, <b>Beroso</b>, contó en griego la historia del diluvio. A él lo llamó Crono. Los griegos la leyeron, y también la Biblia guarda la suya. El hombre avisado se llama allí Noé.</p>
+<p>La pared, por desgracia, se perdió por el camino.</p>
+</section>
+<section class="hoja" data-blk="III. Quién era Enki">
+<span class="hb">III. Quién era Enki</span>
+<h2 id="3-1-agua-dulce-bajo-los-pies">3.1 Agua dulce bajo los pies</h2>
+<p><b>En pocas palabras.</b> El Abzu no era un infierno ni el mar. Era una reserva.</p>
+<p>De ella salían los pozos y las fuentes. Era un lugar secreto y fértil, al que no se podía ir. También se llamaba <i>abzu</i> a un estanque o recipiente de agua que había en los templos.</p>
+<h2 id="3-2-sabio-no-perfecto">3.2 Sabio, no perfecto</h2>
+<p><b>En pocas palabras.</b> Su inteligencia es la de quien encuentra una salida.</p>
+<p>Busca una palabra ambigua, fabrica un ayudante, cumple sin obedecer del todo. Por eso lo invocaban los exorcistas, los adivinos y los artesanos. Los mismos poemas lo muestran borracho, tramposo y abusador, y no lo ocultan.</p>
+<h2 id="3-3-el-nombre">3.3 El nombre</h2>
+<p><b>En pocas palabras.</b> «Señor de la tierra», quizá.</p>
+<p><i>En</i> es «señor». <i>Ki</i> es «tierra», pero podría ser otra palabra. <b>Ea</b> es seguramente un nombre distinto, de otra lengua, y puede que fuera al principio otro dios.</p>
+<h2 id="3-4-como-se-le-reconoce">3.4 Cómo se le reconoce</h2>
+<p><b>En pocas palabras.</b> Por los chorros de agua con peces que le salen de los hombros.</p>
+<p>Lleva el gorro de cuernos de los dioses. A sus pies puede haber una <b>cabra con cola de pez</b>. Es la que nosotros seguimos llamando Capricornio.</p>
+</section>
+<section class="hoja" data-blk="IV. Cómo se le adoraba">
+<span class="hb">IV. Cómo se le adoraba</span>
+<h2 id="4-1-su-casa-en-eridu">4.1 Su casa en Eridu</h2>
+<p><b>En pocas palabras.</b> Una serie de templos superpuestos que empieza en el VI milenio a. C.</p>
+<p class="nota">Es tentador llamar «templo de Enki» a todos esos edificios. No hay escritura que lo confirme para los más antiguos.</p>
+<p>Desde el III milenio a. C. sí es seguro. Cuando Eridu se quedó casi vacía, sus sacerdotes se mudaron a <a href="#doc-ur">Ur</a> y siguieron con el culto desde allí.</p>
+<h2 id="4-2-el-dios-de-los-conjuros">4.2 El dios de los conjuros</h2>
+<p><b>En pocas palabras.</b> Era a quien se llamaba cuando alguien estaba enfermo.</p>
+<p>Los sacerdotes que curaban decían hablar en su nombre: este conjuro no es mío, es de Enki. El agua limpia, su elemento, servía para quitar el mal del cuerpo.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de él">
+<span class="hb">V. Lo que queda de él</span>
+<h2 id="5-1-lo-que-vino-despues">5.1 Lo que vino después</h2>
+<p>Con el nombre de Ea siguió siendo uno de los grandes dioses de Babilonia y Asiria. Allí se lo hizo padre de Marduk, lo que daba al dios de Babilonia un origen muy respetable.</p>
+<h2 id="5-2-mito-y-realidad">5.2 Mito y realidad</h2>
+<ul><li><b>«Era un hombre-pez.»</b> Las figuras con capa de pez de los relieves asirios son sabios, no Ea. Fue un error de los primeros arqueólogos.</li><li><b>«Enki era bueno y Enlil malo.»</b> En unos poemas ayuda a la humanidad. En otros es un abusador o un tramposo.</li><li><b>«Es el dios bueno que creó a los humanos por amor.»</b> Los creó para que trabajaran.</li></ul>
+<h2 id="5-3-como-lo-sabemos">5.3 Cómo lo sabemos</h2>
+<p>Aparece en textos de Fara, hacia el 2600 a. C. Las obras largas sobre él se conservan en copias de c. 1800 a. C. El nombre Ea se documenta en el siglo XXIV a. C. No está claro cuándo se unieron los dos dioses.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que era el dios de Eridu y del agua dulce</td><td>Que Ea fue al principio otro dios</td><td>Cuándo se unieron los dos</td></tr><tr><td>Que lo invocaban los que curaban</td><td>Que los primeros templos de Eridu ya eran suyos</td><td>Qué significa exactamente su nombre</td></tr><tr><td>Que sus mitos se copiaban en las escuelas</td><td>Que el ser sin fuerzas de Ninmah es un bebé</td><td>Cómo acaba ese poema</td></tr></tbody></table>
+<h2 id="5-4-donde-verlo-hoy">5.4 Dónde verlo hoy</h2>
+<ul><li><b>Museo Británico, Londres:</b> el sello de Adda.</li><li><b>Museo de Irak, Bagdad:</b> hallazgos de Eridu.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b><i>Abzu</i>:</b> agua dulce subterránea; también, el santuario de Enki.</li><li><b><i>Me</i>:</b> poderes o normas de la vida civilizada.</li><li><b>Conjuro:</b> palabras que se dicen para curar o para alejar un mal.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-eridu">Eridu</a> · <a href="#doc-ninhursag-la-diosa-madre">Ninhursag</a> · <a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Horry, R. «Enki/Ea (god)». <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: <i>Enki y Ninhursaga</i> (1.1.1), <i>Enki y Ninmah</i> (1.1.2), <i>Enki y el orden del mundo</i> (1.1.3), <i>Inana y Enki</i> (1.3.1) y <i>El diluvio</i> (1.7.4).</li><li><i>El descenso de Inana</i> (1.4.1) y <i>El viaje de Enki a Nippur</i> (1.1.4), en el mismo corpus de Oxford.</li><li>Wikipedia en inglés: «Atra-Hasis», para la versión babilónica del diluvio.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Black, J. y Green, A. <i>Gods, Demons and Symbols of Ancient Mesopotamia</i>, 1998.</li><li>Lambert, W. G. y Millard, A. R. <i>Atra-Hasis: The Babylonian Story of the Flood</i>, 1969.</li></ul>
+</section>

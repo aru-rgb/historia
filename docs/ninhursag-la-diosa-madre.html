@@ -1,0 +1,154 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Ninhursag, Nintud, Ninmah, Aruru, Belet-ili. Una diosa con tantos nombres suele esconder una historia: la de muchas comunidades que rezaban a alguien parecido cuando llegaba un parto.</p>
+<p>Si nunca has oído hablar de ella, basta con cuatro ideas:</p>
+<ul><li><b>De quién era.</b> De los <b>sumerios</b>. Fue una de las cuatro divinidades más altas, junto a <a href="#doc-an-anu-dios-del-cielo">An</a>, <a href="#doc-enlil-senor-del-viento">Enlil</a> y <a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a>.</li><li><b>Cuál era su ciudad.</b> <b>Kesh</b>, que se ha perdido, y <a href="#doc-adab">Adab</a>.</li><li><b>De qué se ocupaba.</b> De que nacieran las cosas: niños, animales y reyes.</li><li><b>Por qué importa.</b> Porque casi todo lo demás de Sumer lo cuentan los hombres, y ella estaba donde ellos no entraban.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Ninhursag, «señora de la montaña» o de las colinas</dd><dt>Otros nombres</dt><dd>Nintud, Ninmah, Dingirmah, Aruru; en acadio, Belet-ili</dd><dt>Ámbito</dt><dd>El embarazo, el parto y la formación de los seres vivos</dd><dt>Ciudades</dt><dd>Kesh, no localizada; Adab y otras</dd><dt>Esposo</dt><dd>Cambia: Shulpae, Enki, Enlil o An</dd><dt>Hijos</dt><dd>Ashgi y muchos otros</dd><dt>Símbolo</dt><dd>Un signo en forma de omega, quizá un útero</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 2600 a. C.</b>El <i>Himno al templo de Kesh</i> ya se copia en Abu Salabikh.</li><li><b>c. 2450 a. C.</b>Eannatum de Lagash dice que Ninhursag lo amamantó.</li><li><b>III milenio a. C.</b>Templo en Adab.</li><li><b>c. 1800 a. C.</b>Copias escolares de <i>Enki y Ninhursag</i> y de <i>Enki y Ninmah</i>.</li><li><b>Finales del II milenio a. C.</b>Pierde importancia.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Dar a luz era lo más peligroso que hacía una mujer en su vida. No había nada parecido a un hospital. Había otras mujeres, agua caliente, unos ladrillos para apoyarse y una diosa.</p>
+<p><b>Ninhursag era la que estaba allí.</b> Las comadronas decían ser sus manos. Los reyes, que mandaban sobre todo, presumían de haber mamado de ella. Hasta los que no le rezaban nunca habían pasado una vez por su consulta.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es su historia contada entera y en orden, desde que dio forma a las personas. Cada episodio viene de un poema distinto, y en cada uno puede llamarse de otra manera. Al final está la historia de los que la adoraron.</p>
+<h3 id="la-senora-de-los-montes">La señora de los montes</h3>
+<p>Al principio se llamaba <b>Ninmah</b>, «gran señora». O eso cuenta un poema.</p>
+<p>Su hijo, el guerrero <b><a href="#doc-ninurta-el-dios-guerrero">Ninurta</a></b>, había vuelto de una guerra contra las montañas. Había matado a un monstruo y amontonado las piedras. Ella lo echaba de menos y fue a verlo, hasta aquel sitio horrible donde nadie quería ir.</p>
+<p>Él se emocionó. Le regaló lo que había conquistado. Que esta cordillera huela a cedro para ti, le dijo. Que te dé miel, vino, oro, cobre y cabras. Y desde hoy llámate <b>Ninhursag</b>, «señora de la montaña».</p>
+<p>Es un hijo que vuelve de la guerra y no sabe qué regalarle a su madre. Le regala el sitio.</p>
+<h3 id="barro-entre-las-manos">Barro entre las manos</h3>
+<p>Los dioses menores estaban agotados de cavar canales. Enki tuvo la idea de hacer a alguien que trabajara en su lugar. Pero las ideas no nacen solas.</p>
+<p>Hubo que amasar barro, darle forma y ayudarlo a salir. La madre de Enki, <a href="#doc-nammu-la-madre-primordial">Namma</a>, puso la arcilla. Ninmah, a su lado, hizo de comadrona, con siete diosas ayudando.</p>
+<p>En Babilonia se contaba con más detalle. La diosa, a la que llamaban <b>Mami</b> o <b>Nintu</b>, mezcló arcilla con la sangre de un dios sacrificado. Separó catorce trozos, siete a la derecha y siete a la izquierda, y puso un ladrillo en medio. Contaron los meses. Al décimo se cubrió la cabeza, se ciñó un delantal y asistió el parto. Lo he hecho yo, dijo. Lo han hecho mis manos.</p>
+<p>Los dioses le besaron los pies. Antes te llamábamos Mami, le dijeron. Ahora serás la señora de todos los dioses.</p>
+<h3 id="el-juego-que-perdio">El juego que perdió</h3>
+<p>Aquella noche celebraron. Ninmah bebió, y retó a Enki. Los cuerpos los hago yo. Que salgan bien o mal depende de mí.</p>
+<p>Hizo seis personas, y cada una tenía algo distinto. Uno no podía doblar las manos. Otro no cerraba los ojos. Otra no podía tener hijos. A todas les encontró Enki un trabajo y un sitio donde comer.</p>
+<p>Luego hizo una él, tan débil que no podía ni tomar el pan. Ella le habló, y nada. No supo qué destino darle. Se queja, en unas líneas muy rotas, de que ha perdido su ciudad y su casa.</p>
+<p>El poema dice al final que Ninmah no pudo igualar al gran Enki. Algunas investigadoras leen ahí algo más que un juego: el momento en que un dios se queda con un trabajo que había sido de una diosa.</p>
+<h3 id="la-que-se-marcho-de-dilmun">La que se marchó de Dilmun</h3>
+<p>En la tierra limpia de <b><a href="#doc-enki-y-ninhursag-mito-de-dilmun">Dilmun</a></b>, Ninhursag fue la pareja de Enki. Nueve días duró su embarazo, uno por cada mes, y la niña nació suave como el aceite.</p>
+<p>Enki se fue después con la hija. Y con la nieta. Cuando iba a por la siguiente, <b>Uttu</b>, Ninhursag la avisó. No sirvió. Cuando Uttu gritó, fue ella quien la atendió y le sacó la semilla del cuerpo.</p>
+<p>Con esa semilla hizo crecer ocho plantas. Y Enki se las comió.</p>
+<p>Entonces se hartó. Pronunció su nombre y lo maldijo. No volveré a mirarte con ojos de vida. Y desapareció. No le pegó, ni lo echó. Dejó de cuidarlo. Resultó ser lo peor que se le podía hacer a nadie, hasta a un dios.</p>
+<h3 id="que-te-duele">¿Qué te duele?</h3>
+<p>Él se moría. Los grandes dioses, tan poderosos, se sentaron en el suelo. Ninguno sabía curar.</p>
+<p>Un <b>zorro</b> se ofreció a buscarla. Se peinó, se puso pintura en los ojos y dio con ella.</p>
+<p>Volvió corriendo. Sentó a Enki junto a su regazo y le preguntó, parte por parte. Hermano, ¿qué te duele? El pelo. La nariz. La boca. La garganta. El brazo. Las costillas. Y para cada dolor hizo nacer un dios que lo curara. Cuando llegó a las costillas nació <b>Ninti</b>, la señora que da la vida.</p>
+<p>La historia empezó con un dios que no sabía parar y acabó con una diosa que sí sabía volver.</p>
+<h3 id="la-que-lloro-por-los-ahogados">La que lloró por los ahogados</h3>
+<p>Cuando los dioses decidieron el diluvio, ella estaba allí. En el poema sumerio, <b>Nintud</b> llora por su gente.</p>
+<p>En los babilónicos la escena es terrible. El agua se lo lleva todo. Flotan como libélulas, dice. Los he parido yo, y ahora llenan el río como huevos de pez. ¿Cómo pude decir que sí en la asamblea? Tiene los labios blancos de sed, porque ya nadie queda para darle de beber.</p>
+<p>Al terminar la tormenta tomó su collar de piedras azules. Que estas piedras me recuerden siempre estos días, dijo. Que no los olvide. Y no quiso que Enlil se acercara a comer.</p>
+<h3 id="la-leche-de-los-reyes">La leche de los reyes</h3>
+<p>Los reyes de Sumer la conocían, y no solo de los cuentos.</p>
+<p>Hacia el 2450 a. C., <b><a href="#doc-eannatum-de-lagash">Eannatum</a></b> de Lagash cuenta en su gran estela que un dios lo engendró, que <a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a> lo cogió en brazos y lo puso en las rodillas de Ninhursag, y que ella le dio el pecho. Era un hombre que mandaba a miles de soldados. Y para explicar por qué, contaba que había sido un bebé.</p>
+<figure class="ia" id="sumer-07" data-diseno="09 A · Escenas · acontecimiento" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Victoria de Eannatum de Lagash sobre Umma"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-07-1600.webp" srcset="img/civ/sumer/sumer-07-640.webp 640w, img/civ/sumer/sumer-07-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Victoria de Eannatum de Lagash sobre Umma. Eannatum de Lagash vence a Umma en la guerra por el Gu-edena (Estela de los Buitres)."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Victoria de Eannatum de Lagash sobre Umma"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-07-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Victoria de Eannatum de Lagash sobre Umma</b>. Eannatum, que se presentaba como criado por Ninhursag, tras su victoria sobre Umma.<span class="ia-fu">Fuentes: Estela de los Buitres (Louvre); inscripciones de Eannatum (RIME 1).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<p>Enmetena, Lugalzagesi, Gudea y muchos otros dijeron cosas parecidas. Mamar de la misma leche convierte en hermanos. Ser rey era ser hermano de los dioses.</p>
+<h3 id="la-casa-de-los-toros-de-cobre">La casa de los toros de cobre</h3>
+<p>Cerca de <a href="#doc-ur">Ur</a>, en <b>Tell al-Ubaid</b>, un rey de la época de <a href="#doc-mesannepada">Mesannepada</a> le levantó un templo pequeño y precioso.</p>
+<p>En la entrada había leones de cobre con los ojos de piedra. Sobre la puerta, un águila enorme con las garras en dos ciervos. En la pared, una fila de vacas, y unos hombres ordeñando y colando la leche. Lo encontraron en 1919 y 1923 dos arqueólogos británicos, casi todo aplastado por el derrumbe, y hoy está en el Museo Británico.</p>
+<p>La leche está en todas partes. No es casualidad.</p>
+<h3 id="la-ciudad-que-se-perdio">La ciudad que se perdió</h3>
+<p>Su gran ciudad era Kesh. Sabemos que existía porque se conserva uno de los poemas más antiguos del mundo, el <b>Himno al templo de Kesh</b>. Se copiaba ya hacia el 2600 a. C., y ochocientos años después lo seguían copiando los niños.</p>
+<p>Recorre el templo como quien enseña una casa. Por dentro es tan grande como el cielo. Tiene dos alas: una, con un bisonte y el sol que sale; otra, con un ciervo y la luna. Muge como un toro. Dentro, los leones guardan la puerta, y Nintud ayuda a las que dan a luz. Y en cada estrofa vuelve la pregunta: ¿habrá otra madre que dé a luz algo tan grande como Kesh?</p>
+<p>Termina con un aviso. Acércate a la ciudad. Pero no te acerques demasiado.</p>
+<p>Nadie ha podido acercarse. No sabemos dónde está.</p>
+<h3 id="el-apagarse">El apagarse</h3>
+<p>A finales del segundo milenio a. C. ya casi no se la nombra entre los más grandes. Marduk, Ashur, Ishtar ocupan los primeros puestos. Enki se había quedado con el mérito de crear a las personas.</p>
+<p>Donde siguió fue en los partos. Los conjuros para que un niño saliera bien siguieron llamándola siglos más. Nadie escribió poemas sobre eso. Pero hubo muchísimos partos.</p>
+</section>
+<section class="hoja" data-blk="III. Quién era Ninhursag">
+<span class="hb">III. Quién era Ninhursag</span>
+<h2 id="3-1-una-diosa-o-varias">3.1 ¿Una diosa o varias?</h2>
+<p><b>En pocas palabras.</b> Probablemente varias que se fueron juntando.</p>
+<table class="sm-tab"><thead><tr><th>Nombre</th><th>Qué quiere decir</th><th>Dónde aparece</th></tr></thead><tbody><tr><td>Ninhursag</td><td>Señora de la montaña o de las colinas</td><td>Inscripciones reales y mitos</td></tr><tr><td>Nintud</td><td>Quizá, señora que da a luz</td><td>Kesh y el diluvio</td></tr><tr><td>Ninmah</td><td>Gran señora</td><td>El poema de la apuesta con Enki</td></tr><tr><td>Aruru</td><td>Sin explicación segura</td><td>Hermana de Enlil; crea a Enkidu en el <i>Gilgamesh</i></td></tr><tr><td>Belet-ili</td><td>Señora de los dioses, en acadio</td><td>Textos babilónicos</td></tr></tbody></table>
+<div class="box"><h4>Una cautela</h4>
+<p>En los textos conservados, los nombres suelen intercambiarse. <b>Aquí las tratamos juntas por claridad</b>, sin dar por hecho que siempre fueran la misma.</p>
+</div>
+<h2 id="3-2-partera-del-mundo">3.2 Partera del mundo</h2>
+<p>Uno de sus nombres, Nintud, se ha explicado como «señora de la cabaña del parto». La escena de fondo es real: una mujer que da a luz ayudada por otras, en un tiempo en que el parto era uno de los momentos más peligrosos de la vida.</p>
+<h2 id="3-3-una-familia-que-cambia">3.3 Una familia que cambia</h2>
+<p><b>En pocas palabras.</b> Tuvo muchos maridos, según quién lo contara.</p>
+<p>Shulpae, Enki, Enlil o An. En Adab, su hijo era <b>Ashgi</b>. Ningún texto dice quiénes eran sus padres. De la madre de todos, nadie se acordó de preguntar.</p>
+</section>
+<section class="hoja" data-blk="IV. Cómo se la adoraba">
+<span class="hb">IV. Cómo se la adoraba</span>
+<h2 id="4-1-sus-templos">4.1 Sus templos</h2>
+<p><b>En pocas palabras.</b> Tenía casa en muchas ciudades, y ninguna fue capital.</p>
+<p>En <a href="#doc-adab">Adab</a> tenía un templo importante, el Emah. Recibió culto también en Lagash, Umma, Ur, Nippur y Mari, entre otros lugares.</p>
+<h2 id="4-2-las-que-ayudaban-a-nacer">4.2 Las que ayudaban a nacer</h2>
+<p><b>En pocas palabras.</b> Su culto más importante no dejó edificios.</p>
+<p>Las parturientas se apoyaban en unos <b>ladrillos</b>, y la diosa se relacionaba con ellos. Su símbolo, una especie de omega, se ha interpretado como un útero o como las vendas de un recién nacido. No es seguro.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de ella">
+<span class="hb">V. Lo que queda de ella</span>
+<h2 id="5-1-lo-que-vino-despues">5.1 Lo que vino después</h2>
+<p>Se ha comparado muchas veces a Ninti, que nace por una costilla y cuyo nombre significa también «vida», con la <b>Eva</b> de la Biblia, que sale de una costilla y cuyo nombre en hebreo suena como «vida». El juego de palabras solo funciona en sumerio. Es una comparación sugerente, no una dependencia demostrada.</p>
+<h2 id="5-2-mito-y-realidad">5.2 Mito y realidad</h2>
+<ul><li><b>«Prueba que antes gobernaban las mujeres.»</b> Una gran diosa no demuestra un matriarcado. No hay datos de ello en Sumer.</li><li><b>«Todas las diosas eran diosas madre.»</b> Muchas no tenían nada que ver con la maternidad. Incluso la etiqueta es moderna y se discute.</li><li><b>«Era la Madre Tierra.»</b> Su terreno son los montes y los partos. La esposa del cielo, en los textos, es otra: Ki o Urash.</li></ul>
+<h2 id="5-3-como-lo-sabemos">5.3 Cómo lo sabemos</h2>
+<p>Por listas de dioses, himnos a su templo de Kesh, mitos y ofrendas. La asirióloga Nicole Brisch avisa de que falta un estudio completo sobre las diosas madre.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que fue una de las cuatro divinidades mayores</td><td>Que reúne a varias diosas antiguas</td><td>Dónde estaba Kesh</td></tr><tr><td>Que los reyes decían haber mamado de ella</td><td>Que Enki ocupó parte de su papel</td><td>Quiénes eran sus padres</td></tr><tr><td>Que protegía los partos</td><td>Que su símbolo es un útero</td><td>Cómo era su imagen</td></tr></tbody></table>
+<h2 id="5-4-donde-verla-hoy">5.4 Dónde verla hoy</h2>
+<ul><li><b>Museo del Louvre, París:</b> la Estela de los Buitres.</li><li><b>Museo del Instituto de Chicago:</b> hallazgos de Adab.</li><li><b>Museo Británico, Londres:</b> el gran relieve de cobre del águila y los ciervos, de su templo de Tell al-Ubaid.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Adab:</b> ciudad sumeria al norte de Umma.</li><li><b>Dilmun:</b> país del golfo Pérsico, en torno a la actual Baréin.</li><li><b>Comadrona:</b> mujer que ayuda en los partos.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a> · <a href="#doc-adab">Adab</a> · <a href="#doc-eannatum-de-lagash">Eannatum</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Brisch, N. «Mother Goddess (Ninmah, Nintud/r, Belet-ili)». <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: <i>Enki y Ninhursaga</i> (1.1.1), <i>Enki y Ninmah</i> (1.1.2) y <i>Himno al templo de Kesh</i> (4.80.2).</li><li><i>Las hazañas de Ninurta</i> (1.6.2) y <i>El diluvio</i> (1.7.4), en el mismo corpus de Oxford.</li><li>Wikipedia en inglés: «Atra-Hasis», para la versión babilónica de la creación y el diluvio.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Black, J. y Green, A. <i>Gods, Demons and Symbols of Ancient Mesopotamia</i>, 1998.</li><li>Krebernik, M. «Muttergöttin». <i>Reallexikon der Assyriologie</i>, 1993 – 1998.</li><li>Lambert, W. G. y Millard, A. R. <i>Atra-Hasis: The Babylonian Story of the Flood</i>, 1969.</li></ul>
+</section>

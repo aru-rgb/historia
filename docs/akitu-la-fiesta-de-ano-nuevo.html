@@ -1,0 +1,163 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Una vez al año, el sumo sacerdote de Babilonia le quitaba la corona al rey, le daba una bofetada y le tiraba de las orejas. Si se le saltaban las lágrimas, era buena señal. Mil ochocientos años antes, en Ur, la fiesta del mismo nombre era muy distinta.</p>
+<p>Si nunca has oído hablar de ella, basta con cuatro ideas:</p>
+<ul><li><b>Qué es.</b> Una <b>fiesta</b> en la que un dios sale de su casa, pasa unos días fuera de la ciudad y vuelve.</li><li><b>Dónde se hacía.</b> Primero en <a href="#doc-ur">Ur</a> y otras ciudades sumerias; después en Babilonia y en Asiria.</li><li><b>Cuándo.</b> En primavera, y en Ur también en otoño.</li><li><b>Por qué importa.</b> Porque es de las fiestas documentadas durante más tiempo de toda la historia.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre sumerio</dt><dd><i>Akiti</i></dd><dt>Nombre acadio</dt><dd><i>Akitu</i></dd><dt>Lugares</dt><dd>Ur, Nippur, Uruk, Babilonia, Ashur, Harrán y otros</dd><dt>Primeras noticias</dt><dd>Mediados del III milenio a. C.</dd><dt>En Ur</dt><dd>Dos veces al año: primer y séptimo mes</dd><dt>En Babilonia</dt><dd>Primer mes, Nisannu, en primavera; hasta doce días</dd><dt>Elemento común</dt><dd>Un dios sale de su templo hacia una casa fuera de la ciudad y vuelve</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>III milenio a. C.</b>Primeras menciones en Sumer.</li><li><b>2112 – 2004 a. C.</b>Dos <i>akiti</i> al año en Ur, con el rey presente.</li><li><b>I milenio a. C.</b>Gran fiesta de Marduk en Babilonia y versiones en Asiria.</li><li><b>555 – 540 a. C.</b>No se celebra durante años por la ausencia de Nabónido.</li><li><b>Siglos III – II a. C.</b>Se copian las tablillas rituales que mejor la describen.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Cada 31 de diciembre hacemos cosas que no sabríamos explicar a un extraterrestre: comer uvas a toda prisa, gritar una cuenta atrás, prometer que iremos al gimnasio. En el fondo decimos una sola cosa. Esto se acaba y vuelve a empezar, y nos gustaría que fuera mejor.</p>
+<p><b>Los sumerios ya lo hacían.</b> Sin uvas, con un dios en una barca.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de la fiesta contada entera y en orden, desde las primeras cuentas de Ur hasta los que hoy la celebran el 1 de abril. No es una sola fiesta. Es un nombre que fue cambiando de dueño.</p>
+<h3 id="una-casa-en-el-campo">Una casa en el campo</h3>
+<p>Hacia mediados del III milenio a. C., las tablillas sumerias empiezan a nombrar algo llamado <b>a-ki-ti</b>. No sabemos qué quiere decir.</p>
+<p>Era una fiesta y era también un lugar: una casa fuera de la ciudad, entre los campos, a la que iba el dios. Lo de dentro debía de ser secreto, o debía de ser tan sabido que nadie se molestó en explicarlo.</p>
+<h3 id="dos-veces-al-ano">Dos veces al año</h3>
+<p>En <a href="#doc-ur">Ur</a>, hacia el 2050 a. C., se celebraba <b>dos veces</b>. Las dos caían cerca de los días en que la noche y el día duran lo mismo.</p>
+<p>La primera era en el primer mes, hacia abril, cuando se segaba la cebada, y duraba unos siete días. La segunda era en el séptimo mes, hacia octubre, cuando se sembraba, y duraba once o doce.</p>
+<p><b>Se cortaba el grano y había fiesta. Se enterraba el grano y había fiesta.</b> Entre una y otra, trabajar y mirar al cielo.</p>
+<h3 id="la-luna-se-embarca">La luna se embarca</h3>
+<p>El dueño de Ur era <b><a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a></b>, el dios de la luna.</p>
+<p>Los días de fiesta sacaban su estatua del templo, la subían a una barca y la llevaban por el canal hasta <b>Gaesh</b>, a las afueras. Allí estaba la casa del <i>akiti</i>. Cantaban por el camino. El rey iba detrás, con su guardia.</p>
+<p>La ciudad se quedaba unos días sin su dios. Es una sensación rara, y tiene su lógica: solo se puede celebrar que alguien vuelve si antes se ha ido.</p>
+<figure class="ia" id="sumer-29" data-diseno="07 A · Arquitectura · ciudad" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Ur en tiempos de la III dinastía"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-29-1600.webp" srcset="img/civ/sumer/sumer-29-640.webp 640w, img/civ/sumer/sumer-29-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Ur en tiempos de la III dinastía. La ciudad de Ur en la época de la III dinastía, con el zigurat y el puerto."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Ur en tiempos de la III dinastía"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-29-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Ur en tiempos de la III dinastía</b>. La ciudad de Ur en la época de la III dinastía, con el zigurat y el puerto.<span class="ia-fu">Fuentes: Woolley, Ur Excavations; plano de la ciudad en la III dinastía de Ur.</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="el-rey-con-el-arado">El rey con el arado</h3>
+<p>En la fiesta de la siembra, el rey de Ur cogía el arado sagrado y <b>abría el primer surco</b>.</p>
+<p>Era un rey que se hacía llamar dios. Uno se imagina a los labradores de verdad mirando en silencio si le salía recto.</p>
+<h3 id="la-vuelta">La vuelta</h3>
+<p>Nanna regresaba en su barca, brillante, como quien llega de viaje. Entraba en la ciudad como si la viera por primera vez, y elegía quedarse.</p>
+<p>Entonces se repartían cargos, se recibían embajadas y se comía. Sobre todo se comía.</p>
+<figure class="ia" id="sumer-74" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Nanna viaja en barca"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-74-1600.webp" srcset="img/civ/sumer/sumer-74-640.webp 640w, img/civ/sumer/sumer-74-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Nanna viaja en barca. La estatua de Nanna viaja en barca durante la fiesta del akitu, hacia el 2045 a. C."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Nanna viaja en barca"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-74-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Nanna viaja en barca</b>. La estatua de Nanna viaja en barca durante la fiesta del akitu, hacia el 2045 a. C.<span class="ia-fu">Fuentes: Sallaberger, «Kulturelle Kohärenz durch Prestige», sobre las fiestas de Ur; «El viaje de Nanna a Nippur» (ETCSL 1.5.1).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<h3 id="pan-y-cerveza-para-un-reino">Pan y cerveza para un reino</h3>
+<p>Las provincias mandaban bueyes, ovejas, cañas y harina. Para otra gran fiesta de Ur, la del décimo mes, se conserva una cuenta que suma más de <b>1,4 millones de litros</b> entre cerveza y pan.</p>
+<p>El especialista <b>Walther Sallaberger</b> ha calculado que alcanzaría para unas 60.000 personas durante seis días. Es una cuenta hecha con raciones, no una lista de invitados. Da una idea de lo que era aquello. Mucha gente vería carne ese día y no muchos más.</p>
+<p class="nota">Aunque sea un cálculo, muestra que las fiestas alimentaban y unían a un reino entero.</p>
+<h3 id="cambio-de-dueno">Cambio de dueño</h3>
+<p>Ur cayó en el 2004 a. C. La fiesta no.</p>
+<p>La tomaron otras ciudades, cada una con su dios. <b><a href="#doc-uruk">Uruk</a></b> la hacía para Ishtar y para An. Y Babilonia, que entonces era poca cosa, la hizo para <b><a href="#doc-marduk-dios-de-babilonia">Marduk</a></b>.</p>
+<p>Con el tiempo, Babilonia fue la capital del mundo conocido, y su Año Nuevo, el Año Nuevo. Se fijó en primavera, en el mes de <b>Nisannu</b>, y llegó a durar once o doce días.</p>
+<h3 id="el-sacerdote-que-se-levantaba-de-noche">El sacerdote que se levantaba de noche</h3>
+<p>Lo que sigue es de las tablillas de Babilonia, copiadas en los siglos III y II a. C.</p>
+<p>El segundo día, cuando aún faltaban unas horas para amanecer, el sumo sacerdote se levantaba y se lavaba con agua del río. Entraba solo donde estaba Marduk, abría la cortina y le rezaba en voz baja. Señor sin igual en tu enfado. Ten compasión de tu ciudad. <b>Al final del texto dice que aquello era secreto.</b></p>
+<p>Después abría las puertas y entraban los demás.</p>
+<h3 id="dos-munecos-de-madera">Dos muñecos de madera</h3>
+<p>El tercer día llamaban a un carpintero y a un orfebre. Tenían que hacer dos figuritas de madera, de siete dedos de alto, vestidas de rojo y con piedras preciosas. Una llevaba en la mano una serpiente, y la otra, un escorpión.</p>
+<p>Tenían tres días de vida. El día seis, cuando llegaba el dios <b>Nabu</b>, se les cortaba la cabeza y se las echaba al fuego. No sabemos por qué.</p>
+<h3 id="el-poema-de-la-creacion">El poema de la creación</h3>
+<p>El cuarto día, al caer la tarde, el sacerdote recitaba a Marduk el <b>Enuma Elish</b> entero, de principio a fin.</p>
+<p>Cuenta cómo Marduk venció al mar, Tiamat, hizo el mundo con sus restos y puso a cada estrella en su sitio. <b>Se lo contaban a él, que estaba allí.</b> Era como leerle a alguien su propia hazaña el día de su cumpleaños. Y era también una manera de sujetar el mundo un año más.</p>
+<h3 id="la-bofetada">La bofetada</h3>
+<p>El quinto día se limpiaba el templo. Se mataba un carnero, se pasaba su cuerpo por las paredes para que recogiera la suciedad y se tiraba al río. Los que lo habían tocado no podían volver a la ciudad hasta que terminara la fiesta.</p>
+<p>Al atardecer llegaba el rey.</p>
+<p>El sacerdote le quitaba el cetro, el aro, la maza y la corona, y los dejaba sobre una silla delante del dios. Volvía. <b>Le daba una bofetada.</b> Lo hacía entrar, le tiraba de las orejas y lo hacía arrodillarse.</p>
+<p>El rey decía: no he pecado, señor de los países. No he descuidado a tu dios. No he destruido Babilonia. <b>No he pegado en la cara a quien estaba bajo mi protección.</b> No los he humillado.</p>
+<p>No tengas miedo, le contestaba el sacerdote. El dios ha escuchado tu oración. Y le devolvía todo.</p>
+<p>Entonces le daba una segunda bofetada. Si le caían las lágrimas, Marduk estaba contento. Si no le caían, Marduk estaba enfadado, y vendría un enemigo.</p>
+<p>Seguramente el sacerdote ponía de su parte.</p>
+<h3 id="la-mano-del-dios">La mano del dios</h3>
+<p>Los días siguientes llegaban en barco los dioses de otras ciudades, con Nabu a la cabeza. Se reunían en una sala y <b>fijaban los destinos</b> del año.</p>
+<p>Y entonces salían todos a la calle. El rey tomaba a Marduk de la mano. Bajaban por la Vía de las Procesiones, entre muros azules con leones, pasaban por la <b>Puerta de Ishtar</b> y seguían en barca hasta la casa del <i>akitu</i>, fuera de las murallas.</p>
+<p>Era el único momento del año en que la mayoría de la gente veía al dios. Tuvo que ser impresionante. <b>Quien tomaba la mano de Marduk era el rey</b>, y con eso estaba dicho.</p>
+<h3 id="los-anos-en-que-no-hubo-fiesta">Los años en que no hubo fiesta</h3>
+<p>Por eso, cuando no se hacía, alguien lo apuntaba.</p>
+<p>El último rey de Babilonia, <b>Nabónido</b>, se marchó a un oasis de Arabia y pasó allí diez años. Una crónica repite cada año, como una gotera: <b>el rey no vino a Babilonia; Nabu no vino; Bel no salió; no hubo fiesta de Akitu</b>.</p>
+<p>Cuando por fin volvió y la celebró, en el 539 a. C., quedaban pocos meses. En octubre entró el persa <b>Ciro</b>. Su hijo se apresuró a participar en la siguiente.</p>
+<h3 id="asirios-griegos-y-romanos">Asirios, griegos y romanos</h3>
+<p>Los asirios la habían copiado hacía tiempo. El rey <b>Senaquerib</b>, que destruyó Babilonia en el 689 a. C., se construyó en Ashur su propia casa del <i>akitu</i>, y puso a su dios en el papel de Marduk.</p>
+<p>Los reyes griegos que heredaron el país también participaron alguna vez. Después las noticias se van espaciando. En el siglo III d. C., en Emesa, en Siria, parece que todavía se celebraba una fiesta relacionada.</p>
+<h3 id="el-1-de-abril">El 1 de abril</h3>
+<p>Hoy, cada 1 de abril, comunidades asirias de Irak, Siria y la emigración salen a la calle con ropa tradicional, música y comida. Lo llaman <b>Kha b-Nisan</b> o Akitu.</p>
+<p>No es una tradición sin cortes. Se recuperó en el siglo XX, y en algunos países se ha prohibido. <b>Quienes la recuperaron sabían lo que hacían</b>: buscaban una fiesta que dijera que seguían aquí.</p>
+</section>
+<section class="hoja" data-blk="III. Cómo era">
+<span class="hb">III. Cómo era</span>
+<h2 id="3-1-en-ur">3.1 En Ur</h2>
+<p>La primera se celebraba en los siete días iniciales del primer mes, hacia abril, cuando se segaba. La segunda, en el séptimo, hacia octubre, cuando se sembraba, y duraba once o doce días. Las dos caían cerca de los equinoccios.</p>
+<h2 id="3-2-en-babilonia-dia-a-dia">3.2 En Babilonia, día a día</h2>
+<table class="sm-tab"><thead><tr><th>Días</th><th>Qué se hacía, según las tablillas rituales</th></tr></thead><tbody><tr><td>1 – 4</td><td>Oraciones del sumo sacerdote al amanecer; lectura del <i>Enuma Elish</i> a Marduk</td></tr><tr><td>5</td><td>Purificación del templo; el rey entrega sus insignias, es abofeteado y declara que no ha faltado a sus deberes</td></tr><tr><td>6 – 7</td><td>Llegan los dioses de otras ciudades</td></tr><tr><td>8 – 11</td><td>Los dioses fijan los destinos; procesión a la casa del <i>akitu</i> y regreso</td></tr><tr><td>12</td><td>Los dioses vuelven a sus ciudades</td></tr></tbody></table>
+<p class="nota">Las tablillas conservadas cubren bien los días 2 a 5 y son de época helenística. El resto se reconstruye con otras fuentes y no todos los especialistas ordenan igual los días.</p>
+<h2 id="3-3-lo-que-tienen-en-comun">3.3 Lo que tienen en común</h2>
+<table class="sm-tab"><thead><tr><th>Qué se compara</th><th>Ur, siglo XXI a. C.</th><th>Babilonia, I milenio a. C.</th></tr></thead><tbody><tr><td>Dios</td><td>Nanna, la luna</td><td>Marduk</td></tr><tr><td>Cuándo</td><td>Primavera y otoño</td><td>Primavera</td></tr><tr><td>Qué hace el rey</td><td>Acompaña y abre el surco</td><td>Es examinado y toma la mano del dios</td></tr><tr><td>Qué se celebra</td><td>La cosecha y la siembra</td><td>El año, el mundo y el poder</td></tr><tr><td>Qué no cambia</td><td>El dios sale y vuelve</td><td>El dios sale y vuelve</td></tr></tbody></table>
+</section>
+<section class="hoja" data-blk="IV. Entenderlo">
+<span class="hb">IV. Entenderlo</span>
+<h2 id="4-1-la-bofetada-a-debate">4.1 La bofetada, a debate</h2>
+<div class="box"><h4>Se discute</h4>
+<p><b>¿Humillación o examen?</b> Muchos la entienden como una renovación: el rey deja de serlo un momento y recupera el cargo.</p>
+<p><b>¿Era antigua?</b> Solo la describen textos tardíos. Se ha propuesto que refleje la época en que Babilonia tenía reyes extranjeros, y que los sacerdotes les recordaran así sus obligaciones con Marduk.</p>
+</div>
+<h2 id="4-2-por-que-salia-el-dios">4.2 Por qué salía el dios</h2>
+<p><b>En pocas palabras.</b> Para poder volver.</p>
+<p>Se han propuesto muchas razones: visitar los campos, repetir la batalla contra el mar, tomar posesión de la ciudad. Cada época pudo tener la suya.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de ella">
+<span class="hb">V. Lo que queda de ella</span>
+<h2 id="5-1-mito-y-realidad">5.1 Mito y realidad</h2>
+<ul><li><b>«Marduk moría y resucitaba.»</b> Se creyó por un texto asirio mal interpretado. Hoy se entiende como propaganda contra Babilonia.</li><li><b>«Se celebra igual desde hace 6.000 años.»</b> El Akitu actual de las comunidades asirias, el 1 de abril, es una recuperación moderna que se inspira en el antiguo.</li><li><b>«En ella se hacía el matrimonio sagrado.»</b> Se ha dicho muchas veces. En las tablillas rituales conservadas de Babilonia no aparece.</li></ul>
+<h2 id="5-2-como-lo-sabemos">5.2 Cómo lo sabemos</h2>
+<p>Por cuentas de animales y harina en Ur, y por unas pocas tablillas rituales en Babilonia. Las conservadas cubren sobre todo los días 2 a 5.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que en Ur se celebraba dos veces al año</td><td>Que nació ligada al campo</td><td>El significado de la palabra <i>akiti</i></td></tr><tr><td>Que un texto tardío describe la bofetada al rey</td><td>Que servía para renovar su cargo</td><td>Si se hacía ya en épocas antiguas</td></tr><tr><td>Que el dios iba a una casa fuera de la ciudad</td><td>Que allí se celebraba su victoria</td><td>Qué se hacía dentro de la casa del <i>akitu</i></td></tr></tbody></table>
+<h2 id="5-3-donde-verlo-hoy">5.3 Dónde verlo hoy</h2>
+<ul><li><b>Museos Estatales de Berlín:</b> la Puerta de Ishtar y la vía de las procesiones. El Museo de Pérgamo está en obras; conviene consultar antes de ir.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Equinoccio:</b> fecha en que el día y la noche duran lo mismo.</li><li><b>Nisannu:</b> primer mes babilónico, entre marzo y abril.</li><li><b>Bel:</b> «señor», otro nombre de Marduk.</li><li><b>Nabu:</b> hijo de Marduk, dios de los escribas.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a> · <a href="#doc-ur">Ur</a> · <a href="#doc-iii-dinastia-de-ur">III dinastía de Ur</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Sallaberger, W. «Kulturelle Kohärenz durch Prestige: Die Feste der mesopotamischen Königsstadt Ur», pp. 9 – 28. Universidad de Múnich.</li><li>Wikipedia en inglés, «Akitu», para la fiesta babilónica.</li><li>«Akitu». Livius.org, y la traducción inglesa del ritual del Año Nuevo de Babilonia (en <i>Ancient Near Eastern Texts</i>), para los días 2 a 5.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Bidmead, J. <i>The Akītu Festival</i>, 2004.</li><li>Cohen, M. E. <i>The Cultic Calendars of the Ancient Near East</i>, 1993.</li></ul>
+</section>

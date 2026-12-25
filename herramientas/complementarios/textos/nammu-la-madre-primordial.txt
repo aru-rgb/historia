@@ -1,9 +1,15 @@
-resumen: La madre de Enki, de la que se sabe muy poco: unas líneas de un poema, una lista de dioses y el nombre de un rey.
+resumen: La madre de Enki, de la que se sabe muy poco: unas líneas de un poema, una lista de dioses y el nombre de un rey. Todo lo que hay, y lo que se ha dicho de más.
 relacionados: religion-sumeria enki-ea-dios-de-las-aguas-y-la-sabiduria ur-nammu eridu ninhursag-la-diosa-madre enuma-elish-el-poema-de-la-creacion
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Los dioses se quejaban y su hijo dormía. Fue ella quien lo despertó. En esa escena está casi todo lo que conservamos de la madre más antigua de los dioses sumerios.
+Si nunca has oído hablar de ella, basta con cuatro ideas:
+- **De quién era.** De los **sumerios** del sur del actual Irak.
+- **Cuál era su lugar.** El agua profunda, cerca de [Eridu](eridu).
+- **De qué se ocupaba.** Del principio. Era la madre de los dioses antiguos y de [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria).
+- **Por qué importa.** Porque sin ella, según el único poema que la cuenta, no habría personas.
+### Ficha rápida
 : Nombre = Namma; antes se leía Nammu
 : Ámbito = El agua profunda, el origen y los conjuros
 : Hijo = Enki
@@ -11,34 +17,83 @@ relacionados: religion-sumeria enki-ea-dios-de-las-aguas-y-la-sabiduria ur-nammu
 : Culto = Poco documentado
 : Imagen = Ninguna segura
 : Rey que lleva su nombre = Ur-Nammu, fundador de la III dinastía de Ur
-## En pocas palabras
-Namma es la madre primera, anterior a los grandes dioses. Aparece de paso en unos pocos textos y no se conserva ningún mito dedicado a ella. Aun así, un rey tan importante como el fundador de la III dinastía de Ur llevaba su nombre: «guerrero de Namma».
-!nota Este documento es breve porque las fuentes lo son. La asirióloga Nicole Brisch resume que se sabe muy poco de esta diosa.
-# Lo que sabemos
-## Despertar a Enki
-En *Enki y Ninmah*, los dioses menores están agotados. Namma, «la madre primera que dio a luz a los dioses antiguos», lleva sus lágrimas a Enki y le pide que cree un sustituto. Él le da la idea y ella amasa la arcilla que hay sobre las aguas profundas. Es ella quien hace el trabajo.
+!nota Este documento es más corto que los demás porque las fuentes lo son. La asirióloga Nicole Brisch resume que se sabe muy poco de esta diosa. Preferimos decirlo a rellenar.
+### Línea del tiempo
+> c. 2600 – 2300 a. C. = Aparece en listas y textos muy antiguos.
+> c. 2112 a. C. = Ur-Nammu, «guerrero de Namma», funda la III dinastía de Ur.
+> c. 1800 a. C. = Se copia *Enki y Ninmah*, su única escena larga.
+> II y I milenio a. C. = Sigue nombrándose en conjuros y listas de dioses.
+## 1.2 Por qué importa
+Hay personas que salen en una sola foto de la familia, al fondo, un poco borrosas. Se sabe que sin ellas no estaría nadie de los que sonríen delante.
+**Namma es esa figura.** Fue la madre del dios más listo, y quizá de todos. Tenía ya entonces fama de antigua. Seguirle la pista enseña otra cosa útil: cuánto se puede inventar a partir de una sola línea, y cómo se hace para no caer en ello.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Namma contada entera. Es corta. Está hecha con un poema, un puñado de nombres y unos conjuros, y se avisa de dónde acaba lo que se sabe.
+### Antes de todos
+Debajo de la tierra estaba el agua. Los sumerios la llamaban *abzu* o *engur*. De allí salían los pozos, las fuentes y, en el fondo, todo lo vivo.
+El signo con que escribían el nombre de Namma es el mismo de *engur*. Llamar a la diosa y llamar al agua profunda era escribir lo mismo.
+Una lista de dioses dice de ella, en una línea, que es la madre que dio a luz el cielo y la tierra. **Una línea.** No dice cómo, ni cuándo, ni con quién. Si alguna vez hubo un poema que lo contara, se ha perdido.
+### Las lágrimas
+La volvemos a encontrar cuando el mundo ya está en marcha.
+Los dioses eran muchos, y había que comer. Los mayores vigilaban. Los menores cavaban los canales y amontonaban la tierra. No podían más. Lloraban, rompían las herramientas y echaban la culpa a Enki, que había planeado todo aquello.
+Enki no los oía. Estaba en lo hondo del agua, en un sitio al que ningún otro dios podía entrar, y dormía. No salía de la cama.
+Namma, la madre primera, la que había dado a luz a los dioses antiguos, recogió las lágrimas de todos y se las llevó.
+### Hijo, levántate
+Le dijo algo que han dicho muchas madres. Estás ahí acostado, durmiendo, y no te levantas. Los dioses, que son hechura tuya, se están dejando la piel.
+Hijo mío, levántate de la cama. Tú que eres tan listo, usa la cabeza. Haz a alguien que cargue con el trabajo de los dioses, y que ellos puedan soltar la cesta.
+Enki se levantó. Se golpeó el muslo, como quien tiene una idea, y se puso a pensar.
+### Las manos en el barro
+La idea fue de él. El trabajo lo hizo ella.
+Madre, le dijo, eso que has pensado existirá. Amasa el corazón de la arcilla que hay encima del Abzu. Las diosas del parto le irán dando forma. **[Ninmah](ninhursag-la-diosa-madre)** te ayudará, y otras siete estarán a tu lado cuando nazca. Tú, madre, decidirás su destino.
 !fig sumer-38 Enki, hijo de Namma, el dios de las aguas profundas.
-## Un nombre real
-[Ur-Nammu](ur-nammu), hoy leído a menudo Ur-Namma, se puso bajo su protección. El signo con que se escribe la diosa es el mismo que el de *engur*, el agua subterránea.
-# Lo que se ha dicho de más
-## ¿Creó el universo?
+Y así, con barro de lo más hondo y las manos de una madre, empezaron las personas.
+Hubo una fiesta en honor de las dos, de Namma y de Ninmah. Se bebió. Entonces Ninmah y Enki se pusieron a competir, y el poema ya no vuelve a acordarse de Namma. Ella, que había despertado a todos, desaparece. Quizá se fue a dormir.
+### El rey que se llamó como ella
+Pasaron los siglos. Hacia el 2112 a. C., un hombre se hizo rey en [Ur](ur) y fundó el último gran reino sumerio. Se llamaba **[Ur-Nammu](ur-nammu)**, «guerrero de Namma».
+Hoy muchos leen su nombre Ur-Namma. No sabemos por qué sus padres eligieron aquel nombre. Lo normal era que un niño llevara el del dios de la familia. Fuera por lo que fuera, el nombre de una diosa de la que casi nadie contaba historias se estampó en cientos de miles de ladrillos, por todo el país.
+Es, con diferencia, donde más veces aparece escrita.
+### La señora de los conjuros
+Hay un lugar más donde no la olvidaron. En los conjuros para curar y para purificar se la llama de vez en cuando, como señora del agua limpia que quita el mal. Tenía algún templo, porque una inscripción lo nombra. Nadie sabe dónde.
+Así siguió, un nombre en una lista, una palabra en una oración, mientras los demás dioses se casaban, guerreaban y se emborrachaban en poemas larguísimos.
+### La diosa que inventamos
+En 1944, el sumeriólogo **Samuel Noah Kramer** unió aquella línea de la lista con otras pistas y propuso que los sumerios creían en un mar primero, Namma, del que habían salido el cielo y la tierra. La idea se hizo famosa y está en muchísimos libros.
+Puede ser. Pero es una reconstrucción moderna, y la cuerda de la que cuelga es muy fina. En los últimos años, además, se ha llenado Internet de una gran Diosa Madre sumeria anterior a todos, con himnos y rituales. De eso no hay ni una línea.
+Lo que hay es una madre que fue a despertar a su hijo. No es poco.
+# III. Quién era Namma
+## 3.1 El agua y la madre
+**En pocas palabras.** Una diosa del agua dulce profunda, no del mar salado.
+Es el mismo mundo de Enki. Tiene sentido que sea su madre: antes de que alguien viviera en el Abzu, tuvo que haber Abzu.
+## 3.2 ¿Creó el universo?
 !caja Se discute
 Una lista de dioses la llama «la madre que dio a luz el cielo y la tierra». De ahí salió la idea de una creación sumeria a partir de un mar primordial. **La frase existe, pero no hay un relato que la desarrolle.** En el babilónico *Enuma Elish*, el papel de la madre marina es de Tiamat, un personaje muy distinto.
 !fin
-## Mito y realidad
+# IV. Cómo se la adoraba
+## 4.1 Lo poco que hay
+**En pocas palabras.** Casi nada, y no por falta de búsqueda.
+No conocemos ninguna fiesta suya, ningún himno propio ni ninguna estatua. Una inscripción de fundación menciona un templo, sin que sepamos dónde se halló. No es raro. Muchas diosas de las que se conoce el nombre no dejaron más.
+# V. Lo que queda de ella
+## 5.1 Mito y realidad
 - **«Era la diosa principal de una religión anterior de la Madre.»** No hay pruebas de ello.
 - **«Nammu y Tiamat son la misma.»** Se parecen en ser aguas y madres. Una ayuda a crear personas; la otra combate a los dioses.
-# Cierre
-## Lo que no sabemos
-- Dónde estaba su templo. Una inscripción de fundación lo menciona, pero no se sabe dónde se halló.
-- Si fue muy adorada antes de que existiera la escritura.
-## Glosario
+- **«Creó ella sola a la humanidad.»** En el poema intervienen Enki, que lo piensa, ella, que amasa, y ocho diosas más.
+## 5.2 Cómo lo sabemos
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que era la madre de Enki | Que representaba el agua subterránea | Dónde estaba su templo |
+| Que aparece en *Enki y Ninmah* amasando el barro | Que fue más importante en época muy antigua | Si hubo un mito de creación sobre ella |
+| Que dio nombre a Ur-Nammu | Que su nombre se leía Namma | Cómo se la representaba |
+## 5.3 Dónde verla hoy
+No se conoce ninguna imagen suya. Sí se puede ver su nombre, escondido en el del rey, en los **ladrillos de Ur-Nammu** que guardan el Museo Británico, el Louvre, el Museo Penn y muchos otros.
+# VI. Apéndices
+## 6.1 Glosario
 - ***Abzu* o *engur*:** agua dulce subterránea.
-## Documentos relacionados
+- **Conjuro:** palabras que se dicen para curar o para alejar un mal.
+## 6.2 Para seguir leyendo
 [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria) · [Ur-Nammu](ur-nammu) · [Eridu](eridu) · [Religión sumeria](religion-sumeria) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Brisch, N. «Namma (goddess)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - *Enki y Ninmah* (1.1.2). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 **Citadas a través de las anteriores**
 - Wiggermann, F. A. M. «Nammu». *Reallexikon der Assyriologie*, 1998 – 2001.
+- Kramer, S. N. *Sumerian Mythology*, 1944.

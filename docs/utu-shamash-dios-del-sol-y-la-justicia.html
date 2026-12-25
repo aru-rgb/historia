@@ -1,0 +1,169 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Cada mañana salía entre dos montañas con una sierra en la mano. Recorría el cielo mirando hacia abajo. A quien había jurado en falso le convenía que estuviera nublado.</p>
+<p>Si nunca has oído hablar de él, basta con cuatro ideas:</p>
+<ul><li><b>De quién era.</b> De los <b>sumerios</b>. En acadio se llamaba <b>Shamash</b>, que quiere decir «sol».</li><li><b>Cuáles eran sus ciudades.</b> Dos: <b><a href="#doc-larsa">Larsa</a></b>, en el sur, y <b><a href="#doc-sippar">Sippar</a></b>, en el norte.</li><li><b>De qué se ocupaba.</b> De la luz y de la justicia, que para ellos eran casi lo mismo.</li><li><b>Por qué importa.</b> Porque es el dios al que acudía el que no tenía a nadie más.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre sumerio</dt><dd>Utu</dd><dt>Nombre acadio</dt><dd>Shamash, «sol»</dd><dt>Ámbito</dt><dd>La luz, la justicia, los juramentos y la adivinación</dd><dt>Ciudades</dt><dd>Larsa, en el sur, y Sippar, en el norte</dd><dt>Templo</dt><dd>Ebabbar, «casa blanca», en ambas ciudades</dd><dt>Padre</dt><dd>Nanna; en otras tradiciones, An o Enlil</dd><dt>Hermana</dt><dd>Inanna</dd><dt>Esposa</dt><dd>Aya, diosa del amanecer</dd><dt>Símbolos</dt><dd>El disco solar, los rayos en los hombros y la sierra</dd></dl></div>
+<figure class="ia" id="sumer-37" data-diseno="12 B · Religión · panteón" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Dioses de Mesopotamia en la época acadia"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-37-1600.webp" srcset="img/civ/sumer/sumer-37-640.webp 640w, img/civ/sumer/sumer-37-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Dioses de Mesopotamia en la época acadia. Cuatro grandes dioses de Mesopotamia y sus atributos."><svg class="ia-c" viewBox="0 0 2048 1152" preserveAspectRatio="none" aria-hidden="true"><text class="ia-r" x="266.2" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">ENKI</text><text class="ia-r" x="266.2" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">aguas dulces y sabiduría</text><text class="ia-r" x="768.0" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">UTU</text><text class="ia-r" x="768.0" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">sol y justicia</text><text class="ia-r" x="1290.2" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">INANNA</text><text class="ia-r" x="1290.2" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">amor y guerra</text><text class="ia-r" x="1787.9" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">NANNA</text><text class="ia-r" x="1787.9" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">luna</text></svg></div><div class="ia-fila" style="--n:4"><span><b>Enki</b> aguas dulces y sabiduría</span><span><b>Utu</b> sol y justicia</span><span><b>Inanna</b> amor y guerra</span><span><b>Nanna</b> luna</span></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Dioses de Mesopotamia en la época acadia"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-37-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""><svg class="ia-c" viewBox="0 0 2048 1152" preserveAspectRatio="none" aria-hidden="true"><text class="ia-r" x="266.2" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">ENKI</text><text class="ia-r" x="266.2" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">aguas dulces y sabiduría</text><text class="ia-r" x="768.0" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">UTU</text><text class="ia-r" x="768.0" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">sol y justicia</text><text class="ia-r" x="1290.2" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">INANNA</text><text class="ia-r" x="1290.2" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">amor y guerra</text><text class="ia-r" x="1787.9" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">NANNA</text><text class="ia-r" x="1787.9" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">luna</text></svg></div><div class="ia-fila" style="--n:4"><span><b>Enki</b> aguas dulces y sabiduría</span><span><b>Utu</b> sol y justicia</span><span><b>Inanna</b> amor y guerra</span><span><b>Nanna</b> luna</span></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Dioses de Mesopotamia en la época acadia</b>. Utu, con rayos en los hombros y la sierra en la mano, entre los grandes dioses.<span class="ia-fu">Fuentes: Sellos cilíndricos acadios (British Museum; Oriental Institute de Chicago).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 2600 a. C.</b>Himno a Shamash de Abu Salabikh.</li><li><b>c. 2300 a. C.</b>El sello de Adda lo muestra saliendo entre montañas.</li><li><b>c. 2110 a. C.</b>Utu-hegal de Uruk, que lleva su nombre, vence a los gutis.</li><li><b>c. 1754 a. C.</b>La estela de Hammurabi lo presenta ante el rey.</li><li><b>Siglo IX a. C.</b>Una tablilla de Sippar cuenta cómo se recuperó su imagen.</li><li><b>Siglo VII a. C.</b>Los reyes asirios le hacen cientos de consultas.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Los demás dioses de Sumer tienen aventuras. Este tiene trabajo.</p>
+<p>Sale cada día a la misma hora, hace su recorrido, mira y juzga. No se enamora, no se emborracha, no castiga por capricho. <b>Es el más fiable de todos</b>, y por eso no es el protagonista de casi nada. Aparece cuando otro está en apuros y levanta las manos hacia arriba. Es el vecino al que se llama a cualquier hora.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Utu contada entera y en orden, desde que nació. No hay un poema sobre su vida. Está repartida en las de los demás, y aquí se ha juntado. Al final va la historia de los que creyeron en él.</p>
+<h3 id="el-hijo-de-la-noche">El hijo de la noche</h3>
+<p>Era hijo de <b><a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a></b>, la luna, y de Ningal. El día nace de la noche.</p>
+<p>Tenía una hermana, <b><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a></b>. Muchos creen que eran gemelos. Se querían mucho, y ella lo metía en líos.</p>
+<h3 id="el-camino-de-cada-dia">El camino de cada día</h3>
+<p>Al amanecer, los guardianes abrían las puertas del este. Utu salía entre dos montañas, apoyaba el pie en una de ellas y subía. En la mano llevaba una sierra.</p>
+<p>Cruzaba el cielo mirando. Veía al que movía la piedra del campo del vecino. Veía al que pesaba con una pesa falsa. Veía al viajero solo en el camino. No se le podía esconder nada, salvo dentro de casa.</p>
+<p>Al atardecer entraba por las puertas del oeste. Dentro esperaba su esposa, <b>Aya</b>, la luz del amanecer, y le daba la cena. Pero la noche no era descanso para todos. En muchos textos seguía viaje por debajo de la tierra, y allí juzgaba a los muertos.</p>
+<h3 id="el-novio-de-su-hermana">El novio de su hermana</h3>
+<p>Inanna no tenía novio, y él quiso arreglarlo.</p>
+<p>Le prometió una sábana de lino. ¿Quién me lo hilará?, ¿quién lo tejerá?, preguntaba ella. Todo te lo traigo hecho. ¿Y quién se acostará conmigo en ella? Un pastor, le dijo él. <b><a href="#doc-dumuzi-tammuz-el-dios-que-muere">Dumuzi</a></b>. Su leche es buena, su mantequilla es buena.</p>
+<p>A ella le gustaba más un labrador. Al final ganó el candidato de su hermano. Utu no volvió a hacer de casamentero, que sepamos, y viendo cómo acabó aquello se entiende.</p>
+<h3 id="una-casa-que-bajo-del-cielo">Una casa que bajó del cielo</h3>
+<p>Otra vez fue ella a contarle un plan. Quería quedarse con el <a href="#doc-eanna-el-recinto-sagrado-de-uruk">Eanna</a>, que era de An. Utu le juró por el cielo que la ayudaría antes de saber lo que era. Y cumplió.</p>
+<p>En cambio, cuando un árbol se le llenó de una serpiente, un águila y un espíritu, y fue llorando a pedirle que los echara, no le hizo caso. No sabemos por qué. Tendría un mal día. Es un detalle casi doméstico en un dios tan serio.</p>
+<h3 id="cunado-ayudame">Cuñado, ayúdame</h3>
+<p>Los demonios venían a llevarse a Dumuzi. Corrió, se escondió y al final no le quedó adonde ir.</p>
+<p>Levantó las manos al cielo. Utu, tú eres mi cuñado. Yo llevé la leche a casa de tu madre. Yo bailé con tu hermana. Cámbiame las manos por patas de gacela, para que pueda escapar.</p>
+<p>Las lágrimas, dice el poema, Utu las aceptó como un regalo. Lo convirtió en gacela, o en serpiente, según la versión. Escapó. Lo cogieron. Volvió a pedírselo, y Utu volvió a hacerlo.</p>
+<p>No podía cambiar lo que estaba decidido. Le dio lo que podía darle, un rato más.</p>
+<h3 id="el-que-queria-que-su-nombre-durara">El que quería que su nombre durara</h3>
+<p><b><a href="#doc-gilgamesh">Gilgamesh</a></b>, rey de Uruk, se asomó un día a la muralla y vio cadáveres flotando en el río. Pensó que él también acabaría así. Quiso hacer algo que se recordara, ir al Bosque de los Cedros, y se lo contó a Utu, porque el bosque era suyo.</p>
+<p>¿Para qué quieres ir?, le preguntó. Gilgamesh le habló de la muerte. Y otra vez Utu aceptó las lágrimas. Le dio siete guías, siete monstruos con forma de estrellas, para que no se perdiera por las montañas.</p>
+<figure class="ia" id="sumer-48" data-diseno="12 E · Religión · mitos" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Gilgamesh y Enkidu contra Humbaba"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-48-1600.webp" srcset="img/civ/sumer/sumer-48-640.webp 640w, img/civ/sumer/sumer-48-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Gilgamesh y Enkidu contra Humbaba. Gilgamesh y Enkidu contra Humbaba en el Bosque de los Cedros."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Gilgamesh y Enkidu contra Humbaba"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-48-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Gilgamesh y Enkidu contra Humbaba</b>. Gilgamesh y Enkidu contra Humbaba en el Bosque de los Cedros.<span class="ia-fu">Fuentes: «Gilgamesh y Huwawa», versión sumeria (ETCSL 1.8.1.5).</span><span class="ia-av">Representación de un relato mitológico, generada con IA: no muestra hechos históricos.</span></figcaption></figure>
+<p>En la versión babilónica hace más. Cuando el héroe y su amigo están frente al gigante <b>Humbaba</b>, a punto de perder, Shamash levanta trece vientos y lo deja ciego. Y cuando los dioses deciden que Enkidu tiene que morir, es el único que protesta. ¿No fue por orden mía?</p>
+<h3 id="un-agujero-en-el-suelo">Un agujero en el suelo</h3>
+<p>En el poema sumerio, Enkidu se queda atrapado en el mundo de los muertos. Gilgamesh pide ayuda a unos y a otros. Es <a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a> quien da con la solución, y se la encarga al que pasa por allí todas las noches.</p>
+<p>Utu abre una rendija en el suelo. Por ella sube, como un soplo de aire, la sombra del amigo. Se abrazan. Y Gilgamesh le pregunta cómo es aquello.</p>
+<h3 id="el-soldado-enfermo">El soldado enfermo</h3>
+<p><b><a href="#doc-lugalbanda">Lugalbanda</a></b> era el más joven de ocho hermanos que iban a la guerra. Enfermó en las montañas y lo dejaron en una cueva, con comida para él y para su entierro.</p>
+<p>Al caer la tarde vio irse el sol, y le rezó. No me dejes morir en un sitio donde no hay nadie. Un perro que se pierde, dice, por lo menos tiene quien lo busque. Rezó después a la estrella y a la luna. Y por la mañana otra vez a él.</p>
+<p>Se curó. El poema es una de las mejores descripciones que hay del miedo de estar enfermo y solo de noche, y del alivio de ver que amanece.</p>
+<h3 id="el-aguila-y-la-serpiente">El águila y la serpiente</h3>
+<p>En <a href="#doc-kish">Kish</a> se contaba otra. Un águila y una serpiente vivían en el mismo árbol y se habían jurado amistad ante Shamash. El águila se comió a las crías de la serpiente.</p>
+<p>La serpiente fue a llorarle al sol. Él le dijo cómo vengarse, y el águila acabó en un pozo, desplumada, pidiéndole perdón todos los días. No puedo tocarte, le contestó, has jurado en falso. Pero te mandaré a un hombre.</p>
+<p>Era <b>Etana</b>, un rey que no podía tener hijos y buscaba la planta que los da. Sacó al águila, la curó, y ella lo subió al cielo sobre su espalda. Shamash había cumplido con los dos sin saltarse ninguna norma.</p>
+<h3 id="cuando-volvio-la-luz">Cuando volvió la luz</h3>
+<p>Llegó el diluvio. Siete días y siete noches de tormenta, sin ver nada.</p>
+<p>Entonces salió Utu y alumbró el cielo y la tierra. <b>Ziusudra</b>, el hombre que se había salvado, abrió una ventana en el barco, y el sol entró con sus rayos. El rey se echó al suelo.</p>
+<p>En mitad de la mayor catástrofe del mundo, lo que dice que ha terminado es eso, un rayo de sol en el suelo de madera.</p>
+<h3 id="la-gente-que-juraba">La gente que juraba</h3>
+<p>Los demás dioses estaban en los poemas. Este estaba en el mercado.</p>
+<p>Los contratos se hacían en su nombre. Los testigos juraban ante su símbolo. En Sippar se podía incluso alquilar un emblema del dios para llevarlo a un campo y resolver allí una discusión. Mentir delante de él era una estupidez. Lo había visto.</p>
+<p>El que perdía un juicio, el estafado, el que tenía a un hijo lejos y no sabía de él le rezaban al amanecer. Muchos tratos terminaban con la misma amenaza: que Shamash lo arranque de raíz.</p>
+<h3 id="los-reyes-que-escribian-leyes">Los reyes que escribían leyes</h3>
+<p>Los reyes entendieron que era un buen socio.</p>
+<p>Hacia el 2110 a. C., un rey de Uruk que llevaba su nombre, <b><a href="#doc-utu-hengal">Utu-hegal</a></b>, echó del país a los gutis, unos invasores, y le puso la causa en las manos: ha venido a mí, juzga tú. <a href="#doc-ur-nammu">Ur-Nammu</a>, el que vino después, hizo un código «según la palabra verdadera de Utu».</p>
+<p>Y hacia el 1750 a. C., <a href="#doc-hammurabi">Hammurabi</a> mandó tallar una piedra negra. Arriba, el dios está sentado, con rayos en los hombros, y le tiende una vara y una cuerda. Debajo van casi trescientas leyes. La puso en Sippar o en un lugar así, para que el que se sintiera maltratado fuera a que se la leyeran.</p>
+<p class="nota">La estela no muestra al dios dictando las leyes. El texto dice que Hammurabi las redactó como rey justo, con la autoridad recibida del dios.</p>
+<h3 id="las-mujeres-de-sippar">Las mujeres de Sippar</h3>
+<p>Por la misma época vivían junto al templo de Sippar cientos de mujeres llamadas <b><i>naditu</b></i>. Eran hijas de buena familia dedicadas a Shamash. No tenían hijos.</p>
+<p>Eran también unas empresarias formidables. Compraban casas, arrendaban campos y prestaban plata. Se han encontrado sus contratos y sus cartas. Una le escribe al dios como a un marido distraído. El culto del sol les daba algo muy raro en su tiempo: dinero propio.</p>
+<h3 id="la-estatua-perdida">La estatua perdida</h3>
+<p>En el siglo XI a. C., unos invasores destrozaron el templo de Sippar y la estatua desapareció. Durante casi doscientos años hubo que arreglarse con un disco.</p>
+<p>En tiempos del rey <b>Nabu-apla-iddina</b>, en el siglo IX a. C., un sacerdote anunció que había aparecido al otro lado del Éufrates una figurita de barro con la imagen auténtica. Qué suerte. El rey pudo mandar hacer la estatua nueva, de oro y piedra azul, y de paso devolvió al templo sus rentas. Lo contaron en una tablilla de piedra preciosa.</p>
+<p>Siglos después, otro rey la encontró rota, y la guardó en una caja de barro con unas copias de la escena. Estaba todavía en la caja cuando la excavaron en 1881.</p>
+<h3 id="preguntas-a-la-luz">Preguntas a la luz</h3>
+<p>Los reyes de Asiria le consultaban casi todo. Shamash, gran señor, dame una respuesta firme a lo que te pregunto. ¿Atacará el enemigo antes de fin de mes? ¿Será leal este general? Se sacrificaba un cordero, y la respuesta estaba escrita en su hígado.</p>
+<p>Se conservan unas trescientas cincuenta de aquellas preguntas. Están llenas de miedo. El hombre más poderoso del mundo preguntaba al sol si podía fiarse de su gente.</p>
+<h3 id="el-sol-de-los-demas">El sol de los demás</h3>
+<p>En <b>Hatra</b>, una ciudad de caravanas del norte de Irak, el sol siguió siendo el gran dios hasta el siglo III después de Cristo. <i>Shams</i>, «sol» en árabe, y <i>shémesh</i>, en hebreo, son la misma palabra que Shamash.</p>
+<p>Cambiaron los dioses. La idea de que la justicia es cuestión de luz no se ha ido. Todavía decimos que algo sale a la luz, y que un juicio debe ser transparente.</p>
+</section>
+<section class="hoja" data-blk="III. Quién era Utu">
+<span class="hb">III. Quién era Utu</span>
+<h2 id="3-1-el-que-ve">3.1 El que ve</h2>
+<p><b>En pocas palabras.</b> La justicia necesita luz. La relación era tan directa que no hacía falta explicarla.</p>
+<p>Un himno sumerio lo llama el que dicta sentencia para todos los países. Sin él, dice, ni el dios del río podría juzgar.</p>
+<h2 id="3-2-la-sierra">3.2 La sierra</h2>
+<p><b>En pocas palabras.</b> Nadie sabe seguro para qué la llevaba.</p>
+<p>En los sellos lleva un cuchillo dentado. Suele interpretarse como la herramienta con la que se abre paso entre las montañas, o como la que corta una decisión. Ningún texto lo aclara del todo.</p>
+<p>En acadio y en sumerio, las sentencias no se dictaban, se «cortaban». Puede que la sierra sea eso.</p>
+<h2 id="3-3-el-viaje-de-noche">3.3 El viaje de noche</h2>
+<p><b>En pocas palabras.</b> Los textos no se ponen de acuerdo.</p>
+<p>Unos lo mandan a dormir a casa, con Aya. Otros lo hacen pasar por el mundo de los muertos, donde también es de día un rato. Por eso se le pedía que se llevara a los fantasmas que molestaban a los vivos.</p>
+</section>
+<section class="hoja" data-blk="IV. Cómo se le adoraba">
+<span class="hb">IV. Cómo se le adoraba</span>
+<h2 id="4-1-dos-casas-blancas">4.1 Dos casas blancas</h2>
+<p><b>En pocas palabras.</b> Dos ciudades, y el mismo nombre para el templo.</p>
+<p><a href="#doc-larsa">Larsa</a> y <a href="#doc-sippar">Sippar</a> tuvieron cada una su Ebabbar. No eran sucursales de un mismo templo. Cada ciudad tenía al sol por señor propio. Los reyes de Larsa se convirtieron en sus grandes constructores.</p>
+<h2 id="4-2-preguntas-al-sol">4.2 Preguntas al sol</h2>
+<p><b>En pocas palabras.</b> Era el dios de los adivinos.</p>
+<p>La técnica se llama <b>extispicio</b>. Se le pedía que escribiera la verdad en las entrañas de un cordero, y los especialistas comparaban lo que veían con unos manuales enormes. Se hacía al amanecer.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de él">
+<span class="hb">V. Lo que queda de él</span>
+<h2 id="5-1-lo-que-vino-despues">5.1 Lo que vino después</h2>
+<p>Los pesos justos, el juez que no acepta regalos y el rey que protege al débil aparecen en sus himnos y después en muchos otros libros. Un gran himno babilónico a Shamash, de doscientas líneas, amenaza al comerciante que usa dos balanzas y bendice al que presta sin aprovecharse.</p>
+<h2 id="5-2-mito-y-realidad">5.2 Mito y realidad</h2>
+<ul><li><b>«El sol era el dios supremo, como en Egipto.»</b> En Mesopotamia era hijo de la luna y estaba por debajo de An y Enlil.</li><li><b>«Era solo un dios amable.»</b> También castigaba. Muchas maldiciones acaban pidiéndole que persiga al culpable.</li></ul>
+<h2 id="5-3-como-lo-sabemos">5.3 Cómo lo sabemos</h2>
+<p>Se lo conoce desde los textos más antiguos. Un himno hallado en Abu Salabikh, de c. 2600 a. C., se considera la primera obra literaria en una lengua semítica de Mesopotamia, aunque se entiende mal. Es además uno de los dioses más fáciles de reconocer en los sellos.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que era el dios de los juramentos y la justicia</td><td>Que la sierra tiene que ver con cortar sentencias</td><td>Cómo se imaginaba su viaje nocturno</td></tr><tr><td>Que tuvo templos en Larsa y Sippar</td><td>Que era gemelo de Inanna</td><td>Qué dice exactamente el himno de Abu Salabikh</td></tr><tr><td>Que los reyes legisladores lo invocaban</td><td>Que la estatua recuperada fue una invención útil</td><td>Dónde estuvo al principio la estela de Hammurabi</td></tr></tbody></table>
+<h2 id="5-4-donde-verlo-hoy">5.4 Dónde verlo hoy</h2>
+<ul><li><b>Museo del Louvre, París:</b> la estela de Hammurabi.</li><li><b>Museo Británico, Londres:</b> el sello de Adda y la tablilla del dios sol de Sippar.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Aruspicina o extispicio:</b> adivinación por las entrañas de un animal.</li><li><b>Ebabbar:</b> templo del dios sol en Larsa y en Sippar.</li><li><b><i>Naditu</i>:</b> mujer dedicada a un dios, que no tenía hijos y podía tener negocios propios.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-larsa">Larsa</a> · <a href="#doc-sippar">Sippar</a> · <a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Horry, R. «Utu/Šamaš (god)». <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: himno a Utu (4.32.2), <i>El descenso de Inana</i> (1.4.1), <i>El diluvio</i> (1.7.4) y <i>Gilgamesh, Enkidu y el mundo inferior</i> (1.8.1.4).</li><li><i>Gilgamesh y Huwawa</i> (1.8.1.5), <i>Lugalbanda en la cueva de la montaña</i> (1.8.2.1) y <i>Inana y An</i> (1.3.5), en el mismo corpus de Oxford.</li><li>Wikipedia en inglés: «Shamash», para sus templos, sus fiestas, la tablilla de Sippar y Hatra.</li><li>Wikipedia en inglés: «Etana» y «Tablet of Shamash».</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Woods, C. «The Sun-God Tablet of Nabû-apla-iddina Revisited». <i>Journal of Cuneiform Studies</i> 56, 2004.</li><li>Starr, I. <i>Queries to the Sungod</i>. SAA 4, 1990.</li></ul>
+</section>
