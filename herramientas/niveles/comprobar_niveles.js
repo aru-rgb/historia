@@ -47,7 +47,7 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
     igual(cat.filter(x => x.s === 2 && !de.has(x.id)).map(x => x.id), [], "documentos publicados sin civilización en niveles/civilizaciones.json"); igual([...de].filter(x => !hay.has(x)), [], "ids que no existen");
   }
   async function lectura() {
-    const p = await abrir({}, true); await ir(p, "#doc-nammu-la-madre-primordial"); await p.waitForSelector(".nv-le .bar");
+    const p = await abrir({}, true); await ir(p, "#doc-caida-de-ur"); await p.waitForSelector(".nv-le .bar");
     const baja = f => p.evaluate(f => { const c = document.querySelector(".page .bd"); c.scrollTop = (c.scrollHeight - c.clientHeight) * f; }, f), pasa = async s => { for (let i = 0; i < s; i++) await p.clock.runFor(1000); };
     // el observador de lo visible va con los fotogramas reales: hay que dejarle un momento tras cada desplazamiento
     const mira = async (f, s) => { await baja(f); await p.clock.runFor(50); await p.evaluate(() => 1); await new Promise(r => setTimeout(r, 120)); await pasa(s); };
@@ -90,7 +90,7 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
   }
   async function movil() {
     for (const n of ["Pixel 7", "iPad Mini"]) { const {defaultBrowserType, ...o} = devices[n], p = await abrir(o), z = n.replace(" ", ""); await ir(p, "#lotuyo"); await poner(p, {xp: 1400, vis: 5});
-      for (const [i, s] of ["#lotuyo", "#lotuyo/nivel", "#juegos/quienes", "#doc-ur"].entries()) { await ir(p, `?${i}${s}`); await p.waitForTimeout(500); const v = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); di(v <= 0, `${n} ${s} sin desplazamiento lateral`); if (i < 2) await foto(p, z + i, {fullPage: true}); }
+      for (const [i, s] of ["#lotuyo", "#lotuyo/nivel", "#juegos/quienes", "#doc-uruk"].entries()) { await ir(p, `?${i}${s}`); await p.waitForTimeout(500); const v = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); di(v <= 0, `${n} ${s} sin desplazamiento lateral`); if (i < 2) await foto(p, z + i, {fullPage: true}); }
       await p.locator(".nv-le").scrollIntoViewIfNeeded(); await foto(p, z + "-lectura"); await poner(p, {xp: 7600, vis: 8}); await p.reload(); await p.waitForSelector(".nv-as[open]"); await p.waitForTimeout(3200); await foto(p, z + "-ascenso"); }
   }
   const solo = process.argv.slice(3), T = Object.fromEntries(Object.entries({reglas, lectura, juego, ascenso, idiomas, movil}).filter(([n]) => !solo.length || solo.includes(n))); await Promise.all(Object.entries(T).map(([n, f]) => f().catch(e => di(false, `${n}: ${e.message.split("\n").slice(0, 4).join(" ")}`))));
