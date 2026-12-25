@@ -12,7 +12,7 @@
   "mb": 6.3
  },
  "uruk": {
-  "paginas": 31,
+  "paginas": 34,
   "mb": 4.6
  },
  "nippur": {
@@ -36,8 +36,8 @@
   "mb": 0.9
  },
  "inanna-ishtar-diosa-del-amor-y-la-guerra": {
-  "paginas": 10,
-  "mb": 1.1
+  "paginas": 26,
+  "mb": 2.4
  },
  "invencion-de-la-escritura": {
   "paginas": 11,
@@ -216,8 +216,8 @@
   "mb": 1.0
  },
  "gudea-de-lagash": {
-  "paginas": 27,
-  "mb": 3.4
+  "paginas": 29,
+  "mb": 3.9
  },
  "utu-hengal": {
   "paginas": 19,
@@ -228,8 +228,8 @@
   "mb": 4.2
  },
  "iii-dinastia-de-ur": {
-  "paginas": 14,
-  "mb": 1.6
+  "paginas": 26,
+  "mb": 3.2
  },
  "construccion-del-zigurat-de-ur": {
   "paginas": 12,
@@ -264,8 +264,8 @@
   "mb": 3.5
  },
  "caida-de-ur": {
-  "paginas": 10,
-  "mb": 1.2
+  "paginas": 20,
+  "mb": 2.7
  },
  "invasion-elamita-de-ur": {
   "paginas": 9,
