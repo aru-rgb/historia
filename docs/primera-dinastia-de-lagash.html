@@ -1,0 +1,178 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">La Lista real sumeria, que presume de enumerar a todos los reyes del país, no menciona a ninguno de ellos. Y sin embargo son los gobernantes sumerios de su tiempo que mejor conocemos, porque se ocuparon de escribir su propia historia.</p>
+<p>Una <b>dinastía</b> es una serie de gobernantes que se suceden, normalmente de la misma familia. Para entender esta basta con cuatro ideas:</p>
+<ul><li><b>Dónde.</b> En <b><a href="#doc-lagash">Lagash</a></b>, un pequeño estado con varias ciudades en el sudeste de <b>Sumer</b>, la llanura del sur del actual Irak.</li><li><b>Cuándo.</b> Hacia el 2500 – 2340 a. C., justo antes del primer imperio de la región.</li><li><b>Quiénes.</b> Nueve hombres: seis de una familia, dos de otra y uno que no era de ninguna.</li><li><b>Por qué importa.</b> Porque nos dejaron el primer retrato de familia, la primera guerra contada con detalle, el primer pacto de hermandad entre reyes que se conserva y la primera denuncia de abusos de poder.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Época</dt><dd>c. 2500 – 2340 a. C.; según Sallaberger y Schrakamp, c. 2475 – 2300, con unos 30 años de margen</dd><dt>Sede</dt><dd>Girsu y Lagash, en el sur del actual Irak</dd><dt>Fundador</dt><dd>Ur-Nanshe</dd><dt>Último gobernante</dt><dd>Urukagina</dd><dt>Número de gobernantes</dt><dd>Nueve</dd><dt>Títulos</dt><dd><i>Ensi</i> (gobernante en nombre del dios) y, a veces, <i>lugal</i> (rey)</dd><dt>Emblema</dt><dd>El águila con cabeza de león sobre dos leones, imagen del ave Anzu</dd><dt>Dios de la dinastía</dt><dd>Ningirsu; el protector personal de la familia era Shul-utul</dd><dt>Vencida por</dt><dd>Lugalzagesi de Umma</dd></dl></div>
+<div class="box"><h4>Dos nombres que conviene separar</h4>
+<p><b>Lagash</b> era el nombre de la ciudad y también del estado entero, que incluía varias poblaciones.</p>
+<p><b>Girsu</b> era una de ellas, la ciudad del dios Ningirsu, y fue la capital en la práctica. De <a href="#doc-girsu">Girsu</a> procede casi todo lo que sabemos.</p>
+</div>
+<h3 id="los-nueve-gobernantes">Los nueve gobernantes</h3>
+<table class="sm-tab"><thead><tr><th>Gobernante</th><th>Parentesco</th><th>Fecha aprox.</th><th>Lo esencial</th></tr></thead><tbody><tr><td><a href="#doc-ur-nanshe">Ur-Nanshe</a></td><td>Hijo de Gunidu</td><td>c. 2500</td><td>Templos, canales y murallas; madera traída en barcos de Dilmun</td></tr><tr><td><a href="#doc-akurgal">Akurgal</a></td><td>Hijo de Ur-Nanshe</td><td>c. 2470</td><td>Pierde terreno ante Umma</td></tr><tr><td><a href="#doc-eannatum-de-lagash">Eannatum</a></td><td>Hijo de Akurgal</td><td>c. 2450</td><td>Estela de los Buitres; «rey de Kish»</td></tr><tr><td><a href="#doc-enannatum-i">Enannatum I</a></td><td>Hermano de Eannatum</td><td>c. 2425</td><td>Lucha contra Ur-Lumma</td></tr><tr><td><a href="#doc-entemena">Enmetena</a></td><td>Hijo de Enannatum I</td><td>c. 2400</td><td>Historia de la frontera; pacto con Uruk; al menos 19 años</td></tr><tr><td><a href="#doc-enannatum-ii">Enannatum II</a></td><td>Hijo de Enmetena</td><td>c. 2380</td><td>Reinado breve</td></tr><tr><td><a href="#doc-enentarzi">Enentarzi</a></td><td>Sin parentesco conocido</td><td>c. 2370</td><td>Antes, administrador del templo de Ningirsu</td></tr><tr><td><a href="#doc-lugalanda">Lugalanda</a></td><td>Hijo de Enentarzi</td><td>c. 2365</td><td>Algo más de seis años</td></tr><tr><td><a href="#doc-urukagina">Urukagina</a></td><td>No lo dice</td><td>c. 2350 – 2340</td><td>«Reformas»; derrota final</td></tr></tbody></table>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 2500 a. C.</b>Ur-Nanshe funda la dinastía.</li><li><b>c. 2470 a. C.</b>Akurgal. Umma entra en el Gu-edena.</li><li><b>c. 2450 a. C.</b>Eannatum vence a Umma y a otras ciudades.</li><li><b>c. 2425 a. C.</b>Enannatum I. La guerra se reabre.</li><li><b>c. 2400 a. C.</b>Enmetena derrota a Ur-Lumma y pacta con Uruk.</li><li><b>c. 2380 a. C.</b>Enannatum II, último de la familia.</li><li><b>c. 2370 a. C.</b>Enentarzi, antes administrador del templo de Ningirsu.</li><li><b>c. 2365 a. C.</b>Lugalanda, su hijo.</li><li><b>c. 2350 – 2340 a. C.</b>Urukagina. Fin de la independencia.</li></ol>
+<p class="nota">Las fechas de cada reinado son aproximadas. Solo se conoce con precisión la duración de algunos reinados, no los años absolutos.</p>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Estos nueve hombres no gobernaron un imperio. Su estado cabría hoy en una provincia pequeña.</p>
+<p>Pero fueron de los primeros que sintieron la necesidad de explicarse. El primero hizo listas de lo que había construido. El tercero contó una batalla. El quinto, un pleito. El último, los abusos de sus antecesores. <b>En siglo y medio, la escritura de los reyes pasó de una línea en un ladrillo a un texto capaz de argumentar.</b></p>
+<p>Por eso los conocemos como personas, y a los de otras ciudades, solo como nombres.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de la dinastía contada entera y en orden, desde un hombre sin antepasados hasta una lista de templos quemados. Está todo lo esencial que se sabe. Casi todo lo escribieron ellos, y conviene recordarlo. Los personajes principales tienen además su propio documento, donde se cuentan con más detalle.</p>
+<h3 id="un-estado-con-varias-cabezas">Un estado con varias cabezas</h3>
+<p>Hace unos 4.500 años no había un país llamado Sumer con un solo rey. Había ciudades, cada una con su dios, sus canales y su gobernante.</p>
+<p>Lagash era una de las grandes. Reunía varias poblaciones. <b>Girsu</b>, donde estaba el templo de <b><a href="#doc-ningirsu-dios-de-lagash">Ningirsu</a></b>, el dios guerrero. La ciudad de Lagash, la más extensa. <b><a href="#doc-nina">Nina</a></b>, junto a las marismas. Y un puerto, Guabba, por donde llegaban los barcos del golfo.</p>
+<p>Antes de esta historia mandaba allí un tal Lugal-sha-engur, del que solo queda el nombre en una maza. <b><a href="#doc-mesilim-de-kish">Mesalim</a></b>, el rey de <a href="#doc-kish">Kish</a>, ponía orden desde lejos. Había medido con una cuerda la frontera entre Lagash y su vecina <b><a href="#doc-umma">Umma</a></b>, y había plantado una piedra en medio de un campo.</p>
+<h3 id="el-hombre-del-cesto">El hombre del cesto</h3>
+<p>Hacia el 2500 a. C. aparece un gobernante nuevo. Dice que se llama <b>Ur-Nanshe</b> y que es hijo de Gunidu. No dice qué era Gunidu, y ese silencio lo cuenta todo. No era rey.</p>
+<p>Había llegado al poder, no sabemos cómo, y necesitaba que se notara. Construyó. Unos diecinueve edificios, una docena de estatuas, unos diez canales y una muralla. Repartió las obras entre todas las ciudades. Cada templo cosía un trozo del territorio.</p>
+<p>Y se hizo retratar con un cesto de ladrillos en la cabeza, delante de sus hijos, cada uno con su nombre escrito en la falda. No había antepasados que enseñar. Enseñó descendientes.</p>
+<figure class="ia " id="foto-ur-nanshe" style="--ar:1.2500"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Relieve de Ur-Nanshe"><div class="ia-m"><img src="img/fotos/ur-nanshe-relieve-louvre-ao2344.jpg" width="1100" height="880" loading="lazy" decoding="async" alt="Relieve de Ur-Nanshe"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Relieve de Ur-Nanshe"><div class="ia-m"><img src="img/fotos/ur-nanshe-relieve-louvre-ao2344.jpg" width="1100" height="880" loading="lazy" decoding="async" alt="Relieve de Ur-Nanshe"></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Relieve de Ur-Nanshe</b>. Arriba, el rey lleva en la cabeza la cesta de ladrillos ante su familia; abajo, preside un banquete. Los nombres están escritos junto a las figuras. Caliza, c. 2500 a. C. Museo del Louvre, AO 2344.<span class="ia-av ia-av-no">Fotografía real. Marie-Lan Nguyen · Wikimedia Commons, CC BY 2.5.</span></figcaption></figure>
+<h3 id="los-troncos-del-golfo">Los troncos del golfo</h3>
+<p>En su país casi no había árboles buenos para un techo. Al final de muchas de sus listas añade una frase: los barcos de <b><a href="#doc-dilmun">Dilmun</a></b> le trajeron madera de países extranjeros.</p>
+<p>Dilmun estaba en la zona del actual Baréin, a unos ochocientos kilómetros. Es una de las noticias más antiguas de comercio por mar. Está en una lista de obras, como quien guarda una factura.</p>
+<figure class="ia" id="sumer-56" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Lagash y su canal, junto a la marisma"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-56-1600.webp" srcset="img/civ/sumer/sumer-56-640.webp 640w, img/civ/sumer/sumer-56-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Lagash y su canal, junto a la marisma. Los barrios de Lagash junto al canal que unía Girsu, Lagash y Nigin, hacia el 2450 a. C."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Lagash y su canal, junto a la marisma"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-56-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Lagash y su canal, junto a la marisma</b>. Los barrios de Lagash junto al canal que unía Girsu, Lagash y Nigin, hacia el 2450 a. C.<span class="ia-fu">Fuentes: Hammer, «Multi-centric, marsh-based urbanism at Tell al-Hiba» (2022) y la respuesta de Pittman y otros (2023); McMahon y otros, «Dense urbanism…» (Antiquity, 2023).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="el-hijo-que-perdio-el-campo">El hijo que perdió el campo</h3>
+<p><b>Akurgal</b> estaba en la losa de su padre, en la fila de los niños. Gobernó poco y dejó poquísimas inscripciones.</p>
+<p>En su tiempo, <b><a href="#doc-ush-de-umma">Ush</a></b>, gobernante de Umma, arrancó la piedra de Mesalim y entró en la llanura del <b>Gu-edena</b>, la mejor tierra de la frontera. Mesalim estaba muerto y nadie podía hacer de árbitro.</p>
+<p>No sabemos si Akurgal no pudo o no supo echarlo. Dejó a sus hijos un campo menos y una cuenta pendiente.</p>
+<h3 id="el-hombre-que-sono-con-la-victoria">El hombre que soñó con la victoria</h3>
+<p><b>Eannatum</b>, el nieto, sí supo.</p>
+<p>Contó que el dios Ningirsu se le había aparecido en sueños para prometerle la victoria. Contó que en la batalla lo hirió una flecha, que la partió y que siguió. Umma perdió. Con el nuevo gobernante enemigo hizo un pacto muy detallado, con seis juramentos ante los dioses.</p>
+<p>Encargó una losa de casi dos metros donde los soldados avanzan sobre los muertos y los buitres se llevan las cabezas. Es la <b>Estela de los Buitres</b>.</p>
+<p>Luego peleó con medio mundo: Uruk, Ur, Akshak, Kish, Mari, gente de Irán. Se tituló «rey de Kish», que quería decir estar por encima de todos. Durante unos años, Lagash fue probablemente la ciudad más temida del sur.</p>
+<h3 id="el-hermano">El hermano</h3>
+<p>Murió, y no lo sucedió un hijo, sino un hermano, <b>Enannatum</b>.</p>
+<p>Lo que un hombre fuerte sujeta con la mano se suelta cuando abre la mano. En Umma mandaba ahora <b><a href="#doc-ur-lumma-de-umma">Ur-Lumma</a></b>, y tenía un motivo para romper el pacto. Su ciudad debía a Lagash una cantidad de cebada que, con los intereses, se había vuelto imposible de pagar.</p>
+<p>Quemó las piedras de la frontera, derribó las capillas, contrató soldados extranjeros y cruzó. Enannatum le salió al encuentro. Los textos de Lagash no dicen claramente cómo le fue. Cuando los tuyos no cuentan cómo te ha ido, mala señal.</p>
+<h3 id="el-abogado">El abogado</h3>
+<p>Lo resolvió su hijo, <b>Enmetena</b>.</p>
+<p>Persiguió a Ur-Lumma hasta su ciudad. En la orilla de un canal quedaron sesenta tiros de asnos sin dueño. En Umma se hizo con el poder un administrador de templo, <b><a href="#doc-il-de-umma">Il</a></b>, que volvió a desviar el agua. Esta vez, según cuenta, Enmetena no mandó soldados, sino mensajeros.</p>
+<p>Y entonces hizo algo que nadie había hecho antes, que sepamos. Escribió en un cono de barro <b>la historia entera del conflicto</b>, desde los tiempos de Mesalim. No celebraba una victoria. Explicaba por qué tenía razón. Es la primera vez que alguien usa el pasado como prueba.</p>
+<figure class="ia est" id="foto-vaso-enmetena" style="--ar:0.6636"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Vaso de plata de Enmetena"><div class="ia-m"><img src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730" height="1100" loading="lazy" decoding="async" alt="Vaso de plata de Enmetena"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Vaso de plata de Enmetena"><div class="ia-m"><img src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730" height="1100" loading="lazy" decoding="async" alt="Vaso de plata de Enmetena"></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>Vaso de plata de Enmetena</b>. Vaso de plata sobre pie de cobre, dedicado al dios Ningirsu, con el águila de cabeza de león de Lagash grabada en la panza. C. 2400 a. C. Museo del Louvre, AO 2674.<span class="ia-av ia-av-no">Fotografía real. Jastrow · Wikimedia Commons, dominio público.</span></figcaption></figure>
+<h3 id="el-hermano-de-uruk">El hermano de Uruk</h3>
+<p>A Enmetena le debemos otras dos cosas que siguen sonando modernas.</p>
+<p>Hacia el oeste, en Uruk, gobernaba <b><a href="#doc-lugal-kinishe-dudu">Lugal-kinishe-dudu</a></b>. Los dos acordaron ser hermanos. Se conservan muchos clavos de arcilla que lo recuerdan. Es el pacto de este tipo más antiguo que conocemos. Entre tanta guerra, a uno se le ocurrió que también se podía firmar no hacerla.</p>
+<p>Y perdonó deudas. Usó la palabra <b><i>amargi</b></i>, «vuelta a la madre». Era lo que pasaba cuando alguien que servía en casa ajena por una deuda volvía a la suya. Dijo que había devuelto los hijos a sus madres. También liberó a gente de Uruk, de <a href="#doc-larsa">Larsa</a> y de Bad-Tibira.</p>
+<p>Gobernó al menos diecinueve años. Se conserva una estatua suya sin cabeza, que fue robada del Museo de Irak en 2003, apareció en Nueva York y volvió a casa en 2010.</p>
+<h3 id="el-ultimo-de-la-casa">El último de la casa</h3>
+<p>Su hijo, <b>Enannatum II</b>, reinó poco. Se conoce de él apenas una inscripción sobre una fábrica de cerveza que reparó para Ningirsu.</p>
+<p>Con él, la familia del hombre del cesto desaparece de los textos. Cinco generaciones. Nadie explicó cómo acabó. No hay noticia de un golpe, ni de una peste, ni de una derrota. Hay un nombre y, después, otro que no es de la familia.</p>
+<h3 id="el-administrador">El administrador</h3>
+<p>El siguiente, <b>Enentarzi</b>, venía del templo. Llevaba años administrando los bienes de Ningirsu.</p>
+<p>De cuando tenía aquel cargo se conserva una carta. Se la escribe otro administrador para darle una noticia urgente. Seiscientos <b>elamitas</b>, gente del actual Irán, habían entrado a robar y se llevaban el botín. Los habían alcanzado y vencido. Es de las cartas más antiguas que se conocen, y ya empieza como empezarán casi todas: ha pasado algo y tienes que saberlo.</p>
+<p>Cuando gobernó, Enentarzi siguió haciendo lo que sabía hacer. Llevar cuentas.</p>
+<h3 id="la-mujer-que-comerciaba">La mujer que comerciaba</h3>
+<p>Le siguió su hijo <b>Lugalanda</b>, y con él, una mujer que sabía hacer negocios, <b>Baranamtara</b>.</p>
+<p>Dirigía una casa con campos, rebaños, pesca y talleres, y cientos de trabajadores. Intercambió regalos con la esposa del gobernante de <a href="#doc-adab">Adab</a>, compró ganado en Elam y envió lana y plata a Dilmun, de donde llegaba el cobre. Lo sabemos porque sus escribas lo apuntaban todo.</p>
+<p>Las tierras de los dioses y las de la familia empezaron a parecerse mucho. En los campos de Ningirsu crecían las cebollas del gobernante.</p>
+<h3 id="el-que-lo-denuncio">El que lo denunció</h3>
+<p>Hacia el 2350 a. C. llegó <b>Urukagina</b>. No dijo de quién era hijo.</p>
+<p>Dijo que aquello no podía seguir así. Que los jefes se quedaban con las barcas, con los burros y con el pescado de la gente. Que enterrar a un padre costaba una fortuna. Que un poderoso no podía obligar a un pobre a venderle su casa. Lo escribió varias veces, en conos de barro.</p>
+<p>No echó a nadie a la calle. El anterior siguió vivo, y su viuda tuvo un entierro magnífico. Las tierras de la reina pasaron a nombre de una diosa, y la nueva reina, <b>Shasha</b>, siguió dirigiéndolas. Cambiaron cosas, y otras solo cambiaron de nombre.</p>
+<h3 id="el-vecino-que-nunca-olvido">El vecino que nunca olvidó</h3>
+<p>Mientras tanto, en Umma había nacido un hombre distinto. <b><a href="#doc-lugalzagesi">Lugalzagesi</a></b> ya no discutía por un campo. Mandaba también en Uruk y estaba reuniendo ciudades.</p>
+<p>Atacó una vez, y otra, y otra. Unos fragmentos hallados en 2023 cuentan hasta cinco ataques, todos rechazados. En los documentos, Urukagina pasó de llamarse rey de Lagash a llamarse rey de Girsu. El país se le encogía en la firma.</p>
+<h3 id="la-ultima-pagina">La última página</h3>
+<p>Hacia el 2340 a. C., el hombre de Umma entró a sangre y fuego en los santuarios.</p>
+<p>Un escriba de Lagash hizo la lista. Este templo, quemado. Este otro, saqueado. Esta estatua, rota. La cebada de los campos del dios, arrancada antes de madurar. Terminó con una maldición: que el pecado caiga sobre el cuello del culpable, y no sobre mi rey.</p>
+<p>Es la última palabra de la dinastía. Había empezado con la lista de los templos que construyó Ur-Nanshe. Acabó con la lista de los que ardieron.</p>
+<h3 id="lo-que-vino-despues">Lo que vino después</h3>
+<p>Pocos años más tarde, <b><a href="#doc-sargon-de-acad">Sargón de Acad</a></b> venció a Lugalzagesi y conquistó todo el sur. Lagash tuvo gobernantes sometidos al imperio. Cuando el imperio cayó, volvió a brillar con otra familia, la <b><a href="#doc-segunda-dinastia-de-lagash">segunda dinastía</a></b>, la de <a href="#doc-gudea-de-lagash">Gudea</a>. No hay prueba de que descendiera de la primera.</p>
+<p>Siglos después, los que hicieron la gran lista de los reyes de Sumer se la dejaron fuera. A alguien de Lagash debió de molestarle. Se conserva una «Lista de los gobernantes de Lagash» con reinados fabulosos, que los estudiosos consideran una parodia o una réplica.</p>
+<p>Desde 1877, los arqueólogos franceses fueron sacando de Girsu los conos, los clavos y las losas. De los reyes de la lista oficial, de muchos no se ha encontrado nada. De estos nueve, a los que nadie apuntó, han salido cientos de textos.</p>
+</section>
+<section class="hoja" data-blk="III. Cómo funcionaba el estado">
+<span class="hb">III. Cómo funcionaba el estado</span>
+<h2 id="3-1-una-dinastia-o-tres-familias">3.1 ¿Una dinastía o tres familias?</h2>
+<p><b>En pocas palabras.</b> Llamarla «dinastía» es cómodo, pero algo engañoso.</p>
+<p>La familia de Ur-Nanshe gobierna seis veces. Enentarzi y Lugalanda son otra familia. Urukagina es un caso aparte. Los historiadores los agrupan porque gobernaron seguidos el mismo estado.</p>
+<p>Ellos mismos parecen haber cuidado la continuidad: Urukagina, que criticó a los anteriores, siguió haciendo ofrendas a los antepasados de Lugalanda.</p>
+<p>Las relaciones familiares, con lo documentado y lo dudoso separados, están en el <a href="#arboles/lagash1">árbol de la I dinastía de Lagash</a>.</p>
+<h2 id="3-2-el-gobernante-y-el-dios">3.2 El gobernante y el dios</h2>
+<p><b>En pocas palabras.</b> El dueño del país era un dios. El que mandaba, su encargado.</p>
+<p>El <b><i>ensi</b></i> administraba los campos, el ejército y los canales de Ningirsu, como el encargado de una finca cuyo propietario vive en otro sitio. El problema es que el propietario no pedía cuentas en voz alta. La línea entre lo del dios y lo del gobernante era fácil de cruzar. Es el fondo de los textos de Urukagina.</p>
+<h2 id="3-3-la-casa-de-la-reina">3.3 La casa de la reina</h2>
+<p><b>En pocas palabras.</b> Una institución con cientos de trabajadores, dirigida por una mujer.</p>
+<p>Las esposas de los últimos gobernantes, Baranamtara y Shasha, no tenían un título de adorno. Sus escribas anotaban lo que recibía cada tejedora, cada pescador y cada pastor. Es uno de los mejores ejemplos de poder económico femenino del III milenio a. C.</p>
+<h2 id="3-4-una-manera-de-contar">3.4 Una manera de contar</h2>
+<p><b>En pocas palabras.</b> Cada uno añadió una forma nueva de escribir.</p>
+<table class="sm-tab"><thead><tr><th>Quién</th><th>Qué escribe</th></tr></thead><tbody><tr><td>Ur-Nanshe</td><td>Listas: construí este templo, construí aquel</td></tr><tr><td>Eannatum</td><td>Imagen y relato juntos</td></tr><tr><td>Enmetena</td><td>Historia para defender un derecho</td></tr><tr><td>Urukagina</td><td>La vida diaria de su ciudad, para criticarla</td></tr></tbody></table>
+<h2 id="3-5-el-aguila-de-lagash">3.5 El águila de Lagash</h2>
+<p><b>En pocas palabras.</b> Era algo parecido a un escudo o una bandera.</p>
+<p>El emblema aparece en la Estela de los Buitres, en el vaso de plata de Enmetena y en placas ofrecidas a los dioses. Es <b>Anzu</b>, un ave divina con cabeza de león, que clava las garras en dos animales. Representaba la fuerza de la tormenta, y con ella la de Ningirsu. Quien lo veía sabía de quién era aquello.</p>
+</section>
+<section class="hoja" data-blk="IV. El final y lo que queda">
+<span class="hb">IV. El final y lo que queda</span>
+<h2 id="4-1-lo-que-nos-dejo">4.1 Lo que nos dejó</h2>
+<p><b>En pocas palabras.</b> Cosas que nos resultan familiares, vistas por primera vez.</p>
+<ul><li><b>El retrato oficial de familia,</b> con Ur-Nanshe.</li><li><b>La guerra explicada con argumentos,</b> con Eannatum y Enmetena.</li><li><b>El tratado entre iguales,</b> con Enmetena y Uruk.</li><li><b>El gobernante que llega prometiendo acabar con los abusos del anterior,</b> con Urukagina.</li></ul>
+<p>Quizá no las inventaron ellos. Son los primeros de los que nos ha llegado la prueba.</p>
+<h2 id="4-2-mito-y-realidad">4.2 Mito y realidad</h2>
+<ul><li><b>«Todos eran de la misma sangre.»</b> Los tres últimos no pertenecían, que sepamos, a la familia del fundador.</li><li><b>«Eran reyes-sacerdotes.»</b> Gobernaban en nombre de un dios, pero el templo tenía sus propios administradores.</li><li><b>«Si son los mejor conocidos, serían los más importantes.»</b> Sabemos mucho de Lagash porque se excavó Girsu. Umma, Uruk o Adab pudieron pesar tanto o más.</li></ul>
+<h2 id="4-3-como-lo-sabemos">4.3 Cómo lo sabemos</h2>
+<p><b>En pocas palabras.</b> Por cientos de inscripciones y por un archivo de cuentas.</p>
+<p>Son dos maneras muy distintas de conocer a alguien. Las inscripciones dicen cómo quería ser visto. Las cuentas dicen en qué gastaba.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>El orden de los nueve gobernantes</td><td>Que Ur-Nanshe tomó el poder sin heredarlo</td><td>Cómo acabó la familia de Ur-Nanshe</td></tr><tr><td>Las guerras con Umma</td><td>Que Enannatum I murió o quedó malherido en la guerra</td><td>Cuántos años gobernaron los primeros</td></tr><tr><td>Que Umma saqueó los templos al final</td><td>Que Girsu pudo resistir</td><td>Cómo murió Urukagina</td></tr></tbody></table>
+<h2 id="4-4-donde-verlo-hoy">4.4 Dónde verlo hoy</h2>
+<ul><li><b>Museo del Louvre, París.</b> Relieves de Ur-Nanshe, Estela de los Buitres, vaso y cono de Enmetena, conos de Urukagina.</li><li><b>Museo de Irak, Bagdad.</b> Estatua de Enmetena.</li><li><b>Tello y al-Hiba, Irak.</b> Los yacimientos de Girsu y de Lagash.</li></ul>
+</section>
+<section class="hoja" data-blk="V. Apéndices">
+<span class="hb">V. Apéndices</span>
+<h2 id="5-1-glosario">5.1 Glosario</h2>
+<ul><li><b>Amargi:</b> «vuelta a la madre»; liberación de deudas y servidumbre.</li><li><b>Anzu:</b> ave mítica con cabeza de león.</li><li><b>Clavo de fundación:</b> objeto inscrito que se enterraba bajo un edificio.</li><li><b>Dilmun:</b> tierra del golfo Pérsico, identificada con Baréin y su entorno.</li><li><b>Elamitas:</b> pueblo del sudoeste del actual Irán.</li><li><b>Ensi:</b> gobernante de una ciudad en nombre de su dios.</li><li><b>Gu-edena:</b> llanura disputada con Umma.</li></ul>
+<h2 id="5-2-para-seguir-leyendo">5.2 Para seguir leyendo</h2>
+<p><a href="#doc-sumer">Civilización sumeria</a> · <a href="#doc-lagash">Lagash</a> · <a href="#doc-girsu">Girsu</a> · <a href="#doc-ur-nanshe">Ur-Nanshe</a> · <a href="#doc-eannatum-de-lagash">Eannatum de Lagash</a> · <a href="#doc-urukagina">Urukagina</a> · <a href="#doc-guerra-entre-lagash-y-umma">Guerra entre Lagash y Umma</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="5-3-fuentes">5.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Cooper, J. S. <i>Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict</i>. Undena, 1983.</li><li>Sallaberger, W. y Schrakamp, I. (eds.). <i>History &amp; Philology</i>. ARCANE 3. Brepols, 2015.</li><li>Molina, M. «Las “Reformas” de Urukagina». Universidad de Murcia, 1995.</li><li><i>Key to Umbria</i>, «First Dynasty of Lagash I: Ur-Nanshe», que resume los estudios de Steinkeller, Pomponio y Rey.</li><li>Wikipedia en inglés: «Ur-Nanshe», «Entemena», «Enentarzi», «Lugalanda» y «Baranamtarra».</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Frayne, D. <i>Presargonic Period (2700–2350 BC)</i>. RIME 1. University of Toronto Press, 2008.</li><li>Steinkeller, P. Estudios de 2019 y 2024 sobre los orígenes de Ur-Nanshe.</li><li>Thureau-Dangin, F. «Une incursion élamite en territoire sumérien». <i>Revue d'Assyriologie</i> 6, 1907.</li></ul>
+</section>

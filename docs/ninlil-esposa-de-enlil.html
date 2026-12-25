@@ -1,0 +1,158 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">De Ninlil se contaba que un dios la forzó junto a un canal. De Ninlil se contaba también que el mismo dios pidió su mano con respeto y envió rebaños, quesos, frutas y metales a casa de su madre. Dos relatos, la misma pareja.</p>
+<p>Si nunca has oído hablar de ella, basta con cuatro ideas:</p>
+<ul><li><b>De quién era.</b> De los <b>sumerios</b>, y después de los asirios, que la llamaban <b>Mullissu</b>.</li><li><b>Cuál era su ciudad.</b> <b><a href="#doc-nippur">Nippur</a></b>, el centro religioso del país.</li><li><b>De qué se ocupaba.</b> De decidir los destinos junto a su marido, <b><a href="#doc-enlil-senor-del-viento">Enlil</a></b>, y de ablandarlo.</li><li><b>Por qué importa.</b> Porque enseña cómo se fabricaba una diosa, y cómo una esposa podía ser la que mandaba.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Ninlil; en acadio, Mullissu o Mulliltu</dd><dt>Significado</dt><dd>Discutido, igual que el de Enlil</dd><dt>Ámbito</dt><dd>Señora de los dioses e intercesora ante Enlil</dd><dt>Ciudad</dt><dd>Nippur; también Tummal</dd><dt>Templo</dt><dd>Ki’ur, junto al Ekur</dd><dt>Esposo</dt><dd>Enlil</dd><dt>Hijos</dt><dd>Nanna y otros</dd><dt>Se identificó con</dt><dd>Sud, diosa de Shuruppak</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 3300 – 3000 a. C.</b>Aparece ya en los textos más antiguos de Uruk.</li><li><b>2112 – 2004 a. C.</b>Los reyes de Ur le dedican barcos y ofrendas en Tummal.</li><li><b>I milenio a. C.</b>Mullissu, esposa de Ashur, dios de Asiria.</li><li><b>Siglo V a. C.</b>Heródoto habla de Mylitta.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>A primera vista es «la mujer de». Su nombre está hecho para hacer pareja con el de él. Sus poemas tratan de cómo se casaron.</p>
+<p>Pero cuando alguien necesitaba algo de Enlil, que daba miedo, iba a ella. Los reyes de <a href="#doc-ur">Ur</a> le construían barcos. En Asiria hablaba a los reyes como a hijos. <b>Tenía el poder de la persona a la que el jefe escucha.</b> No sale en los organigramas, y todo el mundo sabe dónde está su puerta.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Ninlil contada entera y en orden. Las dos bodas no caben en la misma vida, y no hace falta que quepan. Son dos poemas distintos, y aquí van uno detrás de otro. Después viene la historia de quienes la adoraron.</p>
+<h3 id="no-te-banes-en-el-rio">No te bañes en el río</h3>
+<p>En Nippur, cuando solo vivían dioses, había un río limpio, un muelle, un pozo y una muchacha.</p>
+<p>Su madre, <b>Nun-bar-she-gunu</b>, la avisaba. El río es sagrado, no te bañes en él. No andes por la orilla. El Gran Monte, el padre Enlil, tiene los ojos brillantes. Te mirará. Querrá besarte.</p>
+<p>En el poema es el mismo consejo que se ha dado siempre: la que tiene que tener cuidado es ella.</p>
+<p>Hacía calor. Se bañó.</p>
+<h3 id="lo-que-paso-en-la-barca">Lo que pasó en la barca</h3>
+<p>Enlil la vio y le habló. Ella le contestó que no. Sus razones están en el poema, y son las de una chica muy joven: soy pequeña, no sé besar, mi madre me pegará, mis amigas ya no me hablarán.</p>
+<p>Él se lo contó a su ministro como si fuera una cosa que se le ha antojado. El ministro le trajo una barca. Enlil la forzó.</p>
+<p>El texto no lo llama así. Tampoco lo esconde. Quedó embarazada de <b><a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a></b>, que es la luna.</p>
+<h3 id="echadlo-de-la-ciudad">Echadlo de la ciudad</h3>
+<p>Los otros dioses sí pusieron nombre a lo que había hecho. Cincuenta grandes y los siete que deciden los destinos lo detuvieron en el patio de su propio templo. Impuro, le dijeron. Vete de la ciudad.</p>
+<p>Se fue. Era el más poderoso de todos y cumplió la sentencia.</p>
+<h3 id="la-que-siguio-andando">La que siguió andando</h3>
+<p>Ella fue detrás.</p>
+<p>Es la parte que más cuesta entender, y se ha discutido mucho. ¿Lo quería? ¿Buscaba un padre para su hijo? ¿No tenía otro sitio adonde ir? El poema no dice lo que sentía.</p>
+<p>En la puerta de la ciudad preguntó al guardián por Enlil. El guardián era él, disfrazado, y le mintió. Soy tu reina, le dijo ella, y llevo en el vientre al hijo de tu señor. En el río de los muertos preguntó al hombre del río. En la orilla, al barquero. Siempre era él. De los tres encuentros nacieron <b><a href="#doc-nergal-senor-de-la-peste">Nergal</a></b>, Ninazu y Enbilulu, dioses del mundo de abajo y de los canales.</p>
+<p>La luna pudo subir al cielo. Y los sumerios, acabada la historia, cantaban alabanzas a los dos. Por madre Ninlil, sea alabado el padre Enlil.</p>
+<p class="nota">El poema no comenta lo ocurrido como lo haríamos hoy, pero sí muestra a Enlil juzgado y desterrado.</p>
+<h3 id="una-muchacha-en-la-puerta">Una muchacha en la puerta</h3>
+<p>La otra historia empieza en otra ciudad, <b>Eresh</b>.</p>
+<p>Allí vivía <b><a href="#doc-nisaba-diosa-de-la-escritura">Nisaba</a></b>, la diosa de la escritura, con su hija <b>Sud</b>. Era alta, bien vestida y todos se paraban a mirarla. Enlil, que no tenía esposa, pasó por delante, la vio en la puerta y la tomó por una mujer de la calle. Le ofreció ropa de reina.</p>
+<p>Sud lo miró. Estoy en la puerta de mi casa, con mi buen nombre, le dijo. ¿Qué buscas aquí? Mi madre no me deja hablar con desconocidos. Vete.</p>
+<p>Él insistió. Ella le dio la espalda y entró.</p>
+<h3 id="el-mensajero">El mensajero</h3>
+<p>Enlil hizo algo que no le habíamos visto hacer. Reconoció que se había equivocado.</p>
+<p>Llamó a su ministro, <b>Nuska</b>. Ve a Eresh. Dile a la madre que soy un hombre soltero y que quiero casarme con su hija. Que se llamará Ninlil. Que mi casa será suya, que tendrá sus habitaciones y sus tesoros, y que decidirá conmigo los destinos. Y no vayas con las manos vacías, llévale una joya. La llevaba escondida, por si acaso.</p>
+<p>Nisaba lo recibió bien. Ha dicho las palabras justas, contestó. La ofensa está perdonada. Que mande los regalos, y que venga su hermana a buscar a mi niña.</p>
+<p>Sud misma sirvió la cerveza al mensajero.</p>
+<h3 id="quesos-higos-y-polvo">Quesos, higos y polvo</h3>
+<p>Entonces llegaron los regalos, y el poeta disfruta contándolos.</p>
+<p>Bueyes y ciervos. Elefantes, osos y monos. Quesos fuertes, quesos con mostaza, quesos pequeños. Miel dorada y miel blanca. Dátiles, higos, granadas gordas, uvas tempranas, almendras. Fruta de árboles que nadie conocía. Hielo guardado de las montañas. Oro, plata, cristal de roca, cargados en mulas.</p>
+<p>El polvo que levantaban llegó al cielo. En Eresh no cabían, y los rebaños se quedaron por los campos hasta la ciudad siguiente.</p>
+<p>Todo aquello por una muchacha que había dicho que no.</p>
+<h3 id="el-nombre-nuevo">El nombre nuevo</h3>
+<p>Su madre la abrazó. Que seas la mujer que él prefiera, le dijo. Que habléis a solas. Que tengas hijos.</p>
+<p><b>Aruru</b>, la hermana del novio, la llevó de la mano a Nippur. Le perfumaron la cara con aceite. Durmieron juntos en una cama que olía a cedro.</p>
+<p>Por la mañana, Enlil fijó su destino. Desde hoy mi esposa será la reina. Lo que crece en el surco y el tiempo de la cosecha serán tuyos. El arte de escribir, también. Nadie volverá a llamarla Sud, la extranjera. <b>Ninlil</b> será su nombre.</p>
+<p>Y el poeta termina: las casas las lleva una mujer.</p>
+<h3 id="dos-ciudades-en-una-cama">Dos ciudades en una cama</h3>
+<p>Hay que mirar dos veces esta historia tan bonita.</p>
+<p>Sud existió antes que el poema. Era la diosa de <b><a href="#doc-shuruppak">Shuruppak</a></b>, una ciudad importante hacia el 2600 a. C. Cuando Shuruppak perdió fuerza, su diosa no tenía a dónde ir. Contar que se había casado con el dios de Nippur y había cambiado de nombre era una manera muy fina de juntar las dos cosas. No desaparecía. Se mudaba.</p>
+<p>Muchas bodas de dioses fueron así. También muchas bodas de reyes.</p>
+<h3 id="el-barco-de-los-reyes-de-ur">El barco de los reyes de Ur</h3>
+<p>Hacia el 2100 a. C., los reyes de <a href="#doc-iii-dinastia-de-ur">Ur</a> la querían a ella tanto como a su marido.</p>
+<p>Cerca de Nippur, junto al agua, estaba <b>Tummal</b>, su lugar preferido. Allí se celebraba una fiesta. <a href="#doc-shulgi">Shulgi</a> le hizo una barca con toldo, con cada parte comparada a algo hermoso, y un himno la describe pieza por pieza. Enlil y Ninlil se embarcaban. Iban a pasar unos días a Tummal, con comida, música y luces en el agua, y el rey iba con ellos. Las esteras de la barca eran la luz del día, dice el himno, y sus pértigas, dragones dormidos. Al amanecer volvían a Nippur, y ella le deseaba al rey noches largas con la corona y días largos con el cetro.</p>
+<p>Era unas vacaciones de dioses. Y era política: el rey salía de allí con otro año de permiso.</p>
+<h3 id="la-abogada">La abogada</h3>
+<p>Cuando un rey tenía que pedir perdón, se lo pedía a ella. Habla con él, le decían. Di una buena palabra por mí.</p>
+<p>Un himno la describe sentada junto a Enlil en lo alto, comiendo de la misma mesa. Él toma las decisiones con ella, susurrando. Lo que deciden los dos no lo cambia nadie. Al que tiene un marido que hace temblar las montañas le basta con hablar bajo.</p>
+<h3 id="una-diosa-con-cara-de-leona">Una diosa con cara de leona</h3>
+<p>Mil años después cambió de país.</p>
+<p>Los reyes de <b>Asiria</b>, en el norte, habían puesto a su dios <b>Ashur</b> en el sitio de Enlil. Le faltaba una esposa a la altura, y le dieron la de Enlil. La llamaban <b>Mullissu</b>. Se la mezcló con la Ishtar de Nínive, y su animal era el león.</p>
+<p>Hablaba por boca de profetas. Al rey <b>Asurbanipal</b>, que de niño había sido confiado al templo, le decía que lo había llevado en brazos y le había dado el pecho. No tengas miedo. Era la voz de siempre, la que estaba al lado del poder y sabía hablar en voz baja.</p>
+<h3 id="lo-que-oyo-herodoto">Lo que oyó Heródoto</h3>
+<p>En el siglo V a. C., el griego <b>Heródoto</b> escribió que los asirios llamaban a Afrodita <b>Mylitta</b>. Es ella, con el nombre estropeado por el viaje.</p>
+<p>Contó también que todas las mujeres de Babilonia tenían que entregarse una vez a un extraño en su templo. Se ha repetido durante siglos. Los especialistas de hoy no le creen, porque ningún texto de allí dice nada parecido.</p>
+<p>Los hechiceros de la zona siguieron poniendo su nombre en los cuencos mágicos hasta varios siglos después de Cristo. Había empezado de muchacha en un río. Terminó de palabra que da suerte.</p>
+</section>
+<section class="hoja" data-blk="III. Quién era Ninlil">
+<span class="hb">III. Quién era Ninlil</span>
+<h2 id="3-1-el-nombre">3.1 El nombre</h2>
+<p><b>En pocas palabras.</b> «Señora» de algo que no sabemos.</p>
+<p>Es la pareja del nombre de Enlil, y tiene el mismo problema. «Señora del viento» es la traducción más repetida y la menos segura.</p>
+<h2 id="3-2-una-diosa-hecha-de-varias">3.2 Una diosa hecha de varias</h2>
+<p><b>En pocas palabras.</b> Absorbió a otras.</p>
+<ul><li><b>Sud</b>, de Shuruppak.</li><li><b>Kutushar</b>, la señora de Tummal, a la que se llama madre de Nergal o de Ninurta.</li><li><b>Mullissu</b>, en Asiria, donde se confunde con la Ishtar de Nínive.</li></ul>
+<div class="box"><h4>Por qué dos historias de boda</h4>
+<p>La de Sud puede explicar cómo la diosa de <a href="#doc-shuruppak">Shuruppak</a> pasó a formar parte de la familia de Nippur. Unir a dos dioses era una manera de unir dos ciudades.</p>
+</div>
+</section>
+<section class="hoja" data-blk="IV. Cómo se la adoraba">
+<span class="hb">IV. Cómo se la adoraba</span>
+<h2 id="4-1-ki-ur-y-tummal">4.1 Ki’ur y Tummal</h2>
+<p><b>En pocas palabras.</b> Una casa junto a la de su marido y otra para las fiestas.</p>
+<p>El <b>Ki’ur</b> estaba dentro del recinto del <a href="#doc-ekur-el-templo-de-enlil-en-nippur">Ekur</a>. <b>Tummal</b>, un lugar cercano a Nippur que no se ha localizado con seguridad, era donde se celebraba la fiesta de las barcas. Un texto escolar cuenta la lista de los reyes que lo repararon.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de ella">
+<span class="hb">V. Lo que queda de ella</span>
+<h2 id="5-1-mito-y-realidad">5.1 Mito y realidad</h2>
+<ul><li><b>«Significa “señora del viento”.»</b> Es una traducción antigua muy repetida y muy insegura.</li><li><b>«Es Lilith.»</b> Los nombres se parecen, pero no hay relación demostrada.</li><li><b>«En su templo había prostitución sagrada.»</b> Lo escribió Heródoto. No lo confirma ningún texto mesopotámico.</li></ul>
+<h2 id="5-2-como-lo-sabemos">5.2 Cómo lo sabemos</h2>
+<p>Por los dos poemas, por himnos a Enlil y por las cuentas de la época de Ur, que apuntan los animales y los barcos de sus fiestas.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que era la esposa de Enlil y vivía en Nippur</td><td>Que su nombre se creó para emparejarlo con el de él</td><td>Qué función tenía antes</td></tr><tr><td>Que absorbió a Sud</td><td>Que en Tummal se celebraba su boda</td><td>Dónde estaba exactamente Tummal</td></tr><tr><td>Que en Asiria fue la esposa de Ashur</td><td>Que Mylitta es ella</td><td>Cómo se la representaba en Sumer</td></tr></tbody></table>
+<h2 id="5-3-donde-verla-hoy">5.3 Dónde verla hoy</h2>
+<ul><li><b>Penn Museum, Filadelfia.</b> Tablillas de Nippur con sus poemas.</li><li><b>Museo Británico, Londres.</b> Profecías y textos asirios de Nínive en que aparece como Mullissu.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Intercesora:</b> quien pide a favor de otro.</li><li><b>Tummal:</b> santuario de Ninlil cercano a Nippur.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-enlil-senor-del-viento">Enlil</a> · <a href="#doc-nippur">Nippur</a> · <a href="#doc-nisaba-diosa-de-la-escritura">Nisaba</a> · <a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Brisch, N. «Ninlil (Mulliltu, Mullissu, Mylitta) (goddess)». <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: <i>Enlil y Ninlil</i> (1.2.1), <i>Enlil y Sud</i> (1.2.2) y <i>Enlil en el Ekur</i> (4.05.1).</li><li>Himno de Shulgi sobre la barca de Ninlil, <i>Shulgi R</i> (2.4.2.18), en el mismo corpus de Oxford.</li><li>Wikipedia en inglés: «Ninlil».</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Krebernik, M. «Ninlil». <i>Reallexikon der Assyriologie</i>, 1998 – 2001.</li></ul>
+</section>

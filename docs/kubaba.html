@@ -1,0 +1,177 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Entre más de un centenar de reyes hay una mujer. La lista no la presenta como hija ni como esposa de nadie. Dice su oficio: tabernera. Y dice lo que hizo: afirmó los cimientos de Kish. Después le concede cien años de reinado y pasa a otra cosa.</p>
+<p>Si nunca has oído hablar de ella, basta con quedarse con cuatro ideas:</p>
+<ul><li><b>Dónde reinó, según la tradición.</b> En <b><a href="#doc-kish">Kish</a></b>, la gran ciudad del norte de <b>Sumer</b>, en el actual Irak.</li><li><b>Cuándo.</b> La tradición la coloca hacia el 2500 – 2400 a. C. Ningún documento de esa época la nombra.</li><li><b>Qué era.</b> Tabernera primero y «rey» después. El texto usa la misma palabra que para los hombres.</li><li><b>Por qué se la recuerda.</b> Porque es <b>la única mujer de la Lista real sumeria</b>, el texto que ponía en orden a todos los reyes.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Kubaba, también Ku-Bau o Kug-Bau; quizá «Baba es brillante»</dd><dt>Época</dt><dd>Situada por la tradición hacia el 2500 – 2400 a. C.</dd><dt>Cargo</dt><dd>«Rey» (<i>lugal</i>) de Kish según la Lista real</dd><dt>Oficio</dt><dd>Tabernera</dd><dt>Hijo</dt><dd>Puzur-Suen</dd><dt>Nieto</dt><dd>Ur-Zababa</dd><dt>Reinado</dt><dd>100 años, cifra legendaria</dd><dt>Existencia</dt><dd>Sin confirmar; hoy se la suele considerar legendaria</dd><dt>Es famosa por</dt><dd>Ser la única mujer de la Lista real sumeria</dd></dl></div>
+<figure class="ia" id="sumer-33" data-diseno="11 E · Vida cotidiana · ocio" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Un banquete en Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-33-1600.webp" srcset="img/civ/sumer/sumer-33-640.webp 640w, img/civ/sumer/sumer-33-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Un banquete en Ur. Un banquete con música de lira, como en el Estandarte de Ur."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Un banquete en Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-33-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Un banquete en Ur</b>. Un banquete en Ur. La cerveza se bebía a veces con cañas, de un recipiente común.<span class="ia-fu">Fuentes: Estandarte de Ur, cara de la paz (British Museum); liras y Juego Real de Ur.</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<h3 id="linea-de-su-recuerdo">Línea de su recuerdo</h3>
+<p class="nota">Ninguna fecha de su vida está documentada. Lo que sigue es cuándo se habló de ella.</p>
+<ol class="lt"><li><b>Según la tradición</b>Reina en Kish. Después lo hacen su hijo y su nieto.</li><li><b>c. 2100 – 1800 a. C.</b>La Lista real recoge su nombre.</li><li><b>II y I milenio a. C.</b>Los adivinos la citan en sus presagios.</li><li><b>Después de c. 1100 a. C.</b>La Crónica Weidner cuenta su ascenso como premio de Marduk.</li><li><b>Siglo XX</b>Se propone que la reina y la diosa de Carquemis son la misma. Hoy se descarta.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Hay poco que contar de ella y mucho que pensar.</p>
+<p><b>Es la primera mujer a la que un texto coloca en una lista de reyes con su mismo título.</b> Exista o no, <b>demuestra que los sumerios podían imaginar a una mujer en el trono</b>, y sin sentirse obligados a dar explicaciones.</p>
+<p>Y es <b>un ejemplo perfecto de cómo cambia un personaje según quién lo cuente</b>. Para unos fue una fundadora. Para otros, una mujer buena que daba de comer. Para otros, una desgracia. Ninguno la había conocido.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Kubaba contada entera y en orden, desde el mostrador de su taberna hasta la fama que tiene hoy. No es una vida comprobada, y es corta, porque los antiguos escribieron muy poco sobre ella. Está todo lo que dijeron. Se explica también el mundo en que la imaginaban, porque sin él no se entiende por qué llamaba tanto la atención.</p>
+<h3 id="una-linea-en-una-lista">Una línea en una lista</h3>
+<p>Hacia el 2000 a. C., en el sur del actual Irak, los escribas copiaban un texto largo y repetitivo. Hoy lo llamamos la <b>Lista real sumeria</b>. Empieza cuando la realeza bajó del cielo y va diciendo, ciudad por ciudad, quién mandó y cuántos años. En Kish, fulano fue rey. Reinó tantos años. Mengano, hijo de fulano, reinó tantos años.</p>
+<p>Son nombres de hombre, uno detrás de otro. Y de pronto: en Kish, Kubaba, la tabernera, la que afirmó los cimientos de Kish, fue rey. Reinó cien años.</p>
+<p>Es todo. Una línea. Lo que viene a continuación es lo que se puede sacar de ella, y lo que otros le añadieron.</p>
+<h3 id="lo-que-no-sabemos-de-su-infancia">Lo que no sabemos de su infancia</h3>
+<p>De los demás reyes, la lista dice a menudo de quién eran hijos. De ella, no.</p>
+<p>No sabemos cómo se llamaban sus padres, dónde nació ni si tuvo marido. Eso es ya una pista de cómo la veían. <b>Esto es lo que se cree</b>: que la tradición la recordaba como una mujer de origen corriente, sin familia importante detrás. Lo que se consideró digno de escribir no fue su apellido, sino su trabajo.</p>
+<p>Su nombre se suele explicar como «Baba es brillante» o «plata de Baba». Baba era una diosa. Era un nombre piadoso y normal.</p>
+<h3 id="la-casa-de-la-cerveza">La casa de la cerveza</h3>
+<p>Tabernera. Para entenderlo hay que quitarse de la cabeza la taberna de las películas.</p>
+<p>La cerveza era comida. Se hacía con cebada, era espesa, y se bebía a cualquier hora. Con ella se pagaba a los trabajadores y con ella se daba de beber a los dioses. El agua de los canales, en cambio, no era de fiar. Quien vendía cerveza tenía un negocio y conocía a todo el barrio. Y muchas veces era una mujer.</p>
+<h3 id="la-que-fiaba">La que fiaba</h3>
+<p>También prestaba. Si te faltaba grano hasta la cosecha, la tabernera te fiaba, y en verano se cobraba. Era un poco bar, un poco tienda y un poco banco.</p>
+<p>En las leyes de Babilonia, unos siglos después, aparecen varias normas para ellas. Una castiga a la que haga trampas con el precio. Otra, a la que sepa que en su casa se reúnen conspiradores y no los denuncie.</p>
+<p>Es una buena pista de lo que pasaba en esos sitios. Se bebía, se hacían tratos y se hablaba de política.</p>
+<figure class="ia" id="sumer-35" data-diseno="13 A · Inventos · invento" style="--ar:1.5000"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Balanza de platillos y pesas de piedra en forma de pato"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-35-1600.webp" srcset="img/civ/sumer/sumer-35-640.webp 640w, img/civ/sumer/sumer-35-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="1920" height="1280" loading="lazy" decoding="async" alt="Balanza de platillos y pesas de piedra en forma de pato. Balanza y pesas en forma de pato: así se pesaba la plata."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Balanza de platillos y pesas de piedra en forma de pato"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-35-1920.webp" width="1920" height="1280" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Balanza de platillos y pesas de piedra en forma de pato</b>. Balanza y pesas en forma de pato: así se pesaba la plata.<span class="ia-fu">Fuentes: Pesas en forma de pato de Ur y Larsa; balanzas conservadas; Powell, «Masse und Gewichte» (RlA).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="una-tabernera-en-el-fin-del-mundo">Una tabernera en el fin del mundo</h3>
+<p>En la historia de <a href="#doc-gilgamesh">Gilgamesh</a>, cuando el héroe llega al fin del mundo, sucio y desesperado, la que lo recibe es una tabernera, <b>Siduri</b>. En una de las versiones le da el mejor consejo de todo el poema.</p>
+<p>Así que una mujer con dinero, con contactos y con la cabeza en su sitio no era algo raro en una ciudad de Mesopotamia. Los que oían la palabra «tabernera» sabían a quién tenían que imaginarse. Lo raro era que acabara en el trono.</p>
+<h3 id="una-ciudad-que-se-apagaba">Una ciudad que se apagaba</h3>
+<p>Kish había sido la gran ciudad del norte. Según la Lista real, allí bajó la realeza después del diluvio. Su nombre valía tanto que los reyes de otras ciudades se llamaban «rey de Kish» para darse importancia.</p>
+<p>Hacia el 2400 a. C., época en la que la tradición coloca a Kubaba, estaba perdiendo ese lugar. La lista cuenta que fue derrotada una y otra vez, y que el poder iba saltando de una ciudad a otra.</p>
+<p>Antes de ella, la realeza estaba en <b><a href="#doc-mari">Mari</a></b>, muy lejos, en la actual Siria. Mari fue derrotada, y la realeza volvió a Kish. Y quien la recibió fue una mujer que vendía cerveza.</p>
+<h3 id="los-cimientos">Los cimientos</h3>
+<p>«La que afirmó los cimientos de Kish», dice la lista.</p>
+<p>A los otros reyes les pone a veces un oficio, y a unos pocos, una hazaña. A Kubaba le pone las dos cosas. ¿Construyó una muralla? ¿Levantó la ciudad después de una derrota? ¿Es solo una frase bonita? No se explica, y no hay forma de saberlo.</p>
+<p>En una ciudad que se apagaba, no era poco elogio. De los reyes que la hundieron no se acordó nadie. De la que la sujetó, sí.</p>
+<h3 id="rey-no-reina">Rey, no reina</h3>
+<p>El texto no la llama reina. La llama <b><i>lugal</b></i>, «hombre grande», igual que a los demás. Fue rey.</p>
+<p>No había otra palabra para ese cargo. Las esposas de los reyes tenían otros títulos, y no servían, porque ella no era esposa de nadie. Mandaba ella.</p>
+<p>Hubo quien no lo aceptó. Una copia de la lista, hecha en la ciudad de <a href="#doc-ur">Ur</a>, da a entender que en su tiempo no hubo rey. El escriba tenía el nombre delante y no supo qué hacer con él.</p>
+<h3 id="sola-en-su-dinastia">Sola en su dinastía</h3>
+<p>Ocupa una dinastía ella sola, la tercera de Kish. Cien años y ningún compañero.</p>
+<p>Después de ella, la realeza pasa a <a href="#doc-akshak">Akshak</a>, otra ciudad del norte. En otras copias, el orden cambia y los de Akshak van antes. Es como si la historia hubiera hecho un alto para dejarla entrar, y nadie estuviera muy seguro de dónde.</p>
+<h3 id="el-hijo-y-el-nieto">El hijo y el nieto</h3>
+<p>Luego la realeza vuelve a Kish, y la lista recoge el hilo. <b>Puzur-Suen</b>, hijo de Kubaba, fue rey y reinó veinticinco años.</p>
+<p>Si lo seguimos al pie de la letra, es muy extraño. Entre la madre y el hijo pasan varios reyes de Akshak y casi un siglo. Los que hicieron la lista juntaron datos de sitios distintos, y aquí se les ve la costura.</p>
+<p>Después reina el nieto, <b><a href="#doc-ur-zababa">Ur-Zababa</a></b>. Unas copias le dan seis años, y otras, cuatrocientos.</p>
+<h3 id="el-copero-del-nieto">El copero del nieto</h3>
+<p>Ur-Zababa sí tiene historias propias. En una de ellas es un rey asustado, con un copero muy listo del que quiere librarse. El <b>copero</b> era el que servía la bebida al rey, un puesto de mucha confianza.</p>
+<p>El copero se llamaba <b><a href="#doc-sargon-de-acad">Sargón</a></b>, y acabaría fundando el primer imperio.</p>
+<p>Si se hace caso de la tradición, la tabernera sería la abuela del último rey que tuvo a Sargón a sus órdenes. Una familia que empezó sirviendo cerveza acabó por culpa de uno que la servía.</p>
+<h3 id="los-pescadores-de-marduk">Los pescadores de Marduk</h3>
+<p>Más de mil años después, en Babilonia, alguien quiso explicar cómo había llegado al trono. <b>Esto es lo que contaban.</b></p>
+<p>Los pescadores del templo de <b>Marduk</b>, el gran dios de Babilonia, estaban pescando para la comida del dios. Los hombres del rey les quitaron el pescado. Unos días después, un pescador volvió a pescar y pasó por casa de Kubaba, la tabernera. Ella le dio pan y le dio agua. E hizo que llevara el pescado al templo.</p>
+<p>Marduk lo vio. Que así sea, dijo. Y entregó a Kubaba, la tabernera, la realeza de todos los países.</p>
+<h3 id="la-trampa-del-cuento">La trampa del cuento</h3>
+<p>El cuento está en un texto llamado <b>Crónica Weidner</b>, y tiene truco. Todo él sirve para demostrar una cosa: al rey que respeta la comida de Marduk le va bien, y al que no, le va mal.</p>
+<p>En la época de Kish, Marduk era un dios sin importancia, y su gran templo no existía. Como historia no vale.</p>
+<p>Como retrato, sí tiene algo. Quien lo escribió pensó que lo propio de Kubaba era dar de comer al que llamaba a la puerta. Es la única escena de su vida que tenemos, y se la ve trabajando.</p>
+<h3 id="la-mala-senal">La mala señal</h3>
+<p>No todos la recordaban con cariño.</p>
+<p>Los adivinos babilonios leían el futuro en el hígado de las ovejas y en los nacimientos extraños, y guardaban listas enormes de señales. En ellas aparece varias veces su nombre. Unas la pintan como una guerrera.</p>
+<p>Una de ellas dice que, si nace una cría con rasgos de macho y de hembra, es la señal de Kubaba, la que gobernó el país. Y anuncia la ruina.</p>
+<p>El investigador <b>Marten Stol</b> cree que ahí se nota la incomodidad. Una mujer en el sitio de un hombre les parecía algo que no encajaba, como aquel animal.</p>
+<p>Entre las dos imágenes, la que da pan y la que trae ruina, no hay término medio. Suele pasarles a las mujeres con poder, y no solo en Babilonia.</p>
+<h3 id="la-diosa-que-no-era-ella">La diosa que no era ella</h3>
+<p>En la frontera entre Siria y Turquía, en la ciudad de <b>Carquemis</b>, se veneró durante siglos a una diosa llamada <a href="#doc-kubaba-de-carquemis">Kubaba</a>. Cuando los investigadores juntaron los dos nombres, la tentación era grande: la tabernera se había hecho diosa. Incluso se la unió con <b>Cibeles</b>, la gran madre de los romanos.</p>
+<p>Hoy se piensa que son dos nombres parecidos y nada más. Hay demasiados kilómetros y demasiados siglos entre una y otra.</p>
+<h3 id="una-reina-para-hoy">Una reina para hoy</h3>
+<p>En los últimos años, Kubaba ha vuelto. Se la llama la primera reina de la historia. Se entiende. Es difícil resistirse a una mujer que llega al trono desde detrás de una barra.</p>
+<p>Lo que se puede asegurar es más modesto, y también tiene su valor. Hace cuatro mil años, alguien que escribía una lista de reyes puso en ella a una mujer, sola, con su oficio, y no creyó que hiciera falta explicar nada.</p>
+</section>
+<section class="hoja" data-blk="III. El mundo de Kubaba">
+<span class="hb">III. El mundo de Kubaba</span>
+<h2 id="3-1-mujeres-con-poder-en-sumer">3.1 Mujeres con poder en Sumer</h2>
+<p><b>En pocas palabras.</b> Que no haya otra en la lista no quiere decir que no las hubiera cerca del poder.</p>
+<ul><li><b><a href="#doc-puabi">Puabi</a></b>, c. 2550 a. C., tuvo en Ur una tumba llena de oro, y su sello no menciona a ningún marido.</li><li><b>Baranamtara</b> y <b>Shasha</b>, hacia el 2350 a. C., dirigieron en <a href="#doc-lagash">Lagash</a> una casa con cientos de trabajadores.</li><li><b><a href="#doc-enheduanna">Enheduanna</a></b>, hacia el 2300 a. C., fue gran sacerdotisa de la Luna y es la primera autora conocida.</li></ul>
+<figure class="ia med" id="sumer-40" data-diseno="12 D · Religión · sacerdotes" style="--ar:0.6667"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Enheduanna, gran sacerdotisa de Nanna en Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-40-1600.webp" srcset="img/civ/sumer/sumer-40-640.webp 640w, img/civ/sumer/sumer-40-1600.webp 1280w" sizes="(max-width: 760px) 100vw, 480px" width="1280" height="1920" loading="lazy" decoding="async" alt="Enheduanna, gran sacerdotisa de Nanna en Ur. Enheduanna, gran sacerdotisa de Nanna en Ur y autora de himnos."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Enheduanna, gran sacerdotisa de Nanna en Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-40-1600.webp" width="1280" height="1920" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>Enheduanna, gran sacerdotisa de Nanna en Ur</b>. Enheduanna, gran sacerdotisa de Nanna en Ur y autora de himnos.<span class="ia-fu">Fuentes: Disco de Enheduanna (Penn Museum); himnos de Enheduanna (ETCSL).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<h2 id="3-2-reyes-con-oficio">3.2 Reyes con oficio</h2>
+<p><b>En pocas palabras.</b> Kubaba no es la única a la que la lista le pone un trabajo.</p>
+<table class="sm-tab"><thead><tr><th>Rey, según la lista</th><th>Su oficio</th></tr></thead><tbody><tr><td>Etana de Kish</td><td>Pastor</td></tr><tr><td>Lugalbanda de Uruk</td><td>Pastor</td></tr><tr><td>Dumuzi de Uruk</td><td>Pescador</td></tr><tr><td>Mesh-he de Uruk</td><td>Herrero</td></tr><tr><td>Mamagal de Kish</td><td>Barquero</td></tr><tr><td>Nanniya de Kish</td><td>Joyero</td></tr><tr><td>Kubaba de Kish</td><td>Tabernera</td></tr></tbody></table>
+<p>Era una manera de decir que los dioses eligen a quien quieren. También puede ser que a la gente le gustaran esas historias, y que la lista recogiera ecos de cuentos que se han perdido.</p>
+<h2 id="3-3-las-personas-de-su-vida-segun-la-lista">3.3 Las personas de su vida, según la lista</h2>
+<ul><li><b>Puzur-Suen.</b> Su hijo, rey de Kish.</li><li><b><a href="#doc-ur-zababa">Ur-Zababa</a>.</b> Su nieto, el rey al que sirvió Sargón.</li><li><b><a href="#doc-sargon-de-acad">Sargón de Acad</a></b>, c. 2334 a. C. El copero que lo cambió todo.</li></ul>
+</section>
+<section class="hoja" data-blk="IV. Lo que hizo, y quién lo cuenta">
+<span class="hb">IV. Lo que hizo, y quién lo cuenta</span>
+<h2 id="4-1-tres-retratos-opuestos">4.1 Tres retratos opuestos</h2>
+<p><b>En pocas palabras.</b> Cada uno cuenta lo que le conviene.</p>
+<table class="sm-tab"><thead><tr><th>Quién la cuenta</th><th>Cómo la pinta</th></tr></thead><tbody><tr><td>La Lista real</td><td>Una fundadora. Tabernera y rey</td></tr><tr><td>La Crónica Weidner</td><td>Una mujer generosa, premiada por un dios</td></tr><tr><td>Los adivinos</td><td>Una guerrera y una señal de desgracia</td></tr></tbody></table>
+<h2 id="4-2-existio">4.2 ¿Existió?</h2>
+<p><b>En pocas palabras.</b> No se puede probar, y la mayoría de los especialistas cree que es legendaria.</p>
+<div class="box"><h4>Se discute: ¿hubo una reina tabernera?</h4>
+<p><b>En contra.</b> No hay inscripciones suyas, los cien años son imposibles y la lista incluye a otros reyes salidos de cuentos. El investigador Gianni Marchesi añade un argumento sobre el nombre: los que empiezan por <i>Ku-</i> no aparecen en los documentos hasta varios siglos después.</p>
+<p><b>A favor de la prudencia.</b> La lista mezcla a personajes legendarios con otros comprobados. En una ciudad mal excavada como Kish, no encontrar algo no demuestra que no existiera.</p>
+</div>
+</section>
+<section class="hoja" data-blk="V. El final y lo que queda">
+<span class="hb">V. El final y lo que queda</span>
+<h2 id="5-1-lo-que-dejo">5.1 Lo que dejó</h2>
+<p><b>En pocas palabras.</b> Una puerta entreabierta.</p>
+<p>No hay obras suyas, ni leyes, ni una tumba. Ninguna fuente cuenta cómo murió. Lo que dejó es un hueco en una lista de hombres, que cada época ha llenado a su manera.</p>
+<h2 id="5-2-mito-y-realidad">5.2 Mito y realidad</h2>
+<ul><li><b>«Fue la primera reina de la historia.»</b> Es la primera a la que una lista atribuye el poder. No está probado que viviera.</li><li><b>«Se convirtió en diosa.»</b> No se puede demostrar ninguna relación con la diosa de Carquemis ni con Cibeles.</li><li><b>«Conquistó el poder desde una taberna.»</b> La lista no cuenta cómo llegó.</li><li><b>«Marduk la hizo reina.»</b> Lo dice un texto religioso escrito más de mil años después.</li></ul>
+<h2 id="5-3-como-lo-sabemos">5.3 Cómo lo sabemos</h2>
+<p><b>En pocas palabras.</b> Por la Lista real, la Crónica Weidner y unas colecciones de presagios. Ninguna es de su tiempo.</p>
+<p>La Lista real se conserva en varias copias, que no coinciden en las cifras ni en el orden.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que los escribas de hacia el 2000 a. C. la contaban entre los reyes</td><td>Que es una figura legendaria</td><td>Si existió</td></tr><tr><td>Que la presentaban como tabernera</td><td>Que venía de cuentos populares</td><td>Qué significa que afirmara los cimientos de Kish</td></tr><tr><td>Que los babilonios seguían hablando de ella mil años después</td><td>Que no tiene que ver con la diosa del mismo nombre</td><td>Quiénes eran sus padres o su marido, si lo tuvo</td></tr></tbody></table>
+<h2 id="5-4-donde-verlo-hoy">5.4 Dónde verlo hoy</h2>
+<ul><li><b>Museo Ashmolean, Oxford.</b> El Prisma de Weld-Blundell, la copia más completa de la Lista real, con su nombre.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Copero:</b> hombre de confianza que servía la bebida al rey.</li><li><b>Lista real sumeria:</b> relación de ciudades y reyes, mezcla de historia y leyenda.</li><li><b>Lugal:</b> «hombre grande», rey.</li><li><b>Marduk:</b> dios de Babilonia, el más importante a partir del II milenio a. C.</li><li><b>Presagio:</b> señal que se interpreta como aviso del futuro.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-sumer">Civilización sumeria</a> · <a href="#doc-kish">Kish</a> · <a href="#doc-akshak">Akshak</a> · <a href="#doc-gilgamesh">Gilgamesh</a> · <a href="#doc-puabi">Puabi</a> · <a href="#doc-enheduanna">Enheduanna</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Lista real sumeria</i> (2.1.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés: «Kubaba», para la Crónica Weidner, los presagios y el debate sobre su existencia.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Jacobsen, T. <i>The Sumerian King List</i>, 1939.</li><li>Glassner, J.-J. <i>Mesopotamian Chronicles</i>, 2004.</li><li>Marchesi, G. Estudios sobre los nombres de la Lista real sumeria.</li><li>Stol, M., sobre los presagios de Kubaba.</li></ul>
+</section>

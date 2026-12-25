@@ -1,0 +1,175 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">En julio, en el sur de Irak, la hierba se quema y las ovejas dejan de dar leche. Ese mes llevaba su nombre. Todavía hoy, en árabe de Irak y del Levante y en hebreo, se llama <i>Tammuz</i>.</p>
+<p>Si nunca has oído hablar de él, basta con cuatro ideas:</p>
+<ul><li><b>De quién era.</b> De los <b>sumerios</b>, y después de media Asia occidental.</li><li><b>Cuál era su ciudad.</b> <b>Bad-tibira</b> y <b><a href="#doc-uruk">Uruk</a></b>.</li><li><b>De qué se ocupaba.</b> De los pastores, los rebaños y la leche.</li><li><b>Por qué importa.</b> Porque es el dios al que se lloraba. Ningún otro de los sumerios fue tan querido por morirse.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre sumerio</dt><dd>Dumuzi, «hijo legítimo» o «buen hijo», según la explicación habitual</dd><dt>Nombre posterior</dt><dd>Tammuz</dd><dt>Ámbito</dt><dd>Los pastores, los rebaños y la leche</dd><dt>Ciudades</dt><dd>Bad-tibira; Uruk</dd><dt>Esposa</dt><dd>Inanna</dd><dt>Hermana</dt><dd>Geshtinanna</dd><dt>Final</dt><dd>Muere en el verano; pasa medio año bajo tierra</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 2100 – 1800 a. C.</b>Los reyes de Ur e Isin aparecen en los himnos como Dumuzi, esposo de Inanna.</li><li><b>c. 1800 a. C.</b>Las escuelas copian sus canciones de amor y sus lamentos.</li><li><b>Siglo VI a. C.</b>El profeta Ezequiel ve a mujeres de Jerusalén llorando a Tammuz.</li><li><b>Siglo X d. C.</b>Un autor árabe describe un duelo parecido en Harrán.</li><li><b>1890</b>James Frazer lo pone entre los dioses que mueren y resucitan.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Los dioses suelen ser inmortales, y eso los hace poco útiles cuando se te muere alguien.</p>
+<p><b>Dumuzi se moría.</b> Era joven, tenía una madre, una hermana y una esposa, y una tarde vinieron a por él. Durante dos mil años, cada verano, la gente tuvo un día para llorar en público, y no hacía falta explicar por quién lloraba cada uno.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Dumuzi contada entera y en orden, desde que era un pastor que buscaba novia. Está repartida en poemas distintos que no siempre encajan: en uno lo entrega su esposa y en otro lo delata un amigo. Aquí van seguidos, y se avisa cuando cambian de versión.</p>
+<h3 id="un-pastor-con-buena-opinion-de-si-mismo">Un pastor con buena opinión de sí mismo</h3>
+<p>Se llamaba Dumuzi, «el buen hijo» o «el hijo legítimo». Su madre era <b>Duttur</b>, la oveja. Su hermana era <b>Geshtinanna</b>, que sabía escribir, cantar y explicar los sueños.</p>
+<p>Tenía un redil, muchas ovejas y ninguna duda.</p>
+<h3 id="prefiero-al-labrador">Prefiero al labrador</h3>
+<p><b><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a></b> estaba en edad de casarse. Su hermano <b><a href="#doc-utu-shamash-dios-del-sol-y-la-justicia">Utu</a></b>, el sol, tenía un candidato. Cásate con el pastor. Su leche es buena, su mantequilla es buena.</p>
+<p>No quiero, dijo ella. <b>Prefiero al labrador</b>, el que hace crecer el lino y la cebada.</p>
+<p>A Dumuzi le sentó muy mal. ¿Y qué tiene el labrador que no tenga yo? Y se puso a hacer cuentas. Si él me da su ropa negra, yo le doy mi oveja negra. Si me da cerveza, le doy leche. Si me da pan, le doy queso. Y encima me sobra mantequilla. ¿Qué tiene más que yo?</p>
+<figure class="ia" id="sumer-34" data-diseno="11 F · Vida cotidiana · agricultura" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Ordeño y elaboración de lácteos en Sumer"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-34-1600.webp" srcset="img/civ/sumer/sumer-34-640.webp 640w, img/civ/sumer/sumer-34-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Ordeño y elaboración de lácteos en Sumer. Ordeño y elaboración de productos lácteos, como en el friso de Tell al-Ubaid."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Ordeño y elaboración de lácteos en Sumer"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-34-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Ordeño y elaboración de lácteos en Sumer</b>. El trabajo de los pastores, el mundo de Dumuzi.<span class="ia-fu">Fuentes: Friso de la lechería de Tell al-Ubaid (Museo de Irak y British Museum).</span><span class="ia-av">Reconstrucción generada con IA a partir de fuentes bien documentadas.</span><span class="ia-ri">Ropa de trabajo completa: en el friso de Tell al-Ubaid los trabajadores llevan solo falda.</span></figcaption></figure>
+<h3 id="los-rivales">Los rivales</h3>
+<p>Bajó a la orilla del río con sus ovejas y se encontró con el otro, que se llamaba <b>Enkimdu</b>. Dumuzi buscaba pelea.</p>
+<p>El labrador no la quiso. ¿Por qué voy a competir contigo, pastor? Que tus ovejas coman la hierba de mi orilla. Que beban de mi canal.</p>
+<p>Dumuzi se quedó sin enemigo. Entonces ven a la boda, dijo. Y el labrador prometió llevar trigo, lentejas y habas.</p>
+<p><b>Es uno de los pocos cuentos antiguos donde dos hombres quieren a la misma mujer y no muere nadie.</b> Detrás hay algo muy real: en la llanura, pastores y campesinos se necesitaban y se estorbaban cada año.</p>
+<h3 id="canciones-de-novios">Canciones de novios</h3>
+<p>Hay muchas canciones de amor entre los dos, y varias son divertidas.</p>
+<p>En una, él le pide que no vuelva a casa todavía. ¿Y qué le digo a mi madre? Yo te enseño, contesta él, lo que dicen las chicas. Di que una amiga te llevó a la plaza, que había música, que se te pasó el tiempo.</p>
+<p>En otra, él llama a la puerta con leche, mantequilla y miel. Ella se ha bañado y se ha puesto el vestido y el ámbar. Abre. Lo que hacen después lo dicen las canciones con surcos, lechugas y riegos, y se entiende todo.</p>
+<h3 id="el-rey-de-uruk">El rey de Uruk</h3>
+<p>Se casaron, y él se sentó en el trono de Uruk.</p>
+<p>La <i>Lista real sumeria</i>, que mezcla reyes de verdad y de leyenda, tiene dos con su nombre. Uno es pastor y reinó en Bad-tibira antes del diluvio, durante 36.000 años. Otro es pescador y reinó en Uruk justo antes de <a href="#doc-gilgamesh">Gilgamesh</a>. Nadie sabe por qué hay dos, ni cuál es el nuestro.</p>
+<h3 id="la-silla-y-la-ropa-buena">La silla y la ropa buena</h3>
+<p>Inanna bajó al mundo de los muertos y murió. Es <a href="#doc-el-descenso-de-inanna-al-inframundo">otra historia</a>. La dejaron subir con una condición: que mandara a alguien en su lugar.</p>
+<p>Los demonios subieron con ella. Encontró a su ministra vestida de luto, tirada en el polvo. A esta no. Encontró a sus hijos, igual. A estos tampoco.</p>
+<p>En Uruk, bajo un manzano grande, estaba su marido. <b>Llevaba la ropa buena y estaba sentado en el trono.</b></p>
+<p>Lo miró con la mirada de la muerte. A este. Lleváoslo.</p>
+<h3 id="el-sueno-del-redil">El sueño del redil</h3>
+<p>Otro poema cuenta el final de otra manera, sin decir por qué lo buscan. Empieza con él andando por el campo, llorando, con el cayado al hombro.</p>
+<p>Se durmió, y soñó. A su alrededor crecían juncos. Un junco solo movía la cabeza. Dos juncos gemelos se separaban. Los árboles se acercaban en la oscuridad. Alguien echaba agua sobre las brasas de su hogar. La mantequera estaba volcada, la taza se caía del clavo, el cayado no aparecía. El redil estaba lleno de viento.</p>
+<p>Llamad a mi hermana, dijo. La que sabe de sueños.</p>
+<h3 id="hermano-no-me-lo-cuentes">Hermano, no me lo cuentes</h3>
+<p><b>Geshtinanna</b> escuchó y se puso blanca. No es un buen sueño. No me lo cuentes más.</p>
+<p>Pero se lo explicó. Los juncos son los hombres que vienen a por ti. El que mueve la cabeza es tu madre, llorándote. Los gemelos que se separan somos tú y yo.</p>
+<p>Todavía estaba hablando cuando los vieron venir.</p>
+<p>Escóndete, hermano. En la hierba. En las zanjas de Arali. Él pidió que no lo dijeran. Si lo digo, juró ella, que me devoren tus perros.</p>
+<h3 id="el-amigo">El amigo</h3>
+<p>Los demonios, los <b>gala</b>, no comen, no beben y no aceptan regalos. No tienen mujer ni hijos. Fueron primero a por la hermana. Le ofrecieron un río lleno de agua y un campo lleno de grano. Ella no dijo nada.</p>
+<p>Uno comentó a los otros: ¿cuándo se ha visto que una hermana entregue a su hermano? Vamos a casa del amigo.</p>
+<p>El amigo aceptó el agua. Aceptó el grano. En la hierba, dijo. No, en las zanjas.</p>
+<p>Dumuzi lo entendió todo a la vez. <b>Mi hermana me ha salvado y mi amigo me ha matado.</b> Si su niño juega en la calle, dijo, que nadie lo bendiga.</p>
+<h3 id="manos-de-gacela">Manos de gacela</h3>
+<p>Lo ataron. Levantó las manos al sol. Utu, eres mi cuñado, soy el marido de tu hermana. Yo llevé la comida a su casa, yo le di regalos de boda. Hazme manos y pies de gacela.</p>
+<p>Utu aceptó sus lágrimas como un regalo. Las manos se volvieron patas, y las cuerdas cayeron al suelo.</p>
+<p>Corrió hasta un sitio y lo alcanzaron. Volvió a rezar y volvió a escapar. Llegó a casa de una vieja, <b>Belili</b>. Soy un hombre, no soy cualquiera, le dijo; dame agua, dame harina. Ella se la dio. Pero al salir de la casa la vieron, y supieron dónde estaba.</p>
+<p>Escapó por tercera vez. Fue adonde va uno al final, al redil de su hermana.</p>
+<h3 id="lo-que-ya-estaba-sonado">Lo que ya estaba soñado</h3>
+<p>Entraron en fila.</p>
+<p>El primero quemó el cerrojo. El segundo tiró el cayado al fuego. El siguiente quitó la tapa de la mantequera. El siguiente tiró la taza del clavo.</p>
+<p>La mantequera volcada, sin leche. La taza en el suelo. Dumuzi muerto. <b>El redil, lleno de viento.</b></p>
+<p>Era el sueño, palabra por palabra. No le había avisado para salvarlo. Le había avisado, nada más.</p>
+<h3 id="medio-ano-cada-uno">Medio año cada uno</h3>
+<p>Lo buscaron tres mujeres: su madre, su hermana y la misma esposa que lo había señalado. Una mosca les dijo dónde estaba.</p>
+<p>Inanna se echó a llorar. Y dictó la única sentencia que podía dictar. Tú, medio año. Tu hermana, medio año. El día que te llamen a ti, estarás allí. El día que la llamen a ella, saldrás tú.</p>
+<p>Geshtinanna no protestó. Al parecer se había ofrecido ella.</p>
+<p><b>Vuelve porque hay alguien que ocupa su sitio.</b> De todas las historias de dioses que mueren, no hay otra en la que se vea tan claro quién paga.</p>
+<h3 id="el-marido-de-todos-los-reyes">El marido de todos los reyes</h3>
+<p>En la parte feliz de la historia todo el mundo quería estar.</p>
+<p>Los reyes de <a href="#doc-iii-dinastia-de-ur">Ur</a> y de <a href="#doc-isin">Isin</a>, entre el 2100 y el 1800 a. C., se hacían llamar Dumuzi en los himnos. Eran el novio, el esposo de la diosa, y el país daría fruto. Es lo que llamamos <a href="#doc-el-matrimonio-sagrado-sumerio">el matrimonio sagrado</a>.</p>
+<p>Ninguno, que sepamos, quiso representar el resto.</p>
+<h3 id="las-mujeres-en-la-puerta">Las mujeres en la puerta</h3>
+<p>El resto quedó para las mujeres.</p>
+<p>Cada verano, cuando la hierba moría, le hacían un duelo. Se cantaba, se lloraba, se llevaba su imagen. <b>Decían adiós a un muchacho.</b></p>
+<p>La costumbre viajó. Hacia el 590 a. C., el profeta <b>Ezequiel</b> contó con horror que en Jerusalén, a la puerta misma del templo, había mujeres sentadas <b>llorando a Tammuz</b>. En Fenicia y en Grecia lloraban de forma parecida a <b>Adonis</b>; las griegas plantaban lechugas e hinojo en cacharros, los ponían al sol y los dejaban secar.</p>
+<p>En el siglo X después de Cristo, un autor de Bagdad, <b>Ibn al-Nadim</b>, escribió que en Harrán las mujeres seguían llorándolo en el mes de Tammuz. Habían pasado tres mil años desde las primeras tablillas.</p>
+</section>
+<section class="hoja" data-blk="III. Quién era Dumuzi">
+<span class="hb">III. Quién era Dumuzi</span>
+<h2 id="3-1-el-nombre">3.1 El nombre</h2>
+<p><b>En pocas palabras.</b> «Buen hijo» o «hijo legítimo».</p>
+<p>En acadio, hebreo y árabe se convirtió en <b>Tammuz</b>.</p>
+<h2 id="3-2-el-dios-de-la-leche">3.2 El dios de la leche</h2>
+<p><b>En pocas palabras.</b> Es lo que hay en el redil en primavera y ya no hay en agosto.</p>
+<p>La leche, el cordero, la hierba nueva. No es un dios que mande en el rebaño. Es la suerte del rebaño, y se acaba.</p>
+<h2 id="3-3-uno-o-varios">3.3 ¿Uno o varios?</h2>
+<p><b>En pocas palabras.</b> Seguramente varios.</p>
+<p>Por poemas de amor, lamentos, calendarios y listas de reyes. La <i>Lista real sumeria</i> nombra a dos: un pastor que reinó en Bad-tibira antes del diluvio y un pescador, rey de Uruk antes de Gilgamesh. Jeremy Black y Anthony Green llamaron «compleja y desconcertante» a la historia temprana de su culto.</p>
+<p>En los lamentos se mezcla con otros dioses jóvenes muertos, como <b>Damu</b> o <b>Ningishzida</b>. Quizá cada ciudad tenía el suyo.</p>
+</section>
+<section class="hoja" data-blk="IV. Cómo se le adoraba">
+<span class="hb">IV. Cómo se le adoraba</span>
+<h2 id="4-1-llorar-en-verano">4.1 Llorar en verano</h2>
+<p><b>En pocas palabras.</b> Un duelo cada año, hecho sobre todo por mujeres.</p>
+<p>Se conocen lamentos larguísimos, con listas de lugares donde lo han buscado. Cómo era el rito en época sumeria se sabe mal.</p>
+<h2 id="4-2-un-dios-de-casa">4.2 Un dios de casa</h2>
+<p><b>En pocas palabras.</b> Pocos templos y muchas canciones.</p>
+<p>En las ceremonias oficiales cuenta poco al lado de Enlil o de Inanna. Su sitio eran los rediles, las plazas y la voz de las mujeres.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de él">
+<span class="hb">V. Lo que queda de él</span>
+<h2 id="5-1-un-dios-que-resucita">5.1 ¿Un dios que resucita?</h2>
+<div class="box"><h4>Se discute</h4>
+<p><b>James Frazer</b>, en <i>La rama dorada</i> (1890), lo puso como modelo del dios de la vegetación que muere y resucita.</p>
+<p><b>A mediados del siglo XX</b> se conoció el final sumerio del descenso: acaba con Dumuzi abajo. Muchos abandonaron la idea.</p>
+<p><b>Después</b> se identificaron los versos sobre el medio año. Hoy se habla con más cautela: vuelve, pero solo porque otra persona ocupa su lugar.</p>
+</div>
+<h2 id="5-2-mito-y-realidad">5.2 Mito y realidad</h2>
+<ul><li><b>«Es el origen de Jesucristo.»</b> Es una comparación moderna. Ningún texto demuestra una dependencia.</li><li><b>«Era un rey real de Uruk divinizado.»</b> La lista de reyes lo incluye, pero no hay pruebas de su época.</li><li><b>«Inanna lo mató por infiel.»</b> No hay infidelidad en el poema. Lo que la enfurece es que no la llorara.</li></ul>
+<h2 id="5-3-las-dos-muertes">5.3 Las dos muertes</h2>
+<table class="sm-tab"><thead><tr><th>Qué pasa</th><th>En el descenso de Inanna</th><th>En el sueño de Dumuzi</th></tr></thead><tbody><tr><td>Quién lo entrega</td><td>Su esposa</td><td>Un amigo</td></tr><tr><td>Por qué</td><td>Hacía falta un sustituto</td><td>No se dice</td></tr><tr><td>Quién lo ayuda</td><td>Utu</td><td>Utu, su hermana y la vieja Belili</td></tr><tr><td>Cómo acaba</td><td>Medio año abajo</td><td>Muerto en el redil</td></tr></tbody></table>
+<h2 id="5-4-lo-seguro-y-lo-dudoso">5.4 Lo seguro y lo dudoso</h2>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que era un dios pastor, marido de Inanna</td><td>Que reunió a varios dioses jóvenes</td><td>Si alguno fue una persona real</td></tr><tr><td>Que se le lloraba en verano</td><td>Que las mujeres llevaban el duelo desde el principio</td><td>Cómo era exactamente el rito de duelo en Sumer</td></tr><tr><td>Que comparte el año con su hermana</td><td>Que representa la leche y la hierba</td><td>Por qué la lista de reyes tiene dos Dumuzi</td></tr></tbody></table>
+<h2 id="5-5-donde-verlo-hoy">5.5 Dónde verlo hoy</h2>
+<ul><li><b>Museos Arqueológicos de Estambul, Museo Británico y Penn Museum:</b> tablillas con sus poemas.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Demonios <i>gala</i>:</b> agentes del mundo inferior que detienen a las personas.</li><li><b>Geshtinanna:</b> hermana de Dumuzi, intérprete de sueños.</li><li><b>Mantequera:</b> recipiente donde se bate la leche para sacar mantequilla.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a> · <a href="#doc-el-descenso-de-inanna-al-inframundo">El descenso de Inanna</a> · <a href="#doc-el-matrimonio-sagrado-sumerio">El matrimonio sagrado</a> · <a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: <i>El sueño de Dumuzid</i> (1.4.3), <i>El descenso de Inana</i> (1.4.1) y <i>Lista real sumeria</i> (2.1.1).</li><li>Ezequiel 8, 14.</li><li>Wikipedia en inglés, «Dumuzid», para el culto, la disputa con el labrador y el debate sobre la resurrección.</li><li><i>Dumuzid y Enkimdu</i> (4.08.33), en el mismo corpus de Oxford.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Black, J. y Green, A. <i>Gods, Demons and Symbols of Ancient Mesopotamia</i>, 1992.</li><li>Jacobsen, T. <i>The Treasures of Darkness</i>, 1976.</li></ul>
+</section>

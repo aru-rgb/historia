@@ -1,0 +1,161 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">En una estela rota, un gigante sostiene una red llena de enemigos. No es el rey. El rey va en el otro lado de la piedra, más pequeño. Quien ha ganado la guerra es Ningirsu.</p>
+<p>Si nunca has oído hablar de él, basta con cuatro ideas:</p>
+<ul><li><b>De quién era.</b> De los <b>sumerios</b> del estado de <b><a href="#doc-lagash">Lagash</a></b>.</li><li><b>Cuál era su ciudad.</b> <b><a href="#doc-girsu">Girsu</a></b>. Su nombre quiere decir justo eso, «señor de Girsu».</li><li><b>De qué se ocupaba.</b> De la tormenta, la crecida, la guerra y los campos.</li><li><b>Por qué importa.</b> Porque es el dios sumerio cuya casa conocemos mejor. Tenemos el edificio, el plano y el relato de cómo se construyó.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Ningirsu, «señor de Girsu»</dd><dt>Ámbito</dt><dd>La tormenta, la crecida, la guerra y los campos</dd><dt>Ciudad</dt><dd>Girsu, en el estado de Lagash</dd><dt>Templo</dt><dd>Eninnu, «casa cincuenta»</dd><dt>Padre</dt><dd>Enlil</dd><dt>Esposa</dt><dd>Baba</dd><dt>Emblema</dt><dd>Imdugud o Anzu, águila con cabeza de león</dd><dt>Armas</dt><dd>La red, la maza Sharur</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 3000 – 2600 a. C.</b>Primer santuario conocido en el montículo K de Girsu.</li><li><b>c. 2500 a. C.</b>Ur-Nanshe lo reconstruye.</li><li><b>c. 2450 a. C.</b>Eannatum le atribuye la victoria sobre Umma.</li><li><b>c. 2400 a. C.</b>Enmetena renueva el templo.</li><li><b>c. 2340 a. C.</b>Lugalzagesi saquea los santuarios.</li><li><b>Siglo XXII a. C.</b>Gudea levanta un nuevo Eninnu.</li><li><b>c. 1750 a. C.</b>El templo deja de usarse.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>De la mayoría de los dioses sumerios tenemos los cuentos y nos falta la casa, o al revés. De este tenemos las dos cosas.</p>
+<p>Y enseña muy bien <b>para qué servía un dios en una ciudad sumeria</b>. Ningirsu no era solo alguien a quien se rezaba. Era el propietario. Las tierras eran suyas, el ejército era suyo y el gobernante era su encargado. Cuando la ciudad iba a la guerra, iba a defender la finca del jefe.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Ningirsu contada entera y en orden, desde el primer santuario hasta que se apagó la última lámpara. En ella se mezclan lo que se contaba del dios y lo que hicieron por él los reyes de Lagash, que dejaron mucho escrito.</p>
+<h3 id="la-nube-que-rugia">La nube que rugía</h3>
+<p>En el sur de Irak llueve poco, y cuando llueve lo hace de golpe. El cielo se pone negro, truena y los canales se desbordan. Es el agua que hace falta y es también la que se lleva la casa.</p>
+<p>Se cree que Ningirsu empezó siendo eso: la tormenta. Su emblema era un pájaro enorme con cabeza de león, <b>Imdugud</b>, más conocido como <b>Anzu</b>. El pájaro es la nube. La cabeza de león es el trueno.</p>
+<h3 id="un-cuarto-en-una-colina">Un cuarto en una colina</h3>
+<p>Hacia el 3000 a. C., o un poco después, en Girsu había una colina baja, formada por restos de casas más antiguas. Allí se le hizo una casa.</p>
+<p>Los arqueólogos llaman a ese lugar <b>montículo K</b>. El templo se rehízo encima de sí mismo varias veces. Era un edificio de ladrillo sobre una plataforma, con almacenes a su lado, y dentro había mazas de piedra y objetos de metal regalados al dios.</p>
+<h3 id="el-rey-que-llevaba-el-cesto">El rey que llevaba el cesto</h3>
+<p>Hacia el 2500 a. C., un rey llamado <b><a href="#doc-ur-nanshe">Ur-Nanshe</a></b> lo reconstruyó. En una placa famosa aparece él mismo con un cesto de barro en la cabeza, como un peón, rodeado de sus hijos.</p>
+<p>Es una foto de campaña electoral, con cuatro mil quinientos años. El mensaje era claro: el rey trabaja para el dios.</p>
+<h3 id="el-campo-del-dios">El campo del dios</h3>
+<p>A unos kilómetros empezaba el <b>Gu-edena</b>, una llanura con buena hierba y buena tierra. Al otro lado vivía <b><a href="#doc-umma">Umma</a></b>.</p>
+<p>Los de Umma decían que parte de aquello era suyo. Los de Lagash contestaban con una frase que no se podía discutir: <b>es el campo de Ningirsu</b>. Lo había fijado Enlil, padre de los dioses, al trazar la frontera entre Ningirsu y el dios de Umma.</p>
+<p>Con eso, cruzar la acequia dejaba de ser un pleito entre vecinos. Era robarle a un dios. Y una guerra por algo así no se puede cerrar partiendo la diferencia.</p>
+<h3 id="un-gigante-a-los-pies-de-la-cama">Un gigante a los pies de la cama</h3>
+<p>Hacia el 2450 a. C., <b><a href="#doc-eannatum-de-lagash">Eannatum</a></b>, nieto de Ur-Nanshe, contó de dónde venía él.</p>
+<p>Lo había engendrado el propio Ningirsu. Una diosa lo tomó en brazos, otra le dio el pecho. El dios lo midió con el palmo de la mano y el niño medía mucho más que un niño. Más tarde, en sueños, se le puso a la cabecera y le dijo que Umma caería.</p>
+<p>Umma cayó. Eannatum mandó hacer la <b>Estela de los Buitres</b>. Por un lado va él con sus soldados. Por el otro, mucho más grande, el dios sujeta una red con los vencidos dentro, y le da con la maza en la cabeza a uno que intenta salir.</p>
+<figure class="ia " id="foto-buitres" style="--ar:1.4615"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Fragmentos de la Estela de los Buitres"><div class="ia-m"><img src="img/escudos/arbol-lagash1.webp" width="760" height="520" loading="lazy" decoding="async" alt="Fragmentos de la Estela de los Buitres"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Fragmentos de la Estela de los Buitres"><div class="ia-m"><img src="img/escudos/arbol-lagash1.webp" width="760" height="520" loading="lazy" decoding="async" alt="Fragmentos de la Estela de los Buitres"></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Fragmentos de la Estela de los Buitres</b>. En el fragmento de arriba se ve al dios con la red y el águila con cabeza de león.<span class="ia-av ia-av-no">Fotografía real. Composición de Eric Gaba y otros · Wikimedia Commons, CC BY-SA 4.0.</span></figcaption></figure>
+<h3 id="el-vaso-de-plata">El vaso de plata</h3>
+<p>La guerra siguió durante generaciones. Hacia el 2400 a. C., <b><a href="#doc-entemena">Enmetena</a></b> volvió a ganar, arregló el templo y regaló al dios un vaso de plata para la comida de cada mes.</p>
+<p>Es una de las piezas más bonitas de Sumer. Alrededor lleva cuatro veces al pájaro de cabeza de león, con las garras clavadas en leones, ciervos y cabras.</p>
+<figure class="ia est" id="foto-vaso-enmetena" style="--ar:0.6636"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Vaso de plata de Enmetena"><div class="ia-m"><img src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730" height="1100" loading="lazy" decoding="async" alt="Vaso de plata de Enmetena"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Vaso de plata de Enmetena"><div class="ia-m"><img src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730" height="1100" loading="lazy" decoding="async" alt="Vaso de plata de Enmetena"></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Vaso de plata de Enmetena</b>. El vaso de plata de Enmetena, ofrecido a Ningirsu, con el águila de cabeza de león.<span class="ia-av ia-av-no">Fotografía real. Jastrow · Wikimedia Commons, dominio público.</span></figcaption></figure>
+<h3 id="uno-entre-treinta-y-seis-mil">Uno entre treinta y seis mil</h3>
+<p>Los dueños también pueden enfadarse con sus encargados.</p>
+<p>Hacia el 2350 a. C., <b><a href="#doc-urukagina">Urukagina</a></b> contó que los gobernantes anteriores se habían quedado con lo que era del dios. Sus bueyes araban los huertos de cebollas del palacio. Entonces Ningirsu buscó a alguien mejor y lo cogió de la mano a él, <b>uno entre 36.000</b>.</p>
+<p>Prometió devolver al dios sus casas y sus campos. Prometió no entregar al huérfano y a la viuda en manos del poderoso. Lo cuenta él, claro. Aun así, es de las primeras veces que alguien escribe que gobernar consiste en eso.</p>
+<h3 id="el-dia-que-ardio">El día que ardió</h3>
+<p>Pocos años después llegó <b><a href="#doc-lugalzagesi">Lugalzagesi</a></b>, el rey de Umma, y quemó los santuarios de Lagash. Se llevó la plata y las piedras.</p>
+<p>Un escriba apuntó la lista, casa por casa, y cerró con una frase tremenda. El hombre de Umma ha pecado contra Ningirsu. Que su propia diosa cargue con la culpa.</p>
+<p>La casa de la colina vieja no volvió a ser la misma. Con el tiempo, el dios se mudó a otro montículo cercano.</p>
+<h3 id="el-hombre-alto-como-el-cielo">El hombre alto como el cielo</h3>
+<p>Pasaron casi dos siglos. Hacia el 2120 a. C. gobernaba <b><a href="#doc-gudea-de-lagash">Gudea</a></b>, y el río bajaba sin fuerza.</p>
+<p>Una noche soñó. Había un hombre <b>alto como el cielo y ancho como la tierra</b>. Tenía cabeza de dios, alas de pájaro y, de cintura para abajo, una tormenta. A cada lado se tumbaba un león. Le mandaba construir su casa, pero Gudea no sabía quién era.</p>
+<p>Se subió a una barca y fue a preguntar a <b>Nanshe</b>, la diosa que explicaba los sueños. Es mi hermano Ningirsu, le dijo ella. Quiere que le hagas su templo. Regálale un carro, que le gustan, y te enseñará el plano.</p>
+<p><b>Es la mejor descripción que tenemos del dios.</b> Y es la de alguien a quien no se acaba de ver.</p>
+<h3 id="la-obra">La obra</h3>
+<p>El dios se le apareció otra vez. El día en que pongas los cimientos, le prometió, haré venir la lluvia. Habrá agua en los canales y aceite de sobra.</p>
+<p>Gudea paró los pleitos. En la ciudad no se castigó a nadie mientras duró. Moldeó el primer ladrillo con sus manos. Trajo cedros del monte, piedra negra de más allá del mar, cobre y oro. El templo se llamó <b>Eninnu</b>, «casa cincuenta», el Anzu blanco.</p>
+<figure class="ia " id="foto-gudea-plano" style="--ar:1.3333"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: El plano sobre las rodillas de Gudea"><div class="ia-m"><img src="img/fotos/gudea-estatua-b-plano.jpg" width="1100" height="825" loading="lazy" decoding="async" alt="El plano sobre las rodillas de Gudea"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="El plano sobre las rodillas de Gudea"><div class="ia-m"><img src="img/fotos/gudea-estatua-b-plano.jpg" width="1100" height="825" loading="lazy" decoding="async" alt="El plano sobre las rodillas de Gudea"></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>El plano sobre las rodillas de Gudea</b>. Detalle de la estatua B: un recinto amurallado con entradas y contrafuertes, grabado en la piedra. Es uno de los planos de arquitectura más antiguos que se conservan.<span class="ia-av ia-av-no">Fotografía real. Wikimedia Commons, dominio público.</span></figcaption></figure>
+<h3 id="la-mudanza">La mudanza</h3>
+<p>Cuando estuvo acabado, Ningirsu entró en su casa. Gudea lo cuenta como quien describe la llegada de un gran señor con todo su servicio.</p>
+<p>Un dios se encargaba de sus armas. Otro, de sus burros. Había quien llevaba las cabras, quien tocaba el tambor para calmarlo cuando estaba de mal humor, quien vigilaba los peces y quien medía el campo. Su esposa, <b>Baba</b>, entró en sus habitaciones.</p>
+<p>Hubo siete días de fiesta. La criada fue igual que la señora, y el esclavo caminó al lado del amo.</p>
+<h3 id="las-bodas-del-ano">Las bodas del año</h3>
+<p>Cada año, en la fiesta de Año Nuevo, el dios llevaba regalos de boda a Baba, y Gudea aumentó la lista: bueyes, ovejas, dátiles, pescado, manteca, higos.</p>
+<p>La gente veía pasar todo aquello. Seguramente era de los pocos días en que podía sentirse invitada en la casa del amo.</p>
+<h3 id="el-nombre-que-se-fue-borrando">El nombre que se fue borrando</h3>
+<p>Los reyes de <a href="#doc-iii-dinastia-de-ur">Ur</a> convirtieron Lagash en una provincia. Al dios se le siguió dando de comer, pero ya no decidía guerras.</p>
+<p>Hacia el 1750 a. C., el sur se quedó sin agua. Los canales se cegaron y la gente se marchó. <b>El templo dejó de usarse.</b> Sus historias siguieron vivas bajo otro nombre, el de <b><a href="#doc-ninurta-el-dios-guerrero">Ninurta</a></b>, el dios guerrero de Nippur, al que cada vez se parecía más.</p>
+<h3 id="gudea-tenia-razon">Gudea tenía razón</h3>
+<p>A partir de 1877, los franceses encontraron en Girsu las estatuas, los cilindros y la estela. Buscaron el templo y lo dieron casi por perdido.</p>
+<p>Entre 2016 y 2022, un equipo iraquí y del Museo Británico volvió a excavar. Aparecieron los muros. Tenían la forma del plano que una estatua de Gudea lleva dibujado sobre las rodillas desde hace cuatro mil años.</p>
+</section>
+<section class="hoja" data-blk="III. Quién era Ningirsu">
+<span class="hb">III. Quién era Ningirsu</span>
+<h2 id="3-1-el-nombre">3.1 El nombre</h2>
+<p><b>En pocas palabras.</b> «Señor de Girsu».</p>
+<p>Es más un cargo que un nombre. Como quien dice «el duque». Por eso muchos creen que debajo había otro dios con nombre propio, quizá el mismo Ninurta.</p>
+<h2 id="3-2-el-pajaro">3.2 El pájaro</h2>
+<p><b>En pocas palabras.</b> Unas veces es su enemigo y otras su escudo.</p>
+<p>En el poema de Anzu, un dios mata al pájaro porque ha robado la Tablilla de los Destinos. En la versión más antigua que se conserva, ese dios es Ningirsu. En el arte de Lagash, en cambio, el pájaro es su emblema y está muy vivo. El arqueólogo <b>Sébastien Rey</b> explica que en Girsu se contaba que lo había domado.</p>
+<h2 id="3-3-el-propietario">3.3 El propietario</h2>
+<p><b>En pocas palabras.</b> La ciudad era su finca.</p>
+<p>Cuando Umma cruzaba el canal, no invadía Lagash: robaba a Ningirsu. Esa idea daba a la guerra una razón que no se podía negociar. Lo cuenta con detalle <a href="#doc-guerra-entre-lagash-y-umma">Guerra entre Lagash y Umma</a>.</p>
+<h2 id="3-4-ningirsu-y-ninurta">3.4 Ningirsu y Ninurta</h2>
+<p><b>En pocas palabras.</b> Dos dioses que acabaron siendo uno.</p>
+<div class="box"><h4>Se discute: ¿uno o dos?</h4>
+<p>Los dos son hijos de Enlil, guerreros y agricultores, y comparten mitos. En época histórica se los trató como el mismo dios. <b>Jeremy Black y Anthony Green</b> admiten que pudieron nacer separados. Cuando Girsu perdió peso, el nombre que quedó fue Ninurta.</p>
+</div>
+</section>
+<section class="hoja" data-blk="IV. Cómo se le adoraba">
+<span class="hb">IV. Cómo se le adoraba</span>
+<h2 id="4-1-las-dos-casas">4.1 Las dos casas</h2>
+<p><b>En pocas palabras.</b> Una en la colina vieja y otra en la nueva.</p>
+<p>La primera estuvo en el montículo K hasta la destrucción de Lugalzagesi. La segunda, la de Gudea, es la que excavó el equipo del Museo Británico.</p>
+<h2 id="4-2-el-servicio">4.2 El servicio</h2>
+<p><b>En pocas palabras.</b> Lo mismo que en un palacio: comida, música, ropa y animales.</p>
+<p>Los archivos de Girsu, los más ricos de su época, son sobre todo de la casa de Baba. Anotan raciones, pescado, cebada y rebaños. Gracias a esas cuentas sabemos cómo funcionaba una gran casa sumeria por dentro.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de él">
+<span class="hb">V. Lo que queda de él</span>
+<h2 id="5-1-mito-y-realidad">5.1 Mito y realidad</h2>
+<ul><li><b>«Ganó la guerra contra Umma.»</b> La ganó Lagash varias veces, y al final la perdió. En las inscripciones, el que gana es siempre el dios.</li><li><b>«Todo el país era del templo.»</b> Se creyó mucho tiempo por los archivos de Girsu. Hoy se sabe que también había tierras del palacio y de familias.</li><li><b>«Es un dios menor.»</b> Fuera de Lagash, sí. En Lagash no había nadie por encima.</li></ul>
+<h2 id="5-2-como-lo-sabemos">5.2 Cómo lo sabemos</h2>
+<p>Por el templo de Girsu, excavado desde 1877, y por cientos de inscripciones. Las más ricas son la Estela de los Buitres y los dos cilindros de Gudea.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que era el dios principal de Lagash</td><td>Que empezó siendo la nube de tormenta</td><td>Cómo era su estatua</td></tr><tr><td>Que Gudea le construyó el Eninnu</td><td>Que en Girsu se contaba que domó al pájaro</td><td>Qué significa el «cincuenta» de su casa; quizá los poderes que le dio Enlil</td></tr><tr><td>Que se unió a Ninurta</td><td>Que al principio eran dos dioses</td><td>Cuándo se unieron</td></tr></tbody></table>
+<h2 id="5-3-donde-verlo-hoy">5.3 Dónde verlo hoy</h2>
+<ul><li><b>Museo del Louvre, París:</b> la Estela de los Buitres, el vaso de Enmetena y los cilindros y estatuas de Gudea.</li><li><b>Tello, Irak:</b> el recinto del Eninnu.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Anzu o Imdugud:</b> ave fabulosa de la tormenta.</li><li><b>Gu-edena:</b> llanura disputada entre Lagash y Umma.</li><li><b>Eninnu:</b> «casa cincuenta», el templo de Ningirsu.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-girsu">Girsu</a> · <a href="#doc-ninurta-el-dios-guerrero">Ninurta</a> · <a href="#doc-gudea-de-lagash">Gudea</a> · <a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Rey, S. <i>The Temple of Ningirsu: The Culture of the Sacred in Mesopotamia</i>. Eisenbrauns, capítulo 1.</li><li><i>La construcción del templo de Ningirsu</i> (2.1.7). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés, «Ninurta», para la relación entre los dos dioses.</li><li>Wikipedia en inglés: «Anzû», para la versión antigua del poema.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Black, J. y Green, A. <i>Gods, Demons and Symbols of Ancient Mesopotamia</i>, 1992.</li><li>Falkenstein, A. <i>Die Inschriften Gudeas von Lagaš</i>, 1966.</li></ul>
+</section>

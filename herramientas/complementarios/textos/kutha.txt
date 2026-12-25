@@ -1,31 +1,20 @@
-resumen: La ciudad del dios de los muertos, contada de principio a fin con lo poco que se sabe: sus reyes de paso, sus leyendas y su nombre temible.
+resumen: La ciudad del dios de los muertos, explicada desde cero: los reyes que le llevaban regalos por miedo, los vecinos que acabaron en la Biblia y una leyenda sobre un rey que no quiso escuchar.
 relacionados: sumer nergal-senor-de-la-peste kish naram-sin shulgi samaritanos-y-el-monte-garizim sippar poema-de-erra gran-revuelta-contra-naram-sin
 ---
-# Su historia contada
-## Capítulo 1. Un nombre que daba miedo
-!entrada En los poemas de Mesopotamia, «Kutha» era una manera de llamar al lugar del que no se vuelve. Pero también era una ciudad de verdad, con vecinos, murallas y un canal. Casi no se ha excavado, así que su historia hay que buscarla en lo que otros escribieron de ella.
-Kutha estaba en el norte de la llanura del actual Irak, a unas horas de camino de [Kish](kish) y de Babilonia. En **sumerio**, la lengua del sur, la llamaban Gudua. No sabemos cuándo se fundó. Aparece en los textos en la segunda mitad del III milenio a. C., y para entonces ya tenía fama por su dios.
-El más antiguo se llamaba **Meslamtaea**, «el que sale del Meslam». El **Meslam** era su templo, y la palabra se relacionaba con el mundo de los muertos. Con el tiempo se confundió con otro dios más conocido, **[Nergal](nergal-senor-de-la-peste)**, señor de la guerra, de las fiebres y del más allá. Nadie quería tenerlo en contra. Por eso, durante casi dos mil años, los reyes pasaron por Kutha a llevarle regalos.
-## Capítulo 2. El rey que pidió permiso para ser dios
-Hacia el 2240 a. C. gobernaba **[Naram-Sin](naram-sin)**, rey de **Acad**, el primer gran imperio de la región. Casi todas sus ciudades se rebelaron a la vez, y las venció. Para celebrarlo, los habitantes de su capital hicieron algo nunca visto: pidieron a los grandes dioses que el rey fuera también un dios.
-Una inscripción de la época enumera a los que dieron su permiso. Entre ellos está el de Kutha. No era, pues, un dios cualquiera. Su opinión contaba tanto como la de los de Nippur o Uruk.
-Un siglo y medio después, el rey [Shulgi](shulgi) de [Ur](ur) construyó allí el templo, el **Emeslam**, y la ciudad tuvo un gobernador nombrado por él. La tablilla que lo cuenta apareció muy lejos, en Nínive, en el norte. Alguien se la había llevado, quizá por curiosidad.
-## Capítulo 3. Una ciudad con murallas ajenas
-Hacia el 1880 a. C., cuando el país estaba dividido en reinos pequeños, Kutha tuvo un gobernante propio, **Ilum-nasir**. Es el único del que tenemos el nombre, y no sabemos nada más de él.
-Muy pronto, Babilonia la incorporó. Su rey Sumu-la-El reconstruyó las murallas. Más tarde, Hammurabi presumió de haber agrandado el templo, y lo nombró en el prólogo de sus leyes. Desde entonces, la historia de Kutha va unida a la de Babilonia. Las guerras las hacían otros, y ella estaba en el camino.
-## Capítulo 4. Los vecinos que acabaron en la Biblia
-En el siglo VIII a. C. mandaba el imperio de **Asiria**, en el norte. Sus reyes tenían una manera de evitar rebeliones: llevarse a la gente de un país y poner en su lugar a la de otro. Lejos de su tierra, nadie se levantaba en armas.
-El segundo libro de los Reyes, en la Biblia, cuenta que un rey asirio llevó a Samaria, en el antiguo Israel, a gente de Babilonia, de Kutha y de otras ciudades. Añade un detalle: los de Kutha siguieron adorando allí a Nergal. A más de ochocientos kilómetros de casa, seguían teniendo miedo al mismo dios.
-Por ese relato, los textos judíos posteriores llamaron «cuteos» a los [samaritanos](samaritanos-y-el-monte-garizim). Era un nombre hostil, porque les negaba ser descendientes de Israel. Ellos no lo aceptan, y su origen es más complejo.
-## Capítulo 5. Entre dos hermanos
-En el siglo VII a. C., dos hermanos se repartían el poder. Asurbanipal era rey de Asiria, y Shamash-shum-ukin, de Babilonia. Se enfrentaron, y en el 651 a. C. el de Babilonia tomó Kutha. No le sirvió de mucho, porque tres años después lo había perdido todo.
-Luego llegaron tiempos mejores. En el siglo VI a. C., [Nabucodonosor II](nabucodonosor-ii) reparó el templo y se ocupó de que a Nergal y a su esposa no les faltara comida cada día. Uno de los ladrillos con su nombre serviría, dos mil cuatrocientos años más tarde, para saber dónde estaba la ciudad.
-Vinieron después los persas y los griegos. La última noticia es de hacia el 311 a. C. El administrador del templo se puso del lado de **Seleuco**, uno de los generales que se peleaban por la herencia de Alejandro Magno. Ahí se acaba lo que sabemos. No se conoce ninguna destrucción. Se cree que se fue vaciando, como tantas otras.
-## Capítulo 6. Cuatro semanas de excavación
-Henry Rawlinson reconoció el lugar en 1845. En 1881, **Hormuzd Rassam** excavó durante cuatro semanas. Encontró poco: algunas tablillas y unos cuencos con conjuros, escritos en hebreo y arameo muchos siglos después de los babilonios. Se ponían en las casas para protegerlas de los demonios.
-Y nadie ha vuelto a trabajar allí a fondo. Bajo dos colinas de tierra siguen un templo que honraron reyes durante casi dos mil años y las casas de la gente que vivía junto a él.
-# La ciudad de un vistazo
-## Datos básicos
+# I. Introducción
+## 1.1 De un vistazo
+!entrada En los poemas de Mesopotamia, «Kutha» era una manera de llamar al lugar del que no se vuelve. Pero también era una ciudad de verdad, con vecinos, murallas y un canal. Vivían de la cebada, como todo el mundo. Lo único raro era su dios.
+Si es la primera vez que oyes hablar de Kutha, basta con cuatro ideas:
+- **Dónde estaba.** En el norte de la llanura del actual Irak, a un día de camino de Babilonia.
+- **Cuándo existió.** Tenemos noticias suyas entre el 2300 y el 300 a. C., más o menos.
+- **Qué era.** Una ciudad mediana con un templo muy importante.
+- **Por qué se la recuerda.** Porque su dios, **Nergal**, reinaba sobre los muertos.
+!caja Un aviso sobre este documento
+**Casi no se ha excavado.** Un arqueólogo trabajó allí cuatro semanas en 1881, y nadie ha vuelto a fondo.
+**Por eso** su historia sale de lo que escribieron otros: reyes de fuera, crónicas, la Biblia y varios poemas.
+**La «c.»** delante de una fecha quiere decir «hacia».
+!fin
+### Ficha rápida
 : Nombre antiguo = Gudua en sumerio; Kutu en acadio
 : Nombre actual = Tell Ibrahim, provincia de Babil, Irak
 : Vida = Conocida desde c. 2300 hasta c. 300 a. C.
@@ -33,82 +22,145 @@ Y nadie ha vuelto a trabajar allí a fondo. Bajo dos colinas de tierra siguen un
 : Templo mayor = Emeslam
 : Es famosa por = Dar nombre al mundo de los muertos
 : Hoy = Casi sin excavar
-## Línea del tiempo
-> c. 2240 a. C. = Su dios aprueba que Naram-Sin sea un dios.
-> c. 2090 a. C. = Shulgi construye el Emeslam.
-> c. 1880 a. C. = Babilonia se queda con la ciudad.
-> Siglo VIII a. C. = Parte de su gente es llevada a Samaria, según la Biblia.
-> 651 a. C. = Cambia de manos en la guerra entre Asiria y Babilonia.
-> Siglo VI a. C. = Nabucodonosor II repara el templo.
-> c. 311 a. C. = Última noticia.
-> 1881 = Cuatro semanas de excavación.
-# Dónde estaba
-## En el mapa
+### Dónde estaba
 En el norte de la llanura, junto a un canal que llevaba su nombre.
 !fig sumer-mapa Kutha no aparece en este mapa: estaba entre Kish y Sippar.
-## Sus vecinas
-| Ciudad | A qué distancia |
+| Vecina | A qué distancia |
 | [Kish](kish) | Unos 25 kilómetros al sur |
 | Babilonia | Unos 30 kilómetros al sudoeste |
 | [Sippar](sippar) | Algo menos de 50 kilómetros al noroeste |
-# Cómo era por dentro
-## Dos colinas y un canal seco
-La colina mayor tiene forma de media luna y más de un kilómetro de largo. La pequeña queda en su hueco, separada por un antiguo canal. No sabemos en cuál estaba el templo. Un himno sumerio habla de su muelle, así que hasta la casa del dios de los muertos llegaban barcas.
-# Cómo vivía la gente
-## Lo que podemos decir y lo que no
-**No sabemos** cuántos vecinos tuvo, cómo eran sus casas ni qué vendían en su mercado, porque nadie ha excavado sus barrios. **Se cree** que vivían como los de las ciudades cercanas, de la cebada, los dátiles y los rebaños.
-Una cosa sí se ve en los textos. Muchas personas llevaban el nombre de Nergal dentro del suyo. Quien puede enviar una enfermedad también puede retirarla, y convenía tenerlo de amigo.
-# En qué creían
-## Cómo consiguió Nergal su reino
-**Esto es lo que contaban.** Los dioses daban un banquete en el cielo. La reina de los muertos, **Ereshkigal**, no podía subir, y mandó a su ministro a recoger su plato. Todos se levantaron para saludarlo menos Nergal. La reina exigió que se lo enviaran para matarlo.
-Nergal bajó con catorce demonios, que fue dejando de guardia en las puertas. Cuando llegó ante ella, levantó el hacha. La reina le propuso otra cosa: que se casara con ella y reinara a su lado. Él bajó el hacha. Desde entonces hubo un rey en el mundo de abajo, y en la tierra ese rey tenía una casa, el templo de Kutha.
-Existe otra versión, más larga, en la que Nergal se enamora, se escapa y acaba volviendo.
-## Adónde iban los muertos
-Los mesopotámicos no esperaban un paraíso ni un infierno con castigos. Creían en un lugar oscuro y polvoriento al que iban todos, buenos y malos, reyes y esclavos. En el relato en que la diosa Ishtar baja allí, el portero la invita a entrar y le dice que Kutha se alegra de recibirla. No era una buena noticia.
-# Quién mandaba y de qué vivía
-## El gobierno
+### Línea del tiempo
+> c. 2240 a. C. = Su dios aprueba que Naram-Sin sea un dios.
+> c. 2090 a. C. = Shulgi construye el Emeslam.
+> c. 1880 a. C. = Babilonia se queda con la ciudad.
+> Siglo IX a. C. = Un rey asirio ofrece allí sacrificios.
+> Siglo VIII a. C. = Parte de su gente es llevada a Samaria, según la Biblia.
+> 651 a. C. = Cambia de manos en la guerra entre Asiria y Babilonia.
+> Siglo VI a. C. = Nabucodonosor II cuida del templo.
+> c. 311 a. C. = Última noticia.
+> 1881 = Cuatro semanas de excavación.
+## 1.2 Por qué importa
+Toda ciudad tiene un dios que la protege. A unas les tocó el amor, a otras la Luna, a otras la escritura. A Kutha le tocó la muerte.
+¿Cómo se vive al lado de un templo así? Según parece, con normalidad. La gente llamaba a sus hijos con el nombre de Nergal. Los reyes le mandaban corderos. Quien puede enviar una enfermedad también puede retirarla, y conviene tenerlo contento.
+Kutha enseña cómo pensaba aquella gente sobre lo que hay después. Y de ella salió una de las historias más sorprendentes de la Antigüedad: un relato contra la guerra, puesto en boca de un conquistador.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Kutha en orden, con todo lo que se sabe de ella. No es mucho. Hay siglos enteros sin una sola noticia, y se dice cuando ocurre.
+### El que sale del Meslam
+No sabemos cuándo se fundó ni quién vivió allí primero. Aparece en los textos en la segunda mitad del III milenio a. C., y para entonces ya tenía fama por su dios.
+El más antiguo se llamaba **Meslamtaea**, «el que sale del Meslam». El **Meslam** era su templo, y la palabra se relacionaba con el mundo de los muertos. Con el tiempo se confundió con otro dios más conocido, **[Nergal](nergal-senor-de-la-peste)**, señor de la guerra, de las fiebres y del más allá.
+Nadie quería tenerlo en contra. Por eso, durante casi dos mil años, los reyes pasaron por Kutha a llevarle regalos. Es casi lo único que nos cuenta su historia: quién vino, y con qué.
+### El rey que pidió permiso para ser dios
+Hacia el 2240 a. C. gobernaba **[Naram-Sin](naram-sin)**, rey de **Acad**, el primer gran imperio de la región. Casi todas sus ciudades se rebelaron a la vez, y las venció. Para celebrarlo, los habitantes de su capital hicieron algo nunca visto: pidieron a los grandes dioses que el rey fuera también un dios.
+Una inscripción de la época, grabada en la base de una estatua de cobre, enumera a los que dieron su permiso. Están Inanna, Enlil, Enki, los de las ciudades más sagradas. Y está el de Kutha. No era, pues, un dios cualquiera. Que el señor de los muertos estuviera de acuerdo debía de tranquilizar bastante.
+### Una casa nueva para Nergal
+Un siglo y medio después, el rey **[Shulgi](shulgi)** de [Ur](ur) construyó allí el templo, el **Emeslam**, y la ciudad tuvo un gobernador nombrado por él. Era una de las muchas provincias de un reino muy bien organizado. Sus ladrillos y sus obreros se usaban también para obras del rey en otros lugares.
+La tablilla de los cimientos apareció muy lejos, en **Nínive**, en el norte. Alguien se la había llevado. Quizá fue un botín, quizá la curiosidad de un rey asirio que coleccionaba cosas viejas.
+### Una ciudad con murallas ajenas
+Ur cayó en el 2004 a. C., y el país se dividió en reinos pequeños. Hacia el 1880 a. C., Kutha tuvo un gobernante propio, **Ilum-nasir**. Es el único del que tenemos el nombre, y no sabemos nada más de él.
+Muy pronto, Babilonia la incorporó. Su rey Sumu-la-El reconstruyó las murallas. Más tarde, **[Hammurabi](hammurabi)** presumió de haber agrandado el templo. Lo escribió en el prólogo de sus leyes, y también dio a uno de sus años el nombre de aquellas obras: había levantado la torre del Emeslam «alta como el cielo».
+Desde entonces, la historia de Kutha va unida a la de Babilonia. Las guerras las hacían otros, y ella estaba en el camino.
+### Un rey ante la puerta, de noche
+Durante los siglos siguientes, los de los reyes **casitas**, casi no hay noticias. Queda un poema muy roto sobre uno de ellos, **Adad-shuma-usur**, de hacia el 1200 a. C.
+En lo que se puede leer, el rey se ha visto en apuros y recorre los grandes santuarios para reconciliarse con los dioses. Después de Babilonia y Borsippa, llega a Kutha. Es de noche cuando alcanza la muralla. Entra en el Emeslam. No sabemos qué dijo, porque falta el resto.
+### La vuelta de los tres templos
+En el siglo IX a. C., el poderoso estaba en el norte. Era **Asiria**. Su rey **Salmanasar III** bajó con el ejército para ayudar a un rey de Babilonia contra su propio hermano, que se había rebelado.
+Al acabar no saqueó el país. Hizo la visita que se esperaba de un hombre piadoso: ofreció sacrificios en Babilonia, en Borsippa y en Kutha. Lo cuenta en un monumento de piedra negra que hoy está en Londres. Para un asirio, aquellas tres ciudades eran lo que hoy sería una peregrinación completa.
+### Los vecinos que acabaron en la Biblia
+Un siglo más tarde, los reyes asirios tenían una manera de evitar rebeliones: llevarse a la gente de un país y poner en su lugar a la de otro. Lejos de su tierra, nadie se levantaba en armas.
+El segundo libro de los Reyes, en la Biblia, cuenta que un rey asirio llevó a **Samaria**, en el antiguo Israel, a gente de Babilonia, de Kutha y de otras ciudades. Añade un detalle: los de Kutha siguieron adorando allí a Nergal. A más de ochocientos kilómetros de casa, seguían teniendo miedo al mismo dios.
+Por ese relato, los textos judíos posteriores llamaron «cuteos» a los [samaritanos](samaritanos-y-el-monte-garizim). Era un nombre hostil, porque les negaba ser descendientes de Israel. Ellos no lo aceptan, y su origen es más complejo. Pero así fue como el nombre de una ciudad mediana de Irak acabó usándose como insulto en Palestina, siglos después de que nadie recordara dónde estaba.
+### Entre dos hermanos
+En el siglo VII a. C., dos hermanos se repartían el poder. **Asurbanipal** era rey de Asiria, y **Shamash-shum-ukin**, de Babilonia. Su padre lo había dejado así, seguramente con la mejor intención. Se enfrentaron en una guerra terrible.
+En el 651 a. C., el de Babilonia tomó Kutha. No le sirvió de mucho, porque tres años después lo había perdido todo, también la vida.
+### Ocho corderos al día
+Luego llegaron tiempos mejores. En el siglo VI a. C., **[Nabucodonosor II](nabucodonosor-ii)** reparó el templo y se ocupó de que a Nergal y a su esposa, **Las**, no les faltara comida. Les asignó ocho corderos diarios. Los dioses comían primero, y los sacerdotes, después.
+Uno de los ladrillos con el nombre de aquel rey serviría, dos mil cuatrocientos años más tarde, para saber dónde estaba la ciudad.
+Vinieron los persas. De los años de **Ciro** conocemos a varios gobernadores de Kutha. Dos de ellos, Nergal-tabni-usur y Nergal-shar-usur, llevaban al dios en el nombre.
+### La última noticia
+La última es de hacia el 311 a. C. Los generales de Alejandro Magno se peleaban por su herencia, y todo el país sufría la guerra. El administrador del templo de Kutha se puso del lado de **Seleuco**. La crónica que lo cuenta habla de plata, de saqueos y de lo caro que estaba el grano.
+Eligió bien, porque Seleuco ganó. De la ciudad no volvemos a saber nada. No se conoce ninguna destrucción. Se cree que se fue vaciando, como tantas otras.
+### La montaña de Abraham
+Quedó una colina y quedó un nombre. Siglos más tarde, varios autores árabes recogieron una tradición según la cual la familia de **Abraham** venía de Kutha. Decían que el canal lo había excavado su abuelo. De ahí sale el nombre moderno del lugar, **Tell Ibrahim**, «la colina de Abraham», y un pequeño santuario popular que se le dedicó. No tiene base arqueológica. Pero mantuvo vivo el nombre cuando ya no quedaba nada más.
+### Cuatro semanas de excavación
+**Henry Rawlinson**, uno de los hombres que descifraron la escritura cuneiforme, reconoció el lugar en 1845. En 1881, **Hormuzd Rassam** excavó durante cuatro semanas. Encontró poco: algunas tablillas y unos cuencos con **conjuros**, escritos en hebreo y arameo muchos siglos después de los babilonios. Se ponían en las casas para protegerlas de los demonios.
+También limpió el santuario de Abraham, que estaba abandonado.
+Y nadie ha vuelto a trabajar allí a fondo. Bajo dos colinas de tierra siguen un templo que honraron reyes durante casi dos mil años y las casas de la gente que vivía junto a él.
+# III. La ciudad por dentro
+## 3.1 El lugar
+**En pocas palabras.** Dos colinas y un canal seco. Es todo lo que se ve.
+La mayor tiene forma de media luna y más de un kilómetro de largo. La pequeña queda en su hueco, separada por el antiguo canal. No sabemos en cuál estaba el templo.
+## 3.2 Un paseo por la ciudad
+**En pocas palabras.** No podemos darlo. Podemos decir qué habría que buscar.
+Un himno sumerio habla de su muelle, así que hasta la casa del dios de los muertos llegaban barcas. Los textos nombran una muralla y una torre alta, un **zigurat**. Si algún día se excava, es probable que aparezcan un patio, una capilla y un archivo, porque es lo que hay en los demás templos.
+## 3.3 La gente y su vida diaria
+**En pocas palabras.** **No sabemos** cuántos vecinos tuvo, cómo eran sus casas ni qué vendían en su mercado, porque nadie ha excavado sus barrios.
+**Se cree** que vivían como los de las ciudades cercanas, de la cebada, los dátiles y los rebaños. Una cosa sí se ve en los textos: muchas personas llevaban el nombre de Nergal dentro del suyo.
+## 3.4 De qué vivía
+**En pocas palabras.** Del campo y de la fama de su templo.
+- **Los campos y los canales.**
+- **Las ofrendas** diarias, que pagaban a menudo los reyes.
+- **El camino.** Estaba en la ruta entre el norte y Babilonia.
+## 3.5 Quién mandaba
+**En pocas palabras.** Siempre alguien de fuera, salvo durante unos años.
 | Época | Quién mandaba |
 | c. 2300 – 2150 a. C. | Los reyes de Acad |
 | 2112 – 2004 a. C. | Un gobernador de los reyes de Ur |
 | c. 1880 a. C. | Un gobernante propio, por poco tiempo |
 | Después | Babilonia, Asiria, Persia y los griegos |
 En los últimos siglos, el hombre con más peso parece haber sido el administrador del templo. De leyes propias no se conserva nada.
-## Los ingresos
-Era una ciudad de campos y canales. Su templo recibía ofrendas diarias, y las pagaban a menudo los reyes.
-# Sus personajes
-## Los que pasaron por Kutha
+## 3.6 En qué creían
+**En pocas palabras.** En un dios que consiguió su reino a punta de hacha y se quedó por amor, o por conveniencia.
+**Cómo consiguió Nergal su reino.** Los dioses daban un banquete en el cielo. La reina de los muertos, **Ereshkigal**, no podía subir, y mandó a su ministro a recoger su plato. Todos se levantaron para saludarlo menos Nergal. La reina exigió que se lo enviaran para matarlo.
+Nergal bajó con catorce demonios, que fue dejando de guardia en las puertas. Cuando llegó ante ella, levantó el hacha. La reina le propuso otra cosa: que se casara con ella y reinara a su lado. Él bajó el hacha. Existe otra versión, más larga, en la que Nergal se enamora, se escapa y acaba volviendo.
+**Adónde iban los muertos.** Los mesopotámicos no esperaban un paraíso ni un infierno con castigos. Creían en un lugar oscuro y polvoriento al que iban todos, buenos y malos, reyes y esclavos. En el relato en que la diosa [Ishtar](inanna-ishtar-diosa-del-amor-y-la-guerra) baja allí, el portero la invita a entrar y le dice que Kutha se alegra de recibirla. No era una buena noticia.
+# IV. Sus personajes
+## 4.1 Los que pasaron por Kutha
 - **[Naram-Sin](naram-sin)**, c. 2254 – 2218 a. C. El rey que pidió ser dios, y protagonista de su leyenda.
 - **[Shulgi](shulgi)**, c. 2094 – 2046 a. C. Construyó el templo.
 - **Ilum-nasir**, c. 1880 a. C. Su único gobernante propio conocido.
+- **[Nabucodonosor II](nabucodonosor-ii)**, 605 – 562 a. C. El de los ocho corderos.
 - **Hormuzd Rassam**, 1826 – 1910. El único que la ha excavado.
-!nota El documento de Naram-Sin está todavía en preparación. El enlace lleva a su ficha. Los de Ilum-nasir y Rassam no existen.
-# Lo que dejó
-## La leyenda del rey que no quiso escuchar
-Hay un texto babilónico llamado «leyenda cutea», porque finge ser una piedra que Naram-Sin habría dejado en el templo de Kutha. **Esto es lo que cuenta.**
+!nota Algunos de estos documentos están todavía en preparación. Los enlaces llevan a su ficha.
+# V. El final y lo que queda
+## 5.1 Por qué se quedó vacía
+**En pocas palabras.** No lo sabemos. Las noticias se acaban hacia el 311 a. C., y eso no quiere decir que la gente se fuera aquel año.
+Lo más probable es que le pasara lo que a sus vecinas. Nuevas capitales griegas se llevaron a los habitantes, los canales cambiaron y los templos viejos se quedaron sin quien los pagara.
+## 5.2 Lo que nos dejó
+**La leyenda del rey que no quiso escuchar.** Hay un texto babilónico llamado «leyenda cutea», porque finge ser una piedra que Naram-Sin habría dejado en el templo de Kutha. **Esto es lo que cuenta.**
 Un ejército desconocido bajó de las montañas. Tenían cuerpo de perdiz y cara de cuervo. ¿Eran hombres o demonios? El rey mandó a un soldado a pincharlos con una aguja. Sangraron, así que podían morir.
 Los adivinos le dijeron que no atacara. El rey no hizo caso. Envió a 120.000 hombres, y no volvió ninguno. Al año siguiente, a 90.000. Tampoco. Al tercero, a 60.700. Tampoco. Entonces dejó un consejo a los reyes futuros: refuerza tus murallas, quédate dentro y devuelve bien por mal.
 Es literatura, no historia. Ni los números ni los monstruos son reales. Pero en un mundo en que los reyes presumían de matar, alguien puso en boca del más famoso una idea muy poco común: a veces lo valiente es no pelear.
-# Cómo lo sabemos
-## Lo que es seguro
-- Que fue la ciudad de Nergal, y antes de Meslamtaea.
-- Que varios reyes hicieron obras en su templo.
-- Que su nombre se usó para hablar del mundo de los muertos.
-## Lo que se cree, pero no está probado
-- **Que se abandonó poco a poco.** Solo sabemos que las noticias se acaban.
-- **Que parte de su gente fue llevada a Samaria.** Lo dice la Biblia, y los reyes asirios hacían cosas así.
-## Lo que no es cierto
+**Un nombre.** El de los «cuteos», y el del mundo de los muertos.
+## 5.3 Mito y realidad
 - **«Era una ciudad fantasma.»** Tuvo habitantes durante unos dos mil años.
-- **«Abraham está enterrado aquí.»** Hay un santuario popular con su nombre, sin base arqueológica.
+- **«Abraham nació o está enterrado aquí.»** Es una tradición muy posterior, sin base arqueológica.
 - **«Naram-Sin perdió aquí su ejército.»** Es una leyenda.
-## Dónde verlo hoy
-- **Museo Británico, Londres:** cuencos y objetos encontrados por Rassam.
+- **«Nergal era un dios malvado.»** Era temible. También protegía.
+## 5.4 Cómo lo sabemos
+- **Las inscripciones de reyes** que hicieron obras o regalos.
+- **Las crónicas** de Babilonia.
+- **La Biblia,** para el traslado a Samaria.
+- **Los poemas,** para el dios.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que fue la ciudad de Nergal, y antes de Meslamtaea | Que los dos dioses se fundieron en uno | Cuándo se fundó |
+| Que varios reyes hicieron obras en su templo | Que está en Tell Ibrahim, por los ladrillos | En qué colina está el templo |
+| Que su nombre se usó para el mundo de los muertos | Que parte de su gente fue llevada a Samaria | Cuántos fueron |
+| Que seguía viva hacia el 311 a. C. | Que se abandonó poco a poco | Cuándo se fue el último |
+## 5.5 Dónde verlo hoy
+- **Museo Británico, Londres.** Cuencos y objetos encontrados por Rassam, y el monumento negro de Salmanasar III.
 !nota El yacimiento apenas tiene restos visibles.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - **Acadio:** lengua del norte de Mesopotamia, pariente del árabe y del hebreo.
 - **Asiria:** reino del norte del actual Irak que llegó a ser un gran imperio.
+- **Casitas:** pueblo que gobernó Babilonia entre los siglos XVI y XII a. C.
 - **Conjuro:** palabras escritas o dichas para alejar el mal.
 - **Samaritanos:** comunidad religiosa que venera el monte Garizim.
-## Fuentes
+- **Zigurat:** torre maciza escalonada con un templo en lo alto.
+## 6.2 Para seguir leyendo
+[Civilización sumeria](sumer) · [Ur](ur) · [Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra) · [III dinastía de Ur](iii-dinastia-de-ur)
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Wikipedia en inglés: «Kutha» y «Ereshkigal».
 - Heffron, Y. «Nergal (god)», y la ficha «Erra (god)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.

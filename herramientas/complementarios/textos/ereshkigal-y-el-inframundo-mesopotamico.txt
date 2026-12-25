@@ -1,9 +1,15 @@
-resumen: La reina de la tierra sin retorno y el lugar al que, según los sumerios, iban todos: buenos, malos, reyes y pastores.
+resumen: La reina de la tierra sin retorno y el lugar al que iban todos: cómo se llegaba, qué se comía, quién vivía mejor abajo y por qué la señora de los muertos lloraba sola.
 relacionados: religion-sumeria el-descenso-de-inanna-al-inframundo nergal-senor-de-la-peste gilgamesh dumuzi-tammuz-el-dios-que-muere los-anunnaki-el-panteon-mesopotamico kutha cementerio-real-de-ur
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Cuando los dioses se repartieron el mundo, a ella le tocó abajo. No consta que lo eligiera. Desde entonces reina donde nadie quiere ir y de donde no puede salir.
+Si nunca has oído hablar de ella, basta con cuatro ideas:
+- **De quién era.** De los **sumerios**, y después de los babilonios y los asirios.
+- **Cuál era su ciudad.** Ninguna de las de arriba. La suya estaba bajo tierra.
+- **De qué se ocupaba.** De los muertos: recibirlos, contarlos y no dejarlos salir.
+- **Por qué importa.** Porque a través de ella sabemos qué creía esta gente que pasaba al morir, y no se parece ni al cielo ni al infierno.
+### Ficha rápida
 : Nombre = Ereshkigal, «señora de la gran tierra»
 : Reino = Kur, Ganzer o «la tierra sin retorno»
 : Hermana = Inanna
@@ -12,59 +18,140 @@ relacionados: religion-sumeria el-descenso-de-inanna-al-inframundo nergal-senor-
 : Personal = Neti, el portero; Namtar, el ministro; los jueces Anunna
 : Culto = Muy poco; se conocen templos en Kutha, Ashur y Umma
 : Imagen = Ninguna segura
-## En pocas palabras
-Los sumerios imaginaban bajo tierra una ciudad oscura con murallas, puertas y una corte. Allí llegaban todos los muertos. No era un castigo ni un premio. La suerte de cada uno dependía sobre todo de que los vivos le llevaran agua y comida. Ereshkigal gobernaba ese lugar con reglas que ni los dioses podían romper.
-## Cómo lo sabemos
+### Línea del tiempo
+> c. 2600 – 2500 a. C. = Las tumbas reales de Ur se llenan de comida, joyas y sirvientes.
+> c. 2100 a. C. = Muere Ur-Nammu; un poema cuenta su llegada al mundo de abajo.
+> c. 1800 a. C. = Las escuelas copian el descenso de Inanna y el de Enkidu.
+> Siglo XIV a. C. = Una copia hallada en Egipto cuenta su boda con Nergal.
+> Siglos III – IV d. C. = Un hechizo en griego todavía la invoca.
+## 1.2 Por qué importa
+Nuestra idea del otro mundo suele tener dos puertas, una para los buenos y otra para los malos. La sumeria tenía una sola.
+**Abajo iban todos.** El rey y el pastor, el justo y el ladrón. No era un castigo. Era el sitio donde se estaba cuando ya no se estaba aquí. Lo que hacía la diferencia no era cómo habías vivido, sino quién se acordaba de ti.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Ereshkigal y de su reino, contada entera y en orden. Ella sale en pocos poemas y casi siempre de secundaria, así que la seguiremos a través de quienes bajaron a verla.
+### El reparto
+En los días antiguos, cuando se separaron el cielo y la tierra, An se quedó con lo de arriba y **[Enlil](enlil-senor-del-viento)** con lo de en medio. A Ereshkigal le dieron el mundo de abajo.
+Un poema lo dice en una línea y no explica nada más. Durante un tiempo se pensó que la habían raptado, como a la Perséfone griega. Hoy se cree que la palabra se refiere a otra cosa: que se le dio como dote, o como regalo.
+Le dieran lo que le dieran, no podía subir a cambiarlo.
+### La gran ciudad de abajo
+¿Cómo era? Cada texto lo cuenta a su manera, pero casi todos coinciden en una cosa. **Era una ciudad.**
+Tenía murallas, tenía siete puertas y tenía un palacio llamado **Ganzer**. Se llegaba andando hacia el oeste, por donde se pone el sol, o por un río con barquero, o por un agujero en el suelo. Estaba a oscuras. Había polvo en las puertas.
+Tenía funcionarios, porque para un sumerio un sitio sin funcionarios no era un sitio. **Neti** guardaba la entrada y tenía la lista. **Namtar**, el ministro, traía a los que tocaban. Había jueces y un escriba.
+### La hermana de arriba
+Un día llamaron a la puerta con malos modos. Era **[Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra)**, su hermana, la reina del cielo, vestida con todas sus joyas.
+Dijo que venía al funeral del marido de Ereshkigal, **Gugalanna**, «el gran toro del cielo». La reina de los muertos se mordió el labio y dio una orden. Que pase. Pero que en cada puerta deje algo.
+En la primera se quedó la corona. En la última, el vestido. Son las normas de abajo, le iba diciendo el portero, y las normas no se discuten. Llegó desnuda, y aun así fue a sentarse en el trono.
+Los siete jueces la miraron. La convirtieron en un trozo de carne, y la colgaron de un gancho.
+Es una historia muy conocida, y tiene [su propio documento](el-descenso-de-inanna-al-inframundo). Casi siempre se cuenta del lado de Inanna. **Vista desde el trono es otra: alguien ha entrado en su casa el día del entierro, a quitarle la silla.**
+### Ay, mis entrañas
+Lo que pasa a continuación es lo más extraño que se cuenta de ella.
+La reina que acaba de matar a su hermana está en el suelo. No lleva nada puesto. Tiene el pelo revuelto como un manojo de puerros. Gime, y el poema dice que como una madre que pare, por sus hijos.
+El dios **[Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria)** mandó abajo a dos criaturas pequeñas, de las que nadie se fija. No llevaban armas. Tenían instrucciones: repetid lo que diga. Ay, mis entrañas, decía ella. Ay, tus entrañas, decían ellas. Ay, por fuera. Ay, por fuera.
+Se incorporó. ¿Quiénes sois? Nadie le había hecho caso nunca. Os daré un río lleno. Os daré un campo con grano.
+Queremos la carne del gancho, contestaron.
+**A la señora de los muertos la convencieron dándole la razón.** Inanna volvió arriba. Y Ereshkigal exigió a otro a cambio, porque de allí nadie sale gratis.
+### Lo que no hay que hacer si se baja
+El segundo visitante fue un amigo.
+A **[Gilgamesh](gilgamesh)** se le habían caído dos juguetes por un agujero que daba al mundo de abajo. **Enkidu** se ofreció a buscarlos. Gilgamesh le dio las reglas de quien quiere pasar desapercibido entre muertos. No te pongas ropa limpia. No te eches perfume. No tires palos. No lleves bastón ni sandalias. No grites. No beses a la mujer que querías ni pegues a la que no querías.
+Enkidu se puso ropa limpia. Se perfumó. Lo hizo todo mal, punto por punto.
+Y el sitio se lo quedó. No lo mató ningún monstruo, insiste el poema, ni murió en la batalla. **Se lo quedó la tierra.**
+Allí estaba también la reina. Tumbada, sin ropa que le cubriera los hombros, con las uñas como azadas.
+### Cuéntame cómo es
+Enki consiguió que abrieran un hueco, y el espíritu de Enkidu subió como una brisa. Los amigos se abrazaron. Gilgamesh no paraba de preguntar.
+¿Has visto al que tuvo un solo hijo? Lo he visto. Llora ante un clavo de su pared. ¿Y al que tuvo tres? Bebe agua de un odre. ¿Y al que tuvo cinco? Entra en palacio como un buen escriba. ¿Y al que tuvo siete? Está sentado entre los dioses, oyendo sentencias.
+¿Y al que no tiene quien le lleve comida? **Come restos, migas, lo que tiran a la calle.**
+¿Y al que murió en la batalla? Su padre no está para sostenerle la cabeza, y su mujer llora. ¿Y mis niños, los que nacieron muertos y no llegaron a tener nombre? Juegan en una mesa de oro y plata, con miel y mantequilla.
+¿Y al que murió quemado? No lo he visto. Su espíritu no está allí. Su humo subió al cielo.
+Una versión añade la última pregunta. ¿Has visto a mi padre y a mi madre? Los he visto. Los dos beben agua turbia.
+### Un rey con regalos
+Hacia el 2100 a. C. murió **[Ur-Nammu](ur-nammu)**, el rey que había construido la torre de [Ur](ur). Un poema lo acompaña.
+Bajó en su carro, con los burros enterrados a su lado. Sabía cómo funcionaba aquello, y llevaba algo para cada uno. Siete regalos para los siete porteros. Una maza y un arco para Nergal. Un vestido y un frasco de aceite para Ereshkigal. Joyas para el ministro. Un peine para la mujer del ministro. Un estilete para la escriba.
+Le dieron un sitio de honor y un cargo de juez, junto a Gilgamesh.
+Pasaron unos días y le llegó el ruido de arriba. El muro de Ur, sin terminar. El palacio nuevo, sin estrenar. Su mujer, a la que ya no abrazaría; su niño, al que ya no subiría en las rodillas. Y el rey se echó a llorar. Yo os serví, dijo a los dioses, y no me ha valido de nada.
+**Ni con regalos para todos.**
+### El invitado que no se levantó
+En un poema más tardío y escrito en acadio, la reina por fin tiene compañía.
+Mandó a su ministro a un banquete del cielo, y un dios no se levantó a saludarlo. Era **[Nergal](nergal-senor-de-la-peste)**. Lo hizo bajar para matarlo. Se acostaron. Él se escapó.
+Entonces ella dijo algo que no había dicho en ningún poema sumerio. De niña no jugué como las demás. No sé lo que es que te quieran. Devolvédmelo, o abro las puertas, y **los muertos subirán y se comerán a los vivos**.
+Se lo devolvieron. Reinaron juntos.
+### El agua de los muertos
+Arriba, en las casas, la relación con ese mundo era de todos los días.
+A los muertos se les llevaba agua fresca, harina y cerveza. A menudo los tenían cerca: muchas familias enterraban bajo el suelo de su propia casa. En algunas tumbas hay tubos de barro que bajan desde la superficie. **Eran para echar el agua.**
+El encargado solía ser el hijo mayor. Por eso, en el poema de Enkidu, el que tiene más hijos está mejor. No es un premio. Es que hay más gente llevando jarras.
+Si nadie las llevaba, el muerto se enfadaba. Podía volver, colarse por una rendija y ponerte enfermo. Había rituales para mandarlo de vuelta.
+### El último hechizo
+Los templos se cerraron, y se dejó de escribir en arcilla. Ella siguió apareciendo donde menos se la esperaba.
+En un papiro mágico en griego de hacia el año 300 d. C., alguien que tiene miedo del castigo en el más allá pronuncia un nombre raro. **Hécate Ereschigal.** Quizá ya no sabía quién era. Sabía que abajo se la respetaba.
+# III. Quién era Ereshkigal
+## 3.1 El nombre
+**En pocas palabras.** «Señora de la gran tierra».
+«Gran tierra» es una forma educada de no decir «los muertos». También la llamaban **Irkalla**, que al principio era el nombre del lugar.
+## 3.2 Su gente
+| Nombre | Quién era |
+| Neti | El portero |
+| Namtar | El ministro; su nombre quiere decir «destino» y a veces es su hijo |
+| Gugalanna | Su primer marido, muerto |
+| Nergal | Su marido en los textos posteriores |
+| Ninazu y Nungal | Un hijo y una hija; Nungal llevaba la cárcel |
+| Los Anunna | Los siete jueces, en el descenso de Inanna |
+## 3.3 De reina sola a reina casada
+**En pocas palabras.** En sumerio manda ella; en acadio comparte el trono.
+A otras diosas les pasó lo mismo en el II milenio a. C. Dónde está la causa se discute.
+# IV. El mundo de abajo
+## 4.1 Cómo se vive allí
+**En pocas palabras.** Según quién te recuerde.
+| Quién | Su suerte |
+| El que tuvo un hijo | Llora ante un clavo de su pared |
+| El que tuvo siete | Se sienta entre los dioses y escucha sentencias |
+| El que no recibe ofrendas | Come restos tirados en la calle |
+| El que faltó al respeto a sus padres | Se queja sin descanso |
+| Los niños que no llegaron a vivir | Juegan junto a mesas de oro y plata |
+| El que murió quemado | Su espíritu no está. Se fue con el humo |
+Es un poema sobre la muerte que habla en realidad de la familia.
+!fig sumer-47
+## 4.2 ¿Tan triste como lo pintan?
+**En pocas palabras.** Las tumbas parecen más optimistas que los poemas.
+!caja Se discute
+Los poemas insisten en el polvo y la oscuridad. Las tumbas muestran comida, joyas, muebles e instrumentos. **Caitlín Barrett** propuso en 2007 que mucha gente esperaba una vida parecida a la anterior, y que el tono sombrío es sobre todo literario.
+!fin
+## 4.3 Su culto
+**En pocas palabras.** Casi no tuvo.
+Se conocen templos en Kutha, Ashur y Umma. No se ha encontrado a nadie que llevara su nombre dentro del suyo, y era algo muy corriente con los demás dioses. Nadie llamaba así a un bebé.
+# V. Lo que queda de ella
+## 5.1 Mito y realidad
+- **«Es la diosa del relieve Burney, la “Reina de la Noche”.»** Es una posibilidad entre varias. También se ha pensado en Ishtar y en un demonio femenino, y se ha llegado a dudar de la pieza.
+- **«Es el infierno.»** No hay castigo por los pecados. Los jueces reparten lugares.
+## 5.2 Cómo lo sabemos
 | Fuente | Qué cuenta |
 | *El descenso de Inanna* | Las siete puertas, los jueces y la reina |
 | *Gilgamesh, Enkidu y el mundo inferior* | Cómo viven los distintos muertos |
 | *La muerte de Ur-Nammu* | Un rey que llega con regalos para los dioses de abajo |
 | Tumbas de Ur y de otras ciudades | Lo que se enterraba con las personas |
 !nota Los textos no forman un sistema. Cada uno describe el lugar a su manera.
-# El lugar
-## Una ciudad con puertas
-Se llegaba por el oeste, por una grieta de la tierra o cruzando un río con un barquero. En la entrada, Neti preguntaba quién venía. Cada puerta exigía dejar algo.
-## Cómo se vive abajo
-El espíritu de Enkidu responde a las preguntas de Gilgamesh:
-| Quién | Su suerte |
-| El que tuvo un hijo | Llora ante un clavo de su pared |
-| El que tuvo siete | Se sienta entre los dioses y escucha música |
-| El que no recibe ofrendas | Come restos tirados en la calle |
-| Los niños que no llegaron a vivir | Juegan junto a mesas de oro y plata |
-| El que murió quemado | Su espíritu no está. Se fue con el humo |
-Es un poema sobre la muerte que habla en realidad de la familia: tener quien te recuerde.
-!caja Se discute: ¿tan triste como lo pintan?
-Los poemas insisten en el polvo y la oscuridad. Las tumbas muestran comida, joyas, muebles e instrumentos. **Caitlín Barrett** propuso en 2007 que mucha gente esperaba una vida parecida a la anterior, y que el tono sombrío es sobre todo literario.
-!fin
-!fig sumer-47
-# La reina
-## Alguien que sufre
-En [el descenso](el-descenso-de-inanna-al-inframundo) manda matar a su hermana. Poco después está tendida en el suelo, gimiendo como quien da a luz o quien llora a un muerto. Los enviados de Enki la ganan con compasión, no con armas.
-## De reina sola a reina casada
-En los poemas sumerios gobierna ella. En textos acadios posteriores comparte el trono con [Nergal](nergal-senor-de-la-peste).
-# Los vivos y los muertos
-## Agua para el que se fue
-Las familias llevaban agua, cerveza y harina a sus difuntos en fechas señaladas. En algunas tumbas se han encontrado tubos o recipientes por donde verter el líquido. Un muerto olvidado podía volver como espíritu dañino. Recordar era una obligación y también una defensa.
-# Cierre
-## Mito y realidad
-- **«Es la diosa del relieve Burney, la “Reina de la Noche”.»** Es una posibilidad entre varias. También se ha pensado en Ishtar y en un demonio femenino, y se ha llegado a dudar de la pieza.
-- **«Es el infierno.»** No hay castigo por los pecados. Los jueces reparten lugares.
-## Lo que no sabemos
-- Qué pensaba de todo esto la gente que no escribía.
-- Si cada ciudad imaginaba el mismo lugar.
-## Dónde verlo hoy
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que reinaba en el mundo de abajo | Que el tono triste es en parte literario | Qué pensaba de todo esto la gente que no escribía |
+| Que a los muertos se les llevaba agua y comida | Que los tubos de las tumbas servían para eso | Si cada ciudad imaginaba el mismo lugar |
+| Que en Babilonia estaba casada con Nergal | Que la boda juntó dos tradiciones | Cómo era su imagen |
+## 5.3 Dónde verlo hoy
 - **Museo Británico, Londres:** el relieve Burney y ajuares de las tumbas de Ur.
 - **Penn Museum, Filadelfia:** ajuar de la reina Puabi.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - **Kur:** «montaña», «tierra extranjera» y también el mundo inferior.
 - **Namtar:** «destino»; ministro de Ereshkigal.
-## Documentos relacionados
+- **Ganzer:** palacio o entrada del mundo de abajo.
+- **Dote:** bienes que se entregan con la novia al casarse.
+## 6.2 Para seguir leyendo
 [El descenso de Inanna](el-descenso-de-inanna-al-inframundo) · [Nergal](nergal-senor-de-la-peste) · [Gilgamesh](gilgamesh) · [Religión sumeria](religion-sumeria) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - «Ereškigal (goddess)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *El descenso de Inana* (1.4.1) y *Gilgamesh, Enkidu y el mundo inferior* (1.8.1.4).
 - Barrett, C. E. «Was Dust Their Food and Clay Their Bread?». *Journal of Ancient Near Eastern Religions* 7, 2007, pp. 7 – 65.
+- *La muerte de Ur-Namma* (2.4.1.1), en el mismo corpus de Oxford.
+- Wikipedia en inglés: «Ereshkigal» y «Nergal», para los mitos acadios y el papiro mágico.
 **Citadas a través de las anteriores**
 - Katz, D. *The Image of the Netherworld in the Sumerian Sources*, 2003.
 - Collon, D. *The Queen of the Night*, 2005.

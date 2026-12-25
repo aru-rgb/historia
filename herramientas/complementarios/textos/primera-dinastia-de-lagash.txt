@@ -1,9 +1,15 @@
-resumen: Nueve gobernantes en siglo y medio: la dinastía sumeria mejor documentada antes de Acad.
+resumen: Nueve gobernantes en siglo y medio: la dinastía sumeria mejor conocida antes de Acad. Su historia contada entera, desde el rey del cesto de ladrillos hasta los templos quemados.
 relacionados: sumer lagash girsu ur-nanshe akurgal eannatum-de-lagash enannatum-i entemena enannatum-ii enentarzi lugalanda urukagina guerra-entre-lagash-y-umma reformas-de-urukagina segunda-dinastia-de-lagash ningirsu-dios-de-lagash
 ---
-# Apertura
-## Ficha rápida
-!entrada La Lista real sumeria, que presume de enumerar a todos los reyes del país, no menciona a ninguno de ellos. Y sin embargo son los gobernantes sumerios anteriores a Acad que mejor conocemos, porque se ocuparon de escribir su propia historia.
+# I. Introducción
+## 1.1 De un vistazo
+!entrada La Lista real sumeria, que presume de enumerar a todos los reyes del país, no menciona a ninguno de ellos. Y sin embargo son los gobernantes sumerios de su tiempo que mejor conocemos, porque se ocuparon de escribir su propia historia.
+Una **dinastía** es una serie de gobernantes que se suceden, normalmente de la misma familia. Para entender esta basta con cuatro ideas:
+- **Dónde.** En **[Lagash](lagash)**, un pequeño estado con varias ciudades en el sudeste de **Sumer**, la llanura del sur del actual Irak.
+- **Cuándo.** Hacia el 2500 – 2340 a. C., justo antes del primer imperio de la región.
+- **Quiénes.** Nueve hombres: seis de una familia, dos de otra y uno que no era de ninguna.
+- **Por qué importa.** Porque nos dejaron el primer retrato de familia, la primera guerra contada con detalle, el primer pacto de hermandad entre reyes que se conserva y la primera denuncia de abusos de poder.
+### Ficha rápida
 : Época = c. 2500 – 2340 a. C.; según Sallaberger y Schrakamp, c. 2475 – 2300, con unos 30 años de margen
 : Sede = Girsu y Lagash, en el sur del actual Irak
 : Fundador = Ur-Nanshe
@@ -13,52 +19,11 @@ relacionados: sumer lagash girsu ur-nanshe akurgal eannatum-de-lagash enannatum-
 : Emblema = El águila con cabeza de león sobre dos leones, imagen del ave Anzu
 : Dios de la dinastía = Ningirsu; el protector personal de la familia era Shul-utul
 : Vencida por = Lugalzagesi de Umma
-## En pocas palabras
-Hace unos 4.500 años, el sur del actual Irak estaba dividido en ciudades independientes. Una de ellas era [Lagash](lagash). Durante siglo y medio la gobernaron nueve hombres, y de casi todos conservamos textos, retratos o cartas. Es algo excepcional para una época tan antigua.
-El primero, Ur-Nanshe, no presume de ningún padre rey. Se hizo con el poder y llenó el país de templos. Sus descendientes gobernaron durante cinco generaciones, pelearon con la ciudad vecina, [Umma](umma), y firmaron con Uruk el primer pacto de hermandad entre reyes que se conserva.
-Después el poder salió de la familia. Lo tomó un administrador del templo, lo heredó su hijo y, por último, llegó a un hombre de origen incierto, [Urukagina](urukagina), que quiso corregir los abusos de los anteriores. Con él terminó todo.
 !caja Dos nombres que conviene separar
 **Lagash** era el nombre de la ciudad y también del estado entero, que incluía varias poblaciones.
 **Girsu** era una de ellas, la ciudad del dios Ningirsu, y fue la capital en la práctica. De [Girsu](girsu) procede casi todo lo que sabemos.
 !fin
-## Línea del tiempo
-> c. 2500 a. C. = Ur-Nanshe funda la dinastía.
-> c. 2470 a. C. = Akurgal. Umma entra en el Gu-edena.
-> c. 2450 a. C. = Eannatum vence a Umma y a otras ciudades.
-> c. 2425 a. C. = Enannatum I. La guerra se reabre.
-> c. 2400 a. C. = Enmetena derrota a Ur-Lumma y pacta con Uruk.
-> c. 2380 a. C. = Enannatum II, último de la familia.
-> c. 2370 a. C. = Enentarzi, antes administrador del templo de Ningirsu.
-> c. 2365 a. C. = Lugalanda, su hijo.
-> c. 2350 – 2340 a. C. = Urukagina. Fin de la independencia.
-!nota Las fechas de cada reinado son aproximadas. Solo se conoce con precisión la duración de algunos reinados, no los años absolutos.
-# La historia contada
-## Cinco generaciones y un final
-!nota Relato basado en las inscripciones de los propios gobernantes. Las reflexiones y las imágenes de ambiente son del narrador.
-Un hombre camina con una cesta de barro sobre la cabeza. No es un albañil. Es el rey. Se llama **Ur-Nanshe**, y se ha hecho representar así, delante de su mujer y de sus hijos, el día en que empieza un templo. Quiere que se le recuerde construyendo. Sus barcos vuelven de Dilmun, al otro lado del golfo, cargados de madera, porque en su país casi no hay árboles.
-Su hijo **Akurgal** heredó un estado en obras y un vecino con hambre de tierra. Umma se metió en la llanura del Gu-edena, la mejor de la frontera. No sabemos si no pudo o no supo echarla.
-El nieto, **Eannatum**, sí supo. Fue la clase de rey que no se conforma con recuperar lo suyo. Venció a Umma, y luego a Uruk, a Ur, a Kish, a gente llegada de Irán. Mandó tallar una piedra enorme donde los buitres se llevan las cabezas de los enemigos. Durante unos años, nadie en el sur durmió tranquilo.
-Murió, y no lo sucedió un hijo, sino un hermano, **Enannatum**. La paz de los fuertes dura lo que duran ellos. Umma volvió a cruzar la frontera.
-Tuvo que resolverlo el sobrino, **Enmetena**. Ganó la guerra e hizo algo más raro: escribió por qué tenía razón. Contó el pleito desde el principio, desde los tiempos de los bisabuelos, como un abogado ante un juez. Y mandó un mensaje al rey de Uruk: seamos hermanos.
-Su hijo reinó poco. Con él, la familia del hombre de la cesta desaparece de los textos. Nadie explicó cómo.
-El siguiente, **Enentarzi**, venía del templo, donde llevaba años administrando los bienes del dios. Le siguió su hijo **Lugalanda**, y con él, una mujer que sabía hacer negocios, Baranamtara. Las tierras de los dioses y las de la familia empezaron a parecerse mucho.
-Hasta que llegó **Urukagina**. Dijo que aquello no podía seguir así. Que los funcionarios se quedaban con los burros, con las ovejas y con el pescado de la gente. Que había que devolver las cosas a su sitio. Lo escribió varias veces, en conos de barro, para que no se perdiera.
-No se perdió. Se perdió la ciudad. Un hombre de Umma, **Lugalzagesi**, entró a sangre y fuego en sus santuarios. Un escriba de Lagash hizo la lista de los templos quemados y terminó con una maldición: que el pecado caiga sobre la cabeza de su diosa. Fue la última palabra de la dinastía.
-# Orígenes
-## El hijo de Gunidu
-[Ur-Nanshe](ur-nanshe) se presenta como «hijo de Gunidu», sin dar ningún título a su padre. En una cultura en la que un rey hijo de rey lo dice siempre, ese silencio es significativo.
-Piotr Steinkeller ha llegado a llamarlo posible **usurpador**, alguien que toma el poder sin tener derecho a él. No era necesariamente un cualquiera: puede que viniera de una familia importante de la zona de Nigin. Su nombre significa «servidor de Nanshe», la diosa de esa ciudad.
-!fig foto-ur-nanshe
-En el relieve más famoso de la dinastía aparece dos veces. Arriba lleva sobre la cabeza la cesta de ladrillos con la que se inicia la obra de un templo. Abajo preside un banquete. Alrededor están sus hijos, cada uno con su nombre escrito en la falda. Es un retrato de familia y un programa político: un rey que construye y una descendencia que asegura el futuro.
-## Cómo lo sabemos
-Por cientos de inscripciones en ladrillos, estatuas, clavos de fundación, conos y vasos, encontradas sobre todo en Girsu desde 1877. Para los tres últimos gobernantes hay además un archivo administrativo, el de la casa de la reina, con cuentas de trabajadores, comida y tierras.
-Son dos maneras muy distintas de conocer a alguien. Las inscripciones dicen cómo quería ser visto. Las cuentas dicen en qué gastaba.
-!caja ¿Por qué no están en la Lista real?
-La *Lista real sumeria* presenta la realeza como algo que pasa de una ciudad a otra, y Lagash no aparece.
-Siglos después, un escriba compuso una «Lista de los gobernantes de Lagash» con reinados fabulosos. Los estudiosos la consideran una parodia o una réplica literaria, sin valor para la cronología. Puede que a alguien de Lagash le molestara el olvido.
-!fin
-# Organización
-## Los nueve gobernantes
+### Los nueve gobernantes
 | Gobernante | Parentesco | Fecha aprox. | Lo esencial |
 | [Ur-Nanshe](ur-nanshe) | Hijo de Gunidu | c. 2500 | Templos, canales y murallas; madera traída en barcos de Dilmun |
 | [Akurgal](akurgal) | Hijo de Ur-Nanshe | c. 2470 | Pierde terreno ante Umma |
@@ -69,56 +34,133 @@ Siglos después, un escriba compuso una «Lista de los gobernantes de Lagash» c
 | [Enentarzi](enentarzi) | Sin parentesco conocido | c. 2370 | Antes, administrador del templo de Ningirsu |
 | [Lugalanda](lugalanda) | Hijo de Enentarzi | c. 2365 | Algo más de seis años |
 | [Urukagina](urukagina) | No lo dice | c. 2350 – 2340 | «Reformas»; derrota final |
-Las relaciones familiares, con lo documentado y lo dudoso separados, están en el [árbol de la I dinastía de Lagash](arboles/lagash1).
-## ¿Una dinastía o tres familias?
-Llamarla «dinastía» es cómodo, pero algo engañoso. La familia de Ur-Nanshe reina seis veces. Enentarzi y Lugalanda son otra familia. Urukagina es un caso aparte. Los historiadores los agrupan porque gobernaron seguidos el mismo estado.
-Los propios gobernantes parecen haber cuidado la continuidad: Urukagina, que criticó a los anteriores, siguió haciendo ofrendas a los antepasados de Lugalanda.
-## El gobernante y el dios
-En teoría, el dueño del país era un dios, [Ningirsu](ningirsu-dios-de-lagash). El **ensi**, el gobernante, administraba sus campos, su ejército y sus canales, como el encargado de una finca cuyo propietario vive en otro sitio.
-El problema es que el propietario no pedía cuentas en voz alta. En la práctica, el gobernante disponía de una enorme casa propia, y la línea entre lo del dios y lo del rey era fácil de cruzar. Es el fondo de los textos de Urukagina.
-## La casa de la reina
-Las esposas de los últimos gobernantes, **Baranamtara** y **Shasha**, dirigieron una institución con campos, rebaños, pesca y talleres. No era un título de adorno. Tenía cientos de trabajadores, y sus escribas anotaban lo que recibía cada uno.
-Baranamtara intercambió regalos con la esposa del gobernante de Adab, compró ganado en Elam y envió lana y plata a Dilmun, de donde llegaba el cobre. Es uno de los mejores ejemplos de poder económico femenino del III milenio a. C.
-# Su historia
-## Construir un país (Ur-Nanshe, c. 2500 a. C.)
-Ur-Nanshe levantó o rehízo una veintena de edificios, abrió canales, encargó estatuas de dioses y reconstruyó la muralla de Lagash. Repartió las obras entre Girsu, Lagash, Nigin y el puerto de Guabba.
-No era solo devoción: cada templo cosía un trozo del territorio. Si en todas las poblaciones había un santuario pagado por el mismo rey, todas tenían algo en común. Sus barcos de Dilmun cargados de madera son una de las menciones escritas más antiguas de aquel comercio.
+### Línea del tiempo
+> c. 2500 a. C. = Ur-Nanshe funda la dinastía.
+> c. 2470 a. C. = Akurgal. Umma entra en el Gu-edena.
+> c. 2450 a. C. = Eannatum vence a Umma y a otras ciudades.
+> c. 2425 a. C. = Enannatum I. La guerra se reabre.
+> c. 2400 a. C. = Enmetena derrota a Ur-Lumma y pacta con Uruk.
+> c. 2380 a. C. = Enannatum II, último de la familia.
+> c. 2370 a. C. = Enentarzi, antes administrador del templo de Ningirsu.
+> c. 2365 a. C. = Lugalanda, su hijo.
+> c. 2350 – 2340 a. C. = Urukagina. Fin de la independencia.
+!nota Las fechas de cada reinado son aproximadas. Solo se conoce con precisión la duración de algunos reinados, no los años absolutos.
+## 1.2 Por qué importa
+Estos nueve hombres no gobernaron un imperio. Su estado cabría hoy en una provincia pequeña.
+Pero fueron de los primeros que sintieron la necesidad de explicarse. El primero hizo listas de lo que había construido. El tercero contó una batalla. El quinto, un pleito. El último, los abusos de sus antecesores. **En siglo y medio, la escritura de los reyes pasó de una línea en un ladrillo a un texto capaz de argumentar.**
+Por eso los conocemos como personas, y a los de otras ciudades, solo como nombres.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de la dinastía contada entera y en orden, desde un hombre sin antepasados hasta una lista de templos quemados. Está todo lo esencial que se sabe. Casi todo lo escribieron ellos, y conviene recordarlo. Los personajes principales tienen además su propio documento, donde se cuentan con más detalle.
+### Un estado con varias cabezas
+Hace unos 4.500 años no había un país llamado Sumer con un solo rey. Había ciudades, cada una con su dios, sus canales y su gobernante.
+Lagash era una de las grandes. Reunía varias poblaciones. **Girsu**, donde estaba el templo de **[Ningirsu](ningirsu-dios-de-lagash)**, el dios guerrero. La ciudad de Lagash, la más extensa. **[Nina](nina)**, junto a las marismas. Y un puerto, Guabba, por donde llegaban los barcos del golfo.
+Antes de esta historia mandaba allí un tal Lugal-sha-engur, del que solo queda el nombre en una maza. **[Mesalim](mesilim-de-kish)**, el rey de [Kish](kish), ponía orden desde lejos. Había medido con una cuerda la frontera entre Lagash y su vecina **[Umma](umma)**, y había plantado una piedra en medio de un campo.
+### El hombre del cesto
+Hacia el 2500 a. C. aparece un gobernante nuevo. Dice que se llama **Ur-Nanshe** y que es hijo de Gunidu. No dice qué era Gunidu, y ese silencio lo cuenta todo. No era rey.
+Había llegado al poder, no sabemos cómo, y necesitaba que se notara. Construyó. Unos diecinueve edificios, una docena de estatuas, unos diez canales y una muralla. Repartió las obras entre todas las ciudades. Cada templo cosía un trozo del territorio.
+Y se hizo retratar con un cesto de ladrillos en la cabeza, delante de sus hijos, cada uno con su nombre escrito en la falda. No había antepasados que enseñar. Enseñó descendientes.
+!fig foto-ur-nanshe
+### Los troncos del golfo
+En su país casi no había árboles buenos para un techo. Al final de muchas de sus listas añade una frase: los barcos de **[Dilmun](dilmun)** le trajeron madera de países extranjeros.
+Dilmun estaba en la zona del actual Baréin, a unos ochocientos kilómetros. Es una de las noticias más antiguas de comercio por mar. Está en una lista de obras, como quien guarda una factura.
 !fig sumer-56
-## La generación de la guerra (Akurgal y Eannatum, c. 2470 – 2425 a. C.)
-Umma ocupó el Gu-edena y Eannatum lo recuperó. Después combatió en todas direcciones. Durante unos años, Lagash fue probablemente la ciudad más temida del sur. Su historia está en [Eannatum de Lagash](eannatum-de-lagash).
-## Defender lo ganado (Enannatum I y Enmetena, c. 2425 – 2380 a. C.)
-Umma volvió a romper la frontera. Enmetena la restableció y mandó escribir la historia completa del pleito, contada en [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma). También buscó amigos: en unos clavos de arcilla dejó constancia de que él y [Lugal-kinishe-dudu](lugal-kinishe-dudu) de Uruk «establecieron hermandad».
+### El hijo que perdió el campo
+**Akurgal** estaba en la losa de su padre, en la fila de los niños. Gobernó poco y dejó poquísimas inscripciones.
+En su tiempo, **[Ush](ush-de-umma)**, gobernante de Umma, arrancó la piedra de Mesalim y entró en la llanura del **Gu-edena**, la mejor tierra de la frontera. Mesalim estaba muerto y nadie podía hacer de árbitro.
+No sabemos si Akurgal no pudo o no supo echarlo. Dejó a sus hijos un campo menos y una cuenta pendiente.
+### El hombre que soñó con la victoria
+**Eannatum**, el nieto, sí supo.
+Contó que el dios Ningirsu se le había aparecido en sueños para prometerle la victoria. Contó que en la batalla lo hirió una flecha, que la partió y que siguió. Umma perdió. Con el nuevo gobernante enemigo hizo un pacto muy detallado, con seis juramentos ante los dioses.
+Encargó una losa de casi dos metros donde los soldados avanzan sobre los muertos y los buitres se llevan las cabezas. Es la **Estela de los Buitres**.
+Luego peleó con medio mundo: Uruk, Ur, Akshak, Kish, Mari, gente de Irán. Se tituló «rey de Kish», que quería decir estar por encima de todos. Durante unos años, Lagash fue probablemente la ciudad más temida del sur.
+### El hermano
+Murió, y no lo sucedió un hijo, sino un hermano, **Enannatum**.
+Lo que un hombre fuerte sujeta con la mano se suelta cuando abre la mano. En Umma mandaba ahora **[Ur-Lumma](ur-lumma-de-umma)**, y tenía un motivo para romper el pacto. Su ciudad debía a Lagash una cantidad de cebada que, con los intereses, se había vuelto imposible de pagar.
+Quemó las piedras de la frontera, derribó las capillas, contrató soldados extranjeros y cruzó. Enannatum le salió al encuentro. Los textos de Lagash no dicen claramente cómo le fue. Cuando los tuyos no cuentan cómo te ha ido, mala señal.
+### El abogado
+Lo resolvió su hijo, **Enmetena**.
+Persiguió a Ur-Lumma hasta su ciudad. En la orilla de un canal quedaron sesenta tiros de asnos sin dueño. En Umma se hizo con el poder un administrador de templo, **[Il](il-de-umma)**, que volvió a desviar el agua. Esta vez, según cuenta, Enmetena no mandó soldados, sino mensajeros.
+Y entonces hizo algo que nadie había hecho antes, que sepamos. Escribió en un cono de barro **la historia entera del conflicto**, desde los tiempos de Mesalim. No celebraba una victoria. Explicaba por qué tenía razón. Es la primera vez que alguien usa el pasado como prueba.
 !fig foto-vaso-enmetena
-De su época es, además, la primera aparición de una palabra importante, **amargi**, literalmente «vuelta a la madre». Se usaba cuando se liberaba a quienes habían caído en la servidumbre por deudas, y volvían a casa. Enmetena declara haber devuelto los hijos a sus madres y cancelado intereses, y dice haber liberado a gentes de Uruk, Larsa y Bad-Tibira.
-## El poder cambia de manos (Enentarzi y Lugalanda, c. 2370 – 2350 a. C.)
-No sabemos cómo terminó la familia de Ur-Nanshe. Enentarzi administraba el templo de Ningirsu cuando pasó a gobernar. Se conserva una carta en la que se informa de una incursión de seiscientos **elamitas**, gente del actual Irán, que fue rechazada. Es de las cartas más antiguas que se conocen, y trae una noticia urgente.
-Su hijo Lugalanda y Baranamtara acumularon tierras, según se deduce de sus archivos.
-## El último (Urukagina, c. 2350 – 2340 a. C.)
-Denunció abusos, cambió títulos y propietarios sobre el papel y resistió a Lugalzagesi unos diez años. Está contado en su [biografía](urukagina) y en [Reformas de Urukagina](reformas-de-urukagina).
-# Mente y cultura
-## Una manera de contar
-La dinastía fue añadiendo formas de escribir:
-- **Ur-Nanshe** hace listas: construí este templo, construí aquel.
-- **Eannatum** combina imagen y relato.
-- **Enmetena** escribe historia para defender un derecho.
-- **Urukagina** describe la vida diaria de su ciudad para criticarla.
-En siglo y medio, la inscripción real pasó de una línea en un ladrillo a un texto capaz de argumentar. Pocas familias de reyes han aportado tanto a la literatura sin proponérselo.
-## El águila de Lagash
-El emblema aparece en la Estela de los Buitres, en el vaso de plata de Enmetena y en placas votivas. Es **Anzu**, un ave divina con cabeza de león, que clava las garras en dos animales. En el mundo sumerio representaba la fuerza de la tormenta, y con ella la de Ningirsu. Funcionaba como un escudo o una bandera: quien lo veía sabía de quién era aquello.
-# Cierre
-## El final
-Lugalzagesi saqueó los santuarios del territorio hacia el 2340 a. C. Poco después, Sargón conquistó todo el sur. Lagash tuvo gobernantes sometidos a Acad y, al caer el imperio, una segunda dinastía, la de [Gudea](gudea-de-lagash). No hay prueba de que descendiera de la primera.
-## Mito y realidad
+### El hermano de Uruk
+A Enmetena le debemos otras dos cosas que siguen sonando modernas.
+Hacia el oeste, en Uruk, gobernaba **[Lugal-kinishe-dudu](lugal-kinishe-dudu)**. Los dos acordaron ser hermanos. Se conservan muchos clavos de arcilla que lo recuerdan. Es el pacto de este tipo más antiguo que conocemos. Entre tanta guerra, a uno se le ocurrió que también se podía firmar no hacerla.
+Y perdonó deudas. Usó la palabra ***amargi***, «vuelta a la madre». Era lo que pasaba cuando alguien que servía en casa ajena por una deuda volvía a la suya. Dijo que había devuelto los hijos a sus madres. También liberó a gente de Uruk, de [Larsa](larsa) y de Bad-Tibira.
+Gobernó al menos diecinueve años. Se conserva una estatua suya sin cabeza, que fue robada del Museo de Irak en 2003, apareció en Nueva York y volvió a casa en 2010.
+### El último de la casa
+Su hijo, **Enannatum II**, reinó poco. Se conoce de él apenas una inscripción sobre una fábrica de cerveza que reparó para Ningirsu.
+Con él, la familia del hombre del cesto desaparece de los textos. Cinco generaciones. Nadie explicó cómo acabó. No hay noticia de un golpe, ni de una peste, ni de una derrota. Hay un nombre y, después, otro que no es de la familia.
+### El administrador
+El siguiente, **Enentarzi**, venía del templo. Llevaba años administrando los bienes de Ningirsu.
+De cuando tenía aquel cargo se conserva una carta. Se la escribe otro administrador para darle una noticia urgente. Seiscientos **elamitas**, gente del actual Irán, habían entrado a robar y se llevaban el botín. Los habían alcanzado y vencido. Es de las cartas más antiguas que se conocen, y ya empieza como empezarán casi todas: ha pasado algo y tienes que saberlo.
+Cuando gobernó, Enentarzi siguió haciendo lo que sabía hacer. Llevar cuentas.
+### La mujer que comerciaba
+Le siguió su hijo **Lugalanda**, y con él, una mujer que sabía hacer negocios, **Baranamtara**.
+Dirigía una casa con campos, rebaños, pesca y talleres, y cientos de trabajadores. Intercambió regalos con la esposa del gobernante de [Adab](adab), compró ganado en Elam y envió lana y plata a Dilmun, de donde llegaba el cobre. Lo sabemos porque sus escribas lo apuntaban todo.
+Las tierras de los dioses y las de la familia empezaron a parecerse mucho. En los campos de Ningirsu crecían las cebollas del gobernante.
+### El que lo denunció
+Hacia el 2350 a. C. llegó **Urukagina**. No dijo de quién era hijo.
+Dijo que aquello no podía seguir así. Que los jefes se quedaban con las barcas, con los burros y con el pescado de la gente. Que enterrar a un padre costaba una fortuna. Que un poderoso no podía obligar a un pobre a venderle su casa. Lo escribió varias veces, en conos de barro.
+No echó a nadie a la calle. El anterior siguió vivo, y su viuda tuvo un entierro magnífico. Las tierras de la reina pasaron a nombre de una diosa, y la nueva reina, **Shasha**, siguió dirigiéndolas. Cambiaron cosas, y otras solo cambiaron de nombre.
+### El vecino que nunca olvidó
+Mientras tanto, en Umma había nacido un hombre distinto. **[Lugalzagesi](lugalzagesi)** ya no discutía por un campo. Mandaba también en Uruk y estaba reuniendo ciudades.
+Atacó una vez, y otra, y otra. Unos fragmentos hallados en 2023 cuentan hasta cinco ataques, todos rechazados. En los documentos, Urukagina pasó de llamarse rey de Lagash a llamarse rey de Girsu. El país se le encogía en la firma.
+### La última página
+Hacia el 2340 a. C., el hombre de Umma entró a sangre y fuego en los santuarios.
+Un escriba de Lagash hizo la lista. Este templo, quemado. Este otro, saqueado. Esta estatua, rota. La cebada de los campos del dios, arrancada antes de madurar. Terminó con una maldición: que el pecado caiga sobre el cuello del culpable, y no sobre mi rey.
+Es la última palabra de la dinastía. Había empezado con la lista de los templos que construyó Ur-Nanshe. Acabó con la lista de los que ardieron.
+### Lo que vino después
+Pocos años más tarde, **[Sargón de Acad](sargon-de-acad)** venció a Lugalzagesi y conquistó todo el sur. Lagash tuvo gobernantes sometidos al imperio. Cuando el imperio cayó, volvió a brillar con otra familia, la **[segunda dinastía](segunda-dinastia-de-lagash)**, la de [Gudea](gudea-de-lagash). No hay prueba de que descendiera de la primera.
+Siglos después, los que hicieron la gran lista de los reyes de Sumer se la dejaron fuera. A alguien de Lagash debió de molestarle. Se conserva una «Lista de los gobernantes de Lagash» con reinados fabulosos, que los estudiosos consideran una parodia o una réplica.
+Desde 1877, los arqueólogos franceses fueron sacando de Girsu los conos, los clavos y las losas. De los reyes de la lista oficial, de muchos no se ha encontrado nada. De estos nueve, a los que nadie apuntó, han salido cientos de textos.
+# III. Cómo funcionaba el estado
+## 3.1 ¿Una dinastía o tres familias?
+**En pocas palabras.** Llamarla «dinastía» es cómodo, pero algo engañoso.
+La familia de Ur-Nanshe gobierna seis veces. Enentarzi y Lugalanda son otra familia. Urukagina es un caso aparte. Los historiadores los agrupan porque gobernaron seguidos el mismo estado.
+Ellos mismos parecen haber cuidado la continuidad: Urukagina, que criticó a los anteriores, siguió haciendo ofrendas a los antepasados de Lugalanda.
+Las relaciones familiares, con lo documentado y lo dudoso separados, están en el [árbol de la I dinastía de Lagash](arboles/lagash1).
+## 3.2 El gobernante y el dios
+**En pocas palabras.** El dueño del país era un dios. El que mandaba, su encargado.
+El ***ensi*** administraba los campos, el ejército y los canales de Ningirsu, como el encargado de una finca cuyo propietario vive en otro sitio. El problema es que el propietario no pedía cuentas en voz alta. La línea entre lo del dios y lo del gobernante era fácil de cruzar. Es el fondo de los textos de Urukagina.
+## 3.3 La casa de la reina
+**En pocas palabras.** Una institución con cientos de trabajadores, dirigida por una mujer.
+Las esposas de los últimos gobernantes, Baranamtara y Shasha, no tenían un título de adorno. Sus escribas anotaban lo que recibía cada tejedora, cada pescador y cada pastor. Es uno de los mejores ejemplos de poder económico femenino del III milenio a. C.
+## 3.4 Una manera de contar
+**En pocas palabras.** Cada uno añadió una forma nueva de escribir.
+| Quién | Qué escribe |
+| Ur-Nanshe | Listas: construí este templo, construí aquel |
+| Eannatum | Imagen y relato juntos |
+| Enmetena | Historia para defender un derecho |
+| Urukagina | La vida diaria de su ciudad, para criticarla |
+## 3.5 El águila de Lagash
+**En pocas palabras.** Era algo parecido a un escudo o una bandera.
+El emblema aparece en la Estela de los Buitres, en el vaso de plata de Enmetena y en placas ofrecidas a los dioses. Es **Anzu**, un ave divina con cabeza de león, que clava las garras en dos animales. Representaba la fuerza de la tormenta, y con ella la de Ningirsu. Quien lo veía sabía de quién era aquello.
+# IV. El final y lo que queda
+## 4.1 Lo que nos dejó
+**En pocas palabras.** Cosas que nos resultan familiares, vistas por primera vez.
+- **El retrato oficial de familia,** con Ur-Nanshe.
+- **La guerra explicada con argumentos,** con Eannatum y Enmetena.
+- **El tratado entre iguales,** con Enmetena y Uruk.
+- **El gobernante que llega prometiendo acabar con los abusos del anterior,** con Urukagina.
+Quizá no las inventaron ellos. Son los primeros de los que nos ha llegado la prueba.
+## 4.2 Mito y realidad
 - **«Todos eran de la misma sangre.»** Los tres últimos no pertenecían, que sepamos, a la familia del fundador.
 - **«Eran reyes-sacerdotes.»** Gobernaban en nombre de un dios, pero el templo tenía sus propios administradores.
-- **«El mejor conocido es el más importante.»** Sabemos mucho de Lagash porque se excavó Girsu. Umma, Uruk o Adab pudieron pesar tanto o más.
-## Dónde verlo hoy
-- **Museo del Louvre, París:** relieves de Ur-Nanshe, Estela de los Buitres, vaso y cono de Enmetena, conos de Urukagina.
-- **Museo de Irak, Bagdad:** estatua de Enmetena.
-- **Tello y al-Hiba, Irak:** los yacimientos.
-## Legado
-Estos nueve hombres no gobernaron un imperio. Su estado cabría hoy en una provincia pequeña. Pero inventaron, o al menos nos han dejado por primera vez, cosas que nos resultan familiares: el retrato oficial de familia, la guerra explicada con argumentos, el tratado entre iguales y el gobernante que llega prometiendo acabar con los abusos del anterior.
-## Glosario
+- **«Si son los mejor conocidos, serían los más importantes.»** Sabemos mucho de Lagash porque se excavó Girsu. Umma, Uruk o Adab pudieron pesar tanto o más.
+## 4.3 Cómo lo sabemos
+**En pocas palabras.** Por cientos de inscripciones y por un archivo de cuentas.
+Son dos maneras muy distintas de conocer a alguien. Las inscripciones dicen cómo quería ser visto. Las cuentas dicen en qué gastaba.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| El orden de los nueve gobernantes | Que Ur-Nanshe tomó el poder sin heredarlo | Cómo acabó la familia de Ur-Nanshe |
+| Las guerras con Umma | Que Enannatum I murió o quedó malherido en la guerra | Cuántos años gobernaron los primeros |
+| Que Umma saqueó los templos al final | Que Girsu pudo resistir | Cómo murió Urukagina |
+## 4.4 Dónde verlo hoy
+- **Museo del Louvre, París.** Relieves de Ur-Nanshe, Estela de los Buitres, vaso y cono de Enmetena, conos de Urukagina.
+- **Museo de Irak, Bagdad.** Estatua de Enmetena.
+- **Tello y al-Hiba, Irak.** Los yacimientos de Girsu y de Lagash.
+# V. Apéndices
+## 5.1 Glosario
 - **Amargi:** «vuelta a la madre»; liberación de deudas y servidumbre.
 - **Anzu:** ave mítica con cabeza de león.
 - **Clavo de fundación:** objeto inscrito que se enterraba bajo un edificio.
@@ -126,16 +168,16 @@ Estos nueve hombres no gobernaron un imperio. Su estado cabría hoy en una provi
 - **Elamitas:** pueblo del sudoeste del actual Irán.
 - **Ensi:** gobernante de una ciudad en nombre de su dios.
 - **Gu-edena:** llanura disputada con Umma.
-- **Usurpador:** quien toma el poder sin tener derecho a él.
-## Documentos relacionados
-[Lagash](lagash) · [Girsu](girsu) · [Eannatum de Lagash](eannatum-de-lagash) · [Urukagina](urukagina) · [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma) · [Segunda dinastía de Lagash](segunda-dinastia-de-lagash) · [Civilización sumeria](sumer)
-## Fuentes
+## 5.2 Para seguir leyendo
+[Civilización sumeria](sumer) · [Lagash](lagash) · [Girsu](girsu) · [Ur-Nanshe](ur-nanshe) · [Eannatum de Lagash](eannatum-de-lagash) · [Urukagina](urukagina) · [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma)
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 5.3 Fuentes
 **Consultadas para este documento**
 - Cooper, J. S. *Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict*. Undena, 1983.
 - Sallaberger, W. y Schrakamp, I. (eds.). *History & Philology*. ARCANE 3. Brepols, 2015.
 - Molina, M. «Las “Reformas” de Urukagina». Universidad de Murcia, 1995.
-- *Key to Umbria*, «First Dynasty of Lagash I: Ur-Nanshe», que resume los estudios de Steinkeller, Pomponio y Rey citados abajo.
-- Wikipedia en inglés, «Ur-Nanshe», «Entemena», «Enentarzi», «Lugalanda» y «Baranamtarra».
+- *Key to Umbria*, «First Dynasty of Lagash I: Ur-Nanshe», que resume los estudios de Steinkeller, Pomponio y Rey.
+- Wikipedia en inglés: «Ur-Nanshe», «Entemena», «Enentarzi», «Lugalanda» y «Baranamtarra».
 **Citadas a través de las anteriores**
 - Frayne, D. *Presargonic Period (2700–2350 BC)*. RIME 1. University of Toronto Press, 2008.
 - Steinkeller, P. Estudios de 2019 y 2024 sobre los orígenes de Ur-Nanshe.

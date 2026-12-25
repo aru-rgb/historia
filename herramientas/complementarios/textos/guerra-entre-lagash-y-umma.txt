@@ -1,24 +1,27 @@
-resumen: La primera guerra que podemos seguir durante generaciones: dos ciudades, una llanura y un canal.
+resumen: Dos ciudades, una llanura y un canal: la primera guerra que se puede contar con sus causas, sus tratados y sus rupturas. Su historia entera, desde la primera piedra hasta los templos quemados.
 relacionados: sumer lagash umma girsu eannatum-de-lagash entemena urukagina lugalzagesi enannatum-i ur-lumma-de-umma il-de-umma mesilim-de-kish tratado-fronterizo-de-mesilim estela-de-los-buitres saqueo-de-lagash-por-lugalzagesi primera-dinastia-de-lagash dinastia-de-umma ningirsu-dios-de-lagash
 ---
-# Apertura
-## La guerra de un vistazo
-!entrada Durante cerca de dos siglos, dos ciudades sumerias separadas por unos 30 kilómetros pelearon por la misma llanura y por el agua que la regaba. No es la primera guerra de la historia, pero sí la primera cuyas causas, tratados y rupturas podemos leer contados por uno de los contendientes.
-: Fechas = c. 2550 – 2340 a. C., con largas treguas. Son fechas aproximadas: las cronologías recientes las bajan varias décadas
-: Lugar = El Gu-edena, «el borde de la llanura», entre Umma y Girsu, en el sur del actual Irak
+# I. Introducción
+## 1.1 De un vistazo
+!entrada Durante cerca de dos siglos, dos ciudades del sur del actual Irak, separadas por unos 30 kilómetros, pelearon por la misma llanura y por el agua que la regaba. No es la primera guerra de la historia. Sí es la primera cuyas causas, tratados y rupturas podemos leer, contados por uno de los que lucharon.
+Para entenderla basta con cuatro ideas:
+- **Dónde.** En el **Gu-edena**, «el borde de la llanura», una zona de campos y pastos entre **[Umma](umma)** y **[Lagash](lagash)**.
+- **Cuándo.** Entre el 2550 y el 2340 a. C., con largas treguas. Es antes de cualquier imperio.
+- **Qué pasó.** Un rey de fuera puso una frontera. Umma la rompió, Lagash ganó, hubo un pacto, hubo una deuda, y la guerra volvió una y otra vez durante unas cinco generaciones.
+- **Por qué importa.** Porque en ella aparecen por escrito, por primera vez, un árbitro, un tratado, una franja neutral, unos intereses impagables y un informe para demostrar quién tiene razón.
+### Ficha rápida
+: Fechas = c. 2550 – 2340 a. C., con largas treguas. Las cronologías recientes las bajan varias décadas
+: Lugar = El Gu-edena, entre Umma y Girsu
 : Tipo = Conflicto de frontera por tierras de cultivo y agua de riego
-: Bandos = El estado de Lagash (con las ciudades de Girsu, Lagash y Nigin) contra la ciudad de Umma
+: Bandos = El estado de Lagash contra la ciudad de Umma
 : Dioses titulares = Ningirsu por Lagash y Shara por Umma: en los textos, la tierra es suya
 : Gobernantes de Lagash = Akurgal, Eannatum, Enannatum I, Enmetena y Urukagina
 : Gobernantes de Umma = Ush, Enakalle, Ur-Lumma, Il y Lugalzagesi
 : Árbitro = Mesalim, rey de Kish
 : Fuerzas y bajas = Desconocidas. Las cifras de las inscripciones son propaganda
 : Resultado = Varias victorias de Lagash y, al final, el saqueo de Lagash por Lugalzagesi de Umma
-## En pocas palabras
-Un rey respetado por todos, Mesalim de Kish, trazó una frontera entre las dos ciudades y la marcó con una estela, una losa de piedra con inscripción. Umma la rompió. Lagash venció, volvió a trazar la frontera, cavó un canal en el límite y dejó que Umma cultivara una franja a cambio de pagar cebada. Umma no pagó, la deuda creció con los intereses hasta una cifra imposible y la guerra volvió. Así, una y otra vez, durante unas cinco generaciones.
-La última ronda la ganó Umma. Lugalzagesi, su gobernante, saqueó los templos de Lagash hacia el 2340 a. C. y reunió bajo su mando buena parte de Sumer. Le duró poco: Sargón de Acad lo derrotó y se quedó con todo.
 !fig sumer-mapa-da
-## Línea del tiempo
+### Paso a paso
 > c. 2550 a. C. = Mesalim de Kish mide la frontera y levanta una estela.
 > c. 2470 a. C. = Ush de Umma arranca la estela y entra en la llanura. Gobierna en Lagash Akurgal.
 > c. 2450 a. C. = Eannatum de Lagash vence a Umma, pacta con Enakalle y levanta la Estela de los Buitres.
@@ -27,121 +30,182 @@ La última ronda la ganó Umma. Lugalzagesi, su gobernante, saqueó los templos 
 > c. 2350 a. C. = Lugalzagesi de Umma presiona a Urukagina de Lagash durante años.
 > c. 2340 a. C. = Lugalzagesi saquea los santuarios del territorio de Lagash.
 > c. 2334 a. C. = Sargón de Acad vence a Lugalzagesi. Umma y Lagash pasan a su imperio.
-!nota Las fechas siguen la cronología usada en el resto de la biblioteca. Sallaberger y Schrakamp (2015) sitúan toda la dinastía de Lagash entre c. 2475 y 2300 a. C., con un margen de unos 30 años.
-# Antes
-## Dos vecinas y una llanura
-[Lagash](lagash) no era una sola ciudad, sino un pequeño estado con tres núcleos unidos por un canal: Girsu, la capital religiosa y política, donde estaba el templo de Ningirsu; Lagash, la más extensa; y Nigin, junto a las marismas. [Umma](umma) quedaba al noroeste. Entre los dos territorios se extendía el **Gu-edena**, una zona de campos y pastos cuyo nombre significa «borde de la llanura» o «de la estepa».
-En un país casi sin lluvia, un campo vale lo que vale su agua. El Gu-edena se regaba con canales que servían también de límite. Quien estaba aguas arriba podía dejar seco al vecino con solo abrir una brecha en un dique. Por eso, en esta guerra, desviar un canal es un acto tan grave como cruzar la frontera con soldados.
-## Las causas
-- **El agua y el grano.** El asiriólogo Jerrold Cooper, autor del estudio de referencia, considera el conflicto claramente agrícola: pagos por el uso de la tierra y mal uso de la red de riego.
-- **Una frontera compartida.** Al parecer, parte del Gu-edena estuvo siempre en manos de Umma. Lagash no lo negaba, pero lo presentaba como un arrendamiento: la tierra era de Ningirsu y Umma debía pagar por ella.
-- **La deuda.** Umma recibió en préstamo una medida de cebada de los dioses de Lagash. Con intereses acumulados, la deuda se volvió impagable.
-- **El honor de los dioses.** Invadir el campo de un dios era ofenderlo. Esto no era un adorno: era la manera de decir, en su mundo, que una guerra era justa.
+!nota Son fechas aproximadas. Sallaberger y Schrakamp (2015) sitúan toda la dinastía de Lagash entre c. 2475 y 2300 a. C., con un margen de unos 30 años.
+## 1.2 Por qué importa
+De las guerras anteriores tenemos murallas, puntas de flecha y cráneos rotos. Sabemos que hubo violencia. No sabemos quién, ni por qué.
+Aquí lo sabemos casi todo, y lo inquietante es lo mucho que nos suena. Dos vecinos que comparten un río. Un acuerdo que depende de alguien que ya no está. Una deuda que crece sola. Cada bando convencido de que el otro empezó.
+Con una advertencia. Lo sabemos por Lagash. **Oímos a una sola de las partes**, y la otra apenas ha podido hablar.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de la guerra contada entera y en orden, desde antes de la primera piedra hasta que las dos ciudades perdieron. No hace falta saber nada de Sumer. Casi todo lo cuentan los de Lagash, y se avisa cuando hay motivos para no creerles.
+### Lo que vale un campo
+En el sur de Irak casi no llueve. Un campo sin agua es polvo. Con agua, da dos sacos por cada puñado.
+El agua venía de los ríos por **canales**, que había que cavar, limpiar y vigilar. Y los canales tienen una mala costumbre: antes de pasar por tu campo han pasado por el del vecino. Quien está más arriba puede dejarte seco con solo abrir una brecha en la orilla.
+Por eso, en esta historia, desviar un canal es tan grave como cruzar la frontera con soldados. A veces, más.
+!fig sumer-01
+### Dos vecinas
+Lagash no era una sola ciudad, sino un pequeño estado con varias. En **[Girsu](girsu)** vivía su dios, **[Ningirsu](ningirsu-dios-de-lagash)**, guerrero y labrador. Umma quedaba a un día de camino, hacia el noroeste. El suyo se llamaba **Shara**.
+Entre las dos estaba el Gu-edena. Buena tierra, con pastos y canales. Los de Lagash decían que era el campo preferido de Ningirsu. Los de Umma tenían su propia opinión.
+Conviene entender lo del dios. No era un adorno. Si la tierra es de un dios, el que entra en ella no es un mal vecino. Es un sacrílego. Era la manera de decir, en su mundo, que una guerra era justa.
+### Un hombre con una cuerda
+La primera solución vino de fuera.
+**[Mesalim](mesilim-de-kish)** era rey de **[Kish](kish)**, una ciudad del norte, y tenía autoridad sobre ciudades que no eran la suya. Hacia el 2550 a. C. fue al campo, lo midió con una cuerda, decidió por dónde pasaba la línea y plantó allí una **estela**, una losa de piedra con inscripción.
+Los de Lagash lo contaron dos veces, una en el cielo y otra en la tierra. En el cielo, Enlil, padre de los dioses, reparte el terreno entre Ningirsu y Shara. En la tierra, Mesalim ejecuta la sentencia por orden de **Ishtaran**, un dios de la justicia.
+Es el arbitraje entre estados más antiguo que conocemos. Y funcionó. Funcionó exactamente el tiempo que hubo alguien capaz de imponerlo.
+### Una guerra que no está clara
+Entre medias pudo pasar algo más. Una piedra de la época de **[Ur-Nanshe](ur-nanshe)**, que gobernaba Lagash hacia el 2500 a. C., habla de una guerra contra Umma y contra [Ur](ur). Da nombres de prisioneros, y entre ellos el del gobernante de Umma, **Pabilgagaltuku**.
+Siempre se ha leído como una victoria de Lagash. Hace poco, el investigador Francesco Pomponio propuso que podía contar justo lo contrario, una derrota ante un invasor. La piedra está muy rota, y de momento no se puede decidir.
+### Ush arranca la piedra
+Cuando la autoridad de Kish se debilitó, quedó una losa en medio de un campo y nadie detrás de ella.
+**[Ush](ush-de-umma)**, gobernante de Umma, la arrancó, la rompió y entró en la llanura con su gente. Una frontera es una piedra y el acuerdo de respetarla. Había quitado las dos cosas a la vez.
+En Lagash gobernaba entonces **[Akurgal](akurgal)**. No hay ningún texto suyo que cuente lo que pasó, y eso ya dice bastante. El problema se lo quedó su hijo.
+### El sueño de Eannatum
+**[Eannatum](eannatum-de-lagash)** contó que Ningirsu se le había aparecido mientras dormía. Umma se ha comido mi hierba, le dijo. Y le prometió la victoria.
+Hacia el 2450 a. C. hubo batalla. El texto que la cuenta está muy dañado. Se entiende que hubo muchos muertos y que a Eannatum lo hirió una flecha. La partió y siguió. El gobernante de Umma acabó muerto dentro de su propia ciudad, a manos de los suyos.
+!fig sumer-07
+Eannatum lo mandó grabar en una losa de casi dos metros. En una cara, el dios tiene a los enemigos en una red. En la otra, los soldados avanzan en filas cerradas sobre los cuerpos, y los **buitres** se llevan las cabezas.
+!fig foto-buitres
+### El primer tratado que se puede leer
+Había ganado, y podía haber arrasado Umma. Hizo un arreglo.
+Con el nuevo gobernante, **[Enakalle](enakalle)**, volvió a marcar la frontera. Prolongó el canal que la seguía. Repuso la piedra de Mesalim y puso otra suya al lado. Levantó capillas a los dioses en el límite, para que vigilaran.
+Y dejó una franja de unos 1.290 metros de ancho en la que los de Umma podían estar. El especialista **Jerrold Cooper** la entiende como una tierra de nadie. Hoy la llamaríamos zona neutral.
+### Seis veces juro
+El pacto se cerró con un juramento, y no fue rápido.
+El hombre de Umma juró por la red de Enlil que no cruzaría la frontera, que no tocaría los canales y que no arrancaría las piedras. Si mentía, esa red caería sobre su ciudad. Luego lo repitió entero por la red de Ninhursag. Y por la de Enki, la de la Luna y la del Sol. Y por último ante Ninki, una diosa de la tierra que mandaba a las serpientes.
+Con cada juramento, Eannatum soltaba unas palomas con los ojos pintados, para que fueran a contárselo al dios.
+!fig sumer-23
+Con tantas precauciones, parecía imposible que alguien lo rompiera. Quien pone tantas es porque sabe que lo romperán.
+### La deuda que no se podía pagar
+En el pacto había una cláusula pequeña. Umma podía cultivar tierras de los dioses de Lagash a cambio de cebada. Era como un alquiler, o como un préstamo.
+El primer año no se pagó, o no del todo. Se apuntó. Al siguiente se sumaron los intereses. Y los intereses de los intereses.
+Al principio era un *guru*, una medida enorme de grano, de algo más de medio millón de litros según el cálculo de Cooper. Unas décadas después, la cuenta que presentaba Lagash era de 144.000 *guru*, según unas lecturas, o de 8.640.000, según otras. Ninguna de las dos cantidades ha existido jamás en ningún granero del mundo.
+No era una factura. Era una manera de decir: nunca vais a estar en paz con nosotros.
+### Las piedras ardiendo
+**[Ur-Lumma](ur-lumma-de-umma)**, hijo de Enakalle, decidió no pagar.
+Desvió el agua. Prendió fuego a las estelas. Se puede quemar una piedra: se calienta, revienta y ya no se lee. Derribó las capillas de los dioses. Contrató soldados extranjeros y cruzó la frontera.
+Su padre había jurado seis veces no hacer exactamente eso.
+En Lagash gobernaba **[Enannatum](enannatum-i)**, hermano de Eannatum. Le salió al encuentro en un campo llamado Ugiga. Los textos de Lagash no dicen claramente cómo le fue. Cooper sospecha que quedó malherido y que la batalla la terminó su hijo.
+### Sesenta tiros de asnos
+El hijo se llamaba **[Enmetena](entemena)**, y la terminó.
+Persiguió a Ur-Lumma hasta Umma, y allí lo mataron. En la orilla de un canal quedaron abandonados sesenta tiros de asnos, los que tiraban de los carros, y los huesos de sus hombres esparcidos por el campo. Enmetena levantó montones de tierra en cinco sitios para cubrirlos.
+Sesenta tiros. Es el único dato que tenemos sobre el tamaño de un ejército de Umma, y nos lo da el que lo venció.
+### El ladrón de campos
+En Umma, en medio de la derrota, se hizo con el poder **[Il](il-de-umma)**, que administraba un templo en la vecina Zabala.
+Era más listo que los anteriores. Volvió a desviar el agua. Devolvió 3.600 *guru* de cebada, que era mucho y no era nada. Y cambió la discusión. Ya no pedía permiso para usar los canales de la frontera. Dijo que eran suyos.
+Enmetena lo llamó «ladrón de campos». Pero esta vez, según cuenta, no mandó soldados. Mandó mensajeros.
+### El primer informe de la historia
+Y escribió.
+En un cono de barro mandó poner la historia entera, desde Mesalim hasta él mismo. Quién puso la piedra. Quién la quitó. Quién juró. Cuánto se debía. Quién quemó qué. No la ordenó como un himno, sino como un expediente, para demostrar un derecho.
+Afirma que los dioses no dieron la razón a Il. Reconstruyó el canal de la frontera, entre 50 y 60 kilómetros según los cálculos, y rehízo en piedra los cimientos de las capillas.
+Es uno de los primeros relatos históricos que existen. Conviene saber que la historia, como género, nació así: en un pleito por unas tierras.
+!fig sumer-fases-lagash-umma
+### La calma y los que crecieron en ella
+Después, durante varias décadas, los textos hablan poco de la frontera. La familia de Eannatum se acabó en Lagash. Gobernaron unos administradores. Hubo negocios, reinas comerciantes y cuentas.
+No quiere decir que se hubieran perdonado.
+En Umma creció un muchacho llamado **[Lugalzagesi](lugalzagesi)**, hijo del gobernante. Cuando le llegó el turno, ya no era solo señor de su ciudad. Era también rey de **[Uruk](uruk)**, la más famosa del sur, y las demás se le iban juntando.
+Lagash, en cambio, perdía contactos y comercio. Allí acababa de llegar **[Urukagina](urukagina)**, un rey ocupado en acabar con los abusos de los funcionarios.
+### Cinco ataques
+La presión empezó pronto y se agravó hacia el quinto año.
+Unos fragmentos encontrados en Girsu en 2023 repiten la misma escena. El enemigo vino. Urukagina lo rechazó. Volvió, y lo rechazó. Hasta cinco veces. Otro texto roto habla de un asedio y de daños en la muralla de Girsu.
+Ya nadie hablaba de la franja de los 1.290 metros, ni de la cebada. Se peleaba por seguir existiendo.
+### La lista de los incendios
+El final lo conocemos por una tablilla extraordinaria. Enumera uno por uno los santuarios que «el hombre de Umma» quemó y saqueó en el territorio de Lagash, con su plata y su lapislázuli robados. El Antasura, el santuario de la frontera, es de los primeros. Los campos de Ningirsu, con la cebada arrancada, de los últimos.
+Era el campo por el que había empezado todo.
+El texto termina con un juicio. Urukagina no tiene culpa. Y pide que **[Nisaba](nisaba-diosa-de-la-escritura)**, la diosa de Lugalzagesi, le haga llevar ese pecado sobre su propio cuello.
+!fig sumer-19
+### Quién ganó
+Umma, por fin. Le duró poco.
+Hacia el 2334 a. C., **[Sargón de Acad](sargon-de-acad)**, un rey del norte, venció a Lugalzagesi, lo capturó y se quedó con todo el sur. Tomó Lagash. Tomó también Umma.
+Las dos ciudades que se habían pasado dos siglos midiendo un campo con cuerdas acabaron en la misma provincia del mismo imperio. A Sargón, la frontera del Gu-edena no le interesaba lo más mínimo.
+### El canal que seguía allí
+El límite no desapareció. Tres siglos después, los funcionarios de los reyes de [Ur](iii-dinastia-de-ur) todavía medían canales de esta zona, y gracias a sus cuentas se han podido calcular las distancias de la vieja frontera.
+Desde finales del siglo XIX, los arqueólogos franceses fueron sacando de Girsu los trozos de la losa de los buitres, los conos y la tablilla de los incendios. De los archivos de los reyes de Umma no ha aparecido casi nada. Lagash perdió la guerra y ganó el relato.
+# III. Entender lo que pasó
+## 3.1 Las causas
+**En pocas palabras.** Agua, grano, deuda y honor. Es imposible separarlas.
+- **El agua y el grano.** Cooper considera el conflicto claramente agrícola: pagos por el uso de la tierra y mal uso de los canales.
+- **Una frontera compartida.** Al parecer, parte del Gu-edena estuvo siempre en manos de Umma. Lagash no lo negaba, pero lo presentaba como un alquiler.
+- **La deuda.** Convirtió cada generación en deudora de la anterior.
+- **El honor de los dioses.** Invadir el campo de un dios era ofenderlo.
 !caja Se discute: ¿agua, tierra o poder?
 **Lo documentado.** Los textos hablan de canales desviados, estelas rotas, cebada sin pagar y campos ocupados.
 **Lo que se deduce.** El control del riego explica por qué la disputa volvía en cada generación.
-**Lo hipotético.** El peso de otras razones, como la rivalidad por la hegemonía en Sumer, es difícil de medir: solo aparecen con claridad en tiempos de Eannatum y de Lugalzagesi.
+**Lo hipotético.** El peso de otras razones, como la rivalidad por mandar en Sumer, es difícil de medir: solo aparecen con claridad en tiempos de Eannatum y de Lugalzagesi.
 !fin
-## Cómo lo sabemos
-Casi todo procede de inscripciones encontradas en Girsu, la capital de Lagash. Es decir, **oímos a una sola de las partes**, que escribe para justificarse ante sus dioses y ante quienes la lean después.
+## 3.2 Los dos bandos
+**En pocas palabras.** Se parecían mucho. Una habló y la otra no.
+| En qué | Lagash | Umma |
+| Dios titular | Ningirsu, dios guerrero y agrícola | Shara, hijo de Inanna |
+| Título del gobernante | *Ensi*, y a veces *lugal*, rey | *Ensi*; Lugalzagesi fue además rey de Uruk |
+| Lo que reclama | Todo el Gu-edena como campo de Ningirsu | La franja que cultiva y, más tarde, los canales de la frontera |
+| Qué sabemos de su versión | Mucho: decenas de inscripciones | Muy poco: sus archivos reales no se han encontrado |
+## 3.3 Quién participó
+- **[Mesalim](mesilim-de-kish)**, c. 2550 a. C. Rey de Kish y árbitro.
+- **[Ush](ush-de-umma).** El de Umma que arrancó la piedra.
+- **[Eannatum](eannatum-de-lagash)**, c. 2450 a. C. Ganó la guerra más famosa y la hizo grabar.
+- **[Enakalle](enakalle).** El de Umma que juró seis veces.
+- **[Ur-Lumma](ur-lumma-de-umma).** Su hijo. Prendió fuego a las estelas.
+- **[Enmetena](entemena)**, c. 2400 a. C. Lo derrotó y escribió la historia del conflicto.
+- **[Il](il-de-umma).** El que dijo que los canales eran suyos.
+- **[Urukagina](urukagina)** y **[Lugalzagesi](lugalzagesi)**, c. 2350 a. C. Los protagonistas del último acto.
+## 3.4 Cómo se luchaba
+**En pocas palabras.** Infantería en filas cerradas y carros pesados. Del desarrollo de las batallas no se sabe nada.
+Las imágenes muestran soldados con casco, lanza y grandes escudos, y carros de cuatro ruedas. Ningún texto describe maniobras ni posiciones, y no se ha localizado ningún campo de batalla. La Estela de los Buitres es una imagen hecha para un templo, no una crónica. Las armas se explican en el [documento de la civilización sumeria](sumer).
+# IV. Las consecuencias
+## 4.1 Qué cambió
+**En pocas palabras.** Perdieron las dos.
+| Para quién | Qué pasó |
+| Lagash | Sus santuarios, arrasados. Tardó más de un siglo en volver a brillar, con [Gudea](gudea-de-lagash) |
+| Umma | Su gobernante dominó buena parte de Sumer durante una sola generación |
+| Sumer | Las ciudades llegaron divididas al enfrentamiento con Sargón |
+## 4.2 Lo que inventaron sin querer
+**En pocas palabras.** Un juego de herramientas que se sigue usando.
+Un árbitro exterior. Una frontera medida y señalizada. Una franja intermedia. Un pago por el uso de la tierra. Un juramento con castigo. Un informe histórico para defender un derecho. No fueron inventos de una sola vez, ni nos llegaron directamente de ellos. Pero aquí los vemos por escrito por primera vez.
+## 4.3 Mito y realidad
+- **«Fue la primera guerra de la historia.»** Es la primera documentada con detalle por escrito.
+- **«Fue una guerra solo por el agua.»** Los textos hablan también de tierra, rentas, intereses y prestigio.
+- **«La estela retrata la batalla.»** Representa la victoria con un orden simbólico: una cara para el dios, otra para el gobernante.
+# V. Cómo lo sabemos
+## 5.1 Las pistas
+**En pocas palabras.** Cuatro fuentes, y tres son de Lagash.
 | Fuente | Qué cuenta | Límites |
 | Estela de los Buitres, de Eannatum | La orden del dios, la batalla y el juramento de Umma | Se conservan siete fragmentos; falta gran parte del texto |
-| Cono de Enmetena | La historia completa del conflicto, desde Mesalim hasta su propio reinado | Es un alegato: explica por qué Lagash tiene razón |
-| Textos de Urukagina | Un asedio a Girsu y la lista de los santuarios saqueados | Muy fragmentarios, salvo el último |
-| Vaso inscrito de Umma (Museo Británico) | La frontera según Umma, con sus distancias, y una maldición para quien la viole | Se conserva mal y es casi la única voz de Umma; probablemente de Lugalzagesi |
-El cono de Enmetena merece atención aparte. No celebra una victoria: ordena los hechos de varias generaciones para demostrar un derecho. Por eso suele citarse como uno de los primeros relatos históricos que existen.
+| Cono de Enmetena | La historia completa, desde Mesalim hasta su propio reinado | Es un alegato: explica por qué Lagash tiene razón |
+| Textos de Urukagina | Los ataques, un asedio a Girsu y la lista de los santuarios saqueados | Muy fragmentarios, salvo el último |
+| Vaso inscrito de Umma (Museo Británico) | La frontera según Umma, con sus distancias, y una maldición para quien la viole | Se conserva mal; probablemente de Lugalzagesi |
 !caja Una advertencia de quien mejor conoce los textos
 Cooper insiste en que la geografía, la cronología y hasta el sentido de algunos verbos siguen siendo inseguros. Toda reconstrucción de esta guerra, incluida la de este documento, es provisional.
 !fin
-# Protagonistas
-## Los dos bandos
-| | Lagash | Umma |
-| Dios titular | Ningirsu, dios guerrero y agrícola | Shara, hijo de Inanna |
-| Título del gobernante | *Ensi*, administrador en nombre del dios; a veces *lugal*, rey | *Ensi*; Lugalzagesi fue además rey de Uruk |
-| Lo que reclama | Todo el Gu-edena como campo de Ningirsu | La franja que cultiva y, más tarde, los canales de la frontera |
-| Qué sabemos de su versión | Mucho: decenas de inscripciones | Muy poco: sus archivos reales no se han encontrado |
-## Las personas
-- **Mesalim**, rey de Kish. Su autoridad alcanzaba a ciudades que no eran la suya. En Girsu dejó una maza con su nombre.
-- **[Eannatum](eannatum-de-lagash)**, nieto del fundador de la dinastía. Ganó la guerra más famosa y la hizo grabar en piedra.
-- **Ur-Lumma**, gobernante de Umma. Prendió fuego a las estelas de la frontera y contrató tropas extranjeras.
-- **[Enmetena](entemena)**, sobrino de Eannatum. Derrotó a Ur-Lumma y escribió la historia del conflicto.
-- **Il**, administrador de un templo en Zabala. Se hizo con el poder en Umma en medio de la derrota. Enmetena lo llama «ladrón de campos».
-- **[Urukagina](urukagina)** y **[Lugalzagesi](lugalzagesi)**, los protagonistas del último acto.
-## Las fuerzas
-No sabemos cuántos hombres combatieron en ninguna de estas batallas. Las imágenes muestran infantería con casco, lanza y grandes escudos, y carros de cuatro ruedas. Los textos mencionan los sesenta tiros de asnos que Ur-Lumma abandonó al huir: es el único dato material sobre el tamaño de un ejército de Umma, y procede de su enemigo. Las armas y las formaciones se explican en [la parte militar del documento de Sumeria](sumer).
-# Lo que pasó
-## Primer acto: la estela de Mesalim (c. 2550 a. C.)
-El cono de Enmetena empieza en el cielo. Enlil, padre de los dioses, fija el límite entre Ningirsu y Shara. En la tierra lo ejecuta Mesalim de Kish: por mandato de Ishtaran, un dios asociado a la justicia, mide el campo con la cuerda y levanta una estela.
-Es el arbitraje entre estados más antiguo que conocemos. Funcionó mientras hubo alguien por encima de las dos ciudades capaz de imponerlo. Cuando la autoridad de Kish se debilitó, quedó una piedra en medio de un campo.
-## Segundo acto: Ush rompe la frontera (c. 2470 a. C.)
-Ush, gobernante de Umma, arrancó la estela y entró en la llanura de Lagash. Cooper sitúa el hecho en el reinado de Akurgal, el padre de Eannatum. No hay ningún texto de Akurgal que lo cuente; el problema pasó a su hijo.
-!caja Se discute: ¿hubo una guerra anterior?
-Una losa de la época de Ur-Nanshe, el abuelo de Eannatum, habla de una victoria sobre «el hombre de Ur» y «el hombre de Umma» y enumera prisioneros. Se ha leído siempre como un triunfo suyo. En 2025, Francesco Pomponio ha propuesto que el texto, muy roto, cuente la derrota de Lagash por un invasor. De momento es una hipótesis.
-!fin
-## Tercer acto: la victoria de Eannatum (c. 2450 a. C.)
-Según la Estela de los Buitres, Ningirsu se quejó de que Umma ocupaba su campo y se apareció en sueños a Eannatum para prometerle la victoria. El texto de la batalla está muy dañado. Se entiende que hubo muchos muertos, que Eannatum fue herido por una flecha y que el gobernante de Umma acabó muerto en su propia ciudad.
-!fig sumer-07
-El vencedor no anexionó Umma. Hizo algo más interesante: un arreglo. Con el nuevo gobernante, Enakalle, volvió a marcar la frontera, prolongó el canal hasta el Gu-edena, repuso la estela de Mesalim junto a una nueva y levantó capillas a los dioses en el límite. Dejó además bajo control de Umma una franja de 215 *nindan* de ancho, unos 1.290 metros, que Cooper interpreta como una tierra de nadie.
-!fig foto-buitres
-El pacto se cerró con un juramento. El hombre de Umma juró por la red de combate de cada uno de los grandes dioses que no cruzaría la frontera, no tocaría los canales y no arrancaría las estelas. Si mentía, esa red caería sobre su ciudad.
-!fig sumer-23
-## Cuarto acto: la deuda y Ur-Lumma (c. 2425 a. C.)
-Umma podía explotar tierras de los dioses de Lagash a cambio de cebada. El préstamo inicial fue una gran medida, un *guru*. Con los intereses, el cono de Enmetena reclama una cantidad fabulosa: 144.000 *guru* según unas lecturas, 8.640.000 según Cooper. Ninguna de las dos es una cosecha posible. Es una cuenta de intereses acumulados, hecha para probar que Umma nunca podría ponerse al día.
-Ur-Lumma, hijo de Enakalle, se negó a pagar. Desvió el agua de los canales, prendió fuego a las estelas, derribó las capillas, contrató tropas extranjeras y cruzó la frontera. Enannatum I le salió al encuentro en el campo de Ugiga. Los textos de Lagash no dicen claramente cómo le fue; Cooper sospecha que quedó malherido y que su hijo Enmetena terminó la batalla.
-Enmetena persiguió a Ur-Lumma, que murió en Umma. En la orilla del canal quedaron sesenta tiros de asnos y los huesos de sus hombres. El vencedor levantó túmulos funerarios en cinco lugares.
-## Quinto acto: Il y los canales (c. 2400 a. C.)
-En Umma tomó el poder Il, que administraba un templo en la vecina Zabala. Volvió a desviar el agua, devolvió solo 3.600 *guru* de cebada y cambió la discusión: ya no pedía usar los canales, decía que eran suyos. Propuso además correr la frontera.
-Enmetena respondió con mensajeros, no con tropas, según su propio relato. Afirma que los dioses no concedieron a Il lo que pedía. Reconstruyó el canal de la frontera desde el Tigris hasta el canal de Nun y rehízo en piedra los cimientos de los edificios del límite. Cooper calcula para esa línea entre 50 y 60 kilómetros, siempre que las identificaciones de los lugares sean correctas.
-!fig sumer-fases-lagash-umma
-## Último acto: Lugalzagesi (c. 2350 – 2340 a. C.)
-Tres generaciones después, Umma ya no era una ciudad que discutía por una franja de cebada. Lugalzagesi gobernaba también en Uruk y reunía aliados. Lagash, en cambio, perdía contactos y comercio. La presión sobre Urukagina empezó pronto y se agravó hacia el quinto año de su reinado. Un texto roto habla de un asedio a Girsu y de daños en su muralla.
-El final lo conocemos por una tablilla extraordinaria. Enumera uno por uno los santuarios incendiados y saqueados por «el hombre de Umma»: el Antasura, el Tirash y otros del territorio de Lagash, con su plata y su lapislázuli robados y la cebada de los campos de Ningirsu arrancada. Y termina con un juicio:
-!caja Fuente antigua: el pecado de Lugalzagesi
-El texto declara que Urukagina, rey de Girsu, no tiene culpa. Y pide que la diosa Nisaba, la protectora personal de Lugalzagesi, le haga llevar ese pecado sobre su propio cuello. Girsu misma no figura en la lista, por lo que Cooper piensa que pudo librarse del saqueo.
-!fin
-## ¿Cómo fueron las batallas?
-No lo sabemos. Ningún texto describe maniobras, horarios ni posiciones, y no se ha localizado ningún campo de batalla. La Estela de los Buitres muestra a la infantería avanzando en bloque sobre los caídos, con el rey delante, pero es una imagen compuesta para un templo, no una crónica.
-!fig sumer-19
-# Después
-## Consecuencias inmediatas
-- **Para Lagash:** sus santuarios quedaron arrasados y su independencia terminó con la conquista de Acad. Siglo y medio más tarde volvería a brillar con [Gudea](gudea-de-lagash).
-- **Para Umma:** su gobernante llegó a dominar buena parte de Sumer, pero solo durante una generación.
-- **Para Sumer:** las ciudades llegaron divididas al enfrentamiento con Sargón, que las sometió una tras otra.
-## A largo plazo
-La guerra dejó un repertorio de instrumentos que siguen siendo reconocibles: un árbitro exterior, una frontera medida y señalizada, una franja intermedia, un pago por el uso de la tierra, un juramento con sanción y un informe histórico para defender un derecho. No fueron inventos de una sola vez ni se transmitieron directamente hasta nosotros, pero aquí los vemos por escrito por primera vez.
-El límite siguió siendo un asunto delicado. Los funcionarios de la III dinastía de Ur, tres siglos después, aún medían canales de esta zona, y gracias a sus cuentas se han podido calcular las distancias de la vieja frontera.
-# Cierre
-## Lo que se debate hoy
-| Pregunta | Posiciones |
-| ¿Dónde estaba el Gu-edena? | Entre Umma y Girsu, pero su contorno exacto se desconoce. Tampoco es seguro el curso del Tigris ni el del canal de Nun |
-| ¿Quién era el gobernante vencido por Eannatum? | Suele decirse que Ush. Su nombre no se lee en la parte conservada de la Estela |
-| ¿Quién es el enemigo de la última franja de la estela? | Algunos leen junto a él «rey de Kish»; Irene Winter cree que esa asociación es casual |
-| ¿Hasta qué punto creer a Lagash? | Los hechos generales se aceptan. Los motivos, las cifras y la culpa son la versión de una parte |
-## Mito y realidad
-- **«Fue la primera guerra de la historia.»** Es la primera documentada con detalle por escrito. Hay violencia organizada muy anterior.
-- **«Fue una guerra solo por el agua.»** El agua fue decisiva, pero los textos hablan también de tierra, rentas, intereses y prestigio.
-- **«La estela retrata la batalla.»** Representa la victoria con un orden simbólico: una cara para el dios, otra para el gobernante.
-## Dónde verlo hoy
-- **Museo del Louvre, París:** fragmentos de la Estela de los Buitres y un cono de Enmetena.
-- **Museo Británico, Londres:** el vaso de Umma con la frontera (1989,0516.1).
-- **Tello y al-Hiba, Irak:** las ruinas de Girsu y Lagash, en excavación. El campo de batalla no se ha identificado.
-## Glosario
+## 5.2 Lo seguro y lo dudoso
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que hubo un arbitraje, un tratado y varias rupturas | Que el gobernante vencido por Eannatum fue Ush | Dónde estaba exactamente el Gu-edena |
+| Que Umma debía cebada | Que Enannatum I quedó malherido | Cuántos lucharon y murieron |
+| Que Lugalzagesi saqueó los santuarios | Que Girsu se libró del saqueo | Cómo lo contaba Umma |
+## 5.3 Dónde verlo hoy
+- **Museo del Louvre, París.** Fragmentos de la Estela de los Buitres y un cono de Enmetena.
+- **Museo Británico, Londres.** El vaso de Umma con la frontera (1989,0516.1).
+- **Tello y al-Hiba, Irak.** Las ruinas de Girsu y Lagash, en excavación.
+# VI. Apéndices
+## 6.1 Glosario
 - **Cono:** objeto de arcilla con inscripción que se depositaba en los edificios.
 - **Ensi:** gobernante de una ciudad en nombre de su dios.
 - **Estela:** losa de piedra con texto o relieves, puesta en pie.
-- **Guru:** gran medida de capacidad para el grano. En los cálculos de Cooper, algo más de medio millón de litros.
-- **Nindan:** medida de longitud de unos 6 metros.
-## Documentos relacionados
-[Lagash](lagash) · [Primera dinastía de Lagash](primera-dinastia-de-lagash) · [Eannatum de Lagash](eannatum-de-lagash) · [Urukagina](urukagina) · [Lugalzagesi](lugalzagesi) · [Estela de los Buitres](estela-de-los-buitres) · [Civilización sumeria](sumer) · [Árbol de la I dinastía de Lagash](arboles/lagash1)
-## Fuentes
+- **Guru:** gran medida de capacidad para el grano.
+- **Lapislázuli:** piedra azul muy valiosa, traída del actual Afganistán.
+## 6.2 Para seguir leyendo
+[Civilización sumeria](sumer) · [Lagash](lagash) · [Umma](umma) · [Primera dinastía de Lagash](primera-dinastia-de-lagash) · [Eannatum](eannatum-de-lagash) · [Urukagina](urukagina) · [Lugalzagesi](lugalzagesi)
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Cooper, J. S. *Reconstructing History from Ancient Inscriptions: The Lagash-Umma Border Conflict*. Undena, 1983.
 - Winter, I. J. «After the Battle Is Over: The Stele of the Vultures and the Beginning of Historical Narrative in the Art of the Ancient Near East». 1985.
 - Molina, M. «Las “Reformas” de Urukagina». Universidad de Murcia, 1995.
+- Maiocchi, M., Husain y Rey, S. «Three New IriKAgina “Reform” Fragments from Girsu». *Archiv Orientální* 93, 2025.
 - Zólyomi, G. *The vase inscription of Lugal-zagesi and the history of his reign*. Material de seminario, CEU, 2013.
 - Sallaberger, W. y Schrakamp, I. (eds.). *History & Philology*. ARCANE 3. Brepols, 2015.
 - Textos: Estela de los Buitres en ETCSRI (Q001056) y cono de Enmetena en CDLI (P431117).
 - Museo Británico, ficha del vaso 1989,0516.1.
-**Citadas a través de las anteriores o de síntesis en línea**
-- Frayne, D. *Presargonic Period (2700–2350 BC)*. RIME 1. University of Toronto Press, 2008. Edición de referencia de las inscripciones.
+- Wikipedia en inglés: «Umma–Lagash war».
+**Citadas a través de las anteriores**
+- Frayne, D. *Presargonic Period (2700–2350 BC)*. RIME 1. University of Toronto Press, 2008.
 - Pomponio, F. «Did Ur-Nanshe Defeat Ur?», 2025.

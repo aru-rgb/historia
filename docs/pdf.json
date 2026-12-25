@@ -22,5 +22,285 @@
  "caida-de-ur": {
   "paginas": 20,
   "mb": 2.7
+ },
+ "ur": {
+  "paginas": 33,
+  "mb": 6.3
+ },
+ "eridu": {
+  "paginas": 24,
+  "mb": 2.4
+ },
+ "nippur": {
+  "paginas": 28,
+  "mb": 3.0
+ },
+ "lagash": {
+  "paginas": 29,
+  "mb": 4.8
+ },
+ "girsu": {
+  "paginas": 26,
+  "mb": 4.0
+ },
+ "umma": {
+  "paginas": 23,
+  "mb": 3.4
+ },
+ "kish": {
+  "paginas": 20,
+  "mb": 1.8
+ },
+ "shuruppak": {
+  "paginas": 22,
+  "mb": 2.3
+ },
+ "adab": {
+  "paginas": 19,
+  "mb": 1.7
+ },
+ "sippar": {
+  "paginas": 19,
+  "mb": 1.3
+ },
+ "isin": {
+  "paginas": 18,
+  "mb": 1.5
+ },
+ "larsa": {
+  "paginas": 19,
+  "mb": 2.1
+ },
+ "kutha": {
+  "paginas": 15,
+  "mb": 0.8
+ },
+ "akshak": {
+  "paginas": 15,
+  "mb": 0.6
+ },
+ "marad": {
+  "paginas": 17,
+  "mb": 1.4
+ },
+ "kisurra": {
+  "paginas": 16,
+  "mb": 1.0
+ },
+ "ur-nammu": {
+  "paginas": 33,
+  "mb": 4.3
+ },
+ "shulgi": {
+  "paginas": 30,
+  "mb": 3.4
+ },
+ "amar-sin": {
+  "paginas": 28,
+  "mb": 4.4
+ },
+ "shu-sin": {
+  "paginas": 26,
+  "mb": 3.3
+ },
+ "ibbi-sin": {
+  "paginas": 26,
+  "mb": 3.4
+ },
+ "mesannepada": {
+  "paginas": 18,
+  "mb": 1.3
+ },
+ "ur-nanshe": {
+  "paginas": 20,
+  "mb": 2.2
+ },
+ "eannatum-de-lagash": {
+  "paginas": 24,
+  "mb": 2.9
+ },
+ "urukagina": {
+  "paginas": 22,
+  "mb": 2.0
+ },
+ "lugalzagesi": {
+  "paginas": 22,
+  "mb": 2.5
+ },
+ "utu-hengal": {
+  "paginas": 19,
+  "mb": 2.0
+ },
+ "gilgamesh": {
+  "paginas": 24,
+  "mb": 1.8
+ },
+ "enmerkar": {
+  "paginas": 17,
+  "mb": 1.4
+ },
+ "lugalbanda": {
+  "paginas": 18,
+  "mb": 1.1
+ },
+ "kubaba": {
+  "paginas": 16,
+  "mb": 1.2
+ },
+ "primera-dinastia-de-uruk": {
+  "paginas": 16,
+  "mb": 1.0
+ },
+ "primera-dinastia-de-lagash": {
+  "paginas": 17,
+  "mb": 1.2
+ },
+ "guerra-entre-lagash-y-umma": {
+  "paginas": 20,
+  "mb": 2.6
+ },
+ "reformas-de-urukagina": {
+  "paginas": 15,
+  "mb": 0.6
+ },
+ "invasion-elamita-de-ur": {
+  "paginas": 15,
+  "mb": 1.2
+ },
+ "invencion-de-la-escritura": {
+  "paginas": 17,
+  "mb": 0.9
+ },
+ "expansion-de-uruk": {
+  "paginas": 16,
+  "mb": 1.0
+ },
+ "fundacion-de-eridu": {
+  "paginas": 15,
+  "mb": 1.3
+ },
+ "construccion-del-zigurat-de-ur": {
+  "paginas": 19,
+  "mb": 2.0
+ },
+ "religion-sumeria": {
+  "paginas": 20,
+  "mb": 2.2
+ },
+ "los-anunnaki-el-panteon-mesopotamico": {
+  "paginas": 12,
+  "mb": 0.5
+ },
+ "an-anu-dios-del-cielo": {
+  "paginas": 14,
+  "mb": 1.0
+ },
+ "enlil-senor-del-viento": {
+  "paginas": 15,
+  "mb": 1.2
+ },
+ "enki-ea-dios-de-las-aguas-y-la-sabiduria": {
+  "paginas": 14,
+  "mb": 1.1
+ },
+ "ninhursag-la-diosa-madre": {
+  "paginas": 13,
+  "mb": 0.7
+ },
+ "nanna-sin-dios-de-la-luna": {
+  "paginas": 15,
+  "mb": 1.5
+ },
+ "utu-shamash-dios-del-sol-y-la-justicia": {
+  "paginas": 14,
+  "mb": 1.0
+ },
+ "ninlil-esposa-de-enlil": {
+  "paginas": 13,
+  "mb": 0.2
+ },
+ "nammu-la-madre-primordial": {
+  "paginas": 12,
+  "mb": 0.6
+ },
+ "ninurta-el-dios-guerrero": {
+  "paginas": 15,
+  "mb": 0.8
+ },
+ "ningirsu-dios-de-lagash": {
+  "paginas": 14,
+  "mb": 0.7
+ },
+ "nergal-senor-de-la-peste": {
+  "paginas": 12,
+  "mb": 0.2
+ },
+ "ereshkigal-y-el-inframundo-mesopotamico": {
+  "paginas": 14,
+  "mb": 0.6
+ },
+ "nisaba-diosa-de-la-escritura": {
+  "paginas": 14,
+  "mb": 0.7
+ },
+ "dumuzi-tammuz-el-dios-que-muere": {
+  "paginas": 14,
+  "mb": 0.7
+ },
+ "eanna-el-recinto-sagrado-de-uruk": {
+  "paginas": 15,
+  "mb": 0.8
+ },
+ "ekur-el-templo-de-enlil-en-nippur": {
+  "paginas": 14,
+  "mb": 1.4
+ },
+ "templos-y-zigurats-mesopotamicos": {
+  "paginas": 16,
+  "mb": 1.2
+ },
+ "figurillas-orantes-de-tell-asmar": {
+  "paginas": 12,
+  "mb": 0.5
+ },
+ "el-descenso-de-inanna-al-inframundo": {
+  "paginas": 14,
+  "mb": 0.7
+ },
+ "inanna-y-enki": {
+  "paginas": 14,
+  "mb": 1.0
+ },
+ "enki-y-ninhursag-mito-de-dilmun": {
+  "paginas": 12,
+  "mb": 0.6
+ },
+ "lugal-e-las-hazanas-de-ninurta": {
+  "paginas": 14,
+  "mb": 0.7
+ },
+ "el-matrimonio-sagrado-sumerio": {
+  "paginas": 12,
+  "mb": 0.7
+ },
+ "akitu-la-fiesta-de-ano-nuevo": {
+  "paginas": 14,
+  "mb": 1.1
+ },
+ "himnos-de-enheduanna": {
+  "paginas": 14,
+  "mb": 1.1
+ },
+ "la-maldicion-de-acad": {
+  "paginas": 13,
+  "mb": 0.6
+ },
+ "lamento-por-la-destruccion-de-ur": {
+  "paginas": 13,
+  "mb": 0.9
+ },
+ "lamento-por-sumer-y-ur": {
+  "paginas": 13,
+  "mb": 0.9
  }
 }

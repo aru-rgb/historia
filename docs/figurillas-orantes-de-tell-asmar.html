@@ -1,0 +1,143 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Llevan casi cinco mil años con los ojos abiertos. Para eso las hicieron: para mirar al dios cuando la persona tenía que volver a casa.</p>
+<p>Si nunca has oído hablar de ellas, basta con cuatro ideas:</p>
+<ul><li><b>Qué son.</b> Doce <b>estatuas</b> de piedra, la mayor de 72 centímetros.</li><li><b>Dónde estaban.</b> En <b>Tell Asmar</b>, la antigua <b>Eshnunna</b>, al nordeste de Bagdad.</li><li><b>Qué hacían.</b> Rezar. Cada una ocupaba el lugar de una persona ante el dios.</li><li><b>Por qué importan.</b> Porque son las caras más antiguas que mucha gente recuerda de Mesopotamia, y porque lo que pedían se entiende sin traducir.</li></ul>
+<p class="nota">Eshnunna estaba en la región del Diyala, al nordeste de Sumer. Compartía mucho con las ciudades sumerias, pero no era una de ellas.</p>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Qué son</dt><dd>Doce estatuas de orantes</dd><dt>Lugar</dt><dd>Templo de Abu, Eshnunna (Tell Asmar), Irak</dd><dt>Fecha</dt><dd>c. 2900 – 2600 a. C.</dd><dt>Material</dt><dd>Sobre todo yeso; ojos de concha y caliza negra, pegados con betún</dd><dt>Altura</dt><dd>Entre 21 y 72 centímetros</dd><dt>Hallazgo</dt><dd>Campaña de 1933 – 1934, dirigida por Henri Frankfort</dd><dt>Hoy</dt><dd>Bagdad, Chicago y Nueva York</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 2900 – 2600 a. C.</b>Se tallan las estatuas.</li><li><b>Hacia el final de ese periodo</b>Se entierran juntas bajo el suelo del templo.</li><li><b>1929</b>La Universidad de Chicago recibe el permiso para excavar.</li><li><b>1933 – 1934</b>El equipo de Henri Frankfort las encuentra.</li><li><b>1940</b>Una de ellas llega al Metropolitan de Nueva York.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>¿Has encendido alguna vez una vela en una iglesia y te has ido? La vela se queda. Sigue pidiendo por ti mientras tú estás en el trabajo.</p>
+<p><b>Es exactamente la misma idea, en piedra.</b> Cambia el dios, cambia la época y cambia el material. El problema es el de siempre: uno no puede estar todo el día rezando.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de las doce estatuas contada entera y en orden, desde que alguien las encargó hasta las vitrinas donde están hoy. De quienes las pagaron no sabemos ni el nombre. Se avisa de lo que se supone.</p>
+<h3 id="un-barrio-junto-al-rio">Un barrio junto al río</h3>
+<p>Hacia el 2900 a. C., Eshnunna era una ciudad en crecimiento, a orillas de un afluente del Tigris. Entre las casas había un templo pequeño.</p>
+<p>Era de <b>Abu</b>, un dios relacionado con las plantas. Un nombre que le daban era «padre pasto». El edificio se rehízo muchas veces a lo largo de los siglos. No era de los grandes. Era el del barrio, por decirlo así.</p>
+<h3 id="el-problema-de-quien-reza">El problema de quien reza</h3>
+<p>Dentro, al fondo de una sala, estaba el dios. Verlo era un privilegio. A la sala no entraba cualquiera, y nadie podía quedarse.</p>
+<p>Pero había cosas que pedir. Que se cure la niña. Que haya cosecha. Que viva muchos años. <b>Una petición así no se hace una vez.</b> Hay que insistir, y para insistir hay que estar.</p>
+<h3 id="que-se-quede-mi-estatua">Que se quede mi estatua</h3>
+<p>La solución fue encargar a alguien que se quedara.</p>
+<p>Un escultor cogió un bloque de yeso, que es blando y se encuentra cerca. Hizo un cuerpo sencillo, con el pecho en forma de cuña y una falda redonda de flecos. Juntó las manos delante. Algunas llevan entre los dedos un vaso pequeño, el de las ofrendas.</p>
+<p>No buscó el parecido. La persona era bajita o alta, joven o vieja, y la estatua no lo dice. <b>Lo que importaba era el gesto: estoy aquí.</b></p>
+<h3 id="los-ojos">Los ojos</h3>
+<p>Y entonces, los ojos.</p>
+<p>Vació dos huecos enormes. Los rellenó con <b>concha blanca</b> y puso en medio un disco de <b>piedra negra</b>. En una de las estatuas las pupilas son de lapislázuli, azules, de una piedra traída de Afganistán. Lo pegó todo con asfalto. Con asfalto también pintó de negro el pelo y la barba.</p>
+<p>¿Por qué tan grandes? Porque trabajaban con ellos. Estaban delante de un dios y no podían apartar la vista. Quizá también porque lo que veían daba miedo.</p>
+<figure class="ia" id="sumer-41" data-diseno="12 F · Religión · objetos" style="--ar:1.5000"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Objetos religiosos de Sumer"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-41-1600.webp" srcset="img/civ/sumer/sumer-41-640.webp 640w, img/civ/sumer/sumer-41-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="1920" height="1280" loading="lazy" decoding="async" alt="Objetos religiosos de Sumer. Objetos religiosos de Sumer: estatuas de orantes, figuras de fundación, sellos y símbolos."><span class="ia-p" style="left:24.10%;top:40.90%" aria-hidden="true">1</span><span class="ia-p" style="left:39.10%;top:8.50%" aria-hidden="true">2</span><span class="ia-p" style="left:75.90%;top:47.70%" aria-hidden="true">3</span><span class="ia-p" style="left:67.70%;top:9.00%" aria-hidden="true">4</span><span class="ia-p" style="left:39.10%;top:87.30%" aria-hidden="true">5</span><svg class="ia-c" viewBox="0 0 1920 1280" preserveAspectRatio="none" aria-hidden="true"><line x1="322.6" y1="384.0" x2="462.7" y2="523.5" stroke="#F0D9B5" stroke-opacity=".7" stroke-width="8.0"/><line x1="322.6" y1="384.0" x2="462.7" y2="523.5" stroke="#3E2C1E" stroke-width="3.1"/><circle cx="462.7" cy="523.5" r="8.1" fill="#F4E6CC" stroke="#3E2C1E" stroke-width="3.1"/><line x1="322.6" y1="53.9" x2="750.7" y2="108.8" stroke="#F0D9B5" stroke-opacity=".7" stroke-width="8.0"/><line x1="322.6" y1="53.9" x2="750.7" y2="108.8" stroke="#3E2C1E" stroke-width="3.1"/><circle cx="750.7" cy="108.8" r="8.1" fill="#F4E6CC" stroke="#3E2C1E" stroke-width="3.1"/><line x1="1616.6" y1="512.0" x2="1457.3" y2="610.6" stroke="#F0D9B5" stroke-opacity=".7" stroke-width="8.0"/><line x1="1616.6" y1="512.0" x2="1457.3" y2="610.6" stroke="#3E2C1E" stroke-width="3.1"/><circle cx="1457.3" cy="610.6" r="8.1" fill="#F4E6CC" stroke="#3E2C1E" stroke-width="3.1"/><line x1="1616.6" y1="82.2" x2="1299.8" y2="115.2" stroke="#F0D9B5" stroke-opacity=".7" stroke-width="8.0"/><line x1="1616.6" y1="82.2" x2="1299.8" y2="115.2" stroke="#3E2C1E" stroke-width="3.1"/><circle cx="1299.8" cy="115.2" r="8.1" fill="#F4E6CC" stroke="#3E2C1E" stroke-width="3.1"/><line x1="322.6" y1="1211.9" x2="750.7" y2="1117.4" stroke="#F0D9B5" stroke-opacity=".7" stroke-width="8.0"/><line x1="322.6" y1="1211.9" x2="750.7" y2="1117.4" stroke="#3E2C1E" stroke-width="3.1"/><circle cx="750.7" cy="1117.4" r="8.1" fill="#F4E6CC" stroke="#3E2C1E" stroke-width="3.1"/><text class="ia-r" text-anchor="end" dominant-baseline="central" fill="#3E2C1E" font-size="24"><tspan x="307.2" y="369.8">Estatua votiva de orante</tspan><tspan x="307.2" y="398.2">(Tell Asmar, c. 2700 a. C.)</tspan></text><text class="ia-r" text-anchor="end" dominant-baseline="central" fill="#3E2C1E" font-size="24"><tspan x="307.2" y="39.8">Figura de fundación de</tspan><tspan x="307.2" y="68.1">Ur-Nammu (c. 2100 a. C.)</tspan></text><text class="ia-r" text-anchor="start" dominant-baseline="central" fill="#3E2C1E" font-size="24"><tspan x="1632.0" y="497.8">Símbolo de Inanna:</tspan><tspan x="1632.0" y="526.2">haz de cañas con lazo</tspan></text><text class="ia-r" text-anchor="start" dominant-baseline="central" fill="#3E2C1E" font-size="24"><tspan x="1632.0" y="39.8">Vaso de libaciones</tspan><tspan x="1632.0" y="68.1">de Gudea, con las</tspan><tspan x="1632.0" y="96.4">serpientes de</tspan><tspan x="1632.0" y="124.7">Ningishzida</tspan></text><text class="ia-r" text-anchor="end" dominant-baseline="central" fill="#3E2C1E" font-size="24"><tspan x="307.2" y="1183.6">Sello cilíndrico acadio</tspan><tspan x="307.2" y="1211.9">y su impresión: escena</tspan><tspan x="307.2" y="1240.2">de presentación</tspan></text></svg></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Objetos religiosos de Sumer"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-41-1920.webp" width="1920" height="1280" loading="lazy" decoding="async" alt=""><span class="ia-p" style="left:24.10%;top:40.90%" aria-hidden="true">1</span><span class="ia-p" style="left:39.10%;top:8.50%" aria-hidden="true">2</span><span class="ia-p" style="left:75.90%;top:47.70%" aria-hidden="true">3</span><span class="ia-p" style="left:67.70%;top:9.00%" aria-hidden="true">4</span><span class="ia-p" style="left:39.10%;top:87.30%" aria-hidden="true">5</span><svg class="ia-c" viewBox="0 0 1920 1280" preserveAspectRatio="none" aria-hidden="true"><line x1="322.6" y1="384.0" x2="462.7" y2="523.5" stroke="#F0D9B5" stroke-opacity=".7" stroke-width="8.0"/><line x1="322.6" y1="384.0" x2="462.7" y2="523.5" stroke="#3E2C1E" stroke-width="3.1"/><circle cx="462.7" cy="523.5" r="8.1" fill="#F4E6CC" stroke="#3E2C1E" stroke-width="3.1"/><line x1="322.6" y1="53.9" x2="750.7" y2="108.8" stroke="#F0D9B5" stroke-opacity=".7" stroke-width="8.0"/><line x1="322.6" y1="53.9" x2="750.7" y2="108.8" stroke="#3E2C1E" stroke-width="3.1"/><circle cx="750.7" cy="108.8" r="8.1" fill="#F4E6CC" stroke="#3E2C1E" stroke-width="3.1"/><line x1="1616.6" y1="512.0" x2="1457.3" y2="610.6" stroke="#F0D9B5" stroke-opacity=".7" stroke-width="8.0"/><line x1="1616.6" y1="512.0" x2="1457.3" y2="610.6" stroke="#3E2C1E" stroke-width="3.1"/><circle cx="1457.3" cy="610.6" r="8.1" fill="#F4E6CC" stroke="#3E2C1E" stroke-width="3.1"/><line x1="1616.6" y1="82.2" x2="1299.8" y2="115.2" stroke="#F0D9B5" stroke-opacity=".7" stroke-width="8.0"/><line x1="1616.6" y1="82.2" x2="1299.8" y2="115.2" stroke="#3E2C1E" stroke-width="3.1"/><circle cx="1299.8" cy="115.2" r="8.1" fill="#F4E6CC" stroke="#3E2C1E" stroke-width="3.1"/><line x1="322.6" y1="1211.9" x2="750.7" y2="1117.4" stroke="#F0D9B5" stroke-opacity=".7" stroke-width="8.0"/><line x1="322.6" y1="1211.9" x2="750.7" y2="1117.4" stroke="#3E2C1E" stroke-width="3.1"/><circle cx="750.7" cy="1117.4" r="8.1" fill="#F4E6CC" stroke="#3E2C1E" stroke-width="3.1"/><text class="ia-r" text-anchor="end" dominant-baseline="central" fill="#3E2C1E" font-size="24"><tspan x="307.2" y="369.8">Estatua votiva de orante</tspan><tspan x="307.2" y="398.2">(Tell Asmar, c. 2700 a. C.)</tspan></text><text class="ia-r" text-anchor="end" dominant-baseline="central" fill="#3E2C1E" font-size="24"><tspan x="307.2" y="39.8">Figura de fundación de</tspan><tspan x="307.2" y="68.1">Ur-Nammu (c. 2100 a. C.)</tspan></text><text class="ia-r" text-anchor="start" dominant-baseline="central" fill="#3E2C1E" font-size="24"><tspan x="1632.0" y="497.8">Símbolo de Inanna:</tspan><tspan x="1632.0" y="526.2">haz de cañas con lazo</tspan></text><text class="ia-r" text-anchor="start" dominant-baseline="central" fill="#3E2C1E" font-size="24"><tspan x="1632.0" y="39.8">Vaso de libaciones</tspan><tspan x="1632.0" y="68.1">de Gudea, con las</tspan><tspan x="1632.0" y="96.4">serpientes de</tspan><tspan x="1632.0" y="124.7">Ningishzida</tspan></text><text class="ia-r" text-anchor="end" dominant-baseline="central" fill="#3E2C1E" font-size="24"><tspan x="307.2" y="1183.6">Sello cilíndrico acadio</tspan><tspan x="307.2" y="1211.9">y su impresión: escena</tspan><tspan x="307.2" y="1240.2">de presentación</tspan></text></svg></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Objetos religiosos de Sumer</b>. A la izquierda, un orante como los de Tell Asmar, entre otros objetos de culto.<span class="ia-fu">Fuentes: Estatuas de Tell Asmar; figuras de fundación de Ur-Nammu; vaso de Gudea (Louvre); sellos acadios.</span><span class="ia-av">Reconstrucción generada con IA a partir de fuentes bien documentadas.</span></figcaption></figure>
+<h3 id="diez-hombres-y-dos-mujeres">Diez hombres y dos mujeres</h3>
+<p>Con los años se juntaron unas cuantas.</p>
+<p>Son diez hombres y dos mujeres. La más pequeña mide 21 centímetros y es de alabastro. La mayor llega a 72. Casi todos los hombres llevan melena partida en dos y barba con ondas. Uno va afeitado, y pudo ser sacerdote. <b>Uno está de rodillas.</b> Las mujeres llevan un manto que deja libre un hombro.</p>
+<p>Puestas en fila, contra la pared, debían de parecer una sala de espera.</p>
+<h3 id="di-a-mi-senor">Di a mi señor</h3>
+<p>Las doce de Tell Asmar no hablan. No llevan escrito quiénes son, y si algo hubo se ha perdido.</p>
+<p>Otras parecidas, de otras ciudades, sí llevan un texto en la espalda o en el hombro. Dicen el nombre de quien la ofreció y para quién: por mi vida, por la de mi mujer, por la de mis hijos. Alguna tiene nombre propio, y es una oración. Años más tarde, una estatua de <a href="#doc-gudea-de-lagash">Gudea</a> recibe instrucciones como un mensajero: <b>estatua, di a mi señor</b>.</p>
+<h3 id="un-hoyo-junto-al-altar">Un hoyo junto al altar</h3>
+<p>Un día, alguien las recogió todas.</p>
+<p>Abrió un hueco alargado en el suelo, junto al altar, y las colocó dentro, unas encima de otras, con cuidado. Lo tapó. Se construyó encima.</p>
+<p>¿Por qué? No hay ninguna nota. Se cree que el templo iba a renovarse y que ya no cabían. <b>Tirarlas no se podía, porque eran del dios.</b> Así que se quedaron en su casa, debajo.</p>
+<p>Tal vez sus dueños ya habían muerto. Ellas siguieron con las manos juntas, a oscuras, cuarenta y cinco siglos.</p>
+<h3 id="el-invierno-de-1934">El invierno de 1934</h3>
+<p>En 1929, la Universidad de Chicago empezó a trabajar en la zona. Dirigía <b>Henri Frankfort</b>, un holandés con muy buen ojo para el arte.</p>
+<p>Los tratantes de Bagdad vendían piezas que venían de allí, y él quería saber de dónde exactamente. En la campaña de 1933 a 1934, bajo el suelo del templo de Abu, apareció una cara. Y a su lado, otra.</p>
+<p>Fueron saliendo una detrás de otra, amontonadas en el hoyo y con los ojos abiertos.</p>
+<h3 id="el-reparto">El reparto</h3>
+<p>Entonces se repartía lo encontrado: una parte para el país y otra para quien excavaba. Las estatuas <b>se separaron</b>.</p>
+<p>La mayoría se quedó en Bagdad. Unas fueron a Chicago, y una a Nueva York. En abril de 2003, durante la guerra, el Museo de Irak fue saqueado y perdió miles de objetos. Hoy está abierto otra vez, y siete de las doce están en su sala sumeria.</p>
+<p>Llegan visitantes, se paran delante y casi todos hacen lo mismo. Las miran a los ojos.</p>
+</section>
+<section class="hoja" data-blk="III. Cómo son">
+<span class="hb">III. Cómo son</span>
+<h2 id="3-1-el-grupo">3.1 El grupo</h2>
+<table class="sm-tab"><thead><tr><th>Dato</th><th>Cifra</th></tr></thead><tbody><tr><td>Estatuas</td><td>12</td></tr><tr><td>Hombres</td><td>10</td></tr><tr><td>Mujeres</td><td>2</td></tr><tr><td>De yeso</td><td>8</td></tr><tr><td>De caliza</td><td>2</td></tr><tr><td>De alabastro</td><td>1, la más pequeña</td></tr><tr><td>De rodillas</td><td>1</td></tr></tbody></table>
+<p class="nota">Las cuentas de materiales suman once: las fuentes consultadas no aclaran el de la duodécima.</p>
+<h2 id="3-2-el-estilo">3.2 El estilo</h2>
+<p><b>En pocas palabras.</b> Formas de geometría y muy pocos detalles.</p>
+<p>Un cono para la falda, un triángulo para el pecho, un cilindro para la cabeza. Frankfort lo llamó estilo abstracto. En la misma región, algo después, se hicieron estatuas mucho más redondeadas y naturales. No es que no supieran. <b>Es que buscaban otra cosa.</b></p>
+<h2 id="3-3-estan-tambien-los-dioses">3.3 ¿Están también los dioses?</h2>
+<p><b>En pocas palabras.</b> Se pensó que sí. Hoy casi nadie lo cree.</p>
+<div class="box"><h4>Se discute</h4>
+<p><b>Frankfort</b> pensó que las dos figuras más grandes eran el dios Abu y su esposa. <b>Thorkild Jacobsen</b> vio al dios en la mayor, por su tamaño, sus pupilas y el águila tallada en la base.</p>
+<p><b>Muchos especialistas</b> creen hoy que todas son orantes. Ninguna lleva cuernos ni otro signo divino claro.</p>
+</div>
+</section>
+<section class="hoja" data-blk="IV. Para qué servían">
+<span class="hb">IV. Para qué servían</span>
+<h2 id="4-1-un-sustituto">4.1 Un sustituto</h2>
+<p><b>En pocas palabras.</b> Una persona de piedra que hacía turno de noche.</p>
+<p>En Mesopotamia, una imagen no era solo un dibujo de algo. Tenía parte de la persona o del dios. Por eso los enemigos rompían la nariz y los ojos a las estatuas de los reyes vencidos.</p>
+<h2 id="4-2-quien-podia-pagarlas">4.2 Quién podía pagarlas</h2>
+<p><b>En pocas palabras.</b> Gente acomodada, seguramente.</p>
+<p>La piedra y el escultor costaban dinero. En estatuas de otros lugares aparecen sacerdotes, escribas, mercaderes, un copero, mujeres de buena familia. Los pobres dejaban figuritas de barro.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de ellas">
+<span class="hb">V. Lo que queda de ellas</span>
+<h2 id="5-1-mito-y-realidad">5.1 Mito y realidad</h2>
+<ul><li><b>«Son retratos de extraterrestres.»</b> Los ojos grandes son una convención del arte de la época.</li><li><b>«Son los reyes de Eshnunna.»</b> No hay inscripciones que lo digan.</li><li><b>«Miran asombradas.»</b> Es lo que nos parece a nosotros. Para quien las hizo era atención.</li></ul>
+<h2 id="5-2-como-lo-sabemos">5.2 Cómo lo sabemos</h2>
+<p>Por la excavación, que se publicó con detalle en 1939, y por la comparación con estatuas que sí llevan texto.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que son doce y estaban juntas en un hoyo</td><td>Que representan a personas que rezan</td><td>Quiénes las encargaron</td></tr><tr><td>Que el templo era de Abu</td><td>Que las enterraron para dejar sitio</td><td>Si se hicieron todas a la vez</td></tr><tr><td>Que los ojos son de concha y piedra negra</td><td>Que el tamaño de los ojos indica devoción</td><td>Si la mayor es el dios</td></tr></tbody></table>
+<h2 id="5-3-donde-verlas-hoy">5.3 Dónde verlas hoy</h2>
+<ul><li><b>Museo de Irak, Bagdad:</b> la mayoría del grupo.</li><li><b>The Metropolitan Museum of Art, Nueva York:</b> un orante de pie de 29,5 centímetros.</li><li><b>Instituto para el Estudio de las Culturas Antiguas, Chicago:</b> otras figuras del conjunto.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Abu:</b> dios relacionado con la vegetación, venerado en Eshnunna.</li><li><b>Exvoto:</b> objeto ofrecido a un dios por una petición o en agradecimiento.</li><li><b>Alabastro:</b> piedra blanca y translúcida, fácil de tallar.</li><li><b>Orante:</b> figura que representa a alguien rezando.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-templos-y-zigurats-mesopotamicos">Templos y zigurats</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>The Metropolitan Museum of Art, <i>Standing Male Worshiper</i> (40.156), y Eaker, A. «Points of View: Standing Male Worshiper», 2026.</li><li>Wikipedia en inglés, «Tell Asmar Hoard», para el hallazgo, las medidas y las interpretaciones.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Frankfort, H. <i>Sculpture of the Third Millennium B.C. from Tell Asmar and Khafajah</i>, 1939.</li><li>Jacobsen, T. «God or Worshipper», 1989.</li></ul>
+</section>

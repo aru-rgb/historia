@@ -1,0 +1,175 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">«Desde el gran arriba puso su mente en el gran abajo.» Así empieza el viaje. Nadie había obligado a Inanna a bajar, y el poema no dice con claridad por qué lo hizo.</p>
+<p>Si nunca has oído hablar de él, basta con cuatro ideas:</p>
+<ul><li><b>Qué es.</b> Un <b>poema sumerio</b> de unos cuatrocientos versos.</li><li><b>De qué trata.</b> De una diosa que baja al mundo de los muertos, muere allí y consigue salir.</li><li><b>Quién sale.</b> <b><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a></b>, su hermana <b><a href="#doc-ereshkigal-y-el-inframundo-mesopotamico">Ereshkigal</a></b> y su marido <b><a href="#doc-dumuzi-tammuz-el-dios-que-muere">Dumuzi</a></b>.</li><li><b>Por qué importa.</b> Porque es uno de los primeros viajes al más allá que se escribieron, y todavía emociona.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Título moderno</dt><dd>El descenso de Inanna al mundo inferior</dd><dt>Lengua</dt><dd>Sumerio</dd><dt>Extensión</dt><dd>Unos 400 versos</dd><dt>Copias</dt><dd>Sobre todo escolares, de c. 1900 – 1600 a. C., muchas de Nippur</dd><dt>Autor</dt><dd>Desconocido</dd><dt>Protagonistas</dt><dd>Inanna, Ereshkigal, Ninshubur, Enki y Dumuzi</dd><dt>Versión posterior</dt><dd><i>El descenso de Ishtar</i>, en acadio y más breve</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 1900 – 1600 a. C.</b>Los aprendices de escriba copian el poema sumerio.</li><li><b>I milenio a. C.</b>Circula una versión más breve en acadio, <i>El descenso de Ishtar</i>.</li><li><b>Década de 1860</b>Aparece en Nínive la versión acadia.</li><li><b>1937 – 1963</b>Samuel Noah Kramer va recomponiendo el poema sumerio.</li><li><b>1942</b>Una tablilla de Yale enseña que Inanna no baja a rescatar a Dumuzi.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Hay muchos relatos de gente que baja al mundo de los muertos: Orfeo, Ulises, Dante. Casi todos van a buscar a alguien o a preguntar algo.</p>
+<p><b>Inanna no busca a nadie.</b> Es la reina del cielo y quiere ver qué hay abajo, o quiere quedárselo. Descubre lo que descubre todo el mundo: que en esa puerta no vale quién eres.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Este es el poema contado entero y en orden, sin quitar ninguna escena, y al final lo que pasó con las tablillas. Donde el texto está roto o se discute, se avisa.</p>
+<h3 id="poner-el-oido-en-la-tierra">Poner el oído en la tierra</h3>
+<p>En sumerio, la palabra «oído» sirve también para «mente». Inanna puso el oído en el gran abajo. Oyó algo, o se le ocurrió algo.</p>
+<p><b>Abandonó el cielo, abandonó la tierra, y bajó.</b> El poema va nombrando sus templos uno por uno. Dejó el de <a href="#doc-uruk">Uruk</a>, dejó el de Bad-tibira, dejó el de Zabalam, el de <a href="#doc-adab">Adab</a>, el de <a href="#doc-nippur">Nippur</a>, el de <a href="#doc-kish">Kish</a>, el de Acad. Es como ver apagarse las luces de una casa, habitación por habitación.</p>
+<h3 id="vestirse-para-abajo">Vestirse para abajo</h3>
+<p>Se arregló como para una guerra o para una boda. Cogió siete poderes y se los puso encima.</p>
+<p>El turbante. Un collar pequeño de lapislázuli. Dos cuentas ovaladas en el pecho. El vestido de reina. Un pectoral que se llamaba «ven, hombre, ven». Una pulsera de oro. En la mano, la vara y la cuerda de medir. Y se pintó los ojos con una pintura que se llamaba «que venga un hombre, que venga».</p>
+<p>No parece la ropa de alguien que va a un funeral.</p>
+<figure class="ia med" id="sumer-42" data-diseno="12 A · Religión · dioses" style="--ar:0.6667"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Inanna (Ishtar), diosa del amor y de la guerra"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-42-1600.webp" srcset="img/civ/sumer/sumer-42-640.webp 640w, img/civ/sumer/sumer-42-1600.webp 1280w" sizes="(max-width: 760px) 100vw, 480px" width="1280" height="1920" loading="lazy" decoding="async" alt="Inanna (Ishtar), diosa del amor y de la guerra. Inanna, diosa del amor y de la guerra."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Inanna (Ishtar), diosa del amor y de la guerra"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-42-1600.webp" width="1280" height="1920" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Inanna (Ishtar), diosa del amor y de la guerra</b>. Inanna con los atributos de su poder. El poema hace que los pierda uno a uno.<span class="ia-fu">Fuentes: Sello de Ishtar (Oriental Institute de Chicago).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="por-si-no-vuelvo">Por si no vuelvo</h3>
+<p>La acompañaba <b>Ninshubur</b>, su ministra y su amiga. Antes de separarse le dejó instrucciones.</p>
+<p>Si no vuelvo, llora por mí en las ruinas. Toca el tambor. Aráñate los ojos, ponte ropa de pobre. Después ve a ver a <b><a href="#doc-enlil-senor-del-viento">Enlil</a></b>. Si no quiere ayudarme, ve a ver a <b><a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a></b>, mi padre. Si no quiere ayudarme, ve a ver a <b><a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a></b>. Él sabe de la planta de la vida y del agua de la vida. Él no me dejará allí.</p>
+<p><b>Era valiente, pero había pensado el plan de rescate.</b> Y sabía de antemano cuál de los tres iba a funcionar.</p>
+<h3 id="el-portero">El portero</h3>
+<p>Golpeó la puerta con el puño y gritó que le abrieran.</p>
+<p>¿Quién eres?, preguntó <b>Neti</b>. Soy Inanna, voy hacia donde sale el sol. Si vas hacia donde sale el sol, contestó el portero, que no era tonto, ¿qué haces en la tierra de la que no se vuelve?</p>
+<p>Dijo que venía al entierro de <b>Gugalanna</b>, el marido de su hermana. A probar la cerveza del funeral.</p>
+<p>Neti le pidió que esperara y fue a avisar.</p>
+<h3 id="siete-puertas">Siete puertas</h3>
+<p>Ereshkigal se dio una palmada en el muslo y se mordió el labio. Pensó. Echa el cerrojo a las siete puertas, ordenó. Ábrelas después una por una, solo un poco. Y que en cada una deje algo.</p>
+<table class="sm-tab"><thead><tr><th>Puerta</th><th>Lo que le quitan</th></tr></thead><tbody><tr><td>Primera</td><td>El turbante</td></tr><tr><td>Segunda</td><td>Las cuentas de lapislázuli del cuello</td></tr><tr><td>Tercera</td><td>Las dos cuentas ovaladas del pecho</td></tr><tr><td>Cuarta</td><td>El pectoral</td></tr><tr><td>Quinta</td><td>El anillo de oro</td></tr><tr><td>Sexta</td><td>La vara y la cuerda de medir</td></tr><tr><td>Séptima</td><td>El vestido de reina</td></tr></tbody></table>
+<p>En cada puerta preguntó: ¿qué es esto? Y en cada puerta le contestaron lo mismo. <b>Calla, Inanna. Se ha cumplido una norma de aquí abajo. No abras la boca contra las normas de aquí abajo.</b></p>
+<p class="nota">Algunas traducciones y manuscritos cambian el orden de los objetos. Seguimos el de la edición de Oxford.</p>
+<h3 id="el-trono">El trono</h3>
+<p>Entró desnuda y agachada.</p>
+<p>Aun así, hizo levantarse a su hermana de la silla y se sentó ella.</p>
+<p>Los siete jueces, los <b><a href="#doc-los-anunnaki-el-panteon-mesopotamico">Anunna</a></b>, la miraron. Era la mirada de la muerte. Le hablaron con palabras de ira. Le gritaron la culpa. Y <b>la mujer se convirtió en un cadáver, y al cadáver lo colgaron de un gancho</b>.</p>
+<p>No hay más explicación. El poeta sigue como si nada.</p>
+<h3 id="tres-dias-y-tres-noches">Tres días y tres noches</h3>
+<p>Arriba, Ninshubur hizo lo que le habían dicho. Lloró en las ruinas, tocó el tambor y se vistió con un solo trapo, como una pobre.</p>
+<p>Fue a ver a Enlil. Padre Enlil, no dejes que maten a tu hija abajo. No dejes que tu plata buena se mezcle con el polvo, ni que tu lapislázuli se parta como una piedra cualquiera.</p>
+<p>Enlil se enfadó. Mi hija quiso el cielo y quiso también lo de abajo. <b>El que llega allí se queda allí.</b></p>
+<p>Nanna, el padre, contestó con las mismas palabras.</p>
+<h3 id="suciedad-debajo-de-las-unas">Suciedad debajo de las uñas</h3>
+<p>Enki dijo otra cosa. ¿Qué le ha pasado a mi hija? Me tiene preocupado.</p>
+<p>Se sacó un poco de suciedad de debajo de una uña y formó una criatura, el <b>kurgara</b>. Se sacó un poco de la otra y formó otra, la <b>galatura</b>. A una le dio la planta de la vida y a la otra, el agua.</p>
+<p>Id como moscas por las rendijas de las puertas. Ella estará en el suelo, quejándose. <b>Cuando diga «ay, mi corazón», decid «ay, tu corazón».</b> Os ofrecerá un río y no lo aceptéis. Os ofrecerá un campo y no lo aceptéis. Decid: danos ese trozo de carne que cuelga del gancho.</p>
+<h3 id="alguien-que-se-queja-contigo">Alguien que se queja contigo</h3>
+<p>Fue tal cual. La reina de los muertos estaba tumbada y gemía como una mujer de parto. No la tapaba ninguna manta.</p>
+<p>¡Ay, mi corazón! ¡Ay, tu corazón! ¡Ay, mi hígado! ¡Ay, tu hígado!</p>
+<p>Se quedó mirándolos. ¿Quiénes sois? Si sois dioses, os hablaré bien. Si sois personas, os daré un buen destino.</p>
+<p>Solo querían la carne del gancho. Echaron la planta, echaron el agua. <b>E Inanna se puso de pie.</b></p>
+<div class="box"><h4>Lo que abre la puerta</h4>
+<p>No es la fuerza ni la autoridad de los grandes dioses. Es que alguien acompañe a Ereshkigal en su dolor. Muchos lectores modernos consideran esta la escena más hermosa del poema.</p>
+</div>
+<h3 id="nadie-sale-gratis">Nadie sale gratis</h3>
+<p>Ya se iba. Los jueces la agarraron del brazo. ¿Quién ha salido nunca de aquí? Si Inanna quiere irse, que deje a alguien en su lugar.</p>
+<p>La acompañaron unos demonios, los <b>gala</b>, unos pequeños como cañas cortas y otros grandes como cañas de valla. No comen. No beben. No aceptan regalos. No saben lo que es el abrazo de una esposa. <b>Arrancan al niño de las rodillas de su padre.</b></p>
+<p>Subieron con ella a elegir.</p>
+<h3 id="esta-no-este-tampoco">Esta no. Este tampoco</h3>
+<p>En la puerta estaba Ninshubur, en el polvo, vestida con un trapo. Sigue tú, Inanna, dijeron los demonios. Nos llevamos a esta.</p>
+<p>No. Es la que me aconseja, la que no olvidó lo que le dije. Lloró por mí. Fue a pedir por mí. Me ha devuelto la vida. ¿Cómo voy a dárosla?</p>
+<p>En <a href="#doc-umma">Umma</a> estaba <b>Shara</b>, en el polvo. Este no: me canta, me arregla las uñas, me peina. En Bad-tibira estaba <b>Lulal</b>, en el polvo. Este no: va a mi derecha y a mi izquierda.</p>
+<h3 id="el-manzano-de-kulaba">El manzano de Kulaba</h3>
+<p>En el llano de <b>Kulaba</b>, en Uruk, había un manzano enorme. Debajo estaba Dumuzi, su marido.</p>
+<p><b>Llevaba una ropa magnífica y estaba sentado en un trono magnífico.</b></p>
+<p>Los demonios lo agarraron por las piernas. Le derramaron la leche. Se acabó el sonido de su flauta. Inanna lo miró, y era la mirada de la muerte, la misma que le habían echado a ella. Le habló con ira. Le gritó la culpa.</p>
+<p>¿Cuánto más queréis? Lleváoslo.</p>
+<h3 id="manos-de-serpiente">Manos de serpiente</h3>
+<p>Dumuzi lloró y levantó las manos hacia <b><a href="#doc-utu-shamash-dios-del-sol-y-la-justicia">Utu</a></b>, el sol. Soy tu cuñado. Hazme manos de serpiente y pies de serpiente, que se me resbalen de las manos.</p>
+<p>Utu aceptó sus lágrimas. Dumuzi se escurrió y huyó.</p>
+<p>No llegó lejos. Aquí el poema se rompe, y cómo lo atraparon se cuenta mejor en otro, el de <a href="#doc-dumuzi-tammuz-el-dios-que-muere">su sueño</a>.</p>
+<h3 id="lo-que-sabia-la-mosca">Lo que sabía la mosca</h3>
+<p>Entonces Inanna se dio cuenta de lo que había hecho. Lloró. Se arrancó mechones de pelo como quien arranca hierba. Las mujeres que estáis con vuestros maridos, ¿dónde está el mío?</p>
+<p>Una <b>mosca</b> se le acercó. Si te digo dónde está, ¿qué me das?</p>
+<p>Le dio las tabernas. Que la mosca viva para siempre donde se sirve cerveza. Explicado queda.</p>
+<h3 id="medio-ano">Medio año</h3>
+<p>Lo encontró, y dictó sentencia.</p>
+<p><b>Tú, medio año. Tu hermana, medio año.</b> El día que te llamen a ti, ese día te quedarás. El día que llamen a tu hermana, ese día saldrás.</p>
+<p>La hermana era <b>Geshtinanna</b>, y se había ofrecido. Así entregó Inanna a Dumuzi.</p>
+<p>El último verso no es para ella. <b>Santa Ereshkigal, qué dulce es alabarte.</b> Después de todo lo ocurrido, el poeta sabe ante quién hay que quedar bien.</p>
+<h3 id="la-diosa-en-pedazos">La diosa en pedazos</h3>
+<p>El poema se dejó de copiar, y las tablillas se rompieron. En el siglo XIX apareció en Nínive la versión acadia, más corta. Empieza igual, pero no aclara por qué muere Tammuz. Los estudiosos dieron por hecho que Ishtar bajaba a rescatarlo.</p>
+<p>La versión sumeria salió de Nippur hecha añicos, y los añicos acabaron en museos distintos. Un trozo de una tablilla estaba en Estambul y su otra mitad en Filadelfia. <b>Samuel Noah Kramer</b> pasó media vida juntándolos.</p>
+<p>En 1942 leyó una tablilla de Yale con el final. Inanna no rescataba a su marido. Lo entregaba. <b>Hubo que corregir los libros.</b></p>
+</section>
+<section class="hoja" data-blk="III. Entenderlo">
+<span class="hb">III. Entenderlo</span>
+<h2 id="3-1-por-que-baja">3.1 ¿Por qué baja?</h2>
+<p><b>En pocas palabras.</b> Dice que va a un funeral. Nadie la cree del todo.</p>
+<p>Puede ser una excusa. Enlil y Nanna piensan que quería quedarse también con el reino de su hermana, y sentarse en su silla no ayuda a desmentirlos.</p>
+<h2 id="3-2-de-que-habla">3.2 ¿De qué habla?</h2>
+<div class="box"><h4>Se discute: ¿de qué habla?</h4>
+<p><b>De las estaciones.</b> La ausencia de Dumuzi se ha relacionado con el verano seco, cuando no hay pasto. Encaja con otros textos y ritos de duelo.</p>
+<p><b>De Venus.</b> El planeta desaparece del cielo unos días y vuelve. Es una lectura posible.</p>
+<p><b>Del poder.</b> Inanna quiere también el reino de abajo y descubre un límite.</p>
+<p><b>No hay por qué elegir una sola</b>, y el poema no ofrece ninguna explicación.</p>
+</div>
+<h2 id="3-3-las-prendas">3.3 Las prendas</h2>
+<p><b>En pocas palabras.</b> Se queda sin poderes al mismo tiempo que se queda sin ropa.</p>
+<p>A los muertos se los enterraba con sus joyas. En el poema es al revés: abajo no se entra con nada.</p>
+<h2 id="3-4-la-version-acadia">3.4 La versión acadia</h2>
+<table class="sm-tab"><thead><tr><th>Qué se compara</th><th>Descenso de Inanna</th><th>Descenso de Ishtar</th></tr></thead><tbody><tr><td>Lengua</td><td>Sumerio</td><td>Acadio</td></tr><tr><td>Extensión</td><td>Unos 400 versos</td><td>Unos 140</td></tr><tr><td>Cómo llama a la puerta</td><td>Con malos modos</td><td>Amenaza con soltar a los muertos</td></tr><tr><td>Qué pasa arriba</td><td>No se cuenta</td><td>Nadie se quiere ni tiene hijos</td></tr><tr><td>Quién la salva</td><td>Dos criaturas de Enki</td><td>Una sola, creada por Ea</td></tr></tbody></table>
+</section>
+<section class="hoja" data-blk="IV. Lo que queda de él">
+<span class="hb">IV. Lo que queda de él</span>
+<h2 id="4-1-quien-lo-leia">4.1 Quién lo leía</h2>
+<p>La mayoría de las copias las hicieron aprendices de escriba. No se sabe si antes se cantó en una fiesta o un funeral.</p>
+<h2 id="4-2-mito-y-realidad">4.2 Mito y realidad</h2>
+<ul><li><b>«Inanna baja a rescatar a Dumuzi.»</b> Es al revés: lo entrega ella. La idea del rescate viene de comparaciones antiguas con otros mitos, hechas antes de conocerse el final sumerio.</li><li><b>«Se queda tres días muerta, como Jesús.»</b> El poema menciona tres días y tres noches de espera. El parecido no demuestra una relación.</li><li><b>«Es un viaje de crecimiento personal.»</b> Es una lectura moderna, muy popular desde los años ochenta. Los sumerios no lo explicaron así.</li></ul>
+<h2 id="4-3-como-lo-sabemos">4.3 Cómo lo sabemos</h2>
+<p>El texto se ha recompuesto uniendo decenas de tablillas y fragmentos repartidos entre varios museos. La edición de referencia que usamos es la de Oxford. Quedan lagunas, sobre todo hacia el final.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que Inanna muere y vuelve</td><td>Que quería mandar también abajo</td><td>Por qué baja</td></tr><tr><td>Que entrega a Dumuzi</td><td>Que tiene que ver con el verano o con Venus</td><td>Quién lo compuso y cuándo</td></tr><tr><td>Que lo copiaban los estudiantes</td><td>Que antes se recitó o se cantó</td><td>Dónde y para qué</td></tr></tbody></table>
+<h2 id="4-4-donde-verlo-hoy">4.4 Dónde verlo hoy</h2>
+<ul><li><b>Penn Museum, Filadelfia, y Museos Arqueológicos de Estambul:</b> tablillas de Nippur con partes del poema.</li><li><b>Museo Británico, Londres:</b> <i>El descenso de Ishtar</i>, de la biblioteca de Asurbanipal.</li></ul>
+</section>
+<section class="hoja" data-blk="V. Apéndices">
+<span class="hb">V. Apéndices</span>
+<h2 id="5-1-glosario">5.1 Glosario</h2>
+<ul><li><b><i>Galatura</i> y <i>kurgara</i>:</b> seres creados por Enki, relacionados con el personal de culto de Inanna.</li><li><b>Kulaba:</b> barrio sagrado de Uruk.</li><li><b>Ninshubur:</b> ministra y consejera de Inanna.</li></ul>
+<h2 id="5-2-para-seguir-leyendo">5.2 Para seguir leyendo</h2>
+<p><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a> · <a href="#doc-los-anunnaki-el-panteon-mesopotamico">Los Anunnaki</a> · <a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-nippur">Nippur</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="5-3-fuentes">5.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Inana’s Descent to the Nether World</i> (1.4.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Heffron, Y. «Inana/Ištar (goddess)», y la ficha «Ereškigal (goddess)». <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>Barrett, C. E. «Was Dust Their Food and Clay Their Bread?». <i>Journal of Ancient Near Eastern Religions</i> 7, 2007, pp. 7 – 65.</li><li>Wikipedia en inglés: «Descent of Inanna into the Underworld», para la historia del hallazgo y las diferencias con la versión acadia.</li></ul>
+</section>

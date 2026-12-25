@@ -1,9 +1,15 @@
-resumen: Ningal, la diosa de Ur, suplica por su ciudad ante los dioses que han decidido destruirla.
+resumen: Ningal, la diosa de Ur, suplica por su ciudad ante los dioses que han decidido destruirla: el lamento contado canto por canto, con lo que pasó de verdad.
 relacionados: religion-sumeria caida-de-ur ur nanna-sin-dios-de-la-luna enlil-senor-del-viento lamento-por-sumer-y-ur ibbi-sin
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada «El pueblo gime.» El verso vuelve una y otra vez, como un golpe de tambor. Este poema no cuenta quién ganó. Cuenta qué se siente al perder la casa.
+Si nunca has oído hablar de él, basta con cuatro ideas:
+- **Qué es.** Un **poema sumerio** de duelo, en once cantos.
+- **Por quién llora.** Por **[Ur](ur)**, la capital de Sumer, destruida en el 2004 a. C.
+- **Quién habla.** Sobre todo **Ningal**, la diosa de la ciudad, esposa de **[Nanna](nanna-sin-dios-de-la-luna)**, la luna.
+- **Por qué importa.** Porque es de los primeros textos que cuentan una guerra desde el lado de los que se han quedado sin nada.
+### Ficha rápida
 : Título moderno = *Lamento por la destrucción de Ur*
 : Lengua = Sumerio, con partes en *emesal*
 : Extensión = Más de 430 versos en 11 cantos
@@ -11,46 +17,124 @@ relacionados: religion-sumeria caida-de-ur ur nanna-sin-dios-de-la-luna enlil-se
 : Autor = Desconocido
 : Voz principal = Ningal, esposa de Nanna
 : Hecho recordado = La caída de Ur, 2004 a. C.
-## En pocas palabras
-Los dioses abandonan sus templos. Ningal ruega a An y a Enlil que perdonen a Ur, y ellos no cambian su palabra. Una tormenta lo barre todo. La diosa llora como una vecina que ha perdido su casa. El poema termina pidiendo que la ciudad vuelva a ser lo que era y que aquel día no regrese jamás.
-# El poema
-## Los establos vacíos
-Cada dios deja su «redil», y el viento entra en él. La lista empieza por Enlil en Nippur y recorre el país.
-## Una diosa que suplica
-Ningal cuenta que lo intentó. Lloró delante de An, se echó a los pies de Enlil: «Que mi ciudad no sea destruida». An no cambió su palabra. Enlil no le respondió que sí.
-## La tormenta
-Enlil llama a un viento que quema. No se nombra al ejército elamita como protagonista: el arma es la tormenta. Al amanecer, los muertos están en las puertas por las que antes se paseaba, y en las plazas donde se bailaba.
+### Línea del tiempo
+> 2004 a. C. = Los elamitas y sus aliados toman Ur.
+> Siglo XX a. C. = Los reyes de Isin reconstruyen la ciudad; se compone probablemente el poema.
+> c. 1900 – 1700 a. C. = Lo copian los estudiantes.
+> 1922 – 1934 = Leonard Woolley excava Ur.
+> 1940 = Samuel Noah Kramer publica el poema completo.
+## 1.2 Por qué importa
+Los reyes contaban las guerras así: conquisté, derribé, me llevé. Es una lista.
+Este poema se pone en el otro lado de la puerta. Hay una mujer en una casa que no es la suya, y alguien le pregunta cómo está. **Cuatro mil años después no hay que explicar nada.** Basta con haber visto un telediario.
+# II. La historia contada
+## La historia contada
+!entrada Este es el lamento contado entero y en orden, canto por canto. Al final se cuenta lo que se sabe de la caída y lo que vino después.
+### El establo vacío
+**Ha dejado su establo, y el viento entra en el redil.**
+El primer canto es una lista. **[Enlil](enlil-senor-del-viento)** ha dejado [Nippur](nippur). **[Ninlil](ninlil-esposa-de-enlil)** ha dejado su casa. **[Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra)** ha dejado [Uruk](uruk). **[Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria)** ha dejado [Eridu](eridu). Nanna ha dejado Ur, y Ningal ha dejado su cama.
+Después de cada nombre, lo mismo. El viento entra en el redil.
+Todavía no ha pasado nada. Todavía no hay un solo muerto. Ya se han ido todos, y se oye el aire. **Una ciudad sin sus dioses es un corral con la puerta abierta.**
+### Ciudad, tu lamento es amargo
+En el segundo canto alguien le habla a la ciudad como se habla a una persona.
+Oh, ciudad, tu nombre existe, pero tú estás destruida. Tu muralla se levantaba alta, y tu tierra ha muerto. Te han quitado el cordero como se lo quitan a una oveja. ¿Hasta cuándo va a llorar tu señor?
+Hay algo raro en decir el nombre de un sitio que ya no está. El poeta lo notó.
+### El tambor
+Entonces llega Ningal. Trae el tambor de los lamentos y se sienta a llorar delante de su marido, que es el dios de la ciudad.
+El día de la tormenta estaba escrito para mí, dice. **Se acostó sobre mí y lloré.** Temblaba por aquella noche y no podía escapar de ella. En mi cama no había descanso. Quise correr por mi ciudad como corre una vaca detrás de su ternero. Me quedé con las manos vacías.
+Mi casa era de adobe bueno. La han tumbado como una valla de huerto.
+### Que no se destruya mi ciudad
+El cuarto canto cuenta que lo intentó.
+Lo intentó **antes**. Cuando se enteró de lo que habían decidido, fue a ver a **[An](an-anu-dios-del-cielo)**. Lloró delante de él. Fue a ver a Enlil, y se puso a sus pies.
+**Que no se destruya mi ciudad, les dije. Que no se destruya Ur. Que no muera su gente.**
+An no cambió su palabra. Enlil no dijo «está bien, que así sea».
+Volvió a la asamblea cuando estaban todos sentados y sellando el acuerdo. Abrió los brazos y las piernas. Lo dijo otra vez. An no cambió su palabra. Enlil no dijo que sí.
+Pusieron el nombre de la ciudad en la lista. Y también el suyo.
+### El día de la tormenta
+Enlil llamó a la tormenta. **El pueblo gime.**
+Llamó al viento malo. El pueblo gime. Se lo encargó al guardián de las tormentas. El pueblo gime. Llamó al fuego para que ayudara. El pueblo gime.
+La tormenta era como el diluvio, y no se podía resistir. Aullaba arriba y rugía abajo. Por delante iba el fuego. A mediodía no se veía el sol. Por la noche no brillaron las estrellas. La gente respiraba polvo, y el polvo quemaba como tiestos calientes.
+Cubrió Ur como se cubre a alguien con una tela.
 !fig sumer-52
-## El destierro
-«Soy alguien cuya ciudad ha sido destruida», dice Ningal. Está en una casa extraña y habla de su pecho y su pelo como las mujeres en un funeral.
-## La súplica
-La voz del poeta pide a la diosa que vuelva como un buey a su establo. Al final se dirige a [Nanna](nanna-sin-dios-de-la-luna): que la ciudad restaurada brille ante él.
-# Entenderlo
-## Un género
+### Las puertas y las plazas
+Cuando la tormenta pasó, la ciudad era un montón de ruinas. El pueblo gime.
+**En las puertas altas por donde se paseaba había muertos. En las avenidas donde se hacían las fiestas había cabezas tiradas. En las plazas donde se bailaba estaban amontonados.** La sangre corría por las zanjas como el cobre fundido por el molde. Los cuerpos se deshacían como manteca al sol.
+Los que no tenían armas murieron de hambre. Al que se quedó en casa lo tapó el fuego. **La madre se marchó y dejó a la hija. El padre se marchó y dejó al hijo.** El poeta no los juzga. Dice que pasó.
+Solo un par de veces nombra a los enemigos, los de Shimashki y los de Elam, que rompieron el templo a golpe de pico. Lo demás lo hizo la tormenta.
+### Una casa que no es la mía
+Ningal salió volando como un pájaro asustado. Y ahora está **fuera de su ciudad, como si fuera una enemiga**.
+Mi campo está lleno de malas hierbas. Mi huerto es un desierto. Mis canales tienen barro. No tengo a nadie en el almacén. Mi plata se la han llevado los que no conocían la plata. Mis hijas y mis hijos van en barcos, con estandartes que no son los nuestros.
+Soy alguien que ha perdido su ciudad. **Soy alguien a quien ya no llaman señora.** En la casa donde vivo soy una extraña.
+Se arranca el pelo como si fueran juncos. Se golpea el pecho. Ay, mi ciudad. Ay, mi casa.
+### Vuelve
+Los que la escuchan le contestan en el octavo canto, y tampoco saben cómo consolarla.
+Señora, ¿cómo puedes estar viva? ¿Cómo aguantas? Tu casa es ya un sitio de llanto. No se hace la cerveza, no se cuece el pan. En tu tambor no suenan canciones. Ya no van los pescadores con la cesta del pescado.
+**Vuelve a tu ciudad como vuelve el buey a su establo, como vuelve la oveja a su redil, como vuelve un niño pequeño a su cuarto.** Que An diga basta. Que Enlil te fije un destino bueno.
+### Que cierren la puerta
+Los cantos nueve y diez son cortos y van contra la tormenta.
+No conoce a la madre. No conoce al padre. No conoce a la esposa ni al hijo. No conoce al amigo.
+**Que aquel día no vuelva a su sitio.** Que se le cierre la puerta, como se cierra por la noche la de la ciudad. Que se cuelgue su cuenta de un clavo, fuera de la casa de Enlil, y que nadie la lea.
+### Un poco de luz
+El último canto mira muy lejos. Desde los días antiguos, Nanna, hasta los días que vendrán.
+Los que te rezan te traen sus lágrimas. Perdona a quien haya fallado. Tú que ves dentro de los corazones, que el corazón de tu gente te parezca limpio.
+**Tu ciudad restaurada te alabará.**
+Está en futuro. Pero es el último verso, y los que lo cantaban ya estaban poniendo ladrillos.
+### Lo que pasó
+La caída de Ur fue real, y la contamos en [su propio documento](caida-de-ur).
+Hacía años que el reino se deshacía. El grano llegó a costar entre quince y sesenta veces más, según los cálculos. El general de [Isin](isin) se había hecho independiente. En el 2004 a. C., los elamitas y la gente de Shimashki tomaron la ciudad, dejaron una guarnición y se llevaron encadenado a [Ibbi-Sin](ibbi-sin), el último rey.
+**De nada de esto habla el poema.** No hay rey, no hay precios, no hay generales. No hay culpables, y Ningal no pregunta qué habíamos hecho.
+### Y Ur volvió
+Los reyes de Isin echaron a la guarnición, reconstruyeron los templos y trajeron de vuelta la estatua de Nanna.
+La ciudad siguió viva unos mil quinientos años. Se acabó del todo cuando el río se alejó, y eso no lo cantó nadie. En 1922 llegó **Leonard Woolley**, y encontró en los templos restos de aquel saqueo: quemaduras, estatuas rotas y suelos nuevos encima.
+Las tablillas del lamento estaban en las casas de al lado. Eran deberes de colegio.
+# III. Entenderlo
+## 3.1 Los once cantos
+| Canto | Qué cuenta |
+| 1 | Los dioses se van |
+| 2 | Le hablan a la ciudad |
+| 3 – 4 | Ningal llora y recuerda que suplicó |
+| 5 – 6 | La tormenta y la destrucción |
+| 7 | El destierro de Ningal |
+| 8 | Le piden que vuelva |
+| 9 – 10 | Que la tormenta no se repita |
+| 11 | Oración a Nanna |
+## 3.2 Un género
+**En pocas palabras.** Hubo varios lamentos por ciudades, y se escribieron en la misma época.
 Se conservan varios lamentos por ciudades: Ur, Sumer y Ur, Nippur, Eridu y Uruk. Se escribieron cuando los reyes de Isin querían presentarse como quienes reconstruían el país.
 !caja Se discute: ¿para qué servían?
 Una explicación los une a la reparación de los templos: antes de tocar los muros sagrados había que calmar al dios con lágrimas. **Encaja con cantos rituales posteriores**, pero ningún texto dice que este poema se recitara así.
 !fin
 !fig sumer-76
 !nota En la escena, los cantores usan una lira con cabeza de toro. Los textos hablan de un instrumento llamado *balag*, y se discute si era de cuerda o un tambor.
-## Historia y poesía
-La caída fue real. Se cuenta en [Caída de Ur](caida-de-ur). El poema no da causas políticas ni culpa a los habitantes. Los dioses han decidido y nadie sabe por qué.
-# Cierre
-## Mito y realidad
+## 3.3 Por qué una diosa
+**En pocas palabras.** Porque llorar en público era cosa de mujeres y de cantores.
+Una parte está en ***emesal***, la variedad del sumerio que hablan las diosas en los poemas. Ningal hace lo que hacían las viudas de verdad. No puede cambiar nada, y lo dice. Eso la acerca más que cualquier milagro.
+## 3.4 Historia y poesía
+**En pocas palabras.** No busca culpables.
+El poema no da causas políticas ni culpa a los habitantes. Los dioses han decidido y nadie sabe por qué.
+# IV. Lo que queda de él
+## 4.1 Lo que vino después
+Se siguieron cantando lamentos en los templos durante casi dos mil años. En la Biblia, el libro de las **Lamentaciones** llora por Jerusalén, destruida hacia el 587 a. C. Allí también la ciudad es una mujer sola, y también se preguntan hasta cuándo. Hay quien ve una herencia directa. Otros piensan que a dos ciudades destruidas les salen las mismas palabras.
+## 4.2 Mito y realidad
 - **«Ur no volvió a levantarse.»** Se recuperó en pocas décadas y siguió habitada unos mil quinientos años más.
 - **«Lo escribió un testigo.»** Es posible que viviera cerca de los hechos, pero no hay forma de saberlo.
-## Lo que no sabemos
-- Quién lo compuso.
-- Con qué música se cantaba. Los cantos llevan indicaciones que no sabemos interpretar.
-## Dónde verlo hoy
+## 4.3 Cómo lo sabemos
+Por unas cien tablillas y fragmentos, casi todos de escuelas de Nippur y Ur.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que Ur cayó en el 2004 a. C. | Que se compuso bajo los reyes de Isin | Quién lo compuso |
+| Que el poema tiene once cantos | Que se cantaba al reparar los templos | Con qué música se cantaba |
+| Que la ciudad se recuperó | Que influyó en lamentos posteriores | Si influyó en la Biblia |
+## 4.4 Dónde verlo hoy
 - **Penn Museum, Filadelfia, Museos Arqueológicos de Estambul y Museo del Louvre:** tablillas del poema.
-## Glosario
+# V. Apéndices
+## 5.1 Glosario
 - ***Emesal*:** variedad del sumerio usada en lamentos y en boca de diosas.
 - ***Kirugu*:** cada una de las partes de un lamento.
 - **Ningal:** esposa de Nanna y señora de Ur.
-## Documentos relacionados
+- **Guarnición:** soldados que se quedan a vigilar una plaza.
+## 5.2 Para seguir leyendo
 [Caída de Ur](caida-de-ur) · [Lamento por Sumer y Ur](lamento-por-sumer-y-ur) · [Nanna](nanna-sin-dios-de-la-luna) · [Ur](ur) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 5.3 Fuentes
 **Consultadas para este documento**
 - *Lamento por Urim* (2.2.2). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 - Stone, A. «Enlil/Ellil (god)» y «Nanna/Suen/Sin (god)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.

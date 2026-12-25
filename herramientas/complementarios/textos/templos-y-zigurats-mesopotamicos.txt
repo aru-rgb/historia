@@ -1,18 +1,22 @@
-resumen: De una habitación de tres metros en Eridu a la gran torre de Ur: cómo se construía y para qué servía la casa de un dios.
+resumen: De una habitación de tres metros en Eridu a la torre de Babilonia: cómo creció la casa de los dioses, cómo se construía, quién trabajaba dentro y para qué servía un zigurat.
 relacionados: religion-sumeria construccion-del-zigurat-de-ur templo-de-eridu-templos-superpuestos ekur-el-templo-de-enlil-en-nippur eanna-el-recinto-sagrado-de-uruk ur-nammu gudea-de-lagash esagila-el-templo-de-marduk
 ---
-# Apertura
-## Ficha rápida
-!entrada Empezó siendo un cuarto de adobe con una hornacina y una mesa para las ofrendas. Tres mil años después era una montaña de ladrillo que se veía desde un día de camino. Entre una cosa y otra hay una sola idea: el dios necesita una casa.
+# I. Introducción
+## 1.1 De un vistazo
+!entrada Empezó siendo un cuarto de adobe con un hueco en la pared y una mesa para las ofrendas. Tres mil años después era una montaña de ladrillo que se veía desde muy lejos. Entre una cosa y otra hay una sola idea: el dios necesita una casa.
+Si nunca has oído hablar de ellos, basta con cuatro ideas:
+- **Qué era un templo.** La **vivienda** de un dios, con dormitorio, cocina y criados.
+- **Qué era un zigurat.** Una **torre maciza de terrazas** que levantaba un santuario hacia el cielo.
+- **Dónde estaban.** En todas las ciudades de Mesopotamia, el actual Irak, y algunos en Irán.
+- **Por qué importan.** Porque son los primeros grandes edificios del mundo, y porque la ciudad entera se organizó alrededor.
+### Ficha rápida
 : Nombre sumerio = *E*, «casa»; el zigurat, *unir*
 : Periodo = Templos desde el VI milenio a. C.; zigurats plenamente formados desde c. 2100 a. C.
 : Materiales = Adobe por dentro, ladrillo cocido y betún por fuera, cañas y madera
 : Partes = Santuario, patio, almacenes, cocinas, talleres y archivo
 : Mejor conservado = Zigurat de Ur
 : Últimos = Época babilónica tardía, hacia el siglo VI a. C.
-## En pocas palabras
-El templo mesopotámico era la vivienda de un dios y, a la vez, una gran casa con tierras, trabajadores y cuentas. El zigurat era una torre maciza de terrazas que levantaba un santuario hacia el cielo. No era una tumba ni tenía cámaras secretas. Los dos crecieron juntos, a fuerza de construir sobre lo antiguo.
-## Línea del tiempo
+### Línea del tiempo
 > VI milenio a. C. = Pequeño edificio con hornacina en Eridu.
 > c. 4000 – 3300 a. C. = Terrazas cada vez más altas; Templo Blanco de Uruk.
 > c. 2600 a. C. = Templos en recintos ovales, como el de Jafaya.
@@ -20,57 +24,120 @@ El templo mesopotámico era la vivienda de un dios y, a la vez, una gran casa co
 > c. 2100 a. C. = Ur-Nammu levanta zigurats en Ur, Eridu, Uruk y Nippur.
 > Siglos XIV – XIII a. C. = Zigurats de Dur-Kurigalzu y Chogha Zanbil.
 > Siglo VI a. C. = Torre de Babilonia, el Etemenanki.
-# De la habitación a la montaña
-## Construir encima
-Cuando un templo envejecía no se abandonaba el lugar. Se nivelaba y se construía sobre los restos. En [Eridu](eridu) se contaron más de quince niveles. Cada obra dejaba el suelo un poco más alto, hasta que la altura se convirtió en parte del diseño.
+## 1.2 Por qué importa
+Cuando entras en una catedral o en una mezquita, entras en un sitio hecho para que se reúna la gente. **Un templo sumerio era otra cosa. Era una casa particular.** El dueño vivía dentro, comía, dormía, recibía visitas y se enfadaba.
+Entender eso lo explica casi todo: las cocinas, los almacenes, los pastores, las cuentas. Y por qué la mayoría de la gente no pasaba de la puerta.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de los templos y los zigurats contada entera y en orden: cuatro mil años, desde el primer cuarto de adobe hasta la torre que salió en la Biblia.
+### Tres metros por tres
+Hacia el 5400 a. C., en **[Eridu](eridu)**, junto a una laguna, alguien hizo un cuarto de adobe. Medía poco más que un dormitorio de hoy.
+Tenía un hueco en la pared y, delante, un pedestal con señales de fuego. Ninguna de las dos cosas servía para vivir.
+Eso es todo. **De ahí sale el resto.**
 !fig sumer-05
-## La torre
-Con Ur-Nammu la plataforma se convierte en una torre de varias terrazas, con escaleras monumentales. Era maciza: un núcleo de adobe, un forro de ladrillo cocido, capas de cañas que repartían la carga y agujeros para que saliera la humedad.
-!fig sumer-45
-!nota Casi ninguna reconstrucción de la parte alta es segura. En Ur no se conservan los pisos superiores.
-# Cómo se construía
-## Un trabajo sagrado
+### Encima, siempre encima
+El adobe dura unas décadas. Cuando el cuarto se estropeó, no buscaron otro sitio. Lo rellenaron, lo aplanaron y construyeron el siguiente encima, un poco más grande.
+Y otra vez. Y otra. En Eridu se han contado más de quince.
+Cambiaron las modas, los pueblos y seguramente el idioma. El lugar no cambió. **El suelo era lo sagrado.** Y con cada obra quedaba un palmo más alto.
+### La altura se vuelve una idea
+Durante mucho tiempo estar en alto fue una consecuencia. Hacia el 3500 a. C. se convirtió en un propósito.
+En **[Uruk](uruk)**, el **Templo Blanco** se puso sobre una terraza de unos trece metros, hecha a propósito, con las paredes inclinadas. Lo encalaron. Desde el campo, con sol, tuvo que hacer daño a los ojos.
+En la otra punta de la ciudad, el [Eanna](eanna-el-recinto-sagrado-de-uruk) crecía hacia los lados.
+### El templo con muralla
+Hacia el 2600 a. C., las ciudades se peleaban y los templos eran ricos. En Jafaya, el recinto se rodeó de dos muros ovalados.
+Antes de poner la primera piedra vaciaron todo el terreno y lo rellenaron con **arena limpia**, traída de fuera. Los excavadores bajaron siete metros y no llegaron al fondo, porque antes salió agua. No se iba a ver nunca. Pero el dios no podía vivir sobre basura.
+### El templo que se soñó
+Hacia el 2120 a. C., **[Gudea](gudea-de-lagash)**, gobernante de Lagash, dejó escrito cómo se hacía. Es el único diario de obra que tenemos, y está en verso.
+Primero, el permiso. El dios se lo pidió en sueños, y hubo que preguntar qué quería decir el sueño. Después, limpiar: barrer la ciudad, quemar plantas olorosas, parar los pleitos. Después, el **primer ladrillo**. Gudea echó el barro en el molde, lo sacó al sol y salió perfecto. Lo llevó en la cabeza como quien lleva una corona.
+Luego, el plano, con cuerda y estacas. Y luego los viajes: cedro del Líbano, piedra negra de Omán, cobre, oro.
 !fig sumer-46
-Los cilindros de [Gudea](gudea-de-lagash) describen el proceso: pedir permiso al dios, purificar el terreno, moldear el primer ladrillo, trazar el plano, traer cedros y piedra. Bajo los muros se enterraban figuras y tablillas con el nombre del rey, para que el dios y los reyes futuros supieran quién había construido.
+### La torre
+Una generación más tarde, **[Ur-Nammu](ur-nammu)** juntó todo lo aprendido. Hizo una terraza, y sobre la terraza otra, y sobre esa otra más. Le puso tres escaleras enormes que se encuentran a media altura.
+Es el **zigurat de [Ur](ur)**, y tiene [su propio documento](construccion-del-zigurat-de-ur). Mide unos 64 metros por 45. No hizo uno, hizo cuatro: en Ur, en Eridu, en Uruk y en [Nippur](nippur). Eran la firma de un país nuevo.
+Por dentro no hay nada. Es adobe y más adobe, con capas de cañas para que no se abra y agujeros para que salga la humedad. Por fuera, ladrillo cocido pegado con asfalto.
+!fig sumer-45
+### Los que copiaron la idea
+La torre gustó. Durante mil quinientos años, quien quería una capital seria se construía una.
+Los reyes casitas la pusieron en **Dur-Kurigalzu**, junto a Bagdad, hacia el 1400 a. C. Los reyes de Elam, en Irán, hicieron en **Chogha Zanbil** una de más de cien metros de lado, hacia el 1250 a. C. Los asirios pegaron las suyas a los templos.
+### La de Babilonia
+La más famosa se llamaba **Etemenanki**, «casa del fundamento del cielo y la tierra». Era de Marduk, el dios de Babilonia.
+No se sabe quién la empezó. El rey asirio **Senaquerib** arrasó la ciudad en el 689 a. C. Los reyes **Nabopolasar** y **Nabucodonosor II** la levantaron otra vez, y contaron que habían llamado a gente de todos los países.
+Tenía noventa metros de lado. Una tablilla dice que tenía también noventa de alto. Muchos especialistas creen que era bastante menos, quizá unos sesenta.
+Allí llegaban cautivos de muchos lugares, y también de Jerusalén. Vieron una torre que quería tocar el cielo, en una ciudad donde se oían todos los idiomas. **Es muy probable que la torre de Babel sea esa.**
+### El rey que la derribó para arreglarla
+En el siglo V a. C., el griego **Heródoto** la describió con ocho pisos. Arriba, dijo, había una cama grande, una mesa de oro y ninguna estatua. Seguramente se lo contaron.
+Cuando **Alejandro Magno** entró en Babilonia, en el 331 a. C., la torre estaba medio en ruinas. Mandó arreglarla. Volvió ocho años después, no se había hecho nada, y mandó quitar los escombros para empezar de cero. Murió ese mismo año.
+Quedó el hueco. Hoy es una charca cuadrada. **La torre más famosa del mundo es un agujero con agua.**
+### Lo que quedó en pie
+Los últimos templos se fueron cerrando en los primeros siglos de nuestra era. La gente se llevó el ladrillo cocido para sus casas. El adobe, sin forro, volvió a ser barro.
+El de Ur se salvó en parte, por ser tan macizo. En el siglo VI a. C. el rey **Nabonido** lo había restaurado, y en los años ochenta del siglo XX se rehizo la fachada de abajo y la escalera. En la guerra de 1991 recibió cientos de balazos.
+Sigue ahí. Se puede subir.
+# III. Cómo se construía
+## 3.1 Los materiales
+**En pocas palabras.** Barro, barro cocido, cañas y asfalto.
+| Material | Para qué | De dónde venía |
+| Adobe | El relleno, millones de piezas | De allí mismo |
+| Ladrillo cocido | El forro exterior | De allí, pero gastaba mucha leña |
+| Betún | Pegar e impermeabilizar | De Hit, río arriba |
+| Cañas | Repartir el peso | De las marismas |
+| Cedro | Vigas y puertas | Del Líbano |
+## 3.2 El depósito de fundación
+**En pocas palabras.** Una cápsula del tiempo bajo las esquinas.
+Bajo los muros se enterraban figuras y tablillas con el nombre del rey, para que el dios y los reyes futuros supieran quién había construido. Funcionó. Nosotros lo sabemos.
 !fig sumer-43
-# Qué ocurría dentro
-## La casa
-En la sala más interior estaba la estatua. Solo entraba parte del personal. En los patios había más gente: quien traía ofrendas, quien molía, quien tejía, quien apuntaba. La mayor parte de la población veía al dios cuando salía en procesión.
-## Una gran casa
+# IV. Qué pasaba dentro
+## 4.1 La jornada de un dios
+**En pocas palabras.** Levantarse, vestirse, comer, oír música y dormir.
+En la sala más interior estaba la **estatua**. Había pasado por un ritual en el que se le «abría la boca», y desde entonces era el dios. Se la vestía. Se le servía la mesa con música. Después se corría una cortina, porque nadie mira comer a un señor.
+Solo entraba una parte del personal. La mayoría de la población lo veía cuando salía en procesión.
+## 4.2 Una gran casa
+**En pocas palabras.** Era también una empresa.
 Los templos tenían campos, barcos, rebaños y talleres. Pagaban con raciones de cebada, aceite y lana.
 !caja Una teoría que se abandonó
 Entre 1920 y 1931, Anna Schneider y Anton Deimel defendieron que el templo era dueño de toda la tierra en las ciudades sumerias. Los archivos de Girsu fueron la base. **Más tarde se vio** que esos archivos hablan de una sola gran casa y que existían también tierras de palacio y de familias.
 !fin
-# Para qué servía un zigurat
+# V. Para qué servía un zigurat
+## 5.1 Las cuatro respuestas
+**En pocas palabras.** Nadie lo dejó escrito, así que se discute.
 !caja Se discute
 **Acercar al dios.** Era la base de un santuario y un camino entre el cielo y la tierra. Los nombres antiguos van en esa dirección: el de Nippur se llamaba «vínculo del cielo y la tierra».
 **Una montaña.** Podía recordar las montañas, lugar de dioses. El Ekur se llamaba así.
 **Mostrar poder.** Se veía desde muy lejos y llevaba el nombre del rey en cada ladrillo.
 **Observar los astros.** Es posible, pero no hay prueba segura para época sumeria.
 !fin
-# Cierre
-## Mito y realidad
+## 5.2 Lo que seguro que no era
 - **«Son las pirámides de Mesopotamia.»** Una pirámide egipcia es una tumba. Un zigurat no contiene ninguna.
 - **«La torre de Babel es una invención.»** El relato bíblico no es una crónica, pero la torre de Babilonia existió y debió de inspirarlo.
-## Lo que no sabemos
-- Cómo era el santuario de arriba.
-- Qué ceremonias se hacían en él y quién subía.
-## Dónde verlo hoy
+- **«Lo hicieron esclavos a latigazos.»** Las cuentas hablan de cuadrillas a las que se pagaba en cebada y cerveza. Era trabajo obligatorio en parte, y muy duro.
+- **«Dentro hay cámaras secretas.»** Se han excavado túneles en varios. Hay adobe.
+# VI. Lo que queda
+## 6.1 Cómo lo sabemos
+Por las excavaciones, por ladrillos con sello, por los cilindros de Gudea y por los archivos de los templos.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que el templo era la casa del dios | Que arriba del zigurat había un santuario | Cómo era el santuario de arriba |
+| Que los zigurats son macizos | Que recordaban una montaña o una escalera | Qué ceremonias se hacían en él y quién subía |
+| Que la torre de Babilonia existió | Que inspiró la torre de Babel | Cuánto medía de alto |
+!nota Casi ninguna reconstrucción de la parte alta es segura. En Ur no se conservan los pisos superiores.
+## 6.2 Dónde verlo hoy
 - **Ur, Irak:** el mejor ejemplo, con la parte baja restaurada en el siglo XX.
 - **Chogha Zanbil, Irán:** gran zigurat elamita, Patrimonio Mundial.
 - **Dur-Kurigalzu, cerca de Bagdad:** el núcleo de un zigurat casita.
-## Glosario
+# VII. Apéndices
+## 7.1 Glosario
 - **Betún:** asfalto natural usado para impermeabilizar.
 - **Depósito de fundación:** objetos enterrados bajo un edificio al empezarlo.
 - **Hornacina:** hueco en la pared para una imagen.
-## Documentos relacionados
+- **Zigurat:** del acadio *ziqqurratu*, «lo que está en alto».
+## 7.2 Para seguir leyendo
 [Zigurat de Ur](construccion-del-zigurat-de-ur) · [Ekur](ekur-el-templo-de-enlil-en-nippur) · [Eanna](eanna-el-recinto-sagrado-de-uruk) · [Eridu](eridu) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 7.3 Fuentes
 **Consultadas para este documento**
 - «Ur: The Ziggurat». *Heilbrunn Timeline of Art History*. The Metropolitan Museum of Art, 2002.
 - Spar, I. «Mesopotamian Deities». *Heilbrunn Timeline of Art History*. The Metropolitan Museum of Art, 2009.
 - *La construcción del templo de Ningirsu* (2.1.7). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 - Sallaberger, W. «The Cupbearer and the Cult-Priest in the Temple». *Journal of Ancient Near Eastern Religions* 19, 2019, pp. 90 – 111.
 - Documento general de la civilización sumeria de HISTORIA y las obras que cita.
+- Wikipedia en inglés: «Ziggurat», «Etemenanki», «Ziggurat of Ur», «Khafajah» y «Uruk», para medidas y restauraciones.
 **Citadas a través de las anteriores**
 - George, A. R. *House Most High: The Temples of Ancient Mesopotamia*, 1993.

@@ -1,9 +1,15 @@
-resumen: De las fichas y los sellos a las primeras tablillas de Uruk: cómo una cuenta se convirtió en escritura.
+resumen: De las fichas y los sellos a las primeras tablillas de Uruk, y de allí a los poemas: cómo una cuenta de almacén se convirtió en escritura, cómo se olvidó y cómo se volvió a leer.
 relacionados: sumer uruk expansion-de-uruk enmerkar escuelas-de-escribas-edubba nisaba-diosa-de-la-escritura
 ---
-# Apertura
-## La invención de un vistazo
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Nadie se sentó un día a inventar la escritura. Alguien, en un almacén, necesitaba recordar cuántas ovejas, cuánta cerveza y de quién. Los primeros textos del mundo no cuentan una historia: son recibos.
+Para entenderlo basta con cuatro ideas:
+- **Dónde.** En **[Uruk](uruk)**, la mayor ciudad de su tiempo, en el sur del actual Irak.
+- **Cuándo.** Hacia el 3350 – 3200 a. C. aparecen las primeras tablillas con signos. Para escribir frases enteras harían falta más de cinco siglos.
+- **Qué pasó.** Unos administradores sin nombre empezaron a apuntar en barro cantidades y cosas. Poco a poco, los signos aprendieron a representar sonidos, y con ellos se pudo escribir todo.
+- **Por qué importa.** Porque hasta entonces lo que alguien sabía se moría con él.
+### Ficha rápida
 : Fecha = c. 3350 – 3200 a. C. para las primeras tablillas con signos
 : Lugar = Uruk, en el sur del actual Irak
 : Quién = Administradores anónimos de las grandes instituciones
@@ -12,95 +18,172 @@ relacionados: sumer uruk expansion-de-uruk enmerkar escuelas-de-escribas-edubba 
 : Cantidad = Unas 5.000 tablillas de las dos primeras fases, la gran mayoría de Uruk
 : Lengua = Desconocida. Muchos piensan en el sumerio, pero no está demostrado
 : Resultado = El cuneiforme, usado durante más de tres mil años
-## En pocas palabras
-Durante milenios, en Oriente Próximo se llevaron cuentas con pequeñas fichas de arcilla y se marcaron los cierres con sellos. En el IV milenio, la vida de ciudades como Uruk se volvió demasiado grande para la memoria. Primero se apuntaron cantidades. Después, junto a las cantidades, signos que decían de qué se trataba. Tardaron siglos en registrar frases enteras. Cuando lo lograron, la escritura dejó de ser una herramienta de almacén y pudo guardar leyes, cartas y poemas.
-## Línea del tiempo
+### Paso a paso
 > Desde el VIII milenio a. C. = Fichas de arcilla en muchos poblados de Oriente Próximo.
 > c. 3700 a. C. = Aparecen los sellos cilíndricos.
 > c. 3500 a. C. = Bolas de arcilla selladas y tablillas con solo números.
 > c. 3350 – 3200 a. C. = Primeras tablillas con signos (fase Uruk IV).
 > c. 3200 – 3000 a. C. = Signos más abstractos; la escritura llega a otras ciudades (fase Uruk III).
-> c. 2700 a. C. = Textos de Ur con signos que marcan sonidos.
+> c. 2800 – 2700 a. C. = Textos de Ur con signos que marcan sonidos.
 > c. 2600 a. C. = Literatura y contratos en Shuruppak y Abu Salabikh.
-> Siglo I d. C. = Últimos textos cuneiformes conocidos.
-# Antes
-## Un mundo que ya contaba
-Antes de escribir hubo otras formas de guardar información.
-- **Fichas.** Conos, esferas y discos de arcilla que representaban cantidades.
-- **Sellos.** Su dibujo, impreso en el barro de un cierre, indicaba qué persona u oficina respondía de él.
-- **Bolas huecas,** llamadas bullas. Contenían fichas y llevaban la superficie cubierta de sellos.
-- **Tablillas numéricas.** Placas de arcilla con marcas de cantidad y, a menudo, un sello. Sin palabras.
-## Las causas
-La ciudad de [Uruk](uruk) reunía a miles de personas que trabajaban a cambio de raciones. Había que saber qué entraba, qué salía y quién respondía. La memoria y la confianza funcionan en una aldea. En una institución con cientos de trabajadores no bastan.
-!caja Se discute: ¿nació la escritura de las fichas?
-**La propuesta.** Denise Schmandt-Besserat defendió que las fichas se imprimieron en la arcilla y que esas huellas se convirtieron en signos.
-**Lo aceptado.** La contabilidad existía antes que la escritura, y los signos de los números tienen que ver con ella.
-**Lo discutido.** Que cada ficha compleja corresponda a un signo concreto. Muchos especialistas no lo ven probado.
-**Una pista reciente.** En 2024, Kathryn Kelley, Mattia Cartolano y Silvia Ferrara compararon dibujos de sellos anteriores a la escritura con signos de las tablillas. Encontraron coincidencias convincentes en motivos de telas y vasijas. Proponen que los sellos fueron otra de las fuentes, no la única.
-!fin
-## Cómo lo sabemos
-Casi todas las tablillas más antiguas proceden del recinto de Eanna, en Uruk. Hay un problema: no estaban en su sitio. Se habían tirado y servían de relleno bajo edificios posteriores. Por eso sabemos bien qué dicen, pero no en qué despacho se escribieron, y su fecha exacta es insegura.
-Fueron publicadas a partir de 1936 por Adam Falkenstein, y estudiadas a fondo por Hans Nissen, Peter Damerow y Robert Englund.
-# Protagonistas
-## Los que apuntaban
-No conocemos a ningún inventor. Tampoco un escriba primitivo con nombre seguro. En algunas tablillas aparecen dos signos que se leen **Kushim**, junto a grandes cantidades de cebada. Durante años se ha contado que es el primer nombre propio de la historia. Puede serlo. También puede ser el título de un cargo o el nombre de una oficina.
-## Los materiales
+> 79/80 d. C. = Última tablilla cuneiforme con fecha segura, también de Uruk.
+> 1857 = Cuatro estudiosos demuestran que se puede volver a leer.
+> 1928 = Empiezan en Uruk las excavaciones que sacan a la luz las tablillas más antiguas.
+## 1.2 Por qué importa
+Todo lo que se cuenta en estos documentos depende de este hecho. Sin él no habría reyes con nombre, ni leyes, ni cartas de amor, ni facturas sin pagar. Tendríamos muros y vasijas, y nadie que hablara.
+**La escritura separó las palabras de quien las dice.** Un mensaje podía viajar sin mensajero y durar más que su autor. Es fácil no darse cuenta de lo raro que es. Ahora mismo lees a alguien que no está.
+Y empezó con la cosa menos poética del mundo. No fue un sabio, ni un rey, ni un enamorado. Fue alguien que no se fiaba de su memoria, o de la del vecino.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de la escritura en Mesopotamia contada entera y en orden, desde las fichas de barro hasta los que volvieron a leerla. Los primeros pasos ocurrieron, claro, antes de que nadie pudiera contarlos. Donde los especialistas no están de acuerdo, se dice.
+### Contar con bolitas
+Mucho antes de escribir, la gente ya llevaba cuentas.
+En los poblados de Oriente Próximo aparecen, desde hace unos diez mil años, unas piezas pequeñas de arcilla. Conos, bolas, discos. Los arqueólogos las llaman **fichas**. Se cree que cada una valía por una cantidad de algo, como quien pone un garbanzo por cada oveja que sale del corral.
+Funciona muy bien. No hace falta saber contar, ni hablar la misma lengua. Si al volver sobran garbanzos, falta alguna oveja.
+### La marca de cada uno
+Había otra herramienta, el **sello**. Era una piedra con un dibujo grabado al revés. Se cerraba una jarra o la puerta de un almacén con un pegote de barro y se apretaba encima.
+No impedía abrir. Un pegote de barro lo rompe un niño. Pero no se podía abrir sin que se notara. Es lo mismo que hace hoy el precinto de un paquete.
+Hacia el 3700 a. C. apareció una versión mejor, el **sello cilíndrico**, que se hacía rodar y dejaba una franja continua. El dibujo decía quién respondía. Sin una letra, ya era una firma.
+### La ciudad que no cabía en la cabeza
+En una aldea, la memoria basta. Todos saben quién debe un saco.
+Uruk, a finales del IV milenio a. C., tenía decenas de miles de vecinos. Miles trabajaban para grandes instituciones, y cobraban en comida. Entraban rebaños, lana, pescado y cebada. Salían pan y cerveza. Los que daban y los que recibían no se conocían.
+¿Quién ha cobrado ya? ¿Cuánto queda? ¿De quién es esto? Había que saberlo hoy, y también dentro de seis meses, cuando el encargado fuera otro.
+La ciudad se había vuelto más grande que la memoria de nadie.
+### Una bola que no se podía abrir
+El primer invento fue una hucha.
+Se metían las fichas en una bola hueca de barro, llamada **bulla**. Se cerraba y se cubría de sellos por todas partes. Si alguien discutía la cantidad, se rompía la bola delante de los dos y se contaba.
+Tenía un inconveniente. Para saber qué había dentro había que romperla. Así que, en algunas, alguien tuvo una buena idea: antes de cerrarla, apretó las fichas contra la superficie. La marca de fuera decía lo que había dentro.
+Y si la marca lo decía, ¿para qué hacían falta las fichas?
+### Solo números
+Hacia el 3500 a. C. hay ya placas de barro con marcas de cantidad y un sello. Son las **tablillas numéricas**. Seis marcas de estas, dos de aquellas.
+¿Seis qué? No lo pone.
+El que estaba delante lo sabía. El que llegara después, no. Es como encontrar en un bolsillo un papel que dice «12». Alguna vez significó algo.
+### Al lado del número, una cabeza de buey
+Entre el 3350 y el 3200 a. C., en Uruk, alguien puso al lado del número un signo que decía de qué se hablaba.
+Una espiga, para la cebada. Una vasija, para la cerveza. La cabeza de un animal. Otros no se parecían a nada: un círculo con una cruz era una oveja, y eso no se adivina, hay que haberlo aprendido.
+De dónde salieron aquellos signos es una de las grandes discusiones. Unos vendrían de las fichas. Otros, según un estudio de 2024, de los dibujos que llevaban siglos grabándose en los sellos. Otros los inventarían allí mismo.
+No sabemos si fue cosa de una persona, de un despacho o de tres generaciones. Hay quien piensa que un sistema tan ordenado se tuvo que diseñar en poco tiempo. Es posible.
+!fig sumer-25
+### La letra de los contables
+Lo que se escribió fue lo que hacía falta. Unas ochenta y cinco de cada cien tablillas son cuentas.
+Raciones para los trabajadores. Rebaños. Campos. Y mucha cerveza, porque era parte del sueldo. Las cuentas de la cerveza son de las más complicadas que hay: había que calcular cuánta cebada y cuánta malta llevaba cada tipo de jarra.
+Tenían trece maneras de contar. No se usaban los mismos números para ovejas que para grano o para superficie. El mismo circulito valía diez en una lista y otra cosa en otra. Nos parece un lío. También nosotros decimos una docena de huevos, un par de zapatos y sesenta minutos.
+### Kushim, o quien fuera
+En varias tablillas aparecen juntos los signos **KU** y **SHIM**, al lado de enormes cantidades de cebada. En una de ellas, unos 135.000 litros en treinta y siete meses.
+Se ha escrito mucho que Kushim es la primera persona de la historia con nombre conocido. Ni un héroe ni un rey, un contable con problemas de almacén. Es una idea preciosa. Puede ser verdad. También puede ser el nombre de un cargo o de una oficina. No lo sabemos.
+### La primera lista del colegio
+Si para escribir hay que aprender cientos de signos, alguien tiene que enseñarlos.
+El resto de las tablillas son listas de palabras. Oficios, vasijas, animales, peces, ciudades. Son los libros de texto más antiguos que se conocen. Las copiaban los que estaban aprendiendo.
+La lista de los oficios empieza por los más importantes y va bajando. Se siguió copiando casi igual durante siglos, cuando muchos de aquellos cargos ya no existían y nadie sabía bien lo que eran. También eso nos suena de algún colegio.
+### La cuña
+Dibujar en barro húmedo es incómodo. La punta de la caña arrastra la arcilla y hace rebaba, sobre todo en las curvas.
+Los escribas encontraron un atajo. En lugar de arrastrar la caña, la apretaban. Cada golpe dejaba una huella con forma de cuña, ancha en un extremo y fina en el otro. Una curva se convirtió en tres o cuatro golpes rectos. En unos siglos, la cabeza de buey dejó de parecer una cabeza de buey.
+De esas cuñas, *cuneus* en latín, viene el nombre moderno de **cuneiforme**. Ellos la llamaban de otra manera, claro. Se había vuelto más fea y mucho más rápida.
+### La flecha que significaba vida
+Faltaba lo más difícil. Con dibujos se puede poner «cinco ovejas». ¿Cómo se escribe «quizá», o el nombre de tu primo?
+La solución es un juego de palabras. En sumerio, *ti* quería decir «flecha». Y *ti* quería decir también «vida». La vida no se puede dibujar. Una flecha, sí. Así que se dibujaba la flecha, y el lector entendía por el sonido.
+Es como escribir «soldado» con un sol y un dado. En el momento en que el signo deja de valer por la cosa y empieza a valer por el sonido, se puede escribir cualquier palabra. Hacia el 2800 a. C., en tablillas de [Ur](ur), ya se hace. Y como el truco solo funciona en sumerio, por esas tablillas sabemos por fin en qué lengua hablaban.
+!fig sumer-28
+### La primera vez que alguien dijo algo
+Hacia el 2600 a. C., en **[Shuruppak](shuruppak)** y en una ciudad cercana, Abu Salabikh, los escribas ya apuntaban otras cosas. Himnos a los dioses. Consejos de un padre a su hijo. No compres un burro que rebuzne mucho, le dice. Contratos de venta de casas y campos, con sus testigos.
+Habían pasado más de seiscientos años desde la primera cuenta.
+Desde entonces ya no pararon. Un gobernante de [Lagash](lagash) contó una [guerra](guerra-entre-lagash-y-umma) con su vecino. Una sacerdotisa, **[Enheduanna](himnos-de-enheduanna)**, firmó sus versos hacia el 2300 a. C. Es la primera persona del mundo que conocemos por su nombre como autora. Y los reyes empezaron a decir cosas bonitas de sí mismos, y tampoco han parado.
+### Otras lenguas, el mismo barro
+El sistema era de los sumerios, pero cualquiera podía tomarlo prestado. Lo usaron los que hablaban **acadio**, una lengua de la familia del árabe y el hebreo, que no se parecía en nada al sumerio. Después, los elamitas de Irán, los hititas de Turquía y muchos más.
+Sirvió para mandar ejércitos, para curar el dolor de muelas, para anotar los movimientos de Venus y para reclamar unas deudas. En las escuelas, los niños aplanaban su tablilla cuando se equivocaban y volvían a empezar.
+### Cómo lo contaban ellos
+Los propios sumerios se preguntaron de dónde había salido, y tenían una respuesta.
+**[Enmerkar](enmerkar)**, rey de Uruk, discutía por medio de un mensajero con el señor de **Aratta**, una ciudad muy lejana. Los mensajes iban siendo cada vez más largos. Un día, el mensajero no pudo repetirlo. Se le hizo la boca pesada. Entonces el rey tomó un poco de arcilla, la alisó y puso las palabras en ella. Nunca antes, dice el poema, se habían puesto palabras en el barro.
+Cuando el mensajero se la dio, el señor de Aratta la miró. Vio clavos.
+Es una leyenda, escrita más de mil años después. Acierta en la ciudad. Se equivoca en el motivo. No empezó con un mensaje entre reyes, sino con una cuenta entre desconocidos. Pero se entiende que prefirieran la otra.
+### El último que supo
+En el primer milenio a. C. llegó una competencia muy seria. El **alfabeto** arameo tenía poco más de veinte letras. Se aprendía en semanas y se escribía con tinta. El cuneiforme pedía años.
+Se fue quedando en los templos, entre sacerdotes y astrónomos. La última tablilla con fecha segura es del año 79 u 80 después de Cristo, y es un texto de astrónomos. Se encontró en Uruk, la misma ciudad donde se habían escrito las primeras.
+En algún momento murió la última persona que sabía leer aquello. No sabemos su nombre. Durante mil setecientos años, las tablillas fueron barro con arañazos.
+### Cuatro sobres cerrados
+Los viajeros europeos copiaron inscripciones en Persia, y se fue descubriendo que tenían sentido. En 1802, el profesor alemán **Georg Friedrich Grotefend** reconoció la palabra «rey» y los nombres de algunos. Después, el militar **Henry Rawlinson** y el pastor irlandés **Edward Hincks**, entre otros, fueron abriendo el camino.
+Mucha gente creía que se lo inventaban. En 1857, en Londres, se hizo una prueba. Se dio el mismo texto, recién copiado de un prisma asirio, a cuatro estudiosos: Rawlinson, Hincks, **Jules Oppert** y **Henry Fox Talbot**, que era también uno de los inventores de la fotografía. Cada uno lo tradujo por su cuenta y mandó su versión en un sobre sellado.
+El 20 de mayo se abrieron los sobres delante de un jurado. Decían, en lo esencial, lo mismo. Se podía volver a leer.
+### El vertedero
+Faltaban las primeras de todas. Desde 1928, los arqueólogos alemanes de Uruk las fueron encontrando a miles en el recinto del **[Eanna](eanna-el-recinto-sagrado-de-uruk)**.
+No estaban en un archivo. Estaban en la basura. Una vez usadas, se habían tirado con los escombros y habían servido de relleno para el suelo de los edificios siguientes. Alguien había cerrado aquella cuenta hacía cinco mil años y no la necesitaba más.
+**Adam Falkenstein** empezó a publicarlas en 1936. De los signos principales, más de la mitad siguen sin identificarse o se discuten. Todavía se está leyendo.
+# III. Entender la invención
+## 3.1 De la ficha a la frase
+**En pocas palabras.** Cuatro pasos, y cada uno resolvía el problema que dejaba el anterior.
+| Paso | Fecha aproximada | Qué se podía saber | Qué faltaba |
+| Fichas y bullas | Hasta 3500 a. C. | Cuánto, si se rompía la bola | De qué y para qué |
+| Tablillas numéricas | c. 3500 a. C. | Cuánto y quién respondía | De qué |
+| Signos y números | c. 3350 – 3000 a. C. | Cuánto, de qué y a veces de quién | Verbos, frases, sonidos |
+| Signos de sonido | Desde c. 2800 a. C. | Todo lo que se puede decir | Nada, salvo aprenderlo |
+## 3.2 Por qué allí y entonces
+**En pocas palabras.** Una ciudad enorme, mucha gente que cobraba en comida y barro gratis por todas partes.
 | Elemento | De dónde salía | Qué permitía |
 | Arcilla | Del suelo, gratis y abundante | Escribir, corregir en húmedo y conservar al secarse |
 | Caña | De las marismas | Trazar líneas y, girada, imprimir números |
 | Sello | Piedra grabada | Decir quién respondía |
-!fig sumer-25
-La arcilla explica también por qué conocemos esta historia. Otras escrituras antiguas sobre materiales blandos se han podido perder. El barro aguanta el agua, el tiempo y hasta el incendio, que lo cuece.
-# Lo que pasó
-## Paso 1: contar (c. 3500 a. C.)
-Se imprime en una placa un número y se hace rodar un sello. Quien estaba presente sabía de qué era la cuenta. Quien llegara después, no.
-## Paso 2: decir de qué (c. 3350 – 3200 a. C.)
-Se añade un signo que indica la mercancía. Unos se parecen a lo que nombran: una espiga, una cabeza de animal, una vasija. Otros no se parecen a nada, y su sentido hay que deducirlo. De unos ochocientos signos principales, más de la mitad siguen sin identificarse o se discuten.
-Contar tampoco era sencillo. Se han reconocido trece sistemas de números. No se usaban los mismos signos para ovejas que para cebada, y el mismo signo podía valer una cantidad distinta según lo que se contara.
-## Paso 3: ordenar el mundo (c. 3200 – 3000 a. C.)
-Alrededor del 85 % de los textos son cuentas. El resto son listas de palabras: oficios, animales, vasijas, ciudades. Servían para aprender. La lista de profesiones se copió casi sin cambios durante siglos, mucho después de que algunos de aquellos cargos hubieran desaparecido.
-Los signos se simplificaron. Dibujar curvas en el barro es incómodo, y es más rápido apretar la punta de la caña. De esa huella en forma de cuña viene el nombre moderno, *cuneiforme*.
-## Paso 4: escribir sonidos (c. 2900 – 2600 a. C.)
-Un dibujo sirve para «oveja», pero no para un nombre propio ni para una terminación. La solución fue usar un signo por su sonido. El ejemplo clásico es *ti*, que en sumerio significaba «flecha» y también «vida»: dibujar la flecha permitía escribir la vida.
-Con ese recurso, la escritura empezó a seguir a la lengua hablada. Hacia el 2600 a. C. ya se escribían himnos, consejos y contratos de compra de tierras. El cuneiforme se adaptó después a lenguas muy distintas, como el acadio, el elamita o el hitita.
-!fig sumer-28
-!caja Fuente antigua: así lo contaban los sumerios
-Un poema sumerio atribuye la invención a [Enmerkar](enmerkar), rey de Uruk. Su mensajero debía repetir un mensaje demasiado largo y no pudo. El rey amasó un poco de arcilla y puso en ella las palabras. Hasta entonces, dice el texto, no se escribían mensajes en el barro. Es una leyenda, compuesta unos mil años después de las primeras tablillas. Acierta en la ciudad y se equivoca en el motivo: no empezó con un mensaje, sino con una cuenta.
+La arcilla explica también por qué conocemos esta historia. Lo escrito sobre materiales blandos se pudre. El barro aguanta el tiempo y hasta el incendio, que lo cuece.
+## 3.3 Lo que se discute
+!caja ¿Nació de las fichas?
+**La propuesta.** Denise Schmandt-Besserat defendió que las fichas se imprimieron en la arcilla y que esas huellas se convirtieron en signos.
+**Lo aceptado.** La contabilidad existía antes que la escritura, y los signos de los números tienen que ver con ella.
+**Lo discutido.** Que cada ficha compleja corresponda a un signo concreto. Muchos especialistas no lo ven probado.
+**Una pista reciente.** En 2024, Kathryn Kelley, Mattia Cartolano y Silvia Ferrara compararon dibujos de sellos anteriores con signos de las tablillas. Encontraron coincidencias convincentes en motivos de telas y vasijas. Proponen que los sellos fueron otra de las fuentes, no la única.
 !fin
-# Después
-## Consecuencias inmediatas
-- **Para la administración:** se pudo pedir cuentas meses o años después.
-- **Para la sociedad:** apareció un oficio nuevo, el de escriba, que exigía una larga formación.
-- **Para el poder:** quien controlaba el registro controlaba la deuda y el trabajo.
-## A largo plazo
-La escritura permitió hablar con quien no estaba, incluso con quien no había nacido. Gracias a ella conocemos los nombres, los pleitos, los precios y las oraciones de Mesopotamia. También cambió la idea de verdad: lo escrito y sellado empezó a pesar más que lo recordado.
-No fue la única invención. Egipto tuvo escritura casi a la vez, con un sistema distinto. China y Mesoamérica la crearon mucho más tarde y por su cuenta. En Irán, la escritura protoelamita apareció poco después de la de Uruk; comparte con ella parte de los sistemas de números y sigue sin descifrarse.
-!caja Se discute: ¿Uruk o Egipto?
-Las etiquetas de la tumba U-j de Abidos, en Egipto, se fechan hacia el 3300 – 3200 a. C. Las dos fechas tienen márgenes de más de un siglo, así que hoy no se puede decir con seguridad cuál fue anterior. Casi nadie piensa que un sistema sea copia del otro; sí se discute si la idea pudo viajar.
+!caja ¿Uruk o Egipto?
+Las etiquetas de la tumba U-j de Abidos, en Egipto, se fechan hacia el 3300 – 3200 a. C. Las dos fechas tienen márgenes de más de un siglo, así que hoy no se puede decir con seguridad cuál fue anterior. Casi nadie piensa que un sistema sea copia del otro. Sí se discute si la idea pudo viajar.
 !fin
-# Cierre
-## Mito y realidad
+## 3.4 Quién participó
+- **Los contables de Uruk.** Sin nombre. Probablemente, los verdaderos inventores.
+- **Los aprendices.** Copiaron las listas y mantuvieron vivo el sistema.
+- **[Enmerkar](enmerkar).** El inventor según la leyenda.
+- **[Nisaba](nisaba-diosa-de-la-escritura).** Diosa del grano y, por eso mismo, de la escritura. Pocas cosas explican mejor cómo empezó todo.
+# IV. Las consecuencias
+## 4.1 Qué cambió
+**En pocas palabras.** Primero, la administración. Mucho después, la memoria entera.
+| Para quién | Qué pasó |
+| La administración | Se pudo pedir cuentas meses o años después |
+| La sociedad | Apareció un oficio nuevo, el de escriba, con una larga formación |
+| El poder | Quien controlaba el registro controlaba la deuda y el trabajo |
+| La verdad | Lo escrito y sellado empezó a pesar más que lo recordado |
+| Nosotros | Conocemos sus nombres, sus pleitos, sus precios y sus oraciones |
+## 4.2 No fue la única
+**En pocas palabras.** Se inventó varias veces.
+Egipto tuvo escritura casi a la vez, con un sistema distinto. China y Mesoamérica la crearon mucho más tarde y por su cuenta. En Irán, la escritura protoelamita apareció poco después de la de Uruk. Comparte con ella parte de los sistemas de números y sigue sin descifrarse.
+## 4.3 Mito y realidad
 - **«Se inventó para contar historias.»** Pasaron más de seiscientos años hasta la primera literatura conocida.
 - **«Los primeros signos eran dibujos que cualquiera entendía.»** Muchos eran abstractos desde el principio.
 - **«Todos escribían.»** Fue siempre un saber de especialistas.
 - **«Es el alfabeto más antiguo.»** No es un alfabeto. Combina signos de palabras y de sílabas.
-## Dónde verlo hoy
-- **Museo de Irak, Bagdad, y Museo de Pérgamo, Berlín:** las mayores colecciones de tablillas de Uruk.
-- **Museo Británico, Londres; Louvre, París, y Metropolitano, Nueva York:** tablillas arcaicas, sellos y bullas.
-- **En línea:** la Cuneiform Digital Library Initiative (CDLI) ofrece fotos y dibujos de miles de ellas.
-## Glosario
+# V. Cómo lo sabemos
+## 5.1 Las pistas
+**En pocas palabras.** Unas cinco mil tablillas, casi todas fuera de su sitio.
+La mayoría procede del Eanna de Uruk, donde servían de relleno. Por eso sabemos bien qué dicen, pero no en qué despacho se escribieron, y su fecha exacta es insegura. Las estudiaron a fondo Hans Nissen, Peter Damerow y Robert Englund, que resolvieron buena parte de los sistemas de números.
+## 5.2 Lo seguro y lo dudoso
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que la mayoría de los primeros textos son cuentas | Que los inventores hablaban sumerio | Si la inventó una persona o muchas |
+| Que las tablillas más antiguas son de Uruk | Que fichas y sellos influyeron en los signos | Si es anterior o posterior a la egipcia |
+| Que después se escribieron sonidos | Que Kushim era una persona | Qué significan muchos de los signos |
+## 5.3 Dónde verlo hoy
+- **Museo de Irak, Bagdad, y Museo de Pérgamo, Berlín.** Las mayores colecciones de tablillas de Uruk. El de Berlín está cerrado por obras durante años.
+- **Museo Británico, Londres; Louvre, París, y Metropolitano, Nueva York.** Tablillas arcaicas, sellos y bullas.
+- **En línea.** La Cuneiform Digital Library Initiative (CDLI) ofrece fotos y dibujos de miles de ellas.
+# VI. Apéndices
+## 6.1 Glosario
 - **Bulla:** bola hueca de arcilla con fichas dentro y sellos por fuera.
 - **Cuneiforme:** escritura formada por huellas en forma de cuña.
 - **Lista léxica:** relación ordenada de palabras para aprender a escribir.
 - **Protocuneiforme:** primera fase del sistema, antes de que refleje con claridad una lengua.
 - **Sello cilíndrico:** cilindro grabado que se hace rodar sobre el barro.
-## Documentos relacionados
+## 6.2 Para seguir leyendo
 [Uruk](uruk) · [Expansión de Uruk](expansion-de-uruk) · [Enmerkar](enmerkar) · [Escuelas de escribas](escuelas-de-escribas-edubba) · [Nisaba](nisaba-diosa-de-la-escritura) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Kelley, K., Cartolano, M. y Ferrara, S. «Seals and signs: tracing the origins of writing in ancient South-west Asia». *Antiquity*, 2024. De aquí proceden las fechas de las fases.
 - *Enmerkar y el señor de Aratta*. The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford, texto 1.8.2.3.
-- Wikipedia en inglés, «Proto-cuneiform», para las cifras de tablillas, los sistemas de números y Kushim.
+- *Smithsonian Magazine*, reportaje sobre la prueba de 1857 y los cuatro traductores.
+- Wikipedia en inglés, «Proto-cuneiform» y «Cuneiform», para las cifras de tablillas, los sistemas de números, Kushim y el desciframiento.
 **Citadas a través de las anteriores**
 - Nissen, H. J., Damerow, P. y Englund, R. K. *Archaic Bookkeeping*. University of Chicago Press, 1993.
 - Falkenstein, A. *Archaische Texte aus Uruk*, 1936.

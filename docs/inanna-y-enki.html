@@ -1,0 +1,159 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Un padre orgulloso, una hija lista y demasiada cerveza. El resto del poema es una lista de todo lo que hace falta para que exista una ciudad.</p>
+<p>Si nunca has oído hablar de él, basta con cuatro ideas:</p>
+<ul><li><b>Qué es.</b> Un <b>poema sumerio</b>, de los más divertidos que se conservan.</li><li><b>De qué trata.</b> De cómo <b><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a></b> consiguió los poderes de la civilización y se los llevó a su ciudad.</li><li><b>Quién sale.</b> Ella, el dios <b><a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a></b> y los dos ministros que corren de un lado a otro.</li><li><b>Por qué importa.</b> Porque contiene la primera lista escrita de lo que alguien entendía por vivir en sociedad, con lo bueno y con lo malo.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Título moderno</dt><dd>Inanna y Enki</dd><dt>Lengua</dt><dd>Sumerio</dd><dt>Copias</dt><dd>De c. 1900 – 1700 a. C., con grandes lagunas</dd><dt>Autor</dt><dd>Desconocido</dd><dt>Escenarios</dt><dd>Eridu, el río y Uruk</dd><dt>Tema</dt><dd>El traslado de los <i>me</i></dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>V milenio a. C.</b>Eridu es ya un santuario antiguo.</li><li><b>Hacia 3300 a. C.</b>Uruk se convierte en la mayor ciudad del mundo.</li><li><b>c. 1900 – 1700 a. C.</b>Se copian las tablillas del poema que conocemos.</li><li><b>1973</b>Gertrud Farber-Flügge publica el estudio de referencia.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>¿Qué meterías en una lista de lo que hace falta para que haya civilización? Leyes, quizá. Escuelas. Medicina.</p>
+<p>Los sumerios metieron la realeza y la escritura. También el beso, la carpintería, el miedo, encender el fuego, el consejo de los mayores, la mentira y el saqueo de ciudades. <b>No es la lista de lo que nos gustaría. Es la lista de lo que hay.</b></p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Este es el poema contado entero y en orden. A las tablillas les faltan trozos grandes, sobre todo al principio y al final. Lo que se ha perdido se dice.</p>
+<h3 id="una-corona-para-el-desierto">Una corona para el desierto</h3>
+<p>Inanna se puso la corona del campo abierto y salió a ver a los rebaños. Se miró, se encontró espléndida, y tuvo una idea.</p>
+<p>Iré al <b>Abzu</b>, dijo, a la casa de Enki, en <b><a href="#doc-eridu">Eridu</a></b>. Le hablaré bien. Le diré lo que quiera oír.</p>
+<p>Enki era el dios más listo. Guardaba en el agua profunda los <b><i>me</b></i>, los poderes que hacen que cada cosa sea lo que es. Ella tenía una ciudad grande, <a href="#doc-uruk">Uruk</a>, y no tenía casi ninguno.</p>
+<h3 id="el-que-lo-sabe-todo">El que lo sabe todo</h3>
+<p>Cuando todavía faltaba para que llegara, Enki ya lo sabía. Llamó a su ministro <b>Isimud</b>, el de las dos caras.</p>
+<p>Va a venir la muchacha sola. Cuando entre, dale pastel con mantequilla. Sírvele agua fresca. Échale cerveza delante de la Puerta de los Leones. Que se sienta como en casa de una amiga. <b>Siéntala a la mesa.</b></p>
+<p>Sabía que venía. Es posible que supiera a qué. Y puso cerveza.</p>
+<h3 id="brindar">Brindar</h3>
+<p>Se sentaron uno al lado del otro. Bebieron cerveza. Bebieron vino dulce. Llenaron las copas de bronce hasta el borde, y se retaron a ver quién aguantaba más.</p>
+<figure class="ia med" id="sumer-38" data-diseno="12 A · Religión · dioses" style="--ar:0.6667"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Enki (Ea), dios de las aguas dulces y la sabiduría"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-38-1600.webp" srcset="img/civ/sumer/sumer-38-640.webp 640w, img/civ/sumer/sumer-38-1600.webp 1280w" sizes="(max-width: 760px) 100vw, 480px" width="1280" height="1920" loading="lazy" decoding="async" alt="Enki (Ea), dios de las aguas dulces y la sabiduría. Enki, dios de las aguas dulces y la sabiduría."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Enki (Ea), dios de las aguas dulces y la sabiduría"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-38-1600.webp" width="1280" height="1920" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Enki (Ea), dios de las aguas dulces y la sabiduría</b>. Enki, dios de las aguas dulces y la sabiduría.<span class="ia-fu">Fuentes: Sello de Adda (British Museum); himnos a Enki (ETCSL).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="en-nombre-de-mi-poder">En nombre de mi poder</h3>
+<p>Enki empezó a sentirse generoso.</p>
+<p><b>En nombre de mi poder, en nombre de mi Abzu, se los daré a la santa Inanna, a mi hija, y que nadie se lo impida.</b> El sacerdocio, la divinidad, la corona buena, el trono de la realeza.</p>
+<p>Ella los tomó.</p>
+<p>Volvió a levantar la copa. En nombre de mi poder, en nombre de mi Abzu. El cetro, la vara, el cayado, el oficio de pastor. Ella los tomó.</p>
+<p>Y así una vez, y otra, y otra. La fórmula se repite como un estribillo de taberna. La verdad, la bajada al mundo de los muertos, la subida del mundo de los muertos. La espada y la maza. El arte de hablar bien y el arte de hablar mal. La taberna. La música, el canto, la vejez. Ella los tomó.</p>
+<p>Pasaron de cien.</p>
+<h3 id="la-lista-leida-en-voz-alta">La lista leída en voz alta</h3>
+<p>Inanna hizo entonces algo muy sensato. Los repitió todos.</p>
+<p>Me has dado esto. Me has dado esto otro. <b>Me has dado el heroísmo, me has dado la maldad, me has dado la justicia. Me has dado el saqueo de ciudades, el llanto y la alegría. Me has dado el engaño.</b> El oficio del carpintero, del herrero, del escriba, del que curte el cuero, del que trenza cañas. La sabiduría. El silencio respetuoso. Amontonar brasas. La familia. El cansancio. La discusión, el triunfo, el consejo.</p>
+<p>Enki asintió a todo. Había testigos.</p>
+<p>Después se durmió.</p>
+<h3 id="donde-estan">¿Dónde están?</h3>
+<p>Cuando se le pasó, miró a su alrededor.</p>
+<p>Isimud, mi ministro, mi dulce nombre del cielo. ¿Dónde está el sacerdocio? ¿Dónde está la corona buena? Mi rey se los ha dado a su hija. ¿Dónde está el cetro? Mi rey se lo ha dado a su hija. ¿Y la espada? ¿Y la taberna? Mi rey se los ha dado a su hija.</p>
+<p>¿Y el Barco del Cielo, por dónde va?</p>
+<p>Acaba de salir del muelle.</p>
+<h3 id="la-palabra-de-un-padre">La palabra de un padre</h3>
+<p>Corre, dijo Enki. Dile que ella puede seguir. El barco, no.</p>
+<p>Isimud la alcanzó. Tu padre me manda decirte una cosa, y la palabra de tu padre es grande. ¿Qué dice? Que sigas hasta Uruk, pero que el barco vuelva a Eridu.</p>
+<p>Inanna explotó. <b>¿Mi padre ha cambiado lo que me dijo? ¿Ha roto su palabra? ¡Me habló con mentira!</b> Juró por su poder, juró por su Abzu, ¿y ahora manda a un mensajero?</p>
+<p>Todavía hablaba cuando unos seres agarraron el barco.</p>
+<h3 id="siete-muelles">Siete muelles</h3>
+<p>Inanna llamó a su ministra. <b>Ninshubur</b>, ven aquí. El agua no ha tocado tu mano, el agua no ha tocado tu pie. Y el barco se soltó.</p>
+<p>Enki lo intentó otra vez en el siguiente muelle. ¿Por dónde va ahora? Mandó a los cincuenta gigantes de Eridu. Mandó a los cincuenta monstruos del agua profunda. Mandó a los peces grandes, todos juntos. Mandó a los guardianes de los canales.</p>
+<p>Seis veces salió Isimud con el recado. Seis veces contestó Inanna lo mismo, y Ninshubur salvó la carga. <b>Entre ir y venir, la civilización iba acercándose a Uruk.</b></p>
+<figure class="ia" id="sumer-01" data-diseno="08 A · Paisajes · natural" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Marismas de la Baja Mesopotamia"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-01-1600.webp" srcset="img/civ/sumer/sumer-01-640.webp 640w, img/civ/sumer/sumer-01-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Marismas de la Baja Mesopotamia. Las marismas y los campos de la Baja Mesopotamia, entre el Tigris y el Éufrates."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Marismas de la Baja Mesopotamia"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-01-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Marismas de la Baja Mesopotamia</b>. El viaje por el agua entre las cañas, el paisaje del poema.<span class="ia-fu">Fuentes: Adams, R. McC., Heartland of Cities (1981); estudios geoarqueológicos de la Baja Mesopotamia.</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="la-puerta-de-la-alegria">La Puerta de la Alegría</h3>
+<p>En Uruk ya se veía venir. Ninshubur se lo dijo a su señora. Hoy has traído el barco a la Puerta de la Alegría. Que haya alegría. Que se llenen los canales.</p>
+<p>Inanna dictó la fiesta. Que el rey mate bueyes y ovejas. Que se sirva cerveza. Que suenen los tambores. Que las tierras extranjeras digan que soy grande. <b>Que mi pueblo me cante.</b></p>
+<p>El barco pasó por la calle, entre las casas, y atracó junto a la puerta de su templo.</p>
+<h3 id="mas-de-lo-que-habia">Más de lo que había</h3>
+<p>Descargaron los poderes en el muelle, uno por uno, y los fueron nombrando.</p>
+<p>Pasó algo curioso: <b>había más de los que Enki había dado</b>. Aparecieron cosas nuevas, y las tablillas solo dejan leer algunas. Lo de vestir bien. Los instrumentos de música. Las artes de la mujer.</p>
+<p>Quizá por el camino habían criado. Quizá es la manera del poeta de decir que una ciudad, cuando se pone en marcha, inventa lo que le falta.</p>
+<h3 id="la-ultima-tablilla">La última tablilla</h3>
+<p>Enki supo que ya era tarde. Preguntó a Isimud por última vez. El barco está en el Muelle Blanco, le dijeron.</p>
+<p>Entonces habla con su hija. El texto está destrozado. Se leen palabras sueltas: el Abzu, la mujer, los poderes. Al final alguien, quizá Enlil, o el propio Enki, bendice a Uruk y bendice también a Eridu. <b>Parece que hicieron las paces.</b> A los padres se les suele pasar.</p>
+<h3 id="las-ciudades-despues">Las ciudades, después</h3>
+<p>Eridu se fue quedando vacía. En el II milenio a. C. era poco más que un santuario entre dunas. Todos la respetaban, porque había sido la primera.</p>
+<p>Uruk tuvo lo demás: los reyes, los escribas, la música, los ladrones. El poema lo cuenta como lo contaría un vecino de Uruk, sin pedir perdón. <b>Nos lo dieron. Había testigos.</b></p>
+</section>
+<section class="hoja" data-blk="III. Los me">
+<span class="hb">III. Los me</span>
+<h2 id="3-1-que-eran">3.1 Qué eran</h2>
+<p><b>En pocas palabras.</b> Las reglas de fábrica de cada cosa.</p>
+<p>Para nosotros, ser carpintero es algo que se aprende. Para ellos había algo llamado «carpintería», que existía por su cuenta, se podía guardar, regalar, cargar en un barco y perder. La palabra no tiene traducción. Se ha dicho poderes, normas, esencias.</p>
+<h2 id="3-2-una-lista-sorprendente">3.2 Una lista sorprendente</h2>
+<table class="sm-tab"><thead><tr><th>Tipo</th><th>Ejemplos</th></tr></thead><tbody><tr><td>Gobierno</td><td>La realeza, el trono, el cetro</td></tr><tr><td>Culto</td><td>Cargos de sacerdotes, la bajada y la subida del mundo inferior</td></tr><tr><td>Oficios</td><td>El escriba, el carpintero, el herrero, el tejedor de cañas</td></tr><tr><td>Vida en común</td><td>La música, el consejo, la decisión, el beso</td></tr><tr><td>Lo incómodo</td><td>La mentira, la lucha, el saqueo de ciudades, el llanto</td></tr></tbody></table>
+<p>Lo malo también está. Para el poeta, una ciudad no es un lugar perfecto. Es un lugar completo.</p>
+<h2 id="3-3-lo-malo-tambien-esta">3.3 Lo malo también está</h2>
+<p><b>En pocas palabras.</b> Sin lo malo, la lista sería falsa.</p>
+<p>No lo celebran ni lo condenan. Saquear ciudades es algo que ocurre entre las ciudades, igual que el beso es algo que ocurre entre las personas.</p>
+</section>
+<section class="hoja" data-blk="IV. Qué puede significar">
+<span class="hb">IV. Qué puede significar</span>
+<h2 id="4-1-las-lecturas">4.1 Las lecturas</h2>
+<div class="box"><h4>Lecturas</h4>
+<p><b>Dos ciudades.</b> Eridu era la más antigua según la tradición; Uruk, la más grande. El poema explica por qué la segunda heredó el prestigio de la primera.</p>
+<p><b>Una ampliación de poder.</b> La diosa pasa de tener poco a tenerlo casi todo.</p>
+<p><b>Un viaje ritual.</b> Pudo acompañar a una procesión en barco. No está demostrado.</p>
+</div>
+<h2 id="4-2-quien-engana-a-quien">4.2 ¿Quién engaña a quién?</h2>
+<p><b>En pocas palabras.</b> No está tan claro.</p>
+<p>Ella iba a sacarle algo. Él lo sabía antes de que llegara y mandó sacar la cerveza. Algunos lectores sospechan que Enki, el que siempre va un paso por delante, dejó que pasara. El poema no lo dice.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de él">
+<span class="hb">V. Lo que queda de él</span>
+<h2 id="5-1-mito-y-realidad">5.1 Mito y realidad</h2>
+<ul><li><b>«Inanna robó los <i>me</i>.»</b> Se los dieron, con testigos. Enki se arrepiente después.</li><li><b>«Es el recuerdo de una conquista.»</b> No hay ningún dato histórico que lo respalde.</li></ul>
+<h2 id="5-2-como-lo-sabemos">5.2 Cómo lo sabemos</h2>
+<p>Por una tablilla grande de <a href="#doc-nippur">Nippur</a> y varios fragmentos. Falta el comienzo y casi todo el final.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que Enki da los <i>me</i> bebido y se arrepiente</td><td>Que el poema justifica el prestigio de Uruk</td><td>Cómo termina exactamente</td></tr><tr><td>Que llegan a Uruk</td><td>Que acompañó a una procesión en barco</td><td>Qué significan muchos de los <i>me</i></td></tr><tr><td>Que la lista mezcla cosas buenas y malas</td><td>Que pasaban de cien</td><td>Cuántos eran exactamente</td></tr></tbody></table>
+<h2 id="5-3-donde-verlo-hoy">5.3 Dónde verlo hoy</h2>
+<ul><li><b>Penn Museum, Filadelfia:</b> la tablilla principal, hallada en Nippur.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b><i>Me</i>:</b> poderes o normas que rigen cada aspecto de la vida.</li><li><b>Isimud:</b> ministro de Enki, con dos caras.</li><li><b>Abzu:</b> el agua dulce que hay bajo la tierra, casa de Enki.</li><li><b>Ninshubur:</b> ministra de Inanna.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a> · <a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a> · <a href="#doc-uruk">Uruk</a> · <a href="#doc-eridu">Eridu</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Inana y Enki</i> (1.3.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Horry, R. «Enki/Ea (god)», y Heffron, Y. «Inana/Ištar (goddess)». <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Farber-Flügge, G. <i>Der Mythos “Inanna und Enki” unter besonderer Berücksichtigung der Liste der me</i>, 1973.</li></ul>
+</section>

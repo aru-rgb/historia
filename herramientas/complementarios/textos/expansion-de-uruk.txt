@@ -1,92 +1,164 @@
-resumen: Colonias, barrios y objetos del sur a cientos de kilómetros de casa, y un final que nadie ha explicado del todo.
+resumen: Colonias, barrios y objetos del sur a cientos de kilómetros de casa, una ciudad entera levantada en Siria y un final que nadie ha explicado del todo.
 relacionados: sumer uruk invencion-de-la-escritura periodo-de-uruk
 ---
-# Apertura
-## La expansión de un vistazo
+# I. Introducción
+## 1.1 De un vistazo
 !entrada A orillas del Éufrates sirio, a semanas de viaje de Uruk, unos recién llegados trazaron calles rectas, levantaron una muralla y construyeron casas como las de su tierra. Vivieron allí poco más de un siglo. Después se marcharon, y no sabemos por qué.
+Para entenderlo basta con cuatro ideas:
+- **Dónde.** Desde el sur del actual Irak hasta el norte de Siria, el sureste de Turquía y el oeste de Irán.
+- **Cuándo.** Entre el 3600 y el 3100 a. C., más o menos. Todavía no se escribía, o se empezaba.
+- **Qué pasó.** Gente del sur de Mesopotamia fundó ciudades lejos de casa, vivió en barrios dentro de pueblos ajenos y extendió sus costumbres. Y de pronto todo se recogió.
+- **Por qué importa.** Porque es la primera vez que una región tan grande comparte cosas, y no sabemos si fue por comercio, por fuerza o por moda.
+### Ficha rápida
 : Fechas = c. 3600 – 3100 a. C., con dudas sobre el comienzo y el final
 : Origen = Las ciudades del sur de Mesopotamia, con Uruk como la mayor
 : Alcance = Norte de Siria e Irak, sureste de Turquía y oeste de Irán
 : Tipo = Colonias, barrios dentro de poblaciones ajenas y adopción de costumbres
-: Lugares clave = Habuba Kabira, Jebel Aruda, Hacınebi, Tell Brak, Godin Tepe, Susa
+: Lugares clave = Habuba Kabira, Jebel Aruda, Hacınebi, Tell Brak, Hamoukar, Godin Tepe, Susa
 : Qué buscaban = Probablemente metales, madera y piedra. Se discute
 : Resultado = Contactos a larga distancia y difusión de sellos, cuentas y cerámica; las colonias se abandonan
-## En pocas palabras
-En la segunda mitad del IV milenio a. C., los objetos y las costumbres del sur aparecen por medio Oriente Próximo. En algunos sitios llegaron familias enteras y fundaron una ciudad. En otros, un puñado de comerciantes vivió entre vecinos con otras tradiciones. En otros, la gente del lugar tomó lo que le interesaba. Durante años se habló de un imperio comercial de Uruk. Hoy la imagen es más complicada: el norte ya tenía sus propias ciudades y no esperaba a nadie para empezar su historia.
-## Línea del tiempo
+!fig sumer-mapa-uruk
+### Paso a paso
 > Antes de 3800 a. C. = Tell Brak, en Siria, es ya una gran población del norte.
 > c. 3600 a. C. = Primeros objetos y grupos del sur en el norte.
+> c. 3500 a. C. = Hamoukar, en Siria, es destruida.
 > c. 3400 – 3200 a. C. = Auge: Habuba Kabira y Jebel Aruda.
 > c. 3200 – 3100 a. C. = Las colonias se abandonan.
 > Desde c. 3100 a. C. = Cada región sigue su propio camino.
+> 1969 – 1975 = Se excava Habuba Kabira antes de que la cubra un embalse.
 !nota Los especialistas sitúan estos hechos con dataciones de radiocarbono que no siempre coinciden. Algunas propuestas adelantan el final hacia el 3300 a. C.
-# Antes
-## Un sur rico y pobre a la vez
-La llanura del sur daba cebada, lana, pescado y barro. No tenía piedra buena, ni metales, ni árboles grandes. Las ciudades que levantaban edificios monumentales necesitaban cosas que solo había en las montañas.
-## Un norte que no estaba vacío
-Tell Brak ocupaba unas 130 hectáreas, la mitad que la Uruk de su época final, y era mucho mayor que sus vecinas. Arslantepe, en Turquía, tenía una administración propia con miles de cierres sellados. Tepe Gawra y Hacınebi eran comunidades complejas antes de que llegara nadie del sur.
-!fig sumer-mapa-uruk
-## Las causas
-!caja Se discute: ¿por qué salieron?
+## 1.2 Por qué importa
+Hoy se puede tomar el mismo café en dos países distintos. Hace cinco mil quinientos años ocurrió algo parecido con un cuenco de barro.
+**El mismo cuenco feo aparece en Turquía, en Siria, en Irak y en Irán.** Con él aparecen los mismos sellos y la misma manera de hacer cuentas. Hasta entonces, cada valle había tenido sus cacharros. Algo empezó a unir a gente que no se conocía.
+Podemos ver que ocurrió. Lo que no podemos es preguntar a nadie qué estaba pasando. La escritura se inventó justo entonces, y servía para contar jarras, no para explicar por qué uno se había ido de casa.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de aquel gran viaje contada entera y en orden, desde antes de que nadie saliera hasta los arqueólogos que llegaron con el agua al cuello. No hay ningún texto que hable de ella. Todo sale de casas, vasijas, sellos y basuras.
+### Un sur rico y pobre a la vez
+El sur de Irak era una despensa. Cebada, dátiles, lana, pescado. Con un canal bien puesto, la tierra daba más de lo que se podía comer.
+Y no tenía nada más. Ni una piedra buena, ni un metal, ni un árbol grande. Para levantar un edificio de treinta metros de ancho hacen falta vigas. Para un hacha, cobre. Para un sello, piedra. Todo estaba en las montañas, a cientos de kilómetros.
+Mientras fueron aldeas, se arreglaron con barro. Pero **[Uruk](uruk)** había dejado de ser una aldea.
+### La ciudad que crecía
+En aquellos siglos, Uruk se convirtió en el lugar más grande del mundo conocido. Se levantaban y se derribaban edificios enormes en el recinto del **[Eanna](eanna-el-recinto-sagrado-de-uruk)**. Miles de personas cobraban su comida en un cuenco.
+Aquel cuenco tiene nombre, el **cuenco de borde biselado**. Es tosco, hecho con molde y sin ningún cariño. Se han encontrado por millones. Muchos creen que servía para repartir raciones, aunque también se ha propuesto que fuera un molde de pan. Era el vaso de usar y tirar de su tiempo.
+### Un norte que no estaba vacío
+Durante mucho tiempo se contó esta historia como si el sur hubiera descubierto a unos salvajes. No fue así.
+En **Tell Brak**, en el norte de Siria, había una población enorme mucho antes de que llegara nadie. Ocupaba unas 130 hectáreas, más que muchas ciudades de siglos después. Tenía talleres, edificios grandes y un templo donde la gente dejaba cientos de figuritas con dos ojos muy abiertos. En **Arslantepe**, en las montañas de Turquía, se guardaban y se sellaban mercancías a miles.
+Sabían administrar, comerciar y mandar. Simplemente, lo hacían a su manera.
+### Los primeros en salir
+Hacia el 3600 a. C., o algo antes, empiezan a aparecer cosas del sur en el norte. Un cuenco. Un sello. Un cuchillo de arcilla para limpiar pescado.
+Se cree que al principio fueron pocos. Subían por los ríos, el **Éufrates** y el **Tigris**, con burros y con barcas. Llevarían telas, que era lo que el sur hacía mejor que nadie. Volverían con cobre, piedra y madera, que bajaba flotando.
+No sabemos quién los mandaba, ni si los mandaba alguien.
+### Vecinos que no comían lo mismo
+En **Hacınebi**, una colina de Turquía junto al Éufrates, los arqueólogos encontraron dos basuras.
+En una había vasijas, sellos y restos de comida como los del sur. En la otra, los de siempre de aquel lugar. Los dos grupos vivieron uno al lado del otro durante generaciones. Usaban cacharros distintos, sellaban de otra forma y hasta cortaban la carne de otra manera.
+No hay murallas entre ellos, ni señales de pelea. Tampoco parece que unos mandaran sobre los otros. Los del sur eran un barrio, como los hay hoy en cualquier gran ciudad, con sus tiendas y sus costumbres. El excavador, **Gil Stein**, sacó de aquellas basuras una conclusión importante: estar lejos de casa los hacía depender de sus vecinos.
+### Las balas de barro
+No en todas partes fue tan tranquilo. O eso parece.
+En **Hamoukar**, en el noreste de Siria, los excavadores encontraron los muros derrumbados y quemados de unos almacenes. Entre los escombros había miles de bolas de arcilla. Eran proyectiles de **honda**. La ciudad había caído hacia el 3500 a. C., y algunos la consideran la batalla urbana más antigua que se conoce en la zona.
+Encima de las ruinas, la capa siguiente está llena de objetos del sur.
+La conclusión parece fácil. Los de Uruk la tomaron. Pero una bala de barro no lleva firma. Pudieron ser ellos, o pudieron llegar después a un sitio vacío. No está probado.
+### Una ciudad de nueva planta
+Hacia el 3400 a. C. ocurrió lo más sorprendente.
+En la orilla del Éufrates, en Siria, donde no había nada, alguien levantó una ciudad entera. Hoy se llama **Habuba Kabira**. No creció poco a poco como una aldea. Alguien la dibujó antes. Las calles principales iban de norte a sur, estaban pavimentadas y tenían desagües. Un muro de adobe de tres metros de ancho la protegía por el lado de tierra, con torres a la misma distancia unas de otras y dos puertas.
+!fig sumer-06
+Las casas eran como las de Uruk. Los cacharros eran como los de Uruk. Hasta los templos de la colina de al lado, **Tell Qanas**, eran como los de Uruk. Quien naciera allí podía crecer sin saber lo lejísimos que estaba de la primera Uruk.
+### La vida en Habuba
+¿Quién vivía allí? No eran soldados en un cuartel. Había casas grandes con patio, casas pequeñas, cocinas, talleres. Había familias.
+Trabajaban el metal. Los análisis de los restos de un taller indican que allí se separaba la plata del plomo a fuerza de calor, una técnica llamada **copelación**. Es una de las pruebas más antiguas que se conocen, y explica muy bien qué hacía alguien tan lejos de casa y tan cerca de las montañas.
+Llevaban las cuentas con fichas, con tapones sellados y con tablillas que solo tenían números. Los campos quedaban fuera del muro.
+Unos kilómetros más arriba, en lo alto de una montaña, estaba **Jebel Aruda**, con dos templos y unas casas espaciosas. Se ha pensado que allí vivían los que mandaban en la zona. Las vistas, desde luego, eran mejores.
+### Los puestos de Irán
+Por el otro lado, hacia el este, el camino subía a la meseta.
+**Susa**, en la llanura al pie de los montes, compartía con el sur los sellos, las vasijas y las cuentas, pero siguió siendo ella misma. Mucho más arriba, en **Godin Tepe**, apareció un recinto ovalado en medio de un poblado de la zona. Dentro, casi todo era del sur o de Susa. Fuera, casi nada.
+Parece un puesto de comerciantes en la ruta por la que bajaban el **lapislázuli**, la piedra azul de Afganistán, y quizá el estaño. Una puerta, un patio, un almacén. Gente que había venido a trabajar y pensaba volver.
+### Moda, imitación y un cuchillo de Egipto
+Muchos nunca vieron a nadie de Uruk y acabaron usando sus cosas.
+Un jefe del norte ponía conos de colores en su templo. Una familia de Turquía cambiaba de cacharros. Hasta en Egipto, en el mango de un cuchillo de marfil, aparece un señor con barba y gorro que sujeta dos leones, igual que en los sellos del sur. Se conserva en el Louvre. Nadie piensa que Uruk mandara en Egipto. A alguien le pareció elegante.
+El investigador **Pascal Butterlin** lo llama una «cultura-mundo». Se puede vestir como en un país lejano sin obedecer a su gobierno.
+### Se fueron
+Entre el 3200 y el 3100 a. C., Habuba Kabira se vació.
+No hay incendio, ni cadáveres, ni flechas. Tampoco se ha encontrado un cementerio, y es raro en una ciudad que duró ciento veinte años. No sabemos dónde enterraban a los suyos. Un día recogieron y se marcharon. En Jebel Aruda, en Hacınebi, en Godin, más o menos lo mismo.
+¿Volvieron al sur? ¿Se mezclaron con sus vecinos? No hay ninguna pista clara.
+### Cada uno por su lado
+En pocas generaciones, el mundo se hizo otra vez pequeño.
+En el norte volvieron las costumbres de antes, y muchas ciudades menguaron. Arslantepe tuvo todavía un palacio espléndido, y ardió hacia el 3000 a. C. En Irán nació una cultura propia, la **protoelamita**, con su propia escritura. En Uruk derribaron los grandes edificios del Eanna y lo reorganizaron todo.
+En el sur, las ciudades se multiplicaron, y pronto empezaron a pelearse entre ellas. Tardarían ochocientos años en volver a llegar tan lejos. Y entonces, con **Sargón de Acad**, irían con ejército.
+### Con el agua al cuello
+Nadie se acordó. Ni un poema sumerio habla de Habuba Kabira.
+Apareció porque iba a desaparecer. En los años sesenta, Siria decidió construir una gran presa en el Éufrates, y se pidió ayuda a arqueólogos de medio mundo para mirar qué había en el valle antes de inundarlo. Un equipo alemán, dirigido por **Ernst Heinrich** y **Eva Strommenger**, excavó allí entre 1969 y 1975. En la colina de al lado trabajó uno belga, el de **André Finet**.
+Esperaban un poblado. Encontraron una ciudad de Uruk en Siria. Dibujaron todo lo que pudieron, y el agua subió.
+En 1993, el investigador **Guillermo Algaze** reunió todas aquellas piezas y propuso una explicación que se sigue discutiendo. La guerra en Siria paró después las excavaciones durante años. La ciudad sigue debajo del embalse.
+# III. Entender lo que pasó
+## 3.1 Tres maneras de estar lejos de casa
+**En pocas palabras.** Fundar una ciudad, vivir en un barrio o copiar al vecino. No es lo mismo.
+| Tipo | Ejemplo | Qué se encuentra |
+| Ciudad nueva | Habuba Kabira, Jebel Aruda | Casas, calles, muralla, cerámica y sellos del sur desde el primer día |
+| Barrio o puesto | Hacınebi, Godin Tepe | Objetos del sur en una zona concreta, rodeada de cultura local |
+| Adopción | Susa y, en distinto grado, muchos otros | La población cambia sus objetos y su administración |
+!nota La clasificación es moderna y hay lugares que no encajan bien. Tell Brak conservó objetos propios junto a los del sur.
+## 3.2 Por qué salieron
+**En pocas palabras.** El metal, la piedra y la madera son la explicación más repetida. No es la única.
+!caja Se discute: cuatro explicaciones
 **Comercio desigual.** Guillermo Algaze propuso en 1993 que el sur, falto de recursos, organizó una red de puestos para obtenerlos, a la manera de los «sistemas mundiales» que se estudian en épocas modernas.
 **Vecinos con poder.** Gil Stein, a partir de Hacınebi, defiende que los llegados del sur eran pocos, vivían entre la población local y dependían de ella.
 **Un estilo compartido.** Pascal Butterlin habla de una «cultura-mundo»: muchas regiones adoptaron rasgos del sur porque les convenían.
 **Huida o tierras.** Otros han pensado en refugiados, en busca de campos o de pastos para las ovejas.
 !fin
-## Cómo lo sabemos
-No hay ningún texto que hable de esta expansión. Todo se deduce de casas, vasijas, sellos y tablillas con números. Muchos yacimientos se excavaron deprisa en los años setenta, antes de quedar bajo los embalses del Éufrates. La guerra en Siria detuvo después el trabajo durante años.
-# Protagonistas
-## Tres maneras de estar lejos de casa
-| Tipo | Ejemplo | Qué se encuentra |
-| Ciudad nueva | Habuba Kabira, Jebel Aruda | Casas, calles, muralla, cerámica y sellos del sur desde el primer día |
-| Barrio o puesto | Hacınebi, Godin Tepe | Objetos del sur en una zona concreta, rodeada de cultura local |
-| Adopción | Susa, en distinto grado muchos otros | La población cambia sus objetos y su administración |
-!nota La clasificación es moderna y hay lugares que no encajan bien. Tell Brak conservó objetos propios junto a los del sur.
-## La gente
-¿Quiénes eran? Comerciantes, artesanos, administradores y familias. Lo sugieren las casas y los talleres, no solo los almacenes. No sabemos qué lengua hablaban ni si obedecían a la ciudad de Uruk. «Uruk» es aquí el nombre que los arqueólogos dan a una cultura. No prueba que un gobierno de Uruk dirigiera la operación.
-# Lo que pasó
-## Habuba Kabira, una ciudad de nueva planta
-La excavó un equipo alemán dirigido por Ernst Heinrich y Eva Strommenger entre 1969 y 1975. Ocupaba unas 18 hectáreas, algo más de 20 con las afueras. Tenía calles pavimentadas de norte a sur, desagües y un muro de adobe de unos 3 metros de ancho, con torres a intervalos regulares y dos puertas. En la colina vecina de Tell Qanas estaban los templos y los edificios administrativos.
-!fig sumer-06
-Alguien la diseñó. No creció poco a poco como una aldea. Se han encontrado fichas, tapones de jarra sellados y tablillas numéricas: las mismas herramientas de control que en el sur. No aparecieron tumbas.
-## Hacınebi, vivir entre otros
-En esta colina de Turquía, los excavadores separaron dos basuras. En una había vasijas, cuchillos de arcilla y restos de comida propios del sur. En la otra, los de la población local. Los dos grupos vivieron cerca durante generaciones, y no hay señales claras de que uno dominara al otro.
-## Tell Brak, un vecino que cambia
+## 3.3 Quién participó
+**En pocas palabras.** Gente corriente, por lo que parece, y ningún nombre.
+Comerciantes, artesanos, administradores y familias. Lo sugieren las casas y los talleres. No sabemos qué lengua hablaban ni si obedecían a la ciudad de Uruk. «Uruk» es aquí el nombre que los arqueólogos dan a una cultura. No prueba que un gobierno de Uruk dirigiera la operación.
+## 3.4 Tell Brak, un vecino que cambia
+**En pocas palabras.** El caso más difícil de leer.
 La ciudad se redujo en la segunda mitad del milenio y su barrio exterior se abandonó. Hay niveles quemados. En su santuario más famoso, el Templo de los Ojos, aparecen adornos de estilo del sur. ¿Llegaron los del sur a una ciudad en crisis o ayudaron a provocarla? Las excavaciones no permiten decidirlo.
-## Irán: Susa y Godin
-Susa compartió con el sur la cerámica, los sellos y las tablillas numéricas. En Godin Tepe, camino de las montañas, un recinto ovalado dentro del poblado reunía objetos de tipo Uruk. Se ha interpretado como un puesto de comerciantes, quizá venidos de la propia Susa.
-# Después
-## El abandono
-Hacia finales del milenio, Habuba Kabira se vació. No hay una gran destrucción. Se fueron. En otros lugares los rasgos del sur desaparecen y vuelven las tradiciones locales. En la propia Uruk, por las mismas fechas o poco después, los grandes edificios del Eanna se derribaron y se reorganizó el recinto.
-!caja Se discute: ¿por qué acabó?
-Se han propuesto un cambio de clima, problemas en las ciudades del sur, la resistencia de las poblaciones del norte y el fin de la demanda. Ninguna explicación convence a todos, y es posible que cada lugar tuviera la suya.
-!fin
-## Consecuencias
+# IV. Las consecuencias
+## 4.1 Por qué acabó
+**En pocas palabras.** No se sabe.
+| Explicación | A favor | En contra |
+| Un cambio de clima | Hay indicios de sequía y frío hacia 3200 – 3100 a. C. | No afectaría igual a todos los lugares |
+| Problemas en el sur | En Uruk se derriban los grandes edificios | No sabemos qué ocurrió primero |
+| Resistencia del norte | Vuelven las costumbres locales | Las colonias no muestran destrucción |
+| Ya no compensaba | Las rutas pudieron cambiar | No se puede demostrar |
+## 4.2 Qué cambió
 - **En el norte,** muchas ciudades menguaron. La vida urbana volvió con fuerza siglos más tarde.
 - **En Irán,** creció una cultura propia, la protoelamita, con su propia escritura.
 - **En el sur,** las ciudades se multiplicaron y empezó la época de los reinos rivales.
 - **En la administración,** quedó una manera de sellar, contar y repartir conocida en una región enorme.
-# Cierre
-## Mito y realidad
-- **«Fue el primer imperio.»** No hay pruebas de conquista ni de un gobierno común.
+## 4.3 Mito y realidad
+- **«Fue el primer imperio.»** No hay pruebas de un gobierno común.
 - **«Uruk llevó la civilización al norte.»** El norte tenía ciudades y administración antes.
-- **«Las colonias eran militares.»** Habuba Kabira tenía muralla, pero no se han hallado un cuartel ni restos de batalla.
-## Dónde verlo hoy
-- **Habuba Kabira y Jebel Aruda, Siria:** Habuba Kabira está casi toda bajo las aguas del embalse del Éufrates.
-- **Arslantepe, Turquía:** Patrimonio Mundial, con visita.
-- **Museo del Louvre, París:** objetos de Susa de esta época.
-## Glosario
+- **«Las colonias eran cuarteles.»** Habuba Kabira tenía muralla, pero no se han hallado un cuartel ni restos de batalla.
+- **«Todo fue pacífico.»** Hamoukar recuerda que no se puede asegurar.
+# V. Cómo lo sabemos
+## 5.1 Las pistas
+**En pocas palabras.** Casas, vasijas, sellos, basuras y tablillas con números.
+Muchos yacimientos se excavaron deprisa en los años setenta, antes de quedar bajo los embalses del Éufrates. La guerra en Siria detuvo después el trabajo. Las fechas dependen del radiocarbono, que en estos siglos deja márgenes amplios.
+## 5.2 Lo seguro y lo dudoso
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que hubo gente del sur viviendo en el norte | Que buscaban metales, piedra y madera | Si alguien los envió |
+| Que Habuba Kabira se planificó | Que muchos eran comerciantes y artesanos | Qué lengua hablaban |
+| Que las colonias se abandonaron | Que Hamoukar fue atacada desde el sur | Por qué se marcharon y adónde |
+## 5.3 Dónde verlo hoy
+- **Habuba Kabira, Siria.** Casi toda bajo las aguas del embalse del Éufrates.
+- **Arslantepe, Turquía.** Patrimonio Mundial, con visita.
+- **Museo del Louvre, París.** Objetos de Susa y el cuchillo de Gebel el-Arak.
+# VI. Apéndices
+## 6.1 Glosario
+- **Copelación:** técnica para separar la plata del plomo con calor.
 - **Cuenco de borde biselado:** recipiente tosco hecho en serie, señal habitual de la cultura de Uruk.
 - **Enclave:** grupo o barrio de una comunidad dentro del territorio de otra.
+- **Honda:** tira de cuero o tela para lanzar proyectiles.
 - **Sistema mundial:** teoría que explica las relaciones entre un centro fuerte y una periferia que le suministra recursos.
-## Documentos relacionados
+## 6.2 Para seguir leyendo
 [Uruk](uruk) · [Invención de la escritura](invencion-de-la-escritura) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - McMahon, A. «Early Urbanism in Northern Mesopotamia». *Journal of Archaeological Research*, 2020.
-- Wikipedia en inglés, «Uruk period» y «Habuba Kabira», para las medidas del yacimiento y el resumen de las teorías.
+- Wikipedia en inglés, «Uruk period», «Habuba Kabira» y «Hamoukar», para las medidas de los yacimientos y el resumen de las teorías.
 **Citadas a través de las anteriores**
 - Algaze, G. *The Uruk World System*. University of Chicago Press, 1993.
 - Stein, G. *Rethinking World-Systems*. University of Arizona Press, 1999.
 - Butterlin, P. *Les temps proto-urbains de Mésopotamie*, 2003.
+- Pernicka, E. et al., estudio sobre la producción de plata por copelación en Habuba Kabira.
 - Rothman, M. (ed.). *Uruk Mesopotamia and Its Neighbors*, 2001.

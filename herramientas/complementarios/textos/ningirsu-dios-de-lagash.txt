@@ -1,9 +1,15 @@
-resumen: La tormenta con armas: el dios de Girsu, dueño del campo por el que Lagash y Umma lucharon durante generaciones.
+resumen: La tormenta con armas: el dios de Girsu que era dueño de un campo, ganaba guerras y encargó un templo en sueños. Su historia entera, desde el primer adobe hasta el último.
 relacionados: religion-sumeria girsu lagash ninurta-el-dios-guerrero guerra-entre-lagash-y-umma eannatum-de-lagash gudea-de-lagash urukagina cilindros-de-gudea
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada En una estela rota, un gigante sostiene una red llena de enemigos. No es el rey. El rey va en el otro lado de la piedra, más pequeño. Quien ha ganado la guerra es Ningirsu.
+Si nunca has oído hablar de él, basta con cuatro ideas:
+- **De quién era.** De los **sumerios** del estado de **[Lagash](lagash)**.
+- **Cuál era su ciudad.** **[Girsu](girsu)**. Su nombre quiere decir justo eso, «señor de Girsu».
+- **De qué se ocupaba.** De la tormenta, la crecida, la guerra y los campos.
+- **Por qué importa.** Porque es el dios sumerio cuya casa conocemos mejor. Tenemos el edificio, el plano y el relato de cómo se construyó.
+### Ficha rápida
 : Nombre = Ningirsu, «señor de Girsu»
 : Ámbito = La tormenta, la crecida, la guerra y los campos
 : Ciudad = Girsu, en el estado de Lagash
@@ -12,12 +18,7 @@ relacionados: religion-sumeria girsu lagash ninurta-el-dios-guerrero guerra-entr
 : Esposa = Baba
 : Emblema = Imdugud o Anzu, águila con cabeza de león
 : Armas = La red, la maza Sharur
-## En pocas palabras
-Ningirsu era el verdadero señor del estado de Lagash. Los gobernantes se presentaban como sus administradores. El Gu-edena, la llanura disputada con Umma, era «su campo». Al principio fue probablemente una divinidad de la nube de tormenta, que trae el agua y también el desastre. Con el tiempo se fundió con Ninurta de Nippur.
-## Cómo lo sabemos
-Por el templo de Girsu, excavado desde 1877, y por cientos de inscripciones. Las más ricas son la Estela de los Buitres y los dos cilindros de Gudea.
-!fig foto-buitres En el fragmento de arriba se ve al dios con la red y el águila con cabeza de león.
-## Línea del tiempo
+### Línea del tiempo
 > c. 3000 – 2600 a. C. = Primer santuario conocido en el montículo K de Girsu.
 > c. 2500 a. C. = Ur-Nanshe lo reconstruye.
 > c. 2450 a. C. = Eannatum le atribuye la victoria sobre Umma.
@@ -25,41 +26,114 @@ Por el templo de Girsu, excavado desde 1877, y por cientos de inscripciones. Las
 > c. 2340 a. C. = Lugalzagesi saquea los santuarios.
 > Siglo XXII a. C. = Gudea levanta un nuevo Eninnu.
 > c. 1750 a. C. = El templo deja de usarse.
-# El dios
-## Trueno con alas
-Imdugud, el ave de cabeza de león, era la nube negra que ruge. En el arte de Lagash clava las garras en dos animales. En un mito robó a Enlil la Tablilla de los Destinos. Según el arqueólogo Sébastien Rey, la tradición de Girsu cuenta que el dios la domó en lugar de matarla, y por eso es su emblema.
+## 1.2 Por qué importa
+De la mayoría de los dioses sumerios tenemos los cuentos y nos falta la casa, o al revés. De este tenemos las dos cosas.
+Y enseña muy bien **para qué servía un dios en una ciudad sumeria**. Ningirsu no era solo alguien a quien se rezaba. Era el propietario. Las tierras eran suyas, el ejército era suyo y el gobernante era su encargado. Cuando la ciudad iba a la guerra, iba a defender la finca del jefe.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Ningirsu contada entera y en orden, desde el primer santuario hasta que se apagó la última lámpara. En ella se mezclan lo que se contaba del dios y lo que hicieron por él los reyes de Lagash, que dejaron mucho escrito.
+### La nube que rugía
+En el sur de Irak llueve poco, y cuando llueve lo hace de golpe. El cielo se pone negro, truena y los canales se desbordan. Es el agua que hace falta y es también la que se lleva la casa.
+Se cree que Ningirsu empezó siendo eso: la tormenta. Su emblema era un pájaro enorme con cabeza de león, **Imdugud**, más conocido como **Anzu**. El pájaro es la nube. La cabeza de león es el trueno.
+### Un cuarto en una colina
+Hacia el 3000 a. C., o un poco después, en Girsu había una colina baja, formada por restos de casas más antiguas. Allí se le hizo una casa.
+Los arqueólogos llaman a ese lugar **montículo K**. El templo se rehízo encima de sí mismo varias veces. Era un edificio de ladrillo sobre una plataforma, con almacenes a su lado, y dentro había mazas de piedra y objetos de metal regalados al dios.
+### El rey que llevaba el cesto
+Hacia el 2500 a. C., un rey llamado **[Ur-Nanshe](ur-nanshe)** lo reconstruyó. En una placa famosa aparece él mismo con un cesto de barro en la cabeza, como un peón, rodeado de sus hijos.
+Es una foto de campaña electoral, con cuatro mil quinientos años. El mensaje era claro: el rey trabaja para el dios.
+### El campo del dios
+A unos kilómetros empezaba el **Gu-edena**, una llanura con buena hierba y buena tierra. Al otro lado vivía **[Umma](umma)**.
+Los de Umma decían que parte de aquello era suyo. Los de Lagash contestaban con una frase que no se podía discutir: **es el campo de Ningirsu**. Lo había fijado Enlil, padre de los dioses, al trazar la frontera entre Ningirsu y el dios de Umma.
+Con eso, cruzar la acequia dejaba de ser un pleito entre vecinos. Era robarle a un dios. Y una guerra por algo así no se puede cerrar partiendo la diferencia.
+### Un gigante a los pies de la cama
+Hacia el 2450 a. C., **[Eannatum](eannatum-de-lagash)**, nieto de Ur-Nanshe, contó de dónde venía él.
+Lo había engendrado el propio Ningirsu. Una diosa lo tomó en brazos, otra le dio el pecho. El dios lo midió con el palmo de la mano y el niño medía mucho más que un niño. Más tarde, en sueños, se le puso a la cabecera y le dijo que Umma caería.
+Umma cayó. Eannatum mandó hacer la **Estela de los Buitres**. Por un lado va él con sus soldados. Por el otro, mucho más grande, el dios sujeta una red con los vencidos dentro, y le da con la maza en la cabeza a uno que intenta salir.
+!fig foto-buitres En el fragmento de arriba se ve al dios con la red y el águila con cabeza de león.
+### El vaso de plata
+La guerra siguió durante generaciones. Hacia el 2400 a. C., **[Enmetena](entemena)** volvió a ganar, arregló el templo y regaló al dios un vaso de plata para la comida de cada mes.
+Es una de las piezas más bonitas de Sumer. Alrededor lleva cuatro veces al pájaro de cabeza de león, con las garras clavadas en leones, ciervos y cabras.
 !fig foto-vaso-enmetena El vaso de plata de Enmetena, ofrecido a Ningirsu, con el águila de cabeza de león.
-## El dueño del campo
-Cuando Umma cruzaba el canal, no invadía Lagash: robaba a Ningirsu. Esa idea daba a la guerra una razón que no se podía negociar. Lo cuenta con detalle [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma).
-## El que elige
-[Urukagina](urukagina) dijo que Ningirsu lo escogió entre 36.000 personas y que pactó con él no entregar la viuda ni el huérfano al poderoso.
-# Su casa
-## El Eninnu
-Hubo dos lugares. Hasta la destrucción de Lugalzagesi, el templo estuvo en el montículo K. Después se trasladó a otra colina, y allí [Gudea](gudea-de-lagash) construyó el más famoso, «el Anzu blanco». El equipo del Museo Británico excavó sus muros entre 2016 y 2022. Coinciden con el plano grabado sobre las rodillas de una estatua de Gudea.
+### Uno entre treinta y seis mil
+Los dueños también pueden enfadarse con sus encargados.
+Hacia el 2350 a. C., **[Urukagina](urukagina)** contó que los gobernantes anteriores se habían quedado con lo que era del dios. Sus bueyes araban los huertos de cebollas del palacio. Entonces Ningirsu buscó a alguien mejor y lo cogió de la mano a él, **uno entre 36.000**.
+Prometió devolver al dios sus casas y sus campos. Prometió no entregar al huérfano y a la viuda en manos del poderoso. Lo cuenta él, claro. Aun así, es de las primeras veces que alguien escribe que gobernar consiste en eso.
+### El día que ardió
+Pocos años después llegó **[Lugalzagesi](lugalzagesi)**, el rey de Umma, y quemó los santuarios de Lagash. Se llevó la plata y las piedras.
+Un escriba apuntó la lista, casa por casa, y cerró con una frase tremenda. El hombre de Umma ha pecado contra Ningirsu. Que su propia diosa cargue con la culpa.
+La casa de la colina vieja no volvió a ser la misma. Con el tiempo, el dios se mudó a otro montículo cercano.
+### El hombre alto como el cielo
+Pasaron casi dos siglos. Hacia el 2120 a. C. gobernaba **[Gudea](gudea-de-lagash)**, y el río bajaba sin fuerza.
+Una noche soñó. Había un hombre **alto como el cielo y ancho como la tierra**. Tenía cabeza de dios, alas de pájaro y, de cintura para abajo, una tormenta. A cada lado se tumbaba un león. Le mandaba construir su casa, pero Gudea no sabía quién era.
+Se subió a una barca y fue a preguntar a **Nanshe**, la diosa que explicaba los sueños. Es mi hermano Ningirsu, le dijo ella. Quiere que le hagas su templo. Regálale un carro, que le gustan, y te enseñará el plano.
+**Es la mejor descripción que tenemos del dios.** Y es la de alguien a quien no se acaba de ver.
+### La obra
+El dios se le apareció otra vez. El día en que pongas los cimientos, le prometió, haré venir la lluvia. Habrá agua en los canales y aceite de sobra.
+Gudea paró los pleitos. En la ciudad no se castigó a nadie mientras duró. Moldeó el primer ladrillo con sus manos. Trajo cedros del monte, piedra negra de más allá del mar, cobre y oro. El templo se llamó **Eninnu**, «casa cincuenta», el Anzu blanco.
 !fig foto-gudea-plano
-## El sueño
-Gudea vio en sueños a un hombre alto como el cielo, con alas y cabeza de dios y la tormenta en las piernas. No supo quién era hasta que se lo explicó la diosa Nanshe. Es la mejor descripción que tenemos del dios.
-# Cierre
-## Ningirsu y Ninurta
+### La mudanza
+Cuando estuvo acabado, Ningirsu entró en su casa. Gudea lo cuenta como quien describe la llegada de un gran señor con todo su servicio.
+Un dios se encargaba de sus armas. Otro, de sus burros. Había quien llevaba las cabras, quien tocaba el tambor para calmarlo cuando estaba de mal humor, quien vigilaba los peces y quien medía el campo. Su esposa, **Baba**, entró en sus habitaciones.
+Hubo siete días de fiesta. La criada fue igual que la señora, y el esclavo caminó al lado del amo.
+### Las bodas del año
+Cada año, en la fiesta de Año Nuevo, el dios llevaba regalos de boda a Baba, y Gudea aumentó la lista: bueyes, ovejas, dátiles, pescado, manteca, higos.
+La gente veía pasar todo aquello. Seguramente era de los pocos días en que podía sentirse invitada en la casa del amo.
+### El nombre que se fue borrando
+Los reyes de [Ur](iii-dinastia-de-ur) convirtieron Lagash en una provincia. Al dios se le siguió dando de comer, pero ya no decidía guerras.
+Hacia el 1750 a. C., el sur se quedó sin agua. Los canales se cegaron y la gente se marchó. **El templo dejó de usarse.** Sus historias siguieron vivas bajo otro nombre, el de **[Ninurta](ninurta-el-dios-guerrero)**, el dios guerrero de Nippur, al que cada vez se parecía más.
+### Gudea tenía razón
+A partir de 1877, los franceses encontraron en Girsu las estatuas, los cilindros y la estela. Buscaron el templo y lo dieron casi por perdido.
+Entre 2016 y 2022, un equipo iraquí y del Museo Británico volvió a excavar. Aparecieron los muros. Tenían la forma del plano que una estatua de Gudea lleva dibujado sobre las rodillas desde hace cuatro mil años.
+# III. Quién era Ningirsu
+## 3.1 El nombre
+**En pocas palabras.** «Señor de Girsu».
+Es más un cargo que un nombre. Como quien dice «el duque». Por eso muchos creen que debajo había otro dios con nombre propio, quizá el mismo Ninurta.
+## 3.2 El pájaro
+**En pocas palabras.** Unas veces es su enemigo y otras su escudo.
+En el poema de Anzu, un dios mata al pájaro porque ha robado la Tablilla de los Destinos. En la versión más antigua que se conserva, ese dios es Ningirsu. En el arte de Lagash, en cambio, el pájaro es su emblema y está muy vivo. El arqueólogo **Sébastien Rey** explica que en Girsu se contaba que lo había domado.
+## 3.3 El propietario
+**En pocas palabras.** La ciudad era su finca.
+Cuando Umma cruzaba el canal, no invadía Lagash: robaba a Ningirsu. Esa idea daba a la guerra una razón que no se podía negociar. Lo cuenta con detalle [Guerra entre Lagash y Umma](guerra-entre-lagash-y-umma).
+## 3.4 Ningirsu y Ninurta
+**En pocas palabras.** Dos dioses que acabaron siendo uno.
 !caja Se discute: ¿uno o dos?
 Los dos son hijos de Enlil, guerreros y agricultores, y comparten mitos. En época histórica se los trató como el mismo dios. **Jeremy Black y Anthony Green** admiten que pudieron nacer separados. Cuando Girsu perdió peso, el nombre que quedó fue Ninurta.
 !fin
-## Lo que no sabemos
-- Cómo era la estatua de su templo.
-- Qué significa exactamente el «cincuenta» de su casa. Se suele relacionar con el número de poderes que le dio Enlil.
-## Dónde verlo hoy
+# IV. Cómo se le adoraba
+## 4.1 Las dos casas
+**En pocas palabras.** Una en la colina vieja y otra en la nueva.
+La primera estuvo en el montículo K hasta la destrucción de Lugalzagesi. La segunda, la de Gudea, es la que excavó el equipo del Museo Británico.
+## 4.2 El servicio
+**En pocas palabras.** Lo mismo que en un palacio: comida, música, ropa y animales.
+Los archivos de Girsu, los más ricos de su época, son sobre todo de la casa de Baba. Anotan raciones, pescado, cebada y rebaños. Gracias a esas cuentas sabemos cómo funcionaba una gran casa sumeria por dentro.
+# V. Lo que queda de él
+## 5.1 Mito y realidad
+- **«Ganó la guerra contra Umma.»** La ganó Lagash varias veces, y al final la perdió. En las inscripciones, el que gana es siempre el dios.
+- **«Todo el país era del templo.»** Se creyó mucho tiempo por los archivos de Girsu. Hoy se sabe que también había tierras del palacio y de familias.
+- **«Es un dios menor.»** Fuera de Lagash, sí. En Lagash no había nadie por encima.
+## 5.2 Cómo lo sabemos
+Por el templo de Girsu, excavado desde 1877, y por cientos de inscripciones. Las más ricas son la Estela de los Buitres y los dos cilindros de Gudea.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que era el dios principal de Lagash | Que empezó siendo la nube de tormenta | Cómo era su estatua |
+| Que Gudea le construyó el Eninnu | Que en Girsu se contaba que domó al pájaro | Qué significa el «cincuenta» de su casa; quizá los poderes que le dio Enlil |
+| Que se unió a Ninurta | Que al principio eran dos dioses | Cuándo se unieron |
+## 5.3 Dónde verlo hoy
 - **Museo del Louvre, París:** la Estela de los Buitres, el vaso de Enmetena y los cilindros y estatuas de Gudea.
 - **Tello, Irak:** el recinto del Eninnu.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - **Anzu o Imdugud:** ave fabulosa de la tormenta.
 - **Gu-edena:** llanura disputada entre Lagash y Umma.
-## Documentos relacionados
+- **Eninnu:** «casa cincuenta», el templo de Ningirsu.
+## 6.2 Para seguir leyendo
 [Girsu](girsu) · [Ninurta](ninurta-el-dios-guerrero) · [Gudea](gudea-de-lagash) · [Religión sumeria](religion-sumeria) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Rey, S. *The Temple of Ningirsu: The Culture of the Sacred in Mesopotamia*. Eisenbrauns, capítulo 1.
 - *La construcción del templo de Ningirsu* (2.1.7). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 - Wikipedia en inglés, «Ninurta», para la relación entre los dos dioses.
+- Wikipedia en inglés: «Anzû», para la versión antigua del poema.
 **Citadas a través de las anteriores**
 - Black, J. y Green, A. *Gods, Demons and Symbols of Ancient Mesopotamia*, 1992.
 - Falkenstein, A. *Die Inschriften Gudeas von Lagaš*, 1966.

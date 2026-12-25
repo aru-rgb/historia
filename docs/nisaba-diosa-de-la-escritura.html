@@ -1,0 +1,152 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">«¡Alabada sea Nisaba!» Con esas palabras acaban muchas obras sumerias. Es la firma de un oficio entero: la de alguien que suelta la caña, mira la arcilla y respira.</p>
+<p>Si nunca has oído hablar de ella, basta con cuatro ideas:</p>
+<ul><li><b>De quién era.</b> De los <b>sumerios</b>, y sobre todo de los escribas.</li><li><b>Cuál era su ciudad.</b> <b>Eresh</b>, que todavía no se ha encontrado con seguridad.</li><li><b>De qué se ocupaba.</b> Del grano, y también de contar, medir y escribir.</li><li><b>Por qué importa.</b> Porque los primeros que escribieron en el mundo pusieron ese invento en manos de una diosa.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Nisaba o Nidaba; la lectura se discute</dd><dt>Título</dt><dd>«Primera escriba de An»</dd><dt>Ámbito</dt><dd>El grano, las cuentas, la medida y la escritura</dd><dt>Ciudad</dt><dd>Eresh, no localizada con seguridad</dd><dt>Esposo</dt><dd>Haya</dd><dt>Hija</dt><dd>Sud, que se convirtió en Ninlil</dd><dt>Relevo</dt><dd>Nabu, desde el II milenio a. C.</dd><dt>Imagen</dt><dd>Ninguna segura</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 3000 – 2800 a. C.</b>Aparece en textos arcaicos de Ur.</li><li><b>Siglo XXII a. C.</b>Gudea la ve en sueños con un estilete y una tablilla de estrellas.</li><li><b>c. 1800 a. C.</b>Las escuelas copian su himno y cierran los textos con su alabanza.</li><li><b>Después de c. 1600 a. C.</b>Las menciones son escasas y casi todas agrícolas.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>¿Qué tienen que ver una espiga y una letra? Para nosotros, nada. Para un sumerio, todo.</p>
+<p>La <a href="#doc-invencion-de-la-escritura">escritura</a> nació en almacenes. Servía para apuntar cuánta cebada entraba y cuánta salía. <b>Quien cuidaba el grano acabó cuidando los signos que lo contaban.</b> El salto que a nosotros nos parece enorme, ella lo dio sin moverse del sitio.</p>
+<p>Y si hoy sabemos algo de Sumer es por los suyos: por los chicos que copiaban tablillas y al final escribían su nombre.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Nisaba contada entera y en orden: lo que se decía de ella, las veces que aparece en historias de otros y lo que fue de su fama. Aventuras propias no se le conocen. Es lo que pasa con quienes toman nota: están en todas las historias y casi nunca son el protagonista.</p>
+<h3 id="la-espiga">La espiga</h3>
+<p>Hacia el 3000 a. C., en las tablillas más antiguas de <a href="#doc-ur">Ur</a>, ya sale su nombre. Se escribía con el dibujo de una planta de cereal.</p>
+<p>En algunos textos su nombre significa directamente «grano». Se molía a Nisaba, se amasaba a Nisaba. No era una falta de respeto. Era de lo que estaba hecho el pan.</p>
+<h3 id="una-nina-con-una-tablilla">Una niña con una tablilla</h3>
+<p>Su himno la presenta como a una señora de cielo estrellado. La crio la leche buena, entre plantas sagradas. Habla por siete cañas. Y en las manos tiene <b>una tablilla azul de lapislázuli</b>.</p>
+<p>El himno le va poniendo cargos, y al leerlos seguidos parecen un currículum. Primera escriba de An. Archivera de Enlil. Sabia de los dioses. Y en la misma frase, sin cambiar de tono: hace crecer la cebada y el lino en el surco.</p>
+<p>No veían contradicción. Quien no sabe contar el grano tampoco sabe guardarlo.</p>
+<figure class="ia" id="sumer-25" data-diseno="13 E · Inventos · fabricación" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Cómo se hacía una tablilla de arcilla"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-25-1600.webp" srcset="img/civ/sumer/sumer-25-640.webp 640w, img/civ/sumer/sumer-25-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Cómo se hacía una tablilla de arcilla. Cómo se hacía y se escribía una tablilla de arcilla."><svg class="ia-c" viewBox="0 0 2048 1152" preserveAspectRatio="none" aria-hidden="true"><text class="ia-r" x="215.0" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">1</text><text class="ia-r" x="215.0" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Preparar la arcilla</text><text class="ia-r" x="599.0" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">2</text><text class="ia-r" x="599.0" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Dar forma</text><text class="ia-r" x="952.3" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">3</text><text class="ia-r" x="952.3" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Cortar el cálamo</text><text class="ia-r" x="1351.7" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">4</text><text class="ia-r" x="1351.7" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Escribir</text><text class="ia-r" x="1798.1" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">5</text><text class="ia-r" x="1798.1" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Secar y archivar</text></svg></div><div class="ia-fila" style="--n:5"><span><b>1</b> Preparar la arcilla</span><span><b>2</b> Dar forma</span><span><b>3</b> Cortar el cálamo</span><span><b>4</b> Escribir</span><span><b>5</b> Secar y archivar</span></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Cómo se hacía una tablilla de arcilla"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-25-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""><svg class="ia-c" viewBox="0 0 2048 1152" preserveAspectRatio="none" aria-hidden="true"><text class="ia-r" x="215.0" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">1</text><text class="ia-r" x="215.0" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Preparar la arcilla</text><text class="ia-r" x="599.0" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">2</text><text class="ia-r" x="599.0" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Dar forma</text><text class="ia-r" x="952.3" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">3</text><text class="ia-r" x="952.3" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Cortar el cálamo</text><text class="ia-r" x="1351.7" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">4</text><text class="ia-r" x="1351.7" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Escribir</text><text class="ia-r" x="1798.1" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">5</text><text class="ia-r" x="1798.1" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Secar y archivar</text></svg></div><div class="ia-fila" style="--n:5"><span><b>1</b> Preparar la arcilla</span><span><b>2</b> Dar forma</span><span><b>3</b> Cortar el cálamo</span><span><b>4</b> Escribir</span><span><b>5</b> Secar y archivar</span></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Cómo se hacía una tablilla de arcilla</b>. Cómo se hacía y se escribía una tablilla de arcilla.<span class="ia-fu">Fuentes: Tablillas conservadas; textos escolares de la edubba; Robson, Mathematics in Ancient Iraq (2008).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<h3 id="la-casa-donde-se-aprende">La casa donde se aprende</h3>
+<p>Un día fue a verla <b><a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a></b>, el dios de la inteligencia.</p>
+<p>Le abrió la casa del saber. Le puso la tablilla azul sobre las rodillas, para que consultara la tablilla de las estrellas. Y la bendijo con lo que a un sumerio le parecía más bonito. Que seas la mantequilla en el corral, la crema en el redil. Que guardes el sello en el tesoro. Que seas la buena encargada en palacio, la que amontona grano en los graneros.</p>
+<p><b>Es la bendición de una persona de confianza.</b> No le desea que conquiste nada. Le desea que tenga las llaves.</p>
+<h3 id="la-vara-de-medir">La vara de medir</h3>
+<p>Cuando Enki repartió los trabajos del mundo, a cada dios le tocó uno. A Nisaba le puso en la mano <b>la vara de medir</b>. Ella estiraría la cuerda, marcaría los límites y sería la escriba del país.</p>
+<p>En la llanura, después de la riada, las lindes desaparecían bajo el barro. Alguien tenía que decir hasta dónde llegaba cada uno. Quien llevaba la vara evitaba muchas peleas, o las empezaba.</p>
+<h3 id="la-muchacha-de-la-puerta">La muchacha de la puerta</h3>
+<p>Tenía una hija, <b>Sud</b>. Era alta y muy guapa.</p>
+<p>Un forastero la vio en la puerta y le habló como no debía. Resultó ser <b><a href="#doc-enlil-senor-del-viento">Enlil</a></b>, el dios más poderoso. La chica le cerró la puerta.</p>
+<p>Él mandó a su ministro a pedir perdón y a pedir la mano. Nisaba escuchó hasta el final. No se dejó impresionar, y tampoco se hizo la ofendida más de lo necesario. Ha hablado con respeto. Lo pasado está olvidado. Que envíe los regalos.</p>
+<p>Llegaron rebaños, quesos, frutas y mulas cargadas de plata, hasta no caber en Eresh. La madre abrazó a la hija y le deseó hijos y buena suerte. Sud se marchó a <a href="#doc-nippur">Nippur</a> y cambió de nombre. Desde entonces se llamó <b><a href="#doc-ninlil-esposa-de-enlil">Ninlil</a></b>.</p>
+<h3 id="el-hechicero-que-se-equivoco-de-ciudad">El hechicero que se equivocó de ciudad</h3>
+<p>En otro poema, un hechicero llegado de Hamazi quiere arruinar a los rivales de su rey.</p>
+<p>Va a Eresh, la ciudad de Nisaba, y entra en el establo. Habla con las vacas y con las cabras, y se les corta la leche. El queso desaparece, el pastor llora, los niños pasan hambre.</p>
+<p>Entonces aparece en la orilla del río una <b>vieja sabia</b>, Sagburu. Los dos echan huevas de pez al agua y tiran de ellas. Él saca una carpa. Ella saca un águila, que se lleva la carpa. Él saca una oveja, ella un lobo. Él una vaca, ella un león. Cinco veces, y cinco veces pierde.</p>
+<p>¿Cómo se te ocurre, le dice la vieja, venir a hacer magia a Eresh, la ciudad de Nisaba, la que ama la diosa? Y lo tira al río.</p>
+<h3 id="la-mujer-del-sueno">La mujer del sueño</h3>
+<p>Hacia el 2120 a. C., <b><a href="#doc-gudea-de-lagash">Gudea</a></b>, gobernante de Lagash, soñó con un templo. En el sueño salía una mujer.</p>
+<p>Llevaba un <b>estilete</b> de metal brillante, la caña de escribir. Tenía sobre las rodillas una tablilla con estrellas y la consultaba en silencio.</p>
+<p>La intérprete de sueños no dudó. Es mi hermana Nisaba. Te está diciendo que construyas el templo siguiendo las estrellas.</p>
+<figure class="ia " id="foto-gudea-plano" style="--ar:1.3333"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: El plano sobre las rodillas de Gudea"><div class="ia-m"><img src="img/fotos/gudea-estatua-b-plano.jpg" width="1100" height="825" loading="lazy" decoding="async" alt="El plano sobre las rodillas de Gudea"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="El plano sobre las rodillas de Gudea"><div class="ia-m"><img src="img/fotos/gudea-estatua-b-plano.jpg" width="1100" height="825" loading="lazy" decoding="async" alt="El plano sobre las rodillas de Gudea"></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>El plano sobre las rodillas de Gudea</b>. Detalle de la estatua B: un recinto amurallado con entradas y contrafuertes, grabado en la piedra. Es uno de los planos de arquitectura más antiguos que se conservan.<span class="ia-av ia-av-no">Fotografía real. Wikimedia Commons, dominio público.</span></figcaption></figure>
+<h3 id="el-sacerdote-que-se-hizo-rey">El sacerdote que se hizo rey</h3>
+<p>En <b><a href="#doc-umma">Umma</a></b> se la quería mucho. Uno de sus gobernantes, <b><a href="#doc-lugalzagesi">Lugalzagesi</a></b>, presumía de ser su sacerdote y de haber sido criado con su leche.</p>
+<p>Hacia el 2340 a. C. quemó los templos de su vecina Lagash. El escriba de Lagash que apuntó los destrozos acabó así: <b>que Nisaba, su diosa, cargue con este pecado sobre su cuello</b>.</p>
+<p>Es una crueldad muy bien pensada. A la diosa que lleva las cuentas le apuntaba una deuda.</p>
+<h3 id="los-ninos-de-la-tablilla">Los niños de la tablilla</h3>
+<p>Hacia el 1800 a. C., en Nippur, los niños que aprendían a escribir pasaban años copiando. Listas de árboles, listas de peces, proverbios, himnos.</p>
+<p>Al terminar un poema ponían su nombre, y el de ella. <b>¡Alabada sea Nisaba!</b> Está al final de historias de héroes, de discusiones entre el pez y el pájaro, de ejercicios llenos de faltas. Es lo más parecido que hubo a poner «fin».</p>
+<h3 id="el-nuevo-jefe">El nuevo jefe</h3>
+<p>En esa misma época empezó a subir otro dios, <b><a href="#doc-nabu-dios-de-los-escribas">Nabu</a></b>. Era hijo de Marduk, el dios de Babilonia, y los escribas de Babilonia empezaron a llamarse servidores suyos.</p>
+<p>No fue de un día para otro. En ciudades de Siria, hacia el 1300 a. C., todavía había quien se presentaba como «servidor de Nabu y Nisaba». Pero la que había sido primera escriba del cielo fue quedando detrás. Volvió a ser, sobre todo, la diosa del cereal.</p>
+<h3 id="el-trigo-le-contesta">El trigo le contesta</h3>
+<p>De sus últimos tiempos queda una discusión en broma, escrita en acadio. El Trigo, con mayúscula, se encara con ella. La acusa de sembrar discordia y la llama señora del mundo de abajo.</p>
+<p>Es que el grano, para crecer, tiene que pasar una temporada bajo tierra.</p>
+<p>En una oración asiria del I milenio a. C. la siguen llamando <b>reina de la sabiduría</b>. Alguien se acordaba.</p>
+</section>
+<section class="hoja" data-blk="III. Quién era Nisaba">
+<span class="hb">III. Quién era Nisaba</span>
+<h2 id="3-1-el-nombre">3.1 El nombre</h2>
+<p><b>En pocas palabras.</b> Nisaba o Nidaba. No se sabe de dónde viene.</p>
+<p>Los especialistas prefieren hoy «Nisaba». También la llamaban <b>Nanibgal</b> y <b>Nunbarshegunu</b>, que tiene que ver con un cuerpo moteado, quizá como un campo de cebada.</p>
+<h2 id="3-2-su-familia">3.2 Su familia</h2>
+<table class="sm-tab"><thead><tr><th>Quién</th><th>Nombre</th></tr></thead><tbody><tr><td>Madre</td><td>Urash, la Tierra</td></tr><tr><td>Padre</td><td>An o Enlil, según el texto</td></tr><tr><td>Marido</td><td>Haya, dios de los sellos y los almacenes</td></tr><tr><td>Hija</td><td>Sud, después Ninlil</td></tr></tbody></table>
+<h2 id="3-3-las-cuatro-cosas-que-cuidaba">3.3 Las cuatro cosas que cuidaba</h2>
+<p><b>En pocas palabras.</b> Grano, cuentas, medida y escritura.</p>
+<p>Van en ese orden, y cada una trajo la siguiente.</p>
+</section>
+<section class="hoja" data-blk="IV. Cómo se la adoraba">
+<span class="hb">IV. Cómo se la adoraba</span>
+<h2 id="4-1-una-diosa-sin-casa-conocida">4.1 Una diosa sin casa conocida</h2>
+<p><b>En pocas palabras.</b> Su templo estaba en Eresh, y Eresh está perdida.</p>
+<p>Se ha propuesto que fuera <b>Abu Salabikh</b>, un yacimiento cerca de Nippur, entre otros lugares. Cuando la ciudad decayó, su culto pudo mudarse a Nippur, donde compartía templo con su hija. En Umma tenía su fiesta.</p>
+<h2 id="4-2-sus-fieles">4.2 Sus fieles</h2>
+<p><b>En pocas palabras.</b> Los que sabían escribir.</p>
+<p>Eran pocos y tenían mucho orgullo de oficio. Casi todos los dioses eran de una ciudad. Ella era de una profesión.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de ella">
+<span class="hb">V. Lo que queda de ella</span>
+<h2 id="5-1-por-que-la-sustituyeron">5.1 Por qué la sustituyeron</h2>
+<div class="box"><h4>Se discute</h4>
+<p>El ascenso de Nabu coincide con el de Babilonia, y con una escuela en la que casi solo había hombres. Algunas investigadoras lo ven como un ejemplo del retroceso de las diosas en el II milenio a. C. <b>Es una interpretación</b>: los textos no explican el cambio.</p>
+</div>
+<h2 id="5-2-mito-y-realidad">5.2 Mito y realidad</h2>
+<ul><li><b>«Inventó la escritura.»</b> Los sumerios lo contaban de otra forma: en un poema la inventa Enmerkar, rey de Uruk.</li><li><b>«Prueba que las escribas eran mujeres.»</b> Hubo mujeres escribas documentadas, pero fueron minoría.</li></ul>
+<h2 id="5-3-como-lo-sabemos">5.3 Cómo lo sabemos</h2>
+<p>Por su himno, por los finales de cientos de tablillas y por sus apariciones en poemas de otros.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que era diosa del cereal y de la escritura</td><td>Que lo primero fue el cereal</td><td>Cómo se pronunciaba su nombre</td></tr><tr><td>Que los escribas cerraban los textos con su alabanza</td><td>Que Eresh es Abu Salabikh u otro lugar cercano</td><td>Si alguna de las diosas con espigas de los sellos es ella</td></tr><tr><td>Que Nabu ocupó su sitio</td><td>Que influyó el ascenso de Babilonia</td><td>Qué pensaron los escribas del cambio</td></tr></tbody></table>
+<h2 id="5-4-donde-verla-hoy">5.4 Dónde verla hoy</h2>
+<ul><li><b>Museo del Louvre, París.</b> Los cilindros de Gudea, donde aparece en el sueño, y las estatuas con el plano y la regla.</li><li><b>Penn Museum, Filadelfia, y Museos Arqueológicos de Estambul.</b> Tablillas escolares de Nippur.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Estilete:</b> caña cortada para escribir en arcilla.</li><li><b>Haya:</b> esposo de Nisaba, relacionado con los sellos y los almacenes.</li><li><b>Lapislázuli:</b> piedra azul que se traía del actual Afganistán.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-invencion-de-la-escritura">Invención de la escritura</a> · <a href="#doc-gudea-de-lagash">Gudea</a> · <a href="#doc-umma">Umma</a> · <a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Tudeau, J. «Nidaba (goddess)». <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: himno a Nisaba (4.16.1), <i>Enki y el orden del mundo</i> (1.1.3) y cilindros de Gudea (2.1.7).</li><li><i>Enlil y Sud</i> (1.2.2) y <i>Enmerkar y En-suhgir-ana</i> (1.8.2.4), en el mismo corpus de Oxford.</li><li>Wikipedia en inglés: «Nisaba».</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Black, J. y Green, A. <i>Gods, Demons and Symbols of Ancient Mesopotamia</i>, 1998.</li></ul>
+</section>

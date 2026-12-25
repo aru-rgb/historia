@@ -1,0 +1,161 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">«El pueblo gime.» El verso vuelve una y otra vez, como un golpe de tambor. Este poema no cuenta quién ganó. Cuenta qué se siente al perder la casa.</p>
+<p>Si nunca has oído hablar de él, basta con cuatro ideas:</p>
+<ul><li><b>Qué es.</b> Un <b>poema sumerio</b> de duelo, en once cantos.</li><li><b>Por quién llora.</b> Por <b><a href="#doc-ur">Ur</a></b>, la capital de Sumer, destruida en el 2004 a. C.</li><li><b>Quién habla.</b> Sobre todo <b>Ningal</b>, la diosa de la ciudad, esposa de <b><a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a></b>, la luna.</li><li><b>Por qué importa.</b> Porque es de los primeros textos que cuentan una guerra desde el lado de los que se han quedado sin nada.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Título moderno</dt><dd><i>Lamento por la destrucción de Ur</i></dd><dt>Lengua</dt><dd>Sumerio, con partes en <i>emesal</i></dd><dt>Extensión</dt><dd>Más de 430 versos en 11 cantos</dd><dt>Copias</dt><dd>Sobre todo de c. 1900 – 1700 a. C.</dd><dt>Autor</dt><dd>Desconocido</dd><dt>Voz principal</dt><dd>Ningal, esposa de Nanna</dd><dt>Hecho recordado</dt><dd>La caída de Ur, 2004 a. C.</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>2004 a. C.</b>Los elamitas y sus aliados toman Ur.</li><li><b>Siglo XX a. C.</b>Los reyes de Isin reconstruyen la ciudad; se compone probablemente el poema.</li><li><b>c. 1900 – 1700 a. C.</b>Lo copian los estudiantes.</li><li><b>1922 – 1934</b>Leonard Woolley excava Ur.</li><li><b>1940</b>Samuel Noah Kramer publica el poema completo.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Los reyes contaban las guerras así: conquisté, derribé, me llevé. Es una lista.</p>
+<p>Este poema se pone en el otro lado de la puerta. Hay una mujer en una casa que no es la suya, y alguien le pregunta cómo está. <b>Cuatro mil años después no hay que explicar nada.</b> Basta con haber visto un telediario.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Este es el lamento contado entero y en orden, canto por canto. Al final se cuenta lo que se sabe de la caída y lo que vino después.</p>
+<h3 id="el-establo-vacio">El establo vacío</h3>
+<p><b>Ha dejado su establo, y el viento entra en el redil.</b></p>
+<p>El primer canto es una lista. <b><a href="#doc-enlil-senor-del-viento">Enlil</a></b> ha dejado <a href="#doc-nippur">Nippur</a>. <b><a href="#doc-ninlil-esposa-de-enlil">Ninlil</a></b> ha dejado su casa. <b><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a></b> ha dejado <a href="#doc-uruk">Uruk</a>. <b><a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a></b> ha dejado <a href="#doc-eridu">Eridu</a>. Nanna ha dejado Ur, y Ningal ha dejado su cama.</p>
+<p>Después de cada nombre, lo mismo. El viento entra en el redil.</p>
+<p>Todavía no ha pasado nada. Todavía no hay un solo muerto. Ya se han ido todos, y se oye el aire. <b>Una ciudad sin sus dioses es un corral con la puerta abierta.</b></p>
+<h3 id="ciudad-tu-lamento-es-amargo">Ciudad, tu lamento es amargo</h3>
+<p>En el segundo canto alguien le habla a la ciudad como se habla a una persona.</p>
+<p>Oh, ciudad, tu nombre existe, pero tú estás destruida. Tu muralla se levantaba alta, y tu tierra ha muerto. Te han quitado el cordero como se lo quitan a una oveja. ¿Hasta cuándo va a llorar tu señor?</p>
+<p>Hay algo raro en decir el nombre de un sitio que ya no está. El poeta lo notó.</p>
+<h3 id="el-tambor">El tambor</h3>
+<p>Entonces llega Ningal. Trae el tambor de los lamentos y se sienta a llorar delante de su marido, que es el dios de la ciudad.</p>
+<p>El día de la tormenta estaba escrito para mí, dice. <b>Se acostó sobre mí y lloré.</b> Temblaba por aquella noche y no podía escapar de ella. En mi cama no había descanso. Quise correr por mi ciudad como corre una vaca detrás de su ternero. Me quedé con las manos vacías.</p>
+<p>Mi casa era de adobe bueno. La han tumbado como una valla de huerto.</p>
+<h3 id="que-no-se-destruya-mi-ciudad">Que no se destruya mi ciudad</h3>
+<p>El cuarto canto cuenta que lo intentó.</p>
+<p>Lo intentó <b>antes</b>. Cuando se enteró de lo que habían decidido, fue a ver a <b><a href="#doc-an-anu-dios-del-cielo">An</a></b>. Lloró delante de él. Fue a ver a Enlil, y se puso a sus pies.</p>
+<p><b>Que no se destruya mi ciudad, les dije. Que no se destruya Ur. Que no muera su gente.</b></p>
+<p>An no cambió su palabra. Enlil no dijo «está bien, que así sea».</p>
+<p>Volvió a la asamblea cuando estaban todos sentados y sellando el acuerdo. Abrió los brazos y las piernas. Lo dijo otra vez. An no cambió su palabra. Enlil no dijo que sí.</p>
+<p>Pusieron el nombre de la ciudad en la lista. Y también el suyo.</p>
+<h3 id="el-dia-de-la-tormenta">El día de la tormenta</h3>
+<p>Enlil llamó a la tormenta. <b>El pueblo gime.</b></p>
+<p>Llamó al viento malo. El pueblo gime. Se lo encargó al guardián de las tormentas. El pueblo gime. Llamó al fuego para que ayudara. El pueblo gime.</p>
+<p>La tormenta era como el diluvio, y no se podía resistir. Aullaba arriba y rugía abajo. Por delante iba el fuego. A mediodía no se veía el sol. Por la noche no brillaron las estrellas. La gente respiraba polvo, y el polvo quemaba como tiestos calientes.</p>
+<p>Cubrió Ur como se cubre a alguien con una tela.</p>
+<figure class="ia" id="sumer-52" data-diseno="09 D · Escenas · crisis" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Ur después de su caída (2004 a. C.)"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-52-1600.webp" srcset="img/civ/sumer/sumer-52-640.webp 640w, img/civ/sumer/sumer-52-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Ur después de su caída (2004 a. C.). La caída de Ur ante los elamitas (2004 a. C.)."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Ur después de su caída (2004 a. C.)"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-52-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Ur después de su caída (2004 a. C.)</b>. La caída de Ur ante los elamitas (2004 a. C.).<span class="ia-fu">Fuentes: «Lamentación por Ur» (ETCSL 2.2.2); cartas reales de Ibbi-Sin.</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<h3 id="las-puertas-y-las-plazas">Las puertas y las plazas</h3>
+<p>Cuando la tormenta pasó, la ciudad era un montón de ruinas. El pueblo gime.</p>
+<p><b>En las puertas altas por donde se paseaba había muertos. En las avenidas donde se hacían las fiestas había cabezas tiradas. En las plazas donde se bailaba estaban amontonados.</b> La sangre corría por las zanjas como el cobre fundido por el molde. Los cuerpos se deshacían como manteca al sol.</p>
+<p>Los que no tenían armas murieron de hambre. Al que se quedó en casa lo tapó el fuego. <b>La madre se marchó y dejó a la hija. El padre se marchó y dejó al hijo.</b> El poeta no los juzga. Dice que pasó.</p>
+<p>Solo un par de veces nombra a los enemigos, los de Shimashki y los de Elam, que rompieron el templo a golpe de pico. Lo demás lo hizo la tormenta.</p>
+<h3 id="una-casa-que-no-es-la-mia">Una casa que no es la mía</h3>
+<p>Ningal salió volando como un pájaro asustado. Y ahora está <b>fuera de su ciudad, como si fuera una enemiga</b>.</p>
+<p>Mi campo está lleno de malas hierbas. Mi huerto es un desierto. Mis canales tienen barro. No tengo a nadie en el almacén. Mi plata se la han llevado los que no conocían la plata. Mis hijas y mis hijos van en barcos, con estandartes que no son los nuestros.</p>
+<p>Soy alguien que ha perdido su ciudad. <b>Soy alguien a quien ya no llaman señora.</b> En la casa donde vivo soy una extraña.</p>
+<p>Se arranca el pelo como si fueran juncos. Se golpea el pecho. Ay, mi ciudad. Ay, mi casa.</p>
+<h3 id="vuelve">Vuelve</h3>
+<p>Los que la escuchan le contestan en el octavo canto, y tampoco saben cómo consolarla.</p>
+<p>Señora, ¿cómo puedes estar viva? ¿Cómo aguantas? Tu casa es ya un sitio de llanto. No se hace la cerveza, no se cuece el pan. En tu tambor no suenan canciones. Ya no van los pescadores con la cesta del pescado.</p>
+<p><b>Vuelve a tu ciudad como vuelve el buey a su establo, como vuelve la oveja a su redil, como vuelve un niño pequeño a su cuarto.</b> Que An diga basta. Que Enlil te fije un destino bueno.</p>
+<h3 id="que-cierren-la-puerta">Que cierren la puerta</h3>
+<p>Los cantos nueve y diez son cortos y van contra la tormenta.</p>
+<p>No conoce a la madre. No conoce al padre. No conoce a la esposa ni al hijo. No conoce al amigo.</p>
+<p><b>Que aquel día no vuelva a su sitio.</b> Que se le cierre la puerta, como se cierra por la noche la de la ciudad. Que se cuelgue su cuenta de un clavo, fuera de la casa de Enlil, y que nadie la lea.</p>
+<h3 id="un-poco-de-luz">Un poco de luz</h3>
+<p>El último canto mira muy lejos. Desde los días antiguos, Nanna, hasta los días que vendrán.</p>
+<p>Los que te rezan te traen sus lágrimas. Perdona a quien haya fallado. Tú que ves dentro de los corazones, que el corazón de tu gente te parezca limpio.</p>
+<p><b>Tu ciudad restaurada te alabará.</b></p>
+<p>Está en futuro. Pero es el último verso, y los que lo cantaban ya estaban poniendo ladrillos.</p>
+<h3 id="lo-que-paso">Lo que pasó</h3>
+<p>La caída de Ur fue real, y la contamos en <a href="#doc-caida-de-ur">su propio documento</a>.</p>
+<p>Hacía años que el reino se deshacía. El grano llegó a costar entre quince y sesenta veces más, según los cálculos. El general de <a href="#doc-isin">Isin</a> se había hecho independiente. En el 2004 a. C., los elamitas y la gente de Shimashki tomaron la ciudad, dejaron una guarnición y se llevaron encadenado a <a href="#doc-ibbi-sin">Ibbi-Sin</a>, el último rey.</p>
+<p><b>De nada de esto habla el poema.</b> No hay rey, no hay precios, no hay generales. No hay culpables, y Ningal no pregunta qué habíamos hecho.</p>
+<h3 id="y-ur-volvio">Y Ur volvió</h3>
+<p>Los reyes de Isin echaron a la guarnición, reconstruyeron los templos y trajeron de vuelta la estatua de Nanna.</p>
+<p>La ciudad siguió viva unos mil quinientos años. Se acabó del todo cuando el río se alejó, y eso no lo cantó nadie. En 1922 llegó <b>Leonard Woolley</b>, y encontró en los templos restos de aquel saqueo: quemaduras, estatuas rotas y suelos nuevos encima.</p>
+<p>Las tablillas del lamento estaban en las casas de al lado. Eran deberes de colegio.</p>
+</section>
+<section class="hoja" data-blk="III. Entenderlo">
+<span class="hb">III. Entenderlo</span>
+<h2 id="3-1-los-once-cantos">3.1 Los once cantos</h2>
+<table class="sm-tab"><thead><tr><th>Canto</th><th>Qué cuenta</th></tr></thead><tbody><tr><td>1</td><td>Los dioses se van</td></tr><tr><td>2</td><td>Le hablan a la ciudad</td></tr><tr><td>3 – 4</td><td>Ningal llora y recuerda que suplicó</td></tr><tr><td>5 – 6</td><td>La tormenta y la destrucción</td></tr><tr><td>7</td><td>El destierro de Ningal</td></tr><tr><td>8</td><td>Le piden que vuelva</td></tr><tr><td>9 – 10</td><td>Que la tormenta no se repita</td></tr><tr><td>11</td><td>Oración a Nanna</td></tr></tbody></table>
+<h2 id="3-2-un-genero">3.2 Un género</h2>
+<p><b>En pocas palabras.</b> Hubo varios lamentos por ciudades, y se escribieron en la misma época.</p>
+<p>Se conservan varios lamentos por ciudades: Ur, Sumer y Ur, Nippur, Eridu y Uruk. Se escribieron cuando los reyes de Isin querían presentarse como quienes reconstruían el país.</p>
+<div class="box"><h4>Se discute: ¿para qué servían?</h4>
+<p>Una explicación los une a la reparación de los templos: antes de tocar los muros sagrados había que calmar al dios con lágrimas. <b>Encaja con cantos rituales posteriores</b>, pero ningún texto dice que este poema se recitara así.</p>
+</div>
+<figure class="ia" id="sumer-76" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Cantores de lamentos"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-76-1600.webp" srcset="img/civ/sumer/sumer-76-640.webp 640w, img/civ/sumer/sumer-76-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Cantores de lamentos. Cantores de lamentos (gala) ante la puerta de un templo, hacia el 2000 a. C."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Cantores de lamentos"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-76-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Cantores de lamentos</b>. Cantores de lamentos (gala) ante la puerta de un templo, hacia el 2000 a. C.<span class="ia-fu">Fuentes: Estudios de U. Gabbay sobre los cantos gala, citados a través de Wikipedia, «Balag»; «Lamento por la destrucción de Ur» (ETCSL 2.2.2).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<p class="nota">En la escena, los cantores usan una lira con cabeza de toro. Los textos hablan de un instrumento llamado <i>balag</i>, y se discute si era de cuerda o un tambor.</p>
+<h2 id="3-3-por-que-una-diosa">3.3 Por qué una diosa</h2>
+<p><b>En pocas palabras.</b> Porque llorar en público era cosa de mujeres y de cantores.</p>
+<p>Una parte está en <b><i>emesal</b></i>, la variedad del sumerio que hablan las diosas en los poemas. Ningal hace lo que hacían las viudas de verdad. No puede cambiar nada, y lo dice. Eso la acerca más que cualquier milagro.</p>
+<h2 id="3-4-historia-y-poesia">3.4 Historia y poesía</h2>
+<p><b>En pocas palabras.</b> No busca culpables.</p>
+<p>El poema no da causas políticas ni culpa a los habitantes. Los dioses han decidido y nadie sabe por qué.</p>
+</section>
+<section class="hoja" data-blk="IV. Lo que queda de él">
+<span class="hb">IV. Lo que queda de él</span>
+<h2 id="4-1-lo-que-vino-despues">4.1 Lo que vino después</h2>
+<p>Se siguieron cantando lamentos en los templos durante casi dos mil años. En la Biblia, el libro de las <b>Lamentaciones</b> llora por Jerusalén, destruida hacia el 587 a. C. Allí también la ciudad es una mujer sola, y también se preguntan hasta cuándo. Hay quien ve una herencia directa. Otros piensan que a dos ciudades destruidas les salen las mismas palabras.</p>
+<h2 id="4-2-mito-y-realidad">4.2 Mito y realidad</h2>
+<ul><li><b>«Ur no volvió a levantarse.»</b> Se recuperó en pocas décadas y siguió habitada unos mil quinientos años más.</li><li><b>«Lo escribió un testigo.»</b> Es posible que viviera cerca de los hechos, pero no hay forma de saberlo.</li></ul>
+<h2 id="4-3-como-lo-sabemos">4.3 Cómo lo sabemos</h2>
+<p>Por unas cien tablillas y fragmentos, casi todos de escuelas de Nippur y Ur.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que Ur cayó en el 2004 a. C.</td><td>Que se compuso bajo los reyes de Isin</td><td>Quién lo compuso</td></tr><tr><td>Que el poema tiene once cantos</td><td>Que se cantaba al reparar los templos</td><td>Con qué música se cantaba</td></tr><tr><td>Que la ciudad se recuperó</td><td>Que influyó en lamentos posteriores</td><td>Si influyó en la Biblia</td></tr></tbody></table>
+<h2 id="4-4-donde-verlo-hoy">4.4 Dónde verlo hoy</h2>
+<ul><li><b>Penn Museum, Filadelfia, Museos Arqueológicos de Estambul y Museo del Louvre:</b> tablillas del poema.</li></ul>
+</section>
+<section class="hoja" data-blk="V. Apéndices">
+<span class="hb">V. Apéndices</span>
+<h2 id="5-1-glosario">5.1 Glosario</h2>
+<ul><li><b><i>Emesal</i>:</b> variedad del sumerio usada en lamentos y en boca de diosas.</li><li><b><i>Kirugu</i>:</b> cada una de las partes de un lamento.</li><li><b>Ningal:</b> esposa de Nanna y señora de Ur.</li><li><b>Guarnición:</b> soldados que se quedan a vigilar una plaza.</li></ul>
+<h2 id="5-2-para-seguir-leyendo">5.2 Para seguir leyendo</h2>
+<p><a href="#doc-caida-de-ur">Caída de Ur</a> · <a href="#doc-lamento-por-sumer-y-ur">Lamento por Sumer y Ur</a> · <a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a> · <a href="#doc-ur">Ur</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="5-3-fuentes">5.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Lamento por Urim</i> (2.2.2). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Stone, A. «Enlil/Ellil (god)» y «Nanna/Suen/Sin (god)». <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>Wikipedia en inglés, «Balag», para el instrumento de los cantores.</li></ul>
+<p><b>Citadas a través del documento general</b></p>
+<ul><li>Kramer, S. N. <i>Lamentation over the Destruction of Ur</i>, 1940.</li><li>Samet, N. <i>The Lamentation over the Destruction of Ur</i>, 2014.</li></ul>
+</section>

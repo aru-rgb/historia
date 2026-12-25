@@ -1,71 +1,37 @@
-resumen: La ciudad del Sol y de la justicia, contada de principio a fin: mujeres de negocios, una casa quemada y una biblioteca intacta.
+resumen: La ciudad del Sol y de la justicia, explicada desde cero: mujeres de negocios, juramentos ante un dios que todo lo ve, una casa quemada, un rey arqueólogo y una biblioteca intacta.
 relacionados: sumer utu-shamash-dios-del-sol-y-la-justicia sacerdotisas-naditu hammurabi codigo-de-hammurabi samsu-iluna robo-de-la-estela-de-naram-sin batalla-de-opis sippar-hierro nabonido larsa
 ---
-# Su historia contada
-## Capítulo 1. La ciudad del Sol
-!entrada El Sol lo ve todo. Por eso, pensaban en Mesopotamia, era el mejor juez. En su ciudad del norte, Sippar, se guardaron contratos, juramentos y pleitos durante mil quinientos años, y gracias a ellos conocemos a gente que nunca salió en las crónicas.
-Hacia el 3000 a. C. ya vivía gente en este lugar, en el norte de la llanura del actual Irak, donde los ríos Éufrates y Tigris se acercan. No sabemos quién la fundó. El sitio lo explica en parte: por allí se pasaba del sur de Mesopotamia a las tierras de Siria.
-Los antiguos tenían su propia respuesta. En el relato sumerio del Diluvio, los dioses fundan cinco ciudades al principio del mundo y entregan cada una a un dios. A **[Utu](utu-shamash-dios-del-sol-y-la-justicia)**, el Sol, le toca Sippar. Es un mito, pero dice algo cierto: para ellos, la ciudad y su dios habían ido siempre juntos.
-En Sippar casi todos lo llamaban **Shamash**. Era su nombre en **acadio**, la lengua que se hablaba en el norte, muy distinta del sumerio. La ciudad está a medio camino entre dos mundos. Aparece en las historias sumerias y adoraba a un dios sumerio, pero su gente hablaba otra lengua.
+# I. Introducción
+## 1.1 De un vistazo
+!entrada El Sol pasa cada día por encima de todos y lo ve todo. Por eso, pensaban en Mesopotamia, era el mejor juez. En su ciudad del norte, Sippar, se guardaron contratos, juramentos y pleitos durante mil quinientos años. Gracias a ellos conocemos a mucha gente que nunca salió en las crónicas.
+Si es la primera vez que oyes hablar de Sippar, basta con cuatro ideas:
+- **Dónde estaba.** En el norte de la llanura del actual Irak, cerca de donde hoy está Bagdad.
+- **Cuándo existió.** Desde c. 3000 a. C. hasta los primeros siglos de nuestra era. Sus mejores momentos fueron los siglos XVIII y VI a. C.
+- **Qué era.** Una ciudad de comerciantes y jueces, consagrada al dios del Sol.
+- **Por qué se la recuerda.** Porque dejó decenas de miles de tablillas y una biblioteca con los libros aún en sus estantes.
 !caja Dos ciudades con el mismo nombre
-**Sippar del Sol.** Hoy, Tell Abu Habbah. Su dios era Shamash.
-**Sippar-Amnanum.** Hoy, Tell ed-Der, a pocos kilómetros. Su diosa era Annunitum, una guerrera.
+**Sippar del Sol.** Hoy, Tell Abu Habbah. Su dios era **Shamash**, al que los sumerios llamaban Utu.
+**Sippar-Amnanum.** Hoy, Tell ed-Der, a pocos kilómetros. Su diosa era **Annunitum**, una guerrera.
 **El problema.** Los textos no siempre dicen de cuál hablan, y eso ha confundido a muchos investigadores.
 !fin
-## Capítulo 2. Los regalos de los reyes de Acad
-La **Lista real sumeria**, un texto que mezcla historia y leyenda, dice que antes del Diluvio reinó en Sippar **Enmeduranki**, durante 21.000 años. Otros textos cuentan que los dioses le enseñaron a leer el futuro. De reyes de verdad en aquella primera época no se conoce ninguno.
-La historia segura empieza con el imperio de **Acad**, hacia el 2334 a. C. Sus reyes hicieron obras y regalos en el templo del Sol, el **Ebabbar**, que quiere decir «casa blanca» o «casa brillante». Era una manera de ganarse al dios y también a la ciudad. No siempre funcionó. Hacia el 2240 a. C., Sippar se unió a la gran rebelión contra **[Naram-Sin](naram-sin)**, y fue derrotada con todas las demás.
-Siglos más tarde, los sacerdotes aprovecharon la fama de aquellos reyes. Fabricaron una piedra que parecía antiquísima, el **Monumento Cruciforme**, y grabaron en ella que un rey de Acad había concedido al templo unos ingresos enormes. Era falsa. Es una de las falsificaciones más antiguas que se conocen, y se hizo por el motivo de casi todas: el dinero.
-## Capítulo 3. Babilonia pone los ojos en ella
-Hacia el 1880 a. C., después de la caída de los reyes de [Ur](ur), el país estaba dividido en muchos reinos pequeños. Sippar tuvo durante un tiempo los suyos, como **Immerum** y **Buntahtun-ila**. Son poco más que nombres en las fechas de los contratos, aunque sabemos que Immerum abrió un canal y construyó un templo a Inanna.
-Duró poco. A unos sesenta kilómetros crecía **Babilonia**. Su rey Sumu-la-El se hizo con la ciudad y le construyó una muralla. Desde entonces, y durante siglos, Sippar tuvo un rey que vivía lejos.
-[Hammurabi](hammurabi) la cuidó especialmente. En el siglo XVIII a. C. reforzó sus muros, que servían a la vez para defenderse de los enemigos y del río, y excavó canales. Se cree que hizo colocar allí una gran piedra negra con sus leyes. En la parte de arriba, el rey aparece de pie ante Shamash. Tiene sentido: unas leyes, en la ciudad del dios que juzga. Es la que hoy se ve en París (véase [Código de Hammurabi](codigo-de-hammurabi)).
-!fig sumer-37 Utu, segundo por la izquierda, con rayos en los hombros y la sierra en la mano. Sippar y Larsa eran sus grandes ciudades.
-## Capítulo 4. Las mujeres del recinto
-De esos años conocemos a una comunidad única. Junto al templo había un barrio cerrado por un muro, el *gagum*. En él vivían las ***naditu***, unas doscientas mujeres consagradas al Sol. Solían ser hijas de familias ricas, y a veces de reyes. Entraban hacia los quince años y recibían un nombre nuevo. No podían casarse ni tener hijos, aunque sí adoptar. La palabra viene de un verbo que se usaba para los campos que se dejaban descansar sin sembrar.
-Su familia les daba una **dote**, los bienes que en otra casa habrían ido con ellas al matrimonio: plata, piedras de moler, una parte de un campo. Ellas los administraban. Compraban casas, alquilaban tierras, prestaban plata y llevaban a juicio a quien no pagaba. Muchas de las tablillas de Sippar son suyas.
-**¿Por qué enviaba allí una familia a su hija?** Por devoción, sin duda. Y también por cálculo: cuando la hija moría, sus bienes volvían a la familia en vez de pasar a la de un marido. Ellas ganaban algo que ninguna otra mujer tenía, la libertad de hacer negocios. Y parece que muchas llegaron a viejas, porque no pasaban por los partos, que mataban a tantas. Las mayores adoptaban a una joven que las cuidara y les heredara la casa.
-No todas fueron ricas. En los últimos tiempos, un rey tuvo que ordenar a las familias que mantuvieran a sus hijas del recinto, porque se había sabido que pasaban hambre.
-!caja Se discute: ¿sacerdotisas, monjas, empresarias?
-Se las ha comparado con monjas, pero apenas consta que tuvieran tareas en el culto, y vivían de sus negocios. **Katrien De Graef** critica esa comparación y prefiere usar la palabra acadia. Más, en [Sacerdotisas naditu](sacerdotisas-naditu).
-!fin
-## Capítulo 5. Un día ante los jueces
-¿Qué pasaba cuando dos vecinos no se ponían de acuerdo por una pared, una deuda o una herencia? Acudían a los jueces, que se reunían cerca del templo. Primero se miraban los documentos. Después se escuchaba a los testigos.
-Si no había ni una cosa ni la otra, quedaba el **juramento**. Se traía el símbolo de Shamash, una sierra o un disco, y uno de los dos tenía que jurar delante de él. A nosotros puede parecernos poca garantía. Pero quien juraba creía de verdad que el Sol lo estaba mirando, y a veces alguien prefería perder el pleito antes que mentir.
-Con aquellos papeles de barro, Sippar vivió su mejor época. Era un gran mercado de lana. Por ella pasaban mercaderes del norte, estaño para hacer bronce, y hasta vino de Siria.
-## Capítulo 6. La casa quemada
-Hacia el 1630 a. C. vivía en la otra Sippar un sacerdote importante, **Ur-Utu**. Se encargaba de los cantos con los que se calmaba a la diosa Annunitum. Guardaba en casa los documentos de su familia, algunos de más de doscientos años.
-Un día la casa ardió. No sabemos si fue un accidente o un ataque, pero eran malos tiempos para el reino de Babilonia. El fuego que la destruyó también la salvó para nosotros, porque endureció el barro.
-En los años setenta, un equipo belga excavó la casa y encontró unas 2.500 tablillas y trozos. Un grupo de ellas estaba caído en medio de una habitación. Los arqueólogos creen que alguien, quizá el propio Ur-Utu, eligió las más importantes, las escrituras de sus propiedades, echó a correr y tropezó. Nadie volvió a buscarlas. Seguían en el mismo sitio más de 3.500 años después.
-Poco más tarde, hacia el 1595 a. C., un ejército venido de la actual Turquía, el de los **hititas**, saqueó Babilonia, y aquel mundo se acabó.
-## Capítulo 7. El Sol pierde el rostro
-Hacia el 1158 a. C. llegó el rey de Elam, en el actual Irán. Se llamaba **Shutruk-Nahhunte**, y le gustaban los monumentos ajenos. Dejó escrito: «Vencí a Sippar». Se llevó a su capital, Susa, la gran [estela de Naram-Sin](estela-de-naram-sin), y seguramente también la piedra de las leyes. Allí las encontraron los arqueólogos franceses más de tres mil años después.
-Lo peor ocurrió unas generaciones más tarde. Hacia el 1050 a. C., los **suteos**, unos grupos nómadas, arrasaron el Ebabbar, y la estatua del dios desapareció. Para los antiguos, una estatua no era un adorno. Era el lugar donde el dios estaba. Perderla era quedarse sin él.
-Durante casi dos siglos se rezó ante un disco que ocupaba su lugar. Hacia el 870 a. C., según cuenta una piedra grabada que está en Londres, apareció al otro lado del río un viejo modelo de barro con la figura del dios. El rey mandó hacer una estatua nueva, de oro y lapislázuli, y devolvió al templo sus ingresos. Qué casualidad tan oportuna, puede pensar el lector. También lo han pensado los historiadores.
-## Capítulo 8. El rey que excavaba
-En los siglos VII y VI a. C., Sippar fue otra vez una ciudad rica dentro del imperio de Babilonia. El templo tenía campos, rebaños y cientos de trabajadores, y sus cuentas llenaron decenas de miles de tablillas. [Nabucodonosor II](nabucodonosor-ii) lo restauró.
-El rey más curioso fue el último, [Nabónido](nabonido). Quería construir el templo justo sobre los cimientos más antiguos, así que mandó cavar hasta encontrarlos. Dio con los de Naram-Sin y anunció que tenían 3.200 años. Se equivocó en unos 1.500. Pero es uno de los primeros intentos conocidos de poner fecha a un hallazgo arqueológico. Alguien se había hecho, hace 2.500 años, la misma pregunta que nosotros: ¿cuánto tiempo hace de esto?
-En octubre del 539 a. C., el ejército persa de **Ciro** ganó una [batalla](batalla-de-opis) cerca de allí. Una crónica dice que Sippar se entregó sin combatir. Dos días después cayó Babilonia.
-## Capítulo 9. Un templo que se cierra
-Los persas no destruyeron la ciudad. Los archivos del templo siguieron todavía unas décadas, y se interrumpen hacia el 484 a. C. Fue el año en que varias ciudades de Babilonia se rebelaron contra el rey Jerjes, y se cree que las grandes familias que llevaban los templos pagaron las consecuencias.
-Hubo vecinos en época persa, griega y parta, cada vez menos. No hay una batalla final. Un día dejó de haber quien escribiera en barro, y sin eso la ciudad se vuelve muda para nosotros.
-Su fama duró más que ella. En el siglo III a. C., Beroso, un sacerdote babilonio que escribía en griego, contó que antes del Diluvio se habían enterrado en Sippar todos los libros del mundo para salvarlos. Es una leyenda, pero dice mucho de lo que la gente pensaba de aquella ciudad de archivos.
-## Capítulo 10. Los libros en su estante
-En 1880 llegó **Hormuzd Rassam**, un arqueólogo nacido en Mosul que trabajaba para el Museo Británico. En un año y medio sacó decenas de miles de tablillas. La cantidad es maravillosa, pero la prisa tuvo un precio: de la mayoría no se sabe en qué habitación estaba ni junto a cuáles.
-Un siglo después, en 1986, unos arqueólogos de la Universidad de Bagdad dirigidos por Walid al-Jadir trabajaban en una parte del templo por la que ya había pasado Rassam. Encontraron una sala que se le había escapado. En las paredes había nichos, como casilleros, y dentro seguían colocadas unas cuatrocientas tablillas: himnos, textos de ciencia y copias de inscripciones antiguas. Los libros de Sippar no se habían enterrado antes del Diluvio. Pero estaban allí.
-Es rarísimo hallar una biblioteca mesopotámica todavía en sus estantes. Las guerras retrasaron su estudio, y en los últimos años se ha empezado por fin a publicar.
-# La ciudad de un vistazo
-## Datos básicos
+### Ficha rápida
 : Nombre antiguo = Zimbir en sumerio; Sippar en acadio
 : Nombre actual = Tell Abu Habbah, al sudoeste de Bagdad, Irak
 : Vida = c. 3000 a. C. – primeros siglos d. C., muy pequeña al final
 : Tamaño = Más de un kilómetro cuadrado; recinto de unos 1.200 por 800 metros
 : Dios principal = Shamash, el Utu sumerio
-: Templo mayor = Ebabbar, «casa blanca»
-: Mejores momentos = Siglos XVIII y VI a. C.
+: Templo mayor = Ebabbar, «casa blanca» o «casa brillante»
 : Es famosa por = Sus archivos, las *naditu* y su biblioteca
 : Hoy = Yacimiento excavado en parte
-## Línea del tiempo
+### Dónde estaba
+En el mapa, búscala arriba, junto a un antiguo cauce del Éufrates. Allí los dos grandes ríos casi se tocan. Quien subía hacia Siria o bajaba hacia el sur pasaba por su muelle.
+!fig sumer-mapa
+| Vecina | A qué distancia |
+| Sippar-Amnanum | Unos pocos kilómetros al nordeste |
+| [Kutha](kutha) | Algo menos de 50 kilómetros al sudeste |
+| Babilonia | Unos 60 kilómetros al sur |
+| [Kish](kish) | Unos 65 kilómetros al sudeste |
+### Línea del tiempo
 > c. 2240 a. C. = Rebelión contra Naram-Sin.
 > c. 1870 a. C. = Babilonia se queda con la ciudad.
 > Siglo XVIII a. C. = Hammurabi refuerza las murallas.
@@ -77,83 +43,157 @@ Es rarísimo hallar una biblioteca mesopotámica todavía en sus estantes. Las g
 > 539 a. C. = Se entrega a los persas.
 > 1880 – 1881 = Excavaciones de Hormuzd Rassam.
 > 1986 = Se descubre la biblioteca.
-# Dónde estaba
-## En el mapa
-En el norte de la llanura, cerca de Bagdad y junto a un antiguo cauce del Éufrates.
-!fig sumer-mapa
-## Sus vecinas
-| Ciudad | A qué distancia |
-| Sippar-Amnanum | Unos pocos kilómetros al nordeste |
-| [Kutha](kutha) | Algo menos de 50 kilómetros al sudeste |
-| Babilonia | Unos 60 kilómetros al sur |
-| [Kish](kish) | Unos 65 kilómetros al sudeste |
-# Cómo era por dentro
-## Las partes de la ciudad
+## 1.2 Por qué importa
+Las historias de la Antigüedad suelen estar llenas de reyes y de hombres. Sippar es distinta. Una buena parte de sus documentos los encargaron mujeres que compraban casas, prestaban plata y llevaban a juicio a quien no pagaba.
+Importa también por una idea. Aquí se juraba delante del Sol porque se creía que la verdad no se puede esconder para siempre. Todavía decimos que un asunto «sale a la luz».
+Y hay una razón más sencilla. Pocas ciudades antiguas nos han dejado tanto papel. En Sippar podemos saber lo que costaba un campo, lo que se llevaba una novia y de qué se quejaba una inquilina.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Sippar entera y en orden, desde sus orígenes hasta la sala que se abrió en 1986. Casi nunca fue capital de nada. Le pasó de todo.
+### La parte que le tocó al Sol
+Hacia el 3000 a. C. ya vivía gente en este lugar. No sabemos quién fundó la ciudad. El sitio lo explica en parte, porque por allí se pasaba del sur de Mesopotamia a las tierras de Siria.
+Los antiguos tenían su propia respuesta. En el relato sumerio del Diluvio, los dioses fundan cinco ciudades al principio del mundo y entregan cada una a un dios. A **[Utu](utu-shamash-dios-del-sol-y-la-justicia)**, el Sol, le toca Sippar. Es un mito, pero dice algo cierto: para ellos, la ciudad y su dios habían ido siempre juntos.
+Allí casi todos lo llamaban **Shamash**. Era su nombre en **acadio**, la lengua que se hablaba en el norte, muy distinta del sumerio. La ciudad está a medio camino entre dos mundos. Aparece en las historias sumerias y adoraba a un dios sumerio, pero en sus calles se hablaba otra cosa.
+### El rey que leía el futuro en el aceite
+La **Lista real sumeria**, un texto que mezcla historia y leyenda, dice que antes del Diluvio reinó en Sippar **Enmeduranki**, durante 21.000 años. Otros textos cuentan que Shamash y Adad, el dios de la tormenta, se lo llevaron al cielo y le enseñaron a leer el futuro. Se hacía echando aceite en un cuenco de agua y mirando las formas, o examinando el hígado de una oveja.
+Los adivinos de Babilonia decían descender de él. Era como tener un título colgado en la pared. De reyes de verdad, en aquella primera época, no se conoce ninguno.
+### Regalos con segundas intenciones
+La historia segura empieza con el imperio de **Acad**, hacia el 2334 a. C. Sus reyes hicieron obras y regalos en el templo del Sol, el **Ebabbar**, que quiere decir «casa blanca» o «casa brillante». Así se ganaban al dios y, de paso, a la ciudad.
+No siempre funcionó. Hacia el 2240 a. C., Sippar se unió a la gran rebelión contra **[Naram-Sin](naram-sin)** y fue derrotada con todas las demás.
+Muchos siglos más tarde, los sacerdotes sacaron partido de aquellos reyes tan famosos. Fabricaron una piedra que parecía antiquísima, el **Monumento Cruciforme**, y grabaron en ella que un rey de Acad había concedido al templo unos ingresos enormes. Al final añadieron que aquello no era mentira, sino la verdad. Era mentira. Es una de las falsificaciones más antiguas que se conocen, y se hizo por el motivo de casi todas: el dinero.
+### Babilonia pone los ojos en ella
+Hacia el 1880 a. C., tras la caída de los reyes de [Ur](ur), el país estaba dividido en muchos reinos pequeños. Sippar tuvo durante un tiempo los suyos, como **Immerum** y **Buntahtun-ila**. Son poco más que nombres en las fechas de los contratos. Sabemos que Immerum abrió un canal, construyó un templo a Inanna y regaló a Shamash dos instrumentos de música. El otro ofreció un timbal.
+Duró poco. A unos sesenta kilómetros crecía **Babilonia**. Su rey Sumu-la-El se hizo con la ciudad y le construyó una muralla. Desde entonces, y durante siglos, Sippar tuvo un rey que vivía lejos.
+### Una piedra negra con leyes
+**[Hammurabi](hammurabi)** la cuidó especialmente. En el siglo XVIII a. C. reforzó sus muros, que servían a la vez para defenderse de los enemigos y del río, y excavó canales.
+Se cree que hizo colocar allí una gran piedra negra con sus leyes. En la parte de arriba, el rey aparece de pie ante Shamash, sentado en su trono. Tiene sentido: unas leyes, en la ciudad del dios que juzga. Es la que hoy se ve en París (véase [Código de Hammurabi](codigo-de-hammurabi)).
+!fig sumer-37 Utu, segundo por la izquierda, con rayos en los hombros y la sierra en la mano. Sippar y Larsa eran sus grandes ciudades.
+### Las mujeres del recinto
+De esos años conocemos a una comunidad única. Junto al templo había un barrio cerrado por un muro, el *gagum*. En él vivían las ***naditu***, unas doscientas mujeres consagradas al Sol. Solían ser hijas de familias ricas, y a veces de reyes. Entraban hacia los quince años y recibían un nombre nuevo. No podían tener hijos, aunque sí adoptar. La palabra viene de un verbo que se usaba para los campos que se dejaban descansar sin sembrar.
+Su familia les daba una **dote**, los bienes que en otra casa habrían ido con ellas al matrimonio: plata, piedras de moler, una parte de un campo. Ellas los administraban. Compraban casas, alquilaban tierras, prestaban plata y se defendían ante los jueces.
+¿Por qué enviaba allí una familia a su hija? Por devoción, sin duda. Y también por cálculo. Cuando la hija moría, sus bienes volvían a la familia en vez de pasar a la de un marido. Ella ganaba algo que casi ninguna otra mujer tenía, la libertad de hacer negocios. Y parece que muchas llegaron a viejas, porque no pasaban por los partos, que mataban a tantas.
+### Cuando el dinero no llegaba
+No todas fueron ricas. Las mayores adoptaban a una joven que las cuidara y les heredara la casa, y no siempre salía bien: hay pleitos entre la madre adoptiva y la hija.
+En los últimos tiempos fue peor. Un rey tuvo que ordenar a las familias que mantuvieran a sus hijas del recinto, porque se había sabido que pasaban hambre. Mandó además que no se dejara entrar a ninguna sin que alguien se hiciera cargo de ella.
+!caja Se discute: ¿sacerdotisas, monjas, empresarias?
+Se las ha comparado con monjas, pero apenas consta que tuvieran tareas en el culto, y vivían de sus negocios. **Katrien De Graef** critica esa comparación y prefiere usar la palabra acadia. Más, en [Sacerdotisas naditu](sacerdotisas-naditu).
+!fin
+### Un día ante los jueces
+¿Qué pasaba cuando dos vecinos no se ponían de acuerdo por una pared, una deuda o una herencia? Acudían a los jueces, que se reunían cerca del templo. Primero se miraban los documentos. Después se escuchaba a los testigos.
+Si no había ni una cosa ni la otra, quedaba el **juramento**. Se traía el símbolo de Shamash, una sierra o un disco, y uno de los dos tenía que jurar delante de él. A nosotros puede parecernos poca garantía. Pero quien juraba creía de verdad que el Sol lo estaba mirando, y a veces alguien prefería perder el pleito antes que mentir.
+Con aquellos papeles de barro, Sippar vivió su mejor época. Era un gran mercado de lana. Por ella pasaban mercaderes del norte, estaño para hacer bronce y hasta vino de Siria.
+### Alguien tropezó
+Hacia el 1630 a. C. vivía en la otra Sippar un sacerdote importante, **Ur-Utu**. Se encargaba de los cantos con los que se calmaba a la diosa Annunitum. Guardaba en casa los documentos de su familia, algunos de más de doscientos años.
+Un día la casa ardió. No sabemos si fue un accidente o un ataque, pero eran malos tiempos para el reino de Babilonia. El fuego que la destruyó también la salvó para nosotros, porque endureció el barro.
+En los años setenta, un equipo belga excavó la casa y encontró unas 2.500 tablillas y trozos. Un grupo estaba caído en medio de una habitación. Los arqueólogos creen que alguien, quizá el propio Ur-Utu, eligió las más importantes, las escrituras de sus propiedades, echó a correr y tropezó. Nadie volvió a buscarlas. Seguían en el mismo sitio más de 3.500 años después.
+Poco más tarde, hacia el 1595 a. C., un ejército venido de la actual Turquía, el de los **hititas**, saqueó Babilonia, y aquel mundo se acabó.
+### El coleccionista de Susa
+Durante los siglos siguientes gobernaron los **casitas**, unos reyes de Babilonia de origen extranjero. Sippar era una ciudad tranquila con un templo muy antiguo, lleno de recuerdos.
+Hacia el 1158 a. C. llegó el rey de **Elam**, en el actual Irán. Se llamaba **Shutruk-Nahhunte**, y le gustaban los monumentos ajenos. Se llevó a su capital, Susa, la gran [estela de Naram-Sin](estela-de-naram-sin), y seguramente también la piedra de las leyes. En la estela mandó añadir unas líneas, al lado de las antiguas: decían que había vencido a Sippar y que aquello ahora era un regalo para su dios.
+Tuvo un efecto que no buscaba. En Susa las encontraron los arqueólogos franceses más de tres mil años después. Gracias al ladrón se conservan.
+### El Sol pierde el rostro
+Lo peor ocurrió unas generaciones más tarde. Hacia el 1050 a. C., los **suteos**, unos grupos nómadas, arrasaron el Ebabbar, y la estatua del dios desapareció.
+Para los antiguos, una estatua no era un adorno. Era el lugar donde el dios estaba. Se la vestía, se le servía la comida, se la sacaba en procesión. Perderla era quedarse sin él. Durante casi dos siglos se rezó ante un disco que ocupaba su lugar, y los sacerdotes se quedaron sin buena parte de sus ingresos.
+Hacia el 870 a. C. apareció al otro lado del río un viejo modelo de barro con la figura del dios. El rey **Nabu-apla-iddina** mandó hacer una estatua nueva, de oro y lapislázuli, y devolvió al templo sus rentas. Lo cuenta una piedra grabada que está en Londres, la **Tablilla de Shamash**. Qué casualidad tan oportuna, puede pensar el lector. También lo han pensado los historiadores.
+### El rey que cavaba para preguntar
+En los siglos VII y VI a. C., Sippar fue otra vez una ciudad rica dentro del imperio de Babilonia. El templo tenía campos, rebaños y cientos de trabajadores, y sus cuentas llenaron decenas de miles de tablillas. **[Nabucodonosor II](nabucodonosor-ii)** lo restauró.
+El rey más curioso fue el último, **[Nabónido](nabonido)**. Quería construir el templo justo sobre los cimientos más antiguos, así que mandó cavar hasta encontrarlos. Dio con los de Naram-Sin y anunció que tenían 3.200 años. Se equivocó en unos 1.500. Pero es uno de los primeros intentos conocidos de poner fecha a un hallazgo. Alguien se había hecho, hace 2.500 años, la misma pregunta que un arqueólogo de hoy: ¿cuánto tiempo hace de esto?
+### Dos días antes que Babilonia
+En octubre del 539 a. C., el ejército persa de **Ciro** ganó una [batalla](batalla-de-opis) cerca de allí. Una crónica dice que Sippar se entregó sin combatir. Dos días después cayó Babilonia.
+Los persas no destruyeron la ciudad. Los archivos del templo siguieron todavía unas décadas, y se interrumpen hacia el 484 a. C. Fue el año en que varias ciudades de Babilonia se rebelaron contra el rey Jerjes. Se cree que las grandes familias que llevaban los templos pagaron las consecuencias.
+### Los libros bajo tierra
+Hubo vecinos en época persa, griega y parta, cada vez menos. No hay una batalla final. Un día dejó de haber quien escribiera en barro, y sin eso la ciudad se vuelve muda para nosotros.
+Su fama duró más que ella. En el siglo III a. C., **Beroso**, un sacerdote babilonio que escribía en griego, contó que antes del Diluvio un dios mandó enterrar en Sippar todos los libros del mundo para salvarlos. Cuando bajaron las aguas, los desenterraron. Es una leyenda, pero dice mucho de lo que la gente pensaba de aquella ciudad de archivos.
+### Un año y medio de prisa
+En 1880 llegó **Hormuzd Rassam**, un arqueólogo nacido en Mosul que trabajaba para el Museo Británico. En un año y medio sacó decenas de miles de tablillas y la piedra de Shamash. La cantidad es maravillosa. La prisa tuvo un precio: de la mayoría no se sabe en qué habitación estaba ni junto a cuáles.
+En 1894 trabajó unas semanas el francés **Jean-Vincent Scheil**. Una de las tablillas que encontró pasó más de un siglo casi olvidada en Estambul. Es el plano de un campo que se dividió porque una parte se había vendido. En 2021, el matemático **Daniel Mansfield** explicó que el agrimensor había usado triángulos con ángulos rectos perfectos, siguiendo la misma relación que en la escuela llamamos de Pitágoras, más de mil años antes de Pitágoras. No quería demostrar nada. Quería que los lindes quedaran rectos.
+### La sala que se le escapó
+Un siglo después de Rassam, en 1986, unos arqueólogos de la Universidad de Bagdad dirigidos por **Walid al-Jadir** trabajaban en una parte del templo por la que él ya había pasado. Encontraron una sala que se le había escapado.
+En las paredes había nichos, como casilleros, y dentro seguían colocadas unas cuatrocientas tablillas: himnos, textos de ciencia y copias de inscripciones antiguas. Los libros de Sippar no se habían enterrado antes del Diluvio. Pero estaban allí.
+Es rarísimo hallar una biblioteca mesopotámica todavía en sus estantes. Las guerras retrasaron su estudio, y en los últimos años se ha empezado por fin a publicar.
+# III. La ciudad por dentro
+## 3.1 El lugar
+**En pocas palabras.** Un rectángulo rodeado por un gran talud de tierra. Defendía de los ejércitos y, sobre todo, del río.
 | Zona | Qué había |
 | El templo | El Ebabbar, con su zigurat, la biblioteca y muchas oficinas |
 | El *gagum* | El barrio amurallado de las mujeres consagradas, con porteros |
 | El *karum* | El muelle, donde se reunían los comerciantes |
 | Los barrios | Casas de adobe con patio |
-| La muralla | Un gran talud de tierra que servía también de dique |
-# Cómo vivía la gente
-## Contratos para todo
-Se ponía por escrito la compra de una casa, el alquiler de un campo, una adopción, un préstamo o una boda. Cada uno firmaba con su **sello**, un cilindro de piedra grabado que se hacía rodar sobre el barro. De los talleres de Sippar salieron algunos de los mejores de su tiempo.
-## Pagar con plata
-No había monedas. Se pagaba con trozos de plata que se pesaban en una balanza, o con cebada. Quien necesitaba semilla pedía un préstamo, a veces al propio templo.
+| La muralla | Un talud que servía también de dique |
+## 3.2 Un paseo por la ciudad
+**En pocas palabras.** Tres mundos muy distintos a pocos minutos: el muelle, el templo y el recinto de las mujeres.
+**En el muelle** se cargaba lana y se descargaba vino, aceite y estaño. Los mercaderes tenían su propia asamblea.
+**En el templo** había una torre escalonada, un **zigurat**, y alrededor, despachos. Era a la vez iglesia, juzgado, banco y granja.
+**En el recinto** no se entraba sin permiso. En la puerta había porteros, y algunos cobraban su sueldo a través de contratos que se conservan.
+## 3.3 La gente y su vida diaria
+**En pocas palabras.** Se firmaba por todo. Y se pagaba con trozos de plata.
+**Contratos para todo.** Se ponía por escrito la compra de una casa, el alquiler de un campo, una adopción, un préstamo o una boda. Cada uno firmaba con su **sello**, un cilindro de piedra grabado que se hacía rodar sobre el barro. De los talleres de Sippar salieron algunos de los mejores de su tiempo.
+**Pagar con plata.** No había monedas. La plata se pesaba en una balanza. También servía la cebada. Quien necesitaba semilla pedía un préstamo, a veces al propio templo.
 !fig sumer-35
-# En qué creían
-## La familia del Sol
-- **Shamash** cruzaba el cielo cada día y lo veía todo. Se lo representa con rayos en los hombros y una sierra en la mano.
-- **Aya**, su esposa, era la luz del amanecer. A ella rezaban sobre todo las mujeres del recinto.
-- **Mamu**, hija de ambos, se relacionaba con los sueños.
-- **Annunitum**, la diosa guerrera, mandaba en la ciudad hermana.
-# Quién mandaba y de qué vivía
-## El gobierno
+**Lo que no sabemos.** De quienes no tenían nada que firmar, muy poco.
+## 3.4 De qué vivía
+**En pocas palabras.** De la lana, del río y de las rentas.
+- **La lana** y las telas.
+- **La ruta del Éufrates**, por la que bajaba el estaño y subían los tejidos.
+- **Los alquileres de tierras.** El que trabajaba el campo entregaba al dueño una parte de la cosecha.
+- **El templo**, que era el mayor propietario.
+## 3.5 Quién mandaba
+**En pocas palabras.** Casi siempre un rey que vivía en otra parte. En el día a día, los jueces, el templo y los comerciantes.
 | Época | Quién mandaba |
 | c. 2334 – 2154 a. C. | Los reyes de Acad |
 | c. 1880 a. C. | Reyes propios |
 | c. 1870 – 1595 a. C. | Los reyes de Babilonia |
 | Después | Casitas, asirios, otra vez Babilonia y Persia |
-En el día a día decidían los jueces, las autoridades del templo y los comerciantes más importantes.
-## Los ingresos
-- **La lana** y las telas.
-- **La ruta del Éufrates**, por la que bajaba el estaño y subían los tejidos.
-- **Los alquileres de tierras.** El que trabajaba el campo entregaba al dueño una parte de la cosecha.
-- **El templo**, que era el mayor propietario.
-# Sus personajes
-## Los que gobernaron
+## 3.6 En qué creían
+**En pocas palabras.** En una familia entera de dioses de la luz.
+- **Shamash** cruzaba el cielo cada día y lo veía todo. Se lo representa con rayos en los hombros y una sierra en la mano.
+- **Aya**, su esposa, era la luz del amanecer. A ella rezaban sobre todo las mujeres del recinto.
+- **Mamu**, hija de ambos, se relacionaba con los sueños.
+- **Annunitum**, la diosa guerrera, mandaba en la ciudad hermana.
+# IV. Sus personajes
+## 4.1 Los que gobernaron
 - **Enmeduranki**, legendario. El rey que aprendió a leer el futuro.
 - **Immerum**, c. 1880 a. C. Uno de los pocos reyes propios de la ciudad.
 - **[Hammurabi](hammurabi)**, c. 1792 – 1750 a. C. Rey de Babilonia que la fortificó.
 - **[Nabónido](nabonido)**, 556 – 539 a. C. El rey que buscaba cimientos antiguos.
-## Otros nombres
+## 4.2 Otros nombres
 - **Ur-Utu**, c. 1630 a. C. El sacerdote de la casa quemada.
 - **Hormuzd Rassam**, 1826 – 1910. Excavó decenas de miles de tablillas.
-!nota Los documentos de Hammurabi y Nabónido están todavía en preparación. Los enlaces llevan a su ficha. Los demás no tienen documento propio.
-# Lo que dejó
-## El primer mapa del mundo
-De Sippar procede, según se cree, una tablilla pequeña que está en el Museo Británico: el **mapa babilónico del mundo**. Es de hacia el siglo VI a. C. y muestra la tierra como un disco rodeado por un río amargo, el mar. En el centro está Babilonia. No servía para viajar. Servía para entender cómo estaba hecho todo.
-## La vida corriente
-Gracias a sus archivos conocemos el precio de un campo, la dote de una hija o la queja de una inquilina.
-La idea de fondo tampoco ha muerto. Todavía decimos que algo «sale a la luz» cuando se descubre la verdad.
-# Cómo lo sabemos
-## Lo que es seguro
-- Que fue la ciudad de Shamash durante más de mil quinientos años.
-- Que las *naditu* existieron y hacían negocios.
-- Que Shutruk-Nahhunte se llevó de allí la estela de Naram-Sin.
-- Que en 1986 se encontró una biblioteca en su sitio.
-## Lo que se cree, pero no está probado
-- **Que la piedra de las leyes de Hammurabi estuvo aquí.** Es lo más probable.
-- **Que alguien tropezó al huir de la casa de Ur-Utu.** Se deduce de cómo estaban las tablillas.
-- **Que el modelo de barro del dios fuera de verdad antiguo.** Pudo ser una invención piadosa.
-## Lo que no es cierto
+!nota Los documentos de Hammurabi y Nabónido están todavía en preparación. Los enlaces llevan a su ficha.
+# V. El final y lo que queda
+## 5.1 Por qué se quedó vacía
+**En pocas palabras.** Se levantó de todas las desgracias mientras tuvo un templo rico. Cuando el templo dejó de importar, la ciudad también.
+| Cuándo | Qué pasó | Qué vino después |
+| c. 1595 a. C. | Cae el reino de Babilonia | Se recupera con los casitas |
+| c. 1050 a. C. | Los suteos destruyen el templo | Casi dos siglos sin estatua |
+| 539 a. C. | Se entrega a los persas | Sigue viva |
+| 484 a. C. | Se cortan los archivos | Se va apagando |
+## 5.2 Lo que nos dejó
+**El mapa más antiguo del mundo entero.** De Sippar procede, según se cree, una tablilla pequeña que está en el Museo Británico. Es de hacia el siglo VI a. C. y muestra la tierra como un disco rodeado por un río amargo, el mar. En el centro está Babilonia. No servía para viajar. Servía para entender cómo estaba hecho todo.
+**La vida corriente.** Gracias a sus archivos conocemos el precio de un campo, la dote de una hija o la queja de una inquilina.
+**Una idea.** Que la justicia necesita luz.
+## 5.3 Mito y realidad
 - **«Era una ciudad sumeria.»** Entró en la tradición sumeria, pero su lengua y su gente fueron sobre todo acadias.
 - **«Las *naditu* vivían encerradas.»** Tenían un barrio propio y muchos negocios fuera de él.
-## Dónde verlo hoy
-- **Museo Británico, Londres:** la Tablilla de Shamash, que cuenta la historia de la estatua, y la mayor colección de textos de Sippar.
-- **Museo del Louvre, París:** la estela de Naram-Sin y la de las leyes de Hammurabi.
-- **Museo de Irak, Bagdad:** la biblioteca del templo.
-## Glosario
+- **«Pitágoras copió de Babilonia.»** La relación se conocía allí mucho antes, pero no sabemos si llegó a Grecia ni cómo.
+- **«El código de Hammurabi se encontró en Sippar.»** Se encontró en Susa. Lo probable es que saliera de aquí.
+## 5.4 Cómo lo sabemos
+- **Los archivos,** los del siglo XVIII y los del VI a. C.
+- **La biblioteca** del templo.
+- **La casa de Ur-Utu,** una de las mejor excavadas de Mesopotamia.
+- **Las piedras que se llevó Elam.**
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que fue la ciudad de Shamash | Que la piedra de las leyes estuvo aquí | En qué lugar exacto |
+| Que las *naditu* hacían negocios | Que servían para que la herencia no saliera de la familia | Qué pensaban ellas |
+| Que la casa de Ur-Utu ardió | Que alguien tropezó al huir con las tablillas | Quién era, y si se salvó |
+| Que se hizo una estatua nueva | Que el hallazgo del modelo fue muy oportuno | Si era de verdad antiguo |
+## 5.5 Dónde verlo hoy
+- **Museo Británico, Londres.** La Tablilla de Shamash, el mapa del mundo y la mayor colección de textos de Sippar.
+- **Museo del Louvre, París.** La estela de Naram-Sin y la de las leyes de Hammurabi.
+- **Museo de Irak, Bagdad.** La biblioteca del templo.
+- **Museos Arqueológicos de Estambul.** Las tablillas de 1894, con el plano del campo.
+# VI. Apéndices
+## 6.1 Glosario
 - **Acadio:** lengua del norte de Mesopotamia, pariente del árabe y del hebreo.
 - **Dote:** bienes que una familia entrega a una hija al casarse o, en este caso, al consagrarse.
 - **Estela:** gran piedra vertical grabada con imágenes o texto.
@@ -161,13 +201,18 @@ La idea de fondo tampoco ha muerto. Todavía decimos que algo «sale a la luz» 
 - **Naditu:** mujer consagrada a un dios, que no podía tener hijos y administraba sus bienes.
 - **Suteos:** grupos nómadas de Siria y Mesopotamia.
 - **Zigurat:** torre maciza escalonada con un templo en lo alto.
-## Fuentes
+## 6.2 Para seguir leyendo
+[Civilización sumeria](sumer) · [Uruk](uruk) · [Ur](ur) · [La caída de Ur](caida-de-ur)
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Richardson, S. «Hard Times for Sippar Women: Three Late Old Babylonian Cases». *Journal of Ancient Near Eastern History*, 2022.
 - Walker, C. B. F. «Some Assyrians at Sippar in the Old Babylonian Period». *Anatolian Studies* 30, 1980 (extracto).
 - Morgan, K. R. y Richardson, S. «Wine from Mamma». *Iraq* 82, 2020 (resumen).
 - *El relato del Diluvio* (1.7.4) y *Lista real sumeria* (2.1.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
-- Wikipedia en inglés: «Sippar», «Nadītu» y «Sippar-Amnanum».
+- Wikipedia en inglés: «Sippar», «Nadītu», «Sippar-Amnanum» y «En-men-dur-ana».
+- Universidad de Hamburgo, CSMC. «Fake antiquities. Were the Mesopotamian scribes already counterfeiters?», para el Monumento Cruciforme.
+- UNSW Sydney. «Australian mathematician reveals world’s oldest example of applied geometry», 2021.
 **Citadas a través de las anteriores**
 - Harris, R. *Ancient Sippar*, 1975.
 - De Graef, K. Estudios sobre las *naditu* de Sippar.
+- Mansfield, D. F. Estudio sobre la tablilla Si.427, 2021.

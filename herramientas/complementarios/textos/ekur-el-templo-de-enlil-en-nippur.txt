@@ -1,9 +1,15 @@
-resumen: La «casa montaña» de Nippur, donde los reyes buscaban la aprobación de Enlil y donde un poema situó el pecado de un imperio.
+resumen: La «casa montaña» de Nippur: el templo donde los reyes pedían permiso para reinar, su supuesta destrucción, sus reformas y el castillo que le construyeron encima.
 relacionados: religion-sumeria enlil-senor-del-viento nippur la-maldicion-de-acad ninlil-esposa-de-enlil ur-nammu lugalzagesi templos-y-zigurats-mesopotamicos destruccion-del-ekur-de-nippur-por-naram-sin
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada En una llanura sin una sola colina, llamaron «casa montaña» a su templo más sagrado. Mandaba desde allí un dios, no un rey. Y los reyes hacían cola.
+Si nunca has oído hablar de él, basta con cuatro ideas:
+- **Qué era.** El templo principal de los **sumerios**, con su torre, sus patios y sus almacenes.
+- **Dónde estaba.** En **[Nippur](nippur)**, en el centro del país.
+- **De quién era.** De **[Enlil](enlil-senor-del-viento)**, el dios que decidía quién reinaba, y de su esposa **[Ninlil](ninlil-esposa-de-enlil)**.
+- **Por qué importa.** Porque durante más de mil años, para mandar en Sumer convenía tener la bendición de esta casa.
+### Ficha rápida
 : Nombre = Ekur, «casa montaña»
 : Dios = Enlil; a su lado, Ninlil
 : Lugar = Nippur (Nuffar), Irak
@@ -12,9 +18,7 @@ relacionados: religion-sumeria enlil-senor-del-viento nippur la-maldicion-de-aca
 : Uso conocido = Desde el III milenio a. C. hasta la época babilónica tardía
 : Después = Una fortaleza parta se construyó encima
 : Excavaciones = Pensilvania, 1889 – 1900; Chicago, desde 1948
-## En pocas palabras
-El Ekur era la casa de Enlil y el centro religioso de Sumer. Nippur no tenía ejército ni dinastía importante, pero su templo daba prestigio a quien mandaba en el país. Reyes de ciudades enemigas entre sí lo repararon y lo llenaron de regalos durante dos mil años.
-## Línea del tiempo
+### Línea del tiempo
 > c. 2600 a. C. = Una crónica posterior atribuye el primer templo a Enmebaragesi de Kish.
 > c. 2340 a. C. = Lugalzagesi dedica vasos de piedra a Enlil.
 > c. 2250 – 2200 a. C. = Naram-Sin y Shar-kali-sharri lo reconstruyen.
@@ -22,47 +26,121 @@ El Ekur era la casa de Enlil y el centro religioso de Sumer. Nippur no tenía ej
 > c. 1950 a. C. = Obras de Ishme-Dagan de Isin.
 > Siglo XIII a. C. = Los reyes casitas lo restauran.
 > Siglo VII a. C. = Obras de Esarhaddón de Asiria.
-# El edificio
-## Lo que se conserva
-Quedan el núcleo del zigurat, restos del templo a su lado y miles de ladrillos con nombres de reyes. La fortaleza parta de encima protegió una parte y complicó la excavación de otra.
-!nota Las fases más antiguas están muy destruidas o bajo construcciones posteriores. El primer edificio seguro que se puede atribuir a un rey es de época acadia.
-!fig sumer-45 Un zigurat por dentro: este es el de Ur, construido por el mismo rey.
-## Una casa llena
-Había estatuas y armas dedicadas por reyes de todas las épocas. Los vasos rotos de [Lugalzagesi](lugalzagesi) aparecieron allí. En la época de Ur todavía se hacían ofrendas ante las estatuas de los reyes de Acad.
+## 1.2 Por qué importa
+Piensa en un lugar que no tiene ejército y que, aun así, ningún poderoso quiere tener en contra. El Ekur era eso.
+**Nippur no conquistó a nadie.** Los reyes que conquistaban a los demás iban después allí a decir que lo habían hecho con permiso. Cambiaban los reyes, y la casa seguía. Todos la arreglaban, y todos dejaban su nombre en los ladrillos.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia del Ekur contada entera y en orden, desde lo que se decía de su origen hasta el castillo que lo aplastó. Un par de veces, los poemas y los ladrillos no están de acuerdo. Se cuentan las dos cosas.
+### Donde se separó el cielo de la tierra
+Antes de que hubiera nada, el cielo y la tierra estaban pegados. Enlil los separó, y en aquel sitio quedó la cicatriz.
+Se llamaba **Duranki**, «la atadura del cielo y la tierra». Era Nippur. Allí cavó Enlil con la primera azada, y del hoyo salieron las primeras cabezas de gente. La casa que se construyó allí se llamó **Ekur**: *e*, casa; *kur*, montaña.
+Nadie que viviera en la llanura había subido a una. Quizá por eso les parecía el mejor sitio para un dios.
+### La primera casa
+¿Cuándo se construyó de verdad? No se sabe. Los muros más antiguos están debajo de todos los demás, y casi destruidos.
+Un texto que copiaban los escolares hacia el 1800 a. C. dice que el primer templo de Enlil lo hizo **Enmebaragesi**, rey de [Kish](kish), hacia el 2600 a. C. De ese rey hay inscripciones auténticas. De su obra en Nippur, ninguna.
+### Los vasos de la victoria
+Hacia el 2340 a. C., **[Lugalzagesi](lugalzagesi)**, rey de Uruk y de [Umma](umma), lo había ganado todo. Fue al Ekur a dar las gracias y dejó decenas de vasos de piedra con la misma inscripción.
+En ella presume, claro. Enlil le ha dado el país, de un mar a otro. Y al final hace una petición muy humana. **Que Enlil hable por mí. Que añada vida a mi vida. Que no cambie el buen destino que me ha dado.**
+Los vasos aparecieron rotos en mil trozos.
 !fig foto-vaso-lugalzagesi
-!fig sumer-73
-# Su papel
-## Dar y quitar la realeza
-Los textos dicen que Enlil llamaba a un rey por su nombre y le entregaba el país. En la práctica, controlar Nippur permitía decirlo. Botines de guerra acababan en el templo, y también vencidos: [Sargón](sargon-de-acad) llevó a Lugalzagesi hasta la puerta de Enlil.
+### El rey con una argolla
+Se lo cambió. Pocos años después lo derrotó **[Sargón de Acad](sargon-de-acad)**.
+Sargón no lo mató en el campo de batalla. Lo llevó hasta Nippur y lo hizo pasar **por la puerta de Enlil con una argolla de madera al cuello**, como se lleva a un buey. El que había dejado los vasos entró por el mismo sitio, sin nada en las manos.
+La escena era para que la viera todo el mundo. El dios había cambiado de favorito.
 !fig sumer-08
+### Lo que contó el poeta
+**Naram-Sin**, nieto de Sargón, quiso arreglar el templo. Pidió permiso al dios, como mandaba la costumbre. Hizo consultar las entrañas de un cordero. No. Volvió a preguntar. No.
+Un poema famoso cuenta lo que hizo después. Esperó siete años con la cabeza baja, y perdió la paciencia.
+Mandó hacer hachas y picos. Puso escaleras contra el templo, como quien asalta una ciudad. Derribó la puerta por la que entraba el grano. Sacó el oro en barcos, y al salir los barcos salió también de su ciudad la buena suerte. Desnudó hasta el dormitorio, y **la gente vio lo que nadie debe ver**.
+Enlil respondió con hambre y con un pueblo de las montañas. La ciudad de Acad quedó maldita. Es [La maldición de Acad](la-maldicion-de-acad).
+### Lo que cuentan los ladrillos
+Los arqueólogos han encontrado ladrillos de Naram-Sin en el Ekur. Muchísimos. Y tablillas con las cuentas de la obra.
+**No lo destruyó. Lo hizo nuevo.** Trajo cobre, oro, plata y carpinteros de todo el imperio, y su hijo acabó el trabajo. Es una de las obras más caras de la época.
+¿De dónde sale entonces el sacrilegio? Para construir un templo nuevo hay que derribar el viejo. Quizá alguien vio los picos y las escaleras. Quizá el poeta necesitaba explicar por qué había caído un imperio. Es una explicación posible, no segura.
+### La montaña de verdad
+Hacia el 2100 a. C., **[Ur-Nammu](ur-nammu)** le dio la forma que iba a tener para siempre.
+Hizo una terraza grande, y encima una **torre de tres pisos**, con una base de unos 58 por 39 metros. Al lado, el templo: un edificio más bien sobrio, de unos 45 por 21, con muros de más de tres metros de grueso. Bajo las esquinas enterró cajas con una figurilla suya de cobre, con el cesto de albañil en la cabeza.
+Ahora sí, desde el campo, la casa montaña parecía una montaña.
+!fig sumer-45 Un zigurat por dentro: este es el de Ur, construido por el mismo rey.
+### El granero de todos
+Los reyes de Ur organizaron un turno, el **bala**. Cada mes, una provincia enviaba lo que tocaba: ovejas, bueyes, cañas, cebada.
+Para los animales se construyó un depósito a unos kilómetros, en Puzrish-Dagan. Por allí pasaron en un solo año decenas de miles de ovejas, y buena parte iba a las mesas de los dioses de Nippur. Un encargado apuntaba cada una, con el día y con el nombre de quien la había traído.
+!fig sumer-73
+### El himno
+Un poema de la época o poco posterior intenta describirlo.
+Es una montaña de lapislázuli. Es un mar sin orilla. Sus poderes no los puede mirar nadie. En esa ciudad no se consiente la mentira, ni el soborno, ni quitarle el sitio al de al lado, y **sus muros son una red que atrapa a los malos**. Allí el cabrito va por delante, como guía. Allí el viejo está contento.
+Cualquier vecino de Nippur habría sonreído un poco. Era la ciudad tal como debía ser.
+### Los enemigos en el patio
+Los reyes de Ur cayeron hacia el 2004 a. C. Un lamento dice que el Ekur fue entregado al enemigo y que hasta el dios lloró. Los reyes de [Isin](isin) lo arreglaron, y presumieron de ello.
+Unos siglos más tarde, hacia el 1720 a. C., Nippur se quedó casi sin agua y sin gente. En el siglo XVII a. C., los del País del Mar, la costa, entraron y lo saquearon.
+Mientras tanto, en Babilonia había otro dios que subía, **Marduk**. Ya no hacía falta ir a Nippur para ser rey.
+### El regreso
+Hacia el 1375 a. C., los reyes casitas, que venían de fuera y necesitaban parecer de aquí, volvieron a Nippur. Cavaron el canal, vaciaron la arena y siguieron los muros antiguos casi al centímetro. Fue la primera restauración con criterio de la que tenemos noticia, o de las primeras.
+Lo mismo hicieron los asirios en el siglo VII a. C., con **Esarhaddón** y **Asurbanipal**. Quien quería mandar en el sur dejaba allí unos ladrillos con su nombre, por si acaso.
+### El castillo encima del dios
+Después nadie más lo arregló.
+En la época de los reyes griegos y de los **partos**, un pueblo de caballistas venido de Irán, alguien vio en aquel sitio alto una ventaja militar. Rodearon la terraza con murallas enormes, llenaron los patios de casas y convirtieron la torre en el centro de una **fortaleza**.
+Se vivió allí hasta el 250 d. C., más o menos. No sabemos cuándo se apagó el último fuego en honor de Enlil. **Seguramente nadie se fijó.**
+### Los que volvieron a contar los ladrillos
+En 1889 llegó una expedición de la Universidad de Pensilvania. El primer año acabó fatal: hubo un muerto, las tribus incendiaron el campamento y los excavadores salieron corriendo. Volvieron.
+Encontraron los vasos rotos de Lugalzagesi y los juntaron como un puzle. Encontraron miles de tablillas. Desde 1948 excavó la Universidad de Chicago. La casa que se hicieron los primeros americanos todavía está en lo alto de la torre. Es la última construcción de la casa montaña.
+# III. Cómo era
+## 3.1 Las partes
+| Parte | Para qué servía |
+| La terraza | Levantar el conjunto unos doce metros |
+| El zigurat | La base del santuario alto, si lo hubo |
+| El templo | La casa de Enlil, con dos salas principales |
+| El Ki’ur | Las habitaciones de Ninlil |
+| Almacenes y cocina | La comida del dios y del personal |
+!nota Las fases más antiguas están muy destruidas o bajo construcciones posteriores. El primer edificio seguro que se puede atribuir a un rey es de época acadia.
+## 3.2 Lo que había dentro
+**En pocas palabras.** Regalos de reyes que en vida se habrían matado.
+Había estatuas y armas de todas las épocas. En tiempos de Ur todavía se hacían ofrendas ante las estatuas de los reyes de Acad.
+## 3.3 La gente
+**En pocas palabras.** Sacerdotes, cocineros, porteros y muchos escribas.
+El himno nombra tres clases de sacerdotes: unos bendecían, otros purificaban y otros rezaban. El jefe de la casa era el **sanga**, el administrador.
+# IV. Para qué servía
+## 4.1 Dar y quitar la realeza
+**En pocas palabras.** Quien controlaba Nippur podía decir que lo había elegido Enlil.
+Los textos dicen que Enlil llamaba a un rey por su nombre y le entregaba el país. En la práctica primero se ganaba la guerra.
 !caja Se discute: ¿hubo una alianza en torno a Nippur?
 En 1957, Thorkild Jacobsen propuso que las ciudades del Dinástico Arcaico formaban una liga que se reunía allí. **Unos sellos de ciudades** apuntan a alguna cooperación. **No hay ningún texto** que describa esa liga ni una asamblea en Nippur.
 !fin
-## Himnos
-El *Enlil en el Ekur* dice que el templo es tan alto que nadie puede mirar sus poderes. Repasa a sus sacerdotes y sus rituales, y asegura que allí la injusticia no encuentra sitio.
-# La destrucción que quizá no ocurrió
-## Lo que cuenta un poema
-En [*La maldición de Acad*](la-maldicion-de-acad), Naram-Sin asalta el Ekur con hachas y picos porque el dios no le da permiso para repararlo. Enlil responde con hambre e invasores.
-## Lo que dicen los ladrillos
-Las tablillas y los ladrillos muestran lo contrario: Naram-Sin inició unas obras enormes y su hijo las terminó. Quizá el poema recuerde como sacrilegio el derribo previo del templo viejo. Es una explicación posible, no segura.
-# Cierre
-## Lo que no sabemos
-- Cómo era la sala de la estatua.
-- Qué ceremonia hacía exactamente un rey en su visita.
-## Dónde verlo hoy
+## 4.2 Una regla que casi todos cumplieron
+**En pocas palabras.** Se podía conquistar Nippur. No quedaba bien romperla.
+Hasta los reyes extranjeros prefirieron restaurar a saquear.
+# V. Lo que queda de él
+## 5.1 Mito y realidad
+- **«Naram-Sin destruyó el Ekur.»** Lo dice un poema. Los ladrillos y las cuentas dicen que lo reconstruyó.
+- **«Era la montaña más alta de Sumer.»** Su torre medía unos 25 metros, según los cálculos. La de Ur era algo mayor.
+- **«Los reyes se coronaban allí.»** Algunos hablan de recibir la corona o el cetro en Nippur. No se conoce una ceremonia fija para todos.
+## 5.2 Cómo lo sabemos
+Por las excavaciones, por ladrillos y vasos con inscripción, por archivos y por poemas.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que Naram-Sin y Ur-Nammu lo reconstruyeron | Que el derribo previo dio pie a la leyenda | Cuándo se levantó el primer templo |
+| Que reyes de todas las ciudades le hicieron regalos | Que su bendición ayudaba a mandar | Qué ceremonia hacía exactamente un rey en su visita |
+| Que acabó dentro de una fortaleza | Que el culto ya casi había terminado | Cómo era la sala de la estatua |
+## 5.3 Dónde verlo hoy
 - **Nuffar, Irak:** la masa del zigurat, con la fortaleza parta y la casa de los excavadores en lo alto.
 - **Penn Museum, Filadelfia, y Museos Arqueológicos de Estambul:** hallazgos del templo.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - **Casitas:** dinastía que gobernó Babilonia entre los siglos XVI y XII a. C.
 - **Partos:** imperio iranio que dominó Mesopotamia entre los siglos II a. C. y III d. C.
-## Documentos relacionados
+- **Bala:** turno por el que cada provincia de Ur aportaba bienes al Estado.
+- **Duranki:** «atadura del cielo y la tierra», nombre sagrado de Nippur.
+## 6.2 Para seguir leyendo
 [Enlil](enlil-senor-del-viento) · [Nippur](nippur) · [La maldición de Acad](la-maldicion-de-acad) · [Templos y zigurats](templos-y-zigurats-mesopotamicos) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Gibson, McG. «Nippur, Sacred City of Enlil». *Al-Rafidan* 14, 1993. Instituto Oriental de la Universidad de Chicago.
 - Stone, A. «Enlil/Ellil (god)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *Enlil en el Ekur* (4.05.1) y *La maldición de Agadé* (2.1.5).
 - Wikipedia en inglés, «Ekur», para la lista de restauraciones.
+- *El canto de la azada* (5.5.4) y *Lamento por Sumer y Ur* (2.2.3), en el mismo corpus de Oxford.
+- Wikipedia en inglés: «Nippur», para las medidas y las fases del templo.
 **Citadas a través de las anteriores**
 - Westenholz, Aa. *Old Sumerian and Old Akkadian Texts in Philadelphia. Part Two: The “Akkadian” Texts, the Enlilemaba Texts, and the Onion Archive*, 1987.
 - Cooper, J. S. *The Curse of Agade*, 1983.

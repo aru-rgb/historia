@@ -1,0 +1,188 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Mesannepada fue rey de Ur hace unos 4.550 años, en la época de las famosas tumbas llenas de oro. No tenemos ningún relato de su vida ni ningún retrato. Lo conocemos por la huella de un sello en un trozo de barro, por una cuenta de piedra azul que apareció a ochocientos kilómetros de su casa y por el templo que construyó un hijo suyo. Con eso, y con cuidado, se puede contar bastante.</p>
+<p>Si nunca has oído hablar de él, basta con quedarse con cuatro ideas:</p>
+<ul><li><b>Dónde vivió.</b> En <b><a href="#doc-ur">Ur</a></b>, una ciudad con puerto en el sur de <b>Sumer</b>, la llanura del sur del actual Irak donde nacieron algunas de las primeras ciudades del mundo.</li><li><b>Cuándo.</b> Hacia el 2550 – 2525 a. C. Es más o menos la época de las grandes pirámides de Egipto.</li><li><b>Qué era.</b> Rey de Ur. Usó también el título de «rey de Kish», que quería decir algo parecido a «el que está por encima de los demás».</li><li><b>Por qué se lo recuerda.</b> Porque una lista antigua lo pone como el primer rey de Ur que mandó en todo el país, y porque con él la leyenda y los objetos empiezan a hablar de las mismas personas.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Mesannepada, «el joven elegido por An»</dd><dt>Época</dt><dd>c. 2550 – 2525 a. C., fechas aproximadas</dd><dt>Cargo</dt><dd>Rey de Ur, con el título de rey de Kish</dd><dt>Padre</dt><dd>Meskalamdug</dd><dt>Esposa</dt><dd>Nintur, también leída Ninbanda</dd><dt>Hijos</dt><dd>A-annepada y Meskiagnun</dd><dt>Reinado</dt><dd>80 años según la Lista real, cifra inverosímil</dd><dt>Es famoso por</dt><dd>Ser el primer rey de Ur en la Lista real</dd></dl></div>
+<figure class="ia " id="foto-estandarte-paz" style="--ar:2.2822"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: El Estandarte de Ur, cara de la paz"><div class="ia-m"><img src="img/fotos/standard-of-ur-peace-side.jpg" width="1100" height="482" loading="lazy" decoding="async" alt="El Estandarte de Ur, cara de la paz"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="El Estandarte de Ur, cara de la paz"><div class="ia-m"><img src="img/fotos/standard-of-ur-peace-side.jpg" width="1100" height="482" loading="lazy" decoding="async" alt="El Estandarte de Ur, cara de la paz"></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>El Estandarte de Ur, cara de la paz</b>. Arriba, un banquete con música; abajo, animales y cargas que alguien trae. Concha, lapislázuli y piedra roja, c. 2600 – 2500 a. C. Museo Británico.<span class="ia-av ia-av-no">Fotografía real. Wikimedia Commons, dominio público.</span></figcaption></figure>
+<h3 id="linea-de-su-vida">Línea de su vida</h3>
+<ol class="lt"><li><b>Antes de él</b>Su padre, Meskalamdug, es rey.</li><li><b>c. 2550 a. C.</b>Mesannepada gobierna Ur.</li><li><b>En su reinado</b>Adopta el título de rey de Kish.</li><li><b>Tradición posterior</b>Construye en el templo de Enlil, en Nippur.</li><li><b>c. 2525 a. C.</b>Le siguen sus hijos.</li><li><b>Hacia 1923</b>Aparece la inscripción de su hijo A-annepada.</li><li><b>Años veinte</b>Se excavan las tumbas reales de Ur.</li><li><b>1965</b>Aparece en Mari la cuenta azul.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Hay dos maneras de saber quién reinó hace cuatro mil quinientos años. Una es leer las listas que los sumerios escribieron siglos después, llenas de reyes que duran miles de años. La otra es excavar y esperar a que salga un nombre.</p>
+<p>Durante mucho tiempo, las dos no coincidían. En las listas había héroes. En la tierra había otra gente. <b>Mesannepada es uno de los primeros que aparece en los dos sitios.</b> Está en la lista, y está en su propio sello.</p>
+<p>Por eso, aunque se sepa poco de él, es una pieza importante. Es como la primera foto de un álbum en el que antes solo había dibujos.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Mesannepada contada entera y en orden, desde el mundo en que creció hasta el día en que alguien leyó su nombre. Está todo lo que se sabe. Es poco, y por eso conviene decir siempre de dónde sale cada cosa. Donde no hay noticias, se dice, y se explica qué se cree.</p>
+<h3 id="un-nino-en-la-ciudad-del-oro">Un niño en la ciudad del oro</h3>
+<p>De la infancia de Mesannepada no se sabe nada. No es que se haya perdido. Es que a nadie se le ocurría todavía escribir la vida de una persona. La escritura servía para contar ovejas, repartir cebada y poner nombre a las cosas.</p>
+<p>Lo que sí conocemos muy bien es la ciudad donde creció. Mejor que casi ninguna otra de su tiempo.</p>
+<p>Hacia el 2600 a. C., Ur estaba casi en la costa, porque el golfo Pérsico llegaba entonces más al norte que hoy. Era un puerto. Por mar le llegaba el cobre. Desde Irán, y más allá, llegaban el oro, la <b>cornalina</b> roja y el <b>lapislázuli</b>, una piedra azul como la noche que viene de las montañas del actual Afganistán.</p>
+<p>En la llanura no había nada de eso. Había barro, cañas, cebada y ovejas. Que en una ciudad de barro se juntara tanto oro quiere decir que sabía vender lo que tenía.</p>
+<h3 id="ciudades-que-eran-paises">Ciudades que eran países</h3>
+<p>No existía un país con un solo rey. Había ciudades, cada una con su dios, sus canales y sus murallas, que comerciaban entre ellas, se casaban entre ellas y se peleaban.</p>
+<p>Cerca de Ur estaba <b><a href="#doc-uruk">Uruk</a></b>, vecina y rival. Lejos, en el norte, <b><a href="#doc-kish">Kish</a></b>, que en otro tiempo había puesto orden entre las demás. Al nordeste crecía <a href="#doc-lagash">Lagash</a>.</p>
+<p>Un hijo de rey aprendía muy pronto que en aquel mundo ser el primero de tu ciudad no bastaba. Había que parecerlo también en las otras.</p>
+<h3 id="el-padre-del-casco">El padre del casco</h3>
+<p>Su padre se llamaba <b><a href="#doc-meskalamdug">Meskalamdug</a></b> y era rey. Es posible que tengamos su tumba. O quizá no.</p>
+<p>En la que los arqueólogos llaman PG 755 había un hombre con un casco de oro batido, trabajado para que pareciera el pelo, con su moño y sus rizos. En varios objetos estaba escrito ese nombre. Pero la tumba es más pequeña que las reales, no tiene sacrificios, y en ninguna parte dice «rey».</p>
+<figure class="ia " id="foto-casco-meskalamdug" style="--ar:1.0711"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Casco de oro de Meskalamdug"><div class="ia-m"><img src="img/fotos/meskalamdug-helmet-british-museum-electrotype-copy-original.jpg" width="1100" height="1027" loading="lazy" decoding="async" alt="Casco de oro de Meskalamdug"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Casco de oro de Meskalamdug"><div class="ia-m"><img src="img/fotos/meskalamdug-helmet-british-museum-electrotype-copy-original.jpg" width="1100" height="1027" loading="lazy" decoding="async" alt="Casco de oro de Meskalamdug"></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Casco de oro de Meskalamdug</b>. Copia del Museo Británico. El original, hallado en el Cementerio Real de Ur, está en el Museo de Irak.<span class="ia-av ia-av-no">Fotografía real. Gary Todd · Wikimedia Commons, CC0.</span></figcaption></figure>
+<p>En otra tumba apareció un sello que sí dice «Meskalamdug, rey». Así que pudo haber dos, un rey y un príncipe con el mismo nombre, como pasa en tantas familias. <b>Esto es lo que se cree</b>, sin que esté cerrado.</p>
+<p>Hubo también un <b>Akalamdug</b>, rey de Ur, conocido por otro sello. Es posible que gobernara entre Meskalamdug y Mesannepada. Quizá fueran hermanos.</p>
+<p>De la madre no sabemos nada.</p>
+<h3 id="los-entierros-de-la-corte">Los entierros de la corte</h3>
+<p>Hay algo que Mesannepada tuvo que conocer, porque pasaba en su ciudad y en su época. Cuando moría alguien muy importante, no se iba solo.</p>
+<p>En los años veinte del siglo pasado, el británico <b>Leonard Woolley</b> excavó aquel <a href="#doc-cementerio-real-de-ur">cementerio</a>. Sacó de la tierra cascos de oro, puñales, liras con cabeza de toro y coronas de hojas doradas. Y en algunas tumbas, filas de personas que habían muerto para acompañar a su señor. En la de una mujer llamada <b><a href="#doc-puabi">Puabi</a></b> había más de veinte.</p>
+<p>No sabemos si Mesannepada conoció a Puabi. No sabemos si asistió de joven a alguno de esos entierros, ni qué pensaba al ver bajar por la rampa a los músicos. Pero en aquella corte había que saber que, al morir el rey, algunos de los que estaban en la mesa irían detrás.</p>
+<h3 id="el-joven-elegido-por-el-cielo">El joven elegido por el cielo</h3>
+<p><i>Mesannepada</i> es una frase entera. Quiere decir «el joven elegido por An», y <b><a href="#doc-an-anu-dios-del-cielo">An</a></b> era el dios del cielo, el más alto de todos.</p>
+<p>No sabemos si se lo pusieron al nacer o si lo escogió al sentarse en el trono. En su casa, los nombres decían mucho. El de uno de sus hijos habla también de An. Los de Meskalamdug y Akalamdug terminan igual. Era una manera de llevar el apellido, cuando los apellidos no existían.</p>
+<h3 id="como-llego-a-ser-rey">Cómo llegó a ser rey</h3>
+<p>Siglos después se contó que había llegado de una manera espectacular.</p>
+<p>La <b>Lista real sumeria</b> es un texto que pone en fila a todos los reyes del país, ciudad por ciudad. Dice que Uruk fue derrotada y que la realeza pasó a Ur. Y que en Ur, Mesannepada fue rey.</p>
+<p>Suena a conquista. Pero la lista hace siempre lo mismo. Coloca una detrás de otra a familias que en realidad vivían a la vez, como si el poder fuera una pelota que solo puede tener uno. Y tiene un olvido enorme: no menciona a su padre, que ya era rey.</p>
+<p>Lo más sencillo es lo menos emocionante. Heredó.</p>
+<h3 id="la-firma-del-rey">La firma del rey</h3>
+<p>En el cementerio de Ur, entre la basura arrojada sobre las tumbas, salió un trozo de barro con una huella.</p>
+<p>Alguien había cerrado una puerta o una jarra con una cuerda, había tapado el nudo con arcilla y había hecho rodar por encima un <b>sello</b>, un cilindro pequeño de piedra grabado. Así se firmaba. Si el barro aparecía roto, alguien había abierto lo que no debía.</p>
+<p>En la huella se ve a unos héroes que luchan con toros y leones, y a cuatro hombres que corren formando una rueda. Y se leen unas palabras: Mesannepada, rey de Kish.</p>
+<p>Es lo más cerca que vamos a estar de él. Aquel sello lo tuvo él, o alguien que cerraba puertas en su nombre.</p>
+<h3 id="rey-de-otra-ciudad">Rey de otra ciudad</h3>
+<p><b>Kish</b> estaba en el norte, a más de doscientos kilómetros. ¿Qué hacía un rey de Ur con ese título?</p>
+<p>Kish había sido la ciudad que mandaba sobre las demás. Con el tiempo, «rey de Kish» pasó a significar algo como «el que está por encima». Lo habían usado reyes como <b><a href="#doc-mesilim-de-kish">Mesalim</a></b>, que ponía paz entre ciudades del sur. Se parece a lo que pasó en Europa durante mil años con el título de emperador de Roma, que casi nunca vivía en Roma.</p>
+<p>Que la familia de Ur lo llevara, primero el padre y después el hijo, quiere decir que no se conformaban con lo suyo. Si llegaron a mandar en Kish de verdad, no lo sabemos. No hay ningún relato de guerra.</p>
+<h3 id="la-reina-y-los-hijos">La reina y los hijos</h3>
+<p>Mesannepada tuvo una esposa, <b>Nintur</b>. La conocemos por su propio sello, que hoy está en Filadelfia. Una mujer con sello era una mujer con cosas que cerrar: almacenes, tierras y gente a su cargo.</p>
+<p>Tuvo también al menos dos hijos, que ayudan a verlo mejor que él mismo.</p>
+<p>Uno, <b>Meskiagnun</b>, es el que la Lista real pone como sucesor. El otro se llamaba <b>A-annepada</b>, y de él la lista no dice nada. Es una pena, porque es el que dejó algo que se puede visitar en un museo.</p>
+<h3 id="el-templo-de-los-toros-de-cobre">El templo de los toros de cobre</h3>
+<p>A seis kilómetros de Ur, en un lugar que hoy se llama Tell al-Ubaid, A-annepada levantó un templo a <b><a href="#doc-ninhursag-la-diosa-madre">Ninhursag</a></b>, la diosa madre.</p>
+<p>Era pequeño y debía de brillar al sol. Tenía columnas cubiertas de trocitos de nácar y piedra roja, flores de barro clavadas en la pared y toros de cobre. Sobre la puerta, un águila enorme con cabeza de león abría las alas entre dos ciervos.</p>
+<figure class="ia est" id="sumer-foto-cono" style="--ar:0.3355"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Cono de fundación de Aannepada de Ur"><div class="ia-m"><img src="img/fotos/foundation-cone-of-a-annepada-for-inanna-british-museum-bm-9.jpg" width="369" height="1100" loading="lazy" decoding="async" alt="Cono de fundación de Aannepada de Ur"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Cono de fundación de Aannepada de Ur"><div class="ia-m"><img src="img/fotos/foundation-cone-of-a-annepada-for-inanna-british-museum-bm-9.jpg" width="369" height="1100" loading="lazy" decoding="async" alt="Cono de fundación de Aannepada de Ur"></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>Cono de fundación de Aannepada de Ur</b>. Inscripción del rey Aannepada de Ur dedicada a la diosa Inanna (c. 2450 a. C.). Estos conos se clavaban en los muros de los templos como testimonio de quién los había construido. Museo Británico.<span class="ia-av ia-av-no">Fotografía real. Gary Todd · Wikimedia Commons, CC0.</span></figcaption></figure>
+<p>En una losa de piedra, el hijo firmó: A-annepada, rey de Ur, hijo de Mesannepada, rey de Ur.</p>
+<p>Cuando se encontró, hacia 1923, fue un acontecimiento. Hasta entonces, los reyes más antiguos de la lista eran nombres de leyenda. Había quien pensaba que no habían existido. Aquel era de verdad, y tenía un hijo que lo decía por escrito.</p>
+<h3 id="la-vaca-y-los-lecheros">La vaca y los lecheros</h3>
+<p>En aquel templo había una franja que es una maravilla.</p>
+<p>Unos hombres están sentados detrás de las vacas, ordeñando. Otros mueven una jarra para hacer mantequilla. Otros cuelan la leche. En un templo real, alguien pensó que lo que merecía estar en la pared era el trabajo de una lechería.</p>
+<p>Tiene su explicación. Ninhursag era la diosa que alimentaba a los reyes, y se decía que les daba el pecho. Sus vacas sagradas eran asunto serio. Pero, sea por lo que sea, gracias a esa pared sabemos cómo se hacía la mantequilla cuando gobernaba esta familia.</p>
+<figure class="ia" id="sumer-34" data-diseno="11 F · Vida cotidiana · agricultura" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Ordeño y elaboración de lácteos en Sumer"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-34-1600.webp" srcset="img/civ/sumer/sumer-34-640.webp 640w, img/civ/sumer/sumer-34-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Ordeño y elaboración de lácteos en Sumer. Ordeño y elaboración de productos lácteos, como en el friso de Tell al-Ubaid."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Ordeño y elaboración de lácteos en Sumer"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-34-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 4.</span><b>Ordeño y elaboración de lácteos en Sumer</b>. Ordeño y elaboración de productos lácteos, como en el friso de Tell al-Ubaid.<span class="ia-fu">Fuentes: Friso de la lechería de Tell al-Ubaid (Museo de Irak y British Museum).</span><span class="ia-av">Reconstrucción generada con IA a partir de fuentes bien documentadas.</span><span class="ia-ri">Ropa de trabajo completa: en el friso de Tell al-Ubaid los trabajadores llevan solo falda.</span></figcaption></figure>
+<h3 id="los-ochenta-anos">Los ochenta años</h3>
+<p>La Lista real le da a Mesannepada un reinado de ochenta años. Es casi imposible.</p>
+<p>Hay una explicación ingeniosa. Como los nombres del padre y del hijo se parecen mucho, algún copista pudo juntarlos y sumar los años de los dos. No está demostrado, pero explicaría de golpe la cifra y la ausencia de A-annepada. Un descuido de una tarde habría borrado a un rey durante cuatro mil años.</p>
+<h3 id="donde-esta-enterrado">¿Dónde está enterrado?</h3>
+<p>Cómo murió, no lo dice nadie.</p>
+<p>Se ha propuesto que esté en una de las grandes tumbas que excavó Woolley. Una es la PG 1237, a la que el arqueólogo llamó el gran pozo de la muerte. Había en ella más de setenta personas, casi todas mujeres, tumbadas en filas con sus adornos. La cámara del muerto principal había desaparecido.</p>
+<p>Si era él, su entierro costó todas esas vidas. <b>Es solo una hipótesis</b>, es decir, una idea que está por demostrar. No hay ninguna letra que lo diga.</p>
+<h3 id="el-buen-recuerdo">El buen recuerdo</h3>
+<p>Los estudiantes de escriba de unos ocho siglos después copiaban un texto sobre un santuario llamado <b>Tummal</b>, cerca de <b><a href="#doc-nippur">Nippur</a></b>, la ciudad santa. Era una lista de reyes que lo habían cuidado y de hijos que también lo hicieron.</p>
+<p>Allí está. Mesannepada construyó una casa en el templo de <a href="#doc-enlil-senor-del-viento">Enlil</a>, el dios principal. Su hijo Meskiagnun hizo que Tummal brillara. Y luego Tummal cayó en ruinas otra vez, hasta que llegó <b><a href="#doc-gilgamesh">Gilgamesh</a></b>.</p>
+<p>Quizá no sea exacto. Pero dice en qué compañía lo recordaban: al lado del héroe más famoso de Sumer.</p>
+<h3 id="lo-que-vino-despues">Lo que vino después</h3>
+<p>La familia que empezó con él perdió el poder. La lista habla de otros reyes de Ur y luego pasa a otra ciudad.</p>
+<p>Ur siguió siendo rica, y cuatro siglos más tarde volvió a mandar en todo el país, con <a href="#doc-ur-nammu">Ur-Nammu</a>. Debajo del gran <b>zigurat</b> que levantó este rey, la torre escalonada que todavía se ve, hay restos de otra plataforma más antigua. Es posible que sea de la época de Mesannepada.</p>
+<h3 id="una-jarra-escondida">Una jarra escondida</h3>
+<p>Quedaba una sorpresa, y estaba muy lejos.</p>
+<p>En 1965, los arqueólogos franceses que dirigía <b>André Parrot</b> excavaban en <b><a href="#doc-mari">Mari</a></b>, una ciudad antigua del este de Siria, a unos ochocientos kilómetros de Ur río arriba. Bajo un edificio encontraron una jarra. Alguien la había enterrado a propósito hacía más de cuatro mil años, y no había vuelto a por ella.</p>
+<p>Estaba llena. Brazaletes, alfileres, sellos, figuras, cuentas de colores. Muchas piezas no parecían de allí. Se parecían a las de las tumbas de Ur.</p>
+<p>Entre todo aquello había una cuenta alargada de lapislázuli. Tenía letras. Al principio se leyó que era un regalo del rey de Ur al rey de Mari. Era una historia estupenda, dos reyes que se hacen regalos, y al hallazgo lo llamaron el Tesoro de Ur.</p>
+<h3 id="la-frase-que-faltaba">La frase que faltaba</h3>
+<p>Luego se estudió con más calma. La cuenta no era un regalo para un rey. Era una ofrenda para un dios. Y lo más valioso era una frase corta. Decía que Mesannepada, rey de Ur, era hijo de Meskalamdug, rey de Kish.</p>
+<p>Los investigadores conocían los dos nombres desde hacía cuarenta años. Uno estaba en las listas y el otro en las tumbas. Nadie sabía que fueran padre e hijo.</p>
+<p>Cómo llegó aquella piedra a Mari sigue sin saberse. Pudo ser un regalo, un botín o un robo.</p>
+<p>De un rey que quizá quiso mandar en medio Sumer nos ha llegado un trozo de barro, una cuenta azul y lo que hicieron sus hijos. Parece poco. De casi todos los demás no ha llegado nada.</p>
+</section>
+<section class="hoja" data-blk="III. El mundo de Mesannepada">
+<span class="hb">III. El mundo de Mesannepada</span>
+<h2 id="3-1-los-de-alrededor">3.1 Los de alrededor</h2>
+<p><b>En pocas palabras.</b> Ur vivía entre ciudades rivales y de cara al mar.</p>
+<table class="sm-tab"><thead><tr><th>Quién</th><th>Qué relación tenía con Ur</th></tr></thead><tbody><tr><td>Uruk</td><td>Vecina y rival. La lista dice que perdió la realeza</td></tr><tr><td>Kish</td><td>La antigua autoridad del norte</td></tr><tr><td>Lagash</td><td>Otra ciudad en crecimiento, al nordeste</td></tr><tr><td>Mari</td><td>Lejana, en Siria. Allí acabó la cuenta azul</td></tr><tr><td>El golfo</td><td>El camino del cobre y de las piedras</td></tr></tbody></table>
+<h2 id="3-2-lo-que-hacia-un-rey-entonces">3.2 Lo que hacía un rey entonces</h2>
+<p><b>En pocas palabras.</b> Mandaba las tropas, juzgaba, cuidaba los canales y tenía contentos a los dioses.</p>
+<p class="nota">Esto vale para los reyes sumerios de la época en general. No hay documentos que lo cuenten de Mesannepada en concreto.</p>
+<p>Dirigía el ejército, resolvía disputas y organizaba a la gente para limpiar los canales. Mantenía el templo principal y presidía las fiestas. Y cuidaba los intercambios con países lejanos, de los que dependían las herramientas de los campesinos y el oro de la corte.</p>
+<h2 id="3-3-las-personas-de-su-vida">3.3 Las personas de su vida</h2>
+<ul><li><b><a href="#doc-meskalamdug">Meskalamdug</a></b>, c. 2600 – 2550 a. C. Su padre.</li><li><b>Akalamdug.</b> Rey de Ur, quizá hermano suyo.</li><li><b>Nintur.</b> Su esposa y reina.</li><li><b>A-annepada.</b> Hijo. Construyó el templo de Tell al-Ubaid.</li><li><b>Meskiagnun.</b> Hijo y sucesor, según la Lista real.</li><li><b><a href="#doc-puabi">Puabi</a>.</b> La mujer enterrada con más riqueza en Ur. No se sabe si eran parientes.</li></ul>
+</section>
+<section class="hoja" data-blk="IV. Lo que hizo">
+<span class="hb">IV. Lo que hizo</span>
+<h2 id="4-1-lo-que-se-le-puede-atribuir">4.1 Lo que se le puede atribuir</h2>
+<p><b>En pocas palabras.</b> Tres cosas, y las tres tienen que ver con dioses o con títulos.</p>
+<table class="sm-tab"><thead><tr><th>Hecho</th><th>De dónde sale</th></tr></thead><tbody><tr><td>Dedicó una cuenta de lapislázuli a un dios</td><td>La propia cuenta</td></tr><tr><td>Se tituló rey de Kish</td><td>Su sello</td></tr><tr><td>Construyó en el templo de Enlil, en Nippur</td><td>Un texto escolar muy posterior</td></tr></tbody></table>
+<p>No quiere decir que solo rezara. Quiere decir que se grababa lo que se ofrecía. Las guerras, los pactos y las comidas no dejaron rastro. No hay aquí un apartado sobre sus batallas porque ninguna fuente de su época habla de ellas.</p>
+<h2 id="4-2-un-rey-sin-rostro">4.2 Un rey sin rostro</h2>
+<p><b>En pocas palabras.</b> No hay ninguna imagen que se pueda identificar con él.</p>
+<p>Cualquier retrato que veas con su nombre es inventado. Lo más personal que queda es el dibujo de su sello: héroes que ponen orden entre animales salvajes. Era la idea que quería dar.</p>
+</section>
+<section class="hoja" data-blk="V. El final y lo que queda">
+<span class="hb">V. El final y lo que queda</span>
+<h2 id="5-1-lo-que-dejo">5.1 Lo que dejó</h2>
+<p><b>En pocas palabras.</b> Una familia de reyes y un punto de apoyo para los historiadores.</p>
+<p>Con él, la Lista real y la arqueología empiezan a hablar de las mismas personas. Es el momento en que la leyenda se vuelve historia, al menos en Ur.</p>
+<p>Enseña también otra cosa. Lo que sabemos de alguien no depende de lo importante que fue. Depende de lo que por azar se ha conservado.</p>
+<h2 id="5-2-mito-y-realidad">5.2 Mito y realidad</h2>
+<ul><li><b>«Reinó ochenta años.»</b> La cifra pudo sumar su reinado y el de su hijo.</li><li><b>«Es el mismo que Mesalim de Kish.»</b> Se propuso porque los dos fueron «rey de Kish». Hoy casi nadie lo defiende.</li><li><b>«Mandó un tesoro al rey de Mari.»</b> Era la primera lectura de la cuenta, y se corrigió.</li><li><b>«Conquistó Uruk.»</b> Lo da a entender la lista, y no hay otra prueba.</li></ul>
+<h2 id="5-3-como-lo-sabemos">5.3 Cómo lo sabemos</h2>
+<p><b>En pocas palabras.</b> Por tres objetos de su tiempo y por dos textos escritos siglos después.</p>
+<p>Los de su tiempo son la huella de su sello, la cuenta de Mari y las inscripciones de su hijo. Los posteriores, la Lista real y el texto de Tummal. Un historiador se fía más de un sello pequeño de la época que de un relato largo y tardío, igual que un juez prefiere a un testigo que estuvo allí.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que fue rey de Ur e hijo de Meskalamdug</td><td>Que su padre no es el hombre de la tumba del casco</td><td>Cuántos años reinó</td></tr><tr><td>Que usó el título de rey de Kish</td><td>Que está enterrado en una de las grandes tumbas</td><td>Qué aspecto tenía</td></tr><tr><td>Que A-annepada era hijo suyo</td><td>Que tuvo autoridad sobre otras ciudades</td><td>Cómo murió</td></tr></tbody></table>
+<h2 id="5-4-donde-verlo-hoy">5.4 Dónde verlo hoy</h2>
+<ul><li><b>Museo Nacional de Damasco, Siria.</b> El tesoro hallado en Mari.</li><li><b>Museo Británico, Londres.</b> El relieve del águila y piezas del templo de Tell al-Ubaid.</li><li><b>Museo Penn, Filadelfia.</b> El sello de su esposa.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Cornalina:</b> piedra semipreciosa de color rojo anaranjado.</li><li><b>Lapislázuli:</b> piedra azul traída de las montañas del actual Afganistán.</li><li><b>Lista real sumeria:</b> relación de ciudades y reyes, mezcla de historia y leyenda.</li><li><b>PG:</b> siglas en inglés de «tumba privada», usadas por Woolley para numerar los enterramientos.</li><li><b>Sello cilíndrico:</b> rodillo pequeño de piedra grabada que se hacía rodar sobre barro como firma.</li><li><b>Zigurat:</b> torre maciza escalonada con un templo en lo alto.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-sumer">Civilización sumeria</a> · <a href="#doc-ur">Ur</a> · <a href="#doc-kish">Kish</a> · <a href="#doc-uruk">Uruk</a> · <a href="#doc-ninhursag-la-diosa-madre">Ninhursag</a> · <a href="#doc-ur-nammu">Ur-Nammu</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Lista real sumeria</i> (2.1.1) e <i>Historia de Tummal</i> (2.1.3). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés: «Mesannepada», «Meskalamdug» y «Royal Cemetery at Ur».</li><li>«Cylinder Seal», objeto 56630. Museo Penn, Filadelfia, para el sello de su esposa.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Frayne, D. <i>Presargonic Period (2700–2350 BC)</i>. RIME 1, 2008.</li><li>Woolley, C. L. <i>Ur Excavations II: The Royal Cemetery</i>, 1934.</li></ul>
+</section>

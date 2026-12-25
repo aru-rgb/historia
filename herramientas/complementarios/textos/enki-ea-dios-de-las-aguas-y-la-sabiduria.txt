@@ -1,9 +1,15 @@
-resumen: El dios que vivía bajo la tierra, en el agua dulce, y que resolvía con ingenio lo que otros estropeaban con autoridad.
+resumen: El dios que vivía bajo la tierra, en el agua dulce, y que resolvía con ingenio lo que otros estropeaban con autoridad. Todas sus historias, seguidas, y la de la gente que lo adoró.
 relacionados: religion-sumeria eridu ninhursag-la-diosa-madre enki-y-ninhursag-mito-de-dilmun inanna-y-enki nammu-la-madre-primordial atrahasis-y-el-mito-del-diluvio el-descenso-de-inanna-al-inframundo templo-de-eridu-templos-superpuestos
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Cuando los dioses se metían en un lío, bajaban a hablar con Enki. Vivía en el agua que hay debajo de la tierra, bebía más de la cuenta y casi siempre tenía una idea.
+Si nunca has oído hablar de él, basta con cuatro ideas:
+- **De quién era.** De los **sumerios**. Los que hablaban acadio lo llamaban **Ea**.
+- **Cuál era su ciudad.** **[Eridu](eridu)**, la más antigua según ellos, junto a las lagunas del sur.
+- **De qué se ocupaba.** Del agua dulce, y de todo lo que hace falta para arreglar algo: la inteligencia, los oficios, los conjuros.
+- **Por qué importa.** Porque es el que salva a la humanidad, más de una vez, y casi siempre haciendo trampa.
+### Ficha rápida
 : Nombre sumerio = Enki; también Nudimmud
 : Nombre acadio = Ea
 : Ámbito = Aguas dulces subterráneas, sabiduría, magia y oficios
@@ -13,60 +19,124 @@ relacionados: religion-sumeria eridu ninhursag-la-diosa-madre enki-y-ninhursag-m
 : Esposa = Damgalnuna; en acadio, Damkina
 : Ministro = Isimud, el de las dos caras
 : Símbolos = Chorros de agua con peces, la cabra-pez, la tortuga
-## En pocas palabras
-Enki gobernaba el *abzu*, el agua profunda de donde brotan pozos y fuentes. De ella depende la vida en una llanura seca, y de Enki dependían la inteligencia práctica, los conjuros y los oficios. En los mitos crea a los seres humanos, organiza el mundo y salva a quien puede. También engaña, se emborracha y comete abusos.
-## Cómo lo sabemos
-Aparece en textos de Fara, hacia el 2600 a. C. Las obras largas sobre él se conservan en copias de c. 1800 a. C. El nombre Ea se documenta en el siglo XXIV a. C. No está claro cuándo se unieron los dos dioses.
-## Línea del tiempo
+!fig sumer-38
+### Línea del tiempo
 > c. 2600 a. C. = Primeras menciones escritas seguras.
 > Siglo XXIV a. C. = Aparece el nombre Ea.
 > c. 2300 a. C. = El sello del escriba Adda lo muestra con agua y peces.
 > c. 2100 – 2000 a. C. = Los reyes de Ur construyen en Eridu.
 > c. 1800 a. C. = Las escuelas copian sus mitos.
 > Siglo III a. C. = Berosso lo presenta en griego con el nombre de Crono.
-# El dios
-## Agua dulce bajo los pies
-Los sumerios encontraban agua al cavar y al ver nacer los manantiales. Imaginaron debajo de todo un mar dulce, el *abzu*. No era el mar salado ni un infierno. Era una reserva, un lugar secreto y fértil.
-!fig sumer-38
-## Sabio, no perfecto
-Su inteligencia es la de quien arregla cosas: busca una palabra ambigua, fabrica un ayudante, encuentra una salida sin desobedecer del todo. Por eso lo invocaban los exorcistas, los adivinos y los artesanos.
-# Sus historias
-## Crear personas
-En *Enki y Ninmah*, los dioses menores no pueden más con los canales. Enki idea hacer personas de arcilla. Después de la fiesta, Ninmah lo reta: ella hará seres con cuerpos distintos y él deberá encontrarles un lugar. Enki lo consigue con casi todos. Una mujer estéril va a la casa de la reina; un hombre que no puede doblar las manos sirve al rey; otro, con los ojos siempre abiertos, recibe la música.
-!nota Es un texto antiguo y duro en algunos pasajes, pero plantea algo notable: que cada persona reciba pan y una función.
-## Poner orden
-En *Enki y el orden del mundo* recorre el país en barca. Bendice Sumer, Ur y tierras lejanas, llena de agua el Tigris y reparte cargos: a uno los canales, a otra el grano, a [Utu](utu-shamash-dios-del-sol-y-la-justicia) la justicia. Al final Inanna protesta: ¿y ella?
-## Dilmun
-En [*Enki y Ninhursag*](enki-y-ninhursag-mito-de-dilmun) lleva agua dulce a Dilmun y la convierte en un puerto. Luego se une a su propia descendencia, come unas plantas prohibidas y enferma. Ninhursag, que lo había maldecido, acaba curándolo.
-## Perder los poderes
-En [*Inanna y Enki*](inanna-y-enki), la diosa lo visita y beben cerveza. Ebrio, le regala los *me*, los poderes de la vida civilizada: la realeza, la escritura, los oficios, la música y también el saqueo. Cuando se despeja, el barco va camino de Uruk.
-## Avisar
-En el diluvio, los dioses han jurado no avisar a nadie. En el poema sumerio, una voz habla a Ziusudra a través de una pared. La tradición babilónica cuenta el truco con claridad: Ea no se lo dice a una persona, se lo dice a la pared.
-# Su culto
-## Eridu
-[Eridu](eridu) era, según la tradición sumeria, la primera ciudad con realeza. Los arqueólogos encontraron allí una serie de templos superpuestos que empieza en el VI milenio a. C. En los niveles antiguos había restos de ofrendas de pescado, muy apropiadas para este dios.
-!nota Es tentador llamar «templo de Enki» a todos esos edificios. No hay escritura que lo confirme para los más antiguos.
+## 1.2 Por qué importa
+Hay dos maneras de mandar. Una es dar órdenes. Otra es saber cómo funcionan las cosas.
+[Enlil](enlil-senor-del-viento) representa la primera. Enki, la segunda. **Es el dios de la gente que arregla tuberías.** En una tierra que vivía de canales, eso era lo más sagrado que había. Y como suele pasar con los muy listos, también era un desastre en otras cosas.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Enki contada entera y en orden, desde que dormía en el fondo del agua. Cada episodio viene de un poema distinto. No siempre encajan, y en alguno se porta muy mal. Aquí van seguidos, y al final está la historia de los que creyeron en él.
+### Agua debajo del suelo
+En el sur de Irak basta con cavar un poco para encontrar agua. Los sumerios sacaron la conclusión: debajo de todo hay un mar. No el mar salado, sino uno dulce, oscuro y quieto. Lo llamaron **Abzu**.
+Allí vivía Enki. Se había construido la casa él mismo, de plata y piedra azul, flotando sobre el agua. Los ladrillos hablaban, dice un poema, y el cerrojo rugía como un león. Tenía jardines, peces y cañas. Y un ministro, **Isimud**, con dos caras, muy práctico para saber lo que pasa detrás.
+### El que no se despertaba
+Al principio, los dioses trabajaban. Los menores cavaban los canales y acarreaban la tierra. Se cansaron. Rompieron las herramientas y se quejaron en voz alta: la culpa es de Enki.
+Enki estaba durmiendo.
+Lo despertó su madre, **[Namma](nammu-la-madre-primordial)**, con las lágrimas de todos en las manos. Hijo mío, levántate. Usa esa cabeza que tienes. Haz a alguien que trabaje en su lugar.
+Él pensó un rato y encontró la solución. Madre, le dijo, toma barro de lo alto del Abzu, amásalo y dale forma. Así nacieron las personas. Fueron un invento, y para librar a otros de un trabajo. Como casi todos los inventos.
+### La apuesta
+Hubo fiesta, y corrió la cerveza. **Ninmah**, la diosa de los nacimientos, que había ayudado, se picó. Soy yo quien decide si un cuerpo sale bien o mal, dijo. Pues yo le buscaré sitio, contestó Enki, salga como salga.
+Ella tomó barro. Hizo un hombre que no podía doblar las manos. Enki lo puso de servidor del rey: no podría robarle nada. Hizo a uno que no podía cerrar los ojos. Enki le dio la música. Hizo a uno con los pies estropeados. Enki le enseñó un oficio de manos, el de platero. Hizo una mujer que no podía tener hijos. Enki la colocó en la casa de la reina. Y así hasta seis.
+Entonces hizo él uno. Era tan débil que no podía comer, ni estar de pie, ni sentado, ni acostado. Ninmah le habló, y no contestó. Le ofreció pan, y no pudo alargar la mano. Ni vivo ni muerto, dijo ella. No sé qué hacer con él.
+El final está roto. Muchos creen que aquel ser era el primer **bebé**. O un anciano. La lección de lo anterior sí se lee bien. Todos ellos recibieron un trabajo y su pan de cada día.
+### Agua para Dilmun
+Al otro lado del mar había una tierra limpia, **[Dilmun](enki-y-ninhursag-mito-de-dilmun)**. No mataba el león, no lloraba la paloma y nadie decía me duelen los ojos. Tampoco tenía agua.
+Enki se la dio. De un día para otro brotó dulce del suelo, y Dilmun se llenó de campos y de barcos.
+Allí vivía con **[Ninhursag](ninhursag-la-diosa-madre)**. Tuvieron una hija. Cuando creció, Enki se unió a ella. Y a la hija de esa hija. Y a la siguiente. Es la parte más oscura de sus historias, y el poema no la disimula.
+La última se llamaba **Uttu**, la tejedora. Ninhursag la avisó. Él se presentó disfrazado de hortelano, con pepinos, manzanas y uvas, y ella le abrió. Después gritó, y Ninhursag fue a ayudarla.
+### Ocho plantas
+De la semilla de Enki, Ninhursag hizo crecer ocho plantas. Él pasó por allí. ¿Qué es esto? Y como un niño en una despensa, se las fue comiendo todas.
+Ella lo maldijo. Hasta que se muera, no volveré a mirarlo con ojos de vida. Y se fue.
+Enki enfermó de ocho males. Los grandes dioses se sentaron en el polvo sin saber qué hacer. Fue un **zorro** el que la encontró y la hizo volver. Ella sentó al enfermo a su lado. Hermano, ¿qué te duele? La mandíbula. Y nacía un dios para curarla. ¿Qué te duele? El brazo. Y nacía otro. Cuando dijo la costilla, nació **Ninti**, «la señora de la costilla», que también significa «la señora que da vida».
+Por una vez, el que arreglaba las cosas tuvo que dejarse arreglar.
+### El mundo, en orden
+Un día sacó la barca. Iba a dejarlo todo organizado.
+Fue pasando por los países y dando a cada uno lo suyo. A Sumer, una palabra de honor: país grande, que tus corrales se multipliquen. A Ur, que llegue al cielo. A **Meluhha**, en la India, maderas, pájaros y bronce. A los nómadas, el ganado.
+Se plantó junto al Éufrates como un toro impaciente y llenó de agua brillante el Tigris. Puso peces en la laguna y cañas en la orilla. Inventó el arado, el molde de ladrillos, los cimientos rectos.
+Y para cada cosa nombró a un responsable. Uno para los canales, otra para el grano, otro para los ladrillos. **[Utu](utu-shamash-dios-del-sol-y-la-justicia)** para la justicia. Uttu, la de aquella historia, para las telas.
+Entonces llegó **[Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra)** llorando. ¿Y yo?
+### La peor borrachera
+Ella volvió otro día, y él la recibió con cerveza.
+Enki guardaba los ***me***, los poderes que hacen falta para que haya civilización. Bebieron a ver quién aguantaba más. Con cada brindis le regalaba unos cuantos. El trono. La verdad. La mentira. El oficio de escriba. El de carpintero. El beso. El saqueo de las ciudades.
+Al despejarse, preguntó por ellos. Isimud se lo tuvo que decir, uno a uno: se los has dado a tu hija. Mandó monstruos detrás del barco, y no la alcanzaron. Se cuenta en [Inanna y Enki](inanna-y-enki).
+### Las moscas
+Cuando Inanna bajó al reino de los muertos y no volvió, su ministra fue a pedir ayuda a tres dioses. Los dos primeros se enfadaron con ella. Se lo ha buscado.
+Enki se preocupó. Se sacó la suciedad de debajo de las uñas y con ella hizo dos seres pequeños, **kurgarra** y **galatura**. Les enseñó a colarse por la puerta como moscas y a quejarse con la reina de los muertos, que estaba sufriendo. Fue lo único que nadie había probado: compadecerla. Funcionó.
+### Hablar con una pared
+Y llegó lo más grave. Los dioses decidieron acabar con las personas. Le hicieron jurar, como a todos, que no diría nada a ningún hombre.
+Enki cumplió su palabra. No se lo dijo a ningún hombre. Se fue junto a la casa de uno, el rey **Ziusudra** o, en Babilonia, **Atrahasis**, y le habló a la pared. Pared, escúchame. Choza de cañas, haz caso. Derriba la casa. Construye un barco.
+Al otro lado de la pared, casualmente, había alguien escuchando.
+Todos los que estamos aquí, según esta historia, estamos por aquel truco. Cuando los demás dioses se lo reprocharon, dijo que era injusto castigar a todos por la culpa de algunos. Y propuso, a cambio, que hubiera límites: enfermedades, mujeres sin hijos, lobos. No era perfecto. Era un arreglo.
+### El primer templo
+La otra historia, la de la gente, empieza hace siete mil quinientos años en [Eridu](fundacion-de-eridu), con un cuarto de tres metros de lado sobre una duna.
 !fig sumer-04
-# Cierre
-## De Enki a Ea
+Lo rehicieron dieciocho veces en el mismo sitio. En los suelos quedaron capas de espinas de pescado, que muy bien pudieron ser ofrendas. No sabemos si aquella gente ya lo llamaba Enki. Cuando la escritura nos deja oír su nombre, tres mil años después, la casa era suya y estaba allí.
+### Los que pedían ayuda
+Los reyes lo adoraron. [Ur-Nammu](ur-nammu) y sus herederos le levantaron un zigurat en Eridu. Pero sus verdaderos fieles eran otros.
+Lo llamaban los que curaban. Un conjuro típico cuenta una pequeña escena. **Asalluhi**, su hijo, ve a un enfermo y no sabe qué hacer. Corre a preguntarle a su padre. Y Enki contesta siempre lo mismo: hijo mío, ¿qué sabes tú que no sepa yo? ¿Qué sé yo que no sepas tú? Ve, y haz esto. Y viene la receta.
+Se leyó en voz alta junto a miles de camas, durante dos mil años. Es una de las maneras más amables que ha tenido nunca un dios de decir que no lo sabe todo, pero que ayuda.
+### Padre del rey de los dioses
+Con el nombre de **Ea** pasó a Babilonia. Allí lo hicieron padre de **Marduk**, el dios de la ciudad. En su gran poema, Ea duerme con un hechizo al viejo océano, **Apsu**, que quería matar a los dioses jóvenes por el ruido que hacían, y se construye la casa encima. Luego crea a las personas con la sangre de un dios vencido.
+Hacia el 280 a. C., un sacerdote de Babilonia, **Beroso**, contó en griego la historia del diluvio. A él lo llamó Crono. Los griegos la leyeron, y también la Biblia guarda la suya. El hombre avisado se llama allí Noé.
+La pared, por desgracia, se perdió por el camino.
+# III. Quién era Enki
+## 3.1 Agua dulce bajo los pies
+**En pocas palabras.** El Abzu no era un infierno ni el mar. Era una reserva.
+De ella salían los pozos y las fuentes. Era un lugar secreto y fértil, al que no se podía ir. También se llamaba *abzu* a un estanque o recipiente de agua que había en los templos.
+## 3.2 Sabio, no perfecto
+**En pocas palabras.** Su inteligencia es la de quien encuentra una salida.
+Busca una palabra ambigua, fabrica un ayudante, cumple sin obedecer del todo. Por eso lo invocaban los exorcistas, los adivinos y los artesanos. Los mismos poemas lo muestran borracho, tramposo y abusador, y no lo ocultan.
+## 3.3 El nombre
+**En pocas palabras.** «Señor de la tierra», quizá.
+*En* es «señor». *Ki* es «tierra», pero podría ser otra palabra. **Ea** es seguramente un nombre distinto, de otra lengua, y puede que fuera al principio otro dios.
+## 3.4 Cómo se le reconoce
+**En pocas palabras.** Por los chorros de agua con peces que le salen de los hombros.
+Lleva el gorro de cuernos de los dioses. A sus pies puede haber una **cabra con cola de pez**. Es la que nosotros seguimos llamando Capricornio.
+# IV. Cómo se le adoraba
+## 4.1 Su casa en Eridu
+**En pocas palabras.** Una serie de templos superpuestos que empieza en el VI milenio a. C.
+!nota Es tentador llamar «templo de Enki» a todos esos edificios. No hay escritura que lo confirme para los más antiguos.
+Desde el III milenio a. C. sí es seguro. Cuando Eridu se quedó casi vacía, sus sacerdotes se mudaron a [Ur](ur) y siguieron con el culto desde allí.
+## 4.2 El dios de los conjuros
+**En pocas palabras.** Era a quien se llamaba cuando alguien estaba enfermo.
+Los sacerdotes que curaban decían hablar en su nombre: este conjuro no es mío, es de Enki. El agua limpia, su elemento, servía para quitar el mal del cuerpo.
+# V. Lo que queda de él
+## 5.1 Lo que vino después
 Con el nombre de Ea siguió siendo uno de los grandes dioses de Babilonia y Asiria. Allí se lo hizo padre de Marduk, lo que daba al dios de Babilonia un origen muy respetable.
-## Mito y realidad
+## 5.2 Mito y realidad
 - **«Era un hombre-pez.»** Las figuras con capa de pez de los relieves asirios son sabios, no Ea. Fue un error de los primeros arqueólogos.
 - **«Enki era bueno y Enlil malo.»** En unos poemas ayuda a la humanidad. En otros es un abusador o un tramposo.
-## Lo que no sabemos
-- Qué significa exactamente su nombre, que se suele traducir «señor de la tierra».
-- Cómo y cuándo se fundió con Ea.
-## Dónde verlo hoy
+- **«Es el dios bueno que creó a los humanos por amor.»** Los creó para que trabajaran.
+## 5.3 Cómo lo sabemos
+Aparece en textos de Fara, hacia el 2600 a. C. Las obras largas sobre él se conservan en copias de c. 1800 a. C. El nombre Ea se documenta en el siglo XXIV a. C. No está claro cuándo se unieron los dos dioses.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que era el dios de Eridu y del agua dulce | Que Ea fue al principio otro dios | Cuándo se unieron los dos |
+| Que lo invocaban los que curaban | Que los primeros templos de Eridu ya eran suyos | Qué significa exactamente su nombre |
+| Que sus mitos se copiaban en las escuelas | Que el ser sin fuerzas de Ninmah es un bebé | Cómo acaba ese poema |
+## 5.4 Dónde verlo hoy
 - **Museo Británico, Londres:** el sello de Adda.
 - **Museo de Irak, Bagdad:** hallazgos de Eridu.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - ***Abzu*:** agua dulce subterránea; también, el santuario de Enki.
 - ***Me*:** poderes o normas de la vida civilizada.
-## Documentos relacionados
+- **Conjuro:** palabras que se dicen para curar o para alejar un mal.
+## 6.2 Para seguir leyendo
 [Religión sumeria](religion-sumeria) · [Eridu](eridu) · [Ninhursag](ninhursag-la-diosa-madre) · [Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Horry, R. «Enki/Ea (god)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *Enki y Ninhursaga* (1.1.1), *Enki y Ninmah* (1.1.2), *Enki y el orden del mundo* (1.1.3), *Inana y Enki* (1.3.1) y *El diluvio* (1.7.4).
+- *El descenso de Inana* (1.4.1) y *El viaje de Enki a Nippur* (1.1.4), en el mismo corpus de Oxford.
+- Wikipedia en inglés: «Atra-Hasis», para la versión babilónica del diluvio.
 **Citadas a través de las anteriores**
 - Black, J. y Green, A. *Gods, Demons and Symbols of Ancient Mesopotamia*, 1998.
+- Lambert, W. G. y Millard, A. R. *Atra-Hasis: The Babylonian Story of the Flood*, 1969.

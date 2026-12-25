@@ -1,0 +1,158 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Sabemos cómo se llamaban sus reyes, quién la venció y quién la saqueó. Lo que no sabemos es dónde está. Akshak es una de las grandes ciudades perdidas de Mesopotamia, y puede que alguien esté viviendo encima sin saberlo.</p>
+<p>Si es la primera vez que oyes hablar de Akshak, basta con cuatro ideas:</p>
+<ul><li><b>Dónde estaba.</b> Se cree que junto al río Tigris, en la zona de la actual Bagdad. No se ha encontrado.</li><li><b>Cuándo existió.</b> La nombran textos de entre el 2500 y el 1850 a. C.</li><li><b>Qué era.</b> La ciudad más importante del extremo norte de la llanura, en un cruce de caminos.</li><li><b>Por qué se la recuerda.</b> Porque los sumerios la ponían entre las que habían mandado en todo el país.</li></ul>
+<div class="box"><h4>Un aviso sobre este documento</h4>
+<p><b>Es corto por un motivo.</b> De Akshak no hay calles, ni casas, ni archivos. Todo lo que sabemos cabe en unas pocas frases escritas por sus vecinos, casi todos enemigos.</p>
+<p><b>No se ha rellenado nada.</b> Donde falta un dato, se dice.</p>
+</div>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre antiguo</dt><dd>Akshak</dd><dt>Nombre actual</dt><dd>Desconocido</dd><dt>Situación probable</dt><dd>Junto al Tigris, en la zona de Bagdad</dd><dt>Vida</dt><dd>Documentada entre c. 2500 y c. 1850 a. C.</dd><dt>Mejor momento</dt><dd>c. 2500 – 2350 a. C.</dd><dt>Dios conocido</dt><dd>Sin, el de la Luna, tenía allí un templo</dd><dt>Hoy</dt><dd>Sin localizar</dd></dl></div>
+<h3 id="donde-estaba">Dónde estaba</h3>
+<p>Estas son las propuestas. Ninguna está probada.</p>
+<table class="sm-tab"><thead><tr><th>Lugar</th><th>Qué se sabe</th></tr></thead><tbody><tr><td>Tell Omar</td><td>Descartado: era Seleucia, una ciudad griega</td></tr><tr><td>Tulul Mujaili</td><td>Al nordeste de Ctesifonte, con restos de la época</td></tr><tr><td>Sur de Bagdad</td><td>Propuesta de Michael Astour</td></tr><tr><td>Tell Sinker</td><td>Al noroeste de Bagdad, junto a un antiguo cauce del Tigris</td></tr><tr><td>Región del Diyala</td><td>La defiende un estudio de la Universidad de Pisa</td></tr></tbody></table>
+<p class="nota">El punto del mapa de HISTORIA es orientativo por este motivo.</p>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 2450 a. C.</b>Eannatum de Lagash vence a Zuzu.</li><li><b>c. 2400 a. C.</b>Enshakushanna de Uruk la saquea.</li><li><b>c. 2400 a. C., según la tradición</b>Los seis reyes de la Lista real.</li><li><b>c. 2340 a. C.</b>Pierde la independencia.</li><li><b>c. 2200 a. C.</b>Batalla entre Acad y Elam.</li><li><b>Siglo XIX a. C.</b>Últimas menciones.</li><li><b>539 a. C.</b>Batalla de Opis, que quizá era la misma ciudad.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>De Troya se dijo durante siglos que era un invento, hasta que alguien cavó en el sitio adecuado. Akshak no es un invento. La nombran contables, enemigos y sacerdotes que no tenían ningún motivo para imaginársela.</p>
+<p>Importa porque recuerda que el mapa de la Antigüedad está incompleto. Las ciudades que conocemos bien no son por fuerza las que más contaron. Son las que tuvieron la suerte de quedarse solas en un desierto. A Akshak le pasó lo contrario: su lugar era tan bueno que nunca ha dejado de vivir gente allí.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Akshak contada con todo lo que se sabe de ella, en orden. La cuentan otros, porque ella no ha podido decir todavía ni una palabra.</p>
+<h3 id="el-cruce-del-norte">El cruce del norte</h3>
+<p>Hace unos 4.500 años, la llanura entre los ríos Tigris y Éufrates estaba repartida entre ciudades independientes. Cada una tenía su rey, su dios y sus murallas. Akshak era la del extremo norte.</p>
+<p>De cómo nació no sabemos nada. <b>Esto es lo que se cree:</b> creció porque estaba en un buen cruce. Por aquella zona se juntan el Tigris y uno de sus afluentes, el <b>Diyala</b>, y de allí salían los caminos hacia las montañas de Irán, de donde venían el metal y la piedra que faltaban en la llanura.</p>
+<p>Fue una ciudad conocida. La nombran tablillas de <b>Ebla</b>, en la actual Siria, a cientos de kilómetros.</p>
+<h3 id="los-hombres-que-perseguian-a-un-pastor">Los hombres que perseguían a un pastor</h3>
+<p>También aparece en un poema sumerio, <i>El sueño de Dumuzi</i>. <b>Dumuzi</b> es un pastor, marido de la diosa Inanna. Una noche sueña con su propia muerte: los juncos crecen a su alrededor, un halcón atrapa un gorrión, su taza cae de la percha. Su hermana le explica lo que significa. Van a venir a buscarlo.</p>
+<p>Vienen. Es una partida de hombres de varias ciudades, y dos son de Akshak. El poema describe a cada pareja. De los de <a href="#doc-adab">Adab</a> dice que eran como cardos en aguas secas. La línea de Akshak está rota: solo se lee que llevaban algo al hombro. Quien lo escribió necesitaba nombres que su público conociera, y ese era uno de ellos.</p>
+<h3 id="la-marcha-de-zuzu">La marcha de Zuzu</h3>
+<p>Hacia el 2450 a. C. tenía un rey llamado <b>Zuzu</b>. Es el único del que habla un texto de su propia época, y ese texto lo escribió su enemigo.</p>
+<p>El enemigo era <b><a href="#doc-eannatum-de-lagash">Eannatum</a></b>, rey de <a href="#doc-lagash">Lagash</a>, una ciudad del sur, a unos doscientos cincuenta kilómetros. Había vencido a casi todos sus vecinos. En algún momento, varias ciudades del norte se unieron contra él: <a href="#doc-kish">Kish</a>, Mari y Akshak. Zuzu reunió a sus hombres y marchó hacia el sur. Eran muchos días a pie, con la comida a cuestas.</p>
+<h3 id="hasta-la-puerta-de-su-casa">Hasta la puerta de su casa</h3>
+<p>Le salió mal. Eannatum cuenta que lo rechazó en un lugar de su territorio llamado Antasurra y que lo persiguió hasta la misma Akshak. Allí lo aplastó.</p>
+<figure class="ia" id="sumer-18" data-diseno="05 B · Unidades · formación" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Falange de Lagash"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-18-1600.webp" srcset="img/civ/sumer/sumer-18-640.webp 640w, img/civ/sumer/sumer-18-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Falange de Lagash. La falange de Lagash en formación cerrada."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Falange de Lagash"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-18-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Falange de Lagash</b>. La infantería de Lagash, enemiga de Akshak, en formación cerrada.<span class="ia-fu">Fuentes: Estela de los Buitres (Louvre).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<p>Es la versión del ganador, y puede exagerar. Perseguir a un rey durante doscientos cincuenta kilómetros es mucho perseguir. Pero indica algo que ningún otro texto nos dice: que Akshak era capaz de enviar un ejército muy lejos.</p>
+<h3 id="las-estatuas-robadas">Las estatuas robadas</h3>
+<p>Se recuperó de aquello, porque hacia el 2400 a. C. todavía merecía la pena atacarla. Esa vez vino <b><a href="#doc-enshakushana">Enshakushanna</a></b>, rey de <a href="#doc-uruk">Uruk</a>. Venció a Kish y a Akshak y se llevó como botín las estatuas, los metales preciosos, el <b>lapislázuli</b> y la madera. Lo ofreció todo a Enlil, el dios más poderoso, en su templo de <a href="#doc-nippur">Nippur</a>.</p>
+<p>Lo sabemos por unos trozos de un vaso de piedra que él mismo regaló al templo. Quizá alguna de aquellas estatuas llevaba escrito el nombre de un rey de Akshak. Si apareciera, sería la primera vez que uno de ellos nos habla con su propia voz.</p>
+<h3 id="seis-reyes-en-una-lista">Seis reyes en una lista</h3>
+<p>La <b>Lista real sumeria</b> es un texto antiguo que enumera ciudades y reyes, como si solo una hubiera mandado cada vez. En ella le toca el turno a Akshak: seis reyes y 99 años en total, según una de las copias. El primero se llamaba Unzi, y el último, Shu-Suen.</p>
+<p>¿Mandó de verdad en todo Sumer durante un siglo? No. La lista pone en fila a ciudades que vivieron al mismo tiempo. Lo que sí indica es que los antiguos la recordaban como una de las importantes. Lo curioso es que falta Zuzu, el único rey del que estamos seguros.</p>
+<h3 id="el-pescado-del-templo">El pescado del templo</h3>
+<p>A uno de los seis le tocó un papel de malo. <b>Esto es lo que contaban</b> siglos después en Babilonia: en tiempos de <b>Puzur-Nirah</b> de Akshak, los oficiales del rey quitaron a unos pescadores el pescado que llevaban al templo del dios Marduk.</p>
+<p>Los pescadores llegaron luego a la taberna de una mujer, <b><a href="#doc-kubaba">Kubaba</a></b>, y ella les dio pan y agua, y les ayudó a hacer su ofrenda. Marduk castigó al rey y entregó el gobierno a la tabernera.</p>
+<p>La historia tiene truco. En aquella época, Babilonia no era nada y a Marduk no lo conocía casi nadie. Quien la escribió quería avisar a los reyes de su propio tiempo: cuidado con tocar lo que es del templo. Necesitaba un rey malo de hace mucho, y Akshak ya no podía protestar.</p>
+<h3 id="el-campo-de-batalla-de-otros">El campo de batalla de otros</h3>
+<p>Hacia el 2340 a. C. dejó de ser independiente. Primero la dominó <b><a href="#doc-lugalzagesi">Lugalzagesi</a></b>, el rey de Umma y Uruk, y después el imperio de <b>Acad</b>.</p>
+<p>Volvió a ser noticia hacia el 2200 a. C., por culpa de su situación. Los <b>elamitas</b>, llegados del actual Irán, avanzaron por allí, y el rey de Acad, <b>Shar-kali-sharri</b>, tuvo que luchar contra ellos en Akshak. La batalla fue tan importante que dio nombre a un año. El cruce que la había hecho rica la convertía ahora en la puerta por la que se entraba.</p>
+<h3 id="un-nombre-que-se-borra">Un nombre que se borra</h3>
+<p>Las últimas menciones son del siglo XIX a. C. Un pequeño rey, <b>Itur-Shamash</b>, probablemente de <a href="#doc-kisurra">Kisurra</a>, presumió de haber construido un templo en Akshak. Después, casi nada más.</p>
+<p>¿Qué le pasó? Se han propuesto tres respuestas: que la destruyeran, que se abandonara cuando el río cambió de sitio, o que siguiera viva con otro nombre. La que más se ha defendido es la tercera. En el mismo lugar, o muy cerca, había después una ciudad llamada <b>Upi</b>, la <b>Opis</b> de los griegos.</p>
+<p>Allí ganaron los persas una <a href="#doc-batalla-de-opis">gran batalla</a> en el 539 a. C., la que les abrió las puertas de Babilonia. Si son la misma, Akshak nunca murió. Solo cambió de nombre, y siguió siendo el sitio por el que entraban los ejércitos.</p>
+<h3 id="como-se-pierde-una-ciudad">Cómo se pierde una ciudad</h3>
+<p>Es más fácil de lo que parece. Se construía con barro, y el barro vuelve a ser tierra. Los ríos cambian de cauce y la cubren. Y encima puede crecer otra: la zona donde se busca es la de Bagdad, donde viven millones de personas.</p>
+<p>El primer candidato fue <b>Tell Omar</b>. Un equipo estadounidense dirigido por <b>Leroy Waterman</b> lo excavó en los años veinte y treinta. Se creyó incluso que habían salido dos inscripciones con el nombre de Akshak. Luego se vio que no lo decían. Lo que había debajo era Seleucia, una ciudad griega dos mil años más moderna.</p>
+<h3 id="un-ladrillo-bastaria">Un ladrillo bastaría</h3>
+<p>Después se han propuesto Tulul Mujaili, Tell Sinker, Tell Mohammad y otras colinas. Todas tienen algo a favor. Ninguna ha dado la prueba.</p>
+<p>Y la prueba sería muy pequeña. Los reyes solían grabar en los ladrillos su nombre y el del templo que construían, y así se han identificado casi todas las demás ciudades. Puede que ya se haya encontrado uno y esté roto en un almacén. Puede que esté bajo un aparcamiento.</p>
+</section>
+<section class="hoja" data-blk="III. La ciudad por dentro">
+<span class="hb">III. La ciudad por dentro</span>
+<h2 id="3-1-lo-que-podemos-decir-y-lo-que-no">3.1 Lo que podemos decir y lo que no</h2>
+<p><b>En pocas palabras.</b> <b>No sabemos</b> cómo eran sus calles, sus casas ni sus templos.</p>
+<p><b>Se cree</b> que allí convivían hablantes de sumerio y de <b>acadio</b>, la lengua del norte, como en la vecina Kish.</p>
+<p>Del botín de Enshakushanna se deduce que tenía templos con estatuas y cosas de mucho valor. El lapislázuli, una piedra azul, venía del actual Afganistán, a más de dos mil kilómetros. No era una ciudad pobre.</p>
+<h2 id="3-2-de-que-vivia">3.2 De qué vivía</h2>
+<p><b>En pocas palabras.</b> Se supone que de sus campos y, sobre todo, del paso de mercancías entre la llanura y las montañas.</p>
+<h2 id="3-3-quien-mandaba">3.3 Quién mandaba</h2>
+<p><b>En pocas palabras.</b> Reyes propios hasta hacia el 2340 a. C. Estos son los de la Lista real:</p>
+<table class="sm-tab"><thead><tr><th>Rey</th><th>Años según la lista</th></tr></thead><tbody><tr><td>Unzi</td><td>30</td></tr><tr><td>Undalulu</td><td>6 o 12</td></tr><tr><td>Urur</td><td>6</td></tr><tr><td>Puzur-Nirah</td><td>20</td></tr><tr><td>Ishu-Il</td><td>24</td></tr><tr><td>Shu-Suen, hijo de Ishu-Il</td><td>7 o 24</td></tr></tbody></table>
+<p>Las cifras cambian de una copia a otra, y casi ningún nombre está confirmado por textos de su época.</p>
+<h2 id="3-4-en-que-creian">3.4 En qué creían</h2>
+<p><b>En pocas palabras.</b> Solo tenemos una pista, y es la dedicatoria de una estatua.</p>
+<p>La regaló un hombre llamado <b>Ur-kisala</b>, hijo de Na-ti. Dice que era sacerdote de <b>Sin</b> en Akshak. Sin es el dios de la Luna, el mismo <a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a> al que se adoraba en <a href="#doc-ur">Ur</a>. Así que hubo allí un templo de la Luna. Si era el principal, no lo sabemos.</p>
+<p>Ur-kisala es, además, el único habitante corriente de la ciudad del que podemos decir el oficio.</p>
+</section>
+<section class="hoja" data-blk="IV. Sus personajes">
+<span class="hb">IV. Sus personajes</span>
+<h2 id="4-1-los-de-akshak">4.1 Los de Akshak</h2>
+<ul><li><b>Zuzu</b>, c. 2450 a. C. El rey que huyó de Eannatum.</li><li><b>Puzur-Nirah</b>, c. 2400 a. C. El malo de la leyenda de los pescadores.</li><li><b>Ur-kisala</b>, sin fecha segura. El sacerdote de la Luna.</li></ul>
+<h2 id="4-2-los-de-fuera">4.2 Los de fuera</h2>
+<ul><li><b><a href="#doc-eannatum-de-lagash">Eannatum</a></b>, c. 2450 a. C. Rey de Lagash que la venció.</li><li><b><a href="#doc-enshakushana">Enshakushanna</a></b>, c. 2400 a. C. Rey de Uruk que la saqueó.</li><li><b><a href="#doc-kubaba">Kubaba</a></b>, c. 2400 a. C. La tabernera que, según la tradición, reinó en Kish.</li></ul>
+<p class="nota">Algunos de estos documentos están todavía en preparación. Los enlaces llevan a su ficha.</p>
+</section>
+<section class="hoja" data-blk="V. El final y lo que queda">
+<span class="hb">V. El final y lo que queda</span>
+<h2 id="5-1-por-que-se-perdio">5.1 Por qué se perdió</h2>
+<p><b>En pocas palabras.</b> No sabemos si desapareció la ciudad o solo su nombre.</p>
+<table class="sm-tab"><thead><tr><th>Posible final</th><th>A favor</th><th>En contra</th></tr></thead><tbody><tr><td>La destruyeron</td><td>Estaba en el camino de todos los ejércitos</td><td>Ningún texto lo dice</td></tr><tr><td>Se fue el río</td><td>Ocurrió en muchas otras</td><td>No se puede comprobar sin encontrarla</td></tr><tr><td>Cambió de nombre y fue Opis</td><td>Los nombres se relacionan en algunos textos</td><td>Tampoco se sabe con certeza dónde estaba Opis</td></tr></tbody></table>
+<h2 id="5-2-lo-que-nos-dejo">5.2 Lo que nos dejó</h2>
+<p><b>Un hueco en el mapa.</b> No hay ningún edificio ni archivo que se pueda atribuir con certeza a Akshak. Algunos objetos comprados en el mercado de antigüedades podrían venir de allí. Quien los desenterró quizá estuvo de pie sobre la ciudad perdida, y no se lo dijo a nadie.</p>
+<h2 id="5-3-mito-y-realidad">5.3 Mito y realidad</h2>
+<ul><li><b>«Gobernó Sumer durante un siglo.»</b> Es la idea de la Lista real, no un hecho.</li><li><b>«Si no se ha encontrado, quizá no existió.»</b> La mencionan enemigos, vecinos y contables que no tenían motivo para inventarla.</li><li><b>«Marduk la castigó.»</b> Es un cuento escrito más de mil años después.</li></ul>
+<h2 id="5-4-como-lo-sabemos">5.4 Cómo lo sabemos</h2>
+<ul><li><b>Las inscripciones de sus enemigos,</b> Eannatum y Enshakushanna.</li><li><b>Las tablillas de Ebla y de otras ciudades.</b></li><li><b>La Lista real y los poemas,</b> para lo que se recordaba.</li></ul>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que existió y fue importante hacia el 2450 a. C.</td><td>Que estaba en la zona de Bagdad</td><td>Dónde, exactamente</td></tr><tr><td>Que tuvo un rey llamado Zuzu</td><td>Que murió a manos de Eannatum</td><td>Quién reinó después</td></tr><tr><td>Que Enshakushanna se llevó sus tesoros</td><td>Que tenía templos ricos</td><td>Qué fue de las estatuas</td></tr><tr><td>Que tuvo un templo del dios de la Luna</td><td>Que se convirtió en Opis</td><td>Cuál era su dios principal</td></tr></tbody></table>
+<h2 id="5-5-donde-verlo-hoy">5.5 Dónde verlo hoy</h2>
+<ul><li><b>Museo del Louvre, París.</b> Inscripciones de Eannatum que mencionan a Zuzu.</li><li><b>Museo Ashmolean, Oxford.</b> El Prisma de Weld-Blundell, con la lista de sus reyes.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Acadio:</b> lengua del norte de Mesopotamia, pariente del árabe y del hebreo.</li><li><b>Diyala:</b> río que desemboca en el Tigris por el este.</li><li><b>Elamitas:</b> pueblo del sudoeste del actual Irán.</li><li><b>Lapislázuli:</b> piedra azul muy apreciada.</li><li><b>Lista real sumeria:</b> texto antiguo que mezcla historia y leyenda.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-sumer">Civilización sumeria</a> · <a href="#doc-uruk">Uruk</a> · <a href="#doc-ur">Ur</a> · <a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a></p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Lista real sumeria</i> (2.1.1) y <i>El sueño de Dumuzid</i> (1.4.3). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés: «Akshak» y «Kubaba».</li><li>Inscripción de Enshakushanna (RIME 1.14.17.01). ETCSRI, Oracc.</li><li>Crónica Weidner (ABC 19). Livius.org (presentación del texto).</li><li>«Opis e le altre». <i>Studi Classici e Orientali</i>, Universidad de Pisa (resumen).</li></ul>
+<p class="nota">Las propuestas de localización, las menciones de Ebla y las últimas noticias solo se han podido comprobar en una enciclopedia general.</p>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Astour, M. C. Estudio sobre la localización de Akshak.</li><li>Frayne, D. <i>Presargonic Period (2700–2350 BC)</i>. RIME 1, 2008.</li></ul>
+</section>

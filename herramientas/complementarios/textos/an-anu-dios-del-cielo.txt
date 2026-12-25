@@ -1,9 +1,15 @@
-resumen: El padre de los dioses, dueño del cielo: el más alto de todos y uno de los que menos aparece en las historias.
+resumen: El padre de los dioses, dueño del cielo: el más alto de todos y uno de los que menos aparece en las historias. Quién era, qué se contaba de él y cómo volvió cuando nadie lo esperaba.
 relacionados: religion-sumeria uruk enlil-senor-del-viento inanna-ishtar-diosa-del-amor-y-la-guerra los-anunnaki-el-panteon-mesopotamico templo-blanco-de-anu eanna-el-recinto-sagrado-de-uruk ur-nammu
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Su nombre es la palabra «cielo». Está por encima de todos, y quizá por eso casi nunca baja. Los reyes juraban por él, los dioses le pedían permiso, y de su rostro no tenemos ni un retrato seguro.
+Si nunca has oído hablar de él, basta con cuatro ideas:
+- **De quién era.** De los **sumerios**, que vivían en el sur del actual Irak, y de todos los pueblos que vinieron después. Los acadios lo llamaron **Anu**.
+- **Cuál era su ciudad.** **[Uruk](uruk)**, que compartía con [Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra).
+- **De qué se ocupaba.** De ser el primero. Era el cielo, el padre y la última palabra.
+- **Por qué importa.** Porque es el jefe que no manda, y eso explica muy bien cómo entendían el poder.
+### Ficha rápida
 : Nombre sumerio = An
 : Nombre acadio = Anu
 : Significado = «Cielo»
@@ -13,58 +19,122 @@ relacionados: religion-sumeria uruk enlil-senor-del-viento inanna-ishtar-diosa-d
 : Símbolo = Una corona con cuernos sobre un trono
 : Animal = El toro
 : Imagen = Ninguna representación humana segura
-## En pocas palabras
-An pertenece a la generación más antigua de los dioses. Reparte cargos, concede la realeza y toma decisiones que no se pueden cambiar. Con el tiempo compartió ese poder con Enlil, y mucho después Marduk ocupó el primer lugar. Nunca perdió el respeto. Sí perdió protagonismo, si es que alguna vez lo tuvo.
-## Cómo lo sabemos
-El signo cuneiforme de su nombre es una estrella que también significa «dios». Por eso es difícil saber si un texto antiguo habla de él, del cielo o de otro dios. Las primeras menciones claras son de mediados del III milenio a. C.
-## Línea del tiempo
+!fig sumer-05
+### Línea del tiempo
 > c. 2600 a. C. = Encabeza las listas de dioses de Fara.
 > c. 2550 a. C. = Mesannepada de Ur lleva su nombre: «joven elegido por An».
 > c. 2340 a. C. = Lugalzagesi y Sargón se presentan como sacerdotes suyos.
 > Siglo XXII a. C. = Gudea le dedica un templo en Lagash.
 > c. 2100 a. C. = Ur-Nammu le hace un jardín y una capilla en Ur.
 > Siglos V – II a. C. = Gran renacimiento de su culto en Uruk.
-# El dios
-## Padre de casi todos
-Se le atribuyen como hijos Enlil, Enki, Nanna y, en algunos textos, Inanna. También salieron de él seres terribles, como la demonia Lamashtu. Su propio origen no preocupó a los autores más antiguos. Un poema babilónico posterior le dio padres: Anshar y Kishar.
-## Una palabra que no se discute
-En los himnos, lo que An dice queda fijado. Los dioses que ascienden reciben el «poder de Anu». Cuando los dioses babilonios ensalzan a Marduk, le dicen: «Tu palabra es Anu». Era el modelo de toda autoridad.
+## 1.2 Por qué importa
+En casi todas las religiones hay un dios del cielo. Suele ser el que truena. Este no. Este está sentado, escucha y contesta.
+**An era la idea misma de autoridad.** Cuando querían decir que la palabra de alguien valía mucho, decían que era «como la de An». Es lo que ocurre con algunos abuelos. Ya no llevan el negocio, pero en la mesa nadie empieza a comer antes que ellos.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de An contada entera y en orden, desde que el cielo se separó de la tierra. No hay un poema con su vida. Aparece en los de los demás, casi siempre un momento, y aquí se han puesto seguidos. Al final va la otra historia, la de la gente que creyó en él.
+### Cuando el cielo y la tierra estaban juntos
+Al principio, contaban, el cielo y la tierra eran una sola cosa.
+Entonces se separaron. **An** se llevó el cielo. **[Enlil](enlil-senor-del-viento)** se llevó la tierra. El mundo de los muertos le tocó a **[Ereshkigal](ereshkigal-y-el-inframundo-mesopotamico)**. Lo dice de pasada un poema de Gilgamesh, como quien recuerda algo que ya sabe todo el mundo.
+Ningún sumerio se preguntó, que sepamos, quiénes eran los padres de An. Había estado siempre. Solo mucho después, en Babilonia, le buscaron familia.
+### Lluvia sobre la tierra
+Su esposa era la tierra, llamada **Ki** o **Urash**. Un poema lo cuenta sin rodeos: el cielo se unió a la tierra y de esa unión nacieron las plantas. Quien vive en un país seco, y ve lo que hace la primera lluvia en un campo, lo entiende enseguida.
+De él nacieron los grandes dioses. Enlil, [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria) y, según a quién se pregunte, la Luna o Inanna. Juntos eran los **[Anunna](los-anunnaki-el-panteon-mesopotamico)**, los hijos del príncipe.
+También salieron de él cosas peores. **Lamashtu**, el demonio que robaba a los recién nacidos, era hija suya. La había echado del cielo por mala. Los siete espíritus malignos que tapan la Luna en los eclipses también eran suyos. El cielo no trae solo lluvia.
+### El que preside
+Los dioses decidían las cosas en asamblea. Discutían, bebían, votaban. An se sentaba en el sitio más alto.
+Hablaba poco. Pero cuando algo quedaba decidido, quedaba decidido por él, y ya nadie podía cambiarlo. Los poemas repiten siempre lo mismo: la palabra de An no se tuerce.
+El que iba y venía, el que daba órdenes y se enfadaba, era su hijo Enlil. An había repartido el trabajo. Se quedó con el prestigio.
+### La hija que quería su casa
+Con Inanna no pudo.
+El **[Eanna](eanna-el-recinto-sagrado-de-uruk)** de Uruk, «la casa del cielo», era suyo. Ella lo quería. Un poema muy roto cuenta que fue a buscarlo atravesando las marismas, venció a un escorpión y se lo llevó. Él se quedó mirando. Mi hija se ha hecho más poderosa que yo, dice.
+Se lamenta y al final lo acepta. Y dicta que aquella casa será firme para siempre. No es la escena de un dios terrible. Es la de un padre que acaba de prestar el coche.
+### La hija que quería una montaña
+Otra vez fue ella a pedirle permiso para destruir la cordillera de **Ebih**, que no se había inclinado a su paso.
+An intentó asustarla. Le habló de los árboles que llegan al cielo, de los leones, de lo mucho que temían aquel sitio los propios dioses. No podrás con ella, le dijo.
+Inanna fue y pudo.
+### El toro
+La más famosa es la del **toro del cielo**. Era de An, y pastaba en el horizonte. Era también una constelación, la que nosotros seguimos llamando Tauro.
+Inanna, furiosa con **[Gilgamesh](gilgamesh)**, se lo pidió para que lo aplastara. Él dijo que no. Le explicó que el toro solo come donde sale el sol y que en la tierra no habría hierba para él. Ella lo amenazó con dar un grito que se oyera en el cielo y en la tierra.
+An tuvo miedo. Se lo dio.
+!fig sumer-48 Gilgamesh y Enkidu en otra de sus aventuras, contra Humbaba.
+El toro se bebió el agua de Uruk y se comió los pastos hasta que los dos amigos lo mataron. En la versión babilónica, An exige que uno de ellos pague por ello. Muere Enkidu.
+### El hombre que rompió el viento
+En Babilonia se contaba otra historia, la de **Adapa**. Era un sacerdote de [Eridu](eridu). Estaba pescando para su dios cuando el viento del sur le volcó la barca. Adapa lo maldijo, y al viento se le rompió el ala. Durante siete días no sopló.
+An preguntó qué pasaba y mandó llamar a aquel hombre. Antes de subir, Enki, que era su señor, le dio un consejo: te ofrecerán comida, no la toques, es la de la muerte.
+Pero a An el hombre le cayó bien. Le ofreció el pan y el agua de la **vida**. Adapa, obediente, los rechazó. An se echó a reír. ¿Por qué no has comido? Ya no vivirás para siempre.
+No sabemos si Enki se equivocó o mintió. An no engañó a nadie. Fue la vez que la humanidad estuvo más cerca de ser inmortal, y la perdió por ser prudente.
+### El rey destronado
+Los pueblos vecinos hablaban también de él, y no siempre salía bien parado.
+En un relato de los hurritas, que conservaron los hititas en la actual Turquía, Anu es rey del cielo durante nueve años. Entonces su copero, **Kumarbi**, lo persigue y lo ataca de la manera más humillante que se pueda imaginar: le arranca los genitales de un mordisco. De aquello nacerá el dios de la tormenta.
+Quien conozca la historia griega de Urano, castrado por su hijo Crono, notará que se parecen mucho. La mayoría de los especialistas cree que no es casualidad.
+### Los reyes que lo llevaban en el nombre
+Hasta aquí, los dioses. Las personas creyeron en él durante tres mil años.
+En las primeras tablillas de Uruk su signo es una estrella. La misma estrella quería decir «cielo» y quería decir «dios». Es un lío para los especialistas, y a la vez es la mejor definición que se ha hecho de él.
+Hacia el 2550 a. C., un rey de [Ur](ur) se llamaba [Mesannepada](mesannepada), «joven elegido por An». [Lugalzagesi](lugalzagesi) y **Sargón** se decían sacerdotes suyos. [Gudea](gudea-de-lagash) le hizo un templo. [Ur-Nammu](ur-nammu), un jardín.
+Nadie se olvidaba de él. Tampoco era a quien se pedía que lloviera, que sanara un hijo o que se ganara un juicio. Para eso había otros con más tiempo.
+### El segundo de la lista
+Pasaron los siglos. Mandó Babilonia, y su dios, **Marduk**, se quedó con el primer puesto. En el poema que lo celebra, los dioses le dicen: tu palabra es Anu. Era lo más alto que se podía decir. Le estaban dando a otro la palabra de An, y para explicarlo usaban su nombre.
+### El regreso
+Y entonces, cuando ya nadie lo esperaba, volvió.
+En el siglo V a. C., Uruk formaba parte del Imperio persa. Había habido una rebelión contra los persas, y la habían castigado. Las familias importantes, muy ligadas a Babilonia, perdieron su sitio. Las que quedaron miraron hacia su propio pasado. ¿Quién era el dios más antiguo de nuestra ciudad? El del cielo.
+Le construyeron, a él y a su esposa **Antu**, un santuario gigantesco, el **Resh**, con un zigurat que se cuenta entre los mayores que se levantaron nunca. Se terminó cuando ya gobernaban reyes griegos, los herederos de Alejandro. Los nombres de los niños de Uruk se llenaron de Anu.
+### La noche de las antorchas
+De esa época conservamos el programa de una fiesta. Es lo más cerca que podemos estar de él.
+En una noche de invierno, los sacerdotes subían a lo alto del zigurat y esperaban a que apareciera la estrella de Anu. Cuando la veían, le cantaban y le servían la cena: carne, cerveza, fruta. Encendían una gran antorcha. La bajaban a la calle, y con aquel fuego se iban encendiendo las hogueras de los templos y las de las casas. Toda la ciudad pasaba la noche en vela.
+Más de tres mil años después de los primeros signos en forma de estrella, seguían mirando hacia arriba en el mismo sitio.
+Luego llegaron los partos, el Resh se quemó, y un día nadie subió. Fue en los últimos siglos antes de Cristo o poco después. Es de los últimos dioses de Sumer que se apagaron.
+# III. Quién era An
+## 3.1 Padre de casi todos
+**En pocas palabras.** Era el origen de la familia, no el que la llevaba al día.
+Sus hijos cambian según el texto. Enlil y Enki son suyos casi siempre. Su propio origen no preocupó a los autores más antiguos. Un poema babilónico posterior le dio padres: Anshar y Kishar.
+## 3.2 La palabra que no se discute
+**En pocas palabras.** La autoridad se llamaba como él.
+En los himnos, los dioses que ascienden reciben el «poder de Anu». Conceder la realeza era cosa suya y de Enlil, los dos juntos. En la práctica, los reyes iban a dar las gracias a [Nippur](nippur), la ciudad de Enlil.
 !caja ¿Por qué aparece tan poco?
 La investigadora Kathryn Stevens señala que desde el II milenio a. C. su nombre está en muchos textos, pero casi nunca en el centro. Siempre pareció lejano a los asuntos humanos. No hay que confundir esa distancia con olvido.
 !fin
-# Sus historias
-## El reparto del mundo
-Al principio de *Gilgamesh, Enkidu y el mundo inferior*, An se lleva el cielo y Enlil la tierra.
-## El toro del cielo
-Inanna, enfadada con [Gilgamesh](gilgamesh), pide a su padre el toro del cielo para castigarlo. An sabe que es peligroso y acaba cediendo. Es una de las pocas escenas en que lo vemos dudar.
-!fig sumer-48 Gilgamesh y Enkidu en otra de sus aventuras, contra Humbaba.
-# Su culto
-## Uruk
-An e Inanna compartían [Uruk](uruk). La gran terraza del oeste de la ciudad se conoce como «zigurat de Anu», y sobre ella estuvo el Templo Blanco.
-!fig sumer-05
-!nota El nombre «zigurat de Anu» es moderno. Se le puso por comparación con el culto posterior de la ciudad. No hay ningún texto del IV milenio a. C. que confirme a qué dios pertenecía el Templo Blanco.
-## El regreso
-En época persa y seléucida, casi dos mil años después de Sumer, los sacerdotes de Uruk levantaron para An y Antu un santuario enorme, el Resh. Los textos rituales describen allí sus fiestas y su estatua.
-# Cierre
-## Mito y realidad
+## 3.3 Cómo se le reconoce
+**En pocas palabras.** Por un gorro vacío.
+No hay ningún retrato suyo seguro. En los monumentos babilónicos y asirios lo representa una corona con cuernos sobre un trono, sin nadie debajo. Pocas imágenes dicen mejor lo que era: el sitio del que manda.
+# IV. Cómo se le adoraba
+## 4.1 Su casa en Uruk
+**En pocas palabras.** Hay una terraza con su nombre, y no sabemos si era suya.
+En el oeste de Uruk hay una gran terraza que se llama «zigurat de Anu». Encima estuvo el **Templo Blanco**, encalado, visible desde muy lejos.
+!nota El nombre es moderno. Se le puso por comparación con el culto posterior de la ciudad. No hay ningún texto del IV milenio a. C. que confirme a qué dios pertenecía el Templo Blanco.
+## 4.2 El Resh
+**En pocas palabras.** Dos mil años después de Sumer, por fin tuvo un templo a su altura.
+Los textos rituales de aquella época describen sus comidas diarias, sus fiestas y su estatua. Son de los más detallados que tenemos de cualquier templo de Mesopotamia. Hay que usarlos con cuidado: cuentan cómo se le adoraba al final, no al principio.
+# V. Lo que queda de él
+## 5.1 Lo que vino después
+La estrella que era su nombre siguió escribiéndose delante del nombre de todos los dioses hasta la última tablilla. Cada vez que un escriba ponía «Inanna» o «Marduk», empezaba, sin pensarlo, por An.
+## 5.2 Mito y realidad
 - **«Era el dios principal de Sumer.»** Era el de mayor rango. Quien daba la realeza y mandaba en la práctica era Enlil.
 - **«Creó el universo.»** Algunos textos se lo atribuyen, solo o con otros dioses. No es la única versión.
-## Lo que no sabemos
-- Si fue un dios muy adorado en época prehistórica.
-- Qué dios se veneraba en el Templo Blanco.
-- Qué aspecto le daban sus estatuas.
-## Dónde verlo hoy
+- **«Vino de otro planeta.»** Es una invención del siglo XX. Ningún texto lo dice.
+## 5.3 Cómo lo sabemos
+Por las listas de dioses, por los poemas de los demás y por los rituales tardíos de Uruk. En los textos más antiguos, el signo de la estrella puede ser él, el cielo o cualquier otro dios. Las primeras menciones claras son de mediados del III milenio a. C.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que encabezaba las listas de dioses | Que siempre fue un dios distante | Si fue muy adorado en época prehistórica |
+| Que se le adoró en Uruk, sobre todo al final | Que su regreso tuvo que ver con la política persa | Qué dios se veneraba en el Templo Blanco |
+| Que su símbolo era la corona de cuernos | Que influyó en el Urano griego | Qué aspecto tenían sus estatuas |
+## 5.4 Dónde verlo hoy
 - **Museo Británico, Londres:** la estela asiria de Shamshi-Adad V, con la corona de cuernos que lo representa.
 - **Yacimiento de Uruk, Irak:** la terraza del Templo Blanco.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - **Determinativo divino:** signo que se pone delante del nombre de un dios. El de An no lo lleva, porque es el mismo signo.
 - **Resh:** gran santuario de An y Antu en la Uruk tardía.
-## Documentos relacionados
+- **Himno:** poema que se canta en honor de un dios.
+## 6.2 Para seguir leyendo
 [Religión sumeria](religion-sumeria) · [Enlil](enlil-senor-del-viento) · [Uruk](uruk) · [Los Anunnaki](los-anunnaki-el-panteon-mesopotamico) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Stevens, K. «An/Anu (god)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *Gilgamesh, Enkidu y el mundo inferior* (1.8.1.4).
+- *Inana y An* (1.3.5), *Inana y Ebih* (1.3.2) y *Gilgamesh y el toro del cielo* (1.8.1.2), en el mismo corpus de Oxford.
+- Wikipedia en inglés: «Anu», para Adapa, Kumarbi y el Resh.
 **Citadas a través de las anteriores**
 - Beaulieu, P.-A. *The Pantheon of Uruk during the Neo-Babylonian Period*, 2003.
 - Horowitz, W. *Mesopotamian Cosmic Geography*, 2001.

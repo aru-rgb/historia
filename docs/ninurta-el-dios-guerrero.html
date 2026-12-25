@@ -1,0 +1,174 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Cuesta imaginar a un dios de la guerra dando consejos sobre cuántos granos poner en cada surco. Ninurta hacía las dos cosas, y para los sumerios eran casi la misma: poner orden donde no lo había.</p>
+<p>Si nunca has oído hablar de él, basta con cuatro ideas:</p>
+<ul><li><b>De quién era.</b> De los <b>sumerios</b>, y mucho después de los reyes de Asiria.</li><li><b>Cuál era su ciudad.</b> <b><a href="#doc-nippur">Nippur</a></b>, la ciudad de su padre, <b><a href="#doc-enlil-senor-del-viento">Enlil</a></b>.</li><li><b>De qué se ocupaba.</b> De la guerra contra los monstruos y del campo.</li><li><b>Por qué importa.</b> Porque es el héroe matador de monstruos más antiguo del que conservamos aventuras largas. Se parece a otros muchos que vinieron después.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Ninurta</dd><dt>Ámbito</dt><dd>La guerra contra los monstruos y la agricultura</dd><dt>Ciudad</dt><dd>Nippur</dd><dt>Templo</dt><dd>Eshumesha</dd><dt>Padre</dt><dd>Enlil</dd><dt>Madre</dt><dd>Ninlil o Ninhursag, según el texto</dd><dt>Arma</dt><dd>Sharur, una maza que habla</dd><dt>Símbolos</dt><dd>El arado; más tarde, un ave sobre una percha</dd></dl></div>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 2600 a. C.</b>Ya recibe culto a mediados del III milenio.</li><li><b>c. 2100 a. C.</b>Se suele situar en esta época la composición del <i>Lugal-e</i>.</li><li><b>c. 1800 a. C.</b>Las escuelas copian sus mitos y las <i>Instrucciones del labrador</i>.</li><li><b>Siglo IX a. C.</b>Asurnasirpal II le construye un gran templo en Kalhu.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Todos conocemos la historia. Un monstruo amenaza el mundo, los mayores tienen miedo, y un joven con un arma especial se ofrece a ir. La primera vez le sale mal. La segunda, gana.</p>
+<p>La hemos visto en Hércules, en san Jorge y en el cine. <b>Los sumerios ya la contaban hace unos cuatro mil años.</b> No sabemos si unas historias vienen de otras. Sabemos que esta es de las primeras que se escribieron.</p>
+<p>La suya tiene algo propio: cuando el monstruo ha muerto, el héroe no se va a celebrarlo. Se pone a construir una presa.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Ninurta contada entera y en orden. Primero sus aventuras, tal como las contaban los poemas. Los poemas son independientes y nadie los puso en fila, así que el orden es nuestro. Después, la historia de quienes lo adoraron.</p>
+<h3 id="el-hijo-del-jefe">El hijo del jefe</h3>
+<p>Era hijo de Enlil, el dios que mandaba en los demás. Su madre es <b><a href="#doc-ninlil-esposa-de-enlil">Ninlil</a></b> en unos textos y <b><a href="#doc-ninhursag-la-diosa-madre">Ninhursag</a></b>, con otro de sus nombres, en otros.</p>
+<p>Era joven, era fuerte y lo sabía. Los himnos lo comparan con una tormenta, con una inundación y con un toro. Tenía un arma que no tiene nadie más: <b>Sharur</b>, una maza que hablaba. Volaba, espiaba, traía noticias y daba consejos. Eran buenos consejos. Él no siempre los escuchaba.</p>
+<h3 id="el-monstruo-de-piedra">El monstruo de piedra</h3>
+<p>Estaba en un banquete cuando Sharur llegó con noticias de las montañas.</p>
+<p>Allí había nacido un ser al que llamaban <b>el Asag</b>. Era hijo del Cielo y de la Tierra, no había tenido miedo nunca y había engendrado un ejército de piedras. Las ciudades de la montaña lo habían nombrado su señor. Se decía que quería quitarle el puesto a Ninurta.</p>
+<p>Ninurta fue. La maza le pidió dos veces que se volviera. La segunda vez tenía razón, porque el primer choque lo perdió. El Asag levantó una nube de polvo que lo ahogaba todo, y los dioses, en casa, se echaron a temblar.</p>
+<p>Enlil mandó decirle cómo seguir. Ninurta volvió con lluvia y viento, asentó el polvo y machacó al monstruo como quien machaca cebada tostada. Lo que quedó de él era piedra.</p>
+<p>Es el argumento de <b><a href="#doc-lugal-e-las-hazanas-de-ninurta">Lugal-e</a></b>, el gran poema de Ninurta, que tiene su propio documento.</p>
+<h3 id="el-muro-que-trajo-el-agua">El muro que trajo el agua</h3>
+<p>Entonces se dio cuenta de otra cosa. En la llanura no había agua buena. La nieve de las montañas se deshacía y se perdía, el Tigris no crecía lo suficiente y la gente pasaba hambre.</p>
+<p>Con las piedras del ejército vencido hizo un muro en la montaña. El agua dejó de perderse y bajó al Tigris, y del Tigris pasó a los campos. Aquel año hubo grano y fruta.</p>
+<p><b>El monstruo muerto se convirtió en una obra pública.</b> Es un final raro para una historia de guerra, y muy normal en un país que vivía de los canales.</p>
+<p>Su madre subió a verlo. Él le regaló la montaña que había levantado, y por eso ella se llama Ninhursag, «señora de las montañas».</p>
+<h3 id="el-juicio-de-las-piedras">El juicio de las piedras</h3>
+<p>Faltaba decidir qué se hacía con los prisioneros, que eran las piedras.</p>
+<p>Las hizo pasar una a una. A las que lo habían atacado, las maldijo. El pedernal se rompería con un cuerno. Otras serían polvo, o tapones, o las que se gastan puliendo. A las que lo habían ayudado o se habían rendido les dio un destino bueno. La diorita, negra y durísima, sería la de las estatuas de los reyes.</p>
+<p>Es un poema que explica cosas pequeñas de cada día. ¿Por qué esta piedra corta y esta otra se deshace? Porque una se portó bien aquella vez.</p>
+<h3 id="el-pajaro-que-robo-el-destino">El pájaro que robó el destino</h3>
+<p>El segundo gran enemigo había trabajado para su padre.</p>
+<p><b>Anzu</b> era un pájaro enorme con cabeza de león. Enlil lo había puesto a guardar su puerta, y desde allí lo veía todo. Veía sobre todo la <b>Tablilla de los Destinos</b>, el documento que daba a Enlil la autoridad sobre el mundo. Un día Enlil se quitó la ropa para bañarse y dejó la tablilla a un lado. El pájaro la cogió y se fue volando a la montaña.</p>
+<p>Fue como si alguien robara a la vez el sello, las llaves y las contraseñas. Los ríos se secaron. Los dioses se callaron. El consejo pidió voluntarios, y tres dioses fuertes, uno detrás de otro, dijeron que no.</p>
+<figure class="ia est" id="foto-vaso-enmetena" style="--ar:0.6636"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Vaso de plata de Enmetena"><div class="ia-m"><img src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730" height="1100" loading="lazy" decoding="async" alt="Vaso de plata de Enmetena"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Vaso de plata de Enmetena"><div class="ia-m"><img src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730" height="1100" loading="lazy" decoding="async" alt="Vaso de plata de Enmetena"></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Vaso de plata de Enmetena</b>. El ave de cabeza de león, enemiga vencida y emblema a la vez.<span class="ia-av ia-av-no">Fotografía real. Jastrow · Wikimedia Commons, dominio público.</span></figcaption></figure>
+<h3 id="la-flecha-que-volvio-a-ser-cana">La flecha que volvió a ser caña</h3>
+<p>Fue Ninurta.</p>
+<p>Disparó, y la flecha no llegó. Anzu tenía la tablilla en las manos y le hablaba a la flecha. Caña, vuelve al cañaveral. Madera, vuelve al bosque. Pluma, vuelve al ave. Y la flecha se deshacía en el aire y cada parte regresaba a lo que había sido.</p>
+<p>¿Cómo se vence a alguien que puede deshacer lo que le tiras? El consejo se lo dio <b><a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a></b>, el dios listo, que en ese poema se llama Ea. Cánsalo. Usa el viento del sur. Cuando deje caer las alas, dispara a las alas.</p>
+<p>Así lo hizo. El viento le arrancó las plumas, y la tablilla volvió a su dueño. Ninurta tuvo desde entonces un sitio entre los grandes.</p>
+<p class="nota">Este poema está en acadio, la lengua de Babilonia y Asiria. En la versión más antigua que se conserva, de comienzos del II milenio a. C., el héroe no se llama Ninurta: se llama <a href="#doc-ningirsu-dios-de-lagash">Ningirsu</a>.</p>
+<h3 id="el-heroe-y-la-tortuga">El héroe y la tortuga</h3>
+<p>Había otra versión, sumeria, mucho menos gloriosa. Nos ha llegado rota.</p>
+<p>En esta, los poderes robados vuelven al agua profunda de Enki. Anzu mismo acompaña a Ninurta hasta allí. Enki lo felicita: ningún otro dios habría podido hacerlo, tu nombre será honrado siempre.</p>
+<p>A Ninurta no le bastó. Puso mala cara y empezó a pensar en quedarse con todo.</p>
+<p>Enki leyó lo que pensaba. No sacó ninguna arma. Cogió barro, modeló <b>una tortuga</b> y la puso en la puerta. Cuando el héroe pasó, la tortuga le mordió el tendón del pie. Forcejearon. La tortuga, mientras tanto, iba cavando un hoyo, y los dos cayeron dentro. Él no podía salir. Ella seguía mordiéndole los pies.</p>
+<p>Enki se asomó al borde. Tú, que ibas a matarme, le dijo. Tú, que derribabas montañas. ¿Dónde está ahora tu fuerza? Sal de ahí, a ver cómo sales.</p>
+<p>Su madre se rasgó la ropa. Y la tablilla se rompe. No sabemos cómo salió, aunque es evidente que salió.</p>
+<p><b>A quien vence a todos los monstruos lo vence creérselo.</b> Se ve que alguien, en Sumer, estaba un poco cansado de tanto héroe.</p>
+<h3 id="no-asustes-a-tu-padre">No asustes a tu padre</h3>
+<p>Otro poema cuenta su vuelta a casa después de la guerra.</p>
+<p>Traía el carro lleno de trofeos, colgados como en el salón de un cazador: un carnero de seis cabezas, un dragón, una sirena, un bisonte, una serpiente de siete cabezas, el pájaro Anzu. Cada uno tenía su historia. Se han perdido casi todas, y de muchos solo queda esa línea en la lista.</p>
+<p>El carro hacía temblar la tierra. Salió a su encuentro <b>Nuska</b>, el ministro de su padre, y le pidió una cosa con toda la educación del mundo: tu brillo cubre la casa de tu padre como un manto, no lo asustes, frena un poco. Tu padre te recompensará.</p>
+<p>Ninurta dejó el látigo y apoyó la maza. Entró andando. Enseñó el botín, y los dioses se quedaron con la boca abierta.</p>
+<p>Después pidió lo que quería. Que hicieran sitio a sus trofeos. Que su ciudad, Nippur, estuviera por encima de las demás. Cuando salió, ya de mejor humor, se fue a su casa y habló con cariño con su esposa.</p>
+<h3 id="el-viejo-labrador">El viejo labrador</h3>
+<p>Hasta aquí el guerrero. Falta el otro.</p>
+<p>En las escuelas se copiaba un texto que empieza así: en otro tiempo, un viejo labrador dio consejos a su hijo. Son poco más de cien líneas, y siguen el año agrícola. Al acabar, el texto revela quién habla: <b>son las instrucciones de Ninurta, el labrador de Enlil</b>.</p>
+<p>Dicen cosas como estas:</p>
+<ul><li>Vigila el agua cuando inundes el campo. Que no suba demasiado, y que no entren las vacas a pisotearlo.</li><li>Ten un arado de repuesto y bueyes de repuesto.</li><li>Que tus herramientas estén arregladas antes de empezar.</li><li>Haz ocho surcos en cada seis metros. Siembra a dos dedos de profundidad, y no quites ojo al que echa el grano.</li><li>Cuando salga el brote, haz el rito contra los ratones y espanta a los pájaros.</li><li>Riega cuando la planta llene el surco. No riegues cuando esté en plena hoja, que se enferma.</li><li>Siega a tiempo, antes de que la espiga se doble. Un equipo de tres: uno corta, uno ata, uno reparte.</li></ul>
+<p>Cualquier agricultor de hoy reconocería el tono. Es el de alguien que ha visto muchas cosechas echadas a perder por una tontería.</p>
+<figure class="ia" id="sumer-03" data-diseno="08 C · Paisajes · habitado" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Campos y marismas de Sumer"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-03-1600.webp" srcset="img/civ/sumer/sumer-03-640.webp 640w, img/civ/sumer/sumer-03-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Campos y marismas de Sumer. La siega de la cebada junto a un canal de riego, con pastores, aldeas y barcas de juncos."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Campos y marismas de Sumer"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-03-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Campos y marismas de Sumer</b>. La siega de la cebada junto a un canal de riego, con pastores, aldeas y barcas de juncos.<span class="ia-fu">Fuentes: «Instrucciones del agricultor» (ETCSL 5.6.3); Postgate, Early Mesopotamia (1992).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<p class="nota">Es una obra que se estudiaba en la escuela. Describe buenas prácticas, no demuestra que todos cultivaran así.</p>
+<h3 id="la-comida-que-volvia-a-la-gente">La comida que volvía a la gente</h3>
+<p>En Nippur tenía su propio templo, el <b>Eshumesha</b>, cerca del de su padre.</p>
+<p>Se conserva parte de su contabilidad, de comienzos del II milenio a. C. Cada día se ponía al dios comida en la mesa: pan, cerveza, carne. Cuando el dios había comido, a la manera en que comen los dioses, los platos volvían y <b>se repartían entre los que trabajaban para el templo</b>. El derecho a recibir una parte se heredaba, y hasta se vendía.</p>
+<p>Un héroe que machacaba monstruos daba de cenar a los barrenderos.</p>
+<h3 id="una-casa-nueva-en-el-norte">Una casa nueva en el norte</h3>
+<p>Nippur fue perdiendo fuerza, y Ninurta encontró otros clientes.</p>
+<p>Los reyes de <b>Asiria</b>, en el norte de Irak, vivían de la guerra. Un dios joven que salía cada año a vencer a la montaña les venía muy bien, porque ellos hacían exactamente eso. Se ponían su nombre: Tukulti-Ninurta quiere decir «mi confianza es Ninurta».</p>
+<p>Hacia el 875 a. C., <b>Asurnasirpal II</b> trasladó su capital a <b>Kalhu</b> y empezó la ciudad por el templo de este dios. En la entrada puso una losa enorme: un dios con cuatro alas y un rayo en cada mano persigue a un monstruo con plumas y garras. Casi todo el mundo cree que es Ninurta detrás de Anzu.</p>
+<p>Durante generaciones, quien rompía un contrato en Kalhu tenía que pagar una multa de plata y oro y depositarla en el regazo del dios.</p>
+<h3 id="el-ultimo-eco">El último eco</h3>
+<p>El imperio asirio cayó a finales del siglo VII a. C., y el templo cayó con él.</p>
+<p>Quedó la ruina, y a la ruina le quedó un nombre. En árabe se llama <b>Nimrud</b>, por <b>Nemrod</b>, el «cazador poderoso» de la Biblia. Muchos estudiosos creen que detrás de Nemrod está Ninurta. Otros no lo ven claro.</p>
+<p>En 2016, la torre de su templo en Kalhu, que seguía en pie como una colina, fue arrasada con máquinas por el grupo Estado Islámico. El relieve del monstruo estaba en Londres desde el siglo XIX.</p>
+</section>
+<section class="hoja" data-blk="III. Quién era Ninurta">
+<span class="hb">III. Quién era Ninurta</span>
+<h2 id="3-1-el-nombre">3.1 El nombre</h2>
+<p><b>En pocas palabras.</b> «Señor» de algo, quizá de la cebada.</p>
+<p>La primera parte es segura: <i>nin</i>, señor. La segunda se discute. Si es «cebada», el dios guerrero fue antes que nada un dios del campo.</p>
+<h2 id="3-2-el-guerrero-y-el-labrador">3.2 El guerrero y el labrador</h2>
+<p><b>En pocas palabras.</b> Dos oficios y una sola idea.</p>
+<p>Para quien vivía en la llanura, la montaña era el peligro: de allí venían los invasores y las riadas. Domar la montaña y domar el agua eran la misma tarea. <b>Un campo es un pedazo de caos al que alguien ha puesto surcos.</b></p>
+<h2 id="3-3-es-el-mismo-que-ningirsu">3.3 ¿Es el mismo que Ningirsu?</h2>
+<p><b>En pocas palabras.</b> Acabaron siéndolo.</p>
+<p><a href="#doc-ningirsu-dios-de-lagash">Ningirsu</a> era el dios de Girsu, en el estado de Lagash. También era hijo de Enlil, también llevaba a Sharur y también se las vio con Anzu. Quizá nacieron separados. En los textos posteriores son uno.</p>
+<h2 id="3-4-sus-enemigos">3.4 Sus enemigos</h2>
+<table class="sm-tab"><thead><tr><th>Enemigo</th><th>Qué era</th><th>Cómo acabó</th></tr></thead><tbody><tr><td>El Asag</td><td>Un ser de piedra nacido de la Tierra</td><td>Convertido en roca</td></tr><tr><td>Anzu</td><td>Un pájaro con cabeza de león</td><td>Sin alas, vencido por el viento del sur</td></tr><tr><td>Los once o doce «héroes vencidos»</td><td>Serpiente de siete cabezas, carnero de seis, sirena, bisonte…</td><td>Colgados en el carro</td></tr><tr><td>La tortuga</td><td>Una tortuga</td><td>Ganó ella</td></tr></tbody></table>
+</section>
+<section class="hoja" data-blk="IV. Cómo se le adoraba">
+<span class="hb">IV. Cómo se le adoraba</span>
+<h2 id="4-1-nippur-y-kalhu">4.1 Nippur y Kalhu</h2>
+<p><b>En pocas palabras.</b> Un templo en el sur para los sumerios y otro en el norte para los asirios.</p>
+<p>El Eshumesha tenía sacerdotes, cantores, panaderos, cerveceros y porteros. En Kalhu había un sacerdote principal y un jefe de cantores. El poema de la vuelta a casa pudo cantarse mientras la estatua regresaba en procesión, aunque es solo una suposición.</p>
+<h2 id="4-2-su-simbolo">4.2 Su símbolo</h2>
+<p><b>En pocas palabras.</b> Un arado, y más tarde un pájaro en una percha.</p>
+<p>No es fácil reconocerlo. Muchas imágenes de dioses guerreros podrían ser suyas y no llevan nombre.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de él">
+<span class="hb">V. Lo que queda de él</span>
+<h2 id="5-1-lo-que-vino-despues">5.1 Lo que vino después</h2>
+<p>En Babilonia, el joven que vence al monstruo y recibe a cambio el mando pasó a ser <b>Marduk</b>. El poema babilónico de la creación copia bastantes cosas de Ninurta, incluido el número de monstruos.</p>
+<p>También se lo ha comparado con <b>Hércules</b>, que mató a una serpiente de muchas cabezas y tuvo doce trabajos. Es posible que algo viajara hacia el oeste. No hay prueba directa.</p>
+<h2 id="5-2-mito-y-realidad">5.2 Mito y realidad</h2>
+<ul><li><b>«El disco alado asirio es Ninurta.»</b> Es una hipótesis que la mayoría de los especialistas no acepta.</li><li><b>«Es el Nemrod de la Biblia.»</b> Se ha propuesto muchas veces. No está demostrado.</li><li><b>«Era un dios bueno que siempre ganaba.»</b> Pregúntaselo a la tortuga.</li></ul>
+<h2 id="5-3-como-lo-sabemos">5.3 Cómo lo sabemos</h2>
+<p>Por poemas en sumerio y en acadio, casi siempre en copias de escuela, y por los restos de Nippur y Kalhu.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que era hijo de Enlil, guerrero y labrador</td><td>Que su nombre habla de la cebada</td><td>Si Ninurta y Ningirsu nacieron como un solo dios</td></tr><tr><td>Que se le atribuían las <i>Instrucciones del labrador</i></td><td>Que la losa de Kalhu lo muestra con Anzu</td><td>Cuándo se compusieron sus poemas</td></tr><tr><td>Que los reyes asirios lo preferían</td><td>Que inspiró al Nemrod bíblico</td><td>Cómo acaba la historia de la tortuga</td></tr></tbody></table>
+<h2 id="5-4-donde-verlo-hoy">5.4 Dónde verlo hoy</h2>
+<ul><li><b>Museo Británico, Londres:</b> relieves del templo de Kalhu con un dios que persigue a un monstruo. Se suele identificar con Ninurta.</li><li><b>Penn Museum, Filadelfia:</b> tablillas de Nippur con sus poemas.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Asag:</b> ser monstruoso de las montañas.</li><li><b>Sharur:</b> maza de Ninurta, consejera y mensajera.</li><li><b>Anzu:</b> pájaro gigante con cabeza de león, ladrón de la Tablilla de los Destinos.</li><li><b>Tablilla de los Destinos:</b> objeto que daba la autoridad sobre el mundo.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-lugal-e-las-hazanas-de-ninurta">Lugal-e</a> · <a href="#doc-ningirsu-dios-de-lagash">Ningirsu</a> · <a href="#doc-enlil-senor-del-viento">Enlil</a> · <a href="#doc-nippur">Nippur</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Las hazañas de Ninurta</i> (1.6.2). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés, «Ninurta», para el culto, los símbolos y las identificaciones discutidas.</li><li>Rey, S. <i>The Temple of Ningirsu</i>. Eisenbrauns, capítulo 1.</li><li><i>El regreso de Ninurta a Nippur</i> (1.6.1), <i>Ninurta y la tortuga</i> (1.6.3) e <i>Instrucciones del labrador</i> (5.6.3), en el mismo corpus de Oxford.</li><li>Wikipedia en inglés: «Anzû».</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Black, J. y Green, A. <i>Gods, Demons and Symbols of Ancient Mesopotamia</i>, 1992.</li><li>Robson, E. «Ninurta, God of Victory». <i>Nimrud</i>, 2015.</li><li>Penglase, C. <i>Greek Myths and Mesopotamia</i>, 1994.</li></ul>
+</section>

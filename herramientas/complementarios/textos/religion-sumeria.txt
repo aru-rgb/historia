@@ -1,9 +1,15 @@
-resumen: Dioses que vivían en su casa, comían cada día y decidían el destino: cómo entendían los sumerios el mundo, el culto y la muerte.
+resumen: Dioses que vivían en su casa, comían cada día y decidían el destino: cómo entendían los sumerios el mundo, el culto y la muerte, contado desde el principio y para quien no sabe nada.
 relacionados: sumer los-anunnaki-el-panteon-mesopotamico an-anu-dios-del-cielo enlil-senor-del-viento enki-ea-dios-de-las-aguas-y-la-sabiduria inanna-ishtar-diosa-del-amor-y-la-guerra nanna-sin-dios-de-la-luna utu-shamash-dios-del-sol-y-la-justicia ninhursag-la-diosa-madre el-descenso-de-inanna-al-inframundo
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Cada mañana, en cada ciudad, alguien servía la mesa a una estatua. No era teatro. Para los sumerios, el dios vivía allí, y la ciudad entera existía para que no le faltara nada.
+Si nunca has oído hablar de esto, basta con cuatro ideas:
+- **De quién era.** De los **[sumerios](sumer)**, que levantaron algunas de las primeras ciudades del mundo en el sur del actual Irak, hace más de cinco mil años.
+- **En qué creían.** En muchos dioses, con familia, carácter y mal genio. Cada ciudad era propiedad de uno.
+- **Qué hacían.** Les construían casas, les daban de comer, les cantaban y les preguntaban qué querían.
+- **Por qué importa.** Porque es la religión más antigua que podemos leer. Muchas de sus historias, como la del diluvio, siguen vivas.
+### Ficha rápida
 : Nombre propio = No se conoce una palabra sumeria equivalente a «religión»
 : Periodo = Documentada desde c. 3300 a. C.; siguió viva, transformada, hasta el final de la cultura cuneiforme
 : Tipo = Politeísta, con un dios protector en cada ciudad
@@ -11,26 +17,91 @@ relacionados: sumer los-anunnaki-el-panteon-mesopotamico an-anu-dios-del-cielo e
 : Centro común = Nippur, ciudad de Enlil
 : Lugar de culto = El templo, llamado «casa» (*e*)
 : Libro sagrado = Ninguno. Hay himnos, mitos, oraciones y listas de dioses
-## En pocas palabras
-Los sumerios creían en muchos dioses con forma, familia y carácter humanos, pero inmortales y rodeados de un resplandor temible. Cada ciudad pertenecía a uno de ellos. El dios vivía en su templo, en una estatua a la que se vestía y alimentaba. Las personas habían sido creadas para trabajar en su lugar. A cambio se esperaba protección, agua y cosechas. Tras la muerte quedaba un mundo oscuro bajo tierra, algo más llevadero si los vivos no olvidaban las ofrendas.
-## Cómo lo sabemos
-| Fuente | Qué enseña | Sus límites |
-| Listas de dioses, desde c. 2600 a. C. | Nombres y orden de importancia | Son obra de escribas: no dicen cuánto se rezaba a cada uno |
-| Mitos e himnos | Qué se contaba de los dioses | Casi todas las copias son escolares, de c. 1800 a. C. |
-| Cuentas de los templos | Qué se ofrecía, cuándo y quién lo recibía | No explican por qué |
-| Templos, estatuas y sellos | Espacios, gestos y símbolos | Muchas figuras no llevan nombre |
-| Tumbas | Ajuares y ofrendas | No dicen qué pensaba quien las preparó |
-!nota Conocemos sobre todo la religión de los templos, los reyes y los escribas. La de una familia corriente apenas dejó textos.
-## Línea del tiempo
+!fig sumer-37
+### Línea del tiempo
 > c. 3300 – 3000 a. C. = Primeros textos. El Vaso de Uruk muestra una procesión con ofrendas.
 > c. 2600 a. C. = Listas de dioses en Fara y Abu Salabikh. An y Enlil van en cabeza.
 > c. 2400 a. C. = Las ciudades en guerra explican sus fronteras como voluntad de sus dioses.
 > c. 2300 a. C. = Enheduanna, hija de Sargón, es gran sacerdotisa de Nanna en Ur.
 > 2112 – 2004 a. C. = Los reyes de Ur construyen zigurats y sostienen el culto de todo el país.
 > c. 1800 a. C. = Las escuelas copian los mitos en sumerio, cuando casi nadie lo habla ya en casa.
-# Los dioses
-## Una gran familia
-Los dioses se casaban, discutían, bebían y se equivocaban. Los principales eran señores de una ciudad y también de una parte del mundo.
+> Siglo I d. C. = Últimas tablillas de los templos. El culto se apaga.
+## 1.2 Por qué importa
+Vivían en una llanura sin defensas. El río podía traer la cosecha o llevársela. Los niños morían, la guerra llegaba, el verano mataba.
+**La religión era su manera de no estar solos ante todo eso.** Había alguien detrás de la tormenta, y con alguien se puede hablar. Se le puede llevar comida, se le puede pedir perdón y hasta se le puede echar una bronca. No tenían un libro sagrado, ni un fundador, ni una palabra para «religión». Preguntarles si eran religiosos habría sido como preguntar a un pez si está mojado.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de la religión de los sumerios contada entera y en orden: primero, el mundo como ellos creían que había empezado; después, cómo vivieron con sus dioses durante tres mil años, hasta que el último templo se quedó a oscuras.
+### Cuando no había nada
+No escribieron un único relato del principio. Escribieron muchos comienzos, casi siempre de paso.
+En uno, el cielo y la tierra estaban pegados, y alguien los separó. En otro, antes de todo estaba el agua, y era una madre. En otro, la gente comía hierba como las ovejas porque no se había inventado el pan.
+No les preocupaba que no encajaran. No eran un examen. Eran maneras de decir que hubo un tiempo en que las cosas no eran como ahora, y que alguien las puso en su sitio.
+### El reparto
+Los dioses se repartieron el mundo como una herencia. **[An](an-anu-dios-del-cielo)** se quedó el cielo. **[Enlil](enlil-senor-del-viento)**, la tierra y el mando. **[Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria)**, el agua dulce de debajo del suelo y casi toda la inteligencia. **[Ereshkigal](ereshkigal-y-el-inframundo-mesopotamico)**, a los muertos.
+Luego vinieron los hijos. La luna, **[Nanna](nanna-sin-dios-de-la-luna)**. El sol, **[Utu](utu-shamash-dios-del-sol-y-la-justicia)**. La estrella más brillante, **[Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra)**, que quería más de lo que le tocó. Y cientos más, para la cerveza, los ladrillos, el grano, los partos o las fiebres. Una lista de dioses de época antigua pasa de quinientos nombres.
+### Alguien tenía que trabajar
+Había que cavar los canales, y los dioses menores estaban hartos.
+Enki tuvo una idea. Con barro del fondo del agua, él y las diosas del parto hicieron a unos seres que trabajaran en su lugar. Eran más débiles y se morían, pero aprendían rápido.
+**Somos nosotros.** Los sumerios no se creían el centro de la creación. Se creían el personal de servicio. Suena triste, y tenía su lado bueno. Cavar un canal o moler harina era algo que los dioses necesitaban. Nadie sobraba.
+### La lluvia que duró siete días
+Una vez, los dioses quisieron acabar con todos.
+Enki, que había jurado no decir nada, se lo contó a una pared. Al otro lado estaba el rey **Ziusudra**. Hizo un barco. Siete días y siete noches sopló la tormenta. Cuando salió el sol, abrió una ventana y se arrodilló.
+Le dieron la vida eterna, en una tierra al otro lado del mar. La única tablilla sumeria que lo cuenta está muy rota, y falta el motivo del castigo.
+!fig foto-tablilla-diluvio
+### El primer cuarto
+Dejemos los poemas. Lo que se puede tocar empieza en [Eridu](fundacion-de-eridu), hacia el 5300 a. C. Un cuarto de tres metros, con un hueco en la pared y señales de fuego. Se cree que era un lugar para un dios.
+Lo rehicieron en el mismo punto durante dos mil años, cada vez más grande y más alto. No sabemos qué se decía dentro. Las paredes no hablan, y todavía nadie escribía.
+### La fila del vaso
+Hacia el 3200 a. C., en [Uruk](uruk), alguien talló en una vasija de piedra de un metro la primera fiesta que podemos ver.
+Abajo, el agua y las plantas. Encima, los rebaños. Más arriba, una fila de hombres desnudos con cestas y jarras llenas. Y en lo alto, una mujer que sale a recibirlos. Detrás de ella hay dos haces de cañas, la señal de Inanna.
+Es toda su religión en una sola imagen. La tierra da, los animales comen, los hombres trabajan y se lo llevan a la diosa. Y ella los está esperando en la puerta.
+### Una casa con criados
+Un templo se llamaba ***e***, «casa». La misma palabra que para la de cualquiera.
+Dentro vivía el dios, en una estatua, casi siempre de madera cubierta de oro o de plata. Por la mañana lo despertaban con música. Lo lavaban y lo vestían. Le servían el desayuno: pan, cerveza, carne, dátiles. Se corría una cortina para que comiera tranquilo. Lo que dejaba se repartía entre el personal, que solía ser mucho.
+Tenía dormitorio y cama. Tenía a su mujer en la habitación de al lado. Tenía barca para los viajes.
+!fig sumer-39
+¿Creían de verdad que la estatua comía? Sabían que la había tallado un carpintero. Pero antes de estrenarla le hacían durante días una ceremonia para **abrirle la boca**, y el carpintero juraba que él no la había hecho. Desde entonces ya no era un objeto. Era alguien.
+### La gente que miraba desde fuera
+Los vecinos no entraban. Al dios se le visitaba tan poco como hoy a un jefe de Estado.
+Los que podían dejaban en el templo una **figurita** de piedra con las manos juntas y los ojos enormes. Rezaba por ellos día y noche, mientras ellos estaban en el campo. En la espalda de algunas hay una frase: a mi dios, por mi vida.
+En casa había otras cosas. Un altarcito. Una placa de barro. Un amuleto contra el demonio que se llevaba a los recién nacidos. Y un dios particular, pequeño, casi de la familia, que hacía de recadero ante los grandes. En los sellos se ve la escena: lleva a la persona de la mano ante el dios importante, como se acompaña a un niño al despacho del director.
+### El calendario de las fiestas
+Unos días al año, el dios salía.
+Iba en barca a visitar a su padre, o a una casa en el campo, y volvía entre tambores. Había procesiones, luchas, carne gratis y cerveza. Era el momento de verlo de cerca, y de verse unos a otros.
+!fig sumer-41
+Cada ciudad tenía sus meses y los llamaba por sus fiestas: el de comer la cebada, el de las piedras de moler, el de Dumuzi. En ese último, las mujeres salían a llorar por el **[pastor muerto](dumuzi-tammuz-el-dios-que-muere)**.
+### Mi campo es de mi dios
+En la época en que las ciudades se peleaban entre sí, la religión lo explicaba todo.
+[Lagash y Umma](guerra-entre-lagash-y-umma) se mataron durante dos siglos por una llanura. Las dos decían que era de su dios. Quien cruzaba la frontera no le robaba a un vecino. Le robaba a Ningirsu.
+También había algo que los unía. En el centro del país, en **[Nippur](nippur)**, vivía Enlil, y casi todos aceptaban que el poder lo daba él. La ciudad no tenía ejército. Era, salvando las distancias, un poco lo que sería Roma con el Papa.
+### La hija del rey
+Hacia el 2300 a. C., **Sargón de Acad** conquistó el país. Venía del norte, hablaba otra lengua y tenía otros dioses. No los impuso.
+Mandó a su hija a Ur, como gran sacerdotisa de la luna. Se llamaba **[Enheduanna](himnos-de-enheduanna)**. Se le atribuyen unos himnos que hablan de los templos del norte y del sur como si fueran de una misma familia. Y fueron encajando: Inanna era la Ishtar de ellos. Utu era su Shamash. Enki, su Ea.
+Nadie hizo una guerra de religión. Cuando se tienen quinientos dioses, siempre cabe otro.
+### El rey que se hizo dios
+El nieto de Sargón, **[Naram-Sin](naram-sin)**, se salvó de una gran rebelión, y su ciudad pidió permiso para hacerle un templo. Desde entonces escribió su nombre con la estrella de los dioses y se puso su gorro de cuernos.
+Los poetas de después no se lo perdonaron. En *[La maldición de Acad](la-maldicion-de-acad)* cuentan que ofendió a Enlil y que por eso se hundió todo.
+Un siglo más tarde lo volvió a hacer **[Shulgi](shulgi)** de Ur, y no le fue mal.
+### El sueño de Gudea
+**[Gudea](gudea-de-lagash)**, que gobernaba Lagash hacia el 2120 a. C., soñó con un hombre tan grande como el cielo, con alas y cuerpo de tormenta. No entendió nada. Fue en barca a preguntar a una diosa que sabía de sueños, y ella se lo explicó: es tu dios, y quiere una casa.
+Aun así pidió otra señal. Y miró las entrañas de un cordero. Y cuando estuvo seguro, purificó la ciudad, prohibió los pleitos y los azotes, y puso él mismo el primer ladrillo.
+Es el retrato más completo que tenemos de un creyente sumerio. No era un hombre de fe ciega. Era un hombre que comprobaba.
+!fig sumer-75
+### Torres para bajar
+[Ur-Nammu](ur-nammu) y sus hijos llenaron el país de **[zigurats](templos-y-zigurats-mesopotamicos)**, torres de ladrillo macizo con un templo en lo alto. No eran tumbas, ni servían para que los hombres subieran al cielo. Más bien al revés. Eran escaleras para que los dioses bajaran.
+Todas las provincias mandaban animales a los altares. En los almacenes se apuntaba cada oveja, con su destino: para Enlil, para la cocina, para los perros.
+### El día que se fueron
+En el 2004 a. C., Ur cayó. Y surgió la peor pregunta que se puede hacer un creyente. ¿Por qué lo han permitido?
+La respuesta de los poetas es estremecedora. Los dioses no habían perdido. **Se habían marchado.** Uno a uno, dejaron sus templos vacíos, como quien deja el corral abierto, y el viento entró. Lo lloran los grandes *[lamentos](lamento-por-la-destruccion-de-ur)*, que se cantaban para que no volviera a pasar.
+Ur se reconstruyó. Pero era ya otro mundo. En las casas se hablaba acadio.
+### La lengua de los dioses
+Y entonces la religión de los sumerios hizo algo que sorprende. Sobrevivió a los sumerios.
+Los niños de las escuelas siguieron copiando sus poemas. Los sacerdotes siguieron cantando en sumerio, como durante siglos se dijo la misa en latín, y algunos de los que cantaban ya no debían de entender gran cosa. En Babilonia mandaba **Marduk**. En Asiria, **Ashur**. Debajo seguían Inanna, Enki y los demás, con sus nombres cambiados.
+Hacia el siglo I después de Cristo, en Babilonia y en Uruk, unos pocos astrónomos escribían aún en tablillas. Los griegos primero, los partos después y las religiones nuevas al final habían ido vaciando los templos.
+Un día, alguien sirvió el último desayuno. No sabemos quién, ni a qué dios.
+# III. Cómo entendían el mundo
+## 3.1 Los grandes dioses
+**En pocas palabras.** Cada uno mandaba en una ciudad y en una parte del mundo.
 | Dios | Ámbito | Ciudad |
 | [An](an-anu-dios-del-cielo) | El cielo; padre de los dioses | Uruk |
 | [Enlil](enlil-senor-del-viento) | Autoridad y destino; concede la realeza | Nippur |
@@ -40,74 +111,68 @@ Los dioses se casaban, discutían, bebían y se equivocaban. Los principales era
 | [Nanna](nanna-sin-dios-de-la-luna) | La luna | Ur |
 | [Utu](utu-shamash-dios-del-sol-y-la-justicia) | El sol y la justicia | Larsa y Sippar |
 | [Ningirsu](ningirsu-dios-de-lagash) | Guerra y agricultura | Girsu |
-!fig sumer-37
 Las familias divinas cambian de un texto a otro. Inanna puede ser hija de An, de Nanna o de Enki. No era un error que corregir: cada ciudad contaba la historia desde su templo.
-## Cómo se reconoce a un dios
-En las imágenes, desde mediados del III milenio, los dioses llevan un gorro con cuernos. Suelen ser más grandes que las personas y tienen un símbolo: la luna creciente, los rayos en los hombros, los chorros de agua con peces.
-## El dios de cada casa
-Los grandes dioses quedaban lejos de la gente. Cada persona contaba con un dios personal, una especie de padre o madre divino que intercedía por ella. En muchos sellos se ve la escena: una divinidad menor lleva de la mano a una persona ante un dios sentado.
-# El mundo según los mitos
-## El reparto
-Un poema sobre Gilgamesh empieza recordando el principio: An se llevó el cielo, Enlil se llevó la tierra y el mundo inferior le tocó a Ereshkigal. No hay un único relato sumerio de la creación. Hay varios comienzos, contados de paso, al servicio de otra historia.
-## Por qué hay personas
-En el poema *Enki y Ninmah*, los dioses menores cavan canales y se quejan. Namma despierta a su hijo Enki y le pide un sustituto que cargue con el trabajo. De la arcilla que hay sobre las aguas profundas salen los seres humanos.
-!caja Una idea que lo explica casi todo
-Si las personas existen para trabajar por los dioses, cavar un canal, sembrar un campo del templo o moler harina para las ofrendas es también un acto religioso.
-!fin
-## El diluvio
-Los dioses deciden destruir a la humanidad. El rey Ziusudra oye el aviso a través de una pared de cañas y se salva en un gran barco. La tormenta dura siete días y siete noches. Al final recibe una vida sin fin en Dilmun. La única tablilla sumeria conocida está muy rota: falta, por ejemplo, el motivo del castigo.
-!fig foto-tablilla-diluvio
-# El culto
-## La casa del dios
-El templo no era una sala para reunir fieles. Era la vivienda del dios, con su dormitorio, sus muebles, sus almacenes y su personal. La estatua, casi siempre de madera revestida de metal precioso, no se confundía con el dios, pero estaba llena de su presencia. Se lavaba, se vestía y recibía comida.
-!fig sumer-39
-!fig sumer-75
-## Quién servía
+## 3.2 Cómo se reconoce a un dios
+**En pocas palabras.** Por el gorro.
+Desde mediados del III milenio, los dioses llevan un gorro con cuernos. Suelen ser más grandes que las personas y tienen un símbolo: la luna creciente, los rayos en los hombros, los chorros de agua con peces. Alrededor llevaban un resplandor, el ***melam***, que daba miedo mirar.
+## 3.3 Los poderes y el destino
+**En pocas palabras.** Dos palabras que lo explican casi todo.
+Los ***me*** eran las reglas que hacían que cada cosa funcionara: la realeza, el oficio de escriba, la paz, la mentira. Los dioses los poseían como quien tiene unas llaves. El ***namtar***, el destino, se decidía en una reunión de los [grandes dioses](los-anunnaki-el-panteon-mesopotamico). A veces se podía negociar.
+## 3.4 El bien, el mal y la mala suerte
+**En pocas palabras.** No había un demonio contra un dios.
+Los dioses no eran buenos ni malos. Podían enfadarse por algo que uno había hecho sin saberlo. Cuando a alguien le iba todo mal, pensaba que su dios le había dado la espalda, y le escribía para preguntarle por qué. Hay un poema sumerio en que un hombre honrado hace exactamente eso, y al final su dios vuelve. Los demonios eran otra cosa: funcionarios del otro mundo, que no comían, no bebían y no aceptaban regalos.
+# IV. Cómo vivían con sus dioses
+## 4.1 Quién servía
 Había oficios muy distintos: administradores del templo, sacerdotes de purificación, cantores de lamentos, músicos, coperos, cocineros, molineras, porteros y barrenderos. Algunos cargos altos los ocupaban mujeres. En Ur, la gran sacerdotisa de Nanna solía ser hija del rey.
-## Fiestas
-Cada ciudad tenía su calendario. En Nippur, bajo la III dinastía de Ur, la fiesta de Inanna ocupaba la segunda mitad del sexto mes, con el rito principal en la luna llena. Los registros anotan harina, pan, cerveza, pescado y animales, y también la participación del rey.
-!fig sumer-41
-## Conocer la voluntad divina
+## 4.2 Conocer la voluntad divina
 Los dioses hablaban con señales: un sueño, el hígado de un cordero, un fenómeno del cielo. [Gudea](gudea-de-lagash) contó que construyó su templo porque Ningirsu se lo pidió en sueños, y que buscó confirmación antes de poner un ladrillo.
-# Reyes y dioses
-## Elegidos
-Los gobernantes se presentaban como escogidos por un dios, criados por una diosa o amados por otra. Construir y reparar templos era su mayor obligación pública. Naram-Sin de Acad dio un paso más y se hizo llamar dios. [Shulgi](shulgi) de Ur y sus sucesores lo imitaron.
-## La guerra en el cielo y en la tierra
-Cuando Lagash y Umma luchaban por un campo, el campo era de Ningirsu y el invasor ofendía al dios. Cuando Ur cayó, los poetas no dijeron que faltaran soldados: dijeron que los dioses habían decidido abandonar la ciudad.
-!nota Nada de esto impide que hubiera cálculo político. Religión y política no eran cosas separadas.
-# La muerte
-## La tierra sin retorno
-Los muertos bajaban al dominio de Ereshkigal. No había juicio sobre el bien y el mal como lo imaginarían otras religiones. En *Gilgamesh, Enkidu y el mundo inferior*, la suerte depende de quienes quedan arriba: el padre de un solo hijo llora; el de siete se sienta entre los dioses; quien no recibe ofrendas come sobras de la calle.
+## 4.3 Reyes y dioses
+**En pocas palabras.** Religión y política no eran cosas separadas.
+Los gobernantes se presentaban como escogidos por un dios, criados por una diosa o amados por otra. Construir y reparar templos era su mayor obligación pública. Nada de esto impide que hubiera cálculo.
+## 4.4 La muerte
+**En pocas palabras.** Una tierra oscura de la que no se vuelve.
+Los muertos bajaban al dominio de Ereshkigal. No había juicio sobre el bien y el mal como lo imaginarían otras religiones. En *Gilgamesh, Enkidu y el mundo inferior*, la suerte depende de quienes quedan arriba: el padre de un solo hijo llora; el de siete se sienta entre los dioses; quien no recibe ofrendas come sobras de la calle. Los niños que nacieron muertos juegan en una mesa de oro y plata, con miel y mantequilla. Alguien, al escribir eso, estaba pensando en uno concreto.
 !caja Se discute: ¿era tan triste?
 **Los poemas** pintan un lugar oscuro y pobre.
 **Las tumbas** cuentan algo más variado. La investigadora Caitlín Barrett señaló en 2007 que los ajuares, con comida, joyas, muebles e instrumentos, sugieren que mucha gente esperaba seguir con una vida parecida a la conocida.
 **Es posible** que ambas ideas convivieran.
 !fin
 !fig sumer-47
-# Cierre
-## Lo que cambió después
-Con Acad, los dioses sumerios se identificaron con dioses semíticos: Inanna con Ishtar, Utu con Shamash, Enki con Ea, Nanna con Sin. Más tarde Marduk en Babilonia y Ashur en Asiria ocuparon el primer lugar. Los templos siguieron cantando en sumerio durante siglos.
-## Mito y realidad
+# V. Lo que queda
+## 5.1 Lo que vino después
+La historia de un hombre avisado que construye un barco llegó a la Biblia. La semana de siete días y los nombres de los planetas deben mucho a los astrónomos de Babilonia, que heredaron aquellos dioses. El planeta de Inanna se sigue llamando como una diosa del amor. Y en el calendario judío hay todavía un mes de **Tammuz**, que es Dumuzi.
+## 5.2 Mito y realidad
 - **«Los sumerios adoraban extraterrestres.»** Es una invención del siglo XX. Ningún texto cuneiforme lo dice.
 - **«El templo era dueño de toda la tierra.»** Fue una teoría de principios del siglo XX. Hoy se sabe que también poseían tierras los palacios y las familias.
 - **«El zigurat era una tumba.»** Era la base elevada de un santuario.
-## Lo que no sabemos
-- Cómo rezaba la gente corriente y qué creía de los mitos.
-- Cómo era la religión antes de la escritura.
-- Qué parte de los himnos se cantaba en el culto y cuál era ejercicio escolar.
-## Dónde verlo hoy
+## 5.3 Cómo lo sabemos
+| Fuente | Qué enseña | Sus límites |
+| Listas de dioses, desde c. 2600 a. C. | Nombres y orden de importancia | Son obra de escribas: no dicen cuánto se rezaba a cada uno |
+| Mitos e himnos | Qué se contaba de los dioses | Casi todas las copias son escolares, de c. 1800 a. C. |
+| Cuentas de los templos | Qué se ofrecía, cuándo y quién lo recibía | No explican por qué |
+| Templos, estatuas y sellos | Espacios, gestos y símbolos | Muchas figuras no llevan nombre |
+| Tumbas | Ajuares y ofrendas | No dicen qué pensaba quien las preparó |
+!nota Conocemos sobre todo la religión de los templos, los reyes y los escribas. La de una familia corriente apenas dejó textos.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que cada ciudad tenía un dios y le daba de comer | Que los templos de Eridu fueron templos desde el principio | Cómo rezaba la gente corriente y qué creía de los mitos |
+| Que las estatuas eran tratadas como el dios | Que muchos mitos se recitaban en fiestas | Cómo era la religión antes de la escritura |
+| Que los dioses sumerios se unieron a los acadios | Que la muerte se veía de varias maneras a la vez | Qué himnos se cantaban y cuáles eran ejercicio escolar |
+## 5.4 Dónde verlo hoy
 - **Museo de Irak, Bagdad:** el Vaso y la Dama de Uruk.
 - **Museo Británico, Londres:** objetos de las tumbas de Ur y sellos.
 - **Museo del Louvre, París:** los cilindros y estatuas de Gudea.
 - **Penn Museum, Filadelfia:** tablillas de Nippur con mitos sumerios.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - **Gala:** cantor de lamentos del culto.
 - **Libación:** ofrenda de un líquido que se derrama.
 - ***Me*:** poderes o normas divinas que hacen posible cada aspecto de la vida civilizada.
 - **Zigurat:** torre escalonada con un santuario arriba.
-## Documentos relacionados
+- **Politeísta:** que cree en muchos dioses.
+## 6.2 Para seguir leyendo
 [Los Anunnaki](los-anunnaki-el-panteon-mesopotamico) · [El descenso de Inanna](el-descenso-de-inanna-al-inframundo) · [Nippur](nippur) · [Eridu](eridu) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - *Ancient Mesopotamian Gods and Goddesses* (AMGG). Oracc.
 - Spar, I. «Mesopotamian Deities». *Heilbrunn Timeline of Art History*. The Metropolitan Museum of Art, 2009.
@@ -115,3 +180,4 @@ Con Acad, los dioses sumerios se identificaron con dioses semíticos: Inanna con
 - Barrett, C. E. «Was Dust Their Food and Clay Their Bread?». *Journal of Ancient Near Eastern Religions* 7, 2007, pp. 7 – 65.
 - Zettler, R. L. y Sallaberger, W. «Inana’s Festival at Nippur under the Third Dynasty of Ur». *Zeitschrift für Assyriologie* 101, 2011, pp. 1 – 71.
 - Sallaberger, W. «The Cupbearer and the Cult-Priest in the Temple». *Journal of Ancient Near Eastern Religions* 19, 2019.
+- *El debate entre el grano y la oveja* (5.3.2), *Un hombre y su dios* (5.2.4) y los cilindros de Gudea (2.1.7), en el mismo corpus de Oxford.

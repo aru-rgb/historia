@@ -1,0 +1,289 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Un rey que lo tiene todo pierde a su único amigo y descubre que él también va a morir. Echa a andar hasta el fin del mundo para evitarlo. Esa historia se escribió en barro hace casi cuatro mil años, y su protagonista pudo haber sido un hombre de verdad.</p>
+<p>Si nunca has oído hablar de él, basta con quedarse con cuatro ideas:</p>
+<ul><li><b>Dónde vivió.</b> En <b><a href="#doc-uruk">Uruk</a></b>, en el sur del actual Irak, que fue la ciudad más grande del mundo en su tiempo.</li><li><b>Cuándo.</b> Si existió, entre el 2800 y el 2500 a. C. Las historias que lo hicieron famoso se escribieron siglos después.</li><li><b>Qué era.</b> Hay tres Gilgamesh: un posible <b>rey</b> del que no queda ni un ladrillo, un <b>dios</b> menor que juzgaba a los muertos y un <b>personaje</b> que no ha dejado de crecer.</li><li><b>Por qué se lo recuerda.</b> Por la <b><i>Epopeya de Gilgamesh</b></i>, una de las primeras grandes obras de la literatura. Una epopeya es un poema largo sobre las hazañas de un héroe.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Bilgames en sumerio; Gilgamesh en acadio</dd><dt>Época</dt><dd>Si existió, entre c. 2800 y 2500 a. C.</dd><dt>Cargo</dt><dd>Rey de Uruk; la Lista real lo llama señor de Kulaba</dd><dt>Padres, según la tradición</dt><dd>Lugalbanda y la diosa Ninsun</dd><dt>Hijo, según la tradición</dt><dd>Ur-Nungal, también llamado Ur-lugal</dd><dt>Reinado, según la Lista real</dt><dd>126 años</dd><dt>Es famoso por</dt><dd>La muralla de Uruk y la <i>Epopeya de Gilgamesh</i></dd><dt>Lo seguro</dt><dd>Que lo veneraron como dios y lo tomaron por modelo</dd></dl></div>
+<figure class="ia" id="sumer-48" data-diseno="12 E · Religión · mitos" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Gilgamesh y Enkidu contra Humbaba"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-48-1600.webp" srcset="img/civ/sumer/sumer-48-640.webp 640w, img/civ/sumer/sumer-48-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Gilgamesh y Enkidu contra Humbaba. Gilgamesh y Enkidu contra Humbaba en el Bosque de los Cedros."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Gilgamesh y Enkidu contra Humbaba"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-48-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Gilgamesh y Enkidu contra Humbaba</b>. Gilgamesh y Enkidu contra Humbaba en el Bosque de los Cedros.<span class="ia-fu">Fuentes: «Gilgamesh y Huwawa», versión sumeria (ETCSL 1.8.1.5).</span><span class="ia-av">Representación de un relato mitológico, generada con IA: no muestra hechos históricos.</span></figcaption></figure>
+<h3 id="linea-de-su-historia">Línea de su historia</h3>
+<ol class="lt"><li><b>c. 2800 – 2500 a. C.</b>Época en la que habría reinado.</li><li><b>c. 2600 – 2500 a. C.</b>Su nombre aparece entre los seres divinos.</li><li><b>Siglo XXI a. C.</b>Los reyes de Ur lo llaman hermano.</li><li><b>c. 1800 a. C.</b>Primera versión conocida de la epopeya en acadio.</li><li><b>Finales del II milenio a. C.</b>Versión clásica, atribuida a Sin-leqi-unninni.</li><li><b>Siglo VII a. C.</b>Copias en la biblioteca de Asurbanipal, en Nínive.</li><li><b>1872</b>George Smith reconoce el relato del diluvio.</li><li><b>2014</b>Se publican versos nuevos del bosque de los cedros.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>De casi todos los personajes de esta época sabemos lo que hicieron y nos cuesta imaginar lo que sentían. Con Gilgamesh pasa al revés. No sabemos qué hizo, y en cambio lo entendemos muy bien.</p>
+<p><b>Su historia hace la pregunta de siempre:</b> cómo vivir sabiendo que uno se muere. La hace con un rey insoportable, un amigo criado entre gacelas, una tabernera y una serpiente, y no da una respuesta fácil.</p>
+<p><b>Contiene un relato del diluvio</b> más antiguo que el de la Biblia. Y <b>fue modelo de reyes durante siglos.</b> Cuando un rey de Mesopotamia quería parecer grande, decía que era su hermano.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Gilgamesh contada entera y en orden, desde su familia hasta el día en que un grabador de billetes volvió a leerla. Como no se sabe casi nada del hombre, aquí se cuenta lo que contaron de él. Hay dos fuentes grandes: unos poemas en sumerio y, después, una epopeya en acadio, la lengua de Babilonia. No siempre dicen lo mismo, y se avisa de quién habla en cada momento.</p>
+<h3 id="un-nombre-sin-ladrillos">Un nombre sin ladrillos</h3>
+<p>Hacia el 2900 a. C., Uruk era una de las ciudades más grandes del mundo. Tenía unos nueve kilómetros de muralla. Dentro vivían decenas de miles de personas, con sus dioses, sus talleres y sus escribas.</p>
+<p>Alguien mandaba allí. Los sumerios de siglos después decían que uno de aquellos reyes antiguos se había llamado <b>Bilgames</b>. Nosotros lo llamamos como lo llamaron los babilonios, Gilgamesh.</p>
+<p>No ha aparecido nada escrito por orden suya. Ni un vaso, ni un sello, ni una tumba. <b>Esto es lo que se cree</b>: que hubo un rey con ese nombre y que hizo algo que la gente no quiso olvidar. Qué fue, no lo sabemos.</p>
+<p>Lo que sí tenemos es lo que contaron de él. Y lo contaron durante dos mil años.</p>
+<h3 id="el-hijo-de-la-vaca-salvaje">El hijo de la vaca salvaje</h3>
+<p><b>Esto es lo que contaban.</b> Su padre era <b><a href="#doc-lugalbanda">Lugalbanda</a></b>, un rey de Uruk que había hablado con el pájaro del trueno. Su madre era una diosa, <b>Ninsun</b>, a la que llamaban la vaca salvaje. De ella le venía la fuerza.</p>
+<p>La epopeya saca la cuenta con mucha seguridad: dos tercios de dios y un tercio de hombre. No hay manera de que salga bien esa suma con un padre y una madre. Pero dice lo que importa. Era casi un dios, y le faltaba lo principal.</p>
+<p>La <b>Lista real sumeria</b>, que ponía en fila a todos los reyes, cuenta otra cosa. Dice que su padre fue un <i>lillu</i>, una palabra que puede significar un espíritu o un loco, y que Gilgamesh reinó 126 años.</p>
+<h3 id="el-fugitivo">El fugitivo</h3>
+<p>De su infancia los poemas no dicen casi nada. Hay solo un detalle, y se escapa en medio de otra historia.</p>
+<p>En algún momento de su juventud, Gilgamesh fue un fugitivo. No se cuenta de qué huía. Pero alguien lo recogió, le dio de comer y le salvó la vida. Ese alguien era <b><a href="#doc-agga-de-kish">Aga</a></b>, rey de <a href="#doc-kish">Kish</a>, la ciudad que mandaba en el norte.</p>
+<p>Conviene no olvidarlo, porque muy pronto los dos se van a encontrar en bandos contrarios.</p>
+<figure class="ia" id="sumer-25" data-diseno="13 E · Inventos · fabricación" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Cómo se hacía una tablilla de arcilla"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-25-1600.webp" srcset="img/civ/sumer/sumer-25-640.webp 640w, img/civ/sumer/sumer-25-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Cómo se hacía una tablilla de arcilla. Cómo se hacía y se escribía una tablilla de arcilla."><svg class="ia-c" viewBox="0 0 2048 1152" preserveAspectRatio="none" aria-hidden="true"><text class="ia-r" x="215.0" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">1</text><text class="ia-r" x="215.0" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Preparar la arcilla</text><text class="ia-r" x="599.0" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">2</text><text class="ia-r" x="599.0" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Dar forma</text><text class="ia-r" x="952.3" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">3</text><text class="ia-r" x="952.3" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Cortar el cálamo</text><text class="ia-r" x="1351.7" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">4</text><text class="ia-r" x="1351.7" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Escribir</text><text class="ia-r" x="1798.1" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">5</text><text class="ia-r" x="1798.1" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Secar y archivar</text></svg></div><div class="ia-fila" style="--n:5"><span><b>1</b> Preparar la arcilla</span><span><b>2</b> Dar forma</span><span><b>3</b> Cortar el cálamo</span><span><b>4</b> Escribir</span><span><b>5</b> Secar y archivar</span></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Cómo se hacía una tablilla de arcilla"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-25-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""><svg class="ia-c" viewBox="0 0 2048 1152" preserveAspectRatio="none" aria-hidden="true"><text class="ia-r" x="215.0" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">1</text><text class="ia-r" x="215.0" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Preparar la arcilla</text><text class="ia-r" x="599.0" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">2</text><text class="ia-r" x="599.0" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Dar forma</text><text class="ia-r" x="952.3" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">3</text><text class="ia-r" x="952.3" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Cortar el cálamo</text><text class="ia-r" x="1351.7" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">4</text><text class="ia-r" x="1351.7" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Escribir</text><text class="ia-r" x="1798.1" y="1019.5" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">5</text><text class="ia-r" x="1798.1" y="1058.5" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">Secar y archivar</text></svg></div><div class="ia-fila" style="--n:5"><span><b>1</b> Preparar la arcilla</span><span><b>2</b> Dar forma</span><span><b>3</b> Cortar el cálamo</span><span><b>4</b> Escribir</span><span><b>5</b> Secar y archivar</span></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Cómo se hacía una tablilla de arcilla</b>. La historia de Gilgamesh se escribió en tablillas de barro como esta, copiada una y otra vez por estudiantes.<span class="ia-fu">Fuentes: Tablillas conservadas; textos escolares de la edubba; Robson, Mathematics in Ancient Iraq (2008).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<h3 id="los-ancianos-y-los-jovenes">Los ancianos y los jóvenes</h3>
+<p>El cuento de aquella guerra es corto y tiene gracia. No hay monstruos.</p>
+<p>Llegan a Uruk unos mensajeros de Aga. Quieren que la ciudad se someta y ponga a su gente a cavar pozos.</p>
+<p>Gilgamesh pregunta a los ancianos. Los ancianos dicen que es mejor obedecer. No le gusta la respuesta. Va y pregunta a los jóvenes. Los jóvenes dicen que ni hablar: quienes han servido y han sujetado las riendas del burro de un rey, ¿se van a someter otra vez? La muralla la hicieron los dioses. El ejército de Aga es pequeño y por detrás se deshace.</p>
+<p>Eso le gusta más. Hay reyes que consultan para saber y reyes que consultan hasta que alguien les da la razón.</p>
+<h3 id="ese-es-tu-rey">¿Ese es tu rey?</h3>
+<p>Aga llega y rodea la ciudad. Uruk se asusta. Un guardia, <b>Birhurtura</b>, se ofrece a salir. Lo cogen en la puerta, le dan una paliza y lo llevan ante Aga.</p>
+<p>En ese momento un oficial se asoma a la muralla. ¿Ese es tu rey?, pregunta Aga. No, dice el guardia. Si ese fuera mi rey, ya estaríais todos por el suelo. Le dan otra paliza.</p>
+<p>Entonces se asoma Gilgamesh. ¿Y ese? Ese sí.</p>
+<p>Y pasa exactamente lo que el guardia había dicho. El ejército se viene abajo, y Aga es capturado en medio de los suyos.</p>
+<p>Queda el final, que es lo mejor. Gilgamesh tiene al rey enemigo delante y se acuerda de los años en que era un fugitivo. Me diste el aliento, le dice. Me diste la vida. Y delante del Sol, para pagar la deuda, lo deja volver a casa.</p>
+<h3 id="los-hombres-que-bajaban-por-el-rio">Los hombres que bajaban por el río</h3>
+<p>Un día, desde la muralla, Gilgamesh vio cadáveres en el agua. En su ciudad la gente se moría, y los muertos bajaban por el río. Pensó que él acabaría igual.</p>
+<p>Le pidió ayuda al Sol, <b><a href="#doc-utu-shamash-dios-del-sol-y-la-justicia">Utu</a></b>. Un hombre, por alto que sea, no llega al cielo, le dijo. Un hombre, por ancho que sea, no abarca las montañas. Ya que nadie se libra, quiero ir a las montañas y dejar allí mi nombre.</p>
+<p>Se llevó a su servidor <b>Enkidu</b> y a cincuenta solteros, gente sin casa y sin madre a la que dejar llorando. Cruzaron siete cordilleras hasta los bosques de cedros.</p>
+<h3 id="huwawa">Huwawa</h3>
+<p>Allí vivía <b>Huwawa</b>, al que los dioses habían puesto de guardián. Lo protegían siete resplandores que daban un miedo espantoso.</p>
+<p>Gilgamesh no pudo con él por la fuerza. Pudo con mentiras. Le ofreció a sus hermanas en matrimonio. Le ofreció harina fina, sandalias, joyas. Por cada regalo, Huwawa se quitaba un resplandor, y los hombres lo cortaban y lo ataban como leña. Cuando se quitó el último, Gilgamesh se le acercó como para darle un beso y le pegó un puñetazo.</p>
+<p>El monstruo se echó a llorar. No tuve padre ni madre, le dijo. Me crio la montaña. Déjame ir.</p>
+<p>A Gilgamesh le dio pena, y quería soltarlo. Fue Enkidu quien le cortó el cuello.</p>
+<p>Le llevaron la cabeza a <b><a href="#doc-enlil-senor-del-viento">Enlil</a></b>, el rey de los dioses, esperando una felicitación. Enlil se enfadó. Tenía que haberse sentado a comer con vosotros, les dijo. Tenía que haber comido vuestro pan y bebido vuestra agua.</p>
+<h3 id="el-juguete-que-cayo-por-un-agujero">El juguete que cayó por un agujero</h3>
+<p>Hay otro cuento sumerio, el más raro y el más triste.</p>
+<p><b><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a></b>, la diosa de Uruk, había plantado un árbol a la orilla del Éufrates para hacerse una silla y una cama. Cuando creció, no pudo cortarlo. En las raíces vivía una serpiente. En la copa, el pájaro <b>Anzu</b> con sus crías. En el tronco, una muchacha fantasma. Gilgamesh los echó a todos y le dio la madera. Con lo que sobró se hizo un juguete, quizá una bola y un palo.</p>
+<p>Se pasó el día jugando con los jóvenes de la ciudad, sin dejarlos descansar. Las viudas y las muchachas se quejaron. Y a la mañana siguiente, el juguete cayó por un agujero hasta el mundo de los muertos.</p>
+<p>Gilgamesh se sentó a llorar en el borde. Enkidu se ofreció a bajar.</p>
+<p>Ve sucio, le dijo Gilgamesh. No te pongas aceite ni sandalias. No beses a la mujer que querías. No pegues al hijo que no soportabas. Que no noten que estás vivo. Enkidu hizo exactamente lo contrario, y la tierra se lo quedó.</p>
+<h3 id="como-es-aquello">¿Cómo es aquello?</h3>
+<p>Un dios abrió una rendija, y por ella subió la sombra de Enkidu. Se abrazaron. Se besaron. Y Gilgamesh le preguntó lo que todo el mundo querría preguntar. ¿Cómo es aquello? Si te lo cuento, te sentarás a llorar. Pues me sentaré a llorar.</p>
+<p>¿Has visto al que tenía un hijo? Lo he visto. Llora junto a un clavo en la pared. ¿Y al que tenía tres? Tiene agua para beber. ¿Y al que tenía siete? Está sentado entre los jueces y oye música. ¿Y al que nadie recuerda? Come las sobras que tiran a la calle.</p>
+<p>¿Y a mis niños, los que nacieron muertos y no llegaron a tener nombre? Los he visto. Juegan en una mesa de oro y plata, con miel.</p>
+<p>¿Y al que murió quemado? A ese no lo he visto. Su humo subió al cielo.</p>
+<h3 id="alguien-junta-los-cuentos">Alguien junta los cuentos</h3>
+<p>Todo esto eran cuentos sueltos, en sumerio. Hacia el 1800 a. C., alguien que escribía en <b>acadio</b>, la lengua de Babilonia, cogió unos cuantos y vio que faltaba algo para que fueran una sola historia.</p>
+<p>Lo encontró en Enkidu. Dejó de ser un criado y se convirtió en un igual.</p>
+<p>A partir de aquí habla la epopeya. Ya no son aventuras una detrás de otra. Es una vida.</p>
+<h3 id="el-rey-insoportable">El rey insoportable</h3>
+<p>Gilgamesh, en la epopeya, empieza siendo un problema. Es el más fuerte, el más guapo y el que más se aburre. Agota a los jóvenes con sus competiciones y no deja en paz a las novias.</p>
+<p>La gente se queja a los dioses. Es una reacción sensata. A un rey que es dos tercios divino no se le puede ir a gritar a la puerta.</p>
+<p>Los dioses escuchan y tienen una idea muy buena. No lo castigan. Le hacen un amigo.</p>
+<h3 id="el-hombre-de-las-gacelas">El hombre de las gacelas</h3>
+<p>Con un pellizco de barro crean a Enkidu y lo dejan en el campo. Crece entre las gacelas. Come hierba. Rompe las trampas de los cazadores.</p>
+<p>Una mujer, <b>Shamhat</b>, va a buscarlo, y pasan juntos seis días y siete noches. Cuando él quiere volver con los animales, las gacelas huyen. Ya no corre como antes. Pero ahora entiende.</p>
+<p>Shamhat le enseña a comer pan y a beber cerveza. Se toma siete jarras y se pone a cantar. Para los que escribieron esto, ser persona era eso: tener hambre de algo que otro ha cocinado.</p>
+<p>Mientras tanto, en Uruk, Gilgamesh sueña dos veces con algo que cae del cielo y que no puede levantar. Va a contárselo a su madre. Es un amigo, le dice Ninsun. Alguien fuerte que te salvará la vida.</p>
+<figure class="ia" id="sumer-33" data-diseno="11 E · Vida cotidiana · ocio" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Un banquete en Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-33-1600.webp" srcset="img/civ/sumer/sumer-33-640.webp 640w, img/civ/sumer/sumer-33-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Un banquete en Ur. Un banquete con música de lira, como en el Estandarte de Ur."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Un banquete en Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-33-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>Un banquete en Ur</b>. Un banquete sumerio. Pan y cerveza son, en la epopeya, lo que convierte a Enkidu en un hombre.<span class="ia-fu">Fuentes: Estandarte de Ur, cara de la paz (British Museum); liras y Juego Real de Ur.</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<h3 id="la-pelea-en-la-puerta">La pelea en la puerta</h3>
+<p>Enkidu llega a Uruk, se planta en una puerta y le corta el paso al rey, que iba a una boda que no era la suya.</p>
+<p>Pelean. Tiemblan las paredes. Ninguno puede con el otro.</p>
+<p>Y como suele pasar entre dos personas que por primera vez en su vida encuentran a un igual, se hacen amigos.</p>
+<h3 id="la-bendicion-de-ninsun">La bendición de Ninsun</h3>
+<p>Gilgamesh, entonces, quiere ir al bosque de los cedros. Enkidu lo conoce, y le dice que no. Los ancianos le dicen que no. Está claro lo que va a pasar.</p>
+<p>Antes de salir van a ver a su madre. Ninsun sube a la azotea, quema incienso y le reprocha al Sol que le haya dado a su hijo un corazón que no se queda quieto. Luego llama a Enkidu. No has salido de mi vientre, le dice, pero desde hoy eres mío. Y lo adopta.</p>
+<p>El que se había criado sin nadie ya tenía madre y hermano.</p>
+<h3 id="cinco-suenos-malos">Cinco sueños malos</h3>
+<p>El camino es largo. Cada vez que acampan, Gilgamesh pide un sueño, y cada vez es peor. Se le cae encima una montaña. Hay tormentas y fuego. Un toro salvaje lo arrastra. Un pájaro enorme echa llamas por la boca.</p>
+<p>Y cada vez, Enkidu se lo explica con toda la calma del mundo. Es una buena señal, amigo. El sueño es muy bueno.</p>
+<p>No se sabe si se lo cree. Pero es lo que hace un amigo a las tres de la mañana.</p>
+<h3 id="el-bosque">El bosque</h3>
+<p>Llegan, y se quedan callados. Los cedros son altísimos. Hay sombra, resina y ruido de pájaros y de monos, que tocan como una orquesta para el guardián.</p>
+<p>Se llama ahora <b>Humbaba</b>. Con la ayuda del Sol, que le echa encima los vientos, lo derriban. Él pide que lo perdonen. Enkidu dice que no, y deprisa, antes de que se enteren los dioses.</p>
+<p>Lo matan. Cortan los cedros. Con el más grande hacen una puerta para el templo de Enlil.</p>
+<p>En unos versos que se conocen desde 2014 hay algo que no se esperaba nadie. Enkidu mira a su alrededor y dice: amigo, hemos convertido el bosque en un desierto.</p>
+<h3 id="la-diosa-rechazada">La diosa rechazada</h3>
+<p>Gilgamesh se lava, se peina y se pone ropa limpia. La diosa <b>Ishtar</b>, que es el nombre babilonio de Inanna, lo ve y le pide que se case con ella.</p>
+<p>Él le contesta con una lista. ¿Cuál de tus maridos te ha durado? Al pájaro le rompiste el ala. Al caballo le diste el látigo. Al pastor lo volviste lobo, y ahora lo muerden sus propios perros.</p>
+<p>Nadie le habla así a la diosa del amor y de la guerra. Subió al cielo y le pidió a su padre el <b>Toro del Cielo</b>. Su padre no quería. Ella amenazó con sacar a los muertos para que se comieran a los vivos, y él se lo dio.</p>
+<h3 id="el-toro-del-cielo">El Toro del Cielo</h3>
+<p>El toro se bebió el río y abrió agujeros en el suelo por los que caían cien hombres de golpe. Enkidu lo agarró por la cola y Gilgamesh le clavó el puñal.</p>
+<p>La diosa gritaba desde la muralla. Enkidu arrancó una pata al toro y se la tiró a la cara. Si te cojo, te hago lo mismo.</p>
+<p>Con los cuernos, que eran enormes, hicieron vasijas para el aceite, y Gilgamesh los colgó en su habitación en honor de su padre, Lugalbanda. Esa noche hubo fiesta en palacio.</p>
+<p>¿Quién es el más grande de los hombres?, preguntó él. Es la última vez en todo el poema que está contento.</p>
+<h3 id="doce-dias">Doce días</h3>
+<p>Uno de los dos tiene que pagar por ello, dicen los dioses, y eligen a Enkidu.</p>
+<p>No muere luchando. Se pone enfermo. Tiene fiebre y sueña con la casa del polvo, donde los muertos van vestidos de plumas, comen barro y no ven la luz. En la entrada hay un montón de coronas. Son de los que habían sido reyes.</p>
+<p>Maldice la puerta que construyó con el cedro. Maldice a Shamhat, que lo sacó del campo. El Sol le recuerda desde el cielo que ella le dio pan, cerveza y un amigo. Enkidu lo piensa, y cambia la maldición por una bendición.</p>
+<p>Tarda doce días. Lo que más le duele es no haber caído en una batalla, donde al menos lo habrían recordado.</p>
+<h3 id="la-leona-sin-cachorros">La leona sin cachorros</h3>
+<p>Gilgamesh le habla. Le toca el corazón, y no late. Le tapa la cara como a una novia. Da vueltas a su alrededor como una leona a la que le han quitado los cachorros. Se arranca el pelo y la ropa buena.</p>
+<p>Manda hacer una estatua de su amigo, con el pecho de lapislázuli y el cuerpo de oro. Llora, y hace que lloren los caminos, los ríos y los animales del campo.</p>
+<p>Pero no lo deja enterrar. Espera seis días y siete noches por si vuelve, hasta que le cae un gusano de la nariz.</p>
+<p>Entonces lo entiende. ¿Me moriré yo también? ¿No seré como él?</p>
+<p>Se quita la ropa de rey, se pone una piel de león y sale de la ciudad.</p>
+<h3 id="el-tunel-del-sol">El túnel del Sol</h3>
+<p>Había oído hablar de un hombre al que los dioses habían hecho inmortal, <b>Utnapishtim</b>. Vivía al otro lado de todo.</p>
+<p>Gilgamesh llega a la montaña por donde sale el Sol, guardada por unos seres mitad hombre y mitad escorpión. Nadie ha pasado por aquí, le dicen. Pero lo dejan.</p>
+<p>Entra en el túnel que el Sol recorre de noche. Anda a oscuras, sin ver delante ni detrás, y tiene que salir por el otro lado antes de que el Sol lo alcance. El poema cuenta las horas una por una, y todas son iguales.</p>
+<p>Sale a un jardín donde los árboles dan piedras preciosas. A Gilgamesh, que en otro tiempo habría cargado con todo, ya no le interesan.</p>
+<h3 id="la-tabernera">La tabernera</h3>
+<p>En la orilla del mar encuentra una taberna. La lleva una mujer, <b>Siduri</b>. Al verlo tan sucio, cierra la puerta con el cerrojo. Él le cuenta lo de su amigo.</p>
+<p>En la versión más antigua, ella le dice: ¿adónde vas, Gilgamesh? La vida que buscas no la vas a encontrar. Cuando los dioses hicieron a los hombres, les dieron la muerte y se quedaron la vida. Come bien. Baila. Ponte ropa limpia y lávate la cabeza. Mira al niño que te da la mano. Haz feliz a tu mujer. Eso es lo que nos toca.</p>
+<p>Es uno de los mejores consejos que se han escrito. Él no hizo caso.</p>
+<h3 id="las-aguas-de-la-muerte">Las aguas de la muerte</h3>
+<p>Un barquero, <b>Urshanabi</b>, puede llevarlo al otro lado. Gilgamesh lo primero que hace es romper a golpes unas cosas de piedra que hay junto a la barca. Resulta que eran las que servían para cruzar.</p>
+<p>Así que tiene que trabajar. Corta árboles y hace pértigas, que son palos largos para empujar la barca contra el fondo. Cada una se usa una sola vez y se tira, porque quien toca aquella agua muere. Cuando se le acaban, se quita la ropa y la levanta con los brazos, como una vela.</p>
+<p>El héroe que derribaba monstruos ha llegado al fin del mundo haciendo de mástil.</p>
+<h3 id="el-hombre-del-barco">El hombre del barco</h3>
+<p>Al otro lado, Utnapishtim no parece un dios. Está sentado, como un viejo cualquiera.</p>
+<p>¿Cómo lo conseguiste?, le pregunta. Y el viejo se lo cuenta. Los dioses decidieron ahogar a todo el mundo. Uno de ellos le avisó en secreto, a través de una pared de cañas. Haz un barco. Mete a tu familia y a los animales. Llovió seis días y siete noches. El séptimo, miró por una ventanilla, y todos se habían convertido en barro. El barco se paró en una montaña. Soltó una paloma, y volvió. Soltó una golondrina, y volvió. Soltó un cuervo, y no volvió.</p>
+<figure class="ia " id="foto-tablilla-diluvio" style="--ar:0.8839"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: La tablilla del diluvio"><div class="ia-m"><img src="img/fotos/tablilla-del-diluvio-museo-britanico.jpg" width="1005" height="1137" loading="lazy" decoding="async" alt="La tablilla del diluvio"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="La tablilla del diluvio"><div class="ia-m"><img src="img/fotos/tablilla-del-diluvio-museo-britanico.jpg" width="1005" height="1137" loading="lazy" decoding="async" alt="La tablilla del diluvio"></div></div></details><figcaption><span class="ia-n">Figura 4.</span><b>La tablilla del diluvio</b>. Tablilla XI de la epopeya, de la biblioteca de Asurbanipal en Nínive. Siglo VII a. C. Museo Británico.<span class="ia-av ia-av-no">Fotografía real. Wikimedia Commons, CC0.</span></figcaption></figure>
+<p>A mí me hicieron inmortal por eso. ¿Quién va a reunir a los dioses por ti? Pero prueba. Quédate despierto seis días y siete noches.</p>
+<h3 id="siete-panes">Siete panes</h3>
+<p>Gilgamesh se sienta y se duerme.</p>
+<p>La mujer del viejo cuece un pan cada día y lo deja a su lado. Cuando despierta, dice que apenas ha cerrado los ojos. Le enseñan los panes. El primero está duro como una piedra. El último, aún en las brasas.</p>
+<p>Quien no puede con el sueño no va a poder con la muerte. Nadie se lo dice. No hace falta.</p>
+<p>Lo mandan a lavarse y le dan ropa nueva, de la que no se mancha. Se había ido de Uruk con una piel de león. Volverá vestido.</p>
+<h3 id="la-planta">La planta</h3>
+<p>Se iba con las manos vacías, y a la mujer le dio lástima. Dile algo, le pidió a su marido. Y él le contó un secreto. En el fondo del agua hay una planta con espinas que devuelve la juventud.</p>
+<p>Gilgamesh se ató piedras a los pies, se hundió y la arrancó. No se la comió. La llevaré a Uruk, dijo. Se la daré primero a un anciano, para probarla.</p>
+<p>Por el camino hacía calor y vio una charca de agua fresca. Se metió a bañarse. Una serpiente olió la planta, salió, se la llevó y, mientras se iba, mudó la piel.</p>
+<p>Se sentó y lloró. ¿Para quién se han cansado mis brazos?</p>
+<h3 id="sube-a-la-muralla">Sube a la muralla</h3>
+<p>Luego siguió andando con el barquero. Cuando llegaron a Uruk, no habló de la planta ni de los dioses.</p>
+<p>Le dijo: sube a la muralla. Camina por ella. Mira los cimientos. Mira si los ladrillos no están bien cocidos. Una parte es ciudad, otra es palmeral, otra es de donde sale el barro, y otra es el templo de Ishtar.</p>
+<p>Así termina. El poema empieza con esas mismas palabras, dichas al lector. Quien llega al final descubre que ya le habían enseñado la respuesta en la primera página.</p>
+<h3 id="la-tumba-bajo-el-rio">La tumba bajo el río</h3>
+<p>Los sumerios contaban su muerte de otra manera. <b>Esto es lo que contaban.</b></p>
+<p>Gilgamesh está en la cama y ya no puede comer ni levantarse. Sueña que está ante los dioses. Repasan su vida: trajo los cedros, venció a Huwawa, fundó templos. Es hijo de una diosa. ¿No podríamos hacer una excepción? No. Solo la hicimos una vez, después del diluvio.</p>
+<p>A cambio le dan un cargo. Será juez en el mundo de los muertos. No te vayas con el corazón enfadado, le dicen. Allí están tu padre, tu madre, tus hermanas. Allí está Enkidu.</p>
+<p>Al despertar da una orden. La gente de Uruk desvía el <b>Éufrates</b>. En el lecho seco construyen una tumba de piedra, con puertas de piedra y vigas de oro. Él entra. Luego devuelven el río a su sitio, para que nadie sepa nunca dónde está.</p>
+<h3 id="el-hermano-de-los-reyes">El hermano de los reyes</h3>
+<p>En la vida real, mientras tanto, el nombre crecía.</p>
+<p>Hacia el 2600 o el 2500 a. C., Bilgames aparece ya en listas de seres divinos. En algunas ciudades le llevaban ofrendas. Más tarde, <a href="#doc-utu-hengal">Utu-hegal</a>, rey de Uruk, dijo a sus soldados que Gilgamesh iba con ellos a la guerra. Los reyes de <a href="#doc-ur">Ur</a>, hacia el 2100 a. C., aseguraban que eran hijos de Ninsun y de Lugalbanda. Es decir, hermanos suyos. A <a href="#doc-shulgi">Shulgi</a> le compusieron un himno en el que conversa con él.</p>
+<p><b>Se cree</b> que fue en aquella corte donde se fijaron los poemas. Dos siglos después, los aprendices de escriba los copiaban como deberes. Muchas de las tablillas que tenemos son ejercicios, con sus faltas.</p>
+<h3 id="el-que-vio-lo-profundo">El que vio lo profundo</h3>
+<p>Hacia finales del segundo milenio, un sabio llamado <b><a href="#doc-sin-leqi-unninni">Sin-leqi-unninni</a></b> dio a la epopeya la forma que más se leyó. Eso, al menos, decía la tradición babilonia.</p>
+<p>Le puso un principio nuevo: el que vio lo profundo. Ya no era la historia de un fuerte, sino la de alguien que había aprendido algo.</p>
+<p>La leyeron en Babilonia, en Anatolia, en la costa del Mediterráneo. La tradujeron. El rey asirio <b>Asurbanipal</b> la tenía en su biblioteca de Nínive. Después ardió Nínive, cambió la escritura y dejó de haber quien la leyera.</p>
+<p>El hombre que no quería ser olvidado pasó casi dos mil años bajo tierra.</p>
+<h3 id="los-trozos-de-londres">Los trozos de Londres</h3>
+<p>En 1853, <b>Hormuzd Rassam</b>, un arqueólogo nacido en Mosul que trabajaba para los británicos, dio en Nínive, en el norte de Irak, con la biblioteca de Asurbanipal. Miles de trozos de tablillas viajaron a Londres.</p>
+<p><b>George Smith</b> grababa billetes de banco. Había empezado de aprendiz a los catorce años. En la hora de comer iba al Museo Británico a mirar aquellas marcas, y acabó leyéndolas mejor que casi nadie. Lo contrataron. En 1872, clasificando pedazos, leyó en uno que un barco se había parado en una montaña y que habían soltado una paloma.</p>
+<p>Era el diluvio, y no era la Biblia. La noticia dio la vuelta al mundo.</p>
+<p>Al héroe de aquel poema lo llamó Izdubar, porque los signos de su nombre se podían leer así. Tardaron casi veinte años en darse cuenta del error.</p>
+<h3 id="un-poema-que-aun-crece">Un poema que aún crece</h3>
+<p>Todavía hoy falta cerca de un tercio de la epopeya, y cada pocos años aparece un trozo.</p>
+<p>En 1998, en un almacén del Museo Británico, se reconoció un pedacito que llevaba allí más de un siglo sin que nadie lo mirase. Eran las primeras palabras del poema. En 2014 se publicó la tablilla del bosque, comprada por un museo iraquí. En los últimos años, un programa de ordenador ayuda a juntar fragmentos que estaban en cajones distintos.</p>
+<p>Es el único héroe antiguo cuya historia todavía se está terminando de escribir.</p>
+</section>
+<section class="hoja" data-blk="III. El mundo de Gilgamesh">
+<span class="hb">III. El mundo de Gilgamesh</span>
+<h2 id="3-1-una-ciudad-detras-de-una-muralla">3.1 Una ciudad detrás de una muralla</h2>
+<p><b>En pocas palabras.</b> Una época en la que las ciudades se amurallaban y los jefes empezaban a ser guerreros.</p>
+<p>Hacia el 2900 a. C. la gente había dejado muchas aldeas y se había juntado en ciudades. Los que mandaban empezaron a ser jefes de guerra, además de servidores de un dios. En ese ambiente encajan sus historias, aunque se escribieron muchos siglos después.</p>
+<table class="sm-tab"><thead><tr><th>Quién</th><th>Qué papel tiene en las historias</th></tr></thead><tbody><tr><td>Kish</td><td>La ciudad fuerte del norte, que exige obediencia</td></tr><tr><td>Ur</td><td>Vecina. Sus reyes se dirán hermanos de Gilgamesh</td></tr><tr><td>La montaña de los cedros</td><td>El lugar lejano de donde viene la madera buena</td></tr><tr><td>Nippur</td><td>La ciudad de Enlil, a quien se le lleva la cabeza de Huwawa</td></tr></tbody></table>
+<p>La montaña de los cedros no era un invento. En Uruk no hay árboles grandes, y para un templo hacían falta. Los poemas más antiguos la ponen quizá hacia el este, en Irán. Los posteriores, en el Líbano.</p>
+<h2 id="3-2-una-familia-de-heroes">3.2 Una familia de héroes</h2>
+<p><b>En pocas palabras.</b> La tradición cuenta tres reyes de Uruk, y los tres tienen poemas propios.</p>
+<p>Son <b><a href="#doc-enmerkar">Enmerkar</a></b>, que inventó la escritura; Lugalbanda, al que abandonaron enfermo en una cueva, y Gilgamesh. La Lista real coloca entre los dos últimos a un tal Dumuzi, un pescador. El orden no es, por tanto, tan claro como en los cuentos.</p>
+<p><i>Bilgames</i> se suele explicar como «el pariente es un héroe» o «el antepasado fue un héroe». No hay acuerdo completo.</p>
+<h2 id="3-3-las-personas-de-su-vida">3.3 Las personas de su vida</h2>
+<p><b>En pocas palabras.</b> Unos son personajes, otros quizá existieron y otros hicieron el libro.</p>
+<p><b>En la historia:</b></p>
+<ul><li><b>Enkidu.</b> Servidor en los poemas sumerios, amigo en la epopeya.</li><li><b>Ninsun.</b> Su madre, diosa.</li><li><b><a href="#doc-lugalbanda">Lugalbanda</a>.</b> Su padre, según la tradición.</li><li><b>Shamhat.</b> La mujer que enseña a Enkidu a vivir entre personas.</li><li><b>Huwawa o Humbaba.</b> El guardián de los cedros.</li><li><b>Siduri.</b> La tabernera del fin del mundo.</li><li><b>Urshanabi.</b> El barquero.</li><li><b>Utnapishtim.</b> El superviviente del diluvio. En sumerio, <b>Ziusudra</b>.</li></ul>
+<p><b>Quizá existieron:</b></p>
+<ul><li><b><a href="#doc-mebaragesi">Mebaragesi</a></b>, c. 2700 o 2600 a. C. Rey de Kish, con inscripción propia.</li><li><b><a href="#doc-agga-de-kish">Aga</a>.</b> Su hijo, rival de Gilgamesh en el poema.</li><li><b>Ur-Nungal.</b> Hijo de Gilgamesh según la Lista real.</li></ul>
+<p><b>Hicieron el libro, o lo rescataron:</b></p>
+<ul><li><b><a href="#doc-sin-leqi-unninni">Sin-leqi-unninni</a></b>, finales del II milenio a. C. Autor de la versión clásica, según la tradición.</li><li><b>George Smith</b>, 1840–1876. Lector del diluvio.</li></ul>
+</section>
+<section class="hoja" data-blk="IV. Lo que hizo">
+<span class="hb">IV. Lo que hizo</span>
+<h2 id="4-1-lo-que-le-atribuia-la-tradicion">4.1 Lo que le atribuía la tradición</h2>
+<p><b>En pocas palabras.</b> Una muralla, un viaje a por madera y poco más que se pueda tocar.</p>
+<table class="sm-tab"><thead><tr><th>Obra o hazaña</th><th>Qué se puede decir</th></tr></thead><tbody><tr><td>La muralla de Uruk</td><td>Existe, y es de hacia el 2900 a. C. No hay prueba de quién la hizo</td></tr><tr><td>Un edificio en Nippur</td><td>Lo cuenta el texto del Tummal, escrito muchos siglos después</td></tr><tr><td>Traer cedros</td><td>Las expediciones a por madera fueron reales</td></tr><tr><td>Restablecer los ritos de antes del diluvio</td><td>Es leyenda</td></tr></tbody></table>
+<h2 id="4-2-los-cinco-poemas-sumerios">4.2 Los cinco poemas sumerios</h2>
+<p><b>En pocas palabras.</b> Cinco cuentos independientes, sin un principio y un final comunes.</p>
+<ul><li><b>Gilgamesh y Aga.</b> La guerra con Kish.</li><li><b>Gilgamesh y Huwawa.</b> El bosque. Hay dos versiones.</li><li><b>Gilgamesh y el Toro del Cielo.</b> El enfado de Inanna.</li><li><b>Gilgamesh, Enkidu y el mundo de los muertos.</b> El árbol, el juguete y la sombra.</li><li><b>La muerte de Gilgamesh.</b> El sueño y la tumba bajo el río.</li></ul>
+<h2 id="4-3-las-versiones-de-la-epopeya">4.3 Las versiones de la epopeya</h2>
+<p><b>En pocas palabras.</b> No hay un original. Hay una historia que se fue reescribiendo durante más de mil años.</p>
+<table class="sm-tab"><thead><tr><th>Versión</th><th>Cómo es</th></tr></thead><tbody><tr><td>Antigua, c. 1800 a. C.</td><td>Más directa. Conserva el consejo de la tabernera. Quedan pocas tablillas</td></tr><tr><td>Clásica, finales del II milenio</td><td>En once tablillas, más una añadida. Se conservan unos dos tercios</td></tr><tr><td>Traducciones</td><td>Al hitita y al hurrita, en la actual Turquía</td></tr></tbody></table>
+<p>En este documento se cuentan juntas la antigua y la clásica, porque así se entiende mejor. Donde la diferencia importa, se dice.</p>
+<h2 id="4-4-la-guerra-con-kish-historia">4.4 La guerra con Kish, ¿historia?</h2>
+<p><b>En pocas palabras.</b> Es la única aventura sin dioses ni monstruos, y por eso se ha buscado historia en ella.</p>
+<p>Aga era hijo de Mebaragesi, y Mebaragesi existió: hay un trozo de vaso con su nombre. Pero un himno de Shulgi dice que Gilgamesh venció al propio Mebaragesi, no a su hijo. No todos contaban la guerra igual. Más sobre ella en <a href="#doc-guerra-entre-kish-y-uruk">Guerra entre Kish y Uruk</a>.</p>
+<h2 id="4-5-como-era">4.5 Cómo era</h2>
+<p><b>En pocas palabras.</b> Un héroe con muchos defectos.</p>
+<p>Lo sorprendente es que no empieza siendo admirable. Es fuerte, guapo y un abusón. Miente a Huwawa. Insulta a una diosa. Se duerme cuando no debe. Pierde lo que ha ido a buscar por darse un baño.</p>
+<p><b>Aprende tarde,</b> y a base de perder. Los poemas sumerios celebran su astucia y su fama. La epopeya lo convierte en alguien que fracasa y vuelve a casa.</p>
+</section>
+<section class="hoja" data-blk="V. El final y lo que queda">
+<span class="hb">V. El final y lo que queda</span>
+<h2 id="5-1-lo-que-dejo">5.1 Lo que dejó</h2>
+<p><b>En pocas palabras.</b> Un cargo entre los muertos y una pregunta entre los vivos.</p>
+<p>En oraciones y rituales aparece como juez del mundo de abajo. Tiene su lógica. El que no pudo escapar de la muerte acabó mandando en ella.</p>
+<p>Su historia se lee hoy en casi todas las lenguas. Ha inspirado óperas, novelas y cómics. También sigue teniendo problemas con la ley: un trozo con uno de sus sueños salió ilegalmente de Irak y acabó, con papeles falsos, en un museo de Washington. Estados Unidos lo confiscó y lo devolvió en 2021.</p>
+<h2 id="5-2-mito-y-realidad">5.2 Mito y realidad</h2>
+<p><b>En pocas palabras.</b> Pudo existir. Lo demás es literatura.</p>
+<div class="box"><h4>Se discute: ¿hubo un rey llamado Gilgamesh?</h4>
+<p><b>A favor.</b> La tradición lo sitúa siempre en Uruk y junto a otros reyes, y uno de ellos, Mebaragesi, está comprobado.</p>
+<p><b>En contra.</b> No hay ningún objeto suyo. Que el padre de su enemigo existiera no demuestra que él también.</p>
+<p><b>Una opinión de peso.</b> Andrew George, editor de la epopeya, cree probable que hubiera un rey con ese nombre, pero avisa de que es inútil buscar en la historia al héroe del poema.</p>
+</div>
+<ul><li><b>«La Biblia copió su diluvio.»</b> Los dos relatos están emparentados y el mesopotámico es anterior. Cómo pasó de uno a otro se discute.</li><li><b>«Es la primera obra literaria.»</b> Hay himnos y consejos sumerios más antiguos.</li><li><b>«Han encontrado su tumba.»</b> En 2003, un equipo alemán que estudiaba Uruk detectó una estructura en el antiguo cauce del Éufrates, y se habló de ella. No se ha excavado ni probado nada.</li><li><b>«El hombre que sujeta un león es él.»</b> Muchos museos lo llamaron así. Casi ninguna de esas figuras lleva su nombre.</li></ul>
+<h2 id="5-3-como-lo-sabemos">5.3 Cómo lo sabemos</h2>
+<p><b>En pocas palabras.</b> Por listas, poemas y copias escolares. Ninguna es de su tiempo.</p>
+<table class="sm-tab"><thead><tr><th>Fuente</th><th>Qué dice</th></tr></thead><tbody><tr><td>Listas de dioses, c. 2600 – 2500 a. C.</td><td>Su nombre está entre los seres divinos</td></tr><tr><td>Lista real sumeria, c. 2100 – 1800 a. C.</td><td>Rey de Uruk durante 126 años</td></tr><tr><td>Texto del Tummal, c. 1950 a. C. o después</td><td>Construyó en Nippur</td></tr><tr><td>Poemas sumerios, copias de c. 1800 a. C.</td><td>Cinco aventuras sueltas</td></tr><tr><td>Epopeya, desde c. 1800 a. C.</td><td>La historia completa</td></tr></tbody></table>
+<p>De todo eso sale este balance:</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que hacia el 2500 a. C. ya se le daba trato divino</td><td>Que fue un rey real</td><td>Cuándo reinó</td></tr><tr><td>Que los reyes de Uruk y de Ur lo usaron como modelo</td><td>Que los poemas se fijaron en la corte de Ur</td><td>Qué hizo de verdad</td></tr><tr><td>Que su historia se copió durante más de mil años</td><td>Que tuvo que ver con la muralla</td><td>Qué dice cerca de un tercio de la epopeya</td></tr></tbody></table>
+<h2 id="5-4-donde-verlo-hoy">5.4 Dónde verlo hoy</h2>
+<ul><li><b>Museo Británico, Londres.</b> La tablilla del diluvio.</li><li><b>Museo de Suleimaniya, Irak.</b> La tablilla del bosque publicada en 2014.</li><li><b>Warka, Irak.</b> Los restos de Uruk y de su muralla.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Acadio:</b> lengua de Babilonia y Asiria, sin parentesco con el sumerio.</li><li><b>Anzu:</b> pájaro gigante con cabeza de león.</li><li><b>Epopeya:</b> poema largo sobre las hazañas de un héroe.</li><li><b>Kulaba:</b> uno de los dos barrios antiguos de Uruk.</li><li><b>Lista real sumeria:</b> texto que ordena a los reyes por ciudades y mezcla historia y leyenda.</li><li><b>Tummal:</b> santuario cercano a Nippur, y texto que enumera a los reyes que lo cuidaron.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-sumer">Civilización sumeria</a> · <a href="#doc-uruk">Uruk</a> · <a href="#doc-lugalbanda">Lugalbanda</a> · <a href="#doc-enmerkar">Enmerkar</a> · <a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a> · <a href="#doc-primera-dinastia-de-uruk">Primera dinastía de Uruk</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Gilgamesh y Aga</i> (1.8.1.1), <i>Gilgamesh y el Toro del Cielo</i> (1.8.1.2), <i>La muerte de Gilgamesh</i> (1.8.1.3), <i>Gilgamesh, Enkidu y el mundo de los muertos</i> (1.8.1.4), <i>Gilgamesh y Huwawa</i> (1.8.1.5), <i>Lista real sumeria</i> (2.1.1) y <i>Texto del Tummal</i> (2.1.3). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés: «Gilgamesh», «Epic of Gilgamesh», «Enmebaragesi» y «George Smith (Assyriologist)».</li><li>BBC News, «Gilgamesh tomb believed found», 29 de abril de 2003.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>George, A. R. <i>The Babylonian Gilgamesh Epic</i>. Oxford University Press, 2003.</li><li>Dalley, S. <i>Myths from Mesopotamia</i>. Oxford University Press, 1989.</li><li>Al-Rawi, F. N. H. y George, A. R. «Back to the Cedar Forest». <i>Journal of Cuneiform Studies</i> 66, 2014.</li></ul>
+</section>

@@ -1,0 +1,170 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Todo cabía en una habitación de menos de tres metros de lado. Alguien la levantó sobre arena limpia, con ladrillos hechos a mano. Cuando se estropeó, no se fueron a otra parte: la rellenaron y construyeron otra encima. Y otra. Y otra, durante dos mil años.</p>
+<p>Para entenderlo basta con cuatro ideas:</p>
+<ul><li><b>Dónde.</b> En <b><a href="#doc-eridu">Eridu</a></b>, hoy una colina del desierto en el extremo sur de Irak. Entonces, un lugar entre lagunas.</li><li><b>Cuándo.</b> Hacia el 5400 a. C. Faltaban dos mil años para la escritura y casi tres mil para las pirámides.</li><li><b>Qué pasó.</b> Unas familias se instalaron allí, hicieron un pequeño edificio distinto de sus casas y sus descendientes lo rehicieron siempre en el mismo punto.</li><li><b>Por qué importa.</b> Porque para los sumerios aquella fue la primera ciudad del mundo, y porque se puede ver, capa a capa, cómo un cuarto se convierte en un gran santuario.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Fecha</dt><dd>c. 5400 a. C.; fechas aproximadas y en revisión</dd><dt>Lugar</dt><dd>Tell Abu Shahrain, Irak</dd><dt>Protagonistas</dt><dd>Comunidades de la cultura de El Obeid</dd><dt>Resultado</dt><dd>Un asentamiento estable y un edificio renovado durante milenios</dd><dt>Excavadores</dt><dd>Fuad Safar y Seton Lloyd, 1946 – 1949</dd><dt>En la tradición</dt><dd>Primera ciudad a la que bajó la realeza</dd><dt>Documentos escritos</dt><dd>Ninguno de la época</dd></dl></div>
+<p class="nota">Aquí se cuenta solo el nacimiento de la ciudad. Su historia completa, hasta el abandono, está en <a href="#doc-eridu">Eridu</a>.</p>
+<h3 id="paso-a-paso">Paso a paso</h3>
+<ol class="lt"><li><b>c. 5400 a. C.</b>Primeros muros sobre arena.</li><li><b>c. 5300 – 5000 a. C.</b>Habitación cuadrada de unos 2,8 metros (nivel XVII).</li><li><b>c. 5000 – 4500 a. C.</b>Edificio de unos 7 por 8 metros (nivel XV).</li><li><b>c. 4500 – 4000 a. C.</b>Primera plataforma (nivel XI); edificio de 18 por 11 metros (nivel VIII).</li><li><b>c. 4000 – 3800 a. C.</b>Edificio de unos 22 por 9 metros (nivel VI).</li><li><b>c. 3800 – 3200 a. C.</b>Solo quedan las grandes terrazas de los niveles V a I.</li><li><b>1946 – 1949</b>Se descubre toda la serie, de arriba abajo.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Nadie fundó Eridu en un día. No hubo un rey que clavara una estaca, ni una fecha que celebrar. Así nacen casi todas las cosas grandes, sin que nadie se entere.</p>
+<p>Lo extraordinario es que aquí <b>se puede ver</b>. Los edificios se quedaron unos dentro de otros, como capas de una cebolla. Quien excava hacia abajo va hacia atrás en el tiempo. En el fondo está el comienzo, y es diminuto.</p>
+<p>Antes que murallas, palacios o reyes, las ciudades del sur tuvieron eso: un sitio al que muchos sentían que pertenecían.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia del nacimiento de Eridu contada entera y en orden. Ocurrió en la prehistoria: no hay nombres, ni frases, ni reyes. Solo muros, cacharros, huesos y espinas. Lo que los sumerios contaban de su primera ciudad lo escribieron tres mil años después, y aparece en su sitio.</p>
+<h3 id="un-pais-que-estaba-casi-vacio">Un país que estaba casi vacío</h3>
+<p>Hace unos ocho mil años, los campesinos de Mesopotamia vivían en el norte. Allí llovía lo suficiente para que el trigo creciera solo.</p>
+<p>El sur era otra cosa. Una llanura sin piedras, sin lluvia y sin apenas árboles. Cualquier agricultor sensato habría dado media vuelta.</p>
+<p>Pero había agua, mucha, traída por los ríos. Había peces, tortugas, patos, cañas más altas que una persona. Y el barro que dejaban las crecidas era de los suelos más fértiles que existen. Era un país con todo, salvo instrucciones.</p>
+<figure class="ia" id="sumer-01" data-diseno="08 A · Paisajes · natural" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Marismas de la Baja Mesopotamia"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-01-1600.webp" srcset="img/civ/sumer/sumer-01-640.webp 640w, img/civ/sumer/sumer-01-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Marismas de la Baja Mesopotamia. Las marismas y los campos de la Baja Mesopotamia, entre el Tigris y el Éufrates."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Marismas de la Baja Mesopotamia"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-01-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Marismas de la Baja Mesopotamia</b>. Las marismas y los campos de la Baja Mesopotamia, entre el Tigris y el Éufrates.<span class="ia-fu">Fuentes: Adams, R. McC., Heartland of Cities (1981); estudios geoarqueológicos de la Baja Mesopotamia.</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="la-hondonada-de-las-aguas">La hondonada de las aguas</h3>
+<p>Un brazo del Éufrates iba a morir a una hondonada, cerca del golfo Pérsico. Allí el agua dulce se quedaba en lagunas. Más allá empezaba el agua salada, y por el otro lado, los pastos secos.</p>
+<p>En un paseo se podía pescar, segar cañas, sembrar y llevar las cabras a comer. Se cree que por eso se juntaron allí gentes que vivían de maneras distintas. Es una idea razonable. No se puede probar.</p>
+<p>En medio había una duna, un poco más alta que lo demás. En una tierra que se inunda, un metro de altura es una casa segura.</p>
+<h3 id="los-que-llegaron">Los que llegaron</h3>
+<p>Hacia el 5400 a. C., unas familias se instalaron en la duna. Debajo de sus primeros muros no hay nada, solo arena limpia.</p>
+<p>No sabemos de dónde venían. Pudieron bajar del norte. Pudieron vivir ya en las marismas, y quizá sus aldeas anteriores sigan enterradas bajo metros de barro. <b>Eridu es el principio que conocemos, no necesariamente el primero.</b></p>
+<p>Tampoco sabemos si eran sumerios. Los llamamos gente de <b>El Obeid</b>, por una colina cercana donde se encontraron por primera vez sus cacharros. Ellos se llamarían de otra forma.</p>
+<h3 id="todo-de-barro">Todo de barro</h3>
+<p>No tenían piedra. No tenían metal. Hicieron el mundo de barro.</p>
+<p>De barro y paja eran las paredes. De barro, las jarras, pintadas con rayas y dibujos oscuros, algunas muy bonitas. De barro cocido eran hasta las hoces con que segaban, duras como un plato y con el filo de un cuchillo malo. Se rompían enseguida. Hacer otra costaba un rato.</p>
+<p>Llevaron el agua a los campos con zanjas. Una zanja no la cava una familia sola. Hay que ponerse de acuerdo en quién cava, quién riega primero y quién la limpia. Puede que las ciudades empezaran exactamente ahí, en una discusión sobre una zanja.</p>
+<h3 id="un-cuarto-demasiado-pequeno">Un cuarto demasiado pequeño</h3>
+<p>Los primeros muros, en lo más hondo, están muy estropeados. Poco después aparece ya entero un cuarto cuadrado, de 2,8 metros de lado.</p>
+<p>Tenía un hueco en la pared del fondo y un pequeño bloque de barro en medio, con señales de fuego. No servía para dormir, ni para guardar la cosecha. No era una casa.</p>
+<p>Se cree que era un lugar para los dioses, o para uno. Si es así, es la capilla más antigua del sur de Mesopotamia. Cabían cuatro o cinco personas, de pie y sin moverse mucho.</p>
+<h3 id="la-primera-vez-que-lo-rehicieron">La primera vez que lo rehicieron</h3>
+<p>El adobe dura poco. Unas decenas de inviernos, y empieza a deshacerse.</p>
+<p>Cuando aquel cuarto ya no se sostenía, los vecinos tenían toda la llanura para hacer otro. Lo hicieron en el mismo sitio. Rellenaron el viejo, aplanaron encima y levantaron uno nuevo, un poco más grande: tres metros y medio.</p>
+<p>Fue una decisión pequeña. Puede que la más importante de esta historia. Con ella, el lugar empezó a valer más que el edificio.</p>
+<h3 id="generacion-tras-generacion">Generación tras generación</h3>
+<p>Y siguieron. El cuarto pasó a tener siete metros, y luego más. Los albañiles del quinto edificio eran los tataranietos de los tataranietos de los del primero.</p>
+<p>Nadie había escrito nada. Nadie podía saber cuántos había debajo. Pero alguien le había dicho a alguien, que se lo había dicho a alguien, que era allí. Dieciocho veces, durante dos mil años.</p>
+<p>Para hacerse una idea, es como si hoy siguiéramos arreglando un edificio de tiempos de los romanos, sin haber tenido nunca un papel que dijera por qué.</p>
+<figure class="ia" id="sumer-04" data-diseno="08 C · Paisajes · habitado" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-04-1600.webp" srcset="img/civ/sumer/sumer-04-640.webp 640w, img/civ/sumer/sumer-04-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.). Una aldea de la época de El Obeid junto a las marismas de Eridu, mil años antes de las primeras ciudades."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-04-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Una aldea de la época de El Obeid (Eridu, c. 5000 a. C.)</b>. Una aldea de la época de El Obeid junto a las marismas de Eridu, mil años antes de las primeras ciudades.<span class="ia-fu">Fuentes: Excavaciones de Eridu (Safar, Mustafa y Lloyd, 1981) y Tell el-Oueili.</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="el-suelo-que-subia">El suelo que subía</h3>
+<p>Los restos se amontonaban, y cada edificio quedaba un poco más alto que el anterior. Al principio fue sin querer.</p>
+<p>Hacia el 4500 a. C. dejó de serlo. Construyeron una <b>plataforma</b> y pusieron el edificio encima, con una rampa para subir. Ya se veía desde lejos. Había que levantar la cabeza.</p>
+<p>Es una de esas ideas que no se han ido nunca. Lo sagrado, y también el que manda, se pone en alto. Se cree que de aquellas plataformas nacieron, dos mil años después, los <b><a href="#doc-templos-y-zigurats-mesopotamicos">zigurats</a></b>.</p>
+<h3 id="una-sala-larga-y-sombras-en-la-pared">Una sala larga y sombras en la pared</h3>
+<p>Hacia el 4000 a. C. el edificio medía veintidós metros por nueve. Una sala alargada en el centro, y habitaciones a los dos lados.</p>
+<p>Por fuera, los muros hacían entrantes y salientes. No servían para sostener nada importante. Servían para que el sol dibujara rayas de sombra. En un país donde todo es del mismo color marrón, la luz era la única pintura gratis.</p>
+<p>Ese plano y ese truco los repetirían los templos sumerios durante tres mil años. Alguien, en aquel pueblo de pescadores, había inventado el aspecto que debía tener la casa de un dios.</p>
+<h3 id="las-espinas">Las espinas</h3>
+<p>Sobre una de las plataformas de dentro quedaban ceniza y espinas de pescado. Muchas. Hay suelos cubiertos.</p>
+<p>Alguien había quemado allí peces, o se los había comido, o las dos cosas. Los que las encontraron pensaron en ofrendas para <b><a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a></b>, el dios del agua dulce, que siglos después sería el señor de Eridu. Otros piensan en banquetes de los hombres importantes del pueblo.</p>
+<p>Es una de las cosas más vivas que se han encontrado en el yacimiento. Seis mil años después, sabemos qué había de comer.</p>
+<figure class="ia" id="sumer-58" style="--ar:1.5000"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: El gran edificio de Eridu al final de El Obeid"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-58-1600.webp" srcset="img/civ/sumer/sumer-58-640.webp 640w, img/civ/sumer/sumer-58-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="1920" height="1280" loading="lazy" decoding="async" alt="El gran edificio de Eridu al final de El Obeid. El edificio de los niveles VII y VI de Eridu, hacia el 4000 a. C."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="El gran edificio de Eridu al final de El Obeid"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-58-2048.webp" width="1920" height="1280" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>El gran edificio de Eridu al final de El Obeid</b>. El edificio de los niveles VII y VI de Eridu, hacia el 4000 a. C.<span class="ia-fu">Fuentes: Safar, Mustafa y Lloyd, Eridu (1981), citado a través de otros estudios; Quenet y otros, «Archaeological Mission at Eridu: The 2022 Campaign» (Iraq 87, 2025).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="mil-tumbas">Mil tumbas</h3>
+<p>Alrededor del edificio había crecido un pueblo grande, y a su lado, un cementerio. Se calcula que tuvo unas mil tumbas.</p>
+<p>Eran cajas de adobe. En cada una había una persona, o una familia que se iba reuniendo. Les ponían un plato, una copa y una jarra, como si fueran a cenar. A un adolescente lo enterraron con su perro, y al perro le dejaron un hueso.</p>
+<p>Ninguna tumba es mucho más rica que las demás. Tenían un edificio enorme en común y nadie enterrado con tesoros. Parece que lo grande, allí, era de todos. Es lo que se cree, porque nadie nos lo dejó dicho.</p>
+<h3 id="el-final-del-principio">El final del principio</h3>
+<p>Después del 3800 a. C., en la época en que <a href="#doc-uruk">Uruk</a> se convertía en la mayor ciudad del mundo, la vieja plataforma se amplió una y otra vez hasta ser una <b>terraza</b> inmensa. Todos los edificios anteriores quedaron dentro.</p>
+<p>El primer cuarto estaba allí, en el fondo, a oscuras, relleno de arena. Nadie sabía ya que existía.</p>
+<p>Hacia el 2100 a. C., el rey <a href="#doc-ur-nammu">Ur-Nammu</a> puso un zigurat encima de todo. Tampoco él lo sabía.</p>
+<h3 id="lo-que-recordaban">Lo que recordaban</h3>
+<p>¿Lo habían olvidado del todo? No exactamente.</p>
+<p>Los sumerios escribieron que cuando la realeza bajó del cielo, estuvo en Eridu. Allí empieza su <b>Lista real</b>, con un rey llamado <b>Alulim</b> que reinó 28.800 años. En otro relato, muy roto, los dioses fundan las ciudades y las reparten. La primera, Eridu, es para Nudimmud, otro nombre de Enki. Y un texto posterior, de Babilonia, cuenta que al principio todo era mar, y que entonces se hizo Eridu.</p>
+<p>Nadie había cavado para comprobarlo. Pero sabían, sin saber por qué, que nada en su país era más viejo. Acertaron bastante.</p>
+<h3 id="de-arriba-abajo">De arriba abajo</h3>
+<p>En 1946, el arqueólogo iraquí <b>Fuad Safar</b>, con el británico <b>Seton Lloyd</b>, abrió un hoyo junto a las ruinas del zigurat.</p>
+<p>Encontraron un templo. Debajo había otro. Y debajo, otro más pequeño. Tuvieron que ir desmontando cada uno, después de dibujarlo, para ver el siguiente. Numeraron los niveles desde arriba, y por eso los números más altos son los más antiguos.</p>
+<p>Al fondo apareció el cuarto de 2,8 metros. Quitaron sus ladrillos. Debajo ya solo había arena limpia, la misma que pisaron los primeros que llegaron.</p>
+</section>
+<section class="hoja" data-blk="III. Entender lo que pasó">
+<span class="hb">III. Entender lo que pasó</span>
+<h2 id="3-1-los-edificios-uno-por-uno">3.1 Los edificios, uno por uno</h2>
+<p><b>En pocas palabras.</b> De una habitación en la que apenas se cabe a una sala de más de veinte metros.</p>
+<table class="sm-tab"><thead><tr><th>Nivel</th><th>Fecha aproximada</th><th>Tamaño</th></tr></thead><tbody><tr><td>XVII</td><td>5300 – 5000 a. C.</td><td>2,8 × 2,8 m</td></tr><tr><td>XVI</td><td>5300 – 4500 a. C.</td><td>3,5 × 3,5 m</td></tr><tr><td>XV</td><td>5000 – 4500 a. C.</td><td>7,3 × 8,4 m</td></tr><tr><td>XI</td><td>4500 – 4000 a. C.</td><td>4,5 × 12,6 m</td></tr><tr><td>VIII</td><td>4500 – 4000 a. C.</td><td>18 × 11 m</td></tr><tr><td>VI</td><td>4000 – 3800 a. C.</td><td>22 × 9 m</td></tr></tbody></table>
+<p class="nota">Los niveles más bajos, XIX y XVIII, apenas conservan restos de muros. Cada nivel es una capa con los restos de una época.</p>
+<h2 id="3-2-eran-templos">3.2 ¿Eran templos?</h2>
+<p><b>En pocas palabras.</b> Lo más repetido es que sí. No todos lo creen.</p>
+<div class="box"><h4>Se discute</h4>
+<p><b>Safar y Lloyd</b> creyeron que sí. Vieron altares, mesas de ofrendas y una tradición que lleva hasta el templo de Enki.</p>
+<p><b>Olivier Aurenche y Jean-Daniel Forest</b> propusieron otra cosa: la plataforma sería una mesa donde se reunían los notables, y las espinas, los restos de sus comidas. Jean-Louis Huot habló de casas de huéspedes o de reunión.</p>
+<p><b>Marcella Frangipane</b> recuerda que los objetos de culto pudieron ser de materiales que no se conservan.</p>
+<p><b>Lo que no se discute</b> es que era un edificio especial, mantenido por la comunidad en el mismo lugar durante siglos.</p>
+</div>
+<h2 id="3-3-quien-participo">3.3 Quién participó</h2>
+<p><b>En pocas palabras.</b> Unas cien generaciones sin nombre.</p>
+<p>Pescaban, criaban animales y cultivaban cebada. No conocemos a ningún jefe, ni sabemos si los había. Mantener un lugar tanto tiempo, sin escritura ni reyes conocidos, exige acuerdos, y alguien que los recuerde.</p>
+</section>
+<section class="hoja" data-blk="IV. Las consecuencias">
+<span class="hb">IV. Las consecuencias</span>
+<h2 id="4-1-que-cambio">4.1 Qué cambió</h2>
+<p><b>En pocas palabras.</b> El sur se llenó de ciudades con un santuario en el centro.</p>
+<table class="sm-tab"><thead><tr><th>En qué</th><th>Qué pasó</th></tr></thead><tbody><tr><td>La arquitectura</td><td>La plataforma y la planta de sala larga pasaron a los templos de Uruk</td></tr><tr><td>La vida en común</td><td>Un edificio de todos fue el centro del poblado</td></tr><tr><td>La religión</td><td>El lugar quedó unido a Enki, el dios del agua dulce</td></tr><tr><td>La tradición</td><td>Eridu fue para siempre la primera ciudad</td></tr></tbody></table>
+<h2 id="4-2-mito-y-realidad">4.2 Mito y realidad</h2>
+<ul><li><b>«Eridu nació ya como ciudad.»</b> Fue aldea durante mucho tiempo. La vida urbana llegó después.</li><li><b>«Hay un templo dentro de otro desde el primer día.»</b> Hay edificios superpuestos. Que los más antiguos fueran templos es una interpretación.</li><li><b>«Es la ciudad más antigua del mundo.»</b> Lo era para los sumerios. Fuera de su país hay poblados mucho más antiguos, como Jericó.</li><li><b>«Las fechas son seguras.»</b> Dependen de la cerámica y de pocas dataciones. El equipo que excava desde 2022 está revisando también los niveles altos.</li></ul>
+</section>
+<section class="hoja" data-blk="V. Cómo lo sabemos">
+<span class="hb">V. Cómo lo sabemos</span>
+<h2 id="5-1-las-pistas">5.1 Las pistas</h2>
+<p><b>En pocas palabras.</b> Un solo hoyo muy profundo, hecho hace casi ochenta años.</p>
+<p>Casi todo procede del sondeo de Safar y Lloyd junto al zigurat. Fuera de él, del poblado más antiguo se conoce muy poco. Los resultados completos se publicaron en 1981. Desde 2019, equipos internacionales trabajan otra vez en el lugar con Irak.</p>
+<h2 id="5-2-lo-seguro-y-lo-dudoso">5.2 Lo seguro y lo dudoso</h2>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que los primeros muros están sobre arena limpia</td><td>Que el primer cuarto era un lugar de culto</td><td>De dónde venían aquellas familias</td></tr><tr><td>Que se construyó una y otra vez en el mismo punto</td><td>Que las espinas son ofrendas</td><td>Qué lengua hablaban</td></tr><tr><td>Que el edificio creció y se elevó</td><td>Que de ahí vienen los zigurats</td><td>Si hubo poblados anteriores en la zona</td></tr></tbody></table>
+<h2 id="5-3-donde-verlo-hoy">5.3 Dónde verlo hoy</h2>
+<ul><li><b>Tell Abu Shahrain, Irak.</b> El montículo. El sondeo profundo no está a la vista.</li><li><b>Museo de Irak, Bagdad.</b> Cerámica y objetos de los niveles de El Obeid.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Adobe:</b> ladrillo de barro y paja secado al sol.</li><li><b>El Obeid:</b> cultura del sur de Mesopotamia, c. 6500 – 4000 a. C.</li><li><b>Nivel:</b> capa con los restos de una época. Los números más altos son los más antiguos.</li><li><b>Planta tripartita:</b> un espacio central largo con habitaciones a ambos lados.</li><li><b>Zigurat:</b> torre escalonada con un templo en lo alto.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-eridu">Eridu</a> · <a href="#doc-primeros-templos-de-eridu">Primeros templos de Eridu</a> · <a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a> · <a href="#doc-uruk">Uruk</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Aytan, O. A. «Evaluation of the Use of Tripartite Buildings Built in the Ubaid Culture» (en turco). <i>OANNES</i> 6/1, 2024, con las propuestas de Aurenche, Forest, Huot y Frangipane.</li><li>Quenet, P. et al. «Archaeological Mission at Eridu: The 2022 Campaign». <i>Iraq</i> 87, 2025.</li><li><i>El relato del Diluvio</i> (1.7.4) y <i>Lista real sumeria</i> (2.1.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés, «Eridu», para las medidas y fechas de cada nivel.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Safar, F., Mustafa, M. A. y Lloyd, S. <i>Eridu</i>. Bagdad, 1981.</li></ul>
+</section>

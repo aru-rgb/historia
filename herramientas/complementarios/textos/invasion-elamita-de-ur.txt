@@ -1,9 +1,15 @@
-resumen: El ataque del 2004 a. C.: quiénes eran Elam y Shimashki y qué hicieron en la capital sumeria.
+resumen: El ataque del 2004 a. C. que acabó con el último reino sumerio, contado desde los dos lados de la montaña: quiénes eran los que bajaron, por qué lo hicieron y qué pasó después.
 relacionados: sumer ur ibbi-sin kindattu caida-de-ur captura-de-ibbi-sin ishbi-erra lamento-por-sumer-y-ur lamento-por-la-destruccion-de-ur iii-dinastia-de-ur
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Durante años, los ejércitos de Ur habían subido a las montañas de Irán a buscar plata, ganado y prisioneros. En el 2004 a. C., el camino se recorrió al revés.
+Para entenderlo basta con cuatro ideas:
+- **Dónde.** En **[Ur](ur)**, la capital del último reino sumerio, en el sur del actual Irak.
+- **Cuándo.** En el 2004 a. C., según la cronología más usada.
+- **Quiénes.** Ejércitos de **Elam** y de **Shimashki**, dos conjuntos de países del actual Irán.
+- **Qué pasó.** Tomaron la ciudad, saquearon sus templos, se llevaron preso al rey y dejaron soldados dentro durante años.
+### Ficha rápida
 : Fecha = 2004 a. C., según la cronología media
 : Lugar = Ur
 : Atacantes = Shimashki y Elam, con otras gentes de los Zagros
@@ -12,72 +18,151 @@ relacionados: sumer ur ibbi-sin kindattu caida-de-ur captura-de-ibbi-sin ishbi-e
 : Resultado = Ciudad saqueada, rey prisionero, guarnición extranjera
 : Bajas = Desconocidas
 : Fuentes principales = Lamentos sumerios, himnos y nombres de año
-## En pocas palabras
-Ur llevaba años perdiendo provincias y pasando hambre. Una coalición llegada de las tierras altas de Irán entró en la ciudad, saqueó los templos y se llevó al rey. Dejó una guarnición que tardó varios años en marcharse. No era una horda sin nombre: eran estados con los que Ur había luchado, comerciado y casado a sus hijas.
-!nota Este documento cuenta el ataque. Las causas largas, como el hambre, la pérdida de las provincias y la rebelión de Isin, están en [Caída de Ur](caida-de-ur).
-## Línea del tiempo
+!nota Este documento cuenta el ataque y a los atacantes. El hundimiento del reino, con el hambre, la pérdida de las provincias y la rebelión de Isin, está en [Caída de Ur](caida-de-ur).
+!fig sumer-mapa-ur3
+### Paso a paso
+> Reinado de Shulgi = Bodas, embajadas y guerras en las montañas.
 > Reinado de Shu-Sin = Ur derrota a Zabshali y a otros países de Shimashki.
 > Años 2 – 3 de Ibbi-Sin = Ur pierde Susa.
 > Años 9 y 14 de Ibbi-Sin = Campañas a Huhnuri y Susa.
 > 2004 a. C. = Toma de Ur.
 > En los años siguientes = Una guarnición ocupa la ciudad.
 > Década de 1990 a. C. = Ishbi-Erra de Isin la expulsa.
-# Antes
-## Los dos lados de la montaña
-Elam era la región de Susa y de Anshan, con una historia tan antigua como la de Sumer. Shimashki era un conjunto de países más al norte y al este. Ur dominó Susa durante décadas y trató al resto con regalos, bodas y campañas.
-!fig sumer-mapa-ur3
-Piotr Michalowski propone que esa presión acabó uniendo a pueblos hasta entonces divididos. Es una interpretación, pero encaja con lo que ocurrió: los herederos de los vencidos llegaron a Ur.
-# Protagonistas
-## Tres hombres y una ciudad
-- **[Ibbi-Sin](ibbi-sin).** Rey desde hacía veinticuatro años, con poco más que la capital.
-- **[Kindattu](kindattu).** Sexto rey en la lista de soberanos de Shimashki. Un himno de Isin lo nombra como enemigo.
-- **[Ishbi-Erra](ishbi-erra).** Rey de Isin. No consta que ayudara a Ur. Más tarde expulsó a los ocupantes.
+## 1.2 Por qué importa
+Esta historia se ha contado casi siempre desde dentro de la muralla. Bárbaros que bajan, ciudad que llora.
+Los que bajaban tenían ciudades, templos, escritura y muy buena memoria. **Llevaban un siglo recibiendo a los ejércitos de Ur en su casa.** Contar la invasión desde los dos lados no quita dolor a los que murieron. Ayuda a entender que las guerras rara vez empiezan el día en que las vemos.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia del ataque contada entera y en orden, y empieza cien años antes, en las montañas. Las campañas de Ur se conocen por documentos de la época. La toma de la ciudad, sobre todo por poemas escritos después, y se avisa cuando son ellos los que hablan.
+### Los dos lados de la montaña
+Al este de la llanura sumeria se levantan los montes **Zagros**. Al otro lado empieza otro mundo, de valles altos, inviernos fríos y mucho metal.
+Allí estaba **[Elam](elam)**, con dos centros: **Susa**, a pocos días de camino de Sumer, y **Anshan**, mucho más arriba, en la región del actual Fars. Era una tierra tan antigua como la sumeria. Más al norte y al este había una serie de países que los sumerios llamaban **Shimashki**.
+La llanura tenía grano, telas y gente. La montaña tenía plata, cobre, piedra, madera y rebaños. Estaban condenadas a tratarse. Unas veces con caravanas y otras con lanzas.
+### Cien años de visitas
+Desde el 2100 a. C., los reyes de la [tercera dinastía de Ur](iii-dinastia-de-ur) subieron casi cada año.
+**[Shulgi](shulgi)** hizo de Susa una provincia suya. A Simurrum, una ciudad de los Zagros, la destruyeron nueve veces, y ya se sabe que una ciudad que hay que destruir nueve veces es que no se deja. A los países que no se podían conquistar les cobraba en ganado.
+Por aquellos caminos bajaban ovejas, bueyes, plata y personas. En Ur se apuntaba todo.
+### Las hijas en la montaña
+Había otra manera de tenerlos cerca. Los reyes de Ur casaban a sus hijas con los príncipes de Irán.
+A una la enviaron a **Anshan**. Cuatro años después, su padre arrasó la ciudad. Otras fueron a Zabshali, a Marhashi. Viajaban semanas, con su séquito y sus regalos, a vivir entre gente que hablaba otra lengua.
+Servían para hacer la paz. Cuando la paz se rompía, estaban en el lado malo.
+### Los que quedaron ciegos
+El cuarto rey, **[Shu-Sin](shu-sin)**, hizo la campaña que nadie olvidó.
+Fue contra **Zabshali** y otros países de Shimashki. Lo contó él mismo, y no le daba vergüenza. A los hombres jóvenes los dejó ciegos y los puso a trabajar en los huertos de los templos. A las mujeres las entregó a los talleres de tejer. El oro, la plata y el cobre los convirtió en regalos para los dioses.
+El especialista **Piotr Michalowski** cree que esa presión acabó uniendo a pueblos que hasta entonces andaban divididos. Es una interpretación. Pero encaja muy bien con lo que ocurrió después.
+### Un rey en Shimashki
+En algún momento de aquellos años, los países de las tierras altas empezaron a tener reyes fuertes.
+Una lista muy posterior, encontrada en Susa, pone en fila a doce soberanos de Shimashki. El sexto se llama **[Kindattu](kindattu)**. De él sabemos muy poco. Lo que sabemos es que reinaba cuando cayó Ur, y que un himno de la época lo señala como enemigo.
+Mientras Ur se iba quedando sola, alguien, al otro lado de la montaña, estaba juntando gente.
+### Susa se marcha
+En el 2028 a. C. subió al trono de Ur **[Ibbi-Sin](ibbi-sin)**. Dos o tres años después, en Susa dejaron de fechar los documentos con los años del rey de Ur.
+Era una manera silenciosa de irse.
+Ibbi-Sin hizo lo que habían hecho todos. Mandó a una hija, **Tukin-hatti-migrisha**, a casarse a Zabshali. El país al que su antecesor había dejado sin jóvenes. No sabemos cómo la recibieron.
+### Las últimas subidas
+En su noveno año salió un ejército contra Huhnuri, a la que llamaban la puerta de Anshan. En el decimocuarto, el rey anunció que había caído sobre Susa y otras dos ciudades como una tormenta, en un solo día.
+Quizá fuera verdad. Pero ya no servía de nada. Ur era para entonces una ciudad con hambre, sin provincias, y con un antiguo funcionario, **[Ishbi-Erra](ishbi-erra)**, convertido en rey de la vecina [Isin](isin). Se cuenta en [Caída de Ur](caida-de-ur).
+### El mono de la montaña
+El año 23 de Ibbi-Sin lleva un nombre extraño. Es el año en que «el mono estúpido del país extranjero» atacó al rey.
+Los sumerios llamaban monos a los de la montaña desde hacía siglos. Era el insulto de siempre. Pero hay que fijarse en la frase entera. Un rey pone a su año el nombre de lo mejor que le ha pasado. Aquel año lo mejor que pudo contar fue que lo habían atacado.
+### Bajan
+En el 2004 a. C., en el año 24, llegaron de verdad.
+No sabemos cuántos eran, por dónde vinieron ni en qué mes. Los poemas hablan de «Shimashki y Elam», y mencionan también a otra gente de los montes. Es muy probable que los mandara Kindattu.
+Se ha buscado en ellos una alianza con Ishbi-Erra. No hay ninguna prueba. Lo que consta es que el rey de Isin no hizo nada por ayudar.
+### El cerco
+A partir de aquí hablan los **lamentos**. Son poemas largos que lloran por la ciudad. Se escribieron después de los hechos, para ser recitados. No son un parte de guerra. **Esto es lo que cuentan.**
+El enemigo rodea Ur. Dentro, el hambre mata igual que las armas. La gente decía que dentro de Ur había muerte y fuera de Ur había muerte. Los que tenían fuerza cayeron por hambre. En el palacio no quedaba nada que cocinar.
+Las grandes puertas, que habían aguantado siempre, estaban atrancadas por dentro. Hasta que un día se abrieron, o las abrieron.
+### El asalto
+Los poemas cuentan que los cuerpos quedaron en las calles anchas donde antes se paseaba y se hacían las fiestas. Que las madres perdieron a sus hijos. Que se quemaron los almacenes, y que el fuego se comió lo que la ciudad había guardado durante siglos.
+En el santuario del dios de la Luna, los asaltantes entraron con hachas y picos. El sonido de aquellos golpes está en los versos. Se llevaron el tesoro.
+La diosa **Ningal**, la esposa de la Luna, se va de su casa como un pájaro que echa a volar.
+!fig sumer-52
+### El rey encadenado
+A Ibbi-Sin lo sacaron vivo.
+Lo llevaron hacia la montaña, a Elam, por el mismo camino que habían hecho tantos prisioneros en dirección contraria. No volvió. Un texto posterior dice que murió en Anshan, llorando.
+Con él se fue también la estatua de **[Nanna](nanna-sin-dios-de-la-luna)**, el dios de la ciudad. Para la gente de Ur, eso era casi peor. Un rey se cambia. Una ciudad sin su dios no es una ciudad, es un montón de casas.
+### Soldados en la muralla
+Los vencedores no se fueron enseguida. Dejaron dentro una **guarnición**, una tropa para vigilar.
+De esos años no sabemos casi nada. Cómo se vivía, quién repartía la comida, si había mercado. Hay una guerra después de cada guerra, la de los que tienen que seguir viviendo allí, y esa no suele tener poema.
+### El que los echó
+Ishbi-Erra había empezado su reino guardándose el grano de Ur. Ahora le convenía ser su salvador.
+Luchó contra los elamitas y celebró una victoria. Bastantes años después de la caída, expulsó a la guarnición. Un año de su reinado se llama así, el año en que echó de Ur a los elamitas con su arma poderosa. Un himno en su honor cuenta su guerra contra Kindattu.
+Por fin se había dado por enterado.
+### El dios que volvió a casa
+Su hijo, **Shu-ilishu**, consiguió algo que valía más que una batalla. Trajo de vuelta la estatua de Nanna desde Anshan.
+No sabemos cómo. ¿La compró? ¿La negoció? ¿Fue parte de un trato? Ayudó también a volver a gente de Ur que andaba dispersa. Cuando el dios entró en su templo, la ciudad volvió a existir.
+Se reconstruyó en pocas décadas. No volvió a ser capital de nada.
+### Al otro lado
+¿Y ellos?
+Elam no se quedó con Sumer. No parece que lo quisiera. Había roto la mano que la apretaba desde hacía un siglo. Los reyes de Shimashki siguieron en sus tierras, y después vino otra familia. Con el tiempo, Elam fue uno de los grandes reinos de la zona, durante más de mil años.
+En Ur, los niños copiaban en la escuela los poemas del día en que bajaron de la montaña. En las montañas, que sepamos, nadie escribió ninguno sobre los que habían dejado ciegos.
+# III. Entender lo que pasó
+## 3.1 Quiénes eran los atacantes
+**En pocas palabras.** Estados organizados con los que Ur había luchado, comerciado y casado a sus hijas.
+| Nombre | Dónde estaba | Qué relación había tenido con Ur |
+| Susa | Al pie de los Zagros, sudoeste de Irán | Provincia de Ur durante décadas |
+| Anshan | Tierras altas, actual Fars | Bodas y guerras |
+| Shimashki | Más al norte y al este | Campañas de castigo de Shu-Sin |
+## 3.2 Por qué atacaron
+**En pocas palabras.** Nadie de su lado lo escribió. Se puede deducir que había motivos y que había ocasión.
+El motivo eran cien años de campañas. La ocasión, que Ur ya no tenía aliados ni comida. Que el botín fuera enorme también ayudaría.
 !caja Se discute: ¿dirigió Kindattu el asalto?
 Los lamentos hablan de «Shimashki y Elam», sin nombre de rey. Se atribuye el mando a Kindattu porque reinaba en esa época y por el himno de Isin. Es muy probable, no seguro.
 !fin
-# Lo que pasó
-## Lo que dicen los poemas
-Los dos grandes lamentos se escribieron después de los hechos, para ser recitados. No son partes de guerra. Con esa cautela, esto es lo que cuentan:
-- El enemigo cerca la ciudad. Dentro, el hambre mata igual que las armas.
-- Las puertas, que habían resistido, se abren o caen.
-- Los cuerpos quedan en las calles y en las entradas donde antes se paseaba.
-- Los asaltantes golpean el santuario con picos y se llevan el tesoro.
-- La diosa Ningal abandona la ciudad como un pájaro.
-- El rey sale hacia Elam, camino de un lugar del que no volverá.
-!fig sumer-52
-## Lo que dice la tierra
-Woolley encontró edificios de la III dinastía destruidos y reconstruidos por los reyes siguientes, y mausoleos reales saqueados. Coincide con el relato en lo general. No permite seguir el asalto calle por calle.
-## Lo que no sabemos
-No conocemos el tamaño de los ejércitos, la duración exacta del asedio, la ruta ni el número de muertos. Tampoco si la ciudad se tomó por asalto, por hambre o por traición.
-# Después
-## Una guarnición extranjera
-Los vencedores no se fueron enseguida. Ishbi-Erra celebró una victoria sobre ellos y, bastantes años después de la caída, dio nombre a un año por haber expulsado de Ur a los elamitas.
-## El dios que volvió a casa
-Los vencedores se habían llevado la estatua de Nanna. Shu-ilishu, hijo de Ishbi-Erra, la trajo de vuelta y ayudó a regresar a gente de Ur dispersa hasta Anshan. Para la gente de Ur, eso significaba que la ciudad volvía a existir.
-## El precio que no aparece
-Los poemas lloran a la ciudad entera. De las personas concretas, esclavizadas, huidas o muertas, no quedó casi ningún nombre.
-# Cierre
-## Mito y realidad
+## 3.3 Quién participó
+- **[Ibbi-Sin](ibbi-sin).** Rey desde hacía veinticuatro años, con poco más que la capital.
+- **[Kindattu](kindattu).** Sexto rey en la lista de soberanos de Shimashki.
+- **[Ishbi-Erra](ishbi-erra).** Rey de Isin. No consta que ayudara a Ur. Más tarde expulsó a los ocupantes.
+- **Shu-ilishu.** Su hijo. Devolvió la estatua del dios.
+## 3.4 Lo que dice la tierra
+**En pocas palabras.** Hubo saqueo. Quizá no tanta destrucción como cantan los poetas.
+Leonard Woolley, que excavó Ur entre 1922 y 1934, encontró edificios de la tercera dinastía destruidos y reconstruidos por los reyes siguientes, y mausoleos reales saqueados. Coincide con el relato en lo general. Los equipos que trabajan allí ahora no han encontrado, de momento, una capa de cenizas de esa fecha. Nada de eso permite seguir el asalto calle por calle.
+# IV. Las consecuencias
+## 4.1 Qué cambió
+**En pocas palabras.** Se acabó el último reino gobernado por sumerios.
+| Para quién | Qué pasó |
+| Ur | Perdió la capital y el rey. Se reconstruyó en pocas décadas |
+| Isin | Se presentó como heredera de Ur |
+| Elam y Shimashki | Se libraron de las campañas. No se quedaron con el país |
+| La gente corriente | De los muertos, los huidos y los esclavizados no quedó casi ningún nombre |
+## 4.2 Mito y realidad
 - **«Fueron bárbaros.»** Así los llama el vencido. Elam tenía ciudades, escritura y templos.
 - **«Llegaron por sorpresa.»** Hacía años que Ur combatía en esa frontera.
 - **«Ur no volvió a levantarse.»** Se reconstruyó en pocas décadas.
-## Dónde verlo hoy
-- **Ur, Irak:** edificios reconstruidos tras el saqueo.
-- **Museo del Louvre, París:** tablilla del lamento por Ur y colecciones de Susa.
-- **Museo Penn, Filadelfia:** copias de los lamentos halladas en Nippur.
-## Legado
-El ataque dio origen a algunos de los poemas más tristes de la Antigüedad. Leerlos junto a las campañas de Ur en Irán ayuda a ver la guerra desde los dos lados.
-## Glosario
+- **«Acabaron con los sumerios.»** Acabaron con un reino. La gente siguió allí.
+# V. Cómo lo sabemos
+## 5.1 Las pistas
+**En pocas palabras.** Casi todo lo cuentan los vencidos o sus herederos.
+- **Los nombres de año** de Ibbi-Sin y de Ishbi-Erra.
+- **Los dos grandes lamentos,** por Ur y por Sumer y Ur.
+- **Un himno de Ishbi-Erra** que nombra a Kindattu.
+- **Las inscripciones de Shu-Sin** sobre la guerra de Zabshali.
+- **La lista de reyes de Shimashki,** muy posterior.
+## 5.2 Lo seguro y lo dudoso
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que la ciudad fue tomada y el rey, llevado preso | Que Kindattu mandaba el ejército | Cuántos eran y por dónde llegaron |
+| Que hubo una guarnición durante años | Que las campañas de Ur unieron a sus enemigos | Si la ciudad cayó por asalto, hambre o traición |
+| Que la estatua de Nanna volvió con Shu-ilishu | Que Ibbi-Sin murió en Anshan | Cuánta gente murió |
+## 5.3 Dónde verlo hoy
+- **Ur, Irak.** Edificios reconstruidos tras el saqueo.
+- **Museo del Louvre, París.** Tablilla del lamento por Ur y colecciones de Susa.
+- **Museo Penn, Filadelfia.** Copias de los lamentos halladas en Nippur.
+# VI. Apéndices
+## 6.1 Glosario
 - **Anshan:** ciudad y región de las tierras altas elamitas, en el actual Fars.
+- **Elam:** país del sudoeste del actual Irán.
 - **Guarnición:** tropa que ocupa y vigila un lugar.
 - **Lamento:** poema que llora la destrucción de una ciudad.
-## Documentos relacionados
-[Caída de Ur](caida-de-ur) · [Ibbi-Sin](ibbi-sin) · [Kindattu](kindattu) · [Ishbi-Erra](ishbi-erra) · [Ur](ur) · [Civilización sumeria](sumer)
-## Fuentes
+- **Shimashki:** conjunto de países de las tierras altas de Irán.
+- **Zagros:** cordillera entre Irak e Irán.
+## 6.2 Para seguir leyendo
+[Civilización sumeria](sumer) · [Caída de Ur](caida-de-ur) · [Ibbi-Sin](ibbi-sin) · [Shu-Sin](shu-sin) · [Ur](ur) · [Lamento por la destrucción de Ur](lamento-por-la-destruccion-de-ur)
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
-- *Lamento por Ur* (2.2.2) y *Lamento por Sumer y Ur* (2.2.3) e himno de Ishbi-Erra (2.5.1.2). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
+- *Lamento por Ur* (2.2.2), *Lamento por Sumer y Ur* (2.2.3) e himno de Ishbi-Erra (2.5.1.2). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.
 - Salmanowicz, K. Reseña de P. Michalowski, *The Correspondence of the Kings of Ur* (2011).
-- Wikipedia en inglés, «Kindattu», «Ishbi-Erra», «Shu-Ilishu» e «Ibbi-Sin».
+- Wikipedia en inglés: «Kindattu», «Ishbi-Erra», «Shu-Ilishu» e «Ibbi-Sin».
 **Citadas a través de las anteriores**
 - Michalowski, P. *The Lamentation over the Destruction of Sumer and Ur*, 1989.
 - Potts, D. T. *The Archaeology of Elam*, 1999.

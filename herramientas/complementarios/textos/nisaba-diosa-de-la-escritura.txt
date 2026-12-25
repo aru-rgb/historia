@@ -1,9 +1,15 @@
-resumen: Empezó en el grano y acabó en la tablilla: la diosa que cuidaba lo que se contaba y a quienes lo escribían.
+resumen: Empezó en el grano y acabó en la tablilla: la diosa que cuidaba lo que se contaba y a quienes lo escribían, y a la que un día le quitaron el puesto.
 relacionados: religion-sumeria invencion-de-la-escritura escuelas-de-escribas-de-nippur nabu-dios-de-los-escribas gudea-de-lagash ninlil-esposa-de-enlil umma
 ---
-# Apertura
-## Ficha rápida
-!entrada «¡Alabada sea Nisaba!» Con esas palabras acaban muchas obras sumerias. Es la firma de un oficio entero: la de alguien que suelta el junco, mira la arcilla y respira.
+# I. Introducción
+## 1.1 De un vistazo
+!entrada «¡Alabada sea Nisaba!» Con esas palabras acaban muchas obras sumerias. Es la firma de un oficio entero: la de alguien que suelta la caña, mira la arcilla y respira.
+Si nunca has oído hablar de ella, basta con cuatro ideas:
+- **De quién era.** De los **sumerios**, y sobre todo de los escribas.
+- **Cuál era su ciudad.** **Eresh**, que todavía no se ha encontrado con seguridad.
+- **De qué se ocupaba.** Del grano, y también de contar, medir y escribir.
+- **Por qué importa.** Porque los primeros que escribieron en el mundo pusieron ese invento en manos de una diosa.
+### Ficha rápida
 : Nombre = Nisaba o Nidaba; la lectura se discute
 : Título = «Primera escriba de An»
 : Ámbito = El grano, las cuentas, la medida y la escritura
@@ -12,42 +18,112 @@ relacionados: religion-sumeria invencion-de-la-escritura escuelas-de-escribas-de
 : Hija = Sud, que se convirtió en Ninlil
 : Relevo = Nabu, desde el II milenio a. C.
 : Imagen = Ninguna segura
-## En pocas palabras
-Nisaba fue al principio una diosa del cereal. La escritura nació en buena parte para contar cereal. Así, casi sin salto, quien cuidaba el grano pasó a cuidar los signos. Durante todo el III milenio a. C. fue la patrona de los escribas. Después, un dios varón, Nabu, ocupó su puesto.
-## Línea del tiempo
+### Línea del tiempo
 > c. 3000 – 2800 a. C. = Aparece en textos arcaicos de Ur.
 > Siglo XXII a. C. = Gudea la ve en sueños con un estilete y una tablilla de estrellas.
 > c. 1800 a. C. = Las escuelas copian su himno y cierran los textos con su alabanza.
 > Después de c. 1600 a. C. = Las menciones son escasas y casi todas agrícolas.
-# La diosa
-## Del grano al signo
+## 1.2 Por qué importa
+¿Qué tienen que ver una espiga y una letra? Para nosotros, nada. Para un sumerio, todo.
+La [escritura](invencion-de-la-escritura) nació en almacenes. Servía para apuntar cuánta cebada entraba y cuánta salía. **Quien cuidaba el grano acabó cuidando los signos que lo contaban.** El salto que a nosotros nos parece enorme, ella lo dio sin moverse del sitio.
+Y si hoy sabemos algo de Sumer es por los suyos: por los chicos que copiaban tablillas y al final escribían su nombre.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Nisaba contada entera y en orden: lo que se decía de ella, las veces que aparece en historias de otros y lo que fue de su fama. Aventuras propias no se le conocen. Es lo que pasa con quienes toman nota: están en todas las historias y casi nunca son el protagonista.
+### La espiga
+Hacia el 3000 a. C., en las tablillas más antiguas de [Ur](ur), ya sale su nombre. Se escribía con el dibujo de una planta de cereal.
+En algunos textos su nombre significa directamente «grano». Se molía a Nisaba, se amasaba a Nisaba. No era una falta de respeto. Era de lo que estaba hecho el pan.
+### Una niña con una tablilla
+Su himno la presenta como a una señora de cielo estrellado. La crio la leche buena, entre plantas sagradas. Habla por siete cañas. Y en las manos tiene **una tablilla azul de lapislázuli**.
+El himno le va poniendo cargos, y al leerlos seguidos parecen un currículum. Primera escriba de An. Archivera de Enlil. Sabia de los dioses. Y en la misma frase, sin cambiar de tono: hace crecer la cebada y el lino en el surco.
+No veían contradicción. Quien no sabe contar el grano tampoco sabe guardarlo.
 !fig sumer-25
-Un himno la describe con los colores de las estrellas y una tablilla de lapislázuli en las manos. La llama escriba de An y archivera de Enlil, y dice que gracias a ella crecen la cebada y el lino. No veían contradicción.
-## Medir
-Con la vara y la cuerda, los escribas medían campos y repartían agua. En *Enki y el orden del mundo*, Nisaba se queda con la vara de medir y fija los límites. Era también la diosa de quien hace planos: en el sueño de [Gudea](gudea-de-lagash) consulta las estrellas antes de construir el templo.
+### La casa donde se aprende
+Un día fue a verla **[Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria)**, el dios de la inteligencia.
+Le abrió la casa del saber. Le puso la tablilla azul sobre las rodillas, para que consultara la tablilla de las estrellas. Y la bendijo con lo que a un sumerio le parecía más bonito. Que seas la mantequilla en el corral, la crema en el redil. Que guardes el sello en el tesoro. Que seas la buena encargada en palacio, la que amontona grano en los graneros.
+**Es la bendición de una persona de confianza.** No le desea que conquiste nada. Le desea que tenga las llaves.
+### La vara de medir
+Cuando Enki repartió los trabajos del mundo, a cada dios le tocó uno. A Nisaba le puso en la mano **la vara de medir**. Ella estiraría la cuerda, marcaría los límites y sería la escriba del país.
+En la llanura, después de la riada, las lindes desaparecían bajo el barro. Alguien tenía que decir hasta dónde llegaba cada uno. Quien llevaba la vara evitaba muchas peleas, o las empezaba.
+### La muchacha de la puerta
+Tenía una hija, **Sud**. Era alta y muy guapa.
+Un forastero la vio en la puerta y le habló como no debía. Resultó ser **[Enlil](enlil-senor-del-viento)**, el dios más poderoso. La chica le cerró la puerta.
+Él mandó a su ministro a pedir perdón y a pedir la mano. Nisaba escuchó hasta el final. No se dejó impresionar, y tampoco se hizo la ofendida más de lo necesario. Ha hablado con respeto. Lo pasado está olvidado. Que envíe los regalos.
+Llegaron rebaños, quesos, frutas y mulas cargadas de plata, hasta no caber en Eresh. La madre abrazó a la hija y le deseó hijos y buena suerte. Sud se marchó a [Nippur](nippur) y cambió de nombre. Desde entonces se llamó **[Ninlil](ninlil-esposa-de-enlil)**.
+### El hechicero que se equivocó de ciudad
+En otro poema, un hechicero llegado de Hamazi quiere arruinar a los rivales de su rey.
+Va a Eresh, la ciudad de Nisaba, y entra en el establo. Habla con las vacas y con las cabras, y se les corta la leche. El queso desaparece, el pastor llora, los niños pasan hambre.
+Entonces aparece en la orilla del río una **vieja sabia**, Sagburu. Los dos echan huevas de pez al agua y tiran de ellas. Él saca una carpa. Ella saca un águila, que se lleva la carpa. Él saca una oveja, ella un lobo. Él una vaca, ella un león. Cinco veces, y cinco veces pierde.
+¿Cómo se te ocurre, le dice la vieja, venir a hacer magia a Eresh, la ciudad de Nisaba, la que ama la diosa? Y lo tira al río.
+### La mujer del sueño
+Hacia el 2120 a. C., **[Gudea](gudea-de-lagash)**, gobernante de Lagash, soñó con un templo. En el sueño salía una mujer.
+Llevaba un **estilete** de metal brillante, la caña de escribir. Tenía sobre las rodillas una tablilla con estrellas y la consultaba en silencio.
+La intérprete de sueños no dudó. Es mi hermana Nisaba. Te está diciendo que construyas el templo siguiendo las estrellas.
 !fig foto-gudea-plano
-# Su culto
-## Una diosa sin casa conocida
-Los himnos hablan de su templo en Eresh. La ciudad no se ha encontrado; se ha propuesto Abu Salabikh, entre otros lugares. En Nippur recibió culto junto a su hija Ninlil. En Umma estuvo muy unida a la familia gobernante: Lugalzagesi se presentó como su sacerdote.
-# Cierre
-## Por qué la sustituyeron
+### El sacerdote que se hizo rey
+En **[Umma](umma)** se la quería mucho. Uno de sus gobernantes, **[Lugalzagesi](lugalzagesi)**, presumía de ser su sacerdote y de haber sido criado con su leche.
+Hacia el 2340 a. C. quemó los templos de su vecina Lagash. El escriba de Lagash que apuntó los destrozos acabó así: **que Nisaba, su diosa, cargue con este pecado sobre su cuello**.
+Es una crueldad muy bien pensada. A la diosa que lleva las cuentas le apuntaba una deuda.
+### Los niños de la tablilla
+Hacia el 1800 a. C., en Nippur, los niños que aprendían a escribir pasaban años copiando. Listas de árboles, listas de peces, proverbios, himnos.
+Al terminar un poema ponían su nombre, y el de ella. **¡Alabada sea Nisaba!** Está al final de historias de héroes, de discusiones entre el pez y el pájaro, de ejercicios llenos de faltas. Es lo más parecido que hubo a poner «fin».
+### El nuevo jefe
+En esa misma época empezó a subir otro dios, **[Nabu](nabu-dios-de-los-escribas)**. Era hijo de Marduk, el dios de Babilonia, y los escribas de Babilonia empezaron a llamarse servidores suyos.
+No fue de un día para otro. En ciudades de Siria, hacia el 1300 a. C., todavía había quien se presentaba como «servidor de Nabu y Nisaba». Pero la que había sido primera escriba del cielo fue quedando detrás. Volvió a ser, sobre todo, la diosa del cereal.
+### El trigo le contesta
+De sus últimos tiempos queda una discusión en broma, escrita en acadio. El Trigo, con mayúscula, se encara con ella. La acusa de sembrar discordia y la llama señora del mundo de abajo.
+Es que el grano, para crecer, tiene que pasar una temporada bajo tierra.
+En una oración asiria del I milenio a. C. la siguen llamando **reina de la sabiduría**. Alguien se acordaba.
+# III. Quién era Nisaba
+## 3.1 El nombre
+**En pocas palabras.** Nisaba o Nidaba. No se sabe de dónde viene.
+Los especialistas prefieren hoy «Nisaba». También la llamaban **Nanibgal** y **Nunbarshegunu**, que tiene que ver con un cuerpo moteado, quizá como un campo de cebada.
+## 3.2 Su familia
+| Quién | Nombre |
+| Madre | Urash, la Tierra |
+| Padre | An o Enlil, según el texto |
+| Marido | Haya, dios de los sellos y los almacenes |
+| Hija | Sud, después Ninlil |
+## 3.3 Las cuatro cosas que cuidaba
+**En pocas palabras.** Grano, cuentas, medida y escritura.
+Van en ese orden, y cada una trajo la siguiente.
+# IV. Cómo se la adoraba
+## 4.1 Una diosa sin casa conocida
+**En pocas palabras.** Su templo estaba en Eresh, y Eresh está perdida.
+Se ha propuesto que fuera **Abu Salabikh**, un yacimiento cerca de Nippur, entre otros lugares. Cuando la ciudad decayó, su culto pudo mudarse a Nippur, donde compartía templo con su hija. En Umma tenía su fiesta.
+## 4.2 Sus fieles
+**En pocas palabras.** Los que sabían escribir.
+Eran pocos y tenían mucho orgullo de oficio. Casi todos los dioses eran de una ciudad. Ella era de una profesión.
+# V. Lo que queda de ella
+## 5.1 Por qué la sustituyeron
 !caja Se discute
 El ascenso de Nabu coincide con el de Babilonia, y con una escuela en la que casi solo había hombres. Algunas investigadoras lo ven como un ejemplo del retroceso de las diosas en el II milenio a. C. **Es una interpretación**: los textos no explican el cambio.
 !fin
-## Mito y realidad
+## 5.2 Mito y realidad
 - **«Inventó la escritura.»** Los sumerios lo contaban de otra forma: en un poema la inventa Enmerkar, rey de Uruk.
 - **«Prueba que las escribas eran mujeres.»** Hubo mujeres escribas documentadas, pero fueron minoría.
-## Lo que no sabemos
-- Cómo se pronunciaba su nombre.
-- Si alguna de las diosas con espigas de los sellos es ella.
-## Glosario
+## 5.3 Cómo lo sabemos
+Por su himno, por los finales de cientos de tablillas y por sus apariciones en poemas de otros.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que era diosa del cereal y de la escritura | Que lo primero fue el cereal | Cómo se pronunciaba su nombre |
+| Que los escribas cerraban los textos con su alabanza | Que Eresh es Abu Salabikh u otro lugar cercano | Si alguna de las diosas con espigas de los sellos es ella |
+| Que Nabu ocupó su sitio | Que influyó el ascenso de Babilonia | Qué pensaron los escribas del cambio |
+## 5.4 Dónde verla hoy
+- **Museo del Louvre, París.** Los cilindros de Gudea, donde aparece en el sueño, y las estatuas con el plano y la regla.
+- **Penn Museum, Filadelfia, y Museos Arqueológicos de Estambul.** Tablillas escolares de Nippur.
+# VI. Apéndices
+## 6.1 Glosario
 - **Estilete:** caña cortada para escribir en arcilla.
 - **Haya:** esposo de Nisaba, relacionado con los sellos y los almacenes.
-## Documentos relacionados
+- **Lapislázuli:** piedra azul que se traía del actual Afganistán.
+## 6.2 Para seguir leyendo
 [Invención de la escritura](invencion-de-la-escritura) · [Gudea](gudea-de-lagash) · [Umma](umma) · [Religión sumeria](religion-sumeria) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Tudeau, J. «Nidaba (goddess)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: himno a Nisaba (4.16.1), *Enki y el orden del mundo* (1.1.3) y cilindros de Gudea (2.1.7).
+- *Enlil y Sud* (1.2.2) y *Enmerkar y En-suhgir-ana* (1.8.2.4), en el mismo corpus de Oxford.
+- Wikipedia en inglés: «Nisaba».
 **Citadas a través de las anteriores**
 - Black, J. y Green, A. *Gods, Demons and Symbols of Ancient Mesopotamia*, 1998.

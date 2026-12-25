@@ -1,0 +1,166 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">La luna nueva parece un par de cuernos. A los sumerios les bastó mirarla para saber que el dios de la noche era un toro joven que llevaba su rebaño por el cielo.</p>
+<p>Si nunca has oído hablar de él, basta con cuatro ideas:</p>
+<ul><li><b>De quién era.</b> De los <b>sumerios</b>. Los que hablaban acadio lo llamaron <b>Suen</b>, y después <b>Sin</b>.</li><li><b>Cuál era su ciudad.</b> <b><a href="#doc-ur">Ur</a></b>, en el sur, donde está el zigurat más famoso.</li><li><b>De qué se ocupaba.</b> De la luna, y con ella de los meses, los rebaños y la noche.</li><li><b>Por qué importa.</b> Porque fue uno de los dioses que más duraron. Se le rezaba antes de que existiera la escritura, y todavía se le rezaba en tiempos de los romanos.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre sumerio</dt><dd>Nanna; también Dilimbabbar</dd><dt>Nombre acadio</dt><dd>Suen o Sin</dd><dt>Significado</dt><dd>Desconocido</dd><dt>Ámbito</dt><dd>La luna, el calendario, el ganado, los presagios y los juramentos</dd><dt>Ciudad</dt><dd>Ur; más tarde también Harrán</dd><dt>Templo</dt><dd>Ekishnugal, en Ur</dd><dt>Padres</dt><dd>Enlil y Ninlil</dd><dt>Esposa</dt><dd>Ningal</dd><dt>Hijos</dt><dd>Inanna y Utu, entre otros</dd><dt>Símbolos</dt><dd>La luna creciente, el toro y la barca</dd></dl></div>
+<figure class="ia" id="sumer-37" data-diseno="12 B · Religión · panteón" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Dioses de Mesopotamia en la época acadia"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-37-1600.webp" srcset="img/civ/sumer/sumer-37-640.webp 640w, img/civ/sumer/sumer-37-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Dioses de Mesopotamia en la época acadia. Cuatro grandes dioses de Mesopotamia y sus atributos."><svg class="ia-c" viewBox="0 0 2048 1152" preserveAspectRatio="none" aria-hidden="true"><text class="ia-r" x="266.2" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">ENKI</text><text class="ia-r" x="266.2" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">aguas dulces y sabiduría</text><text class="ia-r" x="768.0" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">UTU</text><text class="ia-r" x="768.0" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">sol y justicia</text><text class="ia-r" x="1290.2" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">INANNA</text><text class="ia-r" x="1290.2" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">amor y guerra</text><text class="ia-r" x="1787.9" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">NANNA</text><text class="ia-r" x="1787.9" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">luna</text></svg></div><div class="ia-fila" style="--n:4"><span><b>Enki</b> aguas dulces y sabiduría</span><span><b>Utu</b> sol y justicia</span><span><b>Inanna</b> amor y guerra</span><span><b>Nanna</b> luna</span></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Dioses de Mesopotamia en la época acadia"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-37-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""><svg class="ia-c" viewBox="0 0 2048 1152" preserveAspectRatio="none" aria-hidden="true"><text class="ia-r" x="266.2" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">ENKI</text><text class="ia-r" x="266.2" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">aguas dulces y sabiduría</text><text class="ia-r" x="768.0" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">UTU</text><text class="ia-r" x="768.0" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">sol y justicia</text><text class="ia-r" x="1290.2" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">INANNA</text><text class="ia-r" x="1290.2" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">amor y guerra</text><text class="ia-r" x="1787.9" y="1065.6" text-anchor="middle" dominant-baseline="central" font-size="30" font-weight="500" letter-spacing="4.2" fill="#4A3524">NANNA</text><text class="ia-r" x="1787.9" y="1104.6" text-anchor="middle" dominant-baseline="central" font-size="25" font-weight="500" fill="#4A3524">luna</text></svg></div><div class="ia-fila" style="--n:4"><span><b>Enki</b> aguas dulces y sabiduría</span><span><b>Utu</b> sol y justicia</span><span><b>Inanna</b> amor y guerra</span><span><b>Nanna</b> luna</span></div></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Dioses de Mesopotamia en la época acadia</b>. Nanna, a la derecha, con la luna creciente, junto a otros tres grandes dioses.<span class="ia-fu">Fuentes: Sellos cilíndricos acadios (British Museum; Oriental Institute de Chicago).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<h3 id="linea-del-tiempo">Línea del tiempo</h3>
+<ol class="lt"><li><b>c. 3200 a. C.</b>Su nombre aparece ya en nombres de persona.</li><li><b>c. 2450 a. C.</b>En la Estela de los Buitres se jura por él.</li><li><b>c. 2300 a. C.</b>Sargón nombra a su hija Enheduanna gran sacerdotisa.</li><li><b>c. 2100 a. C.</b>Ur-Nammu levanta su zigurat.</li><li><b>2004 a. C.</b>Cae Ur. Un lamento cuenta cómo el dios abandona su ciudad.</li><li><b>556 – 539 a. C.</b>Nabónido de Babilonia le da un lugar excepcional.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Ahora casi no miramos la luna. Tenemos farolas y calendarios.</p>
+<p>En Sumer era las dos cosas. <b>La luna era la luz de la noche y el reloj de todos.</b> En verano se viajaba y se regaba cuando el sol se iba. El mes empezaba la tarde en que alguien veía el primer hilo de luz. Los sueldos, las fiestas y las deudas dependían de él. Un dios que da de comer es importante. Uno que además dice qué día es hoy, más.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Nanna contada entera y en orden, desde antes de que naciera. Los poemas son distintos y se han puesto seguidos. Después viene la historia de su ciudad y de la gente que lo sirvió, y esa se puede fechar.</p>
+<h3 id="un-viaje-en-el-vientre">Un viaje en el vientre</h3>
+<p>Empezó mal. Su madre, <b><a href="#doc-ninlil-esposa-de-enlil">Ninlil</a></b>, era una muchacha de <a href="#doc-nippur">Nippur</a> a la que <b><a href="#doc-enlil-senor-del-viento">Enlil</a></b> había forzado junto a un canal. Los dioses expulsaron al culpable, y ella lo siguió, embarazada, camino del mundo de los muertos.</p>
+<p>Si el niño nacía allí abajo, no podría salir. Pero en el viaje fueron concebidos otros tres hermanos que se quedaron en su lugar. Eso es, al menos, lo que muchos entienden. El poema no lo explica.</p>
+<p>Así se salvó la luna. Mirándola se entiende bien la historia. Todos los meses se va apagando, desaparece dos noches y vuelve.</p>
+<h3 id="el-vaquero-del-cielo">El vaquero del cielo</h3>
+<p>De mayor fue ganadero.</p>
+<p>Un poema cuenta su rebaño como lo haría un escribano, número por número. Vacas de muchos tipos, novillos, toros, vacas de ojos brillantes, vacas blancas. Más de cien mil de unas, casi doscientas mil de otras. <b><a href="#doc-nisaba-diosa-de-la-escritura">Nisaba</a></b>, la diosa de la escritura, lo apunta todo en su tablilla.</p>
+<p>¿Dónde estaban aquellas vacas? Arriba. Eran las estrellas. Una noche clara, en un país sin luces, la cuenta se queda corta.</p>
+<p>Le daban nata, queso y mantequilla, y él ordeñaba sin descanso para la mesa del rey.</p>
+<h3 id="la-vaca-geme-sin">La vaca Geme-Sin</h3>
+<p>De una de aquellas vacas se enamoró. Se llamaba <b>Geme-Sin</b>, «sierva de Sin», y era la más hermosa del rebaño.</p>
+<p>El dios se convirtió en toro, y la vaca quedó preñada. Cuando llegó el parto, sufrió mucho y se puso a gritar. En el cielo, Nanna la oyó. Mandó a dos espíritus, uno con aceite de una vasija y otro con agua del parto. Se los pusieron en la frente y en el cuerpo, y el ternero cayó al suelo como una gacela.</p>
+<p>Se contaba junto a la cama de las mujeres que daban a luz. Que esta mujer dé a luz tan fácilmente como Geme-Sin, decían. No era un cuento para dormir. Era la medicina.</p>
+<h3 id="la-chica-de-las-marismas">La chica de las marismas</h3>
+<p>Se casó con <b>Ningal</b>, que vivía en las lagunas con su madre.</p>
+<p>Los poemas de su noviazgo son sencillos y muy bonitos. Él le promete visitarla. Ella le pide que antes llene los ríos de agua y los campos de grano, que haya peces en la laguna y miel en el huerto. Cuando esté todo así, le dice, iré a vivir contigo a Ur.</p>
+<p>De los dos nacieron <b><a href="#doc-utu-shamash-dios-del-sol-y-la-justicia">Utu</a></b>, el sol, y <b><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a></b>, la estrella más brillante. A nosotros nos parecería que el sol debe ser el padre. Para ellos la luz salía de la noche.</p>
+<h3 id="el-viaje-a-casa-de-los-padres">El viaje a casa de los padres</h3>
+<p>Un día decidió ir a ver a sus padres. Iré a Nippur, dijo. Iré a mi padre Enlil.</p>
+<p>Lo primero era una barca. Mandó buscar cañas a un sitio, brea a otro, juncos, y madera de ciprés y de cedro a bosques muy lejanos. Cuando estuvo hecha, la cargó. Bueyes, ovejas, cabras. Puercoespines con sus púas y ratones de campo. Pájaros en jaulas, carpas en cestas, huevos.</p>
+<p>Subió por el agua. En <b>Enegir</b> salió la diosa del lugar, puso harina en el suelo y le dijo: quédate aquí. Él contestó: voy a Nippur. En <a href="#doc-larsa">Larsa</a>, igual. En <a href="#doc-uruk">Uruk</a> salió su propia hija. En <a href="#doc-shuruppak">Shuruppak</a>. En Tummal. A todas les dijo lo mismo.</p>
+<figure class="ia" id="sumer-74" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Nanna viaja en barca"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-74-1600.webp" srcset="img/civ/sumer/sumer-74-640.webp 640w, img/civ/sumer/sumer-74-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Nanna viaja en barca. La estatua de Nanna viaja en barca durante la fiesta del akitu, hacia el 2045 a. C."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Nanna viaja en barca"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-74-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Nanna viaja en barca</b>. Un viaje de la estatua de Nanna en barca, durante la fiesta del akitu. El poema cuenta otro viaje, más largo.<span class="ia-fu">Fuentes: Sallaberger, «Kulturelle Kohärenz durch Prestige», sobre las fiestas de Ur; «El viaje de Nanna a Nippur» (ETCSL 1.5.1).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<p>Atracó en el muelle blanco. Portero, abre la casa, llamó. Le recitó la carga entera, animal por animal, y a cada uno repetía: abre la casa. El portero abrió encantado.</p>
+<p>Comió con su padre pan y dulces. Y al irse pidió regalos para el camino. En el río, dame crecida. En los campos, dame grano. En la laguna, peces. En el huerto, miel y vino. En el palacio, una larga vida. Enlil se lo dio, y volvió a Ur.</p>
+<p>Es un poema para niños y es un tratado de economía. Así se suponía que funcionaba el país: cada ciudad lleva lo suyo al centro y vuelve con abundancia.</p>
+<h3 id="cuando-se-oscurecia">Cuando se oscurecía</h3>
+<p>A veces, la luna se ponía roja en mitad de la noche.</p>
+<p>Lo hacían siete espíritus malos, contaban. La rodeaban y le tapaban la cara, y el país entero se quedaba sin rey en el cielo. La gente salía a golpear tambores de cobre para espantarlos.</p>
+<p>Un <b>eclipse</b> era un mensaje. Casi siempre, que un rey iba a morir. En épocas posteriores tomaron una medida de lo más práctica: ponían en el trono a otro durante unos días, un preso o un jardinero, para que la desgracia le cayera a él. Después lo mataban, y el rey de verdad volvía.</p>
+<h3 id="el-pueblo-de-ur">El pueblo de Ur</h3>
+<p>Hasta aquí los poemas. La gente de Ur lo tenía encima cada noche y al lado cada mañana.</p>
+<p>Su templo se llamaba <b>Ekishnugal</b>, y era media ciudad: patios, cocinas, almacenes, talleres de tejer, un tribunal. Muchos vecinos trabajaban para él. Los nombres de los niños lo llevaban dentro.</p>
+<p>La luna llena, la media luna y la luna nueva eran fiesta. Y dos veces al año, en el <b><a href="#doc-akitu-la-fiesta-de-ano-nuevo">akitu</a></b>, la estatua del dios salía en barca hacia una casa en el campo y volvía días después, entre música, como si llegara por primera vez.</p>
+<h3 id="hijas-de-reyes">Hijas de reyes</h3>
+<p>El cargo más alto de su templo lo tenía una mujer. Se la consideraba la esposa del dios en la tierra, y vivía en el recinto, en una casa llamada <b>Giparu</b>.</p>
+<p>Hacia el 2300 a. C., Sargón de Acad, que acababa de conquistar el sur, puso allí a su hija, <b><a href="#doc-himnos-de-enheduanna">Enheduanna</a></b>. Era una manera muy inteligente de tener a alguien de la familia en la ciudad más rica. Funcionó tan bien que lo copiaron todos los reyes durante cinco siglos.</p>
+<figure class="ia med" id="sumer-40" data-diseno="12 D · Religión · sacerdotes" style="--ar:0.6667"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Enheduanna, gran sacerdotisa de Nanna en Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-40-1600.webp" srcset="img/civ/sumer/sumer-40-640.webp 640w, img/civ/sumer/sumer-40-1600.webp 1280w" sizes="(max-width: 760px) 100vw, 480px" width="1280" height="1920" loading="lazy" decoding="async" alt="Enheduanna, gran sacerdotisa de Nanna en Ur. Enheduanna, gran sacerdotisa de Nanna en Ur y autora de himnos."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Enheduanna, gran sacerdotisa de Nanna en Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-40-1600.webp" width="1280" height="1920" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>Enheduanna, gran sacerdotisa de Nanna en Ur</b>. Enheduanna, gran sacerdotisa de Nanna en Ur y autora de himnos.<span class="ia-fu">Fuentes: Disco de Enheduanna (Penn Museum); himnos de Enheduanna (ETCSL).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<p>Un himno que lleva su nombre cuenta que un rebelde la echó. Ella rezó a la Luna, a la que había dado su vida, y la Luna no dijo nada. Entonces se volvió hacia la hija del dios, y fue la que respondió.</p>
+<p class="nota">Que Enheduanna escribiera los himnos que llevan su nombre se discute. Que fuera sacerdotisa de Nanna está probado por objetos de su época.</p>
+<h3 id="la-gran-torre">La gran torre</h3>
+<p>Hacia el 2100 a. C. Ur se convirtió en capital de todo el país. El rey <a href="#doc-ur-nammu">Ur-Nammu</a> quiso que el dios de su ciudad tuviera la casa más alta, y levantó el <b><a href="#doc-construccion-del-zigurat-de-ur">zigurat</a></b>.</p>
+<figure class="ia" id="sumer-44" data-diseno="07 B · Arquitectura · edificio" style="--ar:1.5000"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Zigurat de Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-44-1600.webp" srcset="img/civ/sumer/sumer-44-640.webp 640w, img/civ/sumer/sumer-44-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="1920" height="1280" loading="lazy" decoding="async" alt="Zigurat de Ur. El zigurat de Ur reconstruido."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Zigurat de Ur"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-44-1920.webp" width="1920" height="1280" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 4.</span><b>Zigurat de Ur</b>. El zigurat de Ur reconstruido.<span class="ia-fu">Fuentes: Woolley, Ur Excavations V: The Ziggurat and its Surroundings (1939).</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<p>Hizo también unas leyes, y dijo que las hacía por el poder de Nanna. Durante un siglo, la luna gobernó el mundo.</p>
+<h3 id="la-noche-en-que-se-fue">La noche en que se fue</h3>
+<p>En el 2004 a. C., los ejércitos de Irán tomaron la ciudad. Los poetas contaron qué había pasado arriba.</p>
+<p>Nanna fue a ver a su padre y lloró. ¿Qué te ha hecho Ur?, le preguntó. ¿Por qué te has apartado de ella? Enlil le contestó que nadie reina para siempre. Deja de llorar y márchate.</p>
+<p>El dios que había recorrido el país cargado de regalos salió de su ciudad con las manos vacías. Pasó la noche fuera, sin poder dormir por el olor. La estatua se la llevaron a <b>Anshan</b>, en las montañas. Volvió unas décadas después, gracias a un rey de <a href="#doc-isin">Isin</a>, y la ciudad se reconstruyó a su alrededor.</p>
+<h3 id="harran-la-otra-casa">Harrán, la otra casa</h3>
+<p>Tenía otra ciudad, muy lejos, en el norte: <b>Harrán</b>, en la actual Turquía, un cruce de caravanas. Allí su templo se llamaba <b>Ehulhul</b>, «la casa de la alegría».</p>
+<p>Los reyes de Asiria lo cuidaron. En el 610 a. C., cuando Asiria se hundió, los enemigos lo arrasaron. Quedó medio siglo en ruinas.</p>
+<h3 id="el-rey-que-lo-queria-por-encima-de-todos">El rey que lo quería por encima de todos</h3>
+<p>Lo reconstruyó <b>Nabónido</b>, el último rey de Babilonia. Su madre, <b>Adad-guppi</b>, había sido devota de la Luna de Harrán toda su vida. Vivió más de cien años, según la inscripción que cuenta su historia, y vio cómo su hijo llegaba al trono.</p>
+<p>Nabónido rehízo el Ehulhul y el zigurat de Ur. Un eclipse lo convenció de que el dios quería otra vez una sacerdotisa, un cargo que llevaba siglos vacío. Buscó en las inscripciones antiguas cómo vestían, y nombró a su hija, <b>Ennigaldi-Nanna</b>.</p>
+<p>En su casa de Ur, el arqueólogo Leonard Woolley encontró juntos objetos que tenían entre setecientos y mil quinientos años más que ella. Creyó que era un museo, el primero del mundo. Otros piensan que es casualidad. Es difícil no querer que tenga razón.</p>
+<p>En Babilonia, los sacerdotes de Marduk estaban furiosos. En el 539 a. C. llegaron los persas, y no le ayudó casi nadie.</p>
+<h3 id="el-ultimo-creyente">El último creyente</h3>
+<p>En Ur se apagó con la ciudad, cuando el río se marchó. En Harrán, no.</p>
+<p>Siguió bajo los persas y los griegos. Las monedas de la época romana llevan su media luna. En el año 217, el emperador <b>Caracalla</b> estaba en la zona e iba a visitar el templo de la Luna cuando uno de sus propios soldados lo mató en el camino.</p>
+<p>Los viajeros árabes contaban todavía, muchos siglos después, que en Harrán vivía gente que adoraba a los astros. Qué quedaba del viejo Nanna en aquello no se sabe. Pero cuando se apagó la última lámpara, habían pasado más de tres mil años desde el primer niño que llevó su nombre.</p>
+</section>
+<section class="hoja" data-blk="III. Quién era Nanna">
+<span class="hb">III. Quién era Nanna</span>
+<h2 id="3-1-luz-cuernos-y-rebanos">3.1 Luz, cuernos y rebaños</h2>
+<p><b>En pocas palabras.</b> La luna creciente es cuerno, y también es barca.</p>
+<p>En aquellas latitudes, la luna nueva se ve casi tumbada, con las puntas hacia arriba. Parece las dos cosas. Se le pedía fertilidad para el ganado, y también que los niños nacieran bien.</p>
+<h2 id="3-2-los-nombres">3.2 Los nombres</h2>
+<p><b>En pocas palabras.</b> Dos nombres que nadie sabe traducir.</p>
+<p><b>Nanna</b> es el sumerio. <b>Suen</b>, luego <b>Sin</b>, el que usaron los acadios. Otro, <b>Dilimbabbar</b>, sí se entiende en parte: tiene que ver con el que brilla o camina solo. Muchas veces no se escribía ninguno. Se ponía el número <b>30</b>, por los días del mes.</p>
+<h2 id="3-3-el-que-decide-de-noche">3.3 El que decide de noche</h2>
+<p>Un eclipse era un mensaje suyo, casi siempre malo para el rey. Por eso lo miraban los adivinos, y por eso se juraba en su nombre.</p>
+</section>
+<section class="hoja" data-blk="IV. Cómo se le adoraba">
+<span class="hb">IV. Cómo se le adoraba</span>
+<h2 id="4-1-una-casa-en-ur">4.1 Una casa en Ur</h2>
+<p><b>En pocas palabras.</b> El zigurat era solo la parte más alta.</p>
+<p>A su lado estaban los patios donde se cocinaba, los almacenes y la residencia de la gran sacerdotisa. En ella había también un cementerio donde enterraban a las anteriores.</p>
+<h2 id="4-2-la-gran-sacerdotisa">4.2 La gran sacerdotisa</h2>
+<p><b>En pocas palabras.</b> Un cargo religioso, económico y político, que ocupaban hijas de reyes.</p>
+<p>Se elegía por señales de los dioses, que solían coincidir con los deseos del rey. Era tan importante que el año en que se nombraba a una llevaba ese nombre. Administraba tierras, rebaños y personas.</p>
+</section>
+<section class="hoja" data-blk="V. Lo que queda de él">
+<span class="hb">V. Lo que queda de él</span>
+<h2 id="5-1-lo-que-vino-despues">5.1 Lo que vino después</h2>
+<p>Su prestigio bajó en la segunda mitad del II milenio a. C. y volvió a crecer en el siguiente. Nabónido lo reconstruyó todo a su nombre. Sus enemigos lo acusaron de despreciar a Marduk. Algunos especialistas creen que esa imagen de rey obsesionado se ha exagerado.</p>
+<p>El monte <b>Sinaí</b> se ha relacionado a veces con su nombre. Es posible, y no está demostrado.</p>
+<h2 id="5-2-mito-y-realidad">5.2 Mito y realidad</h2>
+<ul><li><b>«El dios de la luna debía de ser femenino.»</b> En Mesopotamia era un dios varón, padre del sol.</li><li><b>«El zigurat era su tumba o su observatorio.»</b> Era la base de su santuario. Que se observara el cielo desde allí es posible, pero no está demostrado.</li><li><b>«La media luna del islam viene de Nanna.»</b> No hay ninguna relación demostrada.</li></ul>
+<h2 id="5-3-como-lo-sabemos">5.3 Cómo lo sabemos</h2>
+<p>Está en los textos más antiguos y en nombres de persona de todas las épocas. En la lista de Fara va detrás de An, Enlil, Inanna y Enki. Tenemos además su santuario de <a href="#doc-ur">Ur</a>, excavado por Leonard Woolley entre 1922 y 1934.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que era el dios de Ur y de Harrán</td><td>Que sus viajes en barca reflejan ritos reales</td><td>Qué significan sus nombres principales</td></tr><tr><td>Que sus sacerdotisas eran hijas de reyes</td><td>Que Nabónido quiso ponerlo por encima de Marduk</td><td>Cómo era el templo de lo alto del zigurat</td></tr><tr><td>Que los meses empezaban con la luna nueva</td><td>Que la sala de Ennigaldi era un museo</td><td>Cuándo se apagó del todo su culto</td></tr></tbody></table>
+<h2 id="5-4-donde-verlo-hoy">5.4 Dónde verlo hoy</h2>
+<ul><li><b>Ur, Irak:</b> el zigurat, restaurado en parte.</li><li><b>Penn Museum, Filadelfia:</b> la estela atribuida a Ur-Nammu y el disco de Enheduanna.</li><li><b>Museo Británico, Londres:</b> objetos de Ur.</li></ul>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Mes lunar:</b> el que va de una luna nueva a otra, de 29 o 30 días.</li><li><b>Paleobabilónico:</b> periodo de c. 2000 a 1600 a. C.</li><li><b>Eclipse de luna:</b> oscurecimiento de la luna cuando la tierra le tapa la luz del sol.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-religion-sumeria">Religión sumeria</a> · <a href="#doc-ur">Ur</a> · <a href="#doc-construccion-del-zigurat-de-ur">Zigurat de Ur</a> · <a href="#doc-utu-shamash-dios-del-sol-y-la-justicia">Utu</a> · <a href="#doc-sumer">Civilización sumeria</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li>Stone, A. «Nanna/Suen/Sin (god)». <i>Ancient Mesopotamian Gods and Goddesses</i>. Oracc.</li><li>The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: <i>Enlil y Ninlil</i> (1.2.1) y <i>El viaje de Nanna a Nippur</i> (1.5.1).</li><li><i>Los rebaños de Nanna</i> (4.13.06) y <i>Lamento por Sumer y Ur</i> (2.2.3), en el mismo corpus de Oxford.</li><li>Wikipedia en inglés: «Sin (mythology)», para Harrán, Nabónido y las sacerdotisas.</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li>Hall, M. G. <i>A Study of the Sumerian Moon-God, Nanna/Suen</i>, 1985.</li><li>Collon, D. «The Near Eastern Moon God», 1992.</li><li>Veldhuis, N. <i>A Cow of Sîn</i>, 1991.</li></ul>
+</section>

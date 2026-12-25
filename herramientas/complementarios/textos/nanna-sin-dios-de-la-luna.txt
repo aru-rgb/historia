@@ -1,9 +1,15 @@
-resumen: El dios de Ur, pastor de estrellas y dueño del calendario, cuyas sacerdotisas eran hijas de reyes.
+resumen: El dios de Ur, pastor de estrellas y dueño del calendario, cuyas sacerdotisas eran hijas de reyes. Sus historias seguidas, y la de un culto que sobrevivió a su propia ciudad.
 relacionados: religion-sumeria ur construccion-del-zigurat-de-ur ur-nammu enlil-senor-del-viento inanna-ishtar-diosa-del-amor-y-la-guerra utu-shamash-dios-del-sol-y-la-justicia himnos-de-enheduanna lamento-por-la-destruccion-de-ur
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada La luna nueva parece un par de cuernos. A los sumerios les bastó mirarla para saber que el dios de la noche era un toro joven que llevaba su rebaño por el cielo.
+Si nunca has oído hablar de él, basta con cuatro ideas:
+- **De quién era.** De los **sumerios**. Los que hablaban acadio lo llamaron **Suen**, y después **Sin**.
+- **Cuál era su ciudad.** **[Ur](ur)**, en el sur, donde está el zigurat más famoso.
+- **De qué se ocupaba.** De la luna, y con ella de los meses, los rebaños y la noche.
+- **Por qué importa.** Porque fue uno de los dioses que más duraron. Se le rezaba antes de que existiera la escritura, y todavía se le rezaba en tiempos de los romanos.
+### Ficha rápida
 : Nombre sumerio = Nanna; también Dilimbabbar
 : Nombre acadio = Suen o Sin
 : Significado = Desconocido
@@ -14,62 +20,127 @@ relacionados: religion-sumeria ur construccion-del-zigurat-de-ur ur-nammu enlil-
 : Esposa = Ningal
 : Hijos = Inanna y Utu, entre otros
 : Símbolos = La luna creciente, el toro y la barca
-## En pocas palabras
-Nanna medía el tiempo. Los meses sumerios empezaban con la luna nueva y sus fiestas seguían las fases. Era el señor de Ur, y cuando Ur gobernó todo el país se convirtió en uno de los dioses más celebrados. Su culto sobrevivió a la ciudad: mil quinientos años después, un rey de Babilonia quiso ponerlo por encima de los demás.
-## Cómo lo sabemos
-Está en los textos más antiguos y en nombres de persona de todas las épocas. En la lista de Fara va detrás de An, Enlil, Inanna y Enki. Tenemos además su santuario de [Ur](ur), excavado por Leonard Woolley entre 1922 y 1934.
-## Línea del tiempo
+!fig sumer-37 Nanna, a la derecha, con la luna creciente, junto a otros tres grandes dioses.
+### Línea del tiempo
 > c. 3200 a. C. = Su nombre aparece ya en nombres de persona.
 > c. 2450 a. C. = En la Estela de los Buitres se jura por él.
 > c. 2300 a. C. = Sargón nombra a su hija Enheduanna gran sacerdotisa.
 > c. 2100 a. C. = Ur-Nammu levanta su zigurat.
 > 2004 a. C. = Cae Ur. Un lamento cuenta cómo el dios abandona su ciudad.
 > 556 – 539 a. C. = Nabónido de Babilonia le da un lugar excepcional.
-# El dios
-## Luz, cuernos y rebaños
-La luna creciente es cuerno y es barca. En *Los rebaños de Nanna*, las estrellas y las vacas se confunden. Se le pedía fertilidad para el ganado, y también se lo relacionó con los partos.
-!fig sumer-37 Nanna, a la derecha, con la luna creciente, junto a otros tres grandes dioses.
-## El que decide de noche
-Un eclipse era un mensaje suyo, casi siempre malo para el rey. Por eso lo miraban los adivinos, y por eso se juraba en su nombre.
-# Sus historias
-## Nacer camino del mundo inferior
-En *Enlil y Ninlil* es el primer hijo de la pareja. Tres hermanos suyos nacen después y pertenecen al mundo de abajo. Él puede subir al cielo.
-## El viaje a Nippur
-Nanna reúne cañas, brea y madera, construye una barca y la carga de animales, peces y aves. Para en Larsa, Uruk, Shuruppak y otras ciudades. En cada una le piden que se quede. Él contesta que va a Nippur. Allí su padre [Enlil](enlil-senor-del-viento) lo sienta a la mesa y le concede lo que pide para Ur: crecidas, cebada, peces y larga vida.
-!nota Puede reflejar viajes reales de estatuas en barca, que sí están documentados en Sumer. El poema no es el acta de uno de ellos.
+## 1.2 Por qué importa
+Ahora casi no miramos la luna. Tenemos farolas y calendarios.
+En Sumer era las dos cosas. **La luna era la luz de la noche y el reloj de todos.** En verano se viajaba y se regaba cuando el sol se iba. El mes empezaba la tarde en que alguien veía el primer hilo de luz. Los sueldos, las fiestas y las deudas dependían de él. Un dios que da de comer es importante. Uno que además dice qué día es hoy, más.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de Nanna contada entera y en orden, desde antes de que naciera. Los poemas son distintos y se han puesto seguidos. Después viene la historia de su ciudad y de la gente que lo sirvió, y esa se puede fechar.
+### Un viaje en el vientre
+Empezó mal. Su madre, **[Ninlil](ninlil-esposa-de-enlil)**, era una muchacha de [Nippur](nippur) a la que **[Enlil](enlil-senor-del-viento)** había forzado junto a un canal. Los dioses expulsaron al culpable, y ella lo siguió, embarazada, camino del mundo de los muertos.
+Si el niño nacía allí abajo, no podría salir. Pero en el viaje fueron concebidos otros tres hermanos que se quedaron en su lugar. Eso es, al menos, lo que muchos entienden. El poema no lo explica.
+Así se salvó la luna. Mirándola se entiende bien la historia. Todos los meses se va apagando, desaparece dos noches y vuelve.
+### El vaquero del cielo
+De mayor fue ganadero.
+Un poema cuenta su rebaño como lo haría un escribano, número por número. Vacas de muchos tipos, novillos, toros, vacas de ojos brillantes, vacas blancas. Más de cien mil de unas, casi doscientas mil de otras. **[Nisaba](nisaba-diosa-de-la-escritura)**, la diosa de la escritura, lo apunta todo en su tablilla.
+¿Dónde estaban aquellas vacas? Arriba. Eran las estrellas. Una noche clara, en un país sin luces, la cuenta se queda corta.
+Le daban nata, queso y mantequilla, y él ordeñaba sin descanso para la mesa del rey.
+### La vaca Geme-Sin
+De una de aquellas vacas se enamoró. Se llamaba **Geme-Sin**, «sierva de Sin», y era la más hermosa del rebaño.
+El dios se convirtió en toro, y la vaca quedó preñada. Cuando llegó el parto, sufrió mucho y se puso a gritar. En el cielo, Nanna la oyó. Mandó a dos espíritus, uno con aceite de una vasija y otro con agua del parto. Se los pusieron en la frente y en el cuerpo, y el ternero cayó al suelo como una gacela.
+Se contaba junto a la cama de las mujeres que daban a luz. Que esta mujer dé a luz tan fácilmente como Geme-Sin, decían. No era un cuento para dormir. Era la medicina.
+### La chica de las marismas
+Se casó con **Ningal**, que vivía en las lagunas con su madre.
+Los poemas de su noviazgo son sencillos y muy bonitos. Él le promete visitarla. Ella le pide que antes llene los ríos de agua y los campos de grano, que haya peces en la laguna y miel en el huerto. Cuando esté todo así, le dice, iré a vivir contigo a Ur.
+De los dos nacieron **[Utu](utu-shamash-dios-del-sol-y-la-justicia)**, el sol, y **[Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra)**, la estrella más brillante. A nosotros nos parecería que el sol debe ser el padre. Para ellos la luz salía de la noche.
+### El viaje a casa de los padres
+Un día decidió ir a ver a sus padres. Iré a Nippur, dijo. Iré a mi padre Enlil.
+Lo primero era una barca. Mandó buscar cañas a un sitio, brea a otro, juncos, y madera de ciprés y de cedro a bosques muy lejanos. Cuando estuvo hecha, la cargó. Bueyes, ovejas, cabras. Puercoespines con sus púas y ratones de campo. Pájaros en jaulas, carpas en cestas, huevos.
+Subió por el agua. En **Enegir** salió la diosa del lugar, puso harina en el suelo y le dijo: quédate aquí. Él contestó: voy a Nippur. En [Larsa](larsa), igual. En [Uruk](uruk) salió su propia hija. En [Shuruppak](shuruppak). En Tummal. A todas les dijo lo mismo.
 !fig sumer-74 Un viaje de la estatua de Nanna en barca, durante la fiesta del akitu. El poema cuenta otro viaje, más largo.
-# Su culto
-## El zigurat
-!fig sumer-44
-El [zigurat de Ur](construccion-del-zigurat-de-ur) formaba parte de un recinto con patios, cocinas, almacenes y la residencia de la gran sacerdotisa.
-## La gran sacerdotisa
-Desde Acad hasta mediados del periodo paleobabilónico, el cargo solía ocuparlo una hija del rey. Era un puesto religioso, económico y político. La más conocida es Enheduanna.
+Atracó en el muelle blanco. Portero, abre la casa, llamó. Le recitó la carga entera, animal por animal, y a cada uno repetía: abre la casa. El portero abrió encantado.
+Comió con su padre pan y dulces. Y al irse pidió regalos para el camino. En el río, dame crecida. En los campos, dame grano. En la laguna, peces. En el huerto, miel y vino. En el palacio, una larga vida. Enlil se lo dio, y volvió a Ur.
+Es un poema para niños y es un tratado de economía. Así se suponía que funcionaba el país: cada ciudad lleva lo suyo al centro y vuelve con abundancia.
+### Cuando se oscurecía
+A veces, la luna se ponía roja en mitad de la noche.
+Lo hacían siete espíritus malos, contaban. La rodeaban y le tapaban la cara, y el país entero se quedaba sin rey en el cielo. La gente salía a golpear tambores de cobre para espantarlos.
+Un **eclipse** era un mensaje. Casi siempre, que un rey iba a morir. En épocas posteriores tomaron una medida de lo más práctica: ponían en el trono a otro durante unos días, un preso o un jardinero, para que la desgracia le cayera a él. Después lo mataban, y el rey de verdad volvía.
+### El pueblo de Ur
+Hasta aquí los poemas. La gente de Ur lo tenía encima cada noche y al lado cada mañana.
+Su templo se llamaba **Ekishnugal**, y era media ciudad: patios, cocinas, almacenes, talleres de tejer, un tribunal. Muchos vecinos trabajaban para él. Los nombres de los niños lo llevaban dentro.
+La luna llena, la media luna y la luna nueva eran fiesta. Y dos veces al año, en el **[akitu](akitu-la-fiesta-de-ano-nuevo)**, la estatua del dios salía en barca hacia una casa en el campo y volvía días después, entre música, como si llegara por primera vez.
+### Hijas de reyes
+El cargo más alto de su templo lo tenía una mujer. Se la consideraba la esposa del dios en la tierra, y vivía en el recinto, en una casa llamada **Giparu**.
+Hacia el 2300 a. C., Sargón de Acad, que acababa de conquistar el sur, puso allí a su hija, **[Enheduanna](himnos-de-enheduanna)**. Era una manera muy inteligente de tener a alguien de la familia en la ciudad más rica. Funcionó tan bien que lo copiaron todos los reyes durante cinco siglos.
 !fig sumer-40
+Un himno que lleva su nombre cuenta que un rebelde la echó. Ella rezó a la Luna, a la que había dado su vida, y la Luna no dijo nada. Entonces se volvió hacia la hija del dios, y fue la que respondió.
 !nota Que Enheduanna escribiera los himnos que llevan su nombre se discute. Que fuera sacerdotisa de Nanna está probado por objetos de su época.
-## Harrán
-En Harrán, en el sur de la actual Turquía, el dios tuvo otro gran templo, el Ehulhul, conocido desde c. 1800 a. C. Asirios y babilonios lo repararon.
-# Cierre
-## La luna después de Ur
+### La gran torre
+Hacia el 2100 a. C. Ur se convirtió en capital de todo el país. El rey [Ur-Nammu](ur-nammu) quiso que el dios de su ciudad tuviera la casa más alta, y levantó el **[zigurat](construccion-del-zigurat-de-ur)**.
+!fig sumer-44
+Hizo también unas leyes, y dijo que las hacía por el poder de Nanna. Durante un siglo, la luna gobernó el mundo.
+### La noche en que se fue
+En el 2004 a. C., los ejércitos de Irán tomaron la ciudad. Los poetas contaron qué había pasado arriba.
+Nanna fue a ver a su padre y lloró. ¿Qué te ha hecho Ur?, le preguntó. ¿Por qué te has apartado de ella? Enlil le contestó que nadie reina para siempre. Deja de llorar y márchate.
+El dios que había recorrido el país cargado de regalos salió de su ciudad con las manos vacías. Pasó la noche fuera, sin poder dormir por el olor. La estatua se la llevaron a **Anshan**, en las montañas. Volvió unas décadas después, gracias a un rey de [Isin](isin), y la ciudad se reconstruyó a su alrededor.
+### Harrán, la otra casa
+Tenía otra ciudad, muy lejos, en el norte: **Harrán**, en la actual Turquía, un cruce de caravanas. Allí su templo se llamaba **Ehulhul**, «la casa de la alegría».
+Los reyes de Asiria lo cuidaron. En el 610 a. C., cuando Asiria se hundió, los enemigos lo arrasaron. Quedó medio siglo en ruinas.
+### El rey que lo quería por encima de todos
+Lo reconstruyó **Nabónido**, el último rey de Babilonia. Su madre, **Adad-guppi**, había sido devota de la Luna de Harrán toda su vida. Vivió más de cien años, según la inscripción que cuenta su historia, y vio cómo su hijo llegaba al trono.
+Nabónido rehízo el Ehulhul y el zigurat de Ur. Un eclipse lo convenció de que el dios quería otra vez una sacerdotisa, un cargo que llevaba siglos vacío. Buscó en las inscripciones antiguas cómo vestían, y nombró a su hija, **Ennigaldi-Nanna**.
+En su casa de Ur, el arqueólogo Leonard Woolley encontró juntos objetos que tenían entre setecientos y mil quinientos años más que ella. Creyó que era un museo, el primero del mundo. Otros piensan que es casualidad. Es difícil no querer que tenga razón.
+En Babilonia, los sacerdotes de Marduk estaban furiosos. En el 539 a. C. llegaron los persas, y no le ayudó casi nadie.
+### El último creyente
+En Ur se apagó con la ciudad, cuando el río se marchó. En Harrán, no.
+Siguió bajo los persas y los griegos. Las monedas de la época romana llevan su media luna. En el año 217, el emperador **Caracalla** estaba en la zona e iba a visitar el templo de la Luna cuando uno de sus propios soldados lo mató en el camino.
+Los viajeros árabes contaban todavía, muchos siglos después, que en Harrán vivía gente que adoraba a los astros. Qué quedaba del viejo Nanna en aquello no se sabe. Pero cuando se apagó la última lámpara, habían pasado más de tres mil años desde el primer niño que llevó su nombre.
+# III. Quién era Nanna
+## 3.1 Luz, cuernos y rebaños
+**En pocas palabras.** La luna creciente es cuerno, y también es barca.
+En aquellas latitudes, la luna nueva se ve casi tumbada, con las puntas hacia arriba. Parece las dos cosas. Se le pedía fertilidad para el ganado, y también que los niños nacieran bien.
+## 3.2 Los nombres
+**En pocas palabras.** Dos nombres que nadie sabe traducir.
+**Nanna** es el sumerio. **Suen**, luego **Sin**, el que usaron los acadios. Otro, **Dilimbabbar**, sí se entiende en parte: tiene que ver con el que brilla o camina solo. Muchas veces no se escribía ninguno. Se ponía el número **30**, por los días del mes.
+## 3.3 El que decide de noche
+Un eclipse era un mensaje suyo, casi siempre malo para el rey. Por eso lo miraban los adivinos, y por eso se juraba en su nombre.
+# IV. Cómo se le adoraba
+## 4.1 Una casa en Ur
+**En pocas palabras.** El zigurat era solo la parte más alta.
+A su lado estaban los patios donde se cocinaba, los almacenes y la residencia de la gran sacerdotisa. En ella había también un cementerio donde enterraban a las anteriores.
+## 4.2 La gran sacerdotisa
+**En pocas palabras.** Un cargo religioso, económico y político, que ocupaban hijas de reyes.
+Se elegía por señales de los dioses, que solían coincidir con los deseos del rey. Era tan importante que el año en que se nombraba a una llevaba ese nombre. Administraba tierras, rebaños y personas.
+# V. Lo que queda de él
+## 5.1 Lo que vino después
 Su prestigio bajó en la segunda mitad del II milenio a. C. y volvió a crecer en el siguiente. Nabónido lo reconstruyó todo a su nombre. Sus enemigos lo acusaron de despreciar a Marduk. Algunos especialistas creen que esa imagen de rey obsesionado se ha exagerado.
-## Mito y realidad
+El monte **Sinaí** se ha relacionado a veces con su nombre. Es posible, y no está demostrado.
+## 5.2 Mito y realidad
 - **«El dios de la luna debía de ser femenino.»** En Mesopotamia era un dios varón, padre del sol.
 - **«El zigurat era su tumba o su observatorio.»** Era la base de su santuario. Que se observara el cielo desde allí es posible, pero no está demostrado.
-## Lo que no sabemos
-- El significado de sus dos nombres.
-- Cómo era el templo que coronaba el zigurat. No se conserva.
-## Dónde verlo hoy
+- **«La media luna del islam viene de Nanna.»** No hay ninguna relación demostrada.
+## 5.3 Cómo lo sabemos
+Está en los textos más antiguos y en nombres de persona de todas las épocas. En la lista de Fara va detrás de An, Enlil, Inanna y Enki. Tenemos además su santuario de [Ur](ur), excavado por Leonard Woolley entre 1922 y 1934.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que era el dios de Ur y de Harrán | Que sus viajes en barca reflejan ritos reales | Qué significan sus nombres principales |
+| Que sus sacerdotisas eran hijas de reyes | Que Nabónido quiso ponerlo por encima de Marduk | Cómo era el templo de lo alto del zigurat |
+| Que los meses empezaban con la luna nueva | Que la sala de Ennigaldi era un museo | Cuándo se apagó del todo su culto |
+## 5.4 Dónde verlo hoy
 - **Ur, Irak:** el zigurat, restaurado en parte.
 - **Penn Museum, Filadelfia:** la estela atribuida a Ur-Nammu y el disco de Enheduanna.
 - **Museo Británico, Londres:** objetos de Ur.
-## Glosario
+# VI. Apéndices
+## 6.1 Glosario
 - **Mes lunar:** el que va de una luna nueva a otra, de 29 o 30 días.
 - **Paleobabilónico:** periodo de c. 2000 a 1600 a. C.
-## Documentos relacionados
+- **Eclipse de luna:** oscurecimiento de la luna cuando la tierra le tapa la luz del sol.
+## 6.2 Para seguir leyendo
 [Religión sumeria](religion-sumeria) · [Ur](ur) · [Zigurat de Ur](construccion-del-zigurat-de-ur) · [Utu](utu-shamash-dios-del-sol-y-la-justicia) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 6.3 Fuentes
 **Consultadas para este documento**
 - Stone, A. «Nanna/Suen/Sin (god)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *Enlil y Ninlil* (1.2.1) y *El viaje de Nanna a Nippur* (1.5.1).
+- *Los rebaños de Nanna* (4.13.06) y *Lamento por Sumer y Ur* (2.2.3), en el mismo corpus de Oxford.
+- Wikipedia en inglés: «Sin (mythology)», para Harrán, Nabónido y las sacerdotisas.
 **Citadas a través de las anteriores**
 - Hall, M. G. *A Study of the Sumerian Moon-God, Nanna/Suen*, 1985.
 - Collon, D. «The Near Eastern Moon God», 1992.

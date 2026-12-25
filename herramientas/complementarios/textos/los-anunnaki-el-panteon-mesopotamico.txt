@@ -1,9 +1,15 @@
-resumen: Quiénes eran los Anunna, los grandes dioses que decidían los destinos, y cómo su nombre acabó señalando a los del mundo inferior.
+resumen: Quiénes eran los Anunna, los grandes dioses que decidían los destinos, qué hacían en los mitos, cómo su nombre acabó señalando a los del mundo inferior y cómo se convirtieron en extraterrestres.
 relacionados: religion-sumeria an-anu-dios-del-cielo enlil-senor-del-viento enki-ea-dios-de-las-aguas-y-la-sabiduria el-descenso-de-inanna-al-inframundo ereshkigal-y-el-inframundo-mesopotamico gudea-de-lagash enuma-elish-el-poema-de-la-creacion
 ---
-# Apertura
-## Ficha rápida
+# I. Introducción
+## 1.1 De un vistazo
 !entrada Pocas palabras sumerias se repiten tanto hoy, y casi ninguna se explica peor. «Anunna» no era el nombre de una raza ni de un pueblo. Era una manera de decir «los grandes dioses», todos juntos.
+Si solo los conoces por Internet, basta con cuatro ideas:
+- **De quién eran.** De los **sumerios** y de los pueblos que vinieron después en el actual Irak.
+- **Qué eran.** Un grupo, como «el Gobierno» o «los de arriba». No una lista cerrada.
+- **De qué se ocupaban.** De reunirse y decidir el destino de las ciudades y de las personas.
+- **Por qué importan.** Porque enseñan cómo imaginaban el poder los sumerios. Y cómo se puede inventar un mito moderno con palabras antiguas.
+### Ficha rápida
 : Nombre sumerio = Anunna
 : Nombre acadio = Anunnaku o Anunnaki
 : Significado probable = «Los de semilla principesca». No es seguro
@@ -12,56 +18,111 @@ relacionados: religion-sumeria an-anu-dios-del-cielo enlil-senor-del-viento enki
 : Primeras menciones claras = Inscripciones de Gudea de Lagash, siglo XXII a. C.
 : Templo propio = No se conoce ninguno
 : Imagen propia = No se conoce ninguna
-## En pocas palabras
-En los textos sumerios, los Anunna son la asamblea de los dioses importantes. Se sientan, deliberan y fijan el destino. A veces la palabra se refiere solo a los dioses de una ciudad, como los Anunna de Eridu o los de Lagash. Con los siglos cambió de sentido y pasó a señalar a los dioses de abajo, frente a los Igigi, los de arriba.
-## Cómo lo sabemos
-Aparecen sobre todo en mitos, himnos, conjuros y maldiciones. Los documentos de cuentas apenas los nombran: se conocen tres registros de ofrendas de la época de Ur. La asirióloga Nicole Brisch advierte de que falta un estudio reciente y completo sobre el término.
-## Línea del tiempo
+!fig sumer-37 Cuatro de los grandes dioses del país. Los textos antiguos no ofrecen una lista fija de los Anunna.
+### Línea del tiempo
 > Siglo XXII a. C. = Gudea los nombra en sus inscripciones.
 > 2112 – 2004 a. C. = Unas pocas menciones en textos de la III dinastía de Ur.
 > c. 1800 a. C. = Copias de los mitos en que juzgan y deciden destinos.
 > Después de c. 1600 a. C. = «Anunnaki» tiende a significar dioses del mundo inferior.
 > Época seléucida = Últimas menciones.
-# Quiénes eran
-## Una asamblea, no una lista
-Ningún texto sumerio da una lista cerrada con todos sus nombres. Se los llama hijos de An, y a veces hermanos entre sí. Los dioses que hoy se presentan como «los Anunnaki», de [Enlil](enlil-senor-del-viento) a [Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra), son los grandes dioses del país. Es una lista moderna hecha con piezas antiguas.
-!fig sumer-37 Cuatro de los grandes dioses del país. Los textos antiguos no ofrecen una lista fija de los Anunna.
-## ¿Cuántos eran?
+> 1976 = Zecharia Sitchin publica un libro en el que los presenta como visitantes de otro planeta.
+## 1.2 Por qué importa
+Los sumerios no imaginaron el cielo como un trono con uno sentado encima. **Imaginaron una reunión.**
+Había que convocarla, había que convencer a los demás, se bebía cerveza y se votaba. A veces se equivocaban todos juntos y se arrepentían después. Es un cielo muy parecido a una ciudad sumeria. De allí lo sacarían.
+# II. La historia contada
+## La historia contada
+!entrada Esta es la historia de los Anunna contada entera y en orden, desde que nacieron hasta que alguien los subió a una nave. Los episodios antiguos vienen de poemas distintos y se avisa de cuál. No hay ninguno dedicado solo a ellos. Son siempre el coro.
+### Los hijos del cielo
+Un poema sumerio que cuenta el origen de las ovejas y del grano empieza así: en la montaña del cielo y la tierra, **[An](an-anu-dios-del-cielo)** engendró a los Anunna.
+Todavía no había nada más. No había telas, ni hilo, ni cabras. La gente de entonces iba desnuda y no sabía lo que era el pan. Comía hierba con la boca, como las ovejas, y bebía agua de las zanjas.
+Ni siquiera los grandes dioses conocían la palabra «grano».
+### El pan y la oveja
+Entonces, en aquel mismo lugar, hicieron la **oveja** y el **grano**, y se sentaron a la mesa. Comieron, y no se saciaron. Bebieron la leche, y no se saciaron.
+Los Anunna decidieron entregárselos a las personas, para que vivieran de ellos y se ocuparan de los rebaños y de los campos.
+Hoy se lee como un chiste, y seguramente ya entonces tenía gracia. Tenemos pan porque a los dioses no les llenaba.
+### La huelga
+Otro poema lo cuenta de otra manera.
+Había dioses mayores y dioses menores. Los mayores se habían repartido el mundo. Los menores cavaban canales y cargaban cestas de barro. Se cansaron, y protestaron tanto que **[Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria)** y las diosas del parto fabricaron con arcilla a un sustituto.
+En la versión babilónica es una huelga en toda regla. Los **Igigi**, los dioses obreros, trabajan para los Anunnaki durante muchísimo tiempo. Una noche queman las herramientas y rodean la casa de [Enlil](enlil-senor-del-viento). Los de dentro, asustados, atrancan la puerta y buscan una solución.
+La solución somos nosotros.
+### Los que aplauden
+Cuando Enki organizó el mundo, los Anunna estaban allí. De pie, en fila, alabándolo. El gran señor ha venido, decían. Y él les fue dando casas en las ciudades.
+Cuando [Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra) volvía de una batalla, los Anunna salían volando como murciélagos y se escondían en las grietas. Cuando Enlil hablaba, se inclinaban.
+En los himnos sirven para eso. Son la medida. Si quieres decir que un dios es grande, dices que los grandes le tienen miedo.
+### Los siete que juzgan
+Una vez dan miedo ellos.
+Inanna bajó al país de los muertos, el reino de su hermana [Ereshkigal](ereshkigal-y-el-inframundo-mesopotamico). Llegó sin nada, y aun así se sentó en el trono. Entonces, los siete jueces, los Anunna, la miraron. Era la mirada de la muerte. Le hablaron, y era la voz de la ira. Dijeron una palabra, y era la palabra de la culpa.
+La diosa se convirtió en un cuerpo colgado de un gancho.
+Cuando revivió, no la dejaron marcharse sin más. ¿Quién ha salido alguna vez de aquí? Si te vas, danos a otro.
+### La noche del diluvio
+También hicieron el ridículo.
+En la historia babilónica del diluvio, que se incluyó en el poema de Gilgamesh, los Anunnaki levantan antorchas y encienden la tierra con sus relámpagos. Era cosa suya aquella tormenta.
+Cuando vieron lo que habían hecho, se asustaron. Subieron al cielo de An y se acurrucaron contra la pared como perros. La diosa de los nacimientos gritaba. Y ellos, sentados con ella, lloraban, con los labios resecos. Ya nadie quedaba en el mundo para llevarles la comida.
+Pocas veces unos dioses han quedado tan mal en su propio poema.
+### El hombre que los llamó
+Dejemos los poemas. En la vida real, ¿quién hablaba de ellos?
+Uno de los primeros que los nombra con claridad es **[Gudea](gudea-de-lagash)**, que gobernó Lagash hacia el 2120 a. C. Construyó un gran templo para su dios y, cuando lo inauguró, invitó a todos. Los Anunna de Lagash estaban allí, dice, de pie, llenos de admiración.
+En las cuentas de los reyes de [Ur](iii-dinastia-de-ur) aparecen tres ofrendas. Unos animales, unas líneas. Para comparar, de otros dioses hay miles. Se los invocaba mucho y se les servía poco. Eran buenos para jurar y para maldecir. Que los Anunna lo maldigan, se escribía al final de una inscripción.
+Es lo que pasa cuando el responsable es un comité.
+### Cuando los mandaron abajo
+Después del 1600 a. C., la palabra empezó a cambiar de sitio.
+Los de arriba pasaron a llamarse **Igigi**. Los de abajo, **Anunnaki**. En el poema babilónico *Enuma Elish*, el dios Marduk pone en orden el universo y coloca a trescientos en el cielo y a otros trescientos en la tierra. Agradecidos, los Anunnaki se arremangan y le construyen Babilonia. Un año entero hicieron ladrillos.
+¿Por qué acabaron en el mundo de los muertos? No se sabe bien. Quizá porque ya hacían de jueces allí. Los propios escribas se liaban.
+Las últimas menciones son de cuando gobernaban en Babilonia los reyes griegos. Luego, dos mil años de silencio.
+### La nave
+En 1976, un escritor nacido en Bakú, **Zecharia Sitchin**, publicó un libro. Decía que los Anunnaki eran seres de un planeta llamado Nibiru, que habían venido a la tierra a por oro y que habían fabricado a los humanos para que trabajaran en las minas.
+Tuvo un éxito enorme. Se han vendido millones de ejemplares, y de ahí han salido videojuegos, series y miles de vídeos.
+Los que leen sumerio llevan desde entonces explicando lo mismo. **Nibiru** existe en los textos, y es un punto del cielo o una estrella, relacionada con Júpiter. Los textos no hablan de naves. Tampoco de oro que hubiera que llevarse. Las traducciones de Sitchin no las reconoce ningún especialista.
+Lo curioso es que sí cogió algo auténtico. La parte de los dioses que hacen a las personas para no trabajar está de verdad en las tablillas, y tiene casi cuatro mil años. No le hacía falta añadirle nada.
+# III. Quiénes eran
+## 3.1 El nombre
+**En pocas palabras.** «Los de semilla de príncipe», probablemente.
+Es decir, los hijos de alguien importante, y ese alguien era An. La forma acadia, *Anunnaku* o *Anunnaki*, sale de la sumeria. Que signifique «los que bajaron del cielo a la tierra» no es una traducción aceptada.
+## 3.2 Una asamblea, no una lista
+**En pocas palabras.** Ningún texto da todos los nombres.
+Se los llama hijos de An, y a veces hermanos entre sí. Los dioses que hoy se presentan como «los Anunnaki», de [Enlil](enlil-senor-del-viento) a [Inanna](inanna-ishtar-diosa-del-amor-y-la-guerra), son los grandes dioses del país. Es una lista moderna hecha con piezas antiguas.
+## 3.3 Cuántos eran
+**En pocas palabras.** Depende.
 | Texto | Cifra |
 | Un himno sumerio | Cincuenta Anunna de Eridu |
+| *El descenso de Inanna* | Siete jueces en el mundo inferior |
 | *Enuma Elish*, babilónico | Trescientos en el cielo y trescientos en el mundo inferior |
-Las cifras expresan grandeza. No proceden de un recuento.
-# Qué hacen en los mitos
-## Trabajar y quejarse
-En *Enki y Ninmah*, los dioses mayores vigilan y los menores cavan. De sus quejas nace la idea de crear a las personas.
-## Alabar
-En *Enki y el orden del mundo*, los Anunna se presentan ante [Enki](enki-ea-dios-de-las-aguas-y-la-sabiduria), lo elogian y reciben moradas en las ciudades. Es un retrato de corte: un señor y sus nobles.
-## Juzgar
-En [el descenso de Inanna](el-descenso-de-inanna-al-inframundo), los Anunna son los jueces del mundo inferior. Pronuncian sentencia contra la diosa y, cuando revive, exigen que alguien ocupe su lugar.
-# El cambio de sentido
-## Los de arriba y los de abajo
+Las cifras expresan grandeza. No proceden de un recuento. También podía haber grupos locales: los Anunna de Eridu, los Anunna de Lagash.
+## 3.4 Los de arriba y los de abajo
 Desde el II milenio a. C. se fue asentando un reparto: los Igigi en el cielo y los Anunnaki bajo la tierra. No todos los textos lo respetan. Brisch cree que la confusión puede ser ya antigua.
 !caja Se discute: ¿se les daba culto?
 **Adam Falkenstein** sostuvo en 1965 que no había pruebas de un culto a los Anunna como grupo.
 **Brisch** propone revisarlo, porque existen ofrendas registradas en la época de Ur. Reconoce que tres documentos son una base muy pequeña.
 !fin
-# Cierre
-## Mito y realidad
+# IV. Lo que queda de ellos
+## 4.1 Mito y realidad
 - **«Vinieron de otro planeta.»** Lo difundió Zecharia Sitchin en 1976 con traducciones que los especialistas rechazan. Los textos no hablan de naves, planetas de origen ni minas de oro.
 - **«Anunnaki significa “los que bajaron del cielo a la tierra”.»** No es una traducción aceptada.
 - **«Crearon a los humanos mezclando su sangre.»** Mezcla relatos distintos. En el poema sumerio, Enki, Namma y varias diosas usan arcilla. La sangre de un dios aparece en poemas babilónicos posteriores.
-## Lo que no sabemos
-- Qué dioses quedaban dentro o fuera del grupo en cada época.
-- Por qué el nombre pasó a designar a los de abajo.
-## Glosario
+- **«Medían tres metros.»** Los dioses se representan más grandes que las personas porque eran más importantes. Los reyes, también.
+## 4.2 Cómo lo sabemos
+Aparecen sobre todo en mitos, himnos, conjuros y maldiciones. Los documentos de cuentas apenas los nombran: se conocen tres registros de ofrendas de la época de Ur. La asirióloga Nicole Brisch advierte de que falta un estudio reciente y completo sobre el término.
+| Lo que es seguro | Lo que se cree | Lo que no sabemos |
+| Que la palabra designa a un grupo de dioses | Que significa «de semilla de príncipe» | Quién estaba dentro y quién fuera |
+| Que decidían los destinos | Que recibieron algún culto | Por qué acabaron en el mundo inferior |
+| Que ningún texto habla de otros planetas | Que Igigi y Anunnaki se confundieron pronto | Cómo se los imaginaban |
+## 4.3 Dónde verlos hoy
+No hay ninguna imagen antigua que lleve su nombre. Las que circulan por Internet son casi siempre **genios asirios con alas**, protectores de palacios, mil quinientos años posteriores a Sumer. Se pueden ver en el Museo Británico y en el Louvre. Los textos en que aparecen, como los cilindros de Gudea, están también en el Louvre.
+# V. Apéndices
+## 5.1 Glosario
 - **Igigi:** nombre colectivo de dioses, asociado más tarde al cielo.
 - **Destino (*namtar*):** lo que los dioses fijan para una persona, una ciudad o una cosa.
-## Documentos relacionados
+- **Nibiru:** nombre babilónico de un punto o cuerpo del cielo.
+## 5.2 Para seguir leyendo
 [Religión sumeria](religion-sumeria) · [An](an-anu-dios-del-cielo) · [El descenso de Inanna](el-descenso-de-inanna-al-inframundo) · [Gudea](gudea-de-lagash) · [Civilización sumeria](sumer)
-## Fuentes
+!nota Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.
+## 5.3 Fuentes
 **Consultadas para este documento**
 - Brisch, N. «Anunna (Anunnaku, Anunnaki) (a group of gods)». *Ancient Mesopotamian Gods and Goddesses*. Oracc.
 - The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford: *Enki y Ninmah* (1.1.2), *Enki y el orden del mundo* (1.1.3) y *El descenso de Inanna* (1.4.1).
+- *El debate entre el grano y la oveja* (5.3.2) y los cilindros de Gudea (2.1.7), en el mismo corpus de Oxford.
+- Wikipedia en inglés: «Atra-Hasis» y «Zecharia Sitchin».
 **Citadas a través de las anteriores**
 - Falkenstein, A. Estudio sobre los Anunna, 1965.
 - Black, J. y Green, A. *Gods, Demons and Symbols of Ancient Mesopotamia*, 1998.
+- Lambert, W. G. y Millard, A. R. *Atra-Hasis: The Babylonian Story of the Flood*, 1969.

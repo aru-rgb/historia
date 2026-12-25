@@ -1,0 +1,200 @@
+<style>
+figure.ia{margin:48px 0;clear:both}figure.ia.lat{float:right;clear:right;width:44%;margin:8px 0 24px 32px}figure.ia.lat.izq{float:left;clear:left;margin:8px 32px 24px 0}figure.ia.med{width:58%;margin-left:auto;margin-right:auto}figure.ia.est{width:34%;margin-left:auto;margin-right:auto}
+@media (max-width:760px){figure.ia.est{width:60%}figure.ia.lat,figure.ia.lat.izq,figure.ia.med{float:none;width:auto;margin:36px 0}}
+.ia .ia-m{position:relative;width:100%;container-type:inline-size}.ia .ia-l{position:relative}.ia .ia-m img{display:block;width:100%;height:auto;border-radius:4px;box-shadow:0 6px 24px rgba(0,0,0,.14)}
+.ia .ia-c{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;font-family:Outfit,Inter,sans-serif}
+.ia details{position:relative}.ia summary{list-style:none;cursor:zoom-in;display:block}.ia summary::-webkit-details-marker{display:none}
+.ia summary .ia-lupa{position:absolute;right:10px;top:10px;width:30px;height:30px;border-radius:50%;background:rgba(28,27,25,.62);color:#fff;display:flex;align-items:center;justify-content:center;font:600 17px/1 Outfit,sans-serif;opacity:.85}
+.ia summary:focus-visible{outline:2px solid #9A3B2C;outline-offset:4px}
+.ia .ia-c{display:none}.ia .ia-p{position:absolute;transform:translate(-50%,-50%);width:22px;height:22px;border-radius:50%;background:#FFF8E8;border:1.5px solid #3E2C1E;color:#2A1C10;font:700 12.5px/19px Outfit,sans-serif;text-align:center;box-shadow:0 1px 4px rgba(0,0,0,.35)}
+.ia .ia-fila{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px;margin-top:10px;font:400 12.5px/1.3 Outfit,sans-serif;color:#4A3524;text-align:center}.ia .ia-fila b{display:block;font-weight:600;font-size:13px}
+.ia .ia-gr .ia-c{display:block}.ia .ia-gr .ia-p~.ia-c{display:none}
+@container (max-width:430px){.ia .ia-p{width:18px;height:18px;font-size:11px;line-height:15px}.ia .ia-fila{font-size:11.5px;gap:5px}.ia .ia-fila b{font-size:12px;overflow-wrap:anywhere}}
+@container (max-width:560px){.ia .ia-gr .ia-r{font-size:42px;letter-spacing:0;font-weight:600}}
+@container (min-width:940px){.ia .ia-c{display:block}.ia .ia-p,.ia .ia-fila{display:none}}
+@container (min-width:640px){.ia .ia-gr .ia-p~.ia-c{display:block}.ia .ia-gr .ia-p{display:none}}
+.ia .ia-id{margin:10px 0 0;padding:0;list-style:none;counter-reset:id;columns:2;column-gap:24px;font-size:13px;line-height:1.45;color:#2E2B26}.ia .ia-id li,.page .ia .ia-id li{counter-increment:id;position:relative;padding-left:26px;margin:0 0 6px;break-inside:avoid;font-size:13px;line-height:1.45}
+.ia .ia-id li::before{content:counter(id);position:absolute;left:0;top:0;width:18px;height:18px;border-radius:50%;border:1.3px solid #3E2C1E;background:#FFF8E8;color:#2A1C10;font:700 11px/16px Outfit,sans-serif;text-align:center}@media (max-width:480px){.ia .ia-id{columns:1}}
+.ia details[open] summary::before{content:"";position:fixed;inset:0;z-index:1001;cursor:zoom-out}
+.ia details[open] summary::after{content:"×";position:fixed;top:12px;right:22px;z-index:1002;color:#fff;font:300 44px/1 Outfit,sans-serif;pointer-events:none}
+.ia .ia-zv{position:fixed;inset:0;z-index:1000;background:rgba(16,14,12,.97);display:flex;align-items:center;justify-content:center;padding:4vh 3vw}
+.ia .ia-zv .ia-m{width:min(94vw,calc(92vh*var(--ar)))}.ia .ia-zv img{box-shadow:none;border-radius:2px}
+.ia figcaption,.page .ia figcaption{font-size:13.5px;line-height:1.55;margin-top:12px;color:#4A4339}.ia figcaption b{color:#1C1B19}.ia .ia-n{font-weight:600;letter-spacing:.02em;color:#7A6048;margin-right:4px}
+.ia .ia-fu{display:block;margin-top:5px;font-size:12.5px;color:#6B655A}.ia .ia-av{display:block;margin-top:6px;font-size:12.5px;color:#7A6048}
+.ia .ia-av::before{content:"IA";display:inline-block;margin-right:6px;padding:0 5px;border:1px solid currentColor;border-radius:3px;font-size:10.5px;font-weight:600;letter-spacing:.06em}
+.ia .ia-ri{display:block;margin-top:4px;font-size:12.5px;color:#9A3B2C}.ia .ia-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.ia .ia-pend{display:flex;align-items:center;justify-content:center;aspect-ratio:16/9;border:2px dashed #C9B28E;border-radius:4px;color:#8A6A4A;font:500 15px Outfit,sans-serif;text-align:center;padding:12px}
+.ia .ia-tr{margin:10px 0 0;padding-left:20px;font-size:13px}.ia .ia-tr i{color:#6B5038}
+.ia .ia-av-no::before{content:none}.ia-ref{white-space:nowrap}.ia .ia-m>svg{display:block;width:100%;height:auto}
+section.hoja[data-p]:not(.perg){background:#fff!important;border-top:4px solid var(--hp)!important}section.hoja[data-p] h2{color:var(--hp)!important}section.hoja[data-p] .hb{background:var(--hp)!important}section.hoja[data-p] .box{background:#fff}
+@media (max-width:760px){.page .sm-tab{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:13.5px}.page .sm-tab td,.page .sm-tab th{min-width:120px}.page .sm-tab td:first-child,.page .sm-tab th:first-child{min-width:96px}.sm-myth{grid-template-columns:1fr}.sm-myth .r{border-left:0!important}}
+.hoja.perg{background-color:#EAD3A8!important;background-image:radial-gradient(ellipse at 50% 40%,rgba(255,248,230,.55) 0%,rgba(255,248,230,0) 55%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 60%,rgba(110,70,25,.28) 100%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .12 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E"),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='900'%3E%3Cfilter id='m'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.008' numOctaves='3' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .38 0 0 0 0 .15 0 0 0 .35 -.05'/%3E%3C/filter%3E%3Crect width='900' height='900' filter='url(%23m)'/%3E%3C/svg%3E");border-top:0!important;box-shadow:inset 0 0 0 1px rgba(120,80,30,.35),inset 0 0 0 7px #EAD3A8,inset 0 0 0 8px rgba(150,105,45,.45)}
+.hoja.perg p{color:#3B2A17!important}
+.hoja.perg h2{color:#6B4416!important;border-bottom-color:rgba(107,68,22,.4)!important}
+.hoja.perg .hb{background:#8A5A1E}.hoja.perg p b{color:#5A3510}.hoja.perg p.nota{border-left-color:#8A5A1E;color:#6B4E2E!important}
+.ia-pt{color:#8A6A4A;font-style:italic}.ia-fin{clear:both}
+
+.lt{list-style:none!important;margin:18px 0!important;padding:0 0 0 22px!important;border-left:3px solid var(--hc)}
+.lt li{position:relative;margin:0 0 16px!important;padding:0!important;list-style:none!important}
+.lt li::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--hc);box-sizing:border-box}
+.lt b{display:block;font:600 14px Outfit,sans-serif;color:var(--hc)}
+</style>
+<section class="hoja" data-blk="I. Introducción">
+<span class="hb">I. Introducción</span>
+<h2 id="1-1-de-un-vistazo">1.1 De un vistazo</h2>
+<p class="sm-lead">Está enfermo, no puede hablar y sus hermanos lo dan casi por muerto. Le dejan comida, incienso y un hacha en una cueva de la montaña, y siguen su camino hacia la guerra. Así empieza la historia de Lugalbanda, el héroe que no gana por ser fuerte, sino por ser amable con un pájaro.</p>
+<p>Si nunca has oído hablar de él, basta con quedarse con cuatro ideas:</p>
+<ul><li><b>De dónde era.</b> De <b><a href="#doc-uruk">Uruk</a></b>, en el sur del actual Irak, una de las primeras ciudades del mundo.</li><li><b>Cuándo.</b> En un tiempo de leyenda. La tradición lo coloca entre los reyes <a href="#doc-enmerkar">Enmerkar</a> y <a href="#doc-gilgamesh">Gilgamesh</a>.</li><li><b>Qué era.</b> Un soldado joven en los poemas, un rey en las listas y un <b>dios</b> al que llevaron ofrendas durante siglos.</li><li><b>Por qué se lo recuerda.</b> Por su aventura con el <b>ave Anzu</b> y por ser, según la tradición, el padre de Gilgamesh.</li></ul>
+<h3 id="ficha-rapida">Ficha rápida</h3>
+<div class="box"><dl class="sm-ficha"><dt>Nombre</dt><dd>Lugalbanda, que suele traducirse como «rey joven» o «rey fiero»</dd><dt>Época</dt><dd>Legendaria. La tradición lo coloca entre Enmerkar y Gilgamesh</dd><dt>Cargo</dt><dd>Soldado en los poemas; rey de Uruk en la Lista real, que lo llama «pastor»</dd><dt>Reinado, según la Lista real</dt><dd>1.200 años</dd><dt>Esposa</dt><dd>La diosa Ninsun</dd><dt>Hijo, según la tradición</dt><dd>Gilgamesh</dd><dt>Culto</dt><dd>Venerado como dios desde c. 2600 a. C.</dd><dt>Prueba de que reinó</dt><dd>Ninguna de su época</dd></dl></div>
+<figure class="ia est" id="foto-vaso-enmetena" style="--ar:0.6636"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Vaso de plata de Enmetena"><div class="ia-m"><img src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730" height="1100" loading="lazy" decoding="async" alt="Vaso de plata de Enmetena"></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Vaso de plata de Enmetena"><div class="ia-m"><img src="img/fotos/vaso-de-plata-de-enmetena.jpg" width="730" height="1100" loading="lazy" decoding="async" alt="Vaso de plata de Enmetena"></div></div></details><figcaption><span class="ia-n">Figura 1.</span><b>Vaso de plata de Enmetena</b>. El ave Anzu, con cabeza de león, grabada en el vaso de plata de Enmetena de Lagash. C. 2400 a. C. Museo del Louvre.<span class="ia-av ia-av-no">Fotografía real. Jastrow · Wikimedia Commons, dominio público.</span></figcaption></figure>
+<h3 id="linea-de-su-historia">Línea de su historia</h3>
+<ol class="lt"><li><b>Tiempo legendario</b>Campaña contra Aratta con el ejército de Enmerkar.</li><li><b>c. 2600 a. C.</b>Aparece en listas de dioses, y un texto de Abu Salabikh lo une a Ninsun.</li><li><b>c. 2112 – 2004 a. C.</b>Los reyes de Ur le hacen ofrendas. Se componen los poemas.</li><li><b>Siglo XIX a. C.</b>Sin-kashid de Uruk le construye un templo.</li><li><b>c. 1800 a. C.</b>Copias escolares que hoy leemos.</li></ol>
+<h2 id="1-2-por-que-importa">1.2 Por qué importa</h2>
+<p>Los héroes antiguos suelen ser el más fuerte, el mayor o el más valiente. Este es el pequeño, y lo primero que hace es caerse.</p>
+<p><b>Es uno de los primeros héroes que gana por cuidar a otro.</b> <b>Su cueva es uno de los relatos más antiguos sobre lo que se siente al estar enfermo y solo.</b> Y <b>los reyes de Ur lo eligieron como padre</b> cuando quisieron darse importancia. Podían haber escogido a cualquiera.</p>
+</section>
+<section class="hoja" data-blk="II. La historia contada">
+<span class="hb">II. La historia contada</span>
+<h2 id="la-historia-contada">La historia contada</h2>
+<p class="sm-lead">Esta es la historia de Lugalbanda contada entera y en orden, desde el día en que salió de casa hasta el templo que le levantaron siglos después. No es la vida de un hombre comprobado. Es todo lo que contaron de él, en dos poemas sumerios y en unas cuantas listas. Donde el texto está roto, se dice.</p>
+<h3 id="antes-de-todo">Antes de todo</h3>
+<p>El primer poema empieza muy atrás. Cuando el cielo se separó de la tierra. Cuando se trazaron los primeros límites, los primeros canales y los primeros pozos. Entonces reinaba en Uruk <b>Enmerkar</b>, el hijo del Sol.</p>
+<p>Los sumerios contaban esto hacia el 2100 a. C. Es como nuestro «érase una vez», solo que más preciso.</p>
+<p>No hay pruebas de que Lugalbanda existiera. De lo que contaban de él, en cambio, sabemos bastante.</p>
+<h3 id="el-octavo-hermano">El octavo hermano</h3>
+<p>Enmerkar quería las riquezas de <b>Aratta</b>, una ciudad al otro lado de siete montañas, y reunió a todo el mundo para ir a buscarlas. El ejército salió como una nube de polvo.</p>
+<p>Lo mandaban siete hermanos, todos guapos, todos fuertes, criados con la mejor leche. El octavo era el pequeño, <b>Lugalbanda</b>. Iba con ellos, callado.</p>
+<p>De su infancia no se dice nada más. No sabemos cómo se llamaban sus padres. Sí se nota, por lo que dirá después, que se acordaba mucho de ellos.</p>
+<h3 id="la-caida">La caída</h3>
+<p>A mitad del camino, en plena montaña, cayó enfermo.</p>
+<p>Fue de golpe. Se retorcía como una serpiente con la cabeza cortada. Le castañeteaban los dientes. No podía levantarse, ni cerrar la mano, ni decir qué le pasaba. El poema lo llama la enfermedad de la cabeza.</p>
+<p>Sus hermanos trajeron mantas y encendieron fuego, y no sirvió de nada. No podían curarlo. No podían llevárselo. No podían quedarse, porque había un ejército entero esperando.</p>
+<h3 id="una-cama-como-un-nido">Una cama como un nido</h3>
+<p>Así que buscaron una cueva y le hicieron una cama como si fuera un nido.</p>
+<p>Le dejaron dátiles, higos, queso, huevos, pan y cerveza, cada cosa en su cesta. Le dejaron incienso. Le pusieron el hacha junto a la cabeza y el puñal de hierro junto al pecho.</p>
+<p>Lo del puñal tiene su importancia. En aquel tiempo el hierro no se sabía fundir. Se recogía el que caía del cielo, en los meteoritos, y valía muchísimo. No le estaban dejando lo que sobraba.</p>
+<p>Si nuestro hermano se levanta, dijeron, comerá esto y volverá a casa. Y si no se levanta, a la vuelta recogeremos el cuerpo.</p>
+<p>Se fueron llorando. Es una escena rarísima en la literatura antigua, tan llena de héroes que no se ponen enfermos.</p>
+<h3 id="la-oracion-al-sol">La oración al Sol</h3>
+<p>Pasaron dos días y medio. Al atardecer, Lugalbanda abrió los ojos, vio el Sol que se iba y le habló.</p>
+<p><b><a href="#doc-utu-shamash-dios-del-sol-y-la-justicia">Utu</a></b>, no me dejes enfermo aquí. Aquí no está mi madre. Aquí no está mi padre. No tengo a nadie que diga: ay, mi niño. Un perro que se pierde lo pasa mal. Un hombre que se pierde lo pasa peor. No me dejes morir en una montaña que no conozco, como si fuera un cobarde.</p>
+<p>No pide la victoria ni la gloria. Pide que haya alguien.</p>
+<p>El Sol aceptó sus lágrimas, dice el poema, y le mandó ánimo hasta la cueva.</p>
+<h3 id="la-estrella-y-la-luna">La estrella y la Luna</h3>
+<p>Salió la estrella de la tarde, que es <b><a href="#doc-inanna-ishtar-diosa-del-amor-y-la-guerra">Inanna</a></b>, y la cueva se iluminó. Ojalá esto fuera mi ciudad, le dijo. Ojalá fuera el sitio donde me parió mi madre. La diosa lo tapó con el sueño, como con una manta.</p>
+<p>Salió la Luna, que para los sumerios era un dios, <b><a href="#doc-nanna-sin-dios-de-la-luna">Nanna</a></b>, y le habló como a un padre y como a un juez justo. La Luna le devolvió la vida y las fuerzas para ponerse en pie.</p>
+<figure class="ia" id="sumer-39" data-diseno="12 C · Religión · rituales" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: Libación de Ur-Nammu ante Nanna"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-39-1600.webp" srcset="img/civ/sumer/sumer-39-640.webp 640w, img/civ/sumer/sumer-39-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="Libación de Ur-Nammu ante Nanna. Ur-Nammu ofrece una libación ante el dios luna Nanna."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="Libación de Ur-Nammu ante Nanna"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-39-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 2.</span><b>Libación de Ur-Nammu ante Nanna</b>. Una ofrenda a los dioses. Rezar y ofrecer comida y bebida era la manera sumeria de pedir ayuda.<span class="ia-fu">Fuentes: Estela atribuida a Ur-Nammu (Penn Museum).</span><span class="ia-av">Reconstrucción generada con IA: lo esencial está documentado; algunos detalles son hipotéticos.</span></figcaption></figure>
+<h3 id="como-un-burro-salvaje">Como un burro salvaje</h3>
+<p>Cuando volvió a salir el Sol, Lugalbanda se levantó.</p>
+<p>Salió de la cueva, comió unas hierbas que crecían en la ladera y bebió agua de un río. Le sentaron bien. Echó a andar y luego a correr, dice el poema, como un burro salvaje.</p>
+<p>Para nosotros, no es un piropo. En la llanura era el animal más rápido que conocían.</p>
+<h3 id="el-primer-pan">El primer pan</h3>
+<p>Se le había acabado lo que le dejaron. Estaba solo, y no sabía cocinar.</p>
+<p>Golpeó una piedra contra otra hasta que saltó una chispa. Hizo fuego. No sabía hacer pan, insiste el poema, no conocía el horno, y aun así cogió la masa y la puso sobre siete brasas. Mientras se hacía, le puso por encima miel de dátil.</p>
+<p>Es una escena pequeña y muy seria. Un muchacho al que siempre se lo habían dado hecho aprende a hacerse el pan. Desde ese momento ya no depende de que vuelvan a buscarlo.</p>
+<h3 id="el-sueno-y-el-banquete">El sueño y el banquete</h3>
+<p>Luego hizo trampas y cazó un toro salvaje y dos cabras. Los ató. Se durmió, y en el sueño alguien le ordenó sacrificarlos antes de que saliera el Sol.</p>
+<p>Lo hizo. Asó la carne, y el humo subió como incienso. Invitó a los dioses más grandes a comer: a <b><a href="#doc-an-anu-dios-del-cielo">An</a></b>, a <b><a href="#doc-enlil-senor-del-viento">Enlil</a></b>, a <b><a href="#doc-enki-ea-dios-de-las-aguas-y-la-sabiduria">Enki</a></b> y a <b><a href="#doc-ninhursag-la-diosa-madre">Ninhursag</a></b>. Un soldado perdido, con un hoyo en el suelo por mesa, en mitad de la nada, daba de comer al cielo. Y fueron.</p>
+<p>El final de este poema está muy estropeado. Hay estrellas, demonios que entran de noche en las casas y luces que se encienden para la batalla. No se entiende bien.</p>
+<h3 id="un-nido-en-lo-alto">Un nido en lo alto</h3>
+<p>El segundo poema empieza con él todavía perdido, en las montañas más lejanas. Sin madre que lo aconseje, sin padre, sin nadie con quien hablar. Se le ocurre una idea.</p>
+<p>En lo alto de la montaña había un árbol inmenso, y en el árbol, el nido del <b>ave Anzu</b>. Cuando batía las alas temblaba el suelo. Tenía dientes de tiburón y garras de águila. Cazaba toros, y se llevaba uno en las patas y otro sobre los hombros.</p>
+<p>Había salido a cazar. En el nido estaba la cría, sola.</p>
+<p>Otro héroe habría pensado en matarla, o en robarla. A Lugalbanda se le ocurrió darle la merienda.</p>
+<h3 id="la-cria-con-los-ojos-pintados">La cría con los ojos pintados</h3>
+<p>Se subió y le dio pasteles con miel, carne salada y grasa de oveja. Le pintó los ojos con polvo negro, le puso en la cabeza ramitas de cedro y dejó el nido limpio y adornado como un templo. Después se escondió.</p>
+<p>Volvió el padre y dio su grito. Siempre que gritaba, la cría contestaba desde el nido. Esta vez, nada.</p>
+<p>Anzu y su mujer se pusieron a gemir, y a los dioses de la montaña les entró miedo y se metieron en las grietas como hormigas.</p>
+<p>Luego se acercaron. Y vieron el nido arreglado, y al pequeño con los ojos pintados, tan contento y tan lleno que no tenía ganas de contestar.</p>
+<h3 id="el-que-decide-los-destinos">El que decide los destinos</h3>
+<p>Yo decido los destinos, dijo el pájaro. Si el que ha hecho esto es un dios, será mi amigo. Si es un hombre, no dejaré que nadie en la montaña le haga daño. ¿Quién ha sido?</p>
+<p>Lugalbanda salió medio muerto de miedo. Lo primero que hizo fue decirle que era muy guapo.</p>
+<p>Funcionó. Suele funcionar.</p>
+<h3 id="lo-que-pidio">Lo que pidió</h3>
+<p>Anzu le ofreció barcos cargados de metales y de grano. No, gracias. Le ofreció flechas que siempre dieran en el blanco. No, gracias. Le ofreció el casco y la red de guerra de un dios. Tampoco. Le ofreció leche y mantequilla para siempre. Tampoco.</p>
+<p>Pues pide tú, le dijo.</p>
+<p>Quiero correr. Que mis piernas no se cansen nunca. Ir donde quiera, y llegar. Y si me das eso, cuando vuelva a mi ciudad diré a los escultores que te hagan una estatua, y tu nombre será famoso en Sumer.</p>
+<p>No es un capricho. Es lo que pide alguien que ha estado tres días sin poder mover las piernas.</p>
+<h3 id="el-secreto">El secreto</h3>
+<p>Anzu se lo dio, y le hizo una advertencia. Voy a volar por encima y tú irás por debajo hasta que veas a los tuyos. Pero no se lo cuentes a nadie. Ni a tus compañeros, ni a tus hermanos. Una suerte así trae envidias.</p>
+<p>Y volvió a su nido.</p>
+<h3 id="el-que-nadie-esperaba">El que nadie esperaba</h3>
+<p>Apareció en medio del campamento como quien baja del cielo. Sus hermanos lo tocaban para ver si era él. ¿Cómo has cruzado los ríos? ¿Qué has comido?</p>
+<p>Los crucé a zancadas, dijo. Bebí agua del suelo. Comí bellotas. Y no contó nada más.</p>
+<p>Lo abrazaron, lo besaron y le dieron de comer en la boca, como a un pajarito en un nido. Es la misma imagen que con la cría de Anzu, y no parece casual. Él había cuidado a uno que estaba solo, y ahora lo cuidaban a él.</p>
+<h3 id="un-ano-ante-la-muralla">Un año ante la muralla</h3>
+<p>Llegaron a Aratta. Y Aratta no caía.</p>
+<p>Desde las murallas llovían jabalinas y piedras, más que gotas en un año de lluvia. Pasó un año. Los de Uruk estaban metidos entre espinos, con serpientes, y nadie sabía el camino de vuelta.</p>
+<p>Enmerkar pidió un voluntario para llevar un mensaje a Uruk, a la diosa. Se lo pidió a los soldados. Silencio. Se lo pidió a los mejores. Silencio. Se levantó Lugalbanda. Iré yo, pero iré solo.</p>
+<h3 id="siete-montanas-antes-de-medianoche">Siete montañas antes de medianoche</h3>
+<p>Sus hermanos se asustaron. Nadie cruza solo esa montaña. El que va no vuelve. ¿Por qué solo? Él dijo que tenía prisa.</p>
+<p>No mentía. Tampoco decía toda la verdad.</p>
+<p>Cruzó las siete montañas y no era medianoche cuando entró en el templo de Inanna. La diosa lo miró como miraba a su marido. ¿Cómo es que vienes solo?, le dijo.</p>
+<h3 id="la-receta-de-inanna">La receta de Inanna</h3>
+<p>Lugalbanda repitió el mensaje palabra por palabra. Enmerkar estaba cansado y preguntaba por qué ella ya no lo quería.</p>
+<p>Inanna respondió con una especie de receta. En la orilla de un río claro hay un estanque, y en el estanque, un pez que se come a los demás. Hay unos <b>tamariscos</b>, unos arbolitos de ramas finas, y uno crece apartado. Que corte ese, que haga con él un cubo, que pesque ese pez y que me lo ofrezca. Entonces Aratta será suya. Y que se traiga a los que trabajan el metal y la piedra.</p>
+<p>El poema acaba así, con un elogio de Lugalbanda. No cuenta si Aratta cayó. Tampoco si él se lo dijo alguna vez a sus hermanos, ni si cumplió lo de la estatua.</p>
+<h3 id="de-mensajero-a-rey">De mensajero a rey</h3>
+<p>Después las historias se callan, y toman la palabra otras fuentes.</p>
+<p>La <b>Lista real sumeria</b>, que ordena a todos los reyes, dice que Lugalbanda, el pastor, fue rey de Uruk después de Enmerkar, y que reinó 1.200 años. Es la cifra más alta de toda su dinastía. Cómo pasó de mensajero a rey, no lo explica nadie.</p>
+<h3 id="el-marido-de-ninsun">El marido de Ninsun</h3>
+<p>La tradición le dio por esposa a una diosa, <b>Ninsun</b>, la vaca salvaje, y por hijo a Gilgamesh.</p>
+<p>Es posible que hubiera un poema sobre cómo se conocieron. Una tablilla de hacia el 2600 a. C., cuando casi no había literatura escrita, parece contarlo. Es corta y muy difícil de leer.</p>
+<p>En la epopeya de su hijo aparece solo de pasada, y es un detalle bonito. Cuando Gilgamesh mata al Toro del Cielo, dedica los cuernos a Lugalbanda y los cuelga en su dormitorio.</p>
+<h3 id="el-dios">El dios</h3>
+<p>Lo que sí consta es que lo tuvieron por un dios, y muy pronto. En esa misma época su nombre está ya en las listas de divinidades.</p>
+<p>Los reyes de <a href="#doc-ur">Ur</a>, hacia el 2100 a. C., decían que era su padre. <a href="#doc-ur-nammu">Ur-Nammu</a> y <a href="#doc-shulgi">Shulgi</a> le hacían ofrendas y presumían de ser hermanos de Gilgamesh. Más tarde, un rey de Uruk, <b><a href="#doc-sin-kashid-de-uruk">Sin-kashid</a></b>, le construyó un templo para que viviera con su mujer y puso a su propia hija de sacerdotisa.</p>
+<p>El pequeño al que nadie sabía cómo bajar de la montaña había llegado bastante alto.</p>
+</section>
+<section class="hoja" data-blk="III. El mundo de los poemas">
+<span class="hb">III. El mundo de los poemas</span>
+<h2 id="3-1-la-montana-vista-desde-la-llanura">3.1 La montaña, vista desde la llanura</h2>
+<p><b>En pocas palabras.</b> Para un sumerio, la montaña era otro planeta.</p>
+<p>Hacía frío, no había caminos, no se veía el horizonte. De allí venían la piedra y el metal, y también los enemigos. Que alguien se quedara solo en ella era lo peor que le podía pasar.</p>
+<figure class="ia" id="sumer-02" data-diseno="08 B · Paisajes · aéreo" style="--ar:1.7778"><details><summary title="Ampliar imagen" aria-label="Ampliar imagen: El territorio de Sumer desde el aire"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-02-1600.webp" srcset="img/civ/sumer/sumer-02-640.webp 640w, img/civ/sumer/sumer-02-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 960px" width="2048" height="1152" loading="lazy" decoding="async" alt="El territorio de Sumer desde el aire. Vista aérea de la llanura aluvial: ciudades, canales, campos y marismas hasta el golfo."></div></div><span class="ia-lupa" aria-hidden="true">+</span></summary><div class="ia-zv" role="dialog" aria-label="El territorio de Sumer desde el aire"><div class="ia-m"><div class="ia-l"><img src="img/civ/sumer/sumer-02-2048.webp" width="2048" height="1152" loading="lazy" decoding="async" alt=""></div></div></div></details><figcaption><span class="ia-n">Figura 3.</span><b>El territorio de Sumer desde el aire</b>. Vista aérea de la llanura aluvial: ciudades, canales, campos y marismas hasta el golfo.<span class="ia-fu">Fuentes: Adams, Heartland of Cities (1981); prospecciones de Ur, Uruk y Eridu.</span><span class="ia-av">Reconstrucción generada con IA a partir de hallazgos y fuentes de la época.</span></figcaption></figure>
+<p>Aratta, la ciudad a la que iban, no se ha encontrado. Muchos creen que es un lugar inventado. Más sobre ella en <a href="#doc-enmerkar">Enmerkar</a>.</p>
+<h2 id="3-2-los-personajes-de-su-historia">3.2 Los personajes de su historia</h2>
+<ul><li><b><a href="#doc-enmerkar">Enmerkar</a>.</b> Su rey. Le confía el mensaje.</li><li><b>Sus siete hermanos.</b> Mandan las tropas. Lo dejan en la cueva y lo reciben a la vuelta.</li><li><b>Anzu.</b> El pájaro que decide los destinos.</li><li><b>Ninsun.</b> Diosa, su esposa.</li><li><b><a href="#doc-gilgamesh">Gilgamesh</a>.</b> Su hijo, según la tradición.</li><li><b><a href="#doc-sin-kashid-de-uruk">Sin-kashid</a></b>, siglo XIX a. C. El rey que le construyó un templo.</li></ul>
+</section>
+<section class="hoja" data-blk="IV. Lo que hizo, según la leyenda">
+<span class="hb">IV. Lo que hizo, según la leyenda</span>
+<h2 id="4-1-los-dos-poemas">4.1 Los dos poemas</h2>
+<p><b>En pocas palabras.</b> Quizá eran dos partes de una sola historia. No se sabe seguro.</p>
+<table class="sm-tab"><thead><tr><th>Poema</th><th>De qué trata</th></tr></thead><tbody><tr><td>Lugalbanda en la cueva de la montaña</td><td>La enfermedad, las oraciones, el pan y el banquete de los dioses</td></tr><tr><td>Lugalbanda y el ave Anzu</td><td>El nido, el don de correr, el asedio y el mensaje a Inanna</td></tr></tbody></table>
+<h2 id="4-2-como-era">4.2 Cómo era</h2>
+<p><b>En pocas palabras.</b> Un héroe distinto.</p>
+<p><b>Es el pequeño,</b> y nadie cuenta con él. <b>Es amable,</b> y también astuto: cuida a la cría pensando en lo que va a pedir. <b>No es ambicioso.</b> Rechaza riquezas y armas. <b>Sabe callar.</b> Guarda el secreto hasta el final.</p>
+<p>El asiriólogo Herman Vanstiphout reunió sus poemas con los de Enmerkar bajo el nombre de «la materia de Aratta», como se habla de la materia de Bretaña para las historias del rey Arturo.</p>
+</section>
+<section class="hoja" data-blk="V. El final y lo que queda">
+<span class="hb">V. El final y lo que queda</span>
+<h2 id="5-1-lo-que-dejo">5.1 Lo que dejó</h2>
+<p><b>En pocas palabras.</b> Un cuento que se parece a muchos.</p>
+<p>El hermano menor al que nadie valora. El animal agradecido. El don que se pierde si lo cuentas. Los tres aparecen después en cuentos de medio mundo. No hace falta pensar que vengan de aquí. Pero aquí ya estaban, hace cuatro mil años.</p>
+<h2 id="5-2-mito-y-realidad">5.2 Mito y realidad</h2>
+<p><b>En pocas palabras.</b> El dios es seguro. El hombre, no.</p>
+<div class="box"><h4>Se discute: ¿existió Lugalbanda?</h4>
+<p>Se ha intentado situarlo en los primeros siglos del III milenio a. C., combinando los poemas y la arqueología. El <i>Reallexikon der Assyriologie</i>, la gran enciclopedia de la especialidad, considera que los datos no lo permiten.</p>
+</div>
+<ul><li><b>«Fue el padre de Gilgamesh.»</b> En la tradición, sí. La Lista real, sin embargo, coloca entre los dos a Dumuzi el pescador y da a Gilgamesh otro padre.</li><li><b>«Reinó 1.200 años.»</b> Es una cifra simbólica.</li><li><b>«Conquistó Aratta.»</b> Los poemas acaban antes.</li></ul>
+<h2 id="5-3-como-lo-sabemos">5.3 Cómo lo sabemos</h2>
+<p><b>En pocas palabras.</b> Por dos poemas, listas de dioses, la Lista real y las inscripciones de un rey que le hizo un templo.</p>
+<p>Los poemas se leen en copias de hacia el 1800 a. C. Un fragmento de la época de los reyes de Ur muestra que ya existían antes, con otra redacción.</p>
+<table class="sm-tab"><thead><tr><th>Lo que es seguro</th><th>Lo que se cree</th><th>Lo que no sabemos</th></tr></thead><tbody><tr><td>Que se le veneraba como dios hacia el 2600 a. C.</td><td>Que los poemas se compusieron en la corte de Ur</td><td>Si existió</td></tr><tr><td>Que los reyes de Ur se llamaban hijos suyos</td><td>Que los dos forman una sola historia</td><td>Cómo termina el poema de la cueva</td></tr><tr><td>Que Sin-kashid le construyó un templo</td><td>Que hubo un relato sobre su boda con Ninsun</td><td>Cómo imaginaban que había llegado a ser rey</td></tr></tbody></table>
+<h2 id="5-4-donde-verlo-hoy">5.4 Dónde verlo hoy</h2>
+<p>Las tablillas están repartidas entre varias colecciones, con un grupo importante en el museo de la Universidad de Pensilvania, en Filadelfia. La traducción completa al inglés está en la web de la Universidad de Oxford (ETCSL).</p>
+</section>
+<section class="hoja" data-blk="VI. Apéndices">
+<span class="hb">VI. Apéndices</span>
+<h2 id="6-1-glosario">6.1 Glosario</h2>
+<ul><li><b>Anzu:</b> ave gigantesca de los mitos, representada a veces con cabeza de león.</li><li><b>Aratta:</b> ciudad lejana de los poemas sumerios.</li><li><b>Lista real sumeria:</b> relación de reyes por ciudades, mitad historia y mitad leyenda.</li><li><b>Ninsun:</b> diosa relacionada con las vacas y con Uruk.</li><li><b>Tamarisco:</b> arbolito de ramas finas que crece en suelos salados.</li></ul>
+<h2 id="6-2-para-seguir-leyendo">6.2 Para seguir leyendo</h2>
+<p><a href="#doc-sumer">Civilización sumeria</a> · <a href="#doc-uruk">Uruk</a> · <a href="#doc-enmerkar">Enmerkar</a> · <a href="#doc-gilgamesh">Gilgamesh</a> · <a href="#doc-primera-dinastia-de-uruk">Primera dinastía de Uruk</a> · <a href="#doc-shulgi">Shulgi</a></p>
+<p class="nota">Algunos de los documentos enlazados están todavía en preparación. En esos casos el enlace lleva a su ficha.</p>
+<h2 id="6-3-fuentes">6.3 Fuentes</h2>
+<p><b>Consultadas para este documento</b></p>
+<ul><li><i>Lugalbanda en la cueva de la montaña</i> (1.8.2.1), <i>Lugalbanda y el ave Anzu</i> (1.8.2.2) y <i>Lista real sumeria</i> (2.1.1). The Electronic Text Corpus of Sumerian Literature, Universidad de Oxford.</li><li>Wikipedia en inglés: «Lugalbanda».</li></ul>
+<p><b>Citadas a través de las anteriores</b></p>
+<ul><li><i>Reallexikon der Assyriologie</i>, vol. 7, «Lugalbanda».</li><li>Jacobsen, T. «Lugalbanda and Ninsuna». <i>Journal of Cuneiform Studies</i> 41, 1989.</li><li>Vanstiphout, H. <i>Epics of Sumerian Kings: The Matter of Aratta</i>. Society of Biblical Literature, 2003.</li></ul>
+</section>
