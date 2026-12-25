@@ -22,5 +22,9 @@
  "caida-de-ur": {
   "paginas": 20,
   "mb": 2.7
+ },
+ "ur": {
+  "paginas": 33,
+  "mb": 6.3
  }
 }
