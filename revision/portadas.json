@@ -16,5 +16,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:07:23Z",
   "kb": 83.3
+ },
+ "administracion": {
+  "estado": "pendiente",
+  "titulo": "Administración territorial",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/administracion.webp",
+  "mini": "img/portadas-enc/administracion-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "cf75a905f0c11cf3",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T02:07:55Z",
+  "kb": 88.6
  }
 }
