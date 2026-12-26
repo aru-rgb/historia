@@ -103,6 +103,15 @@ select public.eliminar_mi_cuenta(); reset role;
 select prueba.bien(not exists (select from auth.users where email = 'ana@x') and (select count(*) from public.progreso) = 1, 'desaparece todo lo suyo');
 select prueba.bien((select count(*) from public.perfiles) = 10, 'y nada de los demás');
 
+\echo '--- Registros sin terminar'
+select prueba.bien(privado.borrar_sin_terminar() = 0, 'los recientes no se borran');
+insert into auth.users (email, email_confirmed_at, raw_user_meta_data, created_at) values
+ ('sinfin@x', now(), '{}', now() - interval '31 days'), ('sinconfirmar@x', null, '{"nombre":"Ivo","terminos":"1","edad":true}', now() - interval '31 days'), ('aun@x', now(), '{}', now() - interval '29 days'),
+ ('antigua@x', now(), '{"nombre":"Julia","terminos":"1","edad":true}', now() - interval '900 days');
+update public.perfiles set terminos = '0' where nombre = 'Julia';
+select prueba.bien(privado.borrar_sin_terminar() = 2, 'a los 30 días se borran los que no se terminaron');
+select prueba.bien((select array_agg(email order by email) from auth.users where email in ('sinfin@x', 'sinconfirmar@x', 'aun@x', 'antigua@x')) = array['antigua@x', 'aun@x'], 'y siguen los que aún tienen plazo y las cuentas de siempre');
+
 \echo '--- Repaso general'
 select prueba.bien(not exists (select from pg_class c join pg_namespace n on n.oid = c.relnamespace where n.nspname = 'public' and c.relkind = 'r' and not c.relrowsecurity), 'ninguna tabla pública sin permisos por fila');
 select prueba.bien(not exists (select from pg_proc p join pg_namespace n on n.oid = p.pronamespace where n.nspname in ('public', 'privado') and p.prosecdef and not coalesce(p.proconfig @> array['search_path=""'], false)), 'toda función con privilegios fija su search_path');

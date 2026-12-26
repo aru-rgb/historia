@@ -8,6 +8,7 @@ La web sigue en GitHub Pages. Supabase guarda las cuentas, el progreso de cada u
 
 - `servidor/migraciones/0001_cuentas.sql`: tablas, permisos y funciones.
 - `servidor/migraciones/0002_edad_y_aceptaciones.sql`: edad mínima declarada e historial de términos aceptados. **Sin aplicar en el proyecto real.**
+- `servidor/migraciones/0003_limpieza.sql`: borra cada noche los registros sin terminar de más de 30 días. **Sin aplicar.** El aviso y borrado de cuentas sin uso a los 24 meses está decidido y pendiente: necesita un servicio de correo.
 - `servidor/pruebas/probar.sh`: prueba los permisos en un PostgreSQL de usar y tirar, haciéndose pasar por visitantes y usuarios. Hay que pasarla tras cualquier cambio.
 - `servidor/pruebas/completa.js`: abre la web en un navegador contra el programa de sesiones de Supabase (`supabase/auth`) y un PostgreSQL de verdad. Cómo prepararlo, en su cabecera. La API y el almacén los imita la propia prueba: lo esencial se repite en el proyecto real.
 - `cuenta/cuenta.js`: conexión, sesión y sincronización. `cuenta/acceso.js`: ventana de registro y entrada; se carga al abrirla. `cuenta/vendor/`: biblioteca oficial de Supabase, sin modificar.
@@ -40,6 +41,6 @@ Proyecto `historia` (`faspdxxjnvfksvxngpqg`), en París, plan gratis. Migración
 1. En Supabase, «Authentication» → «URL Configuration»: `https://aru-rgb.github.io/historia/` como «Site URL» y como única dirección de vuelta.
 2. Google como forma de entrar: cliente de Google Cloud con vuelta a `https://faspdxxjnvfksvxngpqg.supabase.co/auth/v1/callback`. El secreto se escribe solo en Supabase.
 3. Apagar el registro con correo en Supabase. Para abrirlo hacen falta un dominio, un servicio de envío y un captcha: el correo de Supabase solo escribe al equipo del proyecto. Entonces, contraseñas de 10 caracteres.
-4. Aplicar la migración `0002`. La ventana de registro ya no funciona sin ella.
+4. Aplicar las migraciones `0002` y `0003`. La ventana de registro ya no funciona sin la primera.
 5. `cuenta/aviso-legal.html`, `cuenta/terminos.html`, `cuenta/privacidad.html` y `cuenta/cookies.html`, aprobados por Adrià. Sin ellos no se abre el registro. Al cambiarlos hay que subir la versión en `privado.ajustes`, `cuenta.js` y `acceso.js`.
 6. Poner `google: true` en `CONFIG` y probar una entrada real con Google.
