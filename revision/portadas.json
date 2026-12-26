@@ -1798,5 +1798,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:54:20Z",
   "kb": 102.0
+ },
+ "enc-sociedad": {
+  "estado": "pendiente",
+  "titulo": "Sociedad y cultura",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/enc-sociedad.webp",
+  "mini": "img/portadas-enc/enc-sociedad-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "5a114f89a08c2c31",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:54:52Z",
+  "kb": 90.3
  }
 }
