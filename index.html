@@ -140,40 +140,39 @@ h2.sec{font-size:clamp(28px,3.4vw,38px);margin:48px 0 18px}
 .cat li a:hover{color:var(--gold)}
 .st{flex:none;width:9px;height:9px;border-radius:50%;margin-top:7px;border:1.5px solid rgba(255,255,255,.28)}.st.ok{background:var(--din);border-color:var(--din);box-shadow:0 0 8px var(--din)}.st.go{background:var(--gold);border-color:var(--gold)}
 #app.wide{max-width:none;padding:0 max(3vw,16px)}
-.zth{position:relative;display:block;overflow:hidden;background:#0a1220}.zth img{position:absolute;max-width:none;filter:saturate(1.25) brightness(1.25) contrast(1.05)}
-.zth i{position:absolute;width:7px;height:7px;margin:-3.5px 0 0 -3.5px;border-radius:50%;background:var(--z);box-shadow:0 0 0 2px rgba(0,0,0,.5),0 0 10px var(--z)}
+/* Zonas y fichas de una época con el estilo de las enciclopedias: color del apartado (--c) y mapa de cada zona en dorado (img/emblemas/zona-*) */
 .ezone{margin-top:40px;position:relative}
-.ezup{position:absolute;top:16px;right:16px;z-index:3;font:inherit;font-size:13px;font-weight:500;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(8,13,22,.72);color:var(--ink);cursor:pointer;backdrop-filter:blur(6px);transition:background .2s,border-color .2s}.ezup:hover{border-color:var(--z);background:color-mix(in srgb,var(--z) 30%,rgba(8,13,22,.8))}
-.ezban{position:relative;display:flex;align-items:stretch;height:200px;margin-bottom:16px;border-radius:16px;overflow:hidden;border:1px solid color-mix(in srgb,var(--z) 50%,transparent);background:radial-gradient(120% 140% at 0% 0%,color-mix(in srgb,var(--z) 32%,transparent),rgba(9,14,23,.92) 60%);color:var(--ink);text-decoration:none;box-shadow:0 18px 40px -26px var(--z)}
-.ezban::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--z)}
-.ezinfo{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:22px 28px 22px 32px;flex:1;min-width:0}
-.ezk{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--z)}.ezk svg{width:15px;height:15px}
-.ezban h3{font-family:Outfit,sans-serif;font-size:clamp(26px,3vw,38px);line-height:1.05;margin:0;letter-spacing:-.01em}
-.ezc{font-size:14px;color:var(--soft)}.ezc b{color:var(--ink);font-family:Outfit,sans-serif}
-.ezmap{align-self:flex-start;margin-top:6px;font-size:13.5px;font-weight:500;color:#0B121B;background:var(--z);padding:6px 14px;border-radius:999px;transition:transform .2s}
-a.ezban:hover .ezmap{transform:translateX(4px)}a.ezban:hover{border-color:var(--z)}
-.ezban>.zth{position:absolute;right:0;top:0;height:100%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 40%);mask-image:linear-gradient(90deg,transparent,#000 40%)}
-a.ezban:hover>.zth img{transform:scale(1.04)}.ezban>.zth img{transition:transform .8s;transform-origin:center}
-@media(max-width:640px){.ezban{height:170px}.ezban>.zth{opacity:.55}}
+.ezup{position:absolute;top:18px;right:18px;z-index:3;font:600 13.5px Outfit,sans-serif;padding:8px 15px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(8,13,22,.5);color:#fff;cursor:pointer;transition:background .2s,border-color .2s}.ezup:hover{border-color:var(--gold);background:rgba(8,13,22,.8)}
+.ezban{position:relative;display:flex;align-items:stretch;height:240px;margin-bottom:14px;border-radius:14px;overflow:hidden;background:linear-gradient(transparent 30%,rgba(11,18,27,.6)),radial-gradient(110% 150% at 15% 0%,var(--c),color-mix(in srgb,var(--c) 34%,#0B121B) 58%,color-mix(in srgb,var(--c) 14%,#0B121B));color:#fff;text-decoration:none}
+.ezban::after,.ecard::after{content:"";position:absolute;inset:9px;border:2px solid var(--gold);border-radius:8px;opacity:0;transform:scale(1.01);transition:opacity .25s,transform .35s;pointer-events:none}a.ezban:hover::after,a.ezban:focus-visible::after,.ecard:hover::after,.ecard:focus-visible::after{opacity:1;transform:none}a.ezban:hover{color:#fff}a.ezban:focus-visible,.ecard:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.ezinfo{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:26px 32px;flex:1;min-width:0}
+.ezk{display:inline-flex;align-items:center;gap:8px;margin-bottom:auto;font:600 15px Outfit,sans-serif;color:#FFE09A}.ezk svg{width:17px;height:17px}
+.ezban h3{font:700 clamp(30px,3.6vw,52px)/1.05 Outfit,sans-serif;margin:0;max-width:calc(100% - 370px);text-wrap:balance}
+.ezc,.ezmap{font:600 15.5px Outfit,sans-serif;color:#FFD877}.ezmap{align-self:flex-start;color:#fff}a.ezban:hover .ezmap{color:var(--gold)}
+.ezban>img{position:absolute;right:210px;top:50%;height:204px;width:204px;translate:0 -50%;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5));transition:transform .35s}a.ezban:hover>img{transform:scale(1.06)}
+@media(max-width:900px){.ezban{height:210px}.ezinfo{padding:20px}.ezban h3{font-size:28px;max-width:calc(100% - 128px)}.ezban>img{right:14px;top:auto;bottom:16px;width:132px;height:132px;translate:0}.ezup{top:12px;right:12px}}
+@media(max-width:430px){.ezban h3{font-size:24px;max-width:calc(100% - 100px)}.ezban>img{width:112px;height:112px;right:10px}}
 .ecards{display:block}.ecardg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
 @media(min-width:1500px){#app.wide .ecardg{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
 .zback{margin-left:auto;color:var(--gold);font-size:14px;text-decoration:none;align-self:center}
 .etbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px}.etbar .legend{margin:0}.etsub{font-size:14px;color:var(--soft)}
-.ecard{position:relative;display:flex;flex-direction:column;gap:4px;padding:14px 30px 14px 16px;background:var(--panel);border:1px solid rgba(255,255,255,.08);border-left:3px solid color-mix(in srgb,var(--c) 45%,transparent);color:var(--ink);text-decoration:none;font-size:15px;line-height:1.3;transition:border-color .2s,transform .2s}
-.ecard:hover{transform:translateY(-2px);border-color:var(--c);color:var(--gold)}
-.ecard.pub{border-left-color:var(--c);background:linear-gradient(90deg,color-mix(in srgb,var(--c) 14%,transparent),var(--panel) 60%)}
-.ecard small{font-size:12px;color:var(--mute)}.ecard .st{position:absolute;top:10px;right:12px}
+.ecard{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:5px;min-height:104px;box-sizing:border-box;padding:18px 32px 16px 18px;border-radius:12px;overflow:hidden;background:radial-gradient(130% 130% at 15% 0%,color-mix(in srgb,var(--c) 46%,#0B121B),color-mix(in srgb,var(--c) 17%,#0B121B) 75%);color:#fff;text-decoration:none;font:600 16.5px/1.22 Outfit,sans-serif}.ecard::after{inset:5px;border-width:1.5px;border-radius:8px}
+.ecard:hover{color:#fff}
+.ecard.pub{background:linear-gradient(transparent 30%,rgba(11,18,27,.45)),radial-gradient(130% 130% at 15% 0%,color-mix(in srgb,var(--c) 80%,#0B121B),color-mix(in srgb,var(--c) 46%,#0B121B) 80%)}
+.ecard small{font:500 13px Inter,sans-serif;color:#d8d2c4}.ecard.pub small{color:#FFE09A}.ecard .st{position:absolute;top:14px;right:14px;margin:0}
 .ecards .empty{color:var(--mute)}
 .legend{display:flex;gap:18px;font-size:13px;color:var(--mute);margin:-6px 0 16px}.legend span{display:inline-flex;align-items:center;gap:7px}.legend .st{margin:0}
-.ephead{padding:56px 0 28px;display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end}
-.ephead .k{color:var(--gold);font-size:14px;font-weight:500}.ephead h1{font-size:clamp(38px,5vw,56px);font-weight:800;margin:8px 0 10px}.ephead p{color:var(--soft);max-width:680px;margin:0;font-size:17px}
+.ephead{position:relative;overflow:hidden;box-sizing:border-box;min-height:300px;margin:18px 0;padding:30px 36px;border-radius:14px;background:linear-gradient(transparent 30%,rgba(11,18,27,.6)),radial-gradient(110% 150% at 15% 0%,var(--c),color-mix(in srgb,var(--c) 34%,#0B121B) 58%,color-mix(in srgb,var(--c) 14%,#0B121B));display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:flex-end;isolation:isolate}
+.ephead::after{content:attr(data-r);position:absolute;z-index:-1;right:36px;top:14px;font:800 clamp(96px,13vw,200px)/1 Outfit,sans-serif;letter-spacing:-.02em;background:linear-gradient(160deg,#FFE9AE,#D9992F 45%,#7A4A12 80%,#C98B2B);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 6px 9px rgba(0,0,0,.45));opacity:.9}.epfoto::after{content:none}
+.ephead .k{color:#FFE09A;font:600 15.5px Outfit,sans-serif}.ephead h1{font:700 clamp(36px,5vw,68px)/1.04 Outfit,sans-serif;margin:8px 0 10px;text-wrap:balance;max-width:min(900px,58vw)}.ephead p{color:#f1e9da;max-width:680px;margin:0;font-size:17px;line-height:1.5}
+@media(max-width:760px){.ephead{padding:22px 20px;min-height:270px}.ephead h1{max-width:none}.ephead .pn{flex:0 0 100%}.ephead::after{right:18px;top:auto;bottom:16px;font-size:64px}.ecard{min-height:84px}}
 /* Portada con foto y resumen de la época (guerras mundiales) */
-.ephead.epfoto{position:relative;overflow:hidden;min-height:min(56vh,480px);margin-top:20px;padding:56px clamp(20px,4vw,52px) 40px;box-sizing:border-box;border:1px solid var(--line);border-radius:18px;isolation:isolate}
+.ephead.epfoto{position:relative;overflow:hidden;min-height:min(56vh,480px);margin-top:20px;padding:56px clamp(20px,4vw,52px) 40px;box-sizing:border-box;border-radius:14px;isolation:isolate}
 .epfoto>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:sepia(.18) contrast(1.02)}
 .epfoto::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(9,14,23,.94) 4%,rgba(9,14,23,.62) 48%,rgba(9,14,23,.12) 100%)}
 .epfoto p{color:#E9E3D7}.epcred{position:absolute;right:16px;bottom:10px;max-width:calc(100% - 32px);font-size:11px;color:#CFC8BA;text-align:right}
 .epres{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;margin:18px 0 26px;align-items:start}.epres>div{min-width:0}
-.epr{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px 26px}.epr+.epr{margin-top:18px}
+.epr{background:radial-gradient(110% 90% at 12% 0%,color-mix(in srgb,var(--c) 34%,#0B121B),color-mix(in srgb,var(--c) 11%,#0B121B) 75%);border-radius:14px;padding:22px 26px}.epr+.epr{margin-top:18px}
 .epr h2{font:700 21px Outfit,sans-serif;margin:0 0 14px;color:#fff}
 .epcron{list-style:none;margin:0;padding:0}.epcron li{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:8px 0;border-top:1px solid rgba(255,255,255,.07);font-size:15px;line-height:1.4}.epcron li:first-child{border-top:0}
 .epcron li>:last-child::first-letter{text-transform:uppercase}.epcron time{color:var(--gold);font:600 13.5px/1.55 Outfit,sans-serif}.epr a{color:var(--ink);text-decoration:none}.epr a:hover,.epr a:hover b{color:var(--gold)}
@@ -182,7 +181,7 @@ a.ezban:hover>.zth img{transform:scale(1.04)}.ezban>.zth img{transition:transfor
 .epban b{font-weight:500}.epban small{color:var(--mute);font-size:12px}.epban a:hover,.epprot a:hover{border-color:var(--gold)}
 @media(max-width:860px){.epres{grid-template-columns:minmax(0,1fr)}.epr{padding:18px}.epfoto.ephead{padding:140px 20px 46px;min-height:0}}
 @media(max-width:480px){.epcron li{grid-template-columns:92px 1fr;gap:10px}}
-.pn{display:flex;gap:10px}.pn a{width:48px;height:48px;display:grid;place-items:center;border:1px solid var(--gold);text-decoration:none;font-size:20px}
+.pn{display:flex;gap:10px}.pn a{width:48px;height:48px;display:grid;place-items:center;border:1.5px solid var(--gold);border-radius:12px;background:rgba(8,13,22,.55);text-decoration:none;font-size:20px;transition:background .2s,color .2s}.pn a:hover{background:var(--gold);color:#0B121B}
 .doc{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:32px;padding:48px 0;align-items:stretch}
 .side{display:flex;flex-direction:column;gap:16px}
 .toc{position:sticky;top:84px;max-height:calc(100vh - 100px);overflow:auto;background:rgba(14,22,32,.92);border:1px solid var(--line);padding:14px 10px 12px 14px;scrollbar-width:thin}
@@ -2615,7 +2614,6 @@ function arboles(sel){
 }
 const ZONAS={E:{n:"Europa",v:[-26,46,72,33]},O:{n:"Oriente Próximo",v:[24,64,44,11]},F:{n:"África",v:[-22,55,38,-36]},C:{n:"Asia central y estepas",v:[44,122,57,32]},I:{n:"Asia del Sur",v:[60,98,37,5]},A:{n:"Asia oriental",v:[94,148,52,17]},S:{n:"Sudeste asiático",v:[90,142,25,-12]},P:{n:"Oceanía y Pacífico",v:[110,180,12,-48]},N:{n:"Norteamérica",v:[-170,-50,73,22]},M:{n:"Mesoamérica y Caribe",v:[-118,-58,33,6]},U:{n:"Sudamérica",v:[-86,-32,13,-56]},G:{n:"Varias regiones",v:null},X:{n:"Sin zona asignada",v:null}};
 const ZCOL={E:"#7A9CFF",O:"#F0B54A",F:"#EE7D4E",C:"#D4B373",I:"#FF8FB1",A:"#EF5A5F",S:"#2FC5A0",P:"#3DB9EC",N:"#8FD06B",M:"#F2D04A",U:"#B57BFF",G:"#9AA4B2",X:"#6B7280"};
-const zthumb=(z,L,R)=>{let [l1,l2,t1,t2]=ZONAS[z].v||[-180,180,84,-58];const cx=(l1+l2)/2,cy=(t1+t2)/2;let w=l2-l1,h=t1-t2;if(w/h<R)w=h*R;else h=w/R;l1=cx-w/2;t1=cy+h/2;if(w<=360){l1=Math.max(-180,Math.min(180-w,l1))}if(h<=180){t1=Math.min(90,Math.max(-90+h,t1))}const dots="";return `<span class="zth" style="aspect-ratio:${R}"><img src="earth.jpg" alt="" loading="lazy" style="width:${(36000/w).toFixed(2)}%;height:${(18000/h).toFixed(2)}%;left:${(-(l1+180)/w*100).toFixed(2)}%;top:${(-(90-t1)/h*100).toFixed(2)}%">${dots}</span>`};
 const ZORD="EOFCIASPNMUGX".split("");
 const GLOBE='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>';
 let EPTAB="civ";
@@ -2626,16 +2624,16 @@ function epoch(i){
   const tabs=keys.map(k=>{const C=CATS[k],n=by[k].length,ok=by[k].filter(x=>x.s===2).length;return `<button class="etab fb-p${k===EPTAB?" on":""}${n?"":" cero"}" role="tab" data-k="${k}" style="--c:${C.c}" aria-selected="${k===EPTAB}" title="${n} ${pl(n,"documento","documentos")}${ok?` · ${ok} ${pl(ok,"publicado","publicados")}`:""}"><i></i>${C.n}<b>${n}</b></button>`}).join("");
   const prev=i>0?`<a href="#epoca-${i}" aria-label="Época anterior">←</a>`:"",next=i<D.epochs.length-1?`<a href="#epoca-${i+2}" aria-label="Época siguiente">→</a>`:"";
   const pers=e.pr?`<div class="mgrp mgrow epper"><span class="mlab">Periodo</span><div class="fb-ps" id="epper"><button type="button" class="fb-p on" data-p=""><i></i>Todo</button>${Object.entries(e.pr).map(([k,n])=>`<button type="button" class="fb-p" data-p="${k}"><i></i>${esc(n)}</button>`).join("")}</div></div>`:"";
-  app.innerHTML=`<section class="ephead${e.img?" epfoto":""}">${e.img?`<img src="${e.img}" alt="${esc(e.alt)}" style="object-position:${e.pos}">`:""}<div><div class="k">${esc(((D.ages||[]).find(g=>g.ep.includes(i))||{n:""}).n)} · Época ${ROM[i]} · ${esc(e.d)}</div><h1>${esc(e.n)}</h1><p>${esc(e.x)}</p></div><div class="pn">${prev}${next}</div>${e.cred?`<small class="epcred">${esc(e.cred)}</small>`:""}</section>${epResumen(e)}<div class="fbar ebar"><div class="mgrp mgrow"><span class="mlab">Apartado</span><div class="etabs fb-ps" role="tablist">${tabs}</div></div>${pers}<div class="mgrp mgrow ezg" id="ezg" data-ph="Ir a una zona"></div></div><div class="etbar"><div class="etsub" id="etsub"></div><div class="legend"><span><span class="st ok"></span>Publicado</span><span><span class="st"></span>Pendiente</span></div></div><div class="ecards" id="ecards" role="tabpanel"></div>`;
+  app.innerHTML=`<section class="ephead${e.img?" epfoto":""}" data-r="${ROM[i]}">${e.img?`<img src="${e.img}" alt="${esc(e.alt)}" style="object-position:${e.pos}">`:""}<div><div class="k">${esc(((D.ages||[]).find(g=>g.ep.includes(i))||{n:""}).n)} · Época ${ROM[i]} · ${esc(e.d)}</div><h1>${esc(e.n)}</h1><p>${esc(e.x)}</p></div><div class="pn">${prev}${next}</div>${e.cred?`<small class="epcred">${esc(e.cred)}</small>`:""}</section>${epResumen(e)}<div class="fbar ebar"><div class="mgrp mgrow"><span class="mlab">Apartado</span><div class="etabs fb-ps" role="tablist">${tabs}</div></div>${pers}<div class="mgrp mgrow ezg" id="ezg" data-ph="Ir a una zona"></div></div><div class="etbar"><div class="etsub" id="etsub"></div><div class="legend"><span><span class="st ok"></span>Publicado</span><span><span class="st"></span>Pendiente</span></div></div><div class="ecards" id="ecards" role="tabpanel"></div>`;
   let per="";
   const draw=()=>{const C=CATS[EPTAB],its=by[EPTAB].filter(x=>!per||x.p===per);
     app.querySelectorAll(".etab").forEach(b=>{b.setAttribute("aria-selected",b.dataset.k===EPTAB);b.classList.toggle("on",b.dataset.k===EPTAB)});
     document.getElementById("etsub").innerHTML=`<b style="color:${C.c}">${C.n}</b> · ${esc(C.s)}`;
-    const box=document.getElementById("ecards");box.style.setProperty("--c",C.c);
+    const box=document.getElementById("ecards");app.style.setProperty("--c",C.c);
     const card=it=>`<a class="ecard${it.s===2?" pub":""}" href="#doc-${it.id}"><span class="nm">${esc(it.t)}</span>${it.f?`<small>${esc(it.f)}</small>`:""}${st(it)}</a>`;
     const G=ZORD.map(z=>[z,its.filter(x=>(x.z||"X")===z)]).filter(g=>g[1].length);
     document.getElementById("ezg").innerHTML=G.length?`<span class="mlab">Zona</span><div class="fb-ps ezchips">${G.map(([z,L])=>`<button class="fb-p" data-z="${z}" style="--c:${ZCOL[z]}"><i></i>${esc(ZONAS[z].n)}<b>${L.length}</b></button>`).join("")}</div>`:"";
-    box.innerHTML=its.length?G.map(([z,L])=>{const Z=ZONAS[z],np=L.filter(x=>x.s===2).length,tag=Z.v?"a":"div";return `<section class="ezone" id="z-${z}" style="--z:${ZCOL[z]}"><button class="ezup" type="button" title="Subir arriba del todo">↑ Todas las zonas</button><${tag} class="ezban"${Z.v?` href="#mapa/${z}/${i}" title="Ver ${esc(Z.n)} en el mapa"`:""}><div class="ezinfo"><span class="ezk">${GLOBE} Zona del mundo</span><h3>${esc(Z.n)}</h3><span class="ezc"><b>${L.length}</b> ${pl(L.length,"documento","documentos")}${np?` · <b>${np}</b> ${pl(np,"publicado","publicados")}`:""}</span>${Z.v?`<span class="ezmap">Ver en el mapa →</span>`:""}</div>${zthumb(z,L,2.6)}</${tag}><div class="ecardg">${L.map(card).join("")}</div></section>`}).join(""):`<p class="empty">Todavía no hay documentos en este apartado.</p>`;
+    box.innerHTML=its.length?G.map(([z,L])=>{const Z=ZONAS[z],np=L.filter(x=>x.s===2).length,tag=Z.v?"a":"div";return `<section class="ezone" id="z-${z}"><button class="ezup" type="button" title="Subir arriba del todo">↑ Todas las zonas</button><${tag} class="ezban"${Z.v?` href="#mapa/${z}/${i}" title="Ver ${esc(Z.n)} en el mapa"`:""}><div class="ezinfo"><span class="ezk">${GLOBE} Zona del mundo</span><h3>${esc(Z.n)}</h3><span class="ezc"><b>${L.length}</b> ${pl(L.length,"documento","documentos")}${np?` · <b>${np}</b> ${pl(np,"publicado","publicados")}`:""}</span>${Z.v?`<span class="ezmap">Ver en el mapa →</span>`:""}</div><img src="img/emblemas/zona-${z.toLowerCase()}.webp" alt="" width="440" height="440" loading="lazy"></${tag}><div class="ecardg">${L.map(card).join("")}</div></section>`}).join(""):`<p class="empty">Todavía no hay documentos en este apartado.</p>`;
     box.querySelectorAll(".ezup").forEach(b=>b.onclick=()=>window.scrollTo({top:0,behavior:"smooth"}));
     document.querySelectorAll(".ezchips button").forEach(b=>b.onclick=()=>{const t=document.getElementById("z-"+b.dataset.z);if(t)window.scrollTo({top:t.getBoundingClientRect().top+scrollY-20,behavior:"smooth"})})};
   app.querySelector(".etabs").addEventListener("click",ev=>{const b=ev.target.closest(".etab");if(b){EPTAB=b.dataset.k;draw();b.scrollIntoView({inline:"nearest",block:"nearest",behavior:"smooth"})}});
