@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 10.506,
-   "imagenes": 152
+   "usd": 10.5603,
+   "imagenes": 153
   }
  },
  "historial": [
@@ -3188,6 +3188,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2076
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T02:12:04Z",
+   "perfil": "portadas",
+   "id": "fortificaciones",
+   "usd": 0.0543,
+   "usage": {
+    "input_tokens": 316,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 316
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2072
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",

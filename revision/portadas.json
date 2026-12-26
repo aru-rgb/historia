@@ -160,5 +160,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:11:35Z",
   "kb": 75.6
+ },
+ "fortificaciones": {
+  "estado": "pendiente",
+  "titulo": "Fortificaciones y asedios",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/fortificaciones.webp",
+  "mini": "img/portadas-enc/fortificaciones-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "7b115a941f379b5d",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:12:04Z",
+  "kb": 116.1
  }
 }
