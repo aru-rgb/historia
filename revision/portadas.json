@@ -268,5 +268,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:14:35Z",
   "kb": 109.4
+ },
+ "leyes": {
+  "estado": "pendiente",
+  "titulo": "Leyes y constituciones",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/leyes.webp",
+  "mini": "img/portadas-enc/leyes-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "e1c5f2c54972535e",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T02:15:09Z",
+  "kb": 60.8
  }
 }
