@@ -1978,5 +1978,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:59:26Z",
   "kb": 116.8
+ },
+ "soc-musica": {
+  "estado": "pendiente",
+  "titulo": "Música y danza",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/soc-musica.webp",
+  "mini": "img/portadas-enc/soc-musica-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "b3f3e6b246958fef",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:59:54Z",
+  "kb": 86.3
  }
 }
