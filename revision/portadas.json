@@ -1438,5 +1438,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:44:03Z",
   "kb": 70.6
+ },
+ "rel-textos": {
+  "estado": "pendiente",
+  "titulo": "Textos sagrados",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/rel-textos.webp",
+  "mini": "img/portadas-enc/rel-textos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "52eb3e4be8beced7",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:44:35Z",
+  "kb": 122.6
  }
 }
