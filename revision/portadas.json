@@ -1582,5 +1582,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:48:10Z",
   "kb": 133.1
+ },
+ "cie-matematicas": {
+  "estado": "pendiente",
+  "titulo": "Matemáticas",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/cie-matematicas.webp",
+  "mini": "img/portadas-enc/cie-matematicas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "6fe8a06389991a9f",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:48:41Z",
+  "kb": 70.8
  }
 }
