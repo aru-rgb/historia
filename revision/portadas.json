@@ -1708,5 +1708,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:51:46Z",
   "kb": 71.4
+ },
+ "gr-inventar": {
+  "estado": "pendiente",
+  "titulo": "Inventar",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-inventar.webp",
+  "mini": "img/portadas-enc/gr-inventar-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "7e93904b5d701944",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:52:17Z",
+  "kb": 68.5
  }
 }
