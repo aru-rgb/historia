@@ -790,5 +790,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:23:27Z",
   "kb": 98.1
+ },
+ "gr-que-se-construia": {
+  "estado": "pendiente",
+  "titulo": "Qué se construía",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-que-se-construia.webp",
+  "mini": "img/portadas-enc/gr-que-se-construia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "20454f652ff0f4fb",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:23:58Z",
+  "kb": 98.7
  }
 }
