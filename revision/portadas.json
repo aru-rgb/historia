@@ -336,10 +336,10 @@
   "complejidad": "high",
   "tamano": "1024x1024",
   "referencias": [],
-  "prompt_sha": "2b3fbdfa172c16c2",
-  "coste_usd": 0.0542,
-  "fecha": "2026-12-26T02:16:43Z",
-  "kb": 62.7
+  "prompt_sha": "a45c0c6ebe68b1c3",
+  "coste_usd": 0.0544,
+  "fecha": "2026-12-26T02:23:50Z",
+  "kb": 68.1
  },
  "reclutamiento": {
   "estado": "pendiente",
