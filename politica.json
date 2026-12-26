@@ -31,9 +31,9 @@
   ]
  },
  "grupos": [
-  {"t": "Quién manda", "c": "#4B3FD6", "im": "img/emblemas/sucesion.webp", "k": ["sistemas", "instituciones", "sucesion", "ideologias", "revoluciones"]},
-  {"t": "Cómo se gobierna", "c": "#0E7C83", "im": "img/emblemas/leyes.webp", "k": ["leyes", "administracion"]},
-  {"t": "Entre vecinos", "c": "#8B2F8F", "im": "img/emblemas/diplomacia.webp", "k": ["geopolitica", "fronteras", "diplomacia", "tratados", "expansionismo"]}
+  {"t": "Quién manda", "c": "#4B3FD6", "im": "img/emblemas/gr-quien-manda.webp", "k": ["sistemas", "instituciones", "sucesion", "ideologias", "revoluciones"]},
+  {"t": "Cómo se gobierna", "c": "#0E7C83", "im": "img/emblemas/gr-como-gobierna.webp", "k": ["leyes", "administracion"]},
+  {"t": "Entre vecinos", "c": "#8B2F8F", "im": "img/emblemas/gr-entre-vecinos.webp", "k": ["geopolitica", "fronteras", "diplomacia", "tratados", "expansionismo"]}
  ],
  "cats": [
   {
