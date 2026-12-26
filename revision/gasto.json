@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 14.7366,
-   "imagenes": 230
+   "usd": 14.7908,
+   "imagenes": 231
   }
  },
  "historial": [
@@ -4904,6 +4904,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2063
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:47:40Z",
+   "perfil": "portadas",
+   "id": "gr-saber-y-medir",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 305,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 305
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2061
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",

@@ -1546,5 +1546,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:47:09Z",
   "kb": 70.4
+ },
+ "gr-saber-y-medir": {
+  "estado": "pendiente",
+  "titulo": "Saber y medir",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-saber-y-medir.webp",
+  "mini": "img/portadas-enc/gr-saber-y-medir-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "988eefdbb2496b02",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:47:40Z",
+  "kb": 107.6
  }
 }
