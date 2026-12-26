@@ -358,5 +358,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:17:16Z",
   "kb": 140.6
+ },
+ "revoluciones": {
+  "estado": "pendiente",
+  "titulo": "Revoluciones y cambios de poder",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/revoluciones.webp",
+  "mini": "img/portadas-enc/revoluciones-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "ddd7ff725d7b15cb",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T02:17:46Z",
+  "kb": 53.1
  }
 }
