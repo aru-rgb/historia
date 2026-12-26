@@ -1672,5 +1672,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:50:43Z",
   "kb": 96.5
+ },
+ "cie-naturaleza": {
+  "estado": "pendiente",
+  "titulo": "Plantas y animales",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/cie-naturaleza.webp",
+  "mini": "img/portadas-enc/cie-naturaleza-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "de1675f7debc5d89",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:51:17Z",
+  "kb": 150.4
  }
 }
