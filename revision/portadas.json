@@ -1618,5 +1618,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:49:12Z",
   "kb": 97.1
+ },
+ "cie-geografia": {
+  "estado": "pendiente",
+  "titulo": "Geografía y mapas",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/cie-geografia.webp",
+  "mini": "img/portadas-enc/cie-geografia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "77eac561a962d68a",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:49:43Z",
+  "kb": 93.0
  }
 }
