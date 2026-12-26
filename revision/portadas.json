@@ -1042,5 +1042,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:30:47Z",
   "kb": 105.2
+ },
+ "eco-mineria": {
+  "estado": "pendiente",
+  "titulo": "Minería y metales",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/eco-mineria.webp",
+  "mini": "img/portadas-enc/eco-mineria-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "bb8217f4f8118154",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:31:18Z",
+  "kb": 95.4
  }
 }
