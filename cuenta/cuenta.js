@@ -78,11 +78,11 @@ const repintar = () => { if (/^#(lotuyo|favoritos)/.test(location.hash) && !docu
 const CLAVES = {invalid_credentials: "credenciales", email_not_confirmed: "confirmar", weak_password: "corta", over_email_send_rate_limit: "intentos", over_request_rate_limit: "intentos", email_address_invalid: "correo", validation_failed: "correo", same_password: "misma"};
 const fallo = r => { if (r.error) throw new Error(CLAVES[r.error.code] || (r.error.status === 429 ? "intentos" : /nombre-no-disponible/.test(r.error.message) ? "ocupado" : /edad-minima/.test(r.error.message) ? "edad" : "red")); return r.data; };
 const vuelta = () => location.origin + location.pathname;
-const recordar = () => { try { sessionStorage.setItem("historia-volver", location.hash); } catch (_) {} };
+const recordar = h => { try { sessionStorage.setItem("historia-volver", h || location.hash); } catch (_) {} };
 let oir = () => {};
 const servicio = {
   opciones: {google: CONFIG.google, correo: CONFIG.correo},
-  async google() { recordar(); fallo(await sb.auth.signInWithOAuth({provider: "google", options: {redirectTo: vuelta(), queryParams: {prompt: "select_account"}}})); },
+  async google(destino) { recordar(destino); fallo(await sb.auth.signInWithOAuth({provider: "google", options: {redirectTo: vuelta(), queryParams: {prompt: "select_account"}}})); },
   async entrar(email, password) { fallo(await sb.auth.signInWithPassword({email, password})); },
   async registrar({nombre, correo, clave, terminos, edad}) { recordar(); fallo(await sb.auth.signUp({email: correo, password: clave, options: {emailRedirectTo: vuelta(), data: {nombre, terminos, edad}}})); },
   async recuperar(correo) { recordar(); fallo(await sb.auth.resetPasswordForEmail(correo, {redirectTo: vuelta()})); },
