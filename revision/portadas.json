@@ -1096,5 +1096,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:32:19Z",
   "kb": 74.6
+ },
+ "eco-rutas": {
+  "estado": "pendiente",
+  "titulo": "Rutas comerciales",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/eco-rutas.webp",
+  "mini": "img/portadas-enc/eco-rutas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "d9d518335c04f8d6",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:32:53Z",
+  "kb": 98.6
  }
 }
