@@ -844,5 +844,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:24:59Z",
   "kb": 83.4
+ },
+ "arq-funeraria": {
+  "estado": "pendiente",
+  "titulo": "Tumbas y monumentos",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/arq-funeraria.webp",
+  "mini": "img/portadas-enc/arq-funeraria-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "f6ca771d525f108c",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:25:29Z",
+  "kb": 89.1
  }
 }
