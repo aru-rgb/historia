@@ -196,5 +196,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:12:34Z",
   "kb": 92.4
+ },
+ "generales": {
+  "estado": "pendiente",
+  "titulo": "Generales y estrategas",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/generales.webp",
+  "mini": "img/portadas-enc/generales-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "76da5bb2a675a15c",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T02:13:04Z",
+  "kb": 106.1
  }
 }
