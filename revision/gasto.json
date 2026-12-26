@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 13.6524,
-   "imagenes": 210
+   "usd": 13.7066,
+   "imagenes": 211
   }
  },
  "historial": [
@@ -4464,6 +4464,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2061
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:35:31Z",
+   "perfil": "portadas",
+   "id": "eco-moneda",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 314,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 314
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2070
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",

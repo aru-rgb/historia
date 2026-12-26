@@ -1186,5 +1186,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:34:59Z",
   "kb": 102.1
+ },
+ "eco-moneda": {
+  "estado": "pendiente",
+  "titulo": "Moneda y formas de pago",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/eco-moneda.webp",
+  "mini": "img/portadas-enc/eco-moneda-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "6e94d27f54fd4e36",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:35:31Z",
+  "kb": 120.1
  }
 }
