@@ -89,9 +89,13 @@ def comprobar(datos, args):
     claves = [c['k'] for c in datos['cats']]
     if len(claves) != total or len(set(claves)) != total:
         fallos.append(f'Tiene que haber {total} categorías distintas y hay {len(set(claves))}')
+    en_grupos = [k for g in datos['grupos'] for k in g['k']]
+    if sorted(en_grupos) != sorted(claves):
+        fallos.append('Cada categoría tiene que estar en un grupo del índice, y solo en uno')
     for c in datos['cats']:
-        if not os.path.exists(os.path.join(RAIZ, c['im'])):
-            fallos.append(f"{c['k']}: falta la imagen {c['im']}")
+        for im in filter(None, (c['im'], c.get('ig'))):
+            if not os.path.exists(os.path.join(RAIZ, im)):
+                fallos.append(f"{c['k']}: falta la imagen {im}")
         titulos = [a[0] for a in apartados(datos, c)]
         if len(set(titulos)) != len(titulos):
             fallos.append(f"{c['k']}: apartados repetidos")
