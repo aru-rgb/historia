@@ -1528,5 +1528,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:46:41Z",
   "kb": 69.0
+ },
+ "enc-ciencia": {
+  "estado": "pendiente",
+  "titulo": "Ciencia y tecnología",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/enc-ciencia.webp",
+  "mini": "img/portadas-enc/enc-ciencia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "b64789f1c585f05d",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:47:09Z",
+  "kb": 70.4
  }
 }

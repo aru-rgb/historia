@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 14.6824,
-   "imagenes": 229
+   "usd": 14.7366,
+   "imagenes": 230
   }
  },
  "historial": [
@@ -4882,6 +4882,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2064
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:47:09Z",
+   "perfil": "portadas",
+   "id": "enc-ciencia",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 307,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 307
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2063
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
