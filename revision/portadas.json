@@ -1924,5 +1924,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:57:53Z",
   "kb": 117.1
+ },
+ "soc-ropa": {
+  "estado": "pendiente",
+  "titulo": "Ropa y adornos",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/soc-ropa.webp",
+  "mini": "img/portadas-enc/soc-ropa-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "618305f8635efd40",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:58:22Z",
+  "kb": 92.0
  }
 }
