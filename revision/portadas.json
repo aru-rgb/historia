@@ -1780,5 +1780,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T03:53:50Z",
   "kb": 89.6
+ },
+ "cie-sabios": {
+  "estado": "pendiente",
+  "titulo": "Sabios e inventores",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/cie-sabios.webp",
+  "mini": "img/portadas-enc/cie-sabios-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "eecd00a2441312f2",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:54:20Z",
+  "kb": 102.0
  }
 }
