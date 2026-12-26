@@ -2010,6 +2010,8 @@ const I18N_T={
 "Cómo lo sabemos":["How we know","Com ho sabem","Comment on le sait"],
 "Lo que no sabemos":["What we don’t know","El que no sabem","Ce que l’on ignore"],
 "Documentos relacionados":["Related documents","Documents relacionats","Documents liés"],
+"Términos y condiciones":["Terms and conditions","Termes i condicions","Conditions générales"],
+"Política de privacidad":["Privacy policy","Política de privacitat","Politique de confidentialité"],
 "Bibliografía y fuentes":["Bibliography and sources","Bibliografia i fonts","Bibliographie et sources"],
 "Abastecimiento":["Supply","Proveïment","Ravitaillement"],
 "Aparición y difusión":["Appearance and spread","Aparició i difusió","Apparition et diffusion"],
@@ -2321,7 +2323,7 @@ const docUrl=id=>LANG!=="es"&&I18N_DOCS.has(id)?`docs/${LANG}/${id}.html`:`docs/
 <div class="ntools"><div class="ndd r lang"><button type="button" class="nddb" id="langb" aria-haspopup="true" aria-expanded="false" aria-label="Idioma" title="Idioma"><svg class="lgi" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span class="lc">ES</span><svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="nddp" id="langp"></div></div><a class="sbtn" href="#buscar" aria-label="Buscar" title="Buscar"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></a></div>
 </div></nav>
 <main class="wrap" id="app"><p style="padding:80px 0;color:#C9C2B4">Cargando la biblioteca…</p></main>
-<footer><p class="motto">«Esta web está destinada a recordar que formamos parte de algo inmenso, y nació de mirar al cielo y preguntarnos qué hemos hecho en esta pequeña Tierra.»</p><div style="margin:10px 0 6px;letter-spacing:.18em;font:600 12px Outfit,sans-serif;color:var(--gold)">HISTORIA</div><span style="font-size:12px">Tierra: NASA Visible Earth (dominio público). Portada: ilustraciones creadas con IA.</span></footer>
+<footer><p class="motto">«Esta web está destinada a recordar que formamos parte de algo inmenso, y nació de mirar al cielo y preguntarnos qué hemos hecho en esta pequeña Tierra.»</p><div style="margin:10px 0 6px;letter-spacing:.18em;font:600 12px Outfit,sans-serif;color:var(--gold)">HISTORIA</div><span style="font-size:12px">Tierra: NASA Visible Earth (dominio público). Portada: ilustraciones creadas con IA.</span><p style="font-size:12px;margin:8px 0 0"><a href="cuenta/terminos.html">Términos y condiciones</a> · <a href="cuenta/privacidad.html">Política de privacidad</a></p></footer>
 <script>
 /* Pase de la portada (orden aleatorio, Adrià 2026-12-14): cambia cada 8 s con fundido y zoom lento; precarga la siguiente */
 (function(){const N=74,T=8000,ORD=(a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a})([...Array(N).keys()]),src=i=>`img/portada/p${String(ORD[i%N]+1).padStart(2,"0")}.webp`,OR=["50% 40%","30% 35%","70% 35%","40% 60%","60% 55%"];
