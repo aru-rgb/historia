@@ -700,5 +700,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T03:20:46Z",
   "kb": 111.0
+ },
+ "gr-como-se-construia": {
+  "estado": "pendiente",
+  "titulo": "Cómo se construía",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-como-se-construia.webp",
+  "mini": "img/portadas-enc/gr-como-se-construia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "7fe9c272ee456f37",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:21:16Z",
+  "kb": 69.8
  }
 }
