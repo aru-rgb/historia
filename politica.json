@@ -31,16 +31,16 @@
   ]
  },
  "grupos": [
-  {"t": "Quién manda", "k": ["sistemas", "instituciones", "sucesion", "ideologias", "revoluciones"]},
-  {"t": "Cómo se gobierna", "k": ["leyes", "administracion"]},
-  {"t": "Entre vecinos", "k": ["geopolitica", "fronteras", "diplomacia", "tratados", "expansionismo"]}
+  {"t": "Quién manda", "c": "#4B3FD6", "im": "img/emblemas/gr-quien-manda.webp", "k": ["sistemas", "instituciones", "sucesion", "ideologias", "revoluciones"]},
+  {"t": "Cómo se gobierna", "c": "#0E7C83", "im": "img/emblemas/gr-como-gobierna.webp", "k": ["leyes", "administracion"]},
+  {"t": "Entre vecinos", "c": "#8B2F8F", "im": "img/emblemas/gr-entre-vecinos.webp", "k": ["geopolitica", "fronteras", "diplomacia", "tratados", "expansionismo"]}
  ],
  "cats": [
   {
    "k": "sistemas",
    "n": "Sistemas de gobierno",
    "x": "Quién manda, con qué poderes y con qué límites: monarquías, repúblicas, imperios y otras formas de poder.",
-   "im": "img/politica/sistemas.webp",
+   "im": "img/emblemas/sistemas.webp",
    "f": [
     "Estado",
     "Periodo",
@@ -79,7 +79,7 @@
    "k": "geopolitica",
    "n": "Geopolítica",
    "x": "Cómo el territorio, los recursos y los vecinos condicionan la política de cada estado.",
-   "im": "img/politica/geopolitica.webp",
+   "im": "img/emblemas/geopolitica.webp",
    "f": [
     "Región",
     "Periodo",
@@ -118,7 +118,7 @@
    "k": "fronteras",
    "n": "Fronteras y territorios",
    "x": "Cómo se fijaban los límites, quién los discutía y cómo fueron cambiando sobre el mapa.",
-   "im": "img/politica/fronteras.webp",
+   "im": "img/emblemas/fronteras.webp",
    "f": [
     "Territorio",
     "Periodo",
@@ -153,7 +153,7 @@
    "k": "diplomacia",
    "n": "Diplomacia",
    "x": "Embajadas, cartas, regalos y matrimonios: cómo negociaban los estados entre sí.",
-   "im": "img/politica/diplomacia.webp",
+   "im": "img/emblemas/diplomacia.webp",
    "f": [
     "Estados",
     "Periodo",
@@ -188,7 +188,7 @@
    "k": "tratados",
    "n": "Tratados y alianzas",
    "x": "Pactos de paz, de ayuda y de comercio: qué se acordó, quién lo cumplió y quién no.",
-   "im": "img/politica/tratados.webp",
+   "im": "img/emblemas/tratados.webp",
    "f": [
     "Partes",
     "Fecha",
@@ -223,7 +223,7 @@
    "k": "ideologias",
    "n": "Ideologías políticas",
    "x": "Las ideas con las que se justificó o se discutió el poder, explicadas en su época.",
-   "im": "img/politica/ideologias.webp",
+   "im": "img/emblemas/ideologias.webp",
    "f": [
     "Nombre",
     "Época y lugar",
@@ -262,7 +262,7 @@
    "k": "instituciones",
    "n": "Instituciones políticas",
    "x": "Asambleas, senados, consejos, cortes y magistraturas: cómo funcionaban por dentro.",
-   "im": "img/politica/instituciones.webp",
+   "im": "img/emblemas/instituciones.webp",
    "f": [
     "Nombre original",
     "Estado",
@@ -301,7 +301,7 @@
    "k": "leyes",
    "n": "Leyes y constituciones",
    "x": "Las normas que ordenaron cada sociedad, qué decían y hasta qué punto se cumplían.",
-   "im": "img/politica/leyes.webp",
+   "im": "img/emblemas/leyes.webp",
    "f": [
     "Título",
     "Fecha",
@@ -341,7 +341,7 @@
    "k": "administracion",
    "n": "Administración territorial",
    "x": "Provincias, gobernadores, impuestos y archivos: cómo se gobierna un territorio a distancia.",
-   "im": "img/politica/administracion.webp",
+   "im": "img/emblemas/administracion.webp",
    "f": [
     "Estado",
     "Periodo",
@@ -380,7 +380,7 @@
    "k": "revoluciones",
    "n": "Revoluciones y cambios de poder",
    "x": "Rebeliones, golpes, reformas y caídas: cuándo y por qué cambió quien mandaba.",
-   "im": "img/politica/revoluciones.webp",
+   "im": "img/emblemas/revoluciones.webp",
    "f": [
     "Lugar",
     "Fechas",
@@ -419,7 +419,7 @@
    "k": "sucesion",
    "n": "Sucesión y legitimidad",
    "x": "Con qué derecho se gobernaba y qué pasaba cuando moría el gobernante.",
-   "im": "img/politica/sucesion.webp",
+   "im": "img/emblemas/sucesion.webp",
    "f": [
     "Dinastía o cargo",
     "Periodo",
@@ -458,7 +458,7 @@
    "k": "expansionismo",
    "n": "Expansionismo y colonialismo",
    "x": "Conquistas, colonias e imperios: cómo se extendieron y qué supuso para quienes los sufrieron.",
-   "im": "img/politica/expansionismo.webp",
+   "im": "img/emblemas/expansionismo.webp",
    "f": [
     "Potencia",
     "Periodo",

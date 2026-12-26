@@ -6,7 +6,7 @@ import argparse, html, json, os, re, sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ZONAS = set('EOFCIASPNMUG')
 OBLIGATORIOS = ('id', 'k', 't', 'x', 'civ', 'y', 'f')
-ENCICLOPEDIAS = {'militar': ('mil', 15), 'politica': ('pol', 12)}  # prefijo de los ids y número de categorías
+ENCICLOPEDIAS = {'militar': ('mil', 14), 'politica': ('pol', 12)}  # prefijo de los ids y número de categorías
 
 
 def leer(nombre):
