@@ -1420,5 +1420,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T03:43:31Z",
   "kb": 72.7
+ },
+ "rel-ritos": {
+  "estado": "pendiente",
+  "titulo": "Ritos y fiestas",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/rel-ritos.webp",
+  "mini": "img/portadas-enc/rel-ritos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "2f9e822fd0fc8420",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:44:03Z",
+  "kb": 70.6
  }
 }
