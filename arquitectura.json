@@ -1,0 +1,128 @@
+{
+ "v": 1,
+ "comun": {
+  "ini": [["En pocas palabras", "Resumen de cinco o seis líneas para quien no sabe nada del tema."], ["Cómo lo sabemos", "Fuentes escritas, imágenes y arqueología, con sus límites y su parcialidad."]],
+  "fin": [
+   ["Cronología", "Fechas principales, con su grado de seguridad."],
+   ["Lo que no sabemos", "Dudas abiertas e hipótesis, con el autor de cada una."],
+   ["Documentos relacionados", "Fichas del catálogo por su id. No repetir lo que ya cuenta el documento de Épocas: enlazarlo."],
+   ["Bibliografía y fuentes", "Ediciones de textos, excavaciones, estudios y museos usados."]
+  ]
+ },
+ "grupos": [
+  {"t": "Cómo se construía", "c": "#A8742A", "im": "img/emblemas/gr-como-se-construia.webp", "k": ["materiales", "tecnicas", "constructores", "maquinas"]},
+  {"t": "Qué se construía", "c": "#A34E2E", "im": "img/emblemas/gr-que-se-construia.webp", "k": ["viviendas", "templos", "funeraria", "publicos"]},
+  {"t": "Obras para todos", "c": "#4F7A86", "im": "img/emblemas/gr-obras-para-todos.webp", "k": ["urbanismo", "agua", "caminos", "puertos"]}
+ ],
+ "cats": [
+  {"k": "materiales", "n": "Materiales", "x": "Barro, piedra, madera, ladrillo, hormigón y metal: de dónde salían y cómo se preparaban.", "im": "img/emblemas/arq-materiales.webp", "f": ["Material", "Origen", "Periodo", "Usos", "Ejemplo de referencia"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Cuánto se producía", "Cifras con su fuente. Separar recuentos reales de estimaciones."],
+    ["Ejemplos destacados", "Casos concretos, enlazados a su ficha si existe."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "tecnicas", "n": "Técnicas de construcción", "x": "Cimientos, muros, arcos, bóvedas y cubiertas: cómo se levantaba un edificio y por qué se sostenía.", "im": "img/emblemas/arq-tecnicas.webp", "f": ["Técnica", "Primer uso conocido", "Región", "Materiales", "Ejemplo de referencia"],
+   "p": [
+    ["Qué problema resolvía", "La necesidad a la que respondía."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Ejemplos destacados", "Casos concretos, enlazados a su ficha si existe."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "constructores", "n": "Arquitectos y constructores", "x": "Quién proyectaba, quién dirigía y quién ponía las piedras.", "im": "img/emblemas/arq-constructores.webp", "f": ["Nombre", "Fechas", "Lugar", "Obras seguras", "Obras atribuidas"],
+   "p": [
+    ["Su vida", "Lo que consta y lo que es leyenda, por separado."],
+    ["Su obra", "Obras seguras, atribuidas y perdidas."],
+    ["Quién lo hacía", "Oficios, condición social y organización del trabajo."],
+    ["La vida de quien lo hacía", "Condiciones, salud y posición social."],
+    ["Cuánto costaba", "Precios, salarios o jornadas, solo si hay cifras con fuente."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "maquinas", "n": "Máquinas y herramientas de obra", "x": "Grúas, poleas, rampas y andamios: cómo se movía y se levantaba el peso.", "im": "img/emblemas/arq-maquinas.webp", "f": ["Tipo", "Primer uso conocido", "Fuerza motriz", "Carga documentada", "Prueba conservada"],
+   "p": [
+    ["Qué problema resolvía", "La necesidad a la que respondía."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Ejemplos destacados", "Casos concretos, enlazados a su ficha si existe."],
+    ["Qué cambió", "Consecuencias comprobadas y consecuencias supuestas."]
+   ]},
+  {"k": "viviendas", "n": "Casas y palacios", "x": "Dónde vivía cada uno, de la choza al palacio, y cómo se repartían los espacios.", "im": "img/emblemas/arq-viviendas.webp", "f": ["Lugar", "Periodo", "Tipo", "Superficie", "Habitantes"],
+   "p": [
+    ["Planta y partes", "Parte a parte, con plano o dibujo señalado y medidas publicadas."],
+    ["Cómo se construyó", "Fases, técnica, mano de obra y promotor."],
+    ["Cómo era por dentro", "Espacios y uso de cada uno. Distinguir lo excavado de lo reconstruido."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Diferencias entre grupos", "Ricos y pobres, ciudad y campo, libres y no libres."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "templos", "n": "Templos y santuarios", "x": "Los edificios sagrados como obra: planta, construcción y cambios. Las creencias están en Religión.", "im": "img/emblemas/arq-templos.webp", "f": ["Lugar", "Periodo", "Dedicación", "Medidas", "Promotor"],
+   "p": [
+    ["Planta y partes", "Parte a parte, con plano o dibujo señalado y medidas publicadas."],
+    ["Cómo se construyó", "Fases, técnica, mano de obra y promotor."],
+    ["Cómo era por dentro", "Espacios y uso de cada uno. Distinguir lo excavado de lo reconstruido."],
+    ["Relación con el poder", "Quién lo pagaba, lo controlaba o lo prohibía."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "funeraria", "n": "Tumbas y monumentos", "x": "Pirámides, túmulos, mausoleos y memoriales: obras hechas para que alguien no se olvidara.", "im": "img/emblemas/arq-funeraria.webp", "f": ["Lugar", "Periodo", "A quién se dedica", "Medidas", "Estado actual"],
+   "p": [
+    ["Planta y partes", "Parte a parte, con plano o dibujo señalado y medidas publicadas."],
+    ["Cómo se construyó", "Fases, técnica, mano de obra y promotor."],
+    ["Cómo era por dentro", "Espacios y uso de cada uno. Distinguir lo excavado de lo reconstruido."],
+    ["Qué significaba", "Qué decían de ello en su época. Marcar las interpretaciones modernas."],
+    ["Relación con el poder", "Quién lo pagaba, lo controlaba o lo prohibía."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "publicos", "n": "Edificios públicos", "x": "Teatros, termas, bibliotecas, mercados y otros lugares de todos.", "im": "img/emblemas/arq-publicos.webp", "f": ["Lugar", "Periodo", "Uso", "Capacidad", "Promotor"],
+   "p": [
+    ["Planta y partes", "Parte a parte, con plano o dibujo señalado y medidas publicadas."],
+    ["Cómo se construyó", "Fases, técnica, mano de obra y promotor."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Cuánto costaba", "Precios, salarios o jornadas, solo si hay cifras con fuente."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "urbanismo", "n": "Ciudades y urbanismo", "x": "Cómo se ordenaba una ciudad: calles, barrios, plazas y límites.", "im": "img/emblemas/arq-urbanismo.webp", "f": ["Ciudad", "Periodo", "Superficie", "Población estimada", "Tipo de trazado"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Planta y partes", "Parte a parte, con plano o dibujo señalado y medidas publicadas."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."],
+    ["En el día a día", "Cómo se notaba en la vida de la gente corriente."],
+    ["Relación con el poder", "Quién lo pagaba, lo controlaba o lo prohibía."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "agua", "n": "Agua y canales", "x": "Pozos, acueductos, riego y alcantarillas: cómo llegaba el agua y cómo se iba.", "im": "img/emblemas/arq-agua.webp", "f": ["Lugar", "Periodo", "Tipo", "Longitud", "Caudal estimado"],
+   "p": [
+    ["Qué problema resolvía", "La necesidad a la que respondía."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Cómo se construyó", "Fases, técnica, mano de obra y promotor."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Normas y control", "Leyes, vigilancia y castigos documentados."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "caminos", "n": "Caminos y puentes", "x": "Calzadas, pasos y puentes: por dónde se viajaba y quién los mantenía.", "im": "img/emblemas/arq-caminos.webp", "f": ["Lugar", "Periodo", "Recorrido", "Longitud", "Promotor"],
+   "p": [
+    ["Qué problema resolvía", "La necesidad a la que respondía."],
+    ["Cómo se construyó", "Fases, técnica, mano de obra y promotor."],
+    ["Por dónde circulaba", "Recorrido, etapas y duración, con mapa. Indicar qué tramos son seguros."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Relación con el poder", "Quién lo pagaba, lo controlaba o lo prohibía."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "puertos", "n": "Puertos y faros", "x": "Muelles, diques, almacenes y luces para los barcos.", "im": "img/emblemas/arq-puertos.webp", "f": ["Lugar", "Periodo", "Tipo", "Capacidad", "Estado actual"],
+   "p": [
+    ["Qué problema resolvía", "La necesidad a la que respondía."],
+    ["Planta y partes", "Parte a parte, con plano o dibujo señalado y medidas publicadas."],
+    ["Cómo se construyó", "Fases, técnica, mano de obra y promotor."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]}
+ ],
+ "docs": []
+}

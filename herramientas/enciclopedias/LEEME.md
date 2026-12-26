@@ -1,6 +1,18 @@
 # Enciclopedias especializadas
 
-`#militar` y `#politica` usan la misma página (función `enciclopedia` de index.html). Cada una sale entera de su archivo, `militar.json` (14 categorías) o `politica.json` (12):
+Todas usan la misma página (función `enciclopedia` de index.html) y cada una sale entera de su archivo. Su nombre, sus textos y su emblema están en `ENCD` (index.html).
+
+| Página y archivo | Categorías | Prefijo de los ids |
+|---|---|---|
+| `militar` | 14 | `mil-` |
+| `politica` | 12 | `pol-` |
+| `arquitectura` | 12 | `arq-` |
+| `economia` | 12 | `eco-` |
+| `religion` | 11 | `rel-` |
+| `ciencia` | 11 | `cie-` |
+| `sociedad` | 12 | `soc-` |
+
+Las cinco últimas aún no tienen documentos: mientras `docs` esté vacío, no salen el buscador ni los filtros.
 
 - `grupos`: los cuadros de la primera página (enciclopedia, grupo, tema, documento), con sus categorías en orden. La dirección de cada grupo sale de su título (`#militar/quien-combatia`), así que cambiarlo cambia el enlace. Cada categoría va en un solo grupo. `c` es el color del grupo: lo llevan sus cuadros, sus cabeceras y sus portadas; `im`, el emblema de su cuadro.
 - `cats`: las categorías. `im` es el emblema dorado de su cuadro y de sus portadas (img/emblemas/, 440 px, fondo transparente). `f` son los datos de la ficha rápida y `p` los apartados propios, cada uno con su guía de redacción.
@@ -13,7 +25,7 @@
 python3 herramientas/enciclopedias/enciclopedia.py militar nuevo batallas "Guerra de Lagash y Umma" /ruta/fuera/del/repositorio/mil-lagash-umma.html
 ```
 
-Para política, cambia `militar` por `politica` y empieza el id por `pol-` en vez de `mil-`.
+Para otra enciclopedia, cambia `militar` por su nombre y usa su prefijo.
 
 Crea un borrador con los apartados de la categoría y su guía en comentarios. Un apartado sin fuentes se borra: no se rellena.
 

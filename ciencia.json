@@ -1,0 +1,119 @@
+{
+ "v": 1,
+ "comun": {
+  "ini": [["En pocas palabras", "Resumen de cinco o seis líneas para quien no sabe nada del tema."], ["Cómo lo sabemos", "Fuentes escritas, imágenes y arqueología, con sus límites y su parcialidad."]],
+  "fin": [
+   ["Cronología", "Fechas principales, con su grado de seguridad."],
+   ["Lo que no sabemos", "Dudas abiertas e hipótesis, con el autor de cada una."],
+   ["Documentos relacionados", "Fichas del catálogo por su id. No repetir lo que ya cuenta el documento de Épocas: enlazarlo."],
+   ["Bibliografía y fuentes", "Ediciones de textos, excavaciones, estudios y museos usados."]
+  ]
+ },
+ "grupos": [
+  {"t": "Saber y medir", "c": "#0F7FA8", "im": "img/emblemas/gr-saber-y-medir.webp", "k": ["escritura", "matematicas", "astronomia", "geografia"]},
+  {"t": "Cuidar y conocer la vida", "c": "#2E8B6B", "im": "img/emblemas/gr-cuidar-y-conocer-la-vida.webp", "k": ["medicina", "naturaleza", "quimica"]},
+  {"t": "Inventar", "c": "#B5652A", "im": "img/emblemas/gr-inventar.webp", "k": ["inventos", "energia", "navegacion", "sabios"]}
+ ],
+ "cats": [
+  {"k": "escritura", "n": "Escritura y libros", "x": "De las primeras tablillas a la imprenta: signos, soportes, escribas y bibliotecas.", "im": "img/emblemas/cie-escritura.webp", "f": ["Sistema", "Lugar", "Periodo", "Soporte", "Desciframiento"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Cómo se difundió", "Caminos, traducciones e intermediarios conocidos."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "matematicas", "n": "Matemáticas", "x": "Números, cuentas, geometría y problemas resueltos hace miles de años.", "im": "img/emblemas/cie-matematicas.webp", "f": ["Tema", "Cultura", "Periodo", "Texto de referencia", "Autor"],
+   "p": [
+    ["Qué problema resolvía", "La necesidad a la que respondía."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Los textos", "Qué se conserva, en qué lengua y en qué edición."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Aciertos y errores", "Comparado con lo que se sabe hoy, sin burlarse de su época."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "astronomia", "n": "Astronomía y calendarios", "x": "Cómo se miraba el cielo, se medía el tiempo y se anunciaban los eclipses.", "im": "img/emblemas/cie-astronomia.webp", "f": ["Tema", "Cultura", "Periodo", "Instrumentos", "Precisión"],
+   "p": [
+    ["Qué problema resolvía", "La necesidad a la que respondía."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Los textos", "Qué se conserva, en qué lengua y en qué edición."],
+    ["Aciertos y errores", "Comparado con lo que se sabe hoy, sin burlarse de su época."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "geografia", "n": "Geografía y mapas", "x": "Cómo se imaginaba, se medía y se dibujaba el mundo.", "im": "img/emblemas/cie-geografia.webp", "f": ["Obra", "Autor", "Fecha", "Zona representada", "Dónde se conserva"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Autores y artistas", "Nombres conocidos y talleres anónimos."],
+    ["Aciertos y errores", "Comparado con lo que se sabe hoy, sin burlarse de su época."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "medicina", "n": "Medicina y cirugía", "x": "Enfermedades, remedios, operaciones y hospitales, con lo que funcionaba y lo que no.", "im": "img/emblemas/cie-medicina.webp", "f": ["Tema", "Cultura", "Periodo", "Textos", "Instrumentos conservados"],
+   "p": [
+    ["Ideas principales", "Expuestas con neutralidad y con las fuentes delante."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Quién lo hacía", "Oficios, condición social y organización del trabajo."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Aciertos y errores", "Comparado con lo que se sabe hoy, sin burlarse de su época."]
+   ]},
+  {"k": "naturaleza", "n": "Plantas y animales", "x": "Cómo se conocían, se clasificaban, se domesticaban y se estudiaban los seres vivos.", "im": "img/emblemas/cie-naturaleza.webp", "f": ["Tema", "Cultura", "Periodo", "Autores", "Obra de referencia"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Ideas principales", "Expuestas con neutralidad y con las fuentes delante."],
+    ["Los textos", "Qué se conserva, en qué lengua y en qué edición."],
+    ["Autores y artistas", "Nombres conocidos y talleres anónimos."],
+    ["Aciertos y errores", "Comparado con lo que se sabe hoy, sin burlarse de su época."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "quimica", "n": "Alquimia y química", "x": "Tintes, vidrio, pólvora, destilación y la búsqueda del oro.", "im": "img/emblemas/cie-quimica.webp", "f": ["Tema", "Cultura", "Periodo", "Sustancias", "Autores"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Ideas principales", "Expuestas con neutralidad y con las fuentes delante."],
+    ["Aciertos y errores", "Comparado con lo que se sabe hoy, sin burlarse de su época."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "inventos", "n": "Inventos", "x": "La rueda, el papel, la imprenta y otros: de quién fueron, cuándo y qué cambiaron.", "im": "img/emblemas/cie-inventos.webp", "f": ["Invento", "Lugar", "Fecha", "Primera prueba", "Autor si se conoce"],
+   "p": [
+    ["Qué problema resolvía", "La necesidad a la que respondía."],
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Cómo se difundió", "Caminos, traducciones e intermediarios conocidos."],
+    ["Qué cambió", "Consecuencias comprobadas y consecuencias supuestas."],
+    ["Conflictos y críticas", "Quién se opuso, con qué razones y con qué resultado."]
+   ]},
+  {"k": "energia", "n": "Energía y máquinas", "x": "Agua, viento, animales, vapor y las máquinas que movían.", "im": "img/emblemas/cie-energia.webp", "f": ["Máquina", "Lugar", "Periodo", "Fuente de energía", "Potencia estimada"],
+   "p": [
+    ["Qué problema resolvía", "La necesidad a la que respondía."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Qué cambió", "Consecuencias comprobadas y consecuencias supuestas."],
+    ["Ejemplos destacados", "Casos concretos, enlazados a su ficha si existe."]
+   ]},
+  {"k": "navegacion", "n": "Navegación e instrumentos", "x": "Cómo se orientaban los navegantes: estrellas, brújula, astrolabio y cartas.", "im": "img/emblemas/cie-navegacion.webp", "f": ["Instrumento", "Origen", "Periodo", "Precisión", "Piezas conservadas"],
+   "p": [
+    ["Qué problema resolvía", "La necesidad a la que respondía."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Cómo se difundió", "Caminos, traducciones e intermediarios conocidos."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "sabios", "n": "Sabios e inventores", "x": "Las personas detrás de las ideas, incluidas las que quedaron olvidadas.", "im": "img/emblemas/cie-sabios.webp", "f": ["Nombre", "Fechas", "Lugar", "Campos", "Obras conservadas"],
+   "p": [
+    ["Su vida", "Lo que consta y lo que es leyenda, por separado."],
+    ["Su obra", "Obras seguras, atribuidas y perdidas."],
+    ["Ideas principales", "Expuestas con neutralidad y con las fuentes delante."],
+    ["Aciertos y errores", "Comparado con lo que se sabe hoy, sin burlarse de su época."],
+    ["Conflictos y críticas", "Quién se opuso, con qué razones y con qué resultado."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]}
+ ],
+ "docs": []
+}
