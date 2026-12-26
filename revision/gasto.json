@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 13.002,
-   "imagenes": 198
+   "usd": 13.0562,
+   "imagenes": 199
   }
  },
  "historial": [
@@ -4200,6 +4200,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2069
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:29:11Z",
+   "perfil": "portadas",
+   "id": "enc-economia",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 306,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 306
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2062
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",

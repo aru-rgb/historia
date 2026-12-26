@@ -970,5 +970,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:28:39Z",
   "kb": 71.1
+ },
+ "enc-economia": {
+  "estado": "pendiente",
+  "titulo": "Economía y comercio",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/enc-economia.webp",
+  "mini": "img/portadas-enc/enc-economia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "2bf1ae5e37fff126",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:29:11Z",
+  "kb": 147.8
  }
 }
