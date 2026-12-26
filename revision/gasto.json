@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 14.6282,
-   "imagenes": 228
+   "usd": 14.6824,
+   "imagenes": 229
   }
  },
  "historial": [
@@ -4860,6 +4860,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2060
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:46:41Z",
+   "perfil": "portadas",
+   "id": "rel-reformas",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 308,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 308
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2064
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",

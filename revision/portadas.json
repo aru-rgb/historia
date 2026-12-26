@@ -1510,5 +1510,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:46:14Z",
   "kb": 60.7
+ },
+ "rel-reformas": {
+  "estado": "pendiente",
+  "titulo": "Reformas y conversiones",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/rel-reformas.webp",
+  "mini": "img/portadas-enc/rel-reformas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "4fa747b51d6d592c",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:46:41Z",
+  "kb": 69.0
  }
 }
