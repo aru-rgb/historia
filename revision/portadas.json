@@ -322,5 +322,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:16:14Z",
   "kb": 113.5
+ },
+ "rangos": {
+  "estado": "pendiente",
+  "titulo": "Rangos y organización militar",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/rangos.webp",
+  "mini": "img/portadas-enc/rangos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "2b3fbdfa172c16c2",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T02:16:43Z",
+  "kb": 62.7
  }
 }
