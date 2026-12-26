@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 11.5372,
-   "imagenes": 171
+   "usd": 11.5915,
+   "imagenes": 172
   }
  },
  "historial": [
@@ -3610,6 +3610,28 @@
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
    "regeneracion": true
+  },
+  {
+   "fecha": "2026-12-26T03:00:38Z",
+   "perfil": "portadas",
+   "id": "enc-militar",
+   "usd": 0.0543,
+   "usage": {
+    "input_tokens": 324,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 324
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2080
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
   }
  ]
 }
