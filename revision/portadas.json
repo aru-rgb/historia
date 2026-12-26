@@ -1564,5 +1564,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:47:40Z",
   "kb": 107.6
+ },
+ "cie-escritura": {
+  "estado": "pendiente",
+  "titulo": "Escritura y libros",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/cie-escritura.webp",
+  "mini": "img/portadas-enc/cie-escritura-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "e7c9eb40a48b7d76",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:48:10Z",
+  "kb": 133.1
  }
 }
