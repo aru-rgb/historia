@@ -1060,5 +1060,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:31:18Z",
   "kb": 95.4
+ },
+ "eco-artesania": {
+  "estado": "pendiente",
+  "titulo": "Artesanía y talleres",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/eco-artesania.webp",
+  "mini": "img/portadas-enc/eco-artesania-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "d61bcc971063204c",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:31:50Z",
+  "kb": 100.5
  }
 }
