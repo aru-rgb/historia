@@ -178,5 +178,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:12:04Z",
   "kb": 116.1
+ },
+ "fronteras": {
+  "estado": "pendiente",
+  "titulo": "Fronteras y territorios",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/fronteras.webp",
+  "mini": "img/portadas-enc/fronteras-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "fc5050ebed9b42de",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:12:34Z",
+  "kb": 92.4
  }
 }
