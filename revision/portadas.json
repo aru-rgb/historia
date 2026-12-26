@@ -412,5 +412,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:18:49Z",
   "kb": 86.6
+ },
+ "tacticas": {
+  "estado": "pendiente",
+  "titulo": "Tácticas y formaciones",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/tacticas.webp",
+  "mini": "img/portadas-enc/tacticas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "55586f366aad5b0c",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:19:19Z",
+  "kb": 134.6
  }
 }
