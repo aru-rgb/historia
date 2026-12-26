@@ -1690,5 +1690,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:51:17Z",
   "kb": 150.4
+ },
+ "cie-quimica": {
+  "estado": "pendiente",
+  "titulo": "Alquimia y química",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/cie-quimica.webp",
+  "mini": "img/portadas-enc/cie-quimica-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "0fbb292862aa65c1",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:51:46Z",
+  "kb": 71.4
  }
 }
