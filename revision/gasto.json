@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 16.2543,
-   "imagenes": 258
+   "usd": 16.3085,
+   "imagenes": 259
   }
  },
  "historial": [
@@ -5520,6 +5520,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2065
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T04:02:01Z",
+   "perfil": "portadas",
+   "id": "soc-juegos",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 306,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 306
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2062
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
