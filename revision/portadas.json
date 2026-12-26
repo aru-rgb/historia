@@ -1726,5 +1726,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:52:17Z",
   "kb": 68.5
+ },
+ "cie-inventos": {
+  "estado": "pendiente",
+  "titulo": "Inventos",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/cie-inventos.webp",
+  "mini": "img/portadas-enc/cie-inventos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "753b6dd4e9291976",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:52:48Z",
+  "kb": 103.4
  }
 }
