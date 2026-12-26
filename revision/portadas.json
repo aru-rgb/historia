@@ -1330,5 +1330,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:39:13Z",
   "kb": 99.1
+ },
+ "rel-mitos": {
+  "estado": "pendiente",
+  "titulo": "Mitos y leyendas",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/rel-mitos.webp",
+  "mini": "img/portadas-enc/rel-mitos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "0649f9c6132d6397",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:39:46Z",
+  "kb": 96.8
  }
 }
