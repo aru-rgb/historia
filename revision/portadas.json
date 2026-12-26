@@ -1276,5 +1276,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:37:33Z",
   "kb": 77.2
+ },
+ "gr-en-que-se-creia": {
+  "estado": "pendiente",
+  "titulo": "En qué se creía",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-en-que-se-creia.webp",
+  "mini": "img/portadas-enc/gr-en-que-se-creia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "04ed5c74024cdccd",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:38:08Z",
+  "kb": 132.7
  }
 }
