@@ -124,5 +124,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:10:37Z",
   "kb": 106.7
+ },
+ "ejercitos": {
+  "estado": "pendiente",
+  "titulo": "Ejércitos",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/ejercitos.webp",
+  "mini": "img/portadas-enc/ejercitos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "4c524067c34c5957",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:11:06Z",
+  "kb": 87.6
  }
 }
