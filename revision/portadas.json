@@ -1600,5 +1600,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:48:41Z",
   "kb": 70.8
+ },
+ "cie-astronomia": {
+  "estado": "pendiente",
+  "titulo": "Astronomía y calendarios",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/cie-astronomia.webp",
+  "mini": "img/portadas-enc/cie-astronomia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "ad68f17027bb8901",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:49:12Z",
+  "kb": 97.1
  }
 }
