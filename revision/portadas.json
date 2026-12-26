@@ -1078,5 +1078,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:31:50Z",
   "kb": 100.5
+ },
+ "gr-como-se-comerciaba": {
+  "estado": "pendiente",
+  "titulo": "Cómo se comerciaba",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-como-se-comerciaba.webp",
+  "mini": "img/portadas-enc/gr-como-se-comerciaba-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "8a297054c8612c51",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:32:19Z",
+  "kb": 74.6
  }
 }
