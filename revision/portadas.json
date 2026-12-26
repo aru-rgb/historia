@@ -1132,5 +1132,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:33:27Z",
   "kb": 139.9
+ },
+ "eco-transporte": {
+  "estado": "pendiente",
+  "titulo": "Transporte de mercancías",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/eco-transporte.webp",
+  "mini": "img/portadas-enc/eco-transporte-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "be02040feb689b8d",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:34:00Z",
+  "kb": 119.1
  }
 }

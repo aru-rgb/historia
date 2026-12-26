@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 13.4898,
-   "imagenes": 207
+   "usd": 13.544,
+   "imagenes": 208
   }
  },
  "historial": [
@@ -4398,6 +4398,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2065
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:34:00Z",
+   "perfil": "portadas",
+   "id": "eco-transporte",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 305,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 305
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2061
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
