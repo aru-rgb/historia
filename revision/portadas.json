@@ -376,5 +376,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T02:17:46Z",
   "kb": 53.1
+ },
+ "sistemas": {
+  "estado": "pendiente",
+  "titulo": "Sistemas de gobierno",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/sistemas.webp",
+  "mini": "img/portadas-enc/sistemas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "64ac3e5ccb0f174e",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:18:20Z",
+  "kb": 89.0
  }
 }
