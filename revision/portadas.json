@@ -628,5 +628,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T03:07:25Z",
   "kb": 97.7
+ },
+ "gr-quien-combatia": {
+  "estado": "pendiente",
+  "titulo": "Quién combatía",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-quien-combatia.webp",
+  "mini": "img/portadas-enc/gr-quien-combatia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "7d454ab0461b8846",
+  "coste_usd": 0.0544,
+  "fecha": "2026-12-26T03:07:58Z",
+  "kb": 66.2
  }
 }
