@@ -20,9 +20,10 @@ Los documentos de las enciclopedias dan 35: al abrirlos, llamar a `Niveles.lectu
 
 ## Escudos
 
-`escudos/{96,256,512}/<nivel>.webp`, versión 3 aprobada por Adrià. Originales y taller en la carpeta del proyecto, `escudos-rango/`.
-El 21 (Imperator Supremus, exclusivo del fundador) no se sube a este repositorio, que es público: está en el almacén privado y lo pone `cuenta/cuenta.js` con `Niveles.fundador()`. Los puntos infinitos son solo lo que se ve; su experiencia real se guarda igual. En la web se llama siempre Imperator Supremus, no «fundador».
+`escudos/{96,256,512}/<nivel>.webp`, versión 4: los 50 rangos de la lista de Adrià (26-12-2026). Originales y taller en la carpeta del proyecto, `escudos-rango/version-4/`.
+El 51 (Imperator Supremus, exclusivo del fundador) no se sube a este repositorio, que es público: está en el almacén privado y lo pone `cuenta/cuenta.js` con `Niveles.fundador()`. Los puntos infinitos son solo lo que se ve; su experiencia real se guarda igual. En la web se llama siempre Imperator Supremus, no «fundador».
 
 ## Decidido aquí, sin confirmar por Adrià
 
 400 palabras por minuto y 90 %; 7 días entre aciertos repetidos; Experto cuenta como Difícil; dejar una partida cuenta lo respondido; una etapa de campaña sin fallos no es «partida perfecta».
+El reparto de la experiencia entre los 50 rangos (de 0 a 300.000).

@@ -1,6 +1,6 @@
 /* Niveles, rangos y experiencia (puntos 20 a 25 y 29 del plan). Cómo funciona y qué falta: niveles/LEEME.md.
    Sin cuentas todavía: todo está en este navegador, así que es orientativo. Cuando haya servidor, será él quien decida cada
-   movimiento; aquí solo habría que cambiar Datos y aplicar(). El rango 21, del fundador, lo da el servidor: cuenta/cuenta.js llama a Niveles.fundador(escudo). */
+   movimiento; aquí solo habría que cambiar Datos y aplicar(). El rango 51, Imperator Supremus, lo da el servidor: cuenta/cuenta.js llama a Niveles.fundador(escudo). */
 (function () {
 "use strict";
 const T = s => window.i18nT ? window.i18nT(s) : s;
@@ -12,12 +12,14 @@ const signo = v => (v > 0 ? "+" : "") + n(v);
 
 /* ---------- Reglas del plan ---------- */
 const CATEG = {bronce: ["Bronce", "#D9935A"], plata: ["Plata", "#C3CCDA"], oro: ["Oro", "#F5C451"], esmeralda: ["Esmeralda", "#3FCB8E"], rubi: ["Rubí", "#F4708C"], diamante: ["Diamante", "#8FD3FF"]};
-const RANGOS = [["Plebeyo", "bronce", 0], ["Ciudadano", "bronce", 100], ["Artesano", "bronce", 300], ["Mercader", "bronce", 600],
-  ["Escudero", "plata", 1000], ["Legionario", "plata", 2000], ["Centurión", "plata", 3500], ["Tribuno", "plata", 5000],
-  ["Barón", "oro", 7500], ["Conde", "oro", 10000], ["Marqués", "oro", 15000], ["Duque", "oro", 22500],
-  ["Senador", "esmeralda", 32500], ["Cónsul", "esmeralda", 45000], ["Procónsul", "esmeralda", 60000], ["Sátrapa", "esmeralda", 80000],
-  ["Príncipe", "rubi", 110000], ["Monarca", "rubi", 150000], ["Emperador", "diamante", 200000], ["Augusto", "diamante", 300000]]
-  .map(([nombre, cat, xp], i) => ({nivel: i + 1, nombre, cat, xp}));
+const RANGOS = Object.entries({
+  bronce: [["Plebeyo", 0], ["Campesino", 50], ["Aprendiz", 100], ["Ciudadano", 200], ["Artesano", 300], ["Escriba", 450], ["Mercader", 600], ["Navegante", 800], ["Explorador", 1000], ["Patricio", 1250]],
+  plata: [["Escudero", 1500], ["Guerrero", 1800], ["Legionario", 2200], ["Hoplita", 2700], ["Caballero", 3300], ["Centurión", 4000], ["Tribuno", 4800], ["Legado", 5700], ["Estratego", 6700], ["Mariscal", 8000]],
+  oro: [["Hidalgo", 9500], ["Señor feudal", 11000], ["Barón", 13000], ["Vizconde", 15000], ["Conde", 17500], ["Marqués", 20000], ["Duque", 23000], ["Archiduque", 26000], ["Gran Duque", 29500], ["Príncipe", 33000]],
+  esmeralda: [["Magistrado", 37000], ["Arconte", 41500], ["Pretor", 46500], ["Senador", 52000], ["Censor", 58000], ["Cónsul", 64500], ["Procónsul", 71500], ["Sátrapa", 79000], ["Visir", 87000], ["Gran Visir", 96000]],
+  rubi: [["Rajá", 106000], ["Sultán", 118000], ["Kan", 131000], ["Faraón", 145000], ["Monarca", 160000], ["Gran Kan", 176000]],
+  diamante: [["Rey de Reyes", 200000], ["Emperador", 230000], ["César", 265000], ["Augusto", 300000]]
+}).flatMap(([cat, L]) => L.map(([nombre, xp]) => ({nombre, cat, xp}))).map((r, i) => ({nivel: i + 1, ...r}));
 const XP = {general: 25, especializado: 35, civilizacion: 500, perfecta: 25, minPerfecta: 10,
   dif: {1: [2, -1], 2: [5, -3], 3: [10, -5]}, campana: {teniente: [50, 13], capitan: [100, 25], coronel: [200, 50], general: [400, 100]}};
 const DIA = 864e5, REPE = 7 * DIA;   // un mismo acierto no vuelve a sumar hasta pasados 7 días
@@ -25,9 +27,9 @@ const PPM = 400, LEIDO = .9;         // palabras por minuto como máximo, y part
 const ABANDONO = 30 * 6e4;           // una partida sin moverse este tiempo se da por dejada
 const nivelDe = xp => { let i = 0; while (i + 1 < RANGOS.length && xp >= RANGOS[i + 1].xp) i++; return RANGOS[i]; };
 
-/* El fundador: puntos infinitos y rango 21. Solo cambia lo que se ve; su experiencia de verdad se sigue guardando igual. El escudo no está en este repositorio */
-let FUND = null; const SUPREMO = ["Rango supremo", "#E2B659"];
-const fundador = escudo => { FUND = escudo === null ? null : {nivel: 21, nombre: "Imperator Supremus", cat: "supremo", xp: Infinity, escudo}; };
+/* El fundador: puntos infinitos y rango 51. Solo cambia lo que se ve; su experiencia de verdad se sigue guardando igual. El escudo no está en este repositorio */
+const SUP = 51; let FUND = null; const SUPREMO = ["Rango supremo", "#E2B659"];
+const fundador = escudo => { FUND = escudo === null ? null : {nivel: SUP, nombre: "Imperator Supremus", cat: "supremo", xp: Infinity, escudo}; };
 const puntos = xp => FUND ? "∞" : n(xp);
 
 /* ---------- Guardado ---------- */
@@ -38,7 +40,7 @@ const K = "historia-xp", KL = "historia-xp-lectura", MAX_H = 300, CLAVE = /^[a-z
 const vacio = () => ({v: 1, xp: 0, vis: 1, u: {}, h: [], q: {}, p: {}});
 function limpiar(d) {
   const r = vacio(), ahora = Date.now(); if (!esObj(d)) return r;
-  r.xp = Math.round(num(d.xp, 0, 1e7) || 0); r.vis = Math.round(num(d.vis, 1, 20) || 1); if (d.sin) r.sin = 1;
+  r.xp = Math.round(num(d.xp, 0, 1e7) || 0); r.vis = Math.round(num(d.vis, 1, RANGOS.length) || 1); if (d.sin) r.sin = 1;
   if (esObj(d.u)) Object.entries(d.u).slice(0, 5e4).forEach(([k, v]) => { if (CLAVE.test(k) && Array.isArray(v) && num(v[0], 0, 500) !== null && num(v[1], 0, ahora) !== null) r.u[k] = [Math.round(num(v[0], 0, 500)), num(v[1], 0, ahora)]; });
   if (Array.isArray(d.h)) d.h.slice(-MAX_H).forEach(m => { if (Array.isArray(m) && CLAVE.test(m[0]) && num(m[1], -1e5, 1e5) !== null && num(m[2], 0, ahora) !== null && TIPOS.includes(m[3])) r.h.push([m[0], Math.round(num(m[1], -1e5, 1e5)), num(m[2], 0, ahora), m[3], String(m[4] || "").slice(0, 120)]); });
   if (esObj(d.q)) Object.entries(d.q).forEach(([k, t]) => { if (CLAVE.test(k) && num(t, 0, ahora) !== null && ahora - t < REPE) r.q[k] = t; });
@@ -193,7 +195,7 @@ function lectura(it, body, byId, tipo = "general") {
 }
 
 /* ---------- Piezas ---------- */
-const escudo = (nivel, px, clase = "") => { if (nivel === 21) return FUND && FUND.escudo ? `<img class="nv-es ${clase}" src="${FUND.escudo}" width="${px}" height="${px}" alt="" decoding="async">` : ""; const t = px > 256 ? 512 : px > 96 ? 256 : 96; return `<img class="nv-es ${clase}" src="niveles/escudos/${t}/${nivel}.webp"${t < 512 ? ` srcset="niveles/escudos/${t}/${nivel}.webp 1x, niveles/escudos/${t === 96 ? 256 : 512}/${nivel}.webp 2x"` : ""} width="${px}" height="${px}" alt="" decoding="async">`; };
+const escudo = (nivel, px, clase = "") => { if (nivel === SUP) return FUND && FUND.escudo ? `<img class="nv-es ${clase}" src="${FUND.escudo}" width="${px}" height="${px}" alt="" decoding="async">` : ""; const t = px > 256 ? 512 : px > 96 ? 256 : 96; return `<img class="nv-es ${clase}" src="niveles/escudos/${t}/${nivel}.webp"${t < 512 ? ` srcset="niveles/escudos/${t}/${nivel}.webp 1x, niveles/escudos/${t === 96 ? 256 : 512}/${nivel}.webp 2x"` : ""} width="${px}" height="${px}" alt="" decoding="async">`; };
 const deCat = r => r.cat === "supremo" ? SUPREMO : CATEG[r.cat], col = r => deCat(r)[1];
 function avance(xp) {
   if (FUND) return {r: FUND, s: null, barra: '<div class="nv-b" aria-hidden="true"><i style="width:100%"></i></div>', texto: "<span>El rango más alto de AETERNUM. Solo lo tienes tú.</span>"};
@@ -247,7 +249,7 @@ function pagina(byId) {
   const que = m => m[3] === "doc" || m[3] === "civ" ? byId[m[4]] ? `<a href="#doc-${m[4]}">${esc(byId[m[4]].t)}</a>` : "" : m[3] === "juego" ? "<span>¿Quién es?</span>" : m[3] === "semana" ? `<span>${esc(m[4])}</span>` : `<span data-noi18n>${esc(m[4])}</span>`;
   return `${tarjeta(false)}
   <h2 class="ty-h">Los rangos</h2><p class="bsub">Es una clasificación simbólica inspirada en distintas civilizaciones, no una equivalencia real entre cargos. Los escudos son diseños originales de AETERNUM.</p>
-  ${Object.entries(CATEG).map(([k, [nom, c]]) => `<section class="nv-c" style="--k:${c}"><h3>${nom}</h3><ul>${RANGOS.filter(x => x.cat === k).map(x => { const si = x.nivel <= r.nivel; return `<li class="${si ? "si" : "no"}${x === r ? " ac" : ""}"${x === r ? ' aria-current="true"' : ""}>${escudo(x.nivel, 112)}<small><span>Nivel</span> <span data-noi18n>${x.nivel}</span></small><b>${x.nombre}</b><span data-noi18n>${n(x.xp)} XP</span><em>${x === r ? "Tu rango" : si ? "Conseguido" : "Pendiente"}</em></li>`; }).join("")}</ul></section>`).join("")}${FUND ? `<section class="nv-c" style="--k:${SUPREMO[1]}"><h3>${SUPREMO[0]}</h3><ul><li class="si ac" aria-current="true">${escudo(21, 112)}<small><span>Nivel</span> <span data-noi18n>21</span></small><b data-noi18n>${FUND.nombre}</b><span data-noi18n>∞ XP</span><em>Tu rango</em></li></ul></section>` : ""}
+  ${Object.entries(CATEG).map(([k, [nom, c]]) => `<section class="nv-c" style="--k:${c};--n:${{rubi: 6, diamante: 4}[k] || 5}"><h3>${nom}</h3><ul>${RANGOS.filter(x => x.cat === k).map(x => { const si = x.nivel <= r.nivel; return `<li class="${si ? "si" : "no"}${x === r ? " ac" : ""}"${x === r ? ' aria-current="true"' : ""}>${escudo(x.nivel, 112)}<small><span>Nivel</span> <span data-noi18n>${x.nivel}</span></small><b>${x.nombre}</b><span data-noi18n>${n(x.xp)} XP</span><em>${x === r ? "Tu rango" : si ? "Conseguido" : "Pendiente"}</em></li>`; }).join("")}</ul></section>`).join("")}${FUND ? `<section class="nv-c" style="--k:${SUPREMO[1]}"><h3>${SUPREMO[0]}</h3><ul><li class="si ac" aria-current="true">${escudo(SUP, 112)}<small><span>Nivel</span> <span data-noi18n>${SUP}</span></small><b data-noi18n>${FUND.nombre}</b><span data-noi18n>∞ XP</span><em>Tu rango</em></li></ul></section>` : ""}
   <h2 class="ty-h">Cómo se gana experiencia</h2><div class="nv-g"><table><caption>Lectura</caption><tbody>${fila("Leer un documento entero", uno(`+${XP.general} XP`))}${fila("Leer un documento de una enciclopedia especializada", uno(`+${XP.especializado} XP`))}${fila("Leer todos los documentos de una civilización", uno(`+${XP.civilizacion} XP`))}</tbody></table>
   <table><caption>Preguntas</caption><thead><tr><th scope="col">Dificultad</th><th scope="col">Acierto</th><th scope="col">Error</th></tr></thead><tbody>${[["Fácil", 1], ["Normal", 2], ["Difícil", 3]].map(([t, k]) => fila(t, XP.dif[k].map(v => `<td data-noi18n>${signo(v)} XP</td>`).join(""))).join("")}${fila("Partida perfecta", uno(`+${XP.perfecta} XP`))}</tbody></table>
   <table><caption>Campañas</caption><thead><tr><th scope="col">Categoría</th><th scope="col">Ganarla</th><th scope="col">Sin retiradas</th></tr></thead><tbody>${Object.entries(XP.campana).map(([k, [a, b]]) => fila(window.Campana.CATEGORIAS[k].n, `<td data-noi18n>+${a} XP</td><td data-noi18n>+${a + b} XP</td>`)).join("")}</tbody></table>
