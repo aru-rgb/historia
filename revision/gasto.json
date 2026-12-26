@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 12.2432,
-   "imagenes": 184
+   "usd": 12.2974,
+   "imagenes": 185
   }
  },
  "historial": [
@@ -3892,6 +3892,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2066
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:21:52Z",
+   "perfil": "portadas",
+   "id": "arq-materiales",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 313,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 313
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2069
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
