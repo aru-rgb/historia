@@ -40,7 +40,7 @@ function montar({item, cat, epoca, portada, imagenes, web, fecha, fuente}) {
   S.setProperty("--cat", cat.c); S.setProperty("--cat-o", cat.d);
   const largo = item.t.length > 26;
   const p = el("div", "portada", `<div class="marco"></div>${[1, 2, 3, 4].map(n => `<div class="esq e${n}"></div>`).join("")}<div class="dentro">
-    <div class="lema">HISTORIA</div><div class="apartado"></div>
+    <div class="lema">AETERNUM</div><div class="apartado"></div>
     ${portada ? '<div class="vista"></div>' : `<div class="emblema"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">${cat.i}</svg></div>`}
     <div class="titulo${largo ? " largo" : ""}"></div><div class="filo"></div><div class="frase"></div><div class="fechas"></div><div class="lugar"></div></div>`);
   $(".apartado", p).textContent = cat.n; $(".titulo", p).textContent = item.t; $(".frase", p).textContent = item.x || "";
@@ -50,7 +50,7 @@ function montar({item, cat, epoca, portada, imagenes, web, fecha, fuente}) {
   const hayIA = d.querySelector(".ia-av:not(.ia-av-no)"), hayFotos = d.querySelector(".ia-av-no");
   const c = el("div", "creditos"); const lin = (h, k) => { const x = el("p", k); x.append(h); c.append(x); };
   const bt = el("b", "t"); bt.textContent = item.t; c.append(bt);
-  lin(`${cat.n} · ${epoca.n}`); lin(`HISTORIA, biblioteca de historia universal. Edición en PDF del ${fecha}.`);
+  lin(`${cat.n} · ${epoca.n}`); lin(`AETERNUM, biblioteca de historia universal. Edición en PDF del ${fecha}.`);
   if (hayIA) lin("Las ilustraciones marcadas con «IA» son reconstrucciones hechas con inteligencia artificial" + (portada?.ia ? ", también la de la portada" : "") + ". No son fotografías ni obras de la época. Su pie indica en qué se basan y qué partes son hipotéticas.");
   if (hayFotos) lin("El origen y la licencia de las fotografías, los mapas y los esquemas figuran en el pie de cada uno.");
   const w = el("p"); w.innerHTML = "Versión en línea: "; const wa = el("a"); wa.href = `${web}#${item.enlace || "doc-" + item.id}`; wa.textContent = wa.href.replace("https://", ""); w.append(wa); c.append(w);
@@ -70,7 +70,7 @@ function montar({item, cat, epoca, portada, imagenes, web, fecha, fuente}) {
       const nueva = !parte || !seguido;
       if (nueva) { parte = el("div", seguido ? "parte seguida" : "parte"); parte.style.setProperty("--hp", hp); parte.style.page = "parte" + n; libro.append(parte); }
       const m = blk.match(/^([IVXL]+)\.\s*(.+)$/), nom = m ? m[2] : blk;
-      if (nueva) css.push(`@page parte${n}{@top-left{content:"HISTORIA";font:700 7.5pt Outfit;letter-spacing:.3em;color:#8F6716;vertical-align:bottom;padding-bottom:2.2mm;margin-bottom:6mm;border-bottom:.25mm solid #DCC68E}@top-center{content:"";margin-bottom:6mm;border-bottom:.25mm solid #DCC68E}@top-right{content:${cs(seguido ? cat.n : blk || item.t)};font:500 8pt Outfit;color:#5E574B;vertical-align:bottom;padding-bottom:2.2mm;margin-bottom:6mm;border-bottom:.25mm solid #DCC68E;white-space:nowrap}@bottom-left{content:${cs(item.t)};font:400 8pt Outfit;color:#5E574B;white-space:nowrap}@bottom-right{content:counter(page);font:700 9.5pt Outfit;color:${hp}}}`);
+      if (nueva) css.push(`@page parte${n}{@top-left{content:"AETERNUM";font:700 7.5pt Outfit;letter-spacing:.3em;color:#8F6716;vertical-align:bottom;padding-bottom:2.2mm;margin-bottom:6mm;border-bottom:.25mm solid #DCC68E}@top-center{content:"";margin-bottom:6mm;border-bottom:.25mm solid #DCC68E}@top-right{content:${cs(seguido ? cat.n : blk || item.t)};font:500 8pt Outfit;color:#5E574B;vertical-align:bottom;padding-bottom:2.2mm;margin-bottom:6mm;border-bottom:.25mm solid #DCC68E;white-space:nowrap}@bottom-left{content:${cs(item.t)};font:400 8pt Outfit;color:#5E574B;white-space:nowrap}@bottom-right{content:counter(page);font:700 9.5pt Outfit;color:${hp}}}`);
       if (blk) { const b = el("div", "banda", `${m ? `<small>Parte ${m[1]}</small>` : ""}<h1></h1>`), id = "libro-parte-" + n; $("h1", b).textContent = nom; b.id = id; parte.append(b); linea("p", id, blk, hp); }
     }
     s.querySelector(".hb")?.remove(); s.removeAttribute("style"); if (s.classList.contains("perg")) s.className = "perg"; else s.className = "";
@@ -84,7 +84,7 @@ function montar({item, cat, epoca, portada, imagenes, web, fecha, fuente}) {
   }
   css.push(`@page limpia{@bottom-left{content:${cs(item.t)};font:400 8pt Outfit;color:#5E574B;white-space:nowrap}@bottom-right{content:counter(page);font:700 9.5pt Outfit;color:${cat.d}}}`);
   document.head.append(el("style", "", css.join("\n"))); document.body.append(p, c, ind, libro);
-  document.title = `${item.t} · HISTORIA`;
+  document.title = `${item.t} · AETERNUM`;
 }
 
 /* Se ejecuta en la página: si los rótulos agrandados de una fila se pisan o se salen de la lámina, se reducen

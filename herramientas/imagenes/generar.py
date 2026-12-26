@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generador de imágenes de HISTORIA con la API de imágenes de OpenAI (/v1/images).
+"""Generador de imágenes de AETERNUM con la API de imágenes de OpenAI (/v1/images).
 
 - Lee las fichas de catalog.json y elige cuáles ilustrar según los filtros.
 - Construye el prompt con el estilo común, la plantilla de la categoría y,

@@ -1,4 +1,4 @@
-# Plantilla de los documentos de civilización de HISTORIA
+# Plantilla de los documentos de civilización de AETERNUM
 
 Encargo definitivo del usuario (18-12-2026). Se aplica a todas las civilizaciones. El índice está en `indice_comun.json` y las normas de detalle, en `normas_redaccion.md`.
 

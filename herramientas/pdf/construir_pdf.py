@@ -91,7 +91,7 @@ def completar(pdf, listo, it, cat, epoca, titulos):
         if "/Title" in n and junto(n["/Title"]) in bien:
             n[pypdf.generic.NameObject("/Title")] = pypdf.generic.TextStringObject(bien[junto(n["/Title"])])
         pila += [n[k].get_object() for k in ("/First", "/Next") if k in n]
-    w.add_metadata({"/Title": it["t"], "/Author": "HISTORIA", "/Subject": it.get("x", ""), "/Keywords": f"{cat['n']}, {epoca['n']}", "/Creator": "HISTORIA"})
+    w.add_metadata({"/Title": it["t"], "/Author": "AETERNUM", "/Subject": it.get("x", ""), "/Keywords": f"{cat['n']}, {epoca['n']}", "/Creator": "AETERNUM"})
     w.page_mode = "/UseOutlines"
     w.write(listo)
 
@@ -150,7 +150,7 @@ def construir(it, cat, epoca, portada, salida, forzar, base=None):
     todas = sorted(set(imgs + ([portada["img"]] if portada else [])))
     h = huella(it, epoca, cat, html, todas, portada, base)
     carpeta = salida / it["id"]
-    destino = carpeta / f"HISTORIA - {re.sub(r'[/:*?<>|]', '-', it['t'])}.pdf"
+    destino = carpeta / f"AETERNUM - {re.sub(r'[/:*?<>|]', '-', it['t'])}.pdf"
     reg_f = salida / "registro.json"
     ant = leer(reg_f, {}).get(it["id"])
     if ant and ant["huella"] == h and destino.exists() and not forzar:
