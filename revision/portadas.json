@@ -106,5 +106,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:10:03Z",
   "kb": 107.3
+ },
+ "diplomacia": {
+  "estado": "pendiente",
+  "titulo": "Diplomacia",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/diplomacia.webp",
+  "mini": "img/portadas-enc/diplomacia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "a5fda862a83746c5",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:10:37Z",
+  "kb": 106.7
  }
 }
