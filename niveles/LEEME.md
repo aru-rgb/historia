@@ -26,4 +26,4 @@ El 51 (Imperator Supremus, exclusivo del fundador) no se sube a este repositorio
 ## Decidido aquí, sin confirmar por Adrià
 
 400 palabras por minuto y 90 %; 7 días entre aciertos repetidos; Experto cuenta como Difícil; dejar una partida cuenta lo respondido; una etapa de campaña sin fallos no es «partida perfecta».
-El reparto de la experiencia entre los 50 rangos (de 0 a 300.000).
+El rango 50 pide 1.000.000 (Adrià, 26-12-2026); el reparto de los demás no está confirmado.
