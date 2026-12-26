@@ -1906,5 +1906,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:57:20Z",
   "kb": 67.2
+ },
+ "soc-comida": {
+  "estado": "pendiente",
+  "titulo": "Comida y bebida",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/soc-comida.webp",
+  "mini": "img/portadas-enc/soc-comida-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "c2a7c8924a67245e",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:57:53Z",
+  "kb": 117.1
  }
 }
