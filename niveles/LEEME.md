@@ -21,7 +21,7 @@ Los documentos de las enciclopedias dan 35: al abrirlos, llamar a `Niveles.lectu
 ## Escudos
 
 `escudos/{96,256,512}/<nivel>.webp`, versión 3 aprobada por Adrià. Originales y taller en la carpeta del proyecto, `escudos-rango/`.
-El 21 (fundador) no se sube a este repositorio, que es público: lo dará el servidor.
+El 21 (Imperator Supremus, exclusivo del fundador) no se sube a este repositorio, que es público: está en el almacén privado y lo pone `cuenta/cuenta.js` con `Niveles.fundador()`. Los puntos infinitos son solo lo que se ve; su experiencia real se guarda igual. En la web se llama siempre Imperator Supremus, no «fundador».
 
 ## Decidido aquí, sin confirmar por Adrià
 

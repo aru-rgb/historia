@@ -33,7 +33,7 @@ Todo lo de `LoTuyo.Datos.copia()` va junto en `progreso.datos`, con un número d
 
 Proyecto `historia` (`faspdxxjnvfksvxngpqg`), en París, plan gratis. Migración aplicada, 76 PDF en `reservado` y sus filas en `documentos`. Allí mismo se probó, con un usuario de prueba ya borrado: registro sin términos, guardado, dos dispositivos, descarga desde el botón, caducidad del enlace, enlace directo de un visitante y borrado de la cuenta.
 
-- **PDF nuevos o cambiados**: hay que subirlos también aquí (`funciones/subir-reservado.ts`). Los documentos militares y políticos no están subidos.
+- **PDF nuevos o cambiados**: hay que subirlos también aquí (`funciones/subir-reservado.ts`). Los 21 militares y políticos están subidos con sus imágenes, sin publicar (`publicado = false`): solo los lee quien está en la tabla `fundadores`. Sus textos piden las imágenes privadas como `reservado/img/…`.
 - **Una migración nueva** va en `migraciones/` y se aplica igual en el proyecto.
 
 ## Para abrirlo
@@ -41,6 +41,6 @@ Proyecto `historia` (`faspdxxjnvfksvxngpqg`), en París, plan gratis. Migración
 1. En Supabase, «Authentication» → «URL Configuration»: `https://aru-rgb.github.io/historia/` como «Site URL» y como única dirección de vuelta.
 2. Google como forma de entrar: cliente de Google Cloud con vuelta a `https://faspdxxjnvfksvxngpqg.supabase.co/auth/v1/callback`. El secreto se escribe solo en Supabase.
 3. Apagar el registro con correo en Supabase. Para abrirlo hacen falta un dominio, un servicio de envío y un captcha: el correo de Supabase solo escribe al equipo del proyecto. Entonces, contraseñas de 10 caracteres.
-4. Migraciones `0002` y `0003`: aplicadas el 26-12-2026.
+4. Migraciones `0002`, `0003` y `0004` (el rango 21 y lo que solo él puede leer): aplicadas el 26-12-2026. La fila de `fundadores` se pone a mano en Supabase.
 5. `cuenta/aviso-legal.html`, `cuenta/terminos.html`, `cuenta/privacidad.html` y `cuenta/cookies.html`, aprobados por Adrià el 26-12-2026. Al cambiarlos hay que subir la versión en `privado.ajustes`, `cuenta.js` y `acceso.js`.
 6. Poner `google: true` en `CONFIG` y probar una entrada real con Google.

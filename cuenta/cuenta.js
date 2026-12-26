@@ -7,6 +7,7 @@ const CONFIG = window.HISTORIA_CUENTA || {url: "https://faspdxxjnvfksvxngpqg.sup
 const activa = !!(CONFIG.url && CONFIG.clave && (CONFIG.google || CONFIG.correo)), TERMINOS = "1";
 const T = s => window.i18nT ? window.i18nT(s) : s, esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const TX = {
+"El rango más alto de AETERNUM. Solo lo tienes tú.":["The highest rank in AETERNUM. Only you hold it.","El rang més alt d’AETERNUM. Només el tens tu.","Le rang le plus élevé d’AETERNUM. Vous seul le détenez."],"Rango supremo":["Supreme rank","Rang suprem","Rang suprême"],"Solo tú lo ves":["Only you see this","Només ho veus tu","Vous seul le voyez"],"Solo tú puedes leerlo: todavía no está publicado.":["Only you can read this: it isn’t published yet.","Només tu ho pots llegir: encara no està publicat.","Vous seul pouvez le lire : il n’est pas encore publié."],
 "Se guarda en tu cuenta: lo verás igual en tus otros dispositivos.":["Saved in your account: you’ll see it on your other devices too.","Es desa al teu compte: ho veuràs igual als altres dispositius.","Enregistré dans votre compte : vous le retrouverez sur vos autres appareils."],"Ahora se guarda solo en este navegador. Con una cuenta gratis lo tendrás en todos tus dispositivos.":["Right now it’s saved only in this browser. With a free account you’ll have it on all your devices.","Ara es desa només en aquest navegador. Amb un compte gratis ho tindràs a tots els dispositius.","Pour l’instant, c’est enregistré uniquement dans ce navigateur. Avec un compte gratuit, vous l’aurez sur tous vos appareils."],
 "Tu cuenta":["Your account","El teu compte","Votre compte"],"Todo guardado en tu cuenta.":["Everything is saved in your account.","Tot desat al teu compte.","Tout est enregistré dans votre compte."],"Guardando…":["Saving…","Desant…","Enregistrement…"],"No se ha podido guardar en tu cuenta. Sigue guardado en este navegador y lo volveremos a intentar.":["Couldn’t save to your account. It’s still saved in this browser and we’ll try again.","No s’ha pogut desar al teu compte. Continua desat en aquest navegador i ho tornarem a provar.","Impossible d’enregistrer dans votre compte. C’est toujours dans ce navigateur et nous réessaierons."],
 "No se ha podido guardar lo último. Si sales ahora, lo perderás.":["The latest changes couldn’t be saved. If you sign out now, you’ll lose them.","No s’ha pogut desar el darrer. Si surts ara, ho perdràs.","Les dernières modifications n’ont pas pu être enregistrées. Si vous vous déconnectez maintenant, vous les perdrez."],"Salir igualmente":["Sign out anyway","Surt igualment","Se déconnecter quand même"],
@@ -91,17 +92,39 @@ const servicio = {
   async salir(igual) { if (perfil && perfil.terminos && !igual) { const ok = await sincronizar(); if (!ok || pendiente() && !await sincronizar()) throw new Error("sin-guardar"); } await cerrar(); },
   alCambiar(f) { oir = f; },
 };
+/* ---------- Fundador ---------- */
+/* Lo dice la base de datos (tabla fundadores). Tocar esto en el navegador solo cambia los adornos: los documentos sin publicar y el escudo los da el almacén, y solo a él */
+let fundador = null;
+async function verFundador(u) {
+  const r = await sb.from("fundadores").select("usuario").maybeSingle(); if (r.error || !r.data) return;
+  const [e, d] = await Promise.all([sb.storage.from("reservado").download("escudos/21.webp"), sb.from("documentos").select("id").eq("publicado", false)]);
+  if (yo !== u) return; ponerFundador({docs: new Set((d.data || []).map(x => x.id)), escudo: e.error ? "" : URL.createObjectURL(e.data)});
+}
+function ponerFundador(f) {
+  if (!f && !fundador) return; if (fundador && fundador.escudo) URL.revokeObjectURL(fundador.escudo);
+  fundador = f; window.Niveles.fundador(f ? f.escudo : null);
+  document.querySelectorAll(".nsoon[data-h]").forEach(x => { x.hidden = !!f; const a = x.nextElementSibling; if (a && a.matches("[data-f]")) a.remove(); if (f) { const b = document.createElement("a"); b.href = x.dataset.h; b.dataset.f = ""; b.append(...[...x.children].slice(0, 2).map(y => y.cloneNode(true))); x.after(b); } });
+  if (/^#(lotuyo|militar|politica)/.test(location.hash) && !document.querySelector("dialog[open]")) dispatchEvent(new HashChangeEvent("hashchange"));
+}
+/* texto de un documento sin publicar, con enlaces de unas horas para las imágenes que tampoco son públicas */
+async function leer(id) {
+  const al = sb.storage.from("reservado"), r = await al.download(`textos/${id}.html`); if (r.error) throw r.error;
+  let t = await r.data.text(); const L = [...new Set(t.match(/reservado\/[\w/-]+\.webp/g) || [])];
+  if (L.length) { const f = await al.createSignedUrls(L.map(x => x.slice(10)), 21600); (f.data || []).forEach((x, i) => { if (x.signedUrl) t = t.split(L[i]).join(x.signedUrl); }); }
+  return t;
+}
+
 // al salir no queda nada en el navegador: puede ser un ordenador compartido
-async function cerrar() { const suyo = yo && Nube.leer().u === yo.id; yo = perfil = null; limpiarAqui(suyo); await sb.auth.signOut({scope: "local"}); oir(null); repintar(); }
+async function cerrar() { const suyo = yo && Nube.leer().u === yo.id; yo = perfil = null; ponerFundador(null); limpiarAqui(suyo); await sb.auth.signOut({scope: "local"}); oir(null); repintar(); }
 function limpiarAqui(borrar) { if (borrar) D().borrar(); try { localStorage.removeItem(K); } catch (_) {} }
 async function cargar(u) {
-  if (!u) { if (yo) { yo = perfil = null; oir(null); repintar(); } return; }
+  if (!u) { if (yo) { yo = perfil = null; ponerFundador(null); oir(null); repintar(); } return; }
   yo = u; const r = await sb.from("perfiles").select("nombre,nombre_elegido,terminos").maybeSingle();
   if (r.error) { poner("No se ha podido guardar en tu cuenta. Sigue guardado en este navegador y lo volveremos a intentar."); perfil = null; oir({nombre: ""}); return; }
   perfil = r.data;
   if (!perfil) { await sb.auth.signOut({scope: "local"}); yo = null; oir(null); return; }     // la cuenta ya no existe
   if (!perfil.nombre_elegido || perfil.terminos !== TERMINOS) { const cambio = perfil.nombre_elegido && !!perfil.terminos; perfil.terminos = null; oir({falta: true, cambio, nombre: perfil.nombre_elegido ? perfil.nombre : ""}); return; }
-  oir({nombre: perfil.nombre}); await sincronizar(); repintar();
+  oir({nombre: perfil.nombre}); verFundador(u).catch(() => {}); await sincronizar(); repintar();
 }
 const guion = src => new Promise((si, no) => { const s = document.createElement("script"); s.src = src; s.onload = si; s.onerror = no; document.head.append(s); });
 async function iniciar() {
@@ -145,6 +168,6 @@ async function pdf(id) {
   await listo; const {data, error} = await sb.from("documentos").select("pdf").eq("id", id).maybeSingle(); if (error || !data || !data.pdf) throw new Error("no-esta");
   return () => window.Acceso.exigir("pdf", async () => { const r = await sb.storage.from("reservado").createSignedUrl(data.pdf, 60, {download: `AETERNUM - ${id}.pdf`}); if (r.error) { window.Niveles.aviso(0, "No se ha podido descargar. Vuelve a intentarlo.", " "); return; } location.href = r.data.signedUrl; });
 }
-window.Cuenta = {activa, nota, panel, activar, pdf, sincronizar, alBorrar() { if (yo) { Nube.poner({...Nube.leer(), todo: 1}); sincronizar(); } }, texto: antes => activa && yo ? "Tu historial, tus favoritos, tu nivel y tus colecciones se guardan en tu cuenta. Solo los ves tú." : activa ? nota() : antes};
+window.Cuenta = {soloYo: id => !!fundador && fundador.docs.has(id), leer, activa, nota, panel, activar, pdf, sincronizar, alBorrar() { if (yo) { Nube.poner({...Nube.leer(), todo: 1}); sincronizar(); } }, texto: antes => activa && yo ? "Tu historial, tus favoritos, tu nivel y tus colecciones se guardan en tu cuenta. Solo los ves tú." : activa ? nota() : antes};
 if (activa) { const f = () => { listo = iniciar().catch(() => {}); }; if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", f); else f(); }
 })();

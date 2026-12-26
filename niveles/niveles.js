@@ -1,6 +1,6 @@
 /* Niveles, rangos y experiencia (puntos 20 a 25 y 29 del plan). Cómo funciona y qué falta: niveles/LEEME.md.
    Sin cuentas todavía: todo está en este navegador, así que es orientativo. Cuando haya servidor, será él quien decida cada
-   movimiento; aquí solo habría que cambiar Datos y aplicar(). El rango 21, del fundador, no está en la web: se asignará desde el servidor. */
+   movimiento; aquí solo habría que cambiar Datos y aplicar(). El rango 21, del fundador, lo da el servidor: cuenta/cuenta.js llama a Niveles.fundador(escudo). */
 (function () {
 "use strict";
 const T = s => window.i18nT ? window.i18nT(s) : s;
@@ -24,6 +24,11 @@ const DIA = 864e5, REPE = 7 * DIA;   // un mismo acierto no vuelve a sumar hasta
 const PPM = 400, LEIDO = .9;         // palabras por minuto como máximo, y parte del texto que hay que recorrer
 const ABANDONO = 30 * 6e4;           // una partida sin moverse este tiempo se da por dejada
 const nivelDe = xp => { let i = 0; while (i + 1 < RANGOS.length && xp >= RANGOS[i + 1].xp) i++; return RANGOS[i]; };
+
+/* El fundador: puntos infinitos y rango 21. Solo cambia lo que se ve; su experiencia de verdad se sigue guardando igual. El escudo no está en este repositorio */
+let FUND = null; const SUPREMO = ["Rango supremo", "#E2B659"];
+const fundador = escudo => { FUND = escudo === null ? null : {nivel: 21, nombre: "Imperator Supremus", cat: "supremo", xp: Infinity, escudo}; };
+const puntos = xp => FUND ? "∞" : n(xp);
 
 /* ---------- Guardado ---------- */
 /* {v, xp, vis: último nivel celebrado, u: {recompensa única: [xp, fecha]}, h: [[clave, xp, fecha, tipo, detalle]] (los últimos),
@@ -188,16 +193,17 @@ function lectura(it, body, byId, tipo = "general") {
 }
 
 /* ---------- Piezas ---------- */
-const escudo = (nivel, px, clase = "") => { const t = px > 256 ? 512 : px > 96 ? 256 : 96; return `<img class="nv-es ${clase}" src="niveles/escudos/${t}/${nivel}.webp"${t < 512 ? ` srcset="niveles/escudos/${t}/${nivel}.webp 1x, niveles/escudos/${t === 96 ? 256 : 512}/${nivel}.webp 2x"` : ""} width="${px}" height="${px}" alt="" decoding="async">`; };
-const col = r => CATEG[r.cat][1];
+const escudo = (nivel, px, clase = "") => { if (nivel === 21) return FUND && FUND.escudo ? `<img class="nv-es ${clase}" src="${FUND.escudo}" width="${px}" height="${px}" alt="" decoding="async">` : ""; const t = px > 256 ? 512 : px > 96 ? 256 : 96; return `<img class="nv-es ${clase}" src="niveles/escudos/${t}/${nivel}.webp"${t < 512 ? ` srcset="niveles/escudos/${t}/${nivel}.webp 1x, niveles/escudos/${t === 96 ? 256 : 512}/${nivel}.webp 2x"` : ""} width="${px}" height="${px}" alt="" decoding="async">`; };
+const deCat = r => r.cat === "supremo" ? SUPREMO : CATEG[r.cat], col = r => deCat(r)[1];
 function avance(xp) {
+  if (FUND) return {r: FUND, s: null, barra: '<div class="nv-b" aria-hidden="true"><i style="width:100%"></i></div>', texto: "<span>El rango más alto de AETERNUM. Solo lo tienes tú.</span>"};
   const r = nivelDe(xp), s = RANGOS[r.nivel], p = s ? (xp - r.xp) / (s.xp - r.xp) * 100 : 100;
   return {r, s, barra: `<div class="nv-b" role="progressbar" aria-label="${s ? "Progreso hacia el siguiente rango" : "Rango máximo alcanzado"}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.floor(p)}"><i style="width:${p}%"></i></div>`,
     texto: s ? `<span>Faltan</span> <b data-noi18n>${n(s.xp - xp)} XP</b> <span>para el siguiente rango:</span> <b>${s.nombre}</b>` : "<span>Has alcanzado el rango más alto.</span>"};
 }
 function tarjeta(enlace) {
   const {xp} = Datos.leer(), {r, barra, texto} = avance(xp);
-  return `<div class="nv-t" style="--k:${col(r)}">${escudo(r.nivel, 150)}<div><p class="nv-k"><span>Nivel</span> <span data-noi18n>${r.nivel}</span> · <span>${CATEG[r.cat][0]}</span></p><h2>${r.nombre}</h2><p class="nv-x"><b data-noi18n>${n(xp)} XP</b></p>${barra}<p class="nv-f">${texto}</p>${enlace ? '<a class="ty-m" href="#lotuyo/nivel">Ver los rangos y cómo se gana experiencia →</a>' : ""}</div></div>`;
+  return `<div class="nv-t" style="--k:${col(r)}">${escudo(r.nivel, 150)}<div><p class="nv-k"><span>Nivel</span> <span data-noi18n>${r.nivel}</span> · <span>${deCat(r)[0]}</span></p><h2>${r.nombre}</h2><p class="nv-x"><b data-noi18n>${puntos(xp)} XP</b></p>${barra}<p class="nv-f">${texto}</p>${enlace ? '<a class="ty-m" href="#lotuyo/nivel">Ver los rangos y cómo se gana experiencia →</a>' : ""}</div></div>`;
 }
 /* resultado de una partida o etapa: lo ganado, por qué, y el escudo actual */
 function resultado(x) {
@@ -222,6 +228,7 @@ function aviso(xp, motivo, dibujo) {
 let dlg = null, espera = 0;
 const quieto = () => !!Datos.leer().sin || matchMedia("(prefers-reduced-motion:reduce)").matches;
 function ascenso() {
+  if (FUND) return;
   const d = Datos.leer(), r = nivelDe(d.xp); if (r.nivel <= d.vis || dlg && dlg.open) return;
   if (viva || document.querySelector("dialog[open],.cp.jug")) { clearTimeout(espera); espera = setTimeout(ascenso, 1500); return; }   // no interrumpe una partida ni tapa otra ventana
   const a = RANGOS[d.vis - 1], cambia = a.cat !== r.cat; d.vis = r.nivel; Datos.poner(d);
@@ -235,12 +242,12 @@ function ascenso() {
 /* ---------- Página (#lotuyo/nivel) ---------- */
 const MOTIVO = {doc: "Documento leído", civ: "Civilización completada", juego: "Partida en modo Puntuación", etapa: "Etapa de campaña", campana: "Campaña ganada por primera vez", perfecta: "Campaña sin ninguna retirada", semana: "Objetivo semanal"};
 function pagina(byId) {
-  const d = Datos.leer(), r = nivelDe(d.xp), idioma = document.documentElement.lang || "es";
+  const d = Datos.leer(), r = FUND || nivelDe(d.xp), idioma = document.documentElement.lang || "es";
   const fila = (t, v) => `<tr><th scope="row">${t}</th>${v}</tr>`, uno = v => `<td colspan="2" data-noi18n>${v}</td>`;
   const que = m => m[3] === "doc" || m[3] === "civ" ? byId[m[4]] ? `<a href="#doc-${m[4]}">${esc(byId[m[4]].t)}</a>` : "" : m[3] === "juego" ? "<span>¿Quién es?</span>" : m[3] === "semana" ? `<span>${esc(m[4])}</span>` : `<span data-noi18n>${esc(m[4])}</span>`;
   return `${tarjeta(false)}
   <h2 class="ty-h">Los rangos</h2><p class="bsub">Es una clasificación simbólica inspirada en distintas civilizaciones, no una equivalencia real entre cargos. Los escudos son diseños originales de AETERNUM.</p>
-  ${Object.entries(CATEG).map(([k, [nom, c]]) => `<section class="nv-c" style="--k:${c}"><h3>${nom}</h3><ul>${RANGOS.filter(x => x.cat === k).map(x => { const si = x.nivel <= r.nivel; return `<li class="${si ? "si" : "no"}${x === r ? " ac" : ""}"${x === r ? ' aria-current="true"' : ""}>${escudo(x.nivel, 112)}<small><span>Nivel</span> <span data-noi18n>${x.nivel}</span></small><b>${x.nombre}</b><span data-noi18n>${n(x.xp)} XP</span><em>${x === r ? "Tu rango" : si ? "Conseguido" : "Pendiente"}</em></li>`; }).join("")}</ul></section>`).join("")}
+  ${Object.entries(CATEG).map(([k, [nom, c]]) => `<section class="nv-c" style="--k:${c}"><h3>${nom}</h3><ul>${RANGOS.filter(x => x.cat === k).map(x => { const si = x.nivel <= r.nivel; return `<li class="${si ? "si" : "no"}${x === r ? " ac" : ""}"${x === r ? ' aria-current="true"' : ""}>${escudo(x.nivel, 112)}<small><span>Nivel</span> <span data-noi18n>${x.nivel}</span></small><b>${x.nombre}</b><span data-noi18n>${n(x.xp)} XP</span><em>${x === r ? "Tu rango" : si ? "Conseguido" : "Pendiente"}</em></li>`; }).join("")}</ul></section>`).join("")}${FUND ? `<section class="nv-c" style="--k:${SUPREMO[1]}"><h3>${SUPREMO[0]}</h3><ul><li class="si ac" aria-current="true">${escudo(21, 112)}<small><span>Nivel</span> <span data-noi18n>21</span></small><b data-noi18n>${FUND.nombre}</b><span data-noi18n>∞ XP</span><em>Tu rango</em></li></ul></section>` : ""}
   <h2 class="ty-h">Cómo se gana experiencia</h2><div class="nv-g"><table><caption>Lectura</caption><tbody>${fila("Leer un documento entero", uno(`+${XP.general} XP`))}${fila("Leer un documento de una enciclopedia especializada", uno(`+${XP.especializado} XP`))}${fila("Leer todos los documentos de una civilización", uno(`+${XP.civilizacion} XP`))}</tbody></table>
   <table><caption>Preguntas</caption><thead><tr><th scope="col">Dificultad</th><th scope="col">Acierto</th><th scope="col">Error</th></tr></thead><tbody>${[["Fácil", 1], ["Normal", 2], ["Difícil", 3]].map(([t, k]) => fila(t, XP.dif[k].map(v => `<td data-noi18n>${signo(v)} XP</td>`).join(""))).join("")}${fila("Partida perfecta", uno(`+${XP.perfecta} XP`))}</tbody></table>
   <table><caption>Campañas</caption><thead><tr><th scope="col">Categoría</th><th scope="col">Ganarla</th><th scope="col">Sin retiradas</th></tr></thead><tbody>${Object.entries(XP.campana).map(([k, [a, b]]) => fila(window.Campana.CATEGORIAS[k].n, `<td data-noi18n>+${a} XP</td><td data-noi18n>+${a + b} XP</td>`)).join("")}</tbody></table>
@@ -254,5 +261,5 @@ function activar(app) { const c = app.querySelector("#nvan"); if (c) c.onchange 
 
 const listo = () => { cerrarSueltas(); setTimeout(ascenso, 1500); };
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", listo); else listo();
-window.Niveles = {RANGOS, XP, Datos, Lecturas, nivelDe, limpiar, unir, limpiarLect, unirLect, partida, etapa, campana, lectura, leidos, civs, docsDe, aplicar, aviso, tarjeta, resultado, premioCampana, pagina, activar, bloques};
+window.Niveles = {fundador, RANGOS, XP, Datos, Lecturas, nivelDe, limpiar, unir, limpiarLect, unirLect, partida, etapa, campana, lectura, leidos, civs, docsDe, aplicar, aviso, tarjeta, resultado, premioCampana, pagina, activar, bloques};
 })();

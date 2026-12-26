@@ -95,6 +95,17 @@ select prueba.bien((select count(*) from public.progreso) = 0, 'no ve nada de An
 select prueba.bien(public.guardar_progreso('{"historia":1}', 0) = 1, 'guarda lo suyo'); select prueba.soy('ana@x');
 select prueba.bien((select datos #>> '{datos,favoritos,1}' = 'kish' from public.progreso), 'y lo de Ana sigue igual');
 
+\echo '--- El fundador'
+select prueba.no('insert into public.fundadores (usuario) select id from public.perfiles', 'nadie se hace fundador', 'permission denied');
+select prueba.bien(not public.es_fundador() and (select count(*) from public.fundadores) = 0, 'Ana no lo es');
+reset role; insert into public.fundadores (usuario) select id from auth.users where email in ('beto@x', 'viejo@x'); set role authenticated;
+select prueba.bien(not public.es_fundador() and (select count(*) from public.fundadores) = 0 and (select count(*) from public.documentos) = 2 and (select count(*) from storage.objects) = 2, 'ni ve quién es ni lo que no está publicado');
+select prueba.soy('viejo@x'); select prueba.bien(not public.es_fundador() and (select count(*) from storage.objects) = 0, 'sin aceptar los términos no vale');
+select prueba.soy('beto@x'); select prueba.bien(public.es_fundador() and (select count(*) from public.fundadores) = 1 and (select count(*) from public.documentos) = 3 and (select count(*) from storage.objects) = 4, 'él lo abre todo');
+select prueba.no('update public.documentos set publicado = true', 'pero desde la web tampoco publica', 'permission denied');
+select prueba.no('insert into storage.objects (bucket_id, name) values (''reservado'', ''a'')', 'ni sube archivos', 'row-level security');
+reset role; set role anon; select prueba.no('select * from public.fundadores', 'un visitante no pregunta', 'permission denied'); reset role; set role authenticated; select prueba.soy('ana@x');
+
 \echo '--- Eliminar la cuenta'
 reset role; update auth.users set last_sign_in_at = now() - interval '1 day' where email = 'ana@x'; set role authenticated;
 select prueba.no('select public.eliminar_mi_cuenta()', 'con una sesión antigua pide entrar otra vez', 'entra-otra-vez');
