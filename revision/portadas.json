@@ -2068,5 +2068,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T04:02:01Z",
   "kb": 99.8
+ },
+ "soc-fiestas": {
+  "estado": "pendiente",
+  "titulo": "Fiestas y costumbres",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/soc-fiestas.webp",
+  "mini": "img/portadas-enc/soc-fiestas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "0b744840a20e97e4",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T04:02:36Z",
+  "kb": 142.5
  }
 }
