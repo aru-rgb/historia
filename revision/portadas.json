@@ -1204,5 +1204,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:35:31Z",
   "kb": 120.1
+ },
+ "eco-banca": {
+  "estado": "pendiente",
+  "titulo": "Préstamos y banca",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/eco-banca.webp",
+  "mini": "img/portadas-enc/eco-banca-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "0ef32241087ddae8",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:36:03Z",
+  "kb": 149.8
  }
 }
