@@ -1960,5 +1960,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:58:54Z",
   "kb": 95.8
+ },
+ "soc-arte": {
+  "estado": "pendiente",
+  "titulo": "Arte",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/soc-arte.webp",
+  "mini": "img/portadas-enc/soc-arte-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "9917b65cd4c350ef",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:59:26Z",
+  "kb": 116.8
  }
 }
