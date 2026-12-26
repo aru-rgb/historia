@@ -1114,5 +1114,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:32:53Z",
   "kb": 98.6
+ },
+ "eco-mercados": {
+  "estado": "pendiente",
+  "titulo": "Mercados y mercaderes",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/eco-mercados.webp",
+  "mini": "img/portadas-enc/eco-mercados-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "406e57ba08f5edbf",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:33:27Z",
+  "kb": 139.9
  }
 }
