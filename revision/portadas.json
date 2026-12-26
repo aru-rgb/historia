@@ -610,5 +610,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T03:03:52Z",
   "kb": 84.4
+ },
+ "enc-militar-2": {
+  "estado": "pendiente",
+  "titulo": "Enciclopedia Militar",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/enc-militar-2.webp",
+  "mini": "img/portadas-enc/enc-militar-2-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "a7157e6d3b059633",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T03:07:25Z",
+  "kb": 97.7
  }
 }
