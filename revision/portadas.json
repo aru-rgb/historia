@@ -1312,5 +1312,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T03:38:41Z",
   "kb": 75.3
+ },
+ "rel-heroes": {
+  "estado": "pendiente",
+  "titulo": "Héroes y seres míticos",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/rel-heroes.webp",
+  "mini": "img/portadas-enc/rel-heroes-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "a3c6670a450da2b9",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:39:13Z",
+  "kb": 99.1
  }
 }
