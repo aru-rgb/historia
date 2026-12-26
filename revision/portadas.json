@@ -772,5 +772,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:22:54Z",
   "kb": 130.9
+ },
+ "arq-maquinas": {
+  "estado": "pendiente",
+  "titulo": "Máquinas y herramientas de obra",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/arq-maquinas.webp",
+  "mini": "img/portadas-enc/arq-maquinas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "e83d2e8d9a0b8aee",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:23:27Z",
+  "kb": 98.1
  }
 }
