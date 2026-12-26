@@ -1168,5 +1168,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:34:29Z",
   "kb": 54.7
+ },
+ "gr-el-dinero-y-el-trabajo": {
+  "estado": "pendiente",
+  "titulo": "El dinero y el trabajo",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-el-dinero-y-el-trabajo.webp",
+  "mini": "img/portadas-enc/gr-el-dinero-y-el-trabajo-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "9d6daa154d44d3da",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:34:59Z",
+  "kb": 102.1
  }
 }
