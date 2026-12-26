@@ -1,0 +1,119 @@
+{
+ "v": 1,
+ "comun": {
+  "ini": [["En pocas palabras", "Resumen de cinco o seis líneas para quien no sabe nada del tema."], ["Cómo lo sabemos", "Fuentes escritas, imágenes y arqueología, con sus límites y su parcialidad."]],
+  "fin": [
+   ["Cronología", "Fechas principales, con su grado de seguridad."],
+   ["Lo que no sabemos", "Dudas abiertas e hipótesis, con el autor de cada una."],
+   ["Documentos relacionados", "Fichas del catálogo por su id. No repetir lo que ya cuenta el documento de Épocas: enlazarlo."],
+   ["Bibliografía y fuentes", "Ediciones de textos, excavaciones, estudios y museos usados."]
+  ]
+ },
+ "grupos": [
+  {"t": "En qué se creía", "c": "#A3327F", "im": "img/emblemas/gr-en-que-se-creia.webp", "k": ["dioses", "heroes", "mitos", "creencias"]},
+  {"t": "Cómo se practicaba", "c": "#6B4BC0", "im": "img/emblemas/gr-como-se-practicaba.webp", "k": ["lugares", "sacerdotes", "ritos", "textos"]},
+  {"t": "Más allá de la vida", "c": "#2F6F8F", "im": "img/emblemas/gr-mas-alla-de-la-vida.webp", "k": ["muerte", "magia", "reformas"]}
+ ],
+ "cats": [
+  {"k": "dioses", "n": "Dioses y panteones", "x": "Quién era cada divinidad, qué se le pedía y cómo se la representaba.", "im": "img/emblemas/rel-dioses.webp", "f": ["Nombre original", "Cultura", "Ámbito", "Símbolos", "Lugar de culto"],
+   "p": [
+    ["Qué era", "Definición sencilla y para qué servía, sin dar nada por sabido."],
+    ["Rasgos y símbolos", "Cómo se reconoce en las imágenes y qué poderes se le daban."],
+    ["El relato", "Contado de principio a fin, según la versión que se indique."],
+    ["Culto y lugares", "Dónde y cómo se le rendía culto."],
+    ["Versiones y variantes", "En qué cambian los textos y las imágenes entre épocas y lugares."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "heroes", "n": "Héroes y seres míticos", "x": "Héroes, monstruos, gigantes y espíritus, y lo que contaban de ellos.", "im": "img/emblemas/rel-heroes.webp", "f": ["Nombre original", "Cultura", "Tipo", "Primera mención", "Obras donde aparece"],
+   "p": [
+    ["Qué era", "Definición sencilla y para qué servía, sin dar nada por sabido."],
+    ["El relato", "Contado de principio a fin, según la versión que se indique."],
+    ["Rasgos y símbolos", "Cómo se reconoce en las imágenes y qué poderes se le daban."],
+    ["Versiones y variantes", "En qué cambian los textos y las imágenes entre épocas y lugares."],
+    ["Imagen y realidad", "Qué muestra el arte y qué confirman otras fuentes."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "mitos", "n": "Mitos y leyendas", "x": "Los relatos sobre el origen del mundo, los dioses y los pueblos.", "im": "img/emblemas/rel-mitos.webp", "f": ["Título", "Cultura", "Versión más antigua", "Lengua", "Personajes"],
+   "p": [
+    ["El relato", "Contado de principio a fin, según la versión que se indique."],
+    ["Los textos", "Qué se conserva, en qué lengua y en qué edición."],
+    ["Versiones y variantes", "En qué cambian los textos y las imágenes entre épocas y lugares."],
+    ["Qué significaba", "Qué decían de ello en su época. Marcar las interpretaciones modernas."],
+    ["Imagen y realidad", "Qué muestra el arte y qué confirman otras fuentes."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "creencias", "n": "Creencias y doctrinas", "x": "Ideas sobre el bien, el alma, el orden del mundo y cómo había que vivir.", "im": "img/emblemas/rel-creencias.webp", "f": ["Nombre", "Origen", "Textos de referencia", "Extensión", "Corrientes"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Ideas principales", "Expuestas con neutralidad y con las fuentes delante."],
+    ["Los textos", "Qué se conserva, en qué lengua y en qué edición."],
+    ["En el día a día", "Cómo se notaba en la vida de la gente corriente."],
+    ["Conflictos y críticas", "Quién se opuso, con qué razones y con qué resultado."],
+    ["Cómo se difundió", "Caminos, traducciones e intermediarios conocidos."]
+   ]},
+  {"k": "lugares", "n": "Lugares sagrados", "x": "Templos, montes, fuentes y rutas de peregrinación: qué se hacía allí. El edificio en sí está en Arquitectura.", "im": "img/emblemas/rel-lugares.webp", "f": ["Lugar", "Periodo", "A quién se dedica", "Acceso", "Estado actual"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Qué significaba", "Qué decían de ello en su época. Marcar las interpretaciones modernas."],
+    ["Cómo se celebraba", "Desarrollo conocido, participantes y calendario."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "sacerdotes", "n": "Sacerdotes y comunidades", "x": "Sacerdotisas, monjes, chamanes y otros: cómo se llegaba a serlo y qué hacían.", "im": "img/emblemas/rel-sacerdotes.webp", "f": ["Título original", "Cultura", "Periodo", "Funciones", "Acceso"],
+   "p": [
+    ["Quién lo hacía", "Oficios, condición social y organización del trabajo."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["La vida de quien lo hacía", "Condiciones, salud y posición social."],
+    ["Relación con el poder", "Quién lo pagaba, lo controlaba o lo prohibía."],
+    ["Quién quedaba fuera", "Grupos excluidos y cómo les afectaba, si se sabe."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "ritos", "n": "Ritos y fiestas", "x": "Ofrendas, sacrificios, ayunos y procesiones: qué se hacía y cuándo.", "im": "img/emblemas/rel-ritos.webp", "f": ["Nombre original", "Cultura", "Fecha del calendario", "Lugar", "Participantes"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Cómo se celebraba", "Desarrollo conocido, participantes y calendario."],
+    ["Quién lo hacía", "Oficios, condición social y organización del trabajo."],
+    ["Qué significaba", "Qué decían de ello en su época. Marcar las interpretaciones modernas."],
+    ["Quién quedaba fuera", "Grupos excluidos y cómo les afectaba, si se sabe."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "textos", "n": "Textos sagrados", "x": "Himnos, plegarias y libros: quién los escribió, cómo se transmitieron y cómo se leían.", "im": "img/emblemas/rel-textos.webp", "f": ["Título", "Lengua", "Fecha de redacción", "Copia más antigua", "Dónde se conserva"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Los textos", "Qué se conserva, en qué lengua y en qué edición."],
+    ["Ideas principales", "Expuestas con neutralidad y con las fuentes delante."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Versiones y variantes", "En qué cambian los textos y las imágenes entre épocas y lugares."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "muerte", "n": "Muerte y más allá", "x": "Cómo se despedía a los muertos y adónde se creía que iban.", "im": "img/emblemas/rel-muerte.webp", "f": ["Cultura", "Periodo", "Tipo de entierro", "Ajuar", "Textos relacionados"],
+   "p": [
+    ["Ideas principales", "Expuestas con neutralidad y con las fuentes delante."],
+    ["Cómo se celebraba", "Desarrollo conocido, participantes y calendario."],
+    ["Qué significaba", "Qué decían de ello en su época. Marcar las interpretaciones modernas."],
+    ["Diferencias entre grupos", "Ricos y pobres, ciudad y campo, libres y no libres."],
+    ["Los textos", "Qué se conserva, en qué lengua y en qué edición."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "magia", "n": "Magia y adivinación", "x": "Presagios, amuletos, oráculos y hechizos, y quién los perseguía o los pagaba.", "im": "img/emblemas/rel-magia.webp", "f": ["Práctica", "Cultura", "Periodo", "Quién la practicaba", "Objetos conservados"],
+   "p": [
+    ["Qué era", "Definición sencilla y para qué servía, sin dar nada por sabido."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Quién lo hacía", "Oficios, condición social y organización del trabajo."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Relación con el poder", "Quién lo pagaba, lo controlaba o lo prohibía."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "reformas", "n": "Reformas y conversiones", "x": "Cómo nacen, se extienden, se dividen y se apagan las religiones.", "im": "img/emblemas/rel-reformas.webp", "f": ["Religión", "Periodo", "Lugar", "Protagonistas", "Resultado"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Ideas principales", "Expuestas con neutralidad y con las fuentes delante."],
+    ["Cómo se difundió", "Caminos, traducciones e intermediarios conocidos."],
+    ["Relación con el poder", "Quién lo pagaba, lo controlaba o lo prohibía."],
+    ["Conflictos y críticas", "Quién se opuso, con qué razones y con qué resultado."],
+    ["Qué cambió", "Consecuencias comprobadas y consecuencias supuestas."]
+   ]}
+ ],
+ "docs": []
+}

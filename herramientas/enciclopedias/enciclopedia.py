@@ -1,12 +1,14 @@
-"""Enciclopedias Militar y Política: crea el borrador de un documento con la plantilla de su categoría y
-comprueba los datos. Las categorías y las plantillas están en militar.json y politica.json; el mapa de
+"""Enciclopedias (Militar, Política, Arquitectura, Economía, Religión, Ciencia y Sociedad): crea el borrador de un documento con la plantilla de su categoría y
+comprueba los datos. Las categorías y las plantillas están en <enciclopedia>.json; el mapa de
 geopolítica, en geopolitica.json. Uso en LEEME.md."""
 import argparse, html, json, os, re, sys
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ZONAS = set('EOFCIASPNMUG')
 OBLIGATORIOS = ('id', 'k', 't', 'x', 'civ', 'y', 'f')
-ENCICLOPEDIAS = {'militar': ('mil', 14), 'politica': ('pol', 12)}  # prefijo de los ids y número de categorías
+ENCICLOPEDIAS = {'militar': ('mil', 14), 'politica': ('pol', 12),
+                 'arquitectura': ('arq', 12), 'economia': ('eco', 12), 'religion': ('rel', 11),
+                 'ciencia': ('cie', 11), 'sociedad': ('soc', 12)}  # prefijo de los ids y número de categorías
 
 
 def leer(nombre):

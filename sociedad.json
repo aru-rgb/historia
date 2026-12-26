@@ -1,0 +1,128 @@
+{
+ "v": 1,
+ "comun": {
+  "ini": [["En pocas palabras", "Resumen de cinco o seis líneas para quien no sabe nada del tema."], ["Cómo lo sabemos", "Fuentes escritas, imágenes y arqueología, con sus límites y su parcialidad."]],
+  "fin": [
+   ["Cronología", "Fechas principales, con su grado de seguridad."],
+   ["Lo que no sabemos", "Dudas abiertas e hipótesis, con el autor de cada una."],
+   ["Documentos relacionados", "Fichas del catálogo por su id. No repetir lo que ya cuenta el documento de Épocas: enlazarlo."],
+   ["Bibliografía y fuentes", "Ediciones de textos, excavaciones, estudios y museos usados."]
+  ]
+ },
+ "grupos": [
+  {"t": "Cómo se vivía", "c": "#C2553A", "im": "img/emblemas/gr-como-se-vivia.webp", "k": ["familia", "clases", "mujeres", "cotidiana", "comida", "ropa"]},
+  {"t": "Qué se creaba", "c": "#7A5BC7", "im": "img/emblemas/gr-que-se-creaba.webp", "k": ["arte", "musica", "literatura"]},
+  {"t": "Aprender y disfrutar", "c": "#1E7F8C", "im": "img/emblemas/gr-aprender-y-disfrutar.webp", "k": ["educacion", "juegos", "fiestas"]}
+ ],
+ "cats": [
+  {"k": "familia", "n": "Familia e infancia", "x": "Nacer, crecer, casarse y envejecer en cada época.", "im": "img/emblemas/soc-familia.webp", "f": ["Cultura", "Periodo", "Tipo de familia", "Edad de matrimonio", "Fuentes"],
+   "p": [
+    ["Qué era", "Definición sencilla y para qué servía, sin dar nada por sabido."],
+    ["En el día a día", "Cómo se notaba en la vida de la gente corriente."],
+    ["Normas y control", "Leyes, vigilancia y castigos documentados."],
+    ["Días señalados", "Nacimientos, bodas, funerales y fechas del calendario."],
+    ["Diferencias entre grupos", "Ricos y pobres, ciudad y campo, libres y no libres."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "clases", "n": "Clases sociales y esclavitud", "x": "Quién estaba arriba, quién abajo y si se podía cambiar de sitio.", "im": "img/emblemas/soc-clases.webp", "f": ["Cultura", "Periodo", "Grupos", "Situación legal", "Proporción estimada"],
+   "p": [
+    ["Qué era", "Definición sencilla y para qué servía, sin dar nada por sabido."],
+    ["Diferencias entre grupos", "Ricos y pobres, ciudad y campo, libres y no libres."],
+    ["Normas y control", "Leyes, vigilancia y castigos documentados."],
+    ["En el día a día", "Cómo se notaba en la vida de la gente corriente."],
+    ["Conflictos y críticas", "Quién se opuso, con qué razones y con qué resultado."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "mujeres", "n": "Mujeres en la historia", "x": "Derechos, trabajos y vidas de las mujeres, más allá de las reinas.", "im": "img/emblemas/soc-mujeres.webp", "f": ["Cultura", "Periodo", "Situación legal", "Oficios documentados", "Fuentes"],
+   "p": [
+    ["Normas y control", "Leyes, vigilancia y castigos documentados."],
+    ["En el día a día", "Cómo se notaba en la vida de la gente corriente."],
+    ["Quién lo hacía", "Oficios, condición social y organización del trabajo."],
+    ["Diferencias entre grupos", "Ricos y pobres, ciudad y campo, libres y no libres."],
+    ["Imagen y realidad", "Qué muestra el arte y qué confirman otras fuentes."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "cotidiana", "n": "Vida cotidiana", "x": "Un día normal: levantarse, lavarse, trabajar, ir al mercado y dormir.", "im": "img/emblemas/soc-cotidiana.webp", "f": ["Lugar", "Periodo", "Grupo social", "Vivienda", "Objetos conservados"],
+   "p": [
+    ["En el día a día", "Cómo se notaba en la vida de la gente corriente."],
+    ["Cómo era por dentro", "Espacios y uso de cada uno. Distinguir lo excavado de lo reconstruido."],
+    ["Diferencias entre grupos", "Ricos y pobres, ciudad y campo, libres y no libres."],
+    ["Días señalados", "Nacimientos, bodas, funerales y fechas del calendario."],
+    ["Imagen y realidad", "Qué muestra el arte y qué confirman otras fuentes."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "comida", "n": "Comida y bebida", "x": "Qué se comía, cómo se cocinaba y qué solo llegaba a la mesa de unos pocos.", "im": "img/emblemas/soc-comida.webp", "f": ["Cultura", "Periodo", "Alimentos básicos", "Bebidas", "Recetas conservadas"],
+   "p": [
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["En el día a día", "Cómo se notaba en la vida de la gente corriente."],
+    ["Diferencias entre grupos", "Ricos y pobres, ciudad y campo, libres y no libres."],
+    ["Días señalados", "Nacimientos, bodas, funerales y fechas del calendario."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "ropa", "n": "Ropa y adornos", "x": "Tejidos, peinados, joyas y lo que la ropa decía de cada uno.", "im": "img/emblemas/soc-ropa.webp", "f": ["Cultura", "Periodo", "Prendas", "Materiales", "Piezas conservadas"],
+   "p": [
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Qué significaba", "Qué decían de ello en su época. Marcar las interpretaciones modernas."],
+    ["Diferencias entre grupos", "Ricos y pobres, ciudad y campo, libres y no libres."],
+    ["Imagen y realidad", "Qué muestra el arte y qué confirman otras fuentes."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "arte", "n": "Arte", "x": "Pintura, escultura y objetos hechos para mirar, para rezar o para presumir.", "im": "img/emblemas/soc-arte.webp", "f": ["Obra o estilo", "Cultura", "Fecha", "Material", "Dónde se conserva"],
+   "p": [
+    ["Qué era", "Definición sencilla y para qué servía, sin dar nada por sabido."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Autores y artistas", "Nombres conocidos y talleres anónimos."],
+    ["Qué significaba", "Qué decían de ello en su época. Marcar las interpretaciones modernas."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "musica", "n": "Música y danza", "x": "Instrumentos, canciones y bailes, y lo poco o mucho que sabemos de cómo sonaban.", "im": "img/emblemas/soc-musica.webp", "f": ["Cultura", "Periodo", "Instrumentos", "Ocasiones", "Notación conservada"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Cómo se celebraba", "Desarrollo conocido, participantes y calendario."],
+    ["Autores y artistas", "Nombres conocidos y talleres anónimos."],
+    ["Imagen y realidad", "Qué muestra el arte y qué confirman otras fuentes."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "literatura", "n": "Literatura y teatro", "x": "Epopeyas, poemas, cuentos y obras de teatro: quién los escribía y quién los escuchaba.", "im": "img/emblemas/soc-literatura.webp", "f": ["Título", "Autor", "Lengua", "Fecha", "Copia más antigua"],
+   "p": [
+    ["El relato", "Contado de principio a fin, según la versión que se indique."],
+    ["Autores y artistas", "Nombres conocidos y talleres anónimos."],
+    ["Los textos", "Qué se conserva, en qué lengua y en qué edición."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Versiones y variantes", "En qué cambian los textos y las imágenes entre épocas y lugares."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "educacion", "n": "Educación", "x": "Escuelas, maestros, aprendices y quién podía aprender a leer.", "im": "img/emblemas/soc-educacion.webp", "f": ["Lugar", "Periodo", "Quién estudiaba", "Materias", "Materiales conservados"],
+   "p": [
+    ["Qué era", "Definición sencilla y para qué servía, sin dar nada por sabido."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Quién quedaba fuera", "Grupos excluidos y cómo les afectaba, si se sabe."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "juegos", "n": "Juegos y deporte", "x": "Juegos de mesa, carreras, luchas y competiciones, con sus reglas si se conocen.", "im": "img/emblemas/soc-juegos.webp", "f": ["Nombre original", "Cultura", "Periodo", "Reglas conocidas", "Piezas conservadas"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Normas y control", "Leyes, vigilancia y castigos documentados."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Qué significaba", "Qué decían de ello en su época. Marcar las interpretaciones modernas."],
+    ["Ejemplos destacados", "Casos concretos, enlazados a su ficha si existe."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."]
+   ]},
+  {"k": "fiestas", "n": "Fiestas y costumbres", "x": "Banquetes, carnavales y tradiciones: por qué se celebraban y cuáles siguen vivas.", "im": "img/emblemas/soc-fiestas.webp", "f": ["Nombre", "Lugar", "Fecha del calendario", "Origen", "Continuidad"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Cómo se celebraba", "Desarrollo conocido, participantes y calendario."],
+    ["Quién lo hacía", "Oficios, condición social y organización del trabajo."],
+    ["Qué significaba", "Qué decían de ello en su época. Marcar las interpretaciones modernas."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]}
+ ],
+ "docs": []
+}

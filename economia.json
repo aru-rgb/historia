@@ -1,0 +1,128 @@
+{
+ "v": 1,
+ "comun": {
+  "ini": [["En pocas palabras", "Resumen de cinco o seis líneas para quien no sabe nada del tema."], ["Cómo lo sabemos", "Fuentes escritas, imágenes y arqueología, con sus límites y su parcialidad."]],
+  "fin": [
+   ["Cronología", "Fechas principales, con su grado de seguridad."],
+   ["Lo que no sabemos", "Dudas abiertas e hipótesis, con el autor de cada una."],
+   ["Documentos relacionados", "Fichas del catálogo por su id. No repetir lo que ya cuenta el documento de Épocas: enlazarlo."],
+   ["Bibliografía y fuentes", "Ediciones de textos, excavaciones, estudios y museos usados."]
+  ]
+ },
+ "grupos": [
+  {"t": "De qué se vivía", "c": "#1F8A4C", "im": "img/emblemas/gr-de-que-se-vivia.webp", "k": ["agricultura", "ganaderia", "mineria", "artesania"]},
+  {"t": "Cómo se comerciaba", "c": "#B08A1E", "im": "img/emblemas/gr-como-se-comerciaba.webp", "k": ["rutas", "mercados", "transporte", "medidas"]},
+  {"t": "El dinero y el trabajo", "c": "#3F6FA8", "im": "img/emblemas/gr-el-dinero-y-el-trabajo.webp", "k": ["moneda", "banca", "impuestos", "trabajo"]}
+ ],
+ "cats": [
+  {"k": "agricultura", "n": "Agricultura", "x": "Cultivos, riego, cosechas y hambres: la base de casi todas las economías.", "im": "img/emblemas/eco-agricultura.webp", "f": ["Región", "Periodo", "Cultivos", "Herramientas", "Rendimiento documentado"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Cuánto se producía", "Cifras con su fuente. Separar recuentos reales de estimaciones."],
+    ["La vida de quien lo hacía", "Condiciones, salud y posición social."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "ganaderia", "n": "Ganadería y pesca", "x": "Rebaños, pastores, pescadores y lo que daban los animales además de la carne.", "im": "img/emblemas/eco-ganaderia.webp", "f": ["Región", "Periodo", "Especies", "Productos", "Quién lo controlaba"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Quién lo hacía", "Oficios, condición social y organización del trabajo."],
+    ["Cuánto se producía", "Cifras con su fuente. Separar recuentos reales de estimaciones."],
+    ["La vida de quien lo hacía", "Condiciones, salud y posición social."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "mineria", "n": "Minería y metales", "x": "Cobre, estaño, hierro, plata y sal: dónde se sacaban, cómo se fundían y quién bajaba a la mina.", "im": "img/emblemas/eco-mineria.webp", "f": ["Lugar", "Periodo", "Metal o mineral", "Técnica", "Producción estimada"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Cuánto se producía", "Cifras con su fuente. Separar recuentos reales de estimaciones."],
+    ["La vida de quien lo hacía", "Condiciones, salud y posición social."],
+    ["Por dónde circulaba", "Recorrido, etapas y duración, con mapa. Indicar qué tramos son seguros."]
+   ]},
+  {"k": "artesania", "n": "Artesanía y talleres", "x": "Tejidos, cerámica, vidrio y cuero: oficios, talleres y producción.", "im": "img/emblemas/eco-artesania.webp", "f": ["Oficio", "Lugar", "Periodo", "Materiales", "Productos"],
+   "p": [
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Cómo se hacía", "Paso a paso, solo lo que documentan las fuentes o los ensayos."],
+    ["Quién lo hacía", "Oficios, condición social y organización del trabajo."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Cuánto costaba", "Precios, salarios o jornadas, solo si hay cifras con fuente."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "rutas", "n": "Rutas comerciales", "x": "Los caminos de la seda, del ámbar, de las especias y otros, tramo a tramo.", "im": "img/emblemas/eco-rutas.webp", "f": ["Recorrido", "Periodo", "Longitud", "Mercancías", "Pueblos que la controlaban"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Por dónde circulaba", "Recorrido, etapas y duración, con mapa. Indicar qué tramos son seguros."],
+    ["Mercancías principales", "Qué se movía, desde dónde y hacia dónde."],
+    ["Riesgos y protección", "Peligros conocidos y cómo se intentaban evitar."],
+    ["Quién lo hacía", "Oficios, condición social y organización del trabajo."],
+    ["Qué cambió", "Consecuencias comprobadas y consecuencias supuestas."]
+   ]},
+  {"k": "mercados", "n": "Mercados y mercaderes", "x": "Quién compraba y vendía, dónde, con qué permisos y con qué fama.", "im": "img/emblemas/eco-mercados.webp", "f": ["Lugar", "Periodo", "Tipo", "Productos", "Quién lo regulaba"],
+   "p": [
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Mercancías principales", "Qué se movía, desde dónde y hacia dónde."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Normas y control", "Leyes, vigilancia y castigos documentados."],
+    ["La vida de quien lo hacía", "Condiciones, salud y posición social."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "transporte", "n": "Transporte de mercancías", "x": "Barcos, carros, caravanas y porteadores: cuánto cabía, cuánto tardaba y cuánto costaba.", "im": "img/emblemas/eco-transporte.webp", "f": ["Medio", "Periodo", "Carga", "Velocidad estimada", "Coste"],
+   "p": [
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Por dónde circulaba", "Recorrido, etapas y duración, con mapa. Indicar qué tramos son seguros."],
+    ["Cuánto costaba", "Precios, salarios o jornadas, solo si hay cifras con fuente."],
+    ["Riesgos y protección", "Peligros conocidos y cómo se intentaban evitar."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "medidas", "n": "Pesos y medidas", "x": "Cómo se pesaba, se medía y se evitaba el engaño.", "im": "img/emblemas/eco-medidas.webp", "f": ["Sistema", "Lugar", "Periodo", "Unidades", "Piezas conservadas"],
+   "p": [
+    ["Qué problema resolvía", "La necesidad a la que respondía."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Normas y control", "Leyes, vigilancia y castigos documentados."],
+    ["Ejemplos destacados", "Casos concretos, enlazados a su ficha si existe."],
+    ["Restos que se conservan", "Qué queda, dónde está y si se puede visitar."],
+    ["Influencia posterior", "Qué heredaron otros, separando el parecido de la influencia probada."]
+   ]},
+  {"k": "moneda", "n": "Moneda y formas de pago", "x": "Cebada, plata al peso, monedas y billetes: con qué se pagaba y quién lo garantizaba.", "im": "img/emblemas/eco-moneda.webp", "f": ["Nombre", "Lugar", "Periodo", "Material y peso", "Equivalencias"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Materiales y herramientas", "Con qué se trabajaba y de dónde venía."],
+    ["Normas y control", "Leyes, vigilancia y castigos documentados."],
+    ["Ejemplos destacados", "Casos concretos, enlazados a su ficha si existe."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]},
+  {"k": "banca", "n": "Préstamos y banca", "x": "Deudas, intereses, bancos y quiebras.", "im": "img/emblemas/eco-banca.webp", "f": ["Lugar", "Periodo", "Tipo de préstamo", "Interés documentado", "Garantías"],
+   "p": [
+    ["Origen y primeras pruebas", "Dónde y cuándo aparece, con el hallazgo o el texto más antiguo."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Quién lo usaba", "Para quién era y quién no podía permitírselo."],
+    ["Normas y control", "Leyes, vigilancia y castigos documentados."],
+    ["Riesgos y protección", "Peligros conocidos y cómo se intentaban evitar."],
+    ["Qué cambió", "Consecuencias comprobadas y consecuencias supuestas."]
+   ]},
+  {"k": "impuestos", "n": "Impuestos y tributos", "x": "Qué se pagaba, a quién, cómo se cobraba y qué pasaba si no se podía.", "im": "img/emblemas/eco-impuestos.webp", "f": ["Estado", "Periodo", "Qué se pagaba", "Cantidad documentada", "Quién cobraba"],
+   "p": [
+    ["Qué era", "Definición sencilla y para qué servía, sin dar nada por sabido."],
+    ["Cómo funcionaba", "Explicado desde cero, con esquema si hace falta."],
+    ["Cuánto costaba", "Precios, salarios o jornadas, solo si hay cifras con fuente."],
+    ["Quién quedaba fuera", "Grupos excluidos y cómo les afectaba, si se sabe."],
+    ["Normas y control", "Leyes, vigilancia y castigos documentados."],
+    ["Conflictos y críticas", "Quién se opuso, con qué razones y con qué resultado."]
+   ]},
+  {"k": "trabajo", "n": "Trabajo y salarios", "x": "Jornaleros, gremios, siervos y esclavos: quién trabajaba, en qué condiciones y a cambio de qué.", "im": "img/emblemas/eco-trabajo.webp", "f": ["Lugar", "Periodo", "Tipo de trabajo", "Pago documentado", "Condición legal"],
+   "p": [
+    ["Quién lo hacía", "Oficios, condición social y organización del trabajo."],
+    ["Cuánto costaba", "Precios, salarios o jornadas, solo si hay cifras con fuente."],
+    ["La vida de quien lo hacía", "Condiciones, salud y posición social."],
+    ["Normas y control", "Leyes, vigilancia y castigos documentados."],
+    ["Conflictos y críticas", "Quién se opuso, con qué razones y con qué resultado."],
+    ["Cómo cambió con el tiempo", "Una entrada por etapa documentada."]
+   ]}
+ ],
+ "docs": []
+}
