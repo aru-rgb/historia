@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 12.8394,
-   "imagenes": 195
+   "usd": 12.8936,
+   "imagenes": 196
   }
  },
  "historial": [
@@ -4134,6 +4134,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2070
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:27:41Z",
+   "perfil": "portadas",
+   "id": "arq-agua",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 308,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 308
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2064
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
