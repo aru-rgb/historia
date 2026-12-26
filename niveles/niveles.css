@@ -5,7 +5,7 @@
 .nv-t p{margin:0}.nv-t h2{font:700 38px/1.1 Outfit,sans-serif;margin:4px 0 6px}.nv-k{color:var(--k);font:600 14px Outfit,sans-serif}.nv-t .nv-x{margin-bottom:12px;font-size:17px}.nv-t .nv-f{margin:10px 0 8px}
 .nv-f{color:var(--soft);font-size:15px}.nv-f b{color:var(--ink)}
 .nv-c{margin:0 0 26px}.nv-c h3{font:600 17px Outfit,sans-serif;color:var(--k);margin:0 0 10px;padding-bottom:8px;border-bottom:1px solid var(--line)}
-.nv-c ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
+.nv-c ul{display:grid;grid-template-columns:repeat(var(--n,5),minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none}
 .nv-c li{display:flex;flex-direction:column;align-items:center;gap:3px;padding:16px 8px 14px;text-align:center;border:1px solid var(--line);background:var(--panel);font-size:14px;color:var(--soft)}
 .nv-c li img{margin-bottom:8px}.nv-c li b{font:600 18px Outfit,sans-serif;color:var(--ink)}.nv-c li small{font-size:13px}.nv-c li em{font-style:normal;font-size:13px}
 .nv-c li.si em{color:var(--k)}.nv-c li.ac{border:2px solid var(--k);padding:15px 7px 13px}

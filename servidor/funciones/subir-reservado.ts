@@ -11,7 +11,7 @@ Deno.serve(async (req) => {
   const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(req.headers.get("x-llave") ?? ""));
   if ([...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, "0")).join("") !== HUELLA) return no(403);
   const { nombre } = await req.json();
-  if (!/^(pdf\/[a-z0-9-]+\.pdf|textos\/[a-z0-9-]+\.html)$/.test(nombre)) return no(400);
+  if (!/^(pdf\/[a-z0-9-]+\.pdf|textos\/[a-z0-9-]+\.html|escudos\/[0-9]+\.webp|img\/[a-z0-9\/-]+\.webp)$/.test(nombre)) return no(400);
   const sb = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
   const { data, error } = await sb.storage.from("reservado").createSignedUploadUrl(nombre, { upsert: true });
   return error ? Response.json({ error: error.message }, { status: 500 }) : Response.json({ url: data.signedUrl });

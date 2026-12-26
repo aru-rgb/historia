@@ -22,9 +22,9 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
 
   async function reglas() {
     const p = await abrir(); await ir(p, "#lotuyo");
-    igual(await p.evaluate(() => Niveles.RANGOS.map(r => r.xp)), [0, 100, 300, 600, 1000, 2000, 3500, 5000, 7500, 10000, 15000, 22500, 32500, 45000, 60000, 80000, 110000, 150000, 200000, 300000], "los 20 umbrales del plan");
-    igual(await p.evaluate(() => [0, 99, 100, 999, 1000, 299999, 300000, 9e6].map(x => Niveles.nivelDe(x).nivel)), [1, 1, 2, 4, 5, 19, 20, 20], "nivel según la experiencia; el 21 no se alcanza");
-    di(!fs.existsSync(path.join(RAIZ, "niveles/escudos/512/21.webp")), "el escudo del fundador no está en la web");
+    di(await p.evaluate(() => { const R = Niveles.RANGOS; return R.length === 50 && R[0].xp === 0 && R[49].xp === 300000 && R.every((x, i) => !i || x.xp > R[i - 1].xp); }), "50 rangos, cada uno con más experiencia que el anterior");
+    igual(await p.evaluate(() => [0, 99, 100, 999, 1000, 299999, 300000, 9e6].map(x => Niveles.nivelDe(x).nivel)), [1, 2, 3, 8, 9, 49, 50, 50], "nivel según la experiencia; el 51 no se alcanza");
+    di([...Array(50)].every((_, i) => [96, 256, 512].every(t => fs.existsSync(path.join(RAIZ, `niveles/escudos/${t}/${i + 1}.webp`)))), "están los 50 escudos"); di(!fs.existsSync(path.join(RAIZ, "niveles/escudos/512/51.webp")), "el escudo de Imperator Supremus no está en la web");
     const juega = (k, r, fin = true) => p.evaluate(([k, r, fin]) => { const j = Niveles.partida("quienes"); r.forEach(([d, ok], i) => j.responde(k + i, d, ok)); const x = j.fin(fin); return x && [x.dado, x.rep, x.perfecta]; }, [k, r, fin]);
     igual(await juega("a", Array(10).fill([2, 1])), [75, 0, 25], "10 aciertos en Normal: 50 + 25 de partida perfecta");
     igual(await juega("a", Array(10).fill([2, 1])), [0, 10, 0], "repetir los mismos aciertos no suma ni da la perfecta");
@@ -41,7 +41,7 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
     igual([await C(false), await C(false), await C(true), await C(true)], [[50, 0], [0, 0], [0, 13], [0, 0]], "campaña: 50 la primera vez y 13 más una sola vez sin retiradas");
     // copias
     igual(await p.evaluate(() => { const N = Niveles, a = {xp: 120, u: {"doc:ur": [25, 1]}}, b = {xp: 90, u: {"doc:ur": [25, 1], "doc:uruk": [25, 2]}}, r = N.unir(a, b); return [r.xp, N.unir(r, b).xp, N.unir(b, a).xp]; }), [145, 145, 145], "unir copias no duplica");
-    igual(await p.evaluate(() => { const r = Niveles.limpiar({xp: "9", vis: 21, u: {"<b>": [1, 1], "doc:a": [9999, 1]}, h: [["doc:a", 5, 1, "<i>"], 3], q: 4, p: {"juego:x": {r: [["a", 9, 1]]}}}); return [r.xp, r.vis, r.u, r.h, r.p["juego:x"].r]; }), [0, 20, {"doc:a": [500, 1]}, [], []], "una copia manipulada no mete datos raros");
+    igual(await p.evaluate(() => { const r = Niveles.limpiar({xp: "9", vis: 99, u: {"<b>": [1, 1], "doc:a": [9999, 1]}, h: [["doc:a", 5, 1, "<i>"], 3], q: 4, p: {"juego:x": {r: [["a", 9, 1]]}}}); return [r.xp, r.vis, r.u, r.h, r.p["juego:x"].r]; }), [0, 50, {"doc:a": [500, 1]}, [], []], "una copia manipulada no mete datos raros");
     // cada documento publicado pertenece a alguna civilización
     const cat = JSON.parse(fs.readFileSync(path.join(RAIZ, "catalog.json"))).items, civ = JSON.parse(fs.readFileSync(path.join(RAIZ, "niveles/civilizaciones.json"))), de = new Set([...Object.keys(civ), ...Object.values(civ).flat()]), hay = new Set(cat.map(x => x.id));
     igual(cat.filter(x => x.s === 2 && !de.has(x.id)).map(x => x.id), [], "documentos publicados sin civilización en niveles/civilizaciones.json"); igual([...de].filter(x => !hay.has(x)), [], "ids que no existen");
@@ -69,29 +69,29 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
   async function juego() {
     const p = await abrir(); await ir(p, "#juegos/quienes"); await p.waitForSelector("#qxp"); di(/Los aciertos dan/.test(await tx(p, "#qxn")), "por defecto, Puntuación"); await foto(p, "juego-config", {fullPage: true});
     const partida = async () => { await p.click("#qplay"); for (let i = 0; i < 10; i++) { await p.waitForSelector(".qe-opt:not([disabled])"); await p.locator(".qe-opt").first().click(); await p.click("#qnx"); } await p.waitForSelector(".qe-end"); };
-    await poner(p, {xp: 95}); await partida(); const v = await tx(p, ".nv-r"), d = await p.evaluate(() => Niveles.Datos.leer()); di(/Experiencia de esta partida/.test(v) && d.h.length === 1 && d.xp >= 0, `resultado con experiencia (${d.h[0][1]})`); await foto(p, "juego-resultado");
+    await poner(p, {xp: 45, vis: 50}); await partida(); const v = await tx(p, ".nv-r"), d = await p.evaluate(() => Niveles.Datos.leer()); di(/Experiencia de esta partida/.test(v) && d.h.length === 1 && d.xp >= 0, `resultado con experiencia (${d.h[0][1]})`); await foto(p, "juego-resultado");
     await ir(p, "?b#juegos/quienes"); await p.click('#qxp [data-x="0"]'); const antes = await xp(p); await partida(); di(await p.locator(".nv-r").count() === 0 && await xp(p) === antes, "Práctica no cambia la experiencia");
     await ir(p, "?c#juegos/quienes"); await p.click('#qxp [data-x="1"]'); await p.click("#qplay"); await p.waitForSelector(".qe-opt:not([disabled])"); await p.click("#qsk"); await p.click("#qback"); igual(await p.evaluate(() => { const h = Niveles.Datos.leer().h; return h.length; }), 2, "dejarla a medias cuenta lo respondido");
   }
   async function ascenso() {
     const p = await abrir(); await ir(p, "#lotuyo");
     const sube = async (xp, vis, n, t) => { await poner(p, {xp, vis}); await p.reload(); await p.waitForSelector(".nv-as[open]"); if (n) for (const [i, ms] of t.entries()) { await p.waitForTimeout(ms); await foto(p, `${n}-${i + 1}`); } };
-    await sube(120, 1, "ascenso", [500, 900, 900]); di(/Has subido de nivel[\s\S]*Ciudadano[\s\S]*2/.test(await tx(p, ".nv-as")), "ascenso: nuevo rango y nivel"); await p.click(".nv-as button"); await p.waitForTimeout(1800); di(await p.locator(".nv-as[open]").count() === 0, "se enseña una vez");
-    await sube(1000, 4, "categoria", [700, 1150, 1200]); di(/Nueva categoría:[\s\S]*Plata[\s\S]*Escudero/i.test(await tx(p, ".nv-as")) && await p.locator(".nv-as.nv-gran").count() === 1, "cambio de categoría especial"); await p.click(".nv-as a"); await p.waitForSelector("#nvan"); di(!await p.locator("dialog.nv-as").isVisible(), "al cerrar no queda nada de la ventana");
-    igual([await p.locator(".nv-c li").count(), await p.locator(".nv-c li.si").count()], [20, 5], "20 rangos, 5 conseguidos"); await p.evaluate(() => Promise.all([...document.images].map(i => i.decode().catch(() => 0)))); await foto(p, "rangos", {fullPage: true});
+    await sube(220, 3, "ascenso", [500, 900, 900]); di(/Has subido de nivel[\s\S]*Ciudadano[\s\S]*4/.test(await tx(p, ".nv-as")), "ascenso: nuevo rango y nivel"); await p.click(".nv-as button"); await p.waitForTimeout(1800); di(await p.locator(".nv-as[open]").count() === 0, "se enseña una vez");
+    await sube(1500, 10, "categoria", [700, 1150, 1200]); di(/Nueva categoría:[\s\S]*Plata[\s\S]*Escudero/i.test(await tx(p, ".nv-as")) && await p.locator(".nv-as.nv-gran").count() === 1, "cambio de categoría especial"); await p.click(".nv-as a"); await p.waitForSelector("#nvan"); di(!await p.locator("dialog.nv-as").isVisible(), "al cerrar no queda nada de la ventana");
+    igual([await p.locator(".nv-c li").count(), await p.locator(".nv-c li.si").count()], [50, 11], "50 rangos, 11 conseguidos"); await p.evaluate(() => Promise.all([...document.images].map(i => i.decode().catch(() => 0)))); await foto(p, "rangos", {fullPage: true});
     await p.click("#nvan"); await p.evaluate(() => { const d = Niveles.Datos.leer(); d.xp = 2100; Niveles.Datos.poner(d); }); await p.reload(); await p.waitForSelector(".nv-as.quieto[open]"); di(await p.evaluate(() => document.querySelector(".nv-as").getAnimations({subtree: true}).length === 0), "sin animaciones si se desactivan");
-    await p.click(".nv-as button"); await poner(p, {xp: 300000, vis: 20}); await p.reload(); await p.waitForSelector(".nv-t"); di(/Has alcanzado el rango más alto/.test(await tx(p, ".nv-t")) && !/Imperator/.test(await tx(p, "#app")), "en el 20 no se anuncia el 21");
+    await p.click(".nv-as button"); await poner(p, {xp: 300000, vis: 50}); await p.reload(); await p.waitForSelector(".nv-t"); di(/Has alcanzado el rango más alto/.test(await tx(p, ".nv-t")) && !/Imperator/.test(await tx(p, "#app")), "en el 50 no se anuncia el 51");
   }
   async function idiomas() {
     const p = await abrir(); await ir(p, "#lotuyo/nivel"); const h = [["doc:ur", 25, 1], ["civ:sumer", 500, 1], ["juego:a", -9, 1], ["etapa:a", 5, 1], ["campana:a", 50, 1], ["campana:a:perfecta", 13, 1]].map((m, i) => [m[0], m[1], 1e12, ["doc", "civ", "juego", "etapa", "campana", "perfecta"][i], i < 2 ? m[0].split(":")[1] : "X"]);
-    await poner(p, {xp: 700, vis: 4, h}); const es = await textos(p);
+    await poner(p, {xp: 700, vis: 7, h}); const es = await textos(p);
     for (const l of ["en", "fr", "ca"]) { await p.evaluate(l => localStorage.setItem("historia-idioma", l), l); const t = new Set(await textos(p, l)), q = es.filter(x => t.has(x) && !(l === "ca" && x === "Partida perfecta") && x.length > 14 && /[a-z]/.test(x)); igual(q, [], `sin textos en español (${l})`); if (l === "en") await foto(p, "rangos-en"); }
     async function textos(p, l = "es") { let r = []; for (const s of ["#lotuyo/nivel", "#lotuyo", "#juegos/quienes", "#lotuyo/progreso"]) { await p.goto(`${base}?${l}${s.length}${s}`); await p.waitForSelector(s.includes("quienes") ? "#qxp" : s.includes("progreso") ? "#tyciv a" : ".nv-t"); await p.waitForTimeout(250); r = r.concat(await p.evaluate(() => { const w = document.createTreeWalker(document.querySelector("#qxp") ? document.querySelector("#qxp").parentNode : document.querySelector("#app"), 4), r = []; while (w.nextNode()) if (!w.currentNode.parentElement.closest("[data-noi18n],a.bitem,a[href^='#doc-'],.sg")) r.push(w.currentNode.nodeValue.trim()); return r; })); } return r; }
   }
   async function movil() {
-    for (const n of ["Pixel 7", "iPad Mini"]) { const {defaultBrowserType, ...o} = devices[n], p = await abrir(o), z = n.replace(" ", ""); await ir(p, "#lotuyo"); await poner(p, {xp: 1400, vis: 5});
+    for (const n of ["Pixel 7", "iPad Mini"]) { const {defaultBrowserType, ...o} = devices[n], p = await abrir(o), z = n.replace(" ", ""); await ir(p, "#lotuyo"); await poner(p, {xp: 1400, vis: 10});
       for (const [i, s] of ["#lotuyo", "#lotuyo/nivel", "#juegos/quienes", "#doc-uruk"].entries()) { await ir(p, `?${i}${s}`); await p.waitForTimeout(500); const v = await p.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth); di(v <= 0, `${n} ${s} sin desplazamiento lateral`); if (i < 2) await foto(p, z + i, {fullPage: true}); }
-      await p.locator(".nv-le").scrollIntoViewIfNeeded(); await foto(p, z + "-lectura"); await poner(p, {xp: 7600, vis: 8}); await p.reload(); await p.waitForSelector(".nv-as[open]"); await p.waitForTimeout(3200); await foto(p, z + "-ascenso"); }
+      await p.locator(".nv-le").scrollIntoViewIfNeeded(); await foto(p, z + "-lectura"); await poner(p, {xp: 9600, vis: 20}); await p.reload(); await p.waitForSelector(".nv-as[open]"); await p.waitForTimeout(3200); await foto(p, z + "-ascenso"); }
   }
   const solo = process.argv.slice(3), T = Object.fromEntries(Object.entries({reglas, lectura, juego, ascenso, idiomas, movil}).filter(([n]) => !solo.length || solo.includes(n))); await Promise.all(Object.entries(T).map(([n, f]) => f().catch(e => di(false, `${n}: ${e.message.split("\n").slice(0, 4).join(" ")}`))));
   await b.close(); srv.close(); console.log(mal.length ? `\n${mal.length} fallos:\n- ${mal.join("\n- ")}` : "\nTodo bien"); process.exit(mal.length ? 1 : 0);
