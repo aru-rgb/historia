@@ -143,15 +143,16 @@ h2.sec{font-size:clamp(28px,3.4vw,38px);margin:48px 0 18px}
 /* Zonas y fichas de una época con el estilo de las enciclopedias: color del apartado (--c) y mapa de cada zona en dorado (img/emblemas/zona-*) */
 .ezone{margin-top:40px;position:relative}
 .ezup{position:absolute;top:18px;right:18px;z-index:3;font:600 13.5px Outfit,sans-serif;padding:8px 15px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:rgba(8,13,22,.5);color:#fff;cursor:pointer;transition:background .2s,border-color .2s}.ezup:hover{border-color:var(--gold);background:rgba(8,13,22,.8)}
-.ezban{position:relative;display:flex;align-items:stretch;height:240px;margin-bottom:14px;border-radius:14px;overflow:hidden;background:linear-gradient(transparent 30%,rgba(11,18,27,.6)),radial-gradient(110% 150% at 15% 0%,var(--c),color-mix(in srgb,var(--c) 34%,#0B121B) 58%,color-mix(in srgb,var(--c) 14%,#0B121B));color:#fff;text-decoration:none}
+.ezban{position:relative;display:flex;align-items:stretch;height:310px;margin-bottom:16px;border-radius:14px;overflow:hidden;background:linear-gradient(transparent 45%,rgba(11,18,27,.38)),radial-gradient(120% 160% at 12% 0%,color-mix(in srgb,var(--z) 88%,#fff),var(--z) 45%,color-mix(in srgb,var(--z) 58%,#0B121B));color:#fff;text-decoration:none}
 .ezban::after,.ecard::after{content:"";position:absolute;inset:9px;border:2px solid var(--gold);border-radius:8px;opacity:0;transform:scale(1.01);transition:opacity .25s,transform .35s;pointer-events:none}a.ezban:hover::after,a.ezban:focus-visible::after,.ecard:hover::after,.ecard:focus-visible::after{opacity:1;transform:none}a.ezban:hover{color:#fff}a.ezban:focus-visible,.ecard:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .ezinfo{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:26px 32px;flex:1;min-width:0}
-.ezk{display:inline-flex;align-items:center;gap:8px;margin-bottom:auto;font:600 15px Outfit,sans-serif;color:#FFE09A}.ezk svg{width:17px;height:17px}
-.ezban h3{font:700 clamp(30px,3.6vw,52px)/1.05 Outfit,sans-serif;margin:0;max-width:calc(100% - 370px);text-wrap:balance}
-.ezc,.ezmap{font:600 15.5px Outfit,sans-serif;color:#FFD877}.ezmap{align-self:flex-start;color:#fff}a.ezban:hover .ezmap{color:var(--gold)}
-.ezban>img{position:absolute;right:210px;top:50%;height:204px;width:204px;translate:0 -50%;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5));transition:transform .35s}a.ezban:hover>img{transform:scale(1.06)}
-@media(max-width:900px){.ezban{height:210px}.ezinfo{padding:20px}.ezban h3{font-size:28px;max-width:calc(100% - 128px)}.ezban>img{right:14px;top:auto;bottom:16px;width:132px;height:132px;translate:0}.ezup{top:12px;right:12px}}
-@media(max-width:430px){.ezban h3{font-size:24px;max-width:calc(100% - 100px)}.ezban>img{width:112px;height:112px;right:10px}}
+.ezk{display:inline-flex;align-items:center;gap:8px;margin-bottom:auto;font:600 15px Outfit,sans-serif;color:#fff}.ezk svg{width:17px;height:17px}
+.ezban h3{font:700 clamp(30px,3.6vw,52px)/1.05 Outfit,sans-serif;margin:0;max-width:calc(100% - 440px);text-wrap:balance}
+.ezc,.ezmap{font:600 16px Outfit,sans-serif;color:#FFE9AE}.ezmap{align-self:flex-start;color:#fff}a.ezban:hover .ezmap{color:var(--gold)}
+.ezban>img{position:absolute;right:180px;top:50%;height:300px;width:300px;translate:0 -50%;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5));transition:transform .35s}a.ezban:hover>img{transform:scale(1.06)}
+@media(max-width:900px){.ezban{height:250px}.ezinfo{padding:20px}.ezban h3{font-size:28px;max-width:calc(100% - 190px)}.ezban>img{right:10px;top:auto;bottom:6px;width:190px;height:190px;translate:0}.ezup{top:12px;right:12px}}
+@media(max-width:430px){.ezban h3{font-size:24px;max-width:calc(100% - 150px)}.ezban>img{width:158px;height:158px;right:6px;bottom:22px}}
+@media(max-width:380px){.ezban h3{font-size:22px;max-width:calc(100% - 132px)}.ezban>img{width:142px;height:142px;right:4px}}
 .ecards{display:block}.ecardg{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
 @media(min-width:1500px){#app.wide .ecardg{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}}
 .zback{margin-left:auto;color:var(--gold);font-size:14px;text-decoration:none;align-self:center}
@@ -222,8 +223,9 @@ h2.sec{font-size:clamp(28px,3.4vw,38px);margin:48px 0 18px}
 .page figure,.box,.sm-tab,.sm-myth{page-break-inside:avoid}
 @media (max-width:600px){.sm-ficha{grid-template-columns:1fr}.sm-sum{grid-template-columns:1fr}.sm-myth{grid-template-columns:1fr}}
 .page .bd:has(.hoja){max-width:none;padding-top:0}.hoja>*{max-width:780px}.hoja:first-child{border-top:0}
-.cover{aspect-ratio:3/4.2;padding:18px;background:radial-gradient(circle at 25% 18%,var(--cc),transparent 58%),radial-gradient(circle at 85% 85%,color-mix(in srgb,var(--cc) 45%,transparent),transparent 52%),#0B121B}
-.cover>div{height:100%;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:-9px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:40px 22px}
+.cover{aspect-ratio:3/4.2;border-radius:14px;padding:18px;background:radial-gradient(circle at 25% 18%,var(--cc),transparent 58%),radial-gradient(circle at 85% 85%,color-mix(in srgb,var(--cc) 45%,transparent),transparent 52%),#0B121B}
+.cover>div{height:100%;border:2px solid var(--gold);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:40px 22px}
+.cover>div::after{content:"";position:absolute;inset:6px;z-index:1;border:1px solid var(--gold);border-radius:7px;pointer-events:none}
 .cover.ill{background:linear-gradient(180deg,color-mix(in srgb,var(--cc) 60%,#fff) 0%,var(--cc) 42%,color-mix(in srgb,var(--cc) 55%,#000) 100%)}.cover>div{position:relative;overflow:hidden}.cover [data-portada]{position:absolute;inset:0;z-index:0;pointer-events:none}.cover [data-portada] svg{width:100%;height:100%;display:block}.cover.ill>div{justify-content:flex-start;padding-top:28px;padding-bottom:18px}.cover.ill>div>*:not([data-portada]){position:relative;z-index:1}.cover.ill>div>:last-child{margin-top:auto}.cover.ill .esc{width:86px;margin:12px 0 6px}.cover.ill h1{font-size:clamp(26px,3vw,36px);text-shadow:0 2px 0 #0B121B,0 0 16px rgba(11,18,27,.8)}.cover.ill .lab,.cover.ill [style*="opacity:.8"]{text-shadow:0 1px 4px rgba(0,0,0,.7)}.cover.ill .ln{margin:8px auto}
 .cover .lab{font-size:12px;color:var(--gold);letter-spacing:3px}.cover h1{font-size:clamp(25px,2.6vw,32px);font-weight:700;line-height:1.18;color:#fff;text-wrap:balance}.cover .ln{width:80px;height:2px;background:var(--gold);margin:14px auto}
 .page{background:#fff;color:#1C1B19;min-height:400px}
@@ -643,7 +645,7 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .ebq{flex:0 1 380px;min-width:0;padding:12px 18px;border:1px solid rgba(255,255,255,.22);border-radius:12px;background:#0E1726;color:var(--ink);font:500 15px Inter,sans-serif}.ebq::placeholder{color:#a9a192}.ebq:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.ebfil{display:none}
 ::view-transition-group(foto){animation-duration:.5s;animation-timing-function:cubic-bezier(.3,.7,.2,1)}::view-transition-old(foto),::view-transition-new(foto){width:100%;height:100%;object-fit:cover;object-position:top;animation-duration:.5s}
 .efs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,270px));gap:20px;padding-bottom:36px}
-.efi{position:relative;display:block;width:100%;aspect-ratio:3/4.2;overflow:hidden;container-type:inline-size;color:#fff;text-decoration:none;font:400 14px/1.45 Inter,sans-serif;--o:color-mix(in srgb,var(--c) 26%,#0B121B);background:radial-gradient(85% 58% at 50% 30%,var(--c),color-mix(in srgb,var(--c) 62%,#0B121B) 60%,var(--o));transition:box-shadow .25s;animation:efs .42s both cubic-bezier(.2,.8,.3,1);animation-delay:calc(var(--i)*30ms)}
+.efi{position:relative;display:block;width:100%;aspect-ratio:3/4.2;border-radius:14px;overflow:hidden;container-type:inline-size;color:#fff;text-decoration:none;font:400 14px/1.45 Inter,sans-serif;--o:color-mix(in srgb,var(--c) 26%,#0B121B);background:radial-gradient(85% 58% at 50% 30%,var(--c),color-mix(in srgb,var(--c) 62%,#0B121B) 60%,var(--o));transition:box-shadow .25s;animation:efs .42s both cubic-bezier(.2,.8,.3,1);animation-delay:calc(var(--i)*30ms)}
 .efi:hover{color:#fff;box-shadow:0 18px 40px rgba(0,0,0,.55)}a.efi:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .efi::before{content:"";position:absolute;inset:auto 0 0;height:80cqw;background:linear-gradient(transparent,rgba(11,18,27,.88) 45%)}
 .efi img{position:absolute;left:23cqw;top:9cqw;width:54cqw;height:54cqw;filter:drop-shadow(0 1.6cqw 2.2cqw rgba(0,0,0,.5));transition:opacity .25s,transform .3s}
@@ -2336,12 +2338,12 @@ window.portadaPase=function(){top=0;if(timer)clearInterval(timer);show(idx<0?0:i
 </script>
 <script>
 {
-const CATS={civ:{n:"Civilizaciones",s:"Culturas, imperios y reinos",c:"#3B7BF0",l:"#9CC0FF",d:"#2F6AD8",i:'<path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M3 10l9-6 9 6z"/>'},
-ciu:{n:"Ciudades-estado",s:"Ciudades independientes y repúblicas urbanas",c:"#1FB6D1",l:"#8EE3F2",d:"#0E7C8C",i:'<path d="M3 21h18M5 21V9l3-2 3 2v12M13 21V5l3-2 3 2v16M7 12h2M7 16h2M15 9h2M15 13h2M15 17h2"/>'},
-per:{n:"Personajes",s:"Gobernantes, generales y figuras",c:"#A35BE0",l:"#D5A8FF",d:"#8A3FC9",i:'<path d="M4 8l4 4 4-7 4 7 4-4-2 11H6z"/><path d="M6 21h12"/>'},
-acc:{n:"Acontecimientos",s:"Guerras, batallas y revoluciones",c:"#F0613E",l:"#FFB199",d:"#C9401F",i:'<path d="M5 19L19 5M15 5h4v4M19 19L5 5M5 9V5h4M3 21l3-3M21 21l-3-3"/>'},
-din:{n:"Dinastías y órdenes",s:"Familias, órdenes, ligas y organizaciones",c:"#22B37A",l:"#8FE8BF",d:"#157A51",i:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 7v10M8 11h8"/>'},
-rel:{n:"Religión y mitología",s:"Religiones, dioses, mitos, textos sagrados y santuarios",c:"#E5579A",l:"#FFB3D4",d:"#B8306F",i:'<path d="M12 3c2.2 3 5.5 5.2 5.5 9.3a5.5 5.5 0 0 1-11 0C6.5 8.2 9.8 6 12 3z"/><path d="M12 12.5c1 1.2 2.2 2.1 2.2 3.6a2.2 2.2 0 0 1-4.4 0c0-1.5 1.2-2.4 2.2-3.6z"/>'}};
+const CATS={civ:{n:"Civilizaciones",s:"Culturas, imperios y reinos",c:"#3B7BF0",z:"#0A8BD0",l:"#9CC0FF",d:"#2F6AD8",i:'<path d="M3 21h18M5 21V10M19 21V10M9 21v-7M15 21v-7M3 10l9-6 9 6z"/>'},
+ciu:{n:"Ciudades-estado",s:"Ciudades independientes y repúblicas urbanas",c:"#1FB6D1",z:"#0E9676",l:"#8EE3F2",d:"#0E7C8C",i:'<path d="M3 21h18M5 21V9l3-2 3 2v12M13 21V5l3-2 3 2v16M7 12h2M7 16h2M15 9h2M15 13h2M15 17h2"/>'},
+per:{n:"Personajes",s:"Gobernantes, generales y figuras",c:"#A35BE0",z:"#CF3FC0",l:"#D5A8FF",d:"#8A3FC9",i:'<path d="M4 8l4 4 4-7 4 7 4-4-2 11H6z"/><path d="M6 21h12"/>'},
+acc:{n:"Acontecimientos",s:"Guerras, batallas y revoluciones",c:"#F0613E",z:"#CF2348",l:"#FFB199",d:"#C9401F",i:'<path d="M5 19L19 5M15 5h4v4M19 19L5 5M5 9V5h4M3 21l3-3M21 21l-3-3"/>'},
+din:{n:"Dinastías y órdenes",s:"Familias, órdenes, ligas y organizaciones",c:"#22B37A",z:"#0B95A0",l:"#8FE8BF",d:"#157A51",i:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 7v10M8 11h8"/>'},
+rel:{n:"Religión y mitología",s:"Religiones, dioses, mitos, textos sagrados y santuarios",c:"#E5579A",z:"#A646D8",l:"#FFB3D4",d:"#B8306F",i:'<path d="M12 3c2.2 3 5.5 5.2 5.5 9.3a5.5 5.5 0 0 1-11 0C6.5 8.2 9.8 6 12 3z"/><path d="M12 12.5c1 1.2 2.2 2.1 2.2 3.6a2.2 2.2 0 0 1-4.4 0c0-1.5 1.2-2.4 2.2-3.6z"/>'}};
 const ROM=["I","II","III","IV","V","VI","VII","VIII","IX","X","XI","XII","XIII","XIV","XV","XVI","XVII","XVIII","XIX","XX"];
 const ST=["Pendiente","En curso","Publicado"],STC=["","go","ok"];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -2629,7 +2631,7 @@ function epoch(i){
   const draw=()=>{const C=CATS[EPTAB],its=by[EPTAB].filter(x=>!per||x.p===per);
     app.querySelectorAll(".etab").forEach(b=>{b.setAttribute("aria-selected",b.dataset.k===EPTAB);b.classList.toggle("on",b.dataset.k===EPTAB)});
     document.getElementById("etsub").innerHTML=`<b style="color:${C.c}">${C.n}</b> · ${esc(C.s)}`;
-    const box=document.getElementById("ecards");app.style.setProperty("--c",C.c);
+    const box=document.getElementById("ecards");app.style.setProperty("--c",C.c);app.style.setProperty("--z",C.z);
     const card=it=>`<a class="ecard${it.s===2?" pub":""}" href="#doc-${it.id}"><span class="nm">${esc(it.t)}</span>${it.f?`<small>${esc(it.f)}</small>`:""}${st(it)}</a>`;
     const G=ZORD.map(z=>[z,its.filter(x=>(x.z||"X")===z)]).filter(g=>g[1].length);
     document.getElementById("ezg").innerHTML=G.length?`<span class="mlab">Zona</span><div class="fb-ps ezchips">${G.map(([z,L])=>`<button class="fb-p" data-z="${z}" style="--c:${ZCOL[z]}"><i></i>${esc(ZONAS[z].n)}<b>${L.length}</b></button>`).join("")}</div>`:"";
