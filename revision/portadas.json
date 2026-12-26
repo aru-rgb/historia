@@ -754,5 +754,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:22:21Z",
   "kb": 89.8
+ },
+ "arq-constructores": {
+  "estado": "pendiente",
+  "titulo": "Arquitectos y constructores",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/arq-constructores.webp",
+  "mini": "img/portadas-enc/arq-constructores-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "e86d4be1b22194fc",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:22:54Z",
+  "kb": 130.9
  }
 }
