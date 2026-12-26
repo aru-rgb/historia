@@ -574,5 +574,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T03:02:51Z",
   "kb": 56.5
+ },
+ "gr-como-gobierna": {
+  "estado": "pendiente",
+  "titulo": "Cómo se gobierna",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-como-gobierna.webp",
+  "mini": "img/portadas-enc/gr-como-gobierna-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "2725abeb11a0d401",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T03:03:20Z",
+  "kb": 76.7
  }
 }
