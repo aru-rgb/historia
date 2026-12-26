@@ -1384,5 +1384,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:40:53Z",
   "kb": 89.2
+ },
+ "rel-lugares": {
+  "estado": "pendiente",
+  "titulo": "Lugares sagrados",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/rel-lugares.webp",
+  "mini": "img/portadas-enc/rel-lugares-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "9aa58fc5fdfe04ff",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:41:25Z",
+  "kb": 87.3
  }
 }
