@@ -1258,5 +1258,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:37:05Z",
   "kb": 123.9
+ },
+ "enc-religion": {
+  "estado": "pendiente",
+  "titulo": "Religión y mitología",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/enc-religion.webp",
+  "mini": "img/portadas-enc/enc-religion-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "2ee98ba75f7486fb",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:37:33Z",
+  "kb": 77.2
  }
 }
