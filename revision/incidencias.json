@@ -26,6 +26,14 @@
    "tipo": "tecnico",
    "mensaje": "OpenAI no respondió tras 3 intentos.",
    "prompt_sha": "220bba0e1f096174"
+  },
+  {
+   "fecha": "2026-12-26T02:19:51Z",
+   "perfil": "portadas",
+   "id": "tecnologia",
+   "tipo": "filtro",
+   "mensaje": "OpenAI 400: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_4443b4205ea246dc9d66b91c2ab5d60d. safety_violations=[illicit].",
+   "prompt_sha": "1fc27dd8fe3b9f4c"
   }
  ]
 }
