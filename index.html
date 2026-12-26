@@ -629,8 +629,9 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .mz h2{margin:0;font:700 clamp(20px,1.75vw,27px)/1.12 Outfit,sans-serif;text-wrap:balance;overflow-wrap:break-word}.mz p{margin:0;max-width:560px;font-size:15.5px;line-height:1.45;color:#f1e9da}.mz small{font:600 15px Outfit,sans-serif;color:#FFD877}
 .mz.g{grid-column:span 2;grid-row:span 2;padding:32px}.mz.a{grid-column:span 2}.mz.g h2{font-size:clamp(32px,3.6vw,56px)}.mz.a h2{font-size:clamp(24px,2.3vw,36px)}
 .mz.no{background:radial-gradient(130% 115% at var(--x) var(--y),color-mix(in srgb,var(--c) 34%,#0B121B),#101A28 70%)}.mz.no small{color:#cfc6b2}
+.mz>img,.mzhe>img{position:absolute;right:16px;top:14px;width:clamp(76px,7vw,112px);height:auto;filter:drop-shadow(0 5px 9px rgba(0,0,0,.5));transition:transform .35s}.mz.a>img{right:28px;top:50%;width:clamp(100px,11vw,170px);translate:0 -50%}.mz.g>img{right:30px;top:26px;width:clamp(130px,17vw,270px)}a.mz:hover>img{transform:scale(1.07)}.mz.no>img{opacity:.45}.mz>:not(img){position:relative}.mz.a>:not(img){max-width:calc(100% - clamp(110px,12vw,190px))}
 .mzpr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;padding-bottom:36px}.mzpr .mz{min-height:130px;padding:18px;background:#141E2D;animation-delay:.12s}.mzpr h2{font-size:18px;color:#e6dfd0}.mzpr small{font-size:13.5px;color:#b5ac9b}.mzhub .mzs{grid-auto-rows:minmax(150px,calc((100vh - 480px)/2));padding-bottom:14px}
-.mzhe{display:flex;flex-direction:column;justify-content:flex-end;min-height:min(34vh,340px);box-sizing:border-box;margin:18px 0 24px;padding:26px 32px 30px;border-radius:14px;background:linear-gradient(transparent 30%,rgba(11,18,27,.6)),radial-gradient(110% 150% at 15% 0%,var(--c),color-mix(in srgb,var(--c) 34%,#0B121B) 58%,color-mix(in srgb,var(--c) 14%,#0B121B))}.mzhe .mig{margin-bottom:auto;padding-bottom:28px}.mzhe>p{color:#f1e9da}.mzhe .mig a{color:#FFE09A}
+.mzhe>img{right:44px;top:50%;width:min(26vh,250px);translate:0 -50%}.mzhe{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:min(34vh,340px);box-sizing:border-box;margin:18px 0 24px;padding:26px 32px 30px;border-radius:14px;background:linear-gradient(transparent 30%,rgba(11,18,27,.6)),radial-gradient(110% 150% at 15% 0%,var(--c),color-mix(in srgb,var(--c) 34%,#0B121B) 58%,color-mix(in srgb,var(--c) 14%,#0B121B))}.mzhe .mig{margin-bottom:auto;padding-bottom:28px}.mzhe>p{max-width:min(1000px,calc(100% - 300px));color:#f1e9da}.mzhe .mig a{color:#FFE09A}
 .mzdo{display:grid;grid-template-columns:minmax(240px,340px) minmax(0,1fr);gap:22px 56px;max-width:1180px;margin:0 auto;padding:22px 0 50px}.mzdo .mig{grid-column:1/-1}.mzdo .efi{align-self:start;animation:none}.mzdo .efi:hover{box-shadow:none}.mzdo h1{margin:0 0 14px;font-size:clamp(32px,4vw,56px);line-height:1.05;text-wrap:balance}.mzdo h1+p{margin:0 0 28px;max-width:640px;font-size:18px;line-height:1.55;color:#e6dfd0}.mzdo .sltpl{margin-top:0}
 .ectop{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding:0 0 18px}.ectop .mlbar{margin:0}
 .ebq{flex:0 1 380px;min-width:0;padding:12px 18px;border:1px solid rgba(255,255,255,.22);border-radius:12px;background:#0E1726;color:var(--ink);font:500 15px Inter,sans-serif}.ebq::placeholder{color:#a9a192}.ebq:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.ebfil{display:none}
@@ -651,11 +652,11 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .sltpl ol{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0 0 30px;list-style:none}.sltpl li{padding:7px 13px;border:1px solid rgba(255,255,255,.16);border-radius:99px;font-size:14px;color:#e6dfd0}
 @keyframes efs{from{opacity:0;transform:translateY(16px)}}
 @media(max-width:960px){.ebq{flex:1 1 200px}.mzcab{padding:16px 0}.mzcab>p,.mzhe>p{font-size:16px}.mzs,.mzhub .mzs{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(158px,auto);gap:10px}.mz,.mz.g{padding:18px}.mz.g{grid-row:span 1;min-height:210px}.mz h2{font-size:20px}.mz.g h2{font-size:31px}.mz.a h2{font-size:25px}.mz p{font-size:14.5px}.mz::after{inset:6px}
-.mzpr{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mzpr .mz{min-height:96px;padding:14px}.mzpr .mz:last-child{grid-column:1/-1}.mzpr h2{font-size:16.5px}.mig>*{display:none}.mig a:last-of-type{display:inline}.mig a:last-of-type::before{content:"← "}.mzhe{margin:14px 0 18px;padding:18px 18px 22px;min-height:230px}
+.mzpr{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mzpr .mz{min-height:96px;padding:14px}.mzpr .mz:last-child{grid-column:1/-1}.mzpr h2{font-size:16.5px}.mig>*{display:none}.mig a:last-of-type{display:inline}.mig a:last-of-type::before{content:"← "}.mz>img,.mz.g>img{position:static;align-self:flex-end;width:72px;margin:-6px -4px auto 0}.mz.g>img{width:100px}.mz.a>img{position:absolute;right:16px;width:96px;margin:0}.mzhe>img{right:16px;top:14px;width:96px;translate:none}.mzhe .mig{padding-bottom:72px}.mzhe>p{max-width:none}.mzhe{margin:14px 0 18px;padding:18px 18px 22px;min-height:230px}
 .ebfil{display:flex;align-items:center;gap:9px;padding:11px 16px;border:1px solid rgba(245,196,81,.4);border-radius:12px;background:none;color:var(--ink);font:600 15px Outfit,sans-serif;cursor:pointer}.ebfil svg{color:var(--gold);transition:transform .2s}.ebfil[aria-expanded=true] svg{transform:rotate(180deg)}.ebfil[aria-expanded=false]+.mlbar{display:none}.ectop .mlbar{width:100%}}
 @media(max-width:700px){.mzdo{grid-template-columns:minmax(0,1fr);padding-top:16px}.mzdo .efi{max-width:220px}}
-@media(max-width:600px){.efs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.efi{aspect-ratio:3/4.9}.efi .t{font-size:10.4cqw}}
-@media(prefers-reduced-motion:reduce){.efi,.mz,#mlout .mlvacio{animation:none!important}.efi img,.efi .x,.mz::after{transition:none}}
+@media(max-width:600px){.efs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.mz h2{font-size:17.5px}.efi{aspect-ratio:3/4.9}.efi .t{font-size:10.4cqw}}
+@media(prefers-reduced-motion:reduce){.efi,.mz,#mlout .mlvacio{animation:none!important}.efi img,.efi .x,.mz>img,.mz::after{transition:none}}
 /* Geopolítica interactiva (#politica/atlas) */
 .geolk{display:flex;align-items:center;gap:16px;margin:0 0 20px;padding:16px 20px;border:1px solid rgba(245,196,81,.5);border-radius:14px;background:linear-gradient(90deg,rgba(245,196,81,.14),rgba(11,18,27,.8));color:var(--ink);text-decoration:none}
 .geolk:hover,.geolk:focus-visible{border-color:var(--gold);color:var(--ink)}.geolk svg{flex:none;color:var(--gold)}.geolk span{flex:1;display:grid;gap:2px}
@@ -2845,10 +2846,10 @@ const mslug=t=>String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").r
 const MOLD={armas:"armamento",carros:"caballeria",naves:"navales",tactica:"tacticas",guerreros:"unidades"}; // direcciones de versiones anteriores
 const pl=(n,a,b)=>n===1?a:b;
 const ENCD={
- militar:{h:"militar",viejas:MOLD,tab:"Militar",c:"#C81E3A",r:"Ejércitos, unidades, armamento, tácticas, fortificaciones, batallas y generales.",
+ militar:{h:"militar",viejas:MOLD,tab:"Militar",c:"#C81E3A",im:"img/emblemas/ejercitos.webp",r:"Ejércitos, unidades, armamento, tácticas, fortificaciones, batallas y generales.",
   x:"Catorce categorías para estudiar a fondo cómo se organizaba, se equipaba y combatía cada civilización. La historia general está en Épocas; aquí solo la parte militar, con sus fuentes.",
   ph:"Falange, casco, muralla…",carga:"Cargando la enciclopedia militar…",fallo:"No se pudo cargar la enciclopedia militar."},
- politica:{h:"politica",viejas:{},tab:"Política",c:"#4B3FD6",r:"Gobiernos, leyes, diplomacia, tratados, fronteras y luchas por el poder.",
+ politica:{h:"politica",viejas:{},tab:"Política",c:"#4B3FD6",im:"img/emblemas/instituciones.webp",r:"Gobiernos, leyes, diplomacia, tratados, fronteras y luchas por el poder.",
   x:"Doce categorías para estudiar cómo se gobernaba, se pactaba y se disputaba el territorio. La historia general está en Épocas; aquí solo la parte política, con sus fuentes.",
   ph:"Rey, tratado, frontera…",carga:"Cargando Política y Geopolítica…",fallo:"No se pudo cargar Política y Geopolítica.",
   atlas:["geopolitica","fronteras","expansionismo"]}};
@@ -2857,9 +2858,9 @@ async function encDatos(E){
   d.st={e:-1,z:"",c:"",q:""};
   d.docs.forEach(x=>{const C=x.civ.map(id=>byId[id]).filter(Boolean);x.zs=x.z||[...new Set(C.map(c=>c.z))];x.cn=C.map(c=>c.t);
     x.es=D.epochs.map((e,i)=>x.y&&x.y[0]<(e.y1??1e9)&&x.y[1]>=e.y0?i:-1).filter(i=>i>=0)});return E.d=d}
-/* Cuadros del mosaico: L = [{t,x,n,h,c}]. El primero va grande y el resto se reparte sin dejar huecos. */
+/* Cuadros del mosaico: L = [{t,x,n,h,c,im}]; im es el emblema dorado. El primero va grande y el resto se reparte sin dejar huecos. */
 const MZF={2:"gg",3:"gaa",4:"ga--",5:"g----",6:"ga--aa"};
-const mosaico=L=>`<div class="mzs">${L.map((o,i)=>{const f=(MZF[L.length]||"")[i]||"-";return `<a class="mz ${f}${o.n?"":" no"}" href="${o.h}" style="--c:${o.c};--i:${i};--x:${[18,82,30,70,50,12][i%6]}%;--y:${[10,0,20,8,0,30][i%6]}%"><h2>${esc(o.t)}</h2>${f==="-"?"":`<p>${o.x}</p>`}<small>${o.n?`<b>${o.n}</b> <span>${pl(o.n,"documento","documentos")}</span>`:"Sin documentos todavía"}</small></a>`}).join("")}</div>`;
+const mosaico=L=>`<div class="mzs">${L.map((o,i)=>{const f=(MZF[L.length]||"")[i]||"-";return `<a class="mz ${f}${o.n?"":" no"}" href="${o.h}" style="--c:${o.c};--i:${i};--x:${[18,82,30,70,50,12][i%6]}%;--y:${[10,0,20,8,0,30][i%6]}%"><img src="${o.im}" alt="" width="440" height="440"><h2>${esc(o.t)}</h2>${f==="-"?"":`<p>${o.x}</p>`}<small>${o.n?`<b>${o.n}</b> <span>${pl(o.n,"documento","documentos")}</span>`:"Sin documentos todavía"}</small></a>`}).join("")}</div>`;
 const migas=L=>`<div class="mig" role="navigation" aria-label="Dónde estás">${L.map(([t,h])=>`<a href="${h}">${esc(t)}</a>`).join("<i>/</i>")}</div>`;
 /* Al pulsar un cuadro o una portada, crece hasta ser la página siguiente (o su cabecera, o la portada del documento). La luz del cuadro sigue al ratón. */
 const destino=()=>app.querySelector(".mzdo .efi")||app.querySelector(".mzhe")||app.querySelector(".tlstage");
@@ -2884,7 +2885,7 @@ async function enciclopedia(cual,k){
   document.body.classList.add("nofoot");const orden=L=>L.sort((a,b)=>(a.y?a.y[0]:0)-(b.y?b.y[0]:0));
   if(ido){app.innerHTML=`<div class="tlstage mlstage"><div class="mzdo">${migas(mig)}${ficha(ido,0,1)}<div><h1>${esc(ido.t)}</h1><p>${esc(ido.x)}</p>${plan("Qué contará")}</div></div></div>`;return}
   if(cat){const L=orden(MIL.docs.filter(x=>x.k===cat.k));
-    app.innerHTML=`<div class="tlstage mlstage"><header class="mzhe" style="--c:${G.c}">${migas(mig)}<h1>${esc(cat.n)}</h1><p>${esc(cat.x)}</p></header>${atlas}<div id="mlout">${fichas(L,"Todavía no hay documentos en esta categoría.")}</div>${L.length?"":plan("Qué contará cada documento")}</div>`;return}
+    app.innerHTML=`<div class="tlstage mlstage"><header class="mzhe" style="--c:${G.c}">${migas(mig)}<img src="${cat.im}" alt="" width="440" height="440"><h1>${esc(cat.n)}</h1><p>${esc(cat.x)}</p></header>${atlas}<div id="mlout">${fichas(L,"Todavía no hay documentos en esta categoría.")}</div>${L.length?"":plan("Qué contará cada documento")}</div>`;return}
   const st=MIL.st,civs=[...new Set([...PUB().filter(x=>x.c==="civ").map(x=>x.id),...MIL.docs.flatMap(x=>x.civ)])].filter(id=>byId[id]).sort((a,b)=>(byId[a].y?byId[a].y[0]:0)-(byId[b].y?byId[b].y[0]:0));
   const opt=(v,t)=>`<option value="${v}">${esc(t)}</option>`;
   app.innerHTML=`<div class="tlstage mlstage"><header class="mzcab">${migas(mig)}<h1>${esc(G?G.t:E.tab)}</h1>${G?"":`<p>${esc(E.x)}</p>`}</header><div class="ectop"><input class="ebq" id="mlq" type="search" placeholder="${E.ph}" aria-label="Buscar" autocomplete="off">
@@ -2896,7 +2897,7 @@ async function enciclopedia(cual,k){
   /* Con una búsqueda o un filtro puesto, en lugar de los cuadros salen los documentos que encajan. */
   const draw=()=>{if(!out.isConnected)return;st.e=+se.value;st.z=sz.value;st.c=sc.value;st.q=sq.value.trim();const q=norm(st.q),cu=ks=>MIL.docs.filter(x=>ks.includes(x.k)).length,punto=t=>`<span>${esc(t)}</span>`;
     out.innerHTML=st.e>=0||st.z||st.c||q?fichas(orden(MIL.docs.filter(x=>(!G||G.k.includes(x.k))&&(st.e<0||x.es.includes(st.e))&&(!st.z||x.zs.includes(st.z))&&(!st.c||x.civ.includes(st.c))&&(!q||norm([x.t,x.x,...x.cn].join(" ")).includes(q)))),"Todavía no hay documentos con estos filtros.")
-      :mosaico(G?G.k.map(k=>({t:de(k).n,x:esc(de(k).x),n:cu([k]),h:H+"/"+k,c:G.c})):MIL.grupos.map(g=>({t:g.t,x:g.k.map(k=>punto(de(k).n)).join(" · "),n:cu(g.k),h:H+"/"+mslug(g.t),c:g.c})))+atlas};
+      :mosaico(G?G.k.map(k=>({t:de(k).n,x:esc(de(k).x),n:cu([k]),h:H+"/"+k,c:G.c,im:de(k).im})):MIL.grupos.map(g=>({t:g.t,x:g.k.map(k=>punto(de(k).n)).join(" · "),n:cu(g.k),h:H+"/"+mslug(g.t),c:g.c,im:g.im})))+atlas};
   se.onchange=sz.onchange=sc.onchange=draw;let tm;sq.oninput=()=>{clearTimeout(tm);tm=setTimeout(draw,160)};draw();
 }
 /* Menús de filtros desplegables: convierte cada .mgrp (botones .fb-ps o <select>) en botón + panel, estilo «Explorar». */
@@ -3322,7 +3323,7 @@ async function geopolitica(cual,arg){
 const ENCP=["Arquitectura e ingeniería","Economía y comercio","Religión y mitología","Ciencia y tecnología","Sociedad y cultura"];
 async function enciclopedias(){
   const Es=Object.values(ENCD);if(!Es.every(E=>E.d))await Promise.all(Es.map(E=>encDatos(E).catch(()=>{})));if(location.hash!=="#enciclopedias")return;
-  app.innerHTML=`<div class="tlstage mlstage mzhub"><header class="mzcab"><h1>Enciclopedias</h1><p>Épocas cuenta cada civilización en conjunto. Aquí cada disciplina se estudia por separado y con mucho más detalle.</p></header>${mosaico(Es.map(E=>({t:E.tab,x:esc(E.r),n:E.d?E.d.docs.length:0,h:"#"+E.h,c:E.c})))}<div class="mzpr">${ENCP.map(t=>`<div class="mz"><h2>${esc(t)}</h2><small>Próximamente</small></div>`).join("")}</div></div>`;
+  app.innerHTML=`<div class="tlstage mlstage mzhub"><header class="mzcab"><h1>Enciclopedias</h1><p>Épocas cuenta cada civilización en conjunto. Aquí cada disciplina se estudia por separado y con mucho más detalle.</p></header>${mosaico(Es.map(E=>({t:E.tab,x:esc(E.r),n:E.d?E.d.docs.length:0,h:"#"+E.h,c:E.c,im:E.im})))}<div class="mzpr">${ENCP.map(t=>`<div class="mz"><h2>${esc(t)}</h2><small>Próximamente</small></div>`).join("")}</div></div>`;
   document.body.classList.add("nofoot");
 }
 function route(){

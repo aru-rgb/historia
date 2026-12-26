@@ -27,9 +27,9 @@
   ]
  },
  "grupos": [
-  {"t": "Quién combatía", "c": "#C81E3A", "k": ["ejercitos", "unidades", "generales", "rangos", "reclutamiento"]},
-  {"t": "Con qué luchaba", "c": "#B9651B", "k": ["armamento", "armaduras", "caballeria", "navales", "tecnologia"]},
-  {"t": "Cómo se hacía la guerra", "c": "#76862B", "k": ["tacticas", "fortificaciones", "batallas", "logistica"]}
+  {"t": "Quién combatía", "c": "#C81E3A", "im": "img/emblemas/guerreros.webp", "k": ["ejercitos", "unidades", "generales", "rangos", "reclutamiento"]},
+  {"t": "Con qué luchaba", "c": "#B9651B", "im": "img/emblemas/armamento.webp", "k": ["armamento", "armaduras", "caballeria", "navales", "tecnologia"]},
+  {"t": "Cómo se hacía la guerra", "c": "#76862B", "im": "img/emblemas/batallas.webp", "k": ["tacticas", "fortificaciones", "batallas", "logistica"]}
  ],
  "cats": [
   {
