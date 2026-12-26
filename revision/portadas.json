@@ -88,5 +88,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T02:09:32Z",
   "kb": 70.2
+ },
+ "caballeria": {
+  "estado": "pendiente",
+  "titulo": "Caballería y carros de guerra",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/caballeria.webp",
+  "mini": "img/portadas-enc/caballeria-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "405c273d63827746",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:10:03Z",
+  "kb": 107.3
  }
 }
