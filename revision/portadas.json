@@ -682,5 +682,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T03:09:04Z",
   "kb": 96.1
+ },
+ "enc-arquitectura": {
+  "estado": "pendiente",
+  "titulo": "Arquitectura e ingeniería",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/enc-arquitectura.webp",
+  "mini": "img/portadas-enc/enc-arquitectura-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "2eac93df22b3b41a",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T03:20:46Z",
+  "kb": 111.0
  }
 }
