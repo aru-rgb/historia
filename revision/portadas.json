@@ -1996,5 +1996,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:59:54Z",
   "kb": 86.3
+ },
+ "soc-literatura": {
+  "estado": "pendiente",
+  "titulo": "Literatura y teatro",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/soc-literatura.webp",
+  "mini": "img/portadas-enc/soc-literatura-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "6b9b2f1660181f71",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T04:00:26Z",
+  "kb": 101.3
  }
 }
