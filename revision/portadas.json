@@ -448,5 +448,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:22:22Z",
   "kb": 99.4
+ },
+ "tratados": {
+  "estado": "pendiente",
+  "titulo": "Tratados y alianzas",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/tratados.webp",
+  "mini": "img/portadas-enc/tratados-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "f15109c79ae6d484",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T02:22:53Z",
+  "kb": 89.1
  }
 }
