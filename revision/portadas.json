@@ -1402,5 +1402,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:41:25Z",
   "kb": 87.3
+ },
+ "rel-sacerdotes": {
+  "estado": "pendiente",
+  "titulo": "Sacerdotes y comunidades",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/rel-sacerdotes.webp",
+  "mini": "img/portadas-enc/rel-sacerdotes-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "a0f2f26599452eb4",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T03:43:31Z",
+  "kb": 72.7
  }
 }
