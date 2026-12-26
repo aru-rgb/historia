@@ -826,5 +826,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:24:30Z",
   "kb": 146.4
+ },
+ "arq-templos": {
+  "estado": "pendiente",
+  "titulo": "Templos y santuarios",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/arq-templos.webp",
+  "mini": "img/portadas-enc/arq-templos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "5b9c6685716c69b4",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:24:59Z",
+  "kb": 83.4
  }
 }
