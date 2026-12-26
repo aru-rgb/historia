@@ -646,5 +646,23 @@
   "coste_usd": 0.0544,
   "fecha": "2026-12-26T03:07:58Z",
   "kb": 66.2
+ },
+ "enc-politica-2": {
+  "estado": "pendiente",
+  "titulo": "Enciclopedia Política",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/enc-politica-2.webp",
+  "mini": "img/portadas-enc/enc-politica-2-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "8cc2ac66cf965eed",
+  "coste_usd": 0.0544,
+  "fecha": "2026-12-26T03:08:31Z",
+  "kb": 121.5
  }
 }

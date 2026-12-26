@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 12.026,
-   "imagenes": 180
+   "usd": 12.0804,
+   "imagenes": 181
   }
  },
  "historial": [
@@ -3804,6 +3804,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2093
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:08:31Z",
+   "perfil": "portadas",
+   "id": "enc-politica-2",
+   "usd": 0.0544,
+   "usage": {
+    "input_tokens": 338,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 338
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2094
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
