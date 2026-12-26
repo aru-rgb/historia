@@ -1006,5 +1006,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:29:42Z",
   "kb": 115.3
+ },
+ "eco-agricultura": {
+  "estado": "pendiente",
+  "titulo": "Agricultura",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/eco-agricultura.webp",
+  "mini": "img/portadas-enc/eco-agricultura-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "7fe900750d9e6152",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:30:14Z",
+  "kb": 60.1
  }
 }
