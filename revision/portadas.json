@@ -1870,5 +1870,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:56:23Z",
   "kb": 88.6
+ },
+ "soc-mujeres": {
+  "estado": "pendiente",
+  "titulo": "Mujeres en la historia",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/soc-mujeres.webp",
+  "mini": "img/portadas-enc/soc-mujeres-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "afc726fb6df12b93",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:56:52Z",
+  "kb": 92.6
  }
 }
