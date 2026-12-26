@@ -34,5 +34,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T02:07:55Z",
   "kb": 88.6
+ },
+ "armaduras": {
+  "estado": "pendiente",
+  "titulo": "Armaduras y equipamiento",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/armaduras.webp",
+  "mini": "img/portadas-enc/armaduras-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "2e95e52e8cf864fa",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:08:29Z",
+  "kb": 96.6
  }
 }

@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 10.126,
-   "imagenes": 145
+   "usd": 10.1803,
+   "imagenes": 146
   }
  },
  "historial": [
@@ -3034,6 +3034,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2070
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T02:08:29Z",
+   "perfil": "portadas",
+   "id": "armaduras",
+   "usd": 0.0543,
+   "usage": {
+    "input_tokens": 322,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 322
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2078
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
