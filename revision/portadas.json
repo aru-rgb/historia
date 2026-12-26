@@ -1942,5 +1942,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:58:22Z",
   "kb": 92.0
+ },
+ "gr-que-se-creaba": {
+  "estado": "pendiente",
+  "titulo": "Qué se creaba",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-que-se-creaba.webp",
+  "mini": "img/portadas-enc/gr-que-se-creaba-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "e0b399b60ed8e169",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:58:54Z",
+  "kb": 95.8
  }
 }
