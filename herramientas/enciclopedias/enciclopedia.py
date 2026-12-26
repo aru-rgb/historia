@@ -93,9 +93,8 @@ def comprobar(datos, args):
     if sorted(en_grupos) != sorted(claves):
         fallos.append('Cada categoría tiene que estar en un grupo del índice, y solo en uno')
     for c in datos['cats']:
-        for im in filter(None, (c['im'], c.get('ig'))):
-            if not os.path.exists(os.path.join(RAIZ, im)):
-                fallos.append(f"{c['k']}: falta la imagen {im}")
+        if not os.path.exists(os.path.join(RAIZ, c['im'])):
+            fallos.append(f"{c['k']}: falta la imagen {c['im']}")
         titulos = [a[0] for a in apartados(datos, c)]
         if len(set(titulos)) != len(titulos):
             fallos.append(f"{c['k']}: apartados repetidos")
@@ -120,8 +119,6 @@ def comprobar(datos, args):
             fallos.append(f"{quien}: zona desconocida «{d['z']}»")
         if len(d['y']) != 2 or d['y'][0] > d['y'][1]:
             fallos.append(f"{quien}: años mal ordenados {d['y']}")
-        if d.get('im') and not os.path.exists(os.path.join(RAIZ, d['im'])):
-            fallos.append(f"{quien}: falta la imagen {d['im']}")
     if fallos:
         sys.exit('\n'.join(fallos))
     print(f"Correcto: {len(claves)} categorías y {len(datos['docs'])} documentos")

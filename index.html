@@ -560,30 +560,6 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 @media(max-width:380px){.nav .links .nddb{font-size:12px}.nav .links .nddb .chev{width:10px;height:10px}nav .nav .logo{font-size:14px;letter-spacing:.04em;gap:7px}nav .nav .logo svg{width:28px;height:28px}}
 /* === fin menú por grupos === */
 /* === página Enciclopedias (2026-12-22) === */
-.encp{padding:22px 0 34px}
-.encp .k{font:600 12px Outfit,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
-.encp h1{font:700 30px Outfit,sans-serif;margin:4px 0 6px}.encp>p{margin:0 0 20px;max-width:760px;color:var(--soft);font-size:14.5px;line-height:1.55}
-.encp h2{font:600 19px Outfit,sans-serif;margin:32px 0 14px}
-.encg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.encs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
-.encc{position:relative;display:flex;flex-direction:column;border:1px solid rgba(245,196,81,.35);border-radius:18px;overflow:hidden;background:rgba(11,18,27,.85);color:var(--ink);text-decoration:none}
-a.encc{transition:transform .2s,border-color .2s,box-shadow .2s}
-a.encc:hover,a.encc:focus-visible{transform:translateY(-4px);border-color:var(--gold);box-shadow:0 18px 44px rgba(0,0,0,.5);color:var(--ink)}
-.encc .im{position:relative;height:clamp(200px,38vh,400px);overflow:hidden}
-.encc .im img{width:100%;height:100%;object-fit:cover;display:block}
-.encc .im::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,18,27,0) 55%,rgba(11,18,27,.9))}
-.encc .encb{position:absolute;right:14px;top:14px;z-index:1;padding:5px 12px;border-radius:999px;background:rgba(6,10,16,.85);border:1px solid rgba(245,196,81,.5);font:600 12px Outfit,sans-serif;letter-spacing:.04em;color:var(--gold)}
-.encc .bd{display:flex;flex-direction:column;flex:1;gap:8px;padding:18px 22px 22px}
-.encc h3{display:flex;align-items:center;gap:11px;font:700 24px/1.15 Outfit,sans-serif;margin:0}.encc h3 svg{flex:none;color:var(--gold)}
-.encc p{margin:0;font-size:14.5px;line-height:1.55;color:#cfc6b2}
-.encc .go{margin-top:auto;padding-top:6px;font:600 14.5px Outfit,sans-serif;color:var(--gold)}
-.encs .encc{border-color:rgba(255,255,255,.1);border-radius:14px}
-.encs .encc .im{height:150px}.encs .encc .im img{filter:grayscale(.75) brightness(.7)}
-.encs .encc .encb{right:10px;top:10px;font-size:11px;padding:4px 10px;border-color:rgba(255,255,255,.2);color:#e2dccf}
-.encs .encc .bd{padding:14px 16px 16px}.encs .encc h3{font-size:17px;gap:9px}.encs .encc h3 svg{opacity:.6}.encs .encc p{font-size:13px;color:var(--mute)}
-.encp>.encn{margin:20px 0 0;font-size:12px;color:var(--mute)}
-@media(max-width:1200px){.encs{grid-template-columns:repeat(6,minmax(0,1fr))}.encs .encc{grid-column:span 2}.encs .encc:nth-child(n+4){grid-column:span 3}}
-@media(max-width:700px){.encg,.encs{grid-template-columns:minmax(0,1fr)}.encs .encc,.encs .encc:nth-child(n+4){grid-column:auto;flex-direction:row}.encs .encc .im{width:104px;height:auto;min-height:104px;flex:none}.encs .encc .im::after{display:none}.encs .encc .encb{position:static;align-self:flex-start}.encs .encc .bd{padding:12px 14px}.encg .encc .im{height:210px}}
 /* === fin página Enciclopedias === */
 
 /* === menús de filtros desplegables (Adrià 2026-12-14): mismo estilo que «Explorar» del menú principal ===
@@ -644,40 +620,41 @@ a.encc:hover,a.encc:focus-visible{transform:translateY(-4px);border-color:var(--
 .jgstage{padding-bottom:30px}.jgstage .jg-hub{padding:18px 0 10px}.jgstage .jg-hub h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.jgstage .jg-hub p{font-size:13px;max-width:900px;color:var(--soft)}.jgstage .jg-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin:14px 0 10px}.jgstage .jg-hd{padding-top:18px}
 /* Militar y Política (#militar, #politica), 2026-12-22. .mlhd, .mlbar y .mlstage también los usa Árboles */
 .mlback{display:inline-block;margin-bottom:6px;font:600 14px Outfit,sans-serif;color:var(--gold);text-decoration:none}.mlback:hover{text-decoration:underline}
-/* Sala de lectura (2026-12-26): índice fijo a la izquierda y la categoría abierta a la derecha */
-.sala{display:grid;grid-template-columns:290px minmax(0,1fr);gap:26px;max-width:1520px;margin:0 auto;padding-top:22px;align-items:start}
-.sala aside{position:sticky;top:92px}
-.slhub{display:inline-block;margin:0 0 10px;font:600 13.5px Outfit,sans-serif;color:var(--gold);text-decoration:none}.slhub:hover{text-decoration:underline}
-.slix{border:1px solid rgba(245,196,81,.28);border-radius:14px;background:rgba(10,16,28,.88);overflow:hidden}
-.sltabs{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid rgba(245,196,81,.28)}
-.sltabs a{padding:14px 8px;text-align:center;font:600 16px Outfit,sans-serif;color:#cfc6b2;text-decoration:none;border-bottom:3px solid transparent}
-.sltabs a:hover{color:var(--ink)}.sltabs a.on{color:var(--gold);border-color:var(--gold);background:rgba(245,196,81,.08)}
-.slbtn{display:none}
-.slnav{max-height:calc(100vh - 210px);overflow:auto;padding:10px 10px 14px;scrollbar-width:thin;scrollbar-color:rgba(245,196,81,.4) transparent}
-.slnav h2{margin:16px 10px 6px;font:600 13px Outfit,sans-serif;color:var(--gold)}
-.slnav a{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 10px;border-radius:9px;font:500 15px/1.25 Outfit,sans-serif;color:#e6dfd0;text-decoration:none}
-.slnav a:hover{background:rgba(255,255,255,.07);color:var(--ink)}.slnav a b{flex:none;font:600 13px Outfit,sans-serif;color:var(--gold)}
-.slnav a.no{color:#9a9384}.slnav a.no b{color:inherit}
-.slnav a.on,.slnav a.on b{color:#0E1726}.slnav a.on{background:#F5C451;font-weight:600}
-.slhero{position:relative;display:flex;flex-direction:column;justify-content:flex-end;min-height:clamp(270px,40vh,400px);padding:26px 30px;border-radius:16px;overflow:hidden;background:#0E1726;margin-bottom:18px}
-.slhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 35%}
-.slhero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,13,22,0) 20%,rgba(8,13,22,.62) 58%,rgba(8,13,22,.94))}
-.slhero>div{position:relative;z-index:1}.slhero h1{margin:0 0 8px;font-size:clamp(30px,3.6vw,48px);line-height:1.05;text-wrap:balance}
-.slhero p{margin:0;max-width:760px;font-size:16.5px;line-height:1.5;color:#ece5d6}
-.sala .mlbar{grid-template-columns:1fr 1fr 1fr 1.3fr;margin-bottom:20px}
-.slrow{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px;align-items:center;padding:14px 0;border-top:1px solid rgba(255,255,255,.1);scroll-margin-top:110px}
-.slrow:first-child{border-top:0}.slrow img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px}
-.slrow .f{font:600 14px Outfit,sans-serif;color:var(--gold)}.slrow h3{margin:3px 0 5px;font:700 21px/1.2 Outfit,sans-serif}
-.slrow p{margin:0;font-size:15.5px;line-height:1.5;color:#dcd4c3}.slrow .ot{margin-top:7px;font-size:13.5px;color:#a9a192;display:flex;flex-wrap:wrap;gap:2px 14px}.slrow .ot a{color:var(--gold)}
-.slrow.sel{background:rgba(245,196,81,.1);box-shadow:0 0 0 1px rgba(245,196,81,.6);border-radius:12px;padding:14px}
-.sltpl{margin-top:26px;padding-top:20px;border-top:1px solid rgba(245,196,81,.28)}
+/* Mosaico (2026-12-26): cada cuadro abre su página, enciclopedia > grupo > tema > documento. Solo color, sin imágenes, como las portadas */
+.mzcab{padding:22px 0 20px}.mzcab h1,.mzhe h1{margin:0;font-size:clamp(32px,3.6vw,54px);line-height:1.05;text-wrap:balance}.mzcab>p,.mzhe>p{max-width:1000px;margin:8px 0 0;font-size:17px;line-height:1.5;color:#d9d0bd}
+.mig{display:flex;flex-wrap:wrap;gap:4px 10px;margin-bottom:6px;font:600 15px Outfit,sans-serif}.mig a{color:var(--gold);text-decoration:none}.mig a:hover{text-decoration:underline}.mig a:first-child::before{content:"← "}.mig i{font-style:normal;opacity:.6}
+.mzs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(190px,calc((100vh - 390px)/2));gap:14px;padding-bottom:36px}
+.mz{--x:20%;--y:12%;position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:8px;overflow:hidden;padding:24px;border-radius:14px;color:#fff;text-decoration:none;background:linear-gradient(transparent 30%,rgba(11,18,27,.6)),radial-gradient(130% 115% at var(--x) var(--y),var(--c),color-mix(in srgb,var(--c) 34%,#0B121B) 58%,color-mix(in srgb,var(--c) 14%,#0B121B));animation:efs .42s both cubic-bezier(.2,.8,.3,1);animation-delay:calc(var(--i)*45ms)}
+.mz::after{content:"";position:absolute;inset:9px;border:2px solid var(--gold);border-radius:8px;opacity:0;transform:scale(1.03);transition:opacity .25s,transform .35s;pointer-events:none}a.mz:hover,a.mz:focus-visible{color:#fff}a.mz:hover::after,a.mz:focus-visible::after{opacity:1;transform:none}a.mz:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.mz h2{margin:0;font:700 clamp(20px,1.75vw,27px)/1.12 Outfit,sans-serif;text-wrap:balance;overflow-wrap:break-word}.mz p{margin:0;max-width:560px;font-size:15.5px;line-height:1.45;color:#f1e9da}.mz small{font:600 15px Outfit,sans-serif;color:#FFD877}
+.mz.g{grid-column:span 2;grid-row:span 2;padding:32px}.mz.a{grid-column:span 2}.mz.g h2{font-size:clamp(32px,3.6vw,56px)}.mz.a h2{font-size:clamp(24px,2.3vw,36px)}
+.mz.no{background:radial-gradient(130% 115% at var(--x) var(--y),color-mix(in srgb,var(--c) 34%,#0B121B),#101A28 70%)}.mz.no small{color:#cfc6b2}
+.mzpr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;padding-bottom:36px}.mzpr .mz{min-height:130px;padding:18px;background:#141E2D;animation-delay:.12s}.mzpr h2{font-size:18px;color:#e6dfd0}.mzpr small{font-size:13.5px;color:#b5ac9b}.mzhub .mzs{grid-auto-rows:minmax(150px,calc((100vh - 480px)/2));padding-bottom:14px}
+.mzhe{display:flex;flex-direction:column;justify-content:flex-end;min-height:min(34vh,340px);box-sizing:border-box;margin:18px 0 24px;padding:26px 32px 30px;border-radius:14px;background:linear-gradient(transparent 30%,rgba(11,18,27,.6)),radial-gradient(110% 150% at 15% 0%,var(--c),color-mix(in srgb,var(--c) 34%,#0B121B) 58%,color-mix(in srgb,var(--c) 14%,#0B121B))}.mzhe .mig{margin-bottom:auto;padding-bottom:28px}.mzhe>p{color:#f1e9da}.mzhe .mig a{color:#FFE09A}
+.mzdo{display:grid;grid-template-columns:minmax(240px,340px) minmax(0,1fr);gap:22px 56px;max-width:1180px;margin:0 auto;padding:22px 0 50px}.mzdo .mig{grid-column:1/-1}.mzdo .efi{align-self:start;animation:none}.mzdo .efi:hover{box-shadow:none}.mzdo .efi .t{font-size:27px;opacity:1!important;transform:none!important}.mzdo h1{margin:0 0 14px;font-size:clamp(32px,4vw,56px);line-height:1.05;text-wrap:balance}.mzdo h1+p{margin:0 0 28px;max-width:640px;font-size:18px;line-height:1.55;color:#e6dfd0}.mzdo .sltpl{margin-top:0}
+.ectop{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding:0 0 18px}.ectop .mlbar{margin:0}
+.ebq{flex:0 1 380px;min-width:0;padding:12px 18px;border:1px solid rgba(255,255,255,.22);border-radius:12px;background:#0E1726;color:var(--ink);font:500 15px Inter,sans-serif}.ebq::placeholder{color:#a9a192}.ebq:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.ebfil{display:none}
+::view-transition-group(foto){animation-duration:.5s;animation-timing-function:cubic-bezier(.3,.7,.2,1)}::view-transition-old(foto),::view-transition-new(foto){width:100%;height:100%;object-fit:cover;object-position:top;animation-duration:.5s}
+.efs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,270px));gap:20px;padding-bottom:36px}
+.efi{position:relative;display:block;width:100%;aspect-ratio:3/4;padding:12px;border:0;overflow:hidden;box-sizing:border-box;color:#fff;text-align:center;text-decoration:none;font:400 14px/1.45 Inter,sans-serif;background:radial-gradient(circle at 25% 18%,var(--c),transparent 58%),radial-gradient(circle at 85% 85%,color-mix(in srgb,var(--c) 45%,transparent),transparent 52%),#0B121B;transition:box-shadow .25s;animation:efs .42s both cubic-bezier(.2,.8,.3,1);animation-delay:calc(var(--i)*30ms)}
+.efi:hover{color:#fff;box-shadow:0 18px 40px rgba(0,0,0,.55)}a.efi:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.efi>span{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100%;padding:24px 15px 20px;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:-8px}
+.efi .a{font:600 13px/1.3 Outfit,sans-serif;color:var(--gold)}.efi .z small{display:block;font-size:12.5px;color:#d9d1c0}
+.efi .c{display:grid;align-items:center}.efi .c>*{grid-area:1/1;transition:opacity .25s,transform .3s}
+.efi .t{font:700 22px/1.18 Outfit,sans-serif;text-wrap:balance}.efi .t::after{content:"";display:block;width:54px;height:2px;margin:12px auto 0;background:var(--gold)}
+.efi .x{opacity:0;transform:translateY(10px)}
+@media(hover:hover){a.efi:hover .t{opacity:0;transform:translateY(-10px)}a.efi:hover .x{opacity:1;transform:none}}
+#mlout .mlvacio{animation:efs .35s both}
+.sltpl{margin-top:34px;padding-top:20px;border-top:1px solid rgba(245,196,81,.28)}
 .sltpl h2{margin:0 0 4px;font:600 19px Outfit,sans-serif}.sltpl p{margin:0 0 14px;font-size:14px;color:#a9a192}
-.sltpl ol{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}.sltpl li{padding:7px 13px;border:1px solid rgba(255,255,255,.16);border-radius:99px;font-size:14px;color:#e6dfd0}
-@media(max-width:1250px){.sala .mlbar{grid-template-columns:1fr 1fr}}
-@media(max-width:900px){.sala{grid-template-columns:minmax(0,1fr);gap:16px;padding-top:14px}.sala aside{position:static}
-.slbtn{display:flex;width:100%;justify-content:space-between;align-items:center;gap:10px;padding:14px 16px;border:0;background:none;color:var(--ink);font:600 16px Outfit,sans-serif;text-align:left;cursor:pointer}.slbtn svg{flex:none;color:var(--gold);transition:transform .2s}.slbtn[aria-expanded=true] svg{transform:rotate(180deg)}
-.slnav{display:none;max-height:none;border-top:1px solid rgba(255,255,255,.1)}.slbtn[aria-expanded=true]+.slnav{display:block}.slnav a{padding:11px 10px}}
-@media(max-width:560px){.sala .mlbar{grid-template-columns:minmax(0,1fr)}.slhero{padding:120px 18px 20px;min-height:260px}.slhero::after{background:linear-gradient(180deg,rgba(8,13,22,0) 40px,rgba(8,13,22,.82) 140px,rgba(8,13,22,.95))}.slhero p{font-size:15.5px}.slrow,.slrow.sel{grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:start}.slrow img{aspect-ratio:1}.slrow h3{font-size:18px}.slrow p{font-size:14.5px}}
+.sltpl ol{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0 0 30px;list-style:none}.sltpl li{padding:7px 13px;border:1px solid rgba(255,255,255,.16);border-radius:99px;font-size:14px;color:#e6dfd0}
+@keyframes efs{from{opacity:0;transform:translateY(16px)}}
+@media(max-width:960px){.ebq{flex:1 1 200px}.mzcab{padding:16px 0}.mzcab>p,.mzhe>p{font-size:16px}.mzs,.mzhub .mzs{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(158px,auto);gap:10px}.mz,.mz.g{padding:18px}.mz.g{grid-row:span 1;min-height:210px}.mz h2{font-size:20px}.mz.g h2{font-size:31px}.mz.a h2{font-size:25px}.mz p{font-size:14.5px}.mz::after{inset:6px}
+.mzpr{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.mzpr .mz{min-height:96px;padding:14px}.mzpr .mz:last-child{grid-column:1/-1}.mzpr h2{font-size:16.5px}.mig>*{display:none}.mig a:last-of-type{display:inline}.mig a:last-of-type::before{content:"← "}.mzhe{margin:14px 0 18px;padding:18px 18px 22px;min-height:230px}
+.ebfil{display:flex;align-items:center;gap:9px;padding:11px 16px;border:1px solid rgba(245,196,81,.4);border-radius:12px;background:none;color:var(--ink);font:600 15px Outfit,sans-serif;cursor:pointer}.ebfil svg{color:var(--gold);transition:transform .2s}.ebfil[aria-expanded=true] svg{transform:rotate(180deg)}.ebfil[aria-expanded=false]+.mlbar{display:none}.ectop .mlbar{width:100%}}
+@media(max-width:700px){.mzdo{grid-template-columns:minmax(0,1fr);padding-top:16px}.mzdo .efi{max-width:220px}.mzdo .efi .t{font-size:21px}}
+@media(max-width:600px){.efs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.efi{padding:7px;aspect-ratio:3/4.6;font-size:12px;line-height:1.35}.efi>span{padding:17px 9px 14px}.efi .t{font-size:16.5px}}
+@media(prefers-reduced-motion:reduce){.efi,.mz,#mlout .mlvacio{animation:none!important}.efi .c>*,.mz::after{transition:none}}
 /* Geopolítica interactiva (#politica/atlas) */
 .geolk{display:flex;align-items:center;gap:16px;margin:0 0 20px;padding:16px 20px;border:1px solid rgba(245,196,81,.5);border-radius:14px;background:linear-gradient(90deg,rgba(245,196,81,.14),rgba(11,18,27,.8));color:var(--ink);text-decoration:none}
 .geolk:hover,.geolk:focus-visible{border-color:var(--gold);color:var(--ink)}.geolk svg{flex:none;color:var(--gold)}.geolk span{flex:1;display:grid;gap:2px}
@@ -1168,6 +1145,7 @@ const I18N_T={
 "La administración del reino de Ur":["The administration of the kingdom of Ur","L’administració del regne d’Ur","L’administration du royaume d’Ur"],
 "La Lista real y el derecho a reinar":["The King List and the right to rule","La Llista reial i el dret a regnar","La Liste royale et le droit de régner"],
 "La expansión de la III dinastía de Ur":["The expansion of the Third Dynasty of Ur","L’expansió de la III dinastia d’Ur","L’expansion de la IIIe dynastie d’Ur"],
+"Filtros":["Filters","Filtres","Filtres"],
 "Temas":["Topics","Temes","Thèmes"],
 "Todo lo relacionado":["Everything related","Tot el que hi està relacionat","Tout ce qui s’y rapporte"],
 "Mapa de batallas":["Map of battles","Mapa de batalles","Carte des batailles"],
@@ -1317,17 +1295,9 @@ const I18N_T={
 "Ciencia y tecnología":["Science and technology","Ciència i tecnologia","Science et technologie"],
 "Sociedad y cultura":["Society and culture","Societat i cultura","Société et culture"],
 "Enciclopedias especializadas":["Specialised encyclopedias","Enciclopèdies especialitzades","Encyclopédies spécialisées"],
-"Un tema, a fondo":["One subject, in depth","Un tema, a fons","Un thème, en profondeur"],
 "Épocas cuenta cada civilización en conjunto. Aquí cada disciplina se estudia por separado y con mucho más detalle.":["Eras covers each civilisation as a whole. Here each discipline is studied separately and in much more detail.","Èpoques explica cada civilització en conjunt. Aquí cada disciplina s’estudia per separat i amb molt més detall.","Époques présente chaque civilisation dans son ensemble. Ici, chaque discipline est étudiée séparément et bien plus en détail."],
 "Ejércitos, guerreros, armamento, tácticas, fortificaciones, batallas y generales.":["Armies, warriors, weapons, tactics, fortifications, battles and generals.","Exèrcits, guerrers, armament, tàctiques, fortificacions, batalles i generals.","Armées, guerriers, armement, tactiques, fortifications, batailles et généraux."],
 "Gobiernos, leyes, diplomacia, tratados, fronteras y luchas por el poder.":["Governments, laws, diplomacy, treaties, borders and struggles for power.","Governs, lleis, diplomàcia, tractats, fronteres i lluites pel poder.","Gouvernements, lois, diplomatie, traités, frontières et luttes pour le pouvoir."],
-"Entrar en la enciclopedia →":["Enter the encyclopedia →","Entra a l’enciclopèdia →","Entrer dans l’encyclopédie →"],
-"Templos, ciudades, obras y técnicas de construcción.":["Temples, cities, public works and building techniques.","Temples, ciutats, obres i tècniques de construcció.","Temples, villes, ouvrages et techniques de construction."],
-"Recursos, oficios, rutas, mercados y moneda.":["Resources, trades, routes, markets and money.","Recursos, oficis, rutes, mercats i moneda.","Ressources, métiers, routes, marchés et monnaie."],
-"Dioses, mitos, ritos y textos sagrados.":["Gods, myths, rites and sacred texts.","Déus, mites, ritus i textos sagrats.","Dieux, mythes, rites et textes sacrés."],
-"Saberes, inventos y herramientas.":["Knowledge, inventions and tools.","Sabers, invents i eines.","Savoirs, inventions et outils."],
-"Vida cotidiana, costumbres, artes y educación.":["Daily life, customs, arts and education.","Vida quotidiana, costums, arts i educació.","Vie quotidienne, coutumes, arts et éducation."],
-"Ilustraciones: reconstrucciones de Sumeria creadas con IA.":["Illustrations: AI-generated reconstructions of Sumer.","Il·lustracions: reconstruccions de Sumer creades amb IA.","Illustrations : reconstitutions de Sumer créées avec l’IA."],
 "Buscar":["Search","Cerca","Rechercher"],
 "Idioma":["Language","Idioma","Langue"],
 "Música":["Music","Música","Musique"],
@@ -1651,10 +1621,8 @@ const I18N_T={
 "Leer el documento →":["Read the document →","Llegeix el document →","Lire le document →"],
 "Documento en preparación":["Document in preparation","Document en preparació","Document en préparation"],
 /* Política y Geopolítica, y geopolítica interactiva */
-"El poder a través de la historia":["Power through history","El poder a través de la història","Le pouvoir à travers l’histoire"],
 "Doce categorías para estudiar cómo se gobernaba, se pactaba y se disputaba el territorio. La historia general está en Épocas; aquí solo la parte política, con sus fuentes.":["Twelve categories to study how people governed, made pacts and fought over territory. The general history is in Eras; here you will find only the political side, with its sources.","Dotze categories per estudiar com es governava, es pactava i es disputava el territori. La història general és a Èpoques; aquí només la part política, amb les seves fonts.","Douze catégories pour étudier comment on gouvernait, on concluait des pactes et on se disputait le territoire. L’histoire générale se trouve dans Époques ; ici, seulement la partie politique, avec ses sources."],
 "Rey, tratado, frontera…":["King, treaty, border…","Rei, tractat, frontera…","Roi, traité, frontière…"],
-"Ilustraciones: reconstrucciones creadas con IA, salvo «La escuela de Atenas», de Rafael.":["Illustrations: AI-generated reconstructions, except Raphael’s “The School of Athens”.","Il·lustracions: reconstruccions creades amb IA, excepte «L’escola d’Atenes», de Rafael.","Illustrations : reconstitutions créées avec l’IA, sauf « L’École d’Athènes » de Raphaël."],
 "Cargando Política y Geopolítica…":["Loading Politics and Geopolitics…","Carregant Política i Geopolítica…","Chargement de Politique et géopolitique…"],
 "No se pudo cargar Política y Geopolítica.":["Politics and Geopolitics could not be loaded.","No s’ha pogut carregar Política i Geopolítica.","Impossible de charger Politique et géopolitique."],
 "Geopolítica interactiva":["Interactive geopolitics","Geopolítica interactiva","Géopolitique interactive"],
@@ -1803,15 +1771,12 @@ const I18N_T={
 "Desconocido":["Unknown","Desconegut","Inconnu"],
 "No se sabe dónde estaba. No se dibuja: solo aparece en la lista.":["We do not know where it was. It is not drawn: it only appears in the list.","No se sap on era. No es dibuixa: només apareix a la llista.","On ignore où il se trouvait. Il n’est pas dessiné : il n’apparaît que dans la liste."],
 /* Militar */
-"La guerra a través de la historia":["War through history","La guerra a través de la història","La guerre à travers l’histoire"],
 "Batalla":["Battle","Batalla","Bataille"],
 "Lugar":["Place","Lloc","Lieu"],
 "Cargando la enciclopedia militar…":["Loading the military encyclopedia…","Carregant l’enciclopèdia militar…","Chargement de l’encyclopédie militaire…"],
 "No se pudo cargar la enciclopedia militar.":["The military encyclopedia could not be loaded.","No s’ha pogut carregar l’enciclopèdia militar.","Impossible de charger l’encyclopédie militaire."],
 "Quince categorías para estudiar a fondo cómo se organizaba, se equipaba y combatía cada civilización. La historia general está en Épocas; aquí solo la parte militar, con sus fuentes.":["Fifteen categories to study in depth how each civilisation organised, equipped itself and fought. The general history is in Eras; here you will find only the military side, with its sources.","Quinze categories per estudiar a fons com s’organitzava, s’equipava i combatia cada civilització. La història general és a Èpoques; aquí només la part militar, amb les seves fonts.","Quinze catégories pour étudier en profondeur comment chaque civilisation s’organisait, s’équipait et combattait. L’histoire générale se trouve dans Époques ; ici, seulement la partie militaire, avec ses sources."],
-"← Todas las enciclopedias":["← All encyclopedias","← Totes les enciclopèdies","← Toutes les encyclopédies"],
 "Política":["Politics","Política","Politique"],
-"Todos los documentos":["All documents","Tots els documents","Tous les documents"],
 "Categorías":["Categories","Categories","Catégories"],
 "Quién combatía":["Who fought","Qui combatia","Qui combattait"],
 "Con qué luchaba":["What they fought with","Amb què lluitava","Avec quoi on se battait"],
@@ -1822,7 +1787,6 @@ const I18N_T={
 "Todavía no hay documentos en esta categoría.":["There are no documents in this category yet.","Encara no hi ha documents en aquesta categoria.","Il n’y a pas encore de documents dans cette catégorie."],
 "Categoría":["Category","Categoria","Catégorie"],
 "Falange, casco, muralla…":["Phalanx, helmet, wall…","Falange, casc, muralla…","Phalange, casque, rempart…"],
-"Ilustraciones: reconstrucciones creadas con IA.":["Illustrations: AI-generated reconstructions.","Il·lustracions: reconstruccions creades amb IA.","Illustrations : reconstitutions créées avec l’IA."],
 "Todavía no hay documentos con estos filtros.":["No documents match these filters yet.","Encara no hi ha documents amb aquests filtres.","Aucun document ne correspond encore à ces filtres."],
 "Qué contará cada documento":["What each document will cover","Què explicarà cada document","Ce que racontera chaque document"],
 "Un apartado solo aparece si hay fuentes para escribirlo.":["A section only appears if there are sources to write it.","Un apartat només apareix si hi ha fonts per escriure’l.","Une section n’apparaît que s’il existe des sources pour l’écrire."],
@@ -1932,6 +1896,7 @@ const I18N_T={
 "Prestigio y ceremonia":["Prestige and ceremony","Prestigi i cerimònia","Prestige et cérémonie"],
 "Propaganda y realidad":["Propaganda and reality","Propaganda i realitat","Propagande et réalité"],
 "Puertos y arsenales":["Ports and arsenals","Ports i arsenals","Ports et arsenaux"],
+"Qué contará":["What it will cover","Què explicarà","Ce qu’il racontera"],"Sin documentos todavía":["No documents yet","Encara sense documents","Pas encore de documents"],
 "Quién combatía":["Who fought","Qui combatia","Qui combattait"],
 "Quién era":["Who they were","Qui era","Qui il était"],
 "Quién la llevaba":["Who wore it","Qui la duia","Qui la portait"],
@@ -2884,49 +2849,58 @@ const mslug=t=>String(t).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").r
 const MOLD={armas:"armamento",carros:"caballeria",naves:"navales",tactica:"tacticas"}; // direcciones de la versión anterior
 const pl=(n,a,b)=>n===1?a:b;
 const ENCD={
- militar:{h:"militar",viejas:MOLD,tab:"Militar",im:"img/civ/sumer/sumer-19-1600.webp",t:"La guerra a través de la historia",x:"Quince categorías para estudiar a fondo cómo se organizaba, se equipaba y combatía cada civilización. La historia general está en Épocas; aquí solo la parte militar, con sus fuentes.",
-  ph:"Falange, casco, muralla…",nota:"Ilustraciones: reconstrucciones creadas con IA.",carga:"Cargando la enciclopedia militar…",fallo:"No se pudo cargar la enciclopedia militar."},
- politica:{h:"politica",viejas:{},tab:"Política",im:"img/civ/sumer/sumer-23-1600.webp",t:"El poder a través de la historia",x:"Doce categorías para estudiar cómo se gobernaba, se pactaba y se disputaba el territorio. La historia general está en Épocas; aquí solo la parte política, con sus fuentes.",
-  ph:"Rey, tratado, frontera…",nota:"Ilustraciones: reconstrucciones creadas con IA, salvo «La escuela de Atenas», de Rafael.",carga:"Cargando Política y Geopolítica…",fallo:"No se pudo cargar Política y Geopolítica.",
+ militar:{h:"militar",viejas:MOLD,tab:"Militar",c:"#F0613E",r:"Ejércitos, guerreros, armamento, tácticas, fortificaciones, batallas y generales.",
+  x:"Quince categorías para estudiar a fondo cómo se organizaba, se equipaba y combatía cada civilización. La historia general está en Épocas; aquí solo la parte militar, con sus fuentes.",
+  ph:"Falange, casco, muralla…",carga:"Cargando la enciclopedia militar…",fallo:"No se pudo cargar la enciclopedia militar."},
+ politica:{h:"politica",viejas:{},tab:"Política",c:"#3B7BF0",r:"Gobiernos, leyes, diplomacia, tratados, fronteras y luchas por el poder.",
+  x:"Doce categorías para estudiar cómo se gobernaba, se pactaba y se disputaba el territorio. La historia general está en Épocas; aquí solo la parte política, con sus fuentes.",
+  ph:"Rey, tratado, frontera…",carga:"Cargando Política y Geopolítica…",fallo:"No se pudo cargar Política y Geopolítica.",
   atlas:["geopolitica","fronteras","expansionismo"]}};
+async function encDatos(E){
+  if(E.d)return E.d;const r=await fetch(E.h+".json",{cache:"no-cache"});if(!r.ok)throw 0;const d=await r.json();
+  d.st={e:-1,z:"",c:"",q:""};
+  d.docs.forEach(x=>{const C=x.civ.map(id=>byId[id]).filter(Boolean);x.zs=x.z||[...new Set(C.map(c=>c.z))];x.cn=C.map(c=>c.t);
+    x.es=D.epochs.map((e,i)=>x.y&&x.y[0]<(e.y1??1e9)&&x.y[1]>=e.y0?i:-1).filter(i=>i>=0)});return E.d=d}
+/* Cuadros del mosaico: L = [{t,x,n,h,c}]. El primero va grande y el resto se reparte sin dejar huecos. */
+const MZF={2:"gg",3:"gaa",4:"ga--",5:"g----",6:"ga--aa"};
+const mosaico=L=>`<div class="mzs">${L.map((o,i)=>{const f=(MZF[L.length]||"")[i]||"-";return `<a class="mz ${f}${o.n?"":" no"}" href="${o.h}" style="--c:${o.c};--i:${i};--x:${[18,82,30,70,50,12][i%6]}%;--y:${[10,0,20,8,0,30][i%6]}%"><h2>${esc(o.t)}</h2>${f==="-"?"":`<p>${o.x}</p>`}<small>${o.n?`<b>${o.n}</b> <span>${pl(o.n,"documento","documentos")}</span>`:"Sin documentos todavía"}</small></a>`}).join("")}</div>`;
+const migas=L=>`<div class="mig" role="navigation" aria-label="Dónde estás">${L.map(([t,h])=>`<a href="${h}">${esc(t)}</a>`).join("<i>/</i>")}</div>`;
+/* Al pulsar un cuadro o una portada, crece hasta ser la página siguiente (o su cabecera, o la portada del documento). La luz del cuadro sigue al ratón. */
+const destino=()=>app.querySelector(".mzdo .efi")||app.querySelector(".mzhe")||app.querySelector(".tlstage");
+app.addEventListener("click",e=>{const b=e.target.closest(".mz,.efi");if(!b||!b.hash||!document.startViewTransition||e.button||e.metaKey||e.ctrlKey||e.shiftKey||matchMedia("(prefers-reduced-motion:reduce)").matches)return;
+  e.preventDefault();b.style.viewTransitionName="foto";const h=b.hash;
+  document.startViewTransition(()=>new Promise(ok=>{addEventListener("hashchange",()=>{const p=destino();if(p)p.style.viewTransitionName="foto";ok()},{once:true});location.hash=h})).finished.finally(()=>{const p=destino();if(p)p.style.viewTransitionName=""})});
+app.addEventListener("pointermove",e=>{const b=e.pointerType==="mouse"&&e.target.closest("a.mz");if(!b)return;const r=b.getBoundingClientRect();b.style.setProperty("--x",(e.clientX-r.left)/r.width*100+"%");b.style.setProperty("--y",(e.clientY-r.top)/r.height*100+"%")});
+/* Páginas: #militar (grupos), #militar/<grupo> (temas), #militar/<tema> (documentos) y #militar/<id de documento>. */
 async function enciclopedia(cual,k){
   const E=ENCD[cual],H="#"+E.h;
   if(E.viejas[k]){location.replace(H+"/"+E.viejas[k]);return}
   let MIL=E.d;
   if(!MIL){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">'+E.carga+'</p>';
-    try{const r=await fetch(E.h+".json",{cache:"no-cache"});if(!r.ok)throw 0;MIL=await r.json()}catch(_){app.innerHTML='<p style="padding:80px 0">'+E.fallo+'</p>';return}
-    MIL.st={e:-1,z:"",c:"",q:""};
-    MIL.docs.forEach(x=>{const C=x.civ.map(id=>byId[id]).filter(Boolean);x.zs=x.z||[...new Set(C.map(c=>c.z))];x.cn=C.map(c=>c.t);
-      x.es=D.epochs.map((e,i)=>x.y&&x.y[0]<(e.y1??1e9)&&x.y[1]>=e.y0?i:-1).filter(i=>i>=0)});E.d=MIL}
+    try{MIL=await encDatos(E)}catch(_){app.innerHTML='<p style="padding:80px 0">'+E.fallo+'</p>';return}}
   if(location.hash!==H&&!location.hash.startsWith(H+"/"))return;
-  const ido=MIL.docs.find(x=>x.id===k),cat=MIL.cats.find(c=>c.k===(ido?ido.k:k))||null,st=MIL.st; // #…/<id de documento> abre su categoría y lo señala
-  if(ido)Object.assign(st,{e:-1,z:"",c:"",q:""});
-  const civs=[...new Set([...PUB().filter(x=>x.c==="civ").map(x=>x.id),...MIL.docs.flatMap(x=>x.civ)])].filter(id=>byId[id]).sort((a,b)=>(byId[a].y?byId[a].y[0]:0)-(byId[b].y?byId[b].y[0]:0));
-  const opt=(v,t)=>`<option value="${v}">${esc(t)}</option>`,port=cat||{im:E.im};
-  const ent=(h,n,on,k)=>`<a href="${h}" data-k="${k}"${on?' class="on" aria-current="page"':""}><span>${esc(n)}</span><b></b></a>`;
-  const indice=`<aside><a class="slhub" href="#enciclopedias">← Todas las enciclopedias</a><div class="slix"><div class="sltabs">${Object.values(ENCD).map(e=>`<a href="#${e.h}"${e===E?' class="on"':""}>${e.tab}</a>`).join("")}</div>
-  <button class="slbtn" id="slbtn" type="button" aria-expanded="false" aria-controls="slnav"><span>${cat?esc(cat.n):"Todos los documentos"}</span>${FDDCHEV}</button>
-  <nav class="slnav" id="slnav" aria-label="Categorías">${ent(H,"Todos los documentos",!cat,"")}${MIL.grupos.map(g=>`<h2>${esc(g.t)}</h2>${g.k.map(k=>MIL.cats.find(c=>c.k===k)).map(c=>ent(H+"/"+c.k,c.n,c===cat,c.k)).join("")}`).join("")}</nav></div></aside>`;
-  const atlas=E.atlas&&(!cat||E.atlas.includes(cat.k))?`<a class="geolk" href="#politica/atlas"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span><b>Geopolítica interactiva</b><small>Fronteras, alianzas, rutas y recursos sobre el mapa, etapa por etapa.</small></span><i>Abrir el mapa →</i></a>`:"";
-  app.innerHTML=`<div class="tlstage mlstage"><div class="sala">${indice}<div class="slmain"><section class="slhero"><img src="${esc(port.ig||port.im)}" alt=""><div><h1>${esc(cat?cat.n:E.t)}</h1><p>${esc(cat?cat.x:E.x)}</p></div></section>
-  <div class="mlbar"><label class="mgrp"><span class="mlab">Época</span><select id="mle">${opt(-1,"Todas las épocas")}${D.epochs.map((e,i)=>opt(i,e.n)).join("")}</select></label>
+  const de=k=>MIL.cats.find(c=>c.k===k),ido=MIL.docs.find(x=>x.id===k),cat=de(ido?ido.k:k),G=MIL.grupos.find(g=>cat?g.k.includes(cat.k):mslug(g.t)===k),hg=G&&H+"/"+mslug(G.t);
+  const mig=[["Enciclopedias","#enciclopedias"],...(G?[[E.tab,H]]:[]),...(cat?[[G.t,hg]]:[]),...(ido?[[cat.n,H+"/"+cat.k]]:[])];
+  const ficha=(x,i,quieta)=>`<${quieta?"div":`a href="${H}/${x.id}"`} class="efi" style="--c:${E.c};--i:${Math.min(i,14)}"><span><span class="a">${esc(de(x.k).n)}</span><span class="c"><span class="t">${esc(x.t)}</span>${quieta?"":`<span class="x">${esc(x.x)}</span>`}</span><span class="z">${esc(x.f||"")}<small>En preparación</small></span></span></${quieta?"div":"a"}>`;
+  const fichas=(L,no)=>L.length?`<div class="efs">${L.map((x,i)=>ficha(x,i)).join("")}</div>`:`<div class="mlvacio">${no}</div>`,plan=t=>`<section class="sltpl"><h2>${t}</h2><p>Un apartado solo aparece si hay fuentes para escribirlo.</p><ol>${[...MIL.comun.ini,...cat.p,...MIL.comun.fin].map(p=>`<li>${esc(p[0])}</li>`).join("")}</ol></section>`;
+  const atlas=E.atlas&&(!G||cat&&E.atlas.includes(cat.k))?`<a class="geolk" href="#politica/atlas"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span><b>Geopolítica interactiva</b><small>Fronteras, alianzas, rutas y recursos sobre el mapa, etapa por etapa.</small></span><i>Abrir el mapa →</i></a>`:"";
+  document.body.classList.add("nofoot");const orden=L=>L.sort((a,b)=>(a.y?a.y[0]:0)-(b.y?b.y[0]:0));
+  if(ido){app.innerHTML=`<div class="tlstage mlstage"><div class="mzdo">${migas(mig)}${ficha(ido,0,1)}<div><h1>${esc(ido.t)}</h1><p>${esc(ido.x)}</p>${plan("Qué contará")}</div></div></div>`;return}
+  if(cat){const L=orden(MIL.docs.filter(x=>x.k===cat.k));
+    app.innerHTML=`<div class="tlstage mlstage"><header class="mzhe" style="--c:${E.c}">${migas(mig)}<h1>${esc(cat.n)}</h1><p>${esc(cat.x)}</p></header>${atlas}<div id="mlout">${fichas(L,"Todavía no hay documentos en esta categoría.")}</div>${L.length?"":plan("Qué contará cada documento")}</div>`;return}
+  const st=MIL.st,civs=[...new Set([...PUB().filter(x=>x.c==="civ").map(x=>x.id),...MIL.docs.flatMap(x=>x.civ)])].filter(id=>byId[id]).sort((a,b)=>(byId[a].y?byId[a].y[0]:0)-(byId[b].y?byId[b].y[0]:0));
+  const opt=(v,t)=>`<option value="${v}">${esc(t)}</option>`;
+  app.innerHTML=`<div class="tlstage mlstage"><header class="mzcab">${migas(mig)}<h1>${esc(G?G.t:E.tab)}</h1>${G?"":`<p>${esc(E.x)}</p>`}</header><div class="ectop"><input class="ebq" id="mlq" type="search" placeholder="${E.ph}" aria-label="Buscar" autocomplete="off">
+  <button type="button" class="ebfil" id="ebfil" aria-expanded="${st.e>=0||!!st.z||!!st.c}" aria-controls="ebfs">Filtros${FDDCHEV}</button><div class="mlbar" id="ebfs"><label class="mgrp"><span class="mlab">Época</span><select id="mle">${opt(-1,"Todas las épocas")}${D.epochs.map((e,i)=>opt(i,e.n)).join("")}</select></label>
   <label class="mgrp"><span class="mlab">Zona</span><select id="mlz">${opt("","Todas")}${Object.entries(ZONAS).filter(([,Z])=>Z.v).map(([z,Z])=>opt(z,Z.n)).join("")}</select></label>
-  <label class="mgrp"><span class="mlab">Civilización</span><select id="mlc">${opt("","Todas")}${civs.map(id=>opt(id,byId[id].t)).join("")}</select></label>
-  <label class="mgrp"><span class="mlab">Buscar</span><input id="mlq" type="search" placeholder="${E.ph}" autocomplete="off"></label></div>
-  ${atlas}<div id="mlout"></div><p class="mlnota">${E.nota}</p></div></div></div>`;
-  document.body.classList.add("nofoot");
-  const $=id=>document.getElementById(id),se=$("mle"),sz=$("mlz"),sc=$("mlc"),sq=$("mlq");se.value=st.e;sz.value=st.z;sc.value=st.c;sq.value=st.q;
-  const nav=$("slnav"),btn=$("slbtn");btn.onclick=()=>btn.setAttribute("aria-expanded",btn.getAttribute("aria-expanded")!=="true");
-  nav.scrollTop=E.sc||0;nav.onscroll=()=>{E.sc=nav.scrollTop};
-  const fila=x=>{const c=MIL.cats.find(c=>c.k===x.k);return `<article class="slrow${x===ido?" sel":""}"><img src="${esc(x.im||c.im)}" alt="" loading="lazy"><div>${x.f?`<div class="f">${esc(x.f)}</div>`:""}<h3>${esc(x.t)}</h3><p>${esc(x.x)}</p><div class="ot">${cat?"":`<a href="${H}/${c.k}">${esc(c.n)}</a>`}<span>${x.cn.map(esc).join(", ")}</span><span>En preparación</span></div></div></article>`};
-  const draw=()=>{st.e=+se.value;st.z=sz.value;st.c=sc.value;st.q=sq.value.trim();const q=norm(st.q),filt=st.e>=0||st.z||st.c||q;
-    const F=MIL.docs.filter(x=>(st.e<0||x.es.includes(st.e))&&(!st.z||x.zs.includes(st.z))&&(!st.c||x.civ.includes(st.c))&&(!q||norm([x.t,x.x,...x.cn].join(" ")).includes(q))).sort((a,b)=>(a.y?a.y[0]:0)-(b.y?b.y[0]:0));
-    const L=cat?F.filter(x=>x.k===cat.k):F;
-    nav.querySelectorAll("a").forEach(a=>{const n=F.filter(x=>!a.dataset.k||x.k===a.dataset.k).length;a.lastChild.textContent=n;a.classList.toggle("no",!n)});
-    $("mlout").innerHTML=(L.length?L.map(fila).join(""):`<div class="mlvacio">${filt?"Todavía no hay documentos con estos filtros.":"Todavía no hay documentos en esta categoría."}</div>`)
-      +(cat?`<section class="sltpl"><h2>Qué contará cada documento</h2><p>Un apartado solo aparece si hay fuentes para escribirlo.</p><ol>${[...MIL.comun.ini,...cat.p,...MIL.comun.fin].map(p=>`<li>${esc(p[0])}</li>`).join("")}</ol></section>`:"")};
+  <label class="mgrp"><span class="mlab">Civilización</span><select id="mlc">${opt("","Todas")}${civs.map(id=>opt(id,byId[id].t)).join("")}</select></label></div></div><div id="mlout"></div></div>`;
+  const $=id=>document.getElementById(id),se=$("mle"),sz=$("mlz"),sc=$("mlc"),sq=$("mlq"),out=$("mlout"),bf=$("ebfil");se.value=st.e;sz.value=st.z;sc.value=st.c;sq.value=st.q;
+  bf.onclick=()=>bf.setAttribute("aria-expanded",bf.getAttribute("aria-expanded")!=="true");
+  /* Con una búsqueda o un filtro puesto, en lugar de los cuadros salen los documentos que encajan. */
+  const draw=()=>{if(!out.isConnected)return;st.e=+se.value;st.z=sz.value;st.c=sc.value;st.q=sq.value.trim();const q=norm(st.q),cu=ks=>MIL.docs.filter(x=>ks.includes(x.k)).length,punto=t=>`<span>${esc(t)}</span>`;
+    out.innerHTML=st.e>=0||st.z||st.c||q?fichas(orden(MIL.docs.filter(x=>(!G||G.k.includes(x.k))&&(st.e<0||x.es.includes(st.e))&&(!st.z||x.zs.includes(st.z))&&(!st.c||x.civ.includes(st.c))&&(!q||norm([x.t,x.x,...x.cn].join(" ")).includes(q)))),"Todavía no hay documentos con estos filtros.")
+      :mosaico(G?G.k.map(k=>({t:de(k).n,x:esc(de(k).x),n:cu([k]),h:H+"/"+k,c:E.c})):MIL.grupos.map(g=>({t:g.t,x:g.k.map(k=>punto(de(k).n)).join(" · "),n:cu(g.k),h:H+"/"+mslug(g.t),c:E.c})))+atlas};
   se.onchange=sz.onchange=sc.onchange=draw;let tm;sq.oninput=()=>{clearTimeout(tm);tm=setTimeout(draw,160)};draw();
-  if(ido)setTimeout(()=>{const f=document.querySelector(".slrow.sel");if(f)f.scrollIntoView({block:"center"})},0);
 }
 /* Menús de filtros desplegables: convierte cada .mgrp (botones .fb-ps o <select>) en botón + panel, estilo «Explorar». */
 const FDDCHEV='<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
@@ -3346,21 +3320,12 @@ async function geopolitica(cual,arg){
   $("gzi").onclick=()=>M.zoomAt(1.6);$("gzo").onclick=()=>M.zoomAt(1/1.6);
   pone();ver(1);
 }
-/* Página Enciclopedias (2026-12-22). ENC = las que se desarrollan ahora; una sin «h» todavía no tiene página y sale «En preparación».
-   ENCP = pendientes: solo se muestran como «Próximamente» y no se desarrollan sin autorización de Adrià. Para abrir una hay que
-   darle su «h» aquí y cambiar su línea del menú por un enlace. */
-const ENC=[
- {i:"<path d=\"M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z\"/><path d=\"M9 9l6 6M15 9l-6 6\"/>",t:"Militar",x:"Ejércitos, guerreros, armamento, tácticas, fortificaciones, batallas y generales.",im:"img/civ/sumer/sumer-19-1600.webp",h:"#militar"},
- {i:"<path d=\"M12 4v16M8 20h8M5 7h14\"/><path d=\"M5 7l-2.5 6a2.8 2.8 0 0 0 5 0z\"/><path d=\"M19 7l-2.5 6a2.8 2.8 0 0 0 5 0z\"/>",t:"Política y Geopolítica",x:"Gobiernos, leyes, diplomacia, tratados, fronteras y luchas por el poder.",im:"img/civ/sumer/sumer-23-1600.webp",h:"#politica"}];
-const ENCP=[
- {i:"<path d=\"M3 20h18M5 20v-4h14v4M7.5 16v-4h9v4M10 12V8h4v4\"/>",t:"Arquitectura e ingeniería",x:"Templos, ciudades, obras y técnicas de construcción.",im:"img/civ/sumer/sumer-09-640.webp"},
- {i:"<ellipse cx=\"12\" cy=\"6\" rx=\"7\" ry=\"3\"/><path d=\"M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6\"/><path d=\"M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6\"/>",t:"Economía y comercio",x:"Recursos, oficios, rutas, mercados y moneda.",im:"img/civ/sumer/sumer-24-640.webp"},
- {i:"<path d=\"M12 3c2.2 3 5.5 5.2 5.5 9.3a5.5 5.5 0 0 1-11 0C6.5 8.2 9.8 6 12 3z\"/><path d=\"M6 21h12\"/>",t:"Religión y mitología",x:"Dioses, mitos, ritos y textos sagrados.",im:"img/civ/sumer/sumer-39-640.webp"},
- {i:"<path d=\"M9 3h6M10 3v6l-5.2 9A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-3L14 9V3\"/><path d=\"M7.5 15h9\"/>",t:"Ciencia y tecnología",x:"Saberes, inventos y herramientas.",im:"img/civ/sumer/sumer-28-640.webp"},
- {i:"<circle cx=\"9\" cy=\"8\" r=\"3.2\"/><path d=\"M3 20c.8-3.6 3-5.5 6-5.5s5.2 1.9 6 5.5\"/><path d=\"M15.5 5.2a3.2 3.2 0 0 1 0 5.6M17.5 15c1.8.8 3 2.5 3.5 5\"/>",t:"Sociedad y cultura",x:"Vida cotidiana, costumbres, artes y educación.",im:"img/civ/sumer/sumer-33-640.webp"}];
-function enciclopedias(){
-  const card=(x,b)=>{const g=x.h?"a":"div";return `<${g} class="encc"${x.h?` href="${x.h}"`:""}><div class="im"><img src="${x.im}" alt=""></div><div class="bd">${x.h?"":`<span class="encb">${b}</span>`}<h3><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${x.i}</svg><span>${esc(x.t)}</span></h3><p>${esc(x.x)}</p>${x.h?`<span class="go">Entrar en la enciclopedia →</span>`:""}</div></${g}>`};
-  app.innerHTML=`<section class="tlstage encp"><div class="k">Enciclopedias especializadas</div><h1>Un tema, a fondo</h1><p>Épocas cuenta cada civilización en conjunto. Aquí cada disciplina se estudia por separado y con mucho más detalle.</p><div class="encg">${ENC.map(x=>card(x,"En preparación")).join("")}</div><h2>Próximamente</h2><div class="encs">${ENCP.map(x=>card(x,"Próximamente")).join("")}</div><p class="encn">Ilustraciones: reconstrucciones de Sumeria creadas con IA.</p></section>`;
+/* Página Enciclopedias: las que ya tienen página (ENCD) y, como «Próximamente», las que no se desarrollan sin autorización de Adrià (ENCP).
+   Para abrir una hay que añadirla a ENCD, quitarla de aquí y cambiar su línea del menú por un enlace. */
+const ENCP=["Arquitectura e ingeniería","Economía y comercio","Religión y mitología","Ciencia y tecnología","Sociedad y cultura"];
+async function enciclopedias(){
+  const Es=Object.values(ENCD);if(!Es.every(E=>E.d))await Promise.all(Es.map(E=>encDatos(E).catch(()=>{})));if(location.hash!=="#enciclopedias")return;
+  app.innerHTML=`<div class="tlstage mlstage mzhub"><header class="mzcab"><h1>Enciclopedias</h1><p>Épocas cuenta cada civilización en conjunto. Aquí cada disciplina se estudia por separado y con mucho más detalle.</p></header>${mosaico(Es.map(E=>({t:E.tab,x:esc(E.r),n:E.d?E.d.docs.length:0,h:"#"+E.h,c:E.c})))}<div class="mzpr">${ENCP.map(t=>`<div class="mz"><h2>${esc(t)}</h2><small>Próximamente</small></div>`).join("")}</div></div>`;
   document.body.classList.add("nofoot");
 }
 function route(){

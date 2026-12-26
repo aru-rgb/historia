@@ -119,7 +119,6 @@
    "n": "Fronteras y territorios",
    "x": "Cómo se fijaban los límites, quién los discutía y cómo fueron cambiando sobre el mapa.",
    "im": "img/politica/fronteras.webp",
-   "ig": "img/civ/sumer/sumer-02-1600.webp",
    "f": [
     "Territorio",
     "Periodo",
@@ -190,7 +189,6 @@
    "n": "Tratados y alianzas",
    "x": "Pactos de paz, de ayuda y de comercio: qué se acordó, quién lo cumplió y quién no.",
    "im": "img/politica/tratados.webp",
-   "ig": "img/civ/sumer/sumer-23-1600.webp",
    "f": [
     "Partes",
     "Fecha",
@@ -344,7 +342,6 @@
    "n": "Administración territorial",
    "x": "Provincias, gobernadores, impuestos y archivos: cómo se gobierna un territorio a distancia.",
    "im": "img/politica/administracion.webp",
-   "ig": "img/civ/sumer/sumer-24-1600.webp",
    "f": [
     "Estado",
     "Periodo",
@@ -498,14 +495,14 @@
   }
  ],
  "docs": [
-  {"id": "pol-frontera-lagash-umma", "k": "fronteras", "t": "La frontera entre Lagash y Umma", "x": "Una frontera medida con cuerda, marcada con piedras y canales, y discutida durante generaciones.", "civ": ["sumer"], "y": [-2550, -2340], "f": "c. 2550 – 2340 a. C.", "ref": ["guerra-entre-lagash-y-umma", "lagash", "umma"], "im": "img/civ/sumer/sumer-23-640.webp"},
+  {"id": "pol-frontera-lagash-umma", "k": "fronteras", "t": "La frontera entre Lagash y Umma", "x": "Una frontera medida con cuerda, marcada con piedras y canales, y discutida durante generaciones.", "civ": ["sumer"], "y": [-2550, -2340], "f": "c. 2550 – 2340 a. C.", "ref": ["guerra-entre-lagash-y-umma", "lagash", "umma"]},
   {"id": "pol-gobierno-ciudad-estado", "k": "sistemas", "t": "El gobierno de la ciudad-estado sumeria", "x": "Quién mandaba en una ciudad sumeria, en nombre de quién y qué significaban los títulos en, ensi y lugal.", "civ": ["sumer"], "y": [-3000, -2334], "f": "c. 3000 – 2334 a. C.", "ref": ["uruk", "lagash", "urukagina"]},
-  {"id": "pol-geopolitica-baja-mesopotamia", "k": "geopolitica", "t": "La geopolítica de las ciudades sumerias", "x": "Muchas ciudades, poca agua segura y ningún metal: el tablero en el que compitieron los estados sumerios.", "civ": ["sumer"], "y": [-2900, -2334], "f": "c. 2900 – 2334 a. C.", "ref": ["kish", "lagash", "umma", "uruk"], "im": "img/civ/sumer/sumer-02-640.webp"},
+  {"id": "pol-geopolitica-baja-mesopotamia", "k": "geopolitica", "t": "La geopolítica de las ciudades sumerias", "x": "Muchas ciudades, poca agua segura y ningún metal: el tablero en el que compitieron los estados sumerios.", "civ": ["sumer"], "y": [-2900, -2334], "f": "c. 2900 – 2334 a. C.", "ref": ["kish", "lagash", "umma", "uruk"]},
   {"id": "pol-diplomacia-ur-iii", "k": "diplomacia", "t": "La diplomacia de los reyes de Ur", "x": "Princesas, enviados y ovejas: cómo trataban los reyes de Ur con sus vecinos entre una campaña y otra.", "civ": ["sumer"], "y": [-2112, -2004], "f": "2112 – 2004 a. C.", "ref": ["shulgi", "shu-sin", "arad-nanna"]},
   {"id": "pol-pacto-lagash-uruk", "k": "tratados", "t": "El pacto de hermandad entre Lagash y Uruk", "x": "Dos gobernantes se declaran hermanos en unos clavos de arcilla hacia el 2400 a. C. Es el pacto entre iguales más antiguo que se conserva.", "civ": ["sumer"], "y": [-2425, -2375], "f": "c. 2400 a. C.", "ref": ["entemena", "lugal-kinishe-dudu"]},
-  {"id": "pol-casa-de-bau-girsu", "k": "instituciones", "t": "La casa de Bau en Girsu", "x": "La gran casa que dirigía la esposa del gobernante de Lagash: cómo funcionaba y por qué cambió nuestra idea de Sumer.", "civ": ["sumer"], "y": [-2370, -2340], "f": "c. 2370 – 2340 a. C.", "ref": ["girsu", "urukagina"], "im": "img/civ/sumer/sumer-36-640.webp"},
+  {"id": "pol-casa-de-bau-girsu", "k": "instituciones", "t": "La casa de Bau en Girsu", "x": "La gran casa que dirigía la esposa del gobernante de Lagash: cómo funcionaba y por qué cambió nuestra idea de Sumer.", "civ": ["sumer"], "y": [-2370, -2340], "f": "c. 2370 – 2340 a. C.", "ref": ["girsu", "urukagina"]},
   {"id": "pol-leyes-ur-nammu", "k": "leyes", "t": "Las leyes de Ur-Nammu", "x": "La colección de leyes más antigua que se conserva: qué castigaba, a quién protegía y por qué los jueces no la citaban.", "civ": ["sumer"], "y": [-2112, -2095], "f": "c. 2100 a. C.", "ref": ["codigo-de-ur-nammu", "ur-nammu"]},
-  {"id": "pol-administracion-ur-iii", "k": "administracion", "t": "La administración del reino de Ur", "x": "Provincias con dos jefes, un impuesto por turnos y miles de tablillas: cómo se gobernaba el reino de Ur.", "civ": ["sumer"], "y": [-2112, -2004], "f": "2112 – 2004 a. C.", "ref": ["iii-dinastia-de-ur", "sistema-bala-de-impuestos-de-ur-iii"], "im": "img/civ/sumer/sumer-25-640.webp"},
+  {"id": "pol-administracion-ur-iii", "k": "administracion", "t": "La administración del reino de Ur", "x": "Provincias con dos jefes, un impuesto por turnos y miles de tablillas: cómo se gobernaba el reino de Ur.", "civ": ["sumer"], "y": [-2112, -2004], "f": "2112 – 2004 a. C.", "ref": ["iii-dinastia-de-ur", "sistema-bala-de-impuestos-de-ur-iii"]},
   {"id": "pol-legitimidad-lista-real", "k": "sucesion", "t": "La Lista real y el derecho a reinar", "x": "Dioses, padres, victorias y una lista de reyes imposibles: cómo se justificaba en Sumer el derecho a mandar.", "civ": ["sumer"], "y": [-2500, -1800], "f": "c. 2500 – 1800 a. C.", "ref": ["kish", "nippur", "isin"]},
   {"id": "pol-expansion-ur-iii", "k": "expansionismo", "t": "La expansión de la III dinastía de Ur", "x": "Anexionar, cobrar, casar o saquear: las distintas maneras en que Ur dominó, o intentó dominar, a sus vecinos.", "civ": ["sumer"], "y": [-2112, -2004], "f": "2112 – 2004 a. C.", "ref": ["shulgi", "shu-sin", "invasion-elamita-de-ur"]}
  ]

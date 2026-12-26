@@ -2,8 +2,8 @@
 
 `#militar` y `#politica` usan la misma página (función `enciclopedia` de index.html). Cada una sale entera de su archivo, `militar.json` (15 categorías) o `politica.json` (12):
 
-- `grupos`: los apartados del índice de la izquierda, con sus categorías en orden. Cada categoría va en un solo grupo.
-- `cats`: las categorías. `im` es su imagen e `ig`, opcional, la misma en grande para la cabecera. `f` son los datos de la ficha rápida y `p` los apartados propios, cada uno con su guía de redacción.
+- `grupos`: los cuadros de la primera página (enciclopedia, grupo, tema, documento), con sus categorías en orden. La dirección de cada grupo sale de su título (`#militar/quien-combatia`), así que cambiarlo cambia el enlace. Cada categoría va en un solo grupo.
+- `cats`: las categorías. `im` es su imagen, que ahora no se muestra. `f` son los datos de la ficha rápida y `p` los apartados propios, cada uno con su guía de redacción.
 - `comun`: los apartados que llevan todos los documentos, al principio y al final.
 - `docs`: la parte pública de cada documento (nombre, portada y descripción).
 
@@ -25,16 +25,16 @@ Añade a `docs`:
 
 ```json
 {"id": "mil-lagash-umma", "k": "batallas", "t": "Guerra de Lagash y Umma", "x": "Descripción breve.",
- "civ": ["sumer"], "y": [-2550, -2350], "f": "c. 2550 – 2350 a. C.", "ref": ["guerra-entre-lagash-y-umma"], "im": "img/..."}
+ "civ": ["sumer"], "y": [-2550, -2350], "f": "c. 2550 – 2350 a. C.", "ref": ["guerra-entre-lagash-y-umma"]}
 ```
 
 - `civ` y `ref` son ids de `catalog.json`. No repitas aquí datos que ya estén allí.
 - La época sale de `y`. La zona sale de las civilizaciones; usa `z` (lista de letras) solo si es otra.
-- `im` es opcional: sin ella se usa la imagen de la categoría.
+- Las fichas no llevan imagen: son como las portadas, con el color de la enciclopedia (decisión de Adrià, 2026-12-26).
 
 Después, `python3 herramientas/enciclopedias/enciclopedia.py militar comprobar`.
 
-La ficha sale como «En preparación», en «Todos los documentos» y en su categoría. `#militar/<id>` abre la categoría con el documento señalado. El enlace al texto se conectará con el sistema de permisos.
+La ficha sale como «En preparación», en su enciclopedia, su grupo y su categoría. `#militar/<id>` abre la categoría con el documento señalado. El enlace al texto se conectará con el sistema de permisos.
 
 Si añades textos nuevos a la interfaz, ponlos también en `I18N_T` (index.html) en inglés, catalán y francés.
 
