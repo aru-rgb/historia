@@ -340,5 +340,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T02:16:43Z",
   "kb": 62.7
+ },
+ "reclutamiento": {
+  "estado": "pendiente",
+  "titulo": "Reclutamiento y entrenamiento",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/reclutamiento.webp",
+  "mini": "img/portadas-enc/reclutamiento-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "a986065370b2252a",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:17:16Z",
+  "kb": 140.6
  }
 }
