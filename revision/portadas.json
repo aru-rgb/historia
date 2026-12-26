@@ -142,5 +142,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:11:06Z",
   "kb": 87.6
+ },
+ "expansionismo": {
+  "estado": "pendiente",
+  "titulo": "Expansionismo y colonialismo",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/expansionismo.webp",
+  "mini": "img/portadas-enc/expansionismo-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "5aba514eea1f4e08",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:11:35Z",
+  "kb": 75.6
  }
 }
