@@ -1474,5 +1474,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:45:10Z",
   "kb": 110.9
+ },
+ "rel-muerte": {
+  "estado": "pendiente",
+  "titulo": "Muerte y más allá",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/rel-muerte.webp",
+  "mini": "img/portadas-enc/rel-muerte-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "53a5c8355ad5578d",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:45:42Z",
+  "kb": 89.9
  }
 }
