@@ -2014,5 +2014,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T04:00:26Z",
   "kb": 101.3
+ },
+ "gr-aprender-y-disfrutar": {
+  "estado": "pendiente",
+  "titulo": "Aprender y disfrutar",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-aprender-y-disfrutar.webp",
+  "mini": "img/portadas-enc/gr-aprender-y-disfrutar-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "91259ec0c926cdf7",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T04:00:56Z",
+  "kb": 80.5
  }
 }
