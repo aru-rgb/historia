@@ -214,5 +214,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T02:13:04Z",
   "kb": 106.1
+ },
+ "geopolitica": {
+  "estado": "pendiente",
+  "titulo": "Geopolítica",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/geopolitica.webp",
+  "mini": "img/portadas-enc/geopolitica-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "787e79d6a46f458e",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:13:39Z",
+  "kb": 89.4
  }
 }
