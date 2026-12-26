@@ -18,6 +18,14 @@
    "mensaje": "OpenAI 400: Your request was rejected by the safety system. If you believe this is an error, contact us at help.openai.com and include the request ID req_1c645235ec3949c09834c577a4c324f0. safety_violations=[violence].",
    "prompt_sha": "8feeff040cf2e476",
    "civilizacion": "sumer"
+  },
+  {
+   "fecha": "2026-12-26T02:03:01Z",
+   "perfil": "portadas",
+   "id": "guerreros",
+   "tipo": "tecnico",
+   "mensaje": "OpenAI no respondió tras 3 intentos.",
+   "prompt_sha": "220bba0e1f096174"
   }
  ]
 }
