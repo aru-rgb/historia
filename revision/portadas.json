@@ -304,5 +304,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:15:41Z",
   "kb": 114.5
+ },
+ "navales": {
+  "estado": "pendiente",
+  "titulo": "Fuerzas navales",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/navales.webp",
+  "mini": "img/portadas-enc/navales-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "aeeaa0d400a3b538",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:16:14Z",
+  "kb": 113.5
  }
 }

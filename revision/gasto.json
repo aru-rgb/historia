@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 10.9401,
-   "imagenes": 160
+   "usd": 10.9944,
+   "imagenes": 161
   }
  },
  "historial": [
@@ -3364,6 +3364,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2074
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T02:16:14Z",
+   "perfil": "portadas",
+   "id": "navales",
+   "usd": 0.0543,
+   "usage": {
+    "input_tokens": 328,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 328
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2084
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
