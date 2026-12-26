@@ -394,5 +394,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:18:20Z",
   "kb": 89.0
+ },
+ "sucesion": {
+  "estado": "pendiente",
+  "titulo": "Sucesión y legitimidad",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/sucesion.webp",
+  "mini": "img/portadas-enc/sucesion-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "5dcacf002c5ec319",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:18:49Z",
+  "kb": 86.6
  }
 }
