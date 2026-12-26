@@ -1,6 +1,6 @@
 # Normas de redacción de los archivos de civilización
 
-Aprobadas por el usuario el 18-12-2026 para todos los archivos de civilización de HISTORIA.
+Aprobadas por el usuario el 18-12-2026 para todos los archivos de civilización de AETERNUM.
 
 ## Contenido
 - Contenido profundo, detallado y de calidad enciclopédica.
@@ -23,7 +23,7 @@ Aprobadas por el usuario el 18-12-2026 para todos los archivos de civilización 
 - Lenguaje profesional, claro, educativo y fácil de entender.
 - Tablas, comparaciones, esquemas y cronologías cuando ayuden a entender.
 - El texto va siempre a todo el ancho; las imágenes, aparte y entre párrafos.
-- Referencias a otros archivos de HISTORIA con enlaces `#doc-<id>` que existan en `catalog.json`.
+- Referencias a otros archivos de AETERNUM con enlaces `#doc-<id>` que existan en `catalog.json`.
 
 ## Recursos de maquetación (estilos de la web)
 - `<h3>` para las secciones internas de un apartado.

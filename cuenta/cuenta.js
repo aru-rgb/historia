@@ -76,7 +76,7 @@ const repintar = () => { if (/^#(lotuyo|favoritos)/.test(location.hash) && !docu
 
 /* ---------- Sesión ---------- */
 const CLAVES = {invalid_credentials: "credenciales", email_not_confirmed: "confirmar", weak_password: "corta", over_email_send_rate_limit: "intentos", over_request_rate_limit: "intentos", email_address_invalid: "correo", validation_failed: "correo", same_password: "misma"};
-const fallo = r => { if (r.error) throw new Error(CLAVES[r.error.code] || (r.error.status === 429 ? "intentos" : /nombre-no-disponible/.test(r.error.message) ? "ocupado" : "red")); return r.data; };
+const fallo = r => { if (r.error) throw new Error(CLAVES[r.error.code] || (r.error.status === 429 ? "intentos" : /nombre-no-disponible/.test(r.error.message) ? "ocupado" : /edad-minima/.test(r.error.message) ? "edad" : "red")); return r.data; };
 const vuelta = () => location.origin + location.pathname;
 const recordar = () => { try { sessionStorage.setItem("historia-volver", location.hash); } catch (_) {} };
 let oir = () => {};
@@ -84,10 +84,10 @@ const servicio = {
   opciones: {google: CONFIG.google, correo: CONFIG.correo},
   async google() { recordar(); fallo(await sb.auth.signInWithOAuth({provider: "google", options: {redirectTo: vuelta(), queryParams: {prompt: "select_account"}}})); },
   async entrar(email, password) { fallo(await sb.auth.signInWithPassword({email, password})); },
-  async registrar({nombre, correo, clave, terminos}) { recordar(); fallo(await sb.auth.signUp({email: correo, password: clave, options: {emailRedirectTo: vuelta(), data: {nombre, terminos}}})); },
+  async registrar({nombre, correo, clave, terminos, edad}) { recordar(); fallo(await sb.auth.signUp({email: correo, password: clave, options: {emailRedirectTo: vuelta(), data: {nombre, terminos, edad}}})); },
   async recuperar(correo) { recordar(); fallo(await sb.auth.resetPasswordForEmail(correo, {redirectTo: vuelta()})); },
   async nueva(password) { fallo(await sb.auth.updateUser({password})); },
-  async completar(nombre) { fallo(await sb.rpc("completar_registro", {p_nombre: nombre, p_terminos: TERMINOS})); await cargar(yo); },
+  async completar(nombre, edad) { fallo(await sb.rpc("completar_registro", {p_nombre: nombre, p_terminos: TERMINOS, p_edad: edad})); await cargar(yo); },
   async salir(igual) { if (perfil && perfil.terminos && !igual) { const ok = await sincronizar(); if (!ok || pendiente() && !await sincronizar()) throw new Error("sin-guardar"); } await cerrar(); },
   alCambiar(f) { oir = f; },
 };
@@ -100,7 +100,7 @@ async function cargar(u) {
   if (r.error) { poner("No se ha podido guardar en tu cuenta. Sigue guardado en este navegador y lo volveremos a intentar."); perfil = null; oir({nombre: ""}); return; }
   perfil = r.data;
   if (!perfil) { await sb.auth.signOut({scope: "local"}); yo = null; oir(null); return; }     // la cuenta ya no existe
-  if (!perfil.nombre_elegido || perfil.terminos !== TERMINOS) { perfil.terminos = null; oir({falta: true, nombre: perfil.nombre_elegido ? perfil.nombre : ""}); return; }
+  if (!perfil.nombre_elegido || perfil.terminos !== TERMINOS) { const cambio = perfil.nombre_elegido && !!perfil.terminos; perfil.terminos = null; oir({falta: true, cambio, nombre: perfil.nombre_elegido ? perfil.nombre : ""}); return; }
   oir({nombre: perfil.nombre}); await sincronizar(); repintar();
 }
 const guion = src => new Promise((si, no) => { const s = document.createElement("script"); s.src = src; s.onload = si; s.onerror = no; document.head.append(s); });
@@ -143,7 +143,7 @@ function activar(app, dos) {
 /* descarga de un PDF reservado: el servidor da un enlace que dura un minuto, solo a usuarios registrados */
 async function pdf(id) {
   await listo; const {data, error} = await sb.from("documentos").select("pdf").eq("id", id).maybeSingle(); if (error || !data || !data.pdf) throw new Error("no-esta");
-  return () => window.Acceso.exigir("pdf", async () => { const r = await sb.storage.from("reservado").createSignedUrl(data.pdf, 60, {download: `HISTORIA - ${id}.pdf`}); if (r.error) { window.Niveles.aviso(0, "No se ha podido descargar. Vuelve a intentarlo.", " "); return; } location.href = r.data.signedUrl; });
+  return () => window.Acceso.exigir("pdf", async () => { const r = await sb.storage.from("reservado").createSignedUrl(data.pdf, 60, {download: `AETERNUM - ${id}.pdf`}); if (r.error) { window.Niveles.aviso(0, "No se ha podido descargar. Vuelve a intentarlo.", " "); return; } location.href = r.data.signedUrl; });
 }
 window.Cuenta = {activa, nota, panel, activar, pdf, sincronizar, alBorrar() { if (yo) { Nube.poner({...Nube.leer(), todo: 1}); sincronizar(); } }, texto: antes => activa && yo ? "Tu historial, tus favoritos, tu nivel y tus colecciones se guardan en tu cuenta. Solo los ves tú." : activa ? nota() : antes};
 if (activa) { const f = () => { listo = iniciar().catch(() => {}); }; if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", f); else f(); }

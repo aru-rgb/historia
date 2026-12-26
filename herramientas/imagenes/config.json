@@ -1,5 +1,5 @@
 {
-  "_nota": "Configuración del generador de imágenes de HISTORIA. La clave de OpenAI NO va aquí: se lee del secreto OPENAI_API_KEY de GitHub.",
+  "_nota": "Configuración del generador de imágenes de AETERNUM. La clave de OpenAI NO va aquí: se lee del secreto OPENAI_API_KEY de GitHub.",
 
   "modelo": "gpt-image-2",
   "tamano_api": "1536x864",

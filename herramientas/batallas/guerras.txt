@@ -1,4 +1,4 @@
-# guerra en la fuente (en inglés) = nombre en HISTORIA. Vacío = la fuente no da una guerra útil.
+# guerra en la fuente (en inglés) = nombre en AETERNUM. Vacío = la fuente no da una guerra útil.
 Reconquista=Reconquista
 Ghaznavid campaigns in India=Campañas gaznávidas en la India
 Assyrian conquest of Persia=

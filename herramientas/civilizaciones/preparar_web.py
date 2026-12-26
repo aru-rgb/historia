@@ -79,7 +79,7 @@ def main():
                     im = Image.open(sal).convert("RGB")
         exif = Image.Exif()
         exif[0x010E] = alm["metadatos_exif"]                  # ImageDescription (ASCII)
-        exif[0x0131] = "HISTORIA · gpt-image-2.6-sunburst"   # Software
+        exif[0x0131] = "AETERNUM · gpt-image-2.6-sunburst"   # Software
         variantes = []
         for v in alm["variantes"]:
             if v.get("almacen") == "externo" and not alm.get("base_url_externo"):

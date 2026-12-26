@@ -18,12 +18,12 @@ grant execute on all functions in schema prueba to anon, authenticated;
 
 \echo '--- Registro'
 insert into auth.users (email, email_confirmed_at, raw_user_meta_data) values
- ('ana@x', now(), '{"nombre":"Ana","terminos":"1"}'), ('beto@x', now(), '{"nombre":"Beto","terminos":"1"}'), ('sincorreo@x', null, '{"nombre":"Carla","terminos":"1"}'),
- ('google@x', now(), '{"full_name":"Dana"}'), ('repe@x', now(), '{"nombre":"ANA","terminos":"1"}'), ('falso@x', now(), '{"nombre":"Imperator-Supremus","terminos":"1"}'),
- ('malo@x', now(), '{"nombre":"<b>x</b>","terminos":"1"}'), ('bloqueado@x', now(), '{"nombre":"Eva","terminos":"1"}'), ('viejo@x', now(), '{"nombre":"Fede","terminos":"0"}');
+ ('ana@x', now(), '{"nombre":"Ana","terminos":"1","edad":true}'), ('beto@x', now(), '{"nombre":"Beto","terminos":"1","edad":true}'), ('sincorreo@x', null, '{"nombre":"Carla","terminos":"1","edad":true}'),
+ ('google@x', now(), '{"full_name":"Dana"}'), ('repe@x', now(), '{"nombre":"ANA","terminos":"1","edad":true}'), ('falso@x', now(), '{"nombre":"Imperator-Supremus","terminos":"1","edad":true}'),
+ ('malo@x', now(), '{"nombre":"<b>x</b>","terminos":"1","edad":true}'), ('bloqueado@x', now(), '{"nombre":"Eva","terminos":"1","edad":true}'), ('sinedad@x', now(), '{"nombre":"Hugo","terminos":"1"}'), ('viejo@x', now(), '{"nombre":"Fede","terminos":"0","edad":true}');
 update auth.users set banned_until = now() + interval '1 day' where email = 'bloqueado@x';
-insert into auth.users (email, email_confirmed_at, raw_user_meta_data, is_anonymous) values ('anonimo@x', now(), '{"nombre":"Gala","terminos":"1"}', true);
-select prueba.bien((select count(*) from public.perfiles) = 10, 'cada cuenta tiene su perfil');
+insert into auth.users (email, email_confirmed_at, raw_user_meta_data, is_anonymous) values ('anonimo@x', now(), '{"nombre":"Gala","terminos":"1","edad":true}', true);
+select prueba.bien((select count(*) from public.perfiles) = 11, 'cada cuenta tiene su perfil');
 select prueba.bien((select bool_and(nombre like 'lector-%' and not nombre_elegido) from public.perfiles join auth.users using (id) where email in ('repe@x', 'falso@x', 'malo@x', 'google@x')), 'un nombre repetido, reservado, no válido o ausente se deja pendiente');
 
 insert into public.documentos (id, tipo, publicado, palabras, texto, pdf) values ('sumer', 'general', true, 30000, null, 'pdf/sumer.pdf'), ('mil-lagash', 'militar', true, 5000, 'textos/mil-lagash.html', null), ('mil-borrador', 'militar', false, 10, 'textos/mil-borrador.html', null);
@@ -51,11 +51,22 @@ select prueba.soy('anonimo@x'); select prueba.bien(not public.es_registrado(), '
 
 \echo '--- Completar el registro'
 select prueba.soy('google@x');
-select prueba.no('select public.completar_registro(''ana'', ''1'')', 'no coge un nombre usado', 'nombre-no-disponible');
-select prueba.no('select public.completar_registro(''Fundador'', ''1'')', 'ni uno reservado', 'nombre-no-disponible');
-select prueba.no('select public.completar_registro(''Dana'', ''0'')', 'ni acepta términos antiguos', 'terminos-antiguos');
-select public.completar_registro('Dana', '1'); select prueba.bien(public.es_registrado(), 'con nombre y términos ya está registrada');
-select public.completar_registro('dana', '1'); select prueba.bien((select nombre = 'dana' from public.perfiles), 'puede cambiar su propio nombre');
+select prueba.no('select public.completar_registro(''ana'', ''1'', true)', 'no coge un nombre usado', 'nombre-no-disponible');
+select prueba.no('select public.completar_registro(''Fundador'', ''1'', true)', 'ni uno reservado', 'nombre-no-disponible');
+select prueba.no('select public.completar_registro(''Dana'', ''0'', true)', 'ni acepta términos antiguos', 'terminos-antiguos');
+select prueba.no('select public.completar_registro(''Aeternum'', ''1'', true)', 'ni el nombre de la web', 'nombre-no-disponible');
+select prueba.no('select public.completar_registro(''Dana'', ''1'', false)', 'sin declarar la edad no', 'edad-minima');
+select prueba.no('select public.completar_registro(''Dana'', ''1'', null)', 'ni dejándola en blanco', 'edad-minima');
+select prueba.no('select public.completar_registro(''Dana'', ''1'')', 'ni con la función antigua', 'does not exist');
+select prueba.bien((select count(*) from public.aceptaciones) = 0, 'y no queda nada apuntado');
+select public.completar_registro('Dana', '1', true); select prueba.bien(public.es_registrado(), 'con nombre y términos ya está registrada');
+select prueba.bien((select count(*) = 1 and bool_and(version = '1' and edad and en is not null) from public.aceptaciones), 'queda apuntado qué aceptó y cuándo');
+select public.completar_registro('dana', '1', false); select prueba.bien((select nombre = 'dana' from public.perfiles) and (select count(*) from public.aceptaciones) = 1, 'puede cambiar su propio nombre sin repetir nada');
+select prueba.soy('sinedad@x'); select prueba.bien(not public.es_registrado(), 'registrarse con correo sin declarar la edad no vale');
+reset role; update privado.ajustes set valor = '2' where clave = 'terminos'; set role authenticated;
+select prueba.soy('google@x'); select prueba.bien(not public.es_registrado(), 'si cambian los términos, hay que aceptarlos');
+select public.completar_registro('dana', '2', false); select prueba.bien(public.es_registrado() and (select array_agg(version order by version) from public.aceptaciones) = array['1','2'], 'al aceptarlos vuelve a entrar y se conservan las dos versiones');
+reset role; update privado.ajustes set valor = '1' where clave = 'terminos'; update public.perfiles set terminos = '1' where terminos = '2'; set role authenticated;
 
 \echo '--- Usuaria registrada'
 select prueba.soy('ana@x');
@@ -72,7 +83,8 @@ select prueba.no('select public.guardar_progreso(jsonb_build_object(''x'', repea
 select prueba.no('update public.progreso set version = 1', 'no lo escribe sin pasar por la función', 'permission denied');
 select prueba.no('update public.perfiles set nombre = ''Otra''', 'no escribe su perfil directamente', 'permission denied');
 select prueba.no('update public.perfiles set terminos_en = now()', 'ni falsea cuándo aceptó', 'permission denied');
-select prueba.bien((select count(*) from public.perfiles) = 1, 'solo ve su perfil');
+select prueba.bien((select count(*) from public.perfiles) = 1 and (select count(*) from public.aceptaciones) = 1, 'solo ve su perfil y lo que aceptó');
+select prueba.no('insert into public.aceptaciones (usuario, version, edad) select id, ''9'', true from public.perfiles', 'no apunta aceptaciones por su cuenta', 'permission denied');
 select prueba.no('select * from auth.users', 'no ve los correos', 'permission denied');
 select public.cambiar_avatar('gudea'); select prueba.bien((select avatar = 'gudea' from public.perfiles), 'cambia su retrato');
 select prueba.no('select public.cambiar_avatar(''https://malo'')', 'el retrato no puede ser un enlace', 'avatar_check');
@@ -89,7 +101,7 @@ select prueba.no('select public.eliminar_mi_cuenta()', 'con una sesión antigua 
 reset role; update auth.users set last_sign_in_at = now() where email = 'ana@x'; set role authenticated;
 select public.eliminar_mi_cuenta(); reset role;
 select prueba.bien(not exists (select from auth.users where email = 'ana@x') and (select count(*) from public.progreso) = 1, 'desaparece todo lo suyo');
-select prueba.bien((select count(*) from public.perfiles) = 9, 'y nada de los demás');
+select prueba.bien((select count(*) from public.perfiles) = 10, 'y nada de los demás');
 
 \echo '--- Repaso general'
 select prueba.bien(not exists (select from pg_class c join pg_namespace n on n.oid = c.relnamespace where n.nspname = 'public' and c.relkind = 'r' and not c.relrowsecurity), 'ninguna tabla pública sin permisos por fila');

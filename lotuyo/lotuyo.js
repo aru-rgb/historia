@@ -136,7 +136,7 @@ function pagina(h, X) {
   if (act !== "datos") return;
   $("#tycopia").onclick = () => { const a = document.createElement("a"), u = URL.createObjectURL(new Blob([JSON.stringify(Datos.copia(), null, 1)], {type: "application/json"})); a.href = u; a.download = `historia-copia-${new Date().toISOString().slice(0, 10)}.json`; a.click(); setTimeout(() => URL.revokeObjectURL(u), 2000); };
   $("#tysube").onclick = () => $("#tyarch").click();
-  $("#tyarch").onchange = async e => { const f = e.target.files[0]; if (!f) return; let ok = false; try { ok = f.size < MB && Datos.sumar(JSON.parse(await f.text())); } catch (_) {} e.target.value = ""; aviso(".ty-ok", ok ? "Copia recuperada." : "Ese archivo no es una copia de HISTORIA."); };
+  $("#tyarch").onchange = async e => { const f = e.target.files[0]; if (!f) return; let ok = false; try { ok = f.size < MB && Datos.sumar(JSON.parse(await f.text())); } catch (_) {} e.target.value = ""; aviso(".ty-ok", ok ? "Copia recuperada." : "Ese archivo no es una copia de AETERNUM."); };
   window.Cuenta.activar(app, dos);
   dos($("#tyborra"), () => { Datos.borrar(); window.Cuenta.alBorrar(); otra(); aviso(".ty-ok", "Se ha borrado todo."); });
 }

@@ -53,4 +53,4 @@ Obras y recursos usados en este documento. Las ediciones de textos antiguos y lo
 **Museos e instituciones consultados**
 
 @@148
-~ Ilustraciones: reconstrucciones generadas con inteligencia artificial para HISTORIA a partir de las fuentes citadas en cada pie. Fotografías: Wikimedia Commons, con la licencia indicada en cada una. Mapas y esquemas: dibujados para HISTORIA con datos de elevación SRTM y GEBCO y cartografía de Natural Earth.
+~ Ilustraciones: reconstrucciones generadas con inteligencia artificial para AETERNUM a partir de las fuentes citadas en cada pie. Fotografías: Wikimedia Commons, con la licencia indicada en cada una. Mapas y esquemas: dibujados para AETERNUM con datos de elevación SRTM y GEBCO y cartografía de Natural Earth.
