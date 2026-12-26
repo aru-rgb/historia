@@ -3,7 +3,7 @@
    La clave de CONFIG es la pública (publishable). La secreta no puede estar aquí nunca. */
 (function () {
 "use strict";
-const CONFIG = window.HISTORIA_CUENTA || {url: "https://faspdxxjnvfksvxngpqg.supabase.co", clave: "sb_publishable_s3leXjpjSsrbfmX1yn3rkw_MCmtucF-", google: false, correo: false};
+const CONFIG = window.HISTORIA_CUENTA || {url: "https://faspdxxjnvfksvxngpqg.supabase.co", clave: "sb_publishable_s3leXjpjSsrbfmX1yn3rkw_MCmtucF-", google: true, correo: false};
 const activa = !!(CONFIG.url && CONFIG.clave && (CONFIG.google || CONFIG.correo)), TERMINOS = "1";
 const T = s => window.i18nT ? window.i18nT(s) : s, esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const TX = {
