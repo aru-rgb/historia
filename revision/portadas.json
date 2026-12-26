@@ -1150,5 +1150,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:34:00Z",
   "kb": 119.1
+ },
+ "eco-medidas": {
+  "estado": "pendiente",
+  "titulo": "Pesos y medidas",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/eco-medidas.webp",
+  "mini": "img/portadas-enc/eco-medidas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "22136281e959b35a",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:34:29Z",
+  "kb": 54.7
  }
 }
