@@ -880,5 +880,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:26:01Z",
   "kb": 135.3
+ },
+ "gr-obras-para-todos": {
+  "estado": "pendiente",
+  "titulo": "Obras para todos",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-obras-para-todos.webp",
+  "mini": "img/portadas-enc/gr-obras-para-todos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "6cc26c6fad0b9eb0",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:26:34Z",
+  "kb": 98.3
  }
 }
