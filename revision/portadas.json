@@ -1654,5 +1654,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:50:12Z",
   "kb": 84.1
+ },
+ "cie-medicina": {
+  "estado": "pendiente",
+  "titulo": "Medicina y cirugía",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/cie-medicina.webp",
+  "mini": "img/portadas-enc/cie-medicina-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "c58bafb45e701453",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:50:43Z",
+  "kb": 96.5
  }
 }

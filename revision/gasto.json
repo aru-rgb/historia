@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 15.0618,
-   "imagenes": 236
+   "usd": 15.116,
+   "imagenes": 237
   }
  },
  "historial": [
@@ -5036,6 +5036,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2066
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:50:43Z",
+   "perfil": "portadas",
+   "id": "cie-medicina",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 308,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 308
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2064
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
