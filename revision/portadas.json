@@ -1636,5 +1636,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:49:43Z",
   "kb": 93.0
+ },
+ "gr-cuidar-y-conocer-la-vida": {
+  "estado": "pendiente",
+  "titulo": "Cuidar y conocer la vida",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-cuidar-y-conocer-la-vida.webp",
+  "mini": "img/portadas-enc/gr-cuidar-y-conocer-la-vida-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "1951f9dbfc4396af",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:50:12Z",
+  "kb": 84.1
  }
 }
