@@ -1,4 +1,4 @@
--- AETERNUM · borra a los 30 días los registros sin terminar (decisión de Adrià, 26-12-2026). SIN APLICAR en el proyecto real.
+-- AETERNUM · borra a los 30 días los registros sin terminar (decisión de Adrià, 26-12-2026). Aplicada el 26-12-2026.
 -- Sin terminar: nunca aceptó los términos o nunca confirmó el correo. Quien aceptó una versión anterior no entra aquí.
 -- Las cuentas sin uso (aviso y borrado a los 24 meses) no se borran solas: antes hay que poder enviar el aviso por correo.
 begin;

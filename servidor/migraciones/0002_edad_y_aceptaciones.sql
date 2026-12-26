@@ -1,4 +1,4 @@
--- AETERNUM · edad mínima declarada e historial de lo aceptado. SIN APLICAR en el proyecto real: espera la aprobación de Adrià.
+-- AETERNUM · edad mínima declarada e historial de lo aceptado. Aplicada el 26-12-2026.
 -- Hay que aplicarla antes de abrir el registro: la ventana ya manda la edad y la función antigua desaparece.
 begin;
 
