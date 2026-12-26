@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 10.7231,
-   "imagenes": 156
+   "usd": 10.7773,
+   "imagenes": 157
   }
  },
  "historial": [
@@ -3276,6 +3276,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2072
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T02:14:04Z",
+   "perfil": "portadas",
+   "id": "ideologias",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 311,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 311
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2067
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",

@@ -232,5 +232,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:13:39Z",
   "kb": 89.4
+ },
+ "ideologias": {
+  "estado": "pendiente",
+  "titulo": "Ideologías políticas",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/ideologias.webp",
+  "mini": "img/portadas-enc/ideologias-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "5cf3ec3b60c02d1f",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T02:14:04Z",
+  "kb": 40.5
  }
 }
