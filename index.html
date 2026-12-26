@@ -2546,7 +2546,7 @@ async function doc(id){
   let anc=null;[id,anc]=id.split("@");const it=byId[id];if(!it)return home();
   const C=CATS[it.c],e=D.epochs[it.e];
   const rel=D.items.filter(x=>x.e===it.e&&x.id!==id&&x.c!==it.c).slice(0,6).concat(D.items.filter(x=>x.e===it.e&&x.id!==id&&x.c===it.c).slice(0,3));
-  app.innerHTML=`<div class="doc" style="--cc:${C.c};--cd:${C.d}"><div class="side"><div class="cover"><div><div><div class="lab">HISTORIA</div><div style="font-size:12px;color:#fff;opacity:.8;margin-top:6px">${C.n.toUpperCase()}</div></div><div class="chip" id="cvchip" style="background:${C.c};width:64px;height:64px">${icon(it.c,34)}</div><div><h1>${esc(it.t)}</h1><div class="ln"></div></div><div><div class="lab">${esc(e.n.toUpperCase())}</div><div style="font-size:13px;color:#fff;opacity:.8;margin-top:4px">${it.f?esc(it.f):"Época: "+esc(e.d)}</div></div></div></div><nav class="toc" id="toc" hidden aria-label="Índice"></nav></div>
+  app.innerHTML=`<div class="doc" style="--cc:${C.c};--cd:${C.d}"><div class="side"><div class="cover"><div><div><div class="lab">HISTORIA</div><div style="font-size:12px;color:#fff;opacity:.8;margin-top:6px">${C.n.toUpperCase()}</div></div><div><h1>${esc(it.t)}</h1><div class="ln"></div></div><div><div class="lab">${esc(e.n.toUpperCase())}</div><div style="font-size:13px;color:#fff;opacity:.8;margin-top:4px">${it.f?esc(it.f):"Época: "+esc(e.d)}</div></div></div></div><nav class="toc" id="toc" hidden aria-label="Índice"></nav></div>
   <article class="page"><div class="hd"><span>${esc(it.t)}</span><span>${esc(e.n)} · ${C.n}</span></div><div class="bd" id="body"><p style="color:#6B655A">Cargando…</p></div></article></div>
   <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><a class="btn ghost" href="#epoca-${it.e+1}">← Volver a ${esc(e.n)}</a><button class="btn ghost docfav${favGet().has(it.id)?" on":""}" data-docfav="${it.id}">${STAR}${favGet().has(it.id)?"En favoritos":"Añadir a favoritos"}</button><button class="btn ghost" data-colec="${it.id}">Guardar en una colección</button><button class="btn" id="pdf" hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Descargar PDF</span></button></div>
   <div id="docrel"></div>`;
@@ -2561,8 +2561,6 @@ async function doc(id){
   }
 }
 function smart(body){
-  const es=body.querySelector("[data-escudo]");const ch=document.getElementById("cvchip");
-  if(es&&ch){es.removeAttribute("hidden");ch.replaceWith(es)}
   const pt=body.querySelector("[data-portada]"),fr=document.querySelector(".cover>div");if(pt&&fr){pt.removeAttribute("hidden");fr.prepend(pt);fr.parentElement.classList.add("ill")}
   const hs=[...body.querySelectorAll("h2")];const toc=document.getElementById("toc");if(hs.length<3||!toc)return;
   let h='<div class="tt">Índice</div><div class="pb"><i id="tocbar"></i></div>',last=null;
