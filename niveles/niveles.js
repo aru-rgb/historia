@@ -15,10 +15,10 @@ const CATEG = {bronce: ["Bronce", "#D9935A"], plata: ["Plata", "#C3CCDA"], oro: 
 const RANGOS = Object.entries({
   bronce: [["Plebeyo", 0], ["Campesino", 50], ["Aprendiz", 100], ["Ciudadano", 200], ["Artesano", 300], ["Escriba", 450], ["Mercader", 600], ["Navegante", 800], ["Explorador", 1000], ["Patricio", 1250]],
   plata: [["Escudero", 1500], ["Guerrero", 1800], ["Legionario", 2200], ["Hoplita", 2700], ["Caballero", 3300], ["Centurión", 4000], ["Tribuno", 4800], ["Legado", 5700], ["Estratego", 6700], ["Mariscal", 8000]],
-  oro: [["Hidalgo", 9500], ["Señor feudal", 11000], ["Barón", 13000], ["Vizconde", 15000], ["Conde", 17500], ["Marqués", 20000], ["Duque", 23000], ["Archiduque", 26000], ["Gran Duque", 29500], ["Príncipe", 33000]],
-  esmeralda: [["Magistrado", 37000], ["Arconte", 41500], ["Pretor", 46500], ["Senador", 52000], ["Censor", 58000], ["Cónsul", 64500], ["Procónsul", 71500], ["Sátrapa", 79000], ["Visir", 87000], ["Gran Visir", 96000]],
-  rubi: [["Rajá", 106000], ["Sultán", 118000], ["Kan", 131000], ["Faraón", 145000], ["Monarca", 160000], ["Gran Kan", 176000]],
-  diamante: [["Rey de Reyes", 200000], ["Emperador", 230000], ["César", 265000], ["Augusto", 300000]]
+  oro: [["Hidalgo", 10000], ["Señor feudal", 12500], ["Barón", 15000], ["Vizconde", 18000], ["Conde", 22000], ["Marqués", 26500], ["Duque", 31500], ["Archiduque", 37000], ["Gran Duque", 43000], ["Príncipe", 50000]],
+  esmeralda: [["Magistrado", 58000], ["Arconte", 67000], ["Pretor", 77000], ["Senador", 88000], ["Censor", 100000], ["Cónsul", 115000], ["Procónsul", 132000], ["Sátrapa", 150000], ["Visir", 170000], ["Gran Visir", 192000]],
+  rubi: [["Rajá", 220000], ["Sultán", 250000], ["Kan", 285000], ["Faraón", 325000], ["Monarca", 370000], ["Gran Kan", 420000]],
+  diamante: [["Rey de Reyes", 500000], ["Emperador", 625000], ["César", 800000], ["Augusto", 1000000]]
 }).flatMap(([cat, L]) => L.map(([nombre, xp]) => ({nombre, cat, xp}))).map((r, i) => ({nivel: i + 1, ...r}));
 const XP = {general: 25, especializado: 35, civilizacion: 500, perfecta: 25, minPerfecta: 10,
   dif: {1: [2, -1], 2: [5, -3], 3: [10, -5]}, campana: {teniente: [50, 13], capitan: [100, 25], coronel: [200, 50], general: [400, 100]}};
