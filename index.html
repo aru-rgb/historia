@@ -159,7 +159,10 @@ h2.sec{font-size:clamp(28px,3.4vw,38px);margin:48px 0 18px}
 .etbar{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:16px}.etbar .legend{margin:0}.etsub{font-size:14px;color:var(--soft)}
 .ecard{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:5px;min-height:104px;box-sizing:border-box;padding:18px 32px 16px 18px;border-radius:12px;overflow:hidden;background:radial-gradient(130% 130% at 15% 0%,color-mix(in srgb,var(--c) 46%,#0B121B),color-mix(in srgb,var(--c) 17%,#0B121B) 75%);color:#fff;text-decoration:none;font:600 16.5px/1.22 Outfit,sans-serif}.ecard::after{inset:5px;border-width:1.5px;border-radius:8px}
 .ecard:hover{color:#fff}
-@media(hover:hover) and (prefers-reduced-motion:no-preference){.ecard,.ezban{transition:transform .25s cubic-bezier(.2,.8,.3,1),box-shadow .25s}.ecard:hover{transform:scale(1.06);z-index:2;box-shadow:0 14px 30px rgba(0,0,0,.5)}a.ezban:hover{transform:scale(1.012);box-shadow:0 18px 40px rgba(0,0,0,.5)}}
+/* Con el ratón encima, la ficha crece un poco y se ilumina. Sin animaciones en el sistema, el cambio es igual pero al instante. */
+.ecard::before{content:"";position:absolute;inset:0;background:radial-gradient(120% 130% at 20% 0%,color-mix(in srgb,var(--c) 82%,#fff),var(--c) 35%,color-mix(in srgb,var(--c) 62%,#0B121B));opacity:0;transition:opacity .2s}.ecard>*{position:relative}.ecard .st{position:absolute}
+@media(hover:hover){.ecard:hover::before{opacity:.8}.ecard:hover small{color:#FFF1C9}.ecard:hover{transform:scale(1.06);z-index:2;box-shadow:0 0 0 1px color-mix(in srgb,var(--c) 70%,#fff),0 0 26px color-mix(in srgb,var(--c) 65%,transparent),0 14px 30px rgba(0,0,0,.5)}a.ezban:hover{transform:scale(1.012);box-shadow:0 18px 40px rgba(0,0,0,.5)}}
+@media(prefers-reduced-motion:no-preference){.ecard,.ezban{transition:transform .2s cubic-bezier(.2,.8,.3,1),box-shadow .2s}}
 .ecard.pub{background:linear-gradient(transparent 30%,rgba(11,18,27,.45)),radial-gradient(130% 130% at 15% 0%,color-mix(in srgb,var(--c) 80%,#0B121B),color-mix(in srgb,var(--c) 46%,#0B121B) 80%)}
 .ecard small{font:500 13px Inter,sans-serif;color:#d8d2c4}.ecard.pub small{color:#FFE09A}.ecard .st{position:absolute;top:14px;right:14px;margin:0}
 .ecards .empty{color:var(--mute)}
