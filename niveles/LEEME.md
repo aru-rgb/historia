@@ -27,3 +27,7 @@ El 51 (Imperator Supremus, exclusivo del fundador) no se sube a este repositorio
 
 400 palabras por minuto y 90 %; 7 días entre aciertos repetidos; Experto cuenta como Difícil; dejar una partida cuenta lo respondido; una etapa de campaña sin fallos no es «partida perfecta».
 El rango 50 pide 1.000.000 (Adrià, 26-12-2026); el reparto de los demás no está confirmado.
+
+## La subida al Olimpo
+
+`olimpo.js` y `olimpo.css` dibujan la escalera de los rangos, un escalón por rango, en el Resumen y en «Nivel y rangos» de «Lo tuyo». Todo es HTML, CSS y SVG propios. La cámara sigue el desplazamiento horizontal. La primera vez de cada visita se sube desde abajo hasta el escalón propio; sin animación si el dispositivo o la persona lo piden. Los rangos salen de `RANGOS`: al cambiar uno, la escalera cambia sola. El escalón 51 solo existe para Imperator Supremus; para los demás, la cima es el templo.

@@ -38,7 +38,7 @@ const di = (ok, t) => { console.log((ok ? "  bien  " : "  FALLA ") + t); if (!ok
   await p.keyboard.press("Escape"); di(await p.evaluate(() => document.activeElement.hasAttribute("data-colec")), "al cerrar vuelve al botón");
   await p.click("[data-docfav]");
   await ir(p, "#lotuyo"); di((await p.locator(".ty-n b").allInnerTexts()).slice(0, 4).join() === "1,0,1,2", "el resumen cuenta bien"); await foto(p, "resumen");
-  di(await p.locator(".nav .nddp a.on").count() === 1, "el menú marca «Tu espacio»");
+  di(await p.locator("#acb.on").count() === 1 && await p.locator(".cu .nddp").count() === 0, "el botón marca «Lo tuyo» y no despliega nada");
   await ir(p, "#lotuyo/historial"); di(/Llegaste al final/.test(await tx(p, "#app")), "historial"); await foto(p, "historial");
   await ir(p, "#lotuyo/progreso"); await p.waitForSelector("#tyciv a"); di(/0 \/ \d+ · 0 %/.test(await tx(p, "#app")), "progreso de Sumeria: llegar al final sin leer no cuenta"); await foto(p, "progreso");
   await ir(p, "#lotuyo/colecciones"); await foto(p, "colecciones"); await p.locator(".ty-c a").first().click(); await p.waitForSelector("#tynombre");

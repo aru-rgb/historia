@@ -83,16 +83,13 @@ const enviar = v => hacer(async () => {
 });
 // lo que falta para poder usar la cuenta: terminar el registro o aceptar unos términos nuevos
 function falta() { if (yo.cambio) return ver("cambio"); ver("completar"); if (yo.nombre) $("#acn").value = yo.nombre; }
-// un solo botón para la cuenta y «Lo tuyo» (en index.html): sin sesión abre la entrada; con sesión lleva tu nombre y despliega lo tuyo
+// un solo botón para la cuenta y «Lo tuyo» (en index.html): sin sesión abre la entrada; con sesión lleva tu nombre y va directo a «Lo tuyo»
 function boton() {
-  const b = document.getElementById("acb"), panel = b.parentNode.querySelector(".nddp"), dentro = yo && !yo.falta;
-  b.onclick = dentro ? null : () => { if (yo) return falta(); ver("entrar"); destino = /^#lotuyo/.test(location.hash) ? "" : "#lotuyo"; };
-  if (dentro) delete b.dataset.solo; else { b.dataset.solo = 1; b.parentNode.classList.remove("open"); }
-  b.setAttribute("aria-haspopup", dentro ? "true" : "dialog"); if (dentro) b.setAttribute("aria-expanded", b.parentNode.classList.contains("open")); else b.removeAttribute("aria-expanded");
+  const b = document.getElementById("acb"), dentro = yo && !yo.falta;
+  b.onclick = dentro ? null : x => { x.preventDefault(); if (yo) return falta(); ver("entrar"); destino = /^#lotuyo/.test(location.hash) ? "" : "#lotuyo"; };
+  if (dentro) b.removeAttribute("aria-haspopup"); else b.setAttribute("aria-haspopup", "dialog");
   const t = yo && yo.nombre || T(yo ? "Tu cuenta" : "Entrar"), e = b.querySelector("span"); e.toggleAttribute("data-noi18n", !!(yo && yo.nombre)); e.textContent = t; b.setAttribute("aria-label", t); b.title = t;      // en el móvil solo cabe el icono
-  let s = panel.querySelector("[data-fin]");
-  if (!s) { s = document.createElement("button"); s.type = "button"; s.dataset.fin = ""; s.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4H5v16h9M10 12h11M17 8l4 4-4 4"/></svg><span>Cerrar sesión</span>'; s.onclick = () => ver("salir"); panel.append(s); }
-  s.hidden = !dentro;
+  window.LoTuyo.alEntrar();
 }
 window.Acceso = {
   iniciar(servicio) { S = servicio; S.alCambiar(u => {

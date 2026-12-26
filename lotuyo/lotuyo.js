@@ -76,7 +76,25 @@ function ventana(doc) {
 document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-colec]"); if (b) { origen = b; ventana(b.dataset.colec); } });
 
 /* ---------- Página ---------- */
-const SEC = [["", "Resumen"], ["nivel", "Nivel y rangos"], ["objetivos", "Objetivos"], ["logros", "Logros"], ["historial", "Historial"], ["colecciones", "Colecciones"], ["progreso", "Mi progreso"], ["datos", "Tus datos"]];
+// clave, nombre y dibujo de cada apartado; «#favoritos» es una página aparte
+const SEC = [
+  ["", "Resumen", '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10M10 20v-6h4v6"/>'],
+  ["nivel", "Nivel y rangos", '<path d="M3 21h5v-5h5v-5h5V6h3"/><path d="M4 9l5-5M9 8V4H5"/>'],
+  ["objetivos", "Objetivos", '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>'],
+  ["logros", "Logros", '<path d="M8 4h8v6a4 4 0 0 1-8 0zM8 5H4c0 4 1.5 5.5 4 6M16 5h4c0 4-1.5 5.5-4 6M12 14v4M8 21h8M9.5 18h5"/>'],
+  ["#favoritos", "Favoritos", '<path d="M12 2.8l2.8 5.8 6.4.9-4.6 4.5 1.1 6.3L12 17.3l-5.7 3 1.1-6.3L2.8 9.5l6.4-.9z"/>'],
+  ["historial", "Historial", '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/>'],
+  ["colecciones", "Colecciones", '<path d="M4 4h4v16H4zM10 4h4v16h-4zM16.5 5l3.5-.8L23 19l-3.5.8z"/>'],
+  ["progreso", "Mi progreso", '<path d="M4 20V11M10 20V4M16 20v-7M22 20H2"/>'],
+  ["datos", "Tus datos", '<path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/>'],
+];
+// con la sesión abierta, arriba van el nombre y «Cerrar sesión»; sin ella, «Entrar»
+function quien() {
+  const u = window.Acceso && window.Acceso.usuario(), dentro = u && !u.falta, abierta = window.Cuenta.activa;
+  return `<h1${dentro ? " data-noi18n" : ""}>${dentro ? e2(u.nombre) : "Lo tuyo"}</h1>${abierta ? `<button type="button" data-quien="${dentro ? "salir" : "entrar"}">${dentro ? "Cerrar sesión" : "Entrar"}</button>` : ""}`;
+}
+document.addEventListener("click", e => { const b = e.target.closest && e.target.closest("[data-quien]"); if (b && window.Acceso) b.dataset.quien === "salir" ? window.Acceso.salir() : window.Acceso.abrir("entrar"); });
+const cabecera = act => `<header class="ty-p"><div class="ty-q">${quien()}</div>${window.Niveles.tarjeta()}<nav class="ty-t" aria-label="Lo tuyo">${SEC.map(([k, t, d]) => `<a href="${k[0] === "#" ? k : "#lotuyo" + (k ? "/" + k : "")}"${k === act ? ' class="on" aria-current="page"' : ""}><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg><span>${t}</span></a>`).join("")}</nav></header>`;
 function pagina(h, X) {
   const {app, esc, byId, CATS, D} = X, [, sec = "", sub = ""] = h.split("/"), act = SEC.some(s => s[0] === sec) ? sec : "";
   const H = Datos.leer("historial"), leidos = Object.entries(H).filter(([id, m]) => byId[id] && esObj(m)).sort((a, b) => b[1].t - a[1].t), fin = new Set(leidos.filter(x => x[1].fin).map(x => x[0])), leido = window.Niveles.leidos(), nLeidos = D.items.filter(x => leido(x.id)).length;
@@ -89,7 +107,7 @@ function pagina(h, X) {
     ""() {
       const F = Datos.leer("favoritos").filter(id => byId[id]), C = Col.todas(), J = Datos.leer("juego");
       const casillas = [[leidos.length, "Documentos empezados", "#lotuyo/historial"], [nLeidos, "Documentos leídos", "#lotuyo/historial"], [F.length, "Favoritos", "#favoritos"], [C.length, "Colecciones", "#lotuyo/colecciones"], [J.p || 0, "Partidas jugadas", "#juegos"], [J.tot || 0, "Puntos en los juegos", "#juegos"]];
-      return `${window.Niveles.tarjeta(true)}<div class="ty-n">${casillas.map(([v, t, a]) => `<a href="${a}"><b data-noi18n>${n(v)}</b><span>${t}</span></a>`).join("")}</div>
+      return `${window.Olimpo.html()}<div class="ty-n">${casillas.map(([v, t, a]) => `<a href="${a}"><b data-noi18n>${n(v)}</b><span>${t}</span></a>`).join("")}</div>
       ${window.Logros.resumen()}${window.Lector.seguir(byId, CATS, esc) || (leidos.length ? "" : nada('Empieza a leer un documento y aquí verás por dónde vas. <a href="#doc-sumer">Leer la civilización sumeria →</a>'))}
       ${F.length ? `<h2 class="ty-h">Últimos favoritos</h2><div class="bres">${F.slice(-4).reverse().map(id => fila(id)).join("")}</div>${F.length > 4 ? `<p><a class="ty-m" href="#favoritos">Ver todos los favoritos →</a></p>` : ""}` : ""}`;
     },
@@ -118,7 +136,7 @@ function pagina(h, X) {
       <div class="ty-b"><h2 class="ty-h">Borrar todo</h2><p>Elimina de este navegador el historial, los favoritos, las colecciones, las campañas, los récords de los juegos, el nivel, la experiencia, los logros y los objetivos de la semana. No se puede deshacer.</p><button class="btn ghost ty-r" id="tyborra" data-dos="¿Seguro? Borrar todo">Borrar todo lo mío</button></div><p class="ty-ok" role="status"></p>`;
     },
   };
-  app.innerHTML = `<section class="bsq ty"><h1 class="sec">Lo tuyo</h1><div class="ty-t" role="navigation" aria-label="Lo tuyo">${SEC.map(([k, t]) => `<a href="#lotuyo${k ? "/" + k : ""}"${k === act ? ' class="on" aria-current="page"' : ""}>${t}</a>`).join("")}</div>${V[act]()}</section>`;
+  app.innerHTML = `<section class="bsq ty">${cabecera(act)}${V[act]()}</section>`;
   const otra = () => pagina(h, X), $ = s => app.querySelector(s), aviso = (s, t) => { const p = $(s); if (p) p.textContent = T(t); };
   // lo que no se puede deshacer pide un segundo clic en el mismo botón
   const dos = (b, f) => { if (!b) return; const t = b.textContent; let r = 0; b.onclick = () => { if (b.dataset.va) return f(); b.dataset.va = 1; b.textContent = T(b.dataset.dos); r = setTimeout(() => { delete b.dataset.va; b.textContent = t; }, 5000); }; };
@@ -130,6 +148,7 @@ function pagina(h, X) {
   const civ = $("#tyciv"); if (civ) window.Niveles.civs().then(lista => { civ.innerHTML = D.items.filter(x => x.c === "civ" && x.s === 2).map(x => { const L = window.Niveles.docsDe(x, lista, byId), v = L.filter(leido).length, p = Math.floor(v * 100 / L.length);
     return `<a href="#doc-${x.id}" style="--c:${CATS.civ.c}"><b>${esc(x.t)}</b><span><span data-noi18n>${v} / ${L.length} · ${p} %</span></span><div class="bar"><i style="width:${p}%;background:${CATS.civ.c}"></i></div>${lista[x.id] ? '<span><span>Al completarla:</span> <span data-noi18n>+500 XP</span></span>' : ""}</a>`; }).join(""); });
   if (act === "nivel") window.Niveles.activar(app);
+  if (act === "" || act === "nivel") window.Olimpo.activar(app);
   if (act === "" || act === "objetivos" || act === "logros") window.Logros.activar(app, otra);
   dos($("#tyfuera"), () => { Col.quitar(sub); location.hash = "#lotuyo/colecciones"; });
   app.querySelectorAll("[data-fuera]").forEach(b => { b.onclick = () => { Col.alternar(sub, b.dataset.fuera); otra(); }; });
@@ -140,5 +159,5 @@ function pagina(h, X) {
   window.Cuenta.activar(app, dos);
   dos($("#tyborra"), () => { Datos.borrar(); window.Cuenta.alBorrar(); otra(); aviso(".ty-ok", "Se ha borrado todo."); });
 }
-window.LoTuyo = {pagina, Datos, Colecciones: Col};
+window.LoTuyo = {pagina, Datos, Colecciones: Col, alEntrar() { const q = document.querySelector(".ty-q"); if (q) q.innerHTML = quien(); }};
 })();

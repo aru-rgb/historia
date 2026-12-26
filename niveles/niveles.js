@@ -203,9 +203,9 @@ function avance(xp) {
   return {r, s, barra: `<div class="nv-b" role="progressbar" aria-label="${s ? "Progreso hacia el siguiente rango" : "Rango máximo alcanzado"}" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.floor(p)}"><i style="width:${p}%"></i></div>`,
     texto: s ? `<span>Faltan</span> <b data-noi18n>${n(s.xp - xp)} XP</b> <span>para el siguiente rango:</span> <b>${s.nombre}</b>` : "<span>Has alcanzado el rango más alto.</span>"};
 }
-function tarjeta(enlace) {
+function tarjeta() {
   const {xp} = Datos.leer(), {r, barra, texto} = avance(xp);
-  return `<div class="nv-t" style="--k:${col(r)}">${escudo(r.nivel, 150)}<div><p class="nv-k"><span>Nivel</span> <span data-noi18n>${r.nivel}</span> · <span>${deCat(r)[0]}</span></p><h2>${r.nombre}</h2><p class="nv-x"><b data-noi18n>${puntos(xp)} XP</b></p>${barra}<p class="nv-f">${texto}</p>${enlace ? '<a class="ty-m" href="#lotuyo/nivel">Ver los rangos y cómo se gana experiencia →</a>' : ""}</div></div>`;
+  return `<div class="nv-t" style="--k:${col(r)}">${escudo(r.nivel, 128)}<div><p class="nv-k"><span>Nivel</span> <span data-noi18n>${r.nivel}</span> · <span>${deCat(r)[0]}</span></p><h2>${r.nombre}</h2><p class="nv-x"><b data-noi18n>${puntos(xp)} XP</b></p>${barra}<p class="nv-f">${texto}</p></div></div>`;
 }
 /* resultado de una partida o etapa: lo ganado, por qué, y el escudo actual */
 function resultado(x) {
@@ -247,9 +247,9 @@ function pagina(byId) {
   const d = Datos.leer(), r = FUND || nivelDe(d.xp), idioma = document.documentElement.lang || "es";
   const fila = (t, v) => `<tr><th scope="row">${t}</th>${v}</tr>`, uno = v => `<td colspan="2" data-noi18n>${v}</td>`;
   const que = m => m[3] === "doc" || m[3] === "civ" ? byId[m[4]] ? `<a href="#doc-${m[4]}">${esc(byId[m[4]].t)}</a>` : "" : m[3] === "juego" ? "<span>¿Quién es?</span>" : m[3] === "semana" ? `<span>${esc(m[4])}</span>` : `<span data-noi18n>${esc(m[4])}</span>`;
-  return `${tarjeta(false)}
-  <h2 class="ty-h">Los rangos</h2><p class="bsub">Es una clasificación simbólica inspirada en distintas civilizaciones, no una equivalencia real entre cargos. Los escudos son diseños originales de AETERNUM.</p>
-  ${Object.entries(CATEG).map(([k, [nom, c]]) => `<section class="nv-c" style="--k:${c};--n:${{rubi: 6, diamante: 4}[k] || 5}"><h3>${nom}</h3><ul>${RANGOS.filter(x => x.cat === k).map(x => { const si = x.nivel <= r.nivel; return `<li class="${si ? "si" : "no"}${x === r ? " ac" : ""}"${x === r ? ' aria-current="true"' : ""}>${escudo(x.nivel, 112)}<small><span>Nivel</span> <span data-noi18n>${x.nivel}</span></small><b>${x.nombre}</b><span data-noi18n>${n(x.xp)} XP</span><em>${x === r ? "Tu rango" : si ? "Conseguido" : "Pendiente"}</em></li>`; }).join("")}</ul></section>`).join("")}${FUND ? `<section class="nv-c" style="--k:${SUPREMO[1]}"><h3>${SUPREMO[0]}</h3><ul><li class="si ac" aria-current="true">${escudo(SUP, 112)}<small><span>Nivel</span> <span data-noi18n>${SUP}</span></small><b data-noi18n>${FUND.nombre}</b><span data-noi18n>∞ XP</span><em>Tu rango</em></li></ul></section>` : ""}
+  return `${window.Olimpo.html()}
+  <details class="nv-todos"><summary>Ver todos los rangos en una lista</summary><p class="bsub">Es una clasificación simbólica inspirada en distintas civilizaciones, no una equivalencia real entre cargos. Los escudos son diseños originales de AETERNUM.</p>
+  ${Object.entries(CATEG).map(([k, [nom, c]]) => `<section class="nv-c" style="--k:${c};--n:${{rubi: 6, diamante: 4}[k] || 5}"><h3>${nom}</h3><ul>${RANGOS.filter(x => x.cat === k).map(x => { const si = x.nivel <= r.nivel; return `<li class="${si ? "si" : "no"}${x === r ? " ac" : ""}"${x === r ? ' aria-current="true"' : ""}>${escudo(x.nivel, 112)}<small><span>Nivel</span> <span data-noi18n>${x.nivel}</span></small><b>${x.nombre}</b><span data-noi18n>${n(x.xp)} XP</span><em>${x === r ? "Tu rango" : si ? "Conseguido" : "Pendiente"}</em></li>`; }).join("")}</ul></section>`).join("")}${FUND ? `<section class="nv-c" style="--k:${SUPREMO[1]}"><h3>${SUPREMO[0]}</h3><ul><li class="si ac" aria-current="true">${escudo(SUP, 112)}<small><span>Nivel</span> <span data-noi18n>${SUP}</span></small><b data-noi18n>${FUND.nombre}</b><span data-noi18n>∞ XP</span><em>Tu rango</em></li></ul></section>` : ""}</details>
   <h2 class="ty-h">Cómo se gana experiencia</h2><div class="nv-g"><table><caption>Lectura</caption><tbody>${fila("Leer un documento entero", uno(`+${XP.general} XP`))}${fila("Leer un documento de una enciclopedia especializada", uno(`+${XP.especializado} XP`))}${fila("Leer todos los documentos de una civilización", uno(`+${XP.civilizacion} XP`))}</tbody></table>
   <table><caption>Preguntas</caption><thead><tr><th scope="col">Dificultad</th><th scope="col">Acierto</th><th scope="col">Error</th></tr></thead><tbody>${[["Fácil", 1], ["Normal", 2], ["Difícil", 3]].map(([t, k]) => fila(t, XP.dif[k].map(v => `<td data-noi18n>${signo(v)} XP</td>`).join(""))).join("")}${fila("Partida perfecta", uno(`+${XP.perfecta} XP`))}</tbody></table>
   <table><caption>Campañas</caption><thead><tr><th scope="col">Categoría</th><th scope="col">Ganarla</th><th scope="col">Sin retiradas</th></tr></thead><tbody>${Object.entries(XP.campana).map(([k, [a, b]]) => fila(window.Campana.CATEGORIAS[k].n, `<td data-noi18n>+${a} XP</td><td data-noi18n>+${a + b} XP</td>`)).join("")}</tbody></table>
@@ -263,5 +263,6 @@ function activar(app) { const c = app.querySelector("#nvan"); if (c) c.onchange 
 
 const listo = () => { cerrarSueltas(); setTimeout(ascenso, 1500); };
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", listo); else listo();
-window.Niveles = {fundador, RANGOS, XP, Datos, Lecturas, nivelDe, limpiar, unir, limpiarLect, unirLect, partida, etapa, campana, lectura, leidos, civs, docsDe, aplicar, aviso, tarjeta, resultado, premioCampana, pagina, activar, bloques};
+window.Niveles = {fundador, RANGOS, XP, Datos, Lecturas, nivelDe, limpiar, unir, limpiarLect, unirLect, partida, etapa, campana, lectura, leidos, civs, docsDe, aplicar, aviso, tarjeta, resultado, premioCampana, pagina, activar, bloques,
+  piezas: {CATEG, deCat, escudo, avance, n, quieto, fund: () => FUND}};
 })();
