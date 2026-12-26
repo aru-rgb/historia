@@ -70,5 +70,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:09:02Z",
   "kb": 56.5
+ },
+ "batallas": {
+  "estado": "pendiente",
+  "titulo": "Batallas y guerras",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/batallas.webp",
+  "mini": "img/portadas-enc/batallas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "7f6b273d0ef1584d",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T02:09:32Z",
+  "kb": 70.2
  }
 }

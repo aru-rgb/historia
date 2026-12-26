@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 10.2346,
-   "imagenes": 147
+   "usd": 10.2888,
+   "imagenes": 148
   }
  },
  "historial": [
@@ -3078,6 +3078,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2074
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T02:09:32Z",
+   "perfil": "portadas",
+   "id": "batallas",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 311,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 311
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2067
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
