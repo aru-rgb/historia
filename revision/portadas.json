@@ -286,5 +286,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T02:15:09Z",
   "kb": 60.8
+ },
+ "logistica": {
+  "estado": "pendiente",
+  "titulo": "Logística militar",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/logistica.webp",
+  "mini": "img/portadas-enc/logistica-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "2fa79c9dd144be52",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:15:41Z",
+  "kb": 114.5
  }
 }
