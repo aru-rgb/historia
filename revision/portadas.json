@@ -1816,5 +1816,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:54:52Z",
   "kb": 90.3
+ },
+ "gr-como-se-vivia": {
+  "estado": "pendiente",
+  "titulo": "Cómo se vivía",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-como-se-vivia.webp",
+  "mini": "img/portadas-enc/gr-como-se-vivia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "6d24082e6a4ad52a",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:55:19Z",
+  "kb": 76.7
  }
 }
