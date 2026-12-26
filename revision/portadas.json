@@ -1834,5 +1834,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:55:19Z",
   "kb": 76.7
+ },
+ "soc-familia": {
+  "estado": "pendiente",
+  "titulo": "Familia e infancia",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/soc-familia.webp",
+  "mini": "img/portadas-enc/soc-familia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "b40f5590e128f785",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:55:50Z",
+  "kb": 105.2
  }
 }
