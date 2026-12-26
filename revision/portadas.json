@@ -466,5 +466,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T02:22:53Z",
   "kb": 89.1
+ },
+ "unidades": {
+  "estado": "pendiente",
+  "titulo": "Unidades y órdenes militares",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/unidades.webp",
+  "mini": "img/portadas-enc/unidades-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "30c28d4f236f467d",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:23:24Z",
+  "kb": 57.8
  }
 }
