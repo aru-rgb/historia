@@ -1294,5 +1294,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:38:08Z",
   "kb": 132.7
+ },
+ "rel-dioses": {
+  "estado": "pendiente",
+  "titulo": "Dioses y panteones",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/rel-dioses.webp",
+  "mini": "img/portadas-enc/rel-dioses-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "12b7c35c0f51c4c8",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T03:38:41Z",
+  "kb": 75.3
  }
 }
