@@ -644,25 +644,22 @@ a.encc:hover,a.encc:focus-visible{transform:translateY(-4px);border-color:var(--
 .jgstage{padding-bottom:30px}.jgstage .jg-hub{padding:18px 0 10px}.jgstage .jg-hub h1{font:700 26px Outfit,sans-serif;margin:2px 0 4px}.jgstage .jg-hub p{font-size:13px;max-width:900px;color:var(--soft)}.jgstage .jg-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin:14px 0 10px}.jgstage .jg-hd{padding-top:18px}
 /* Militar y Política (#militar, #politica), 2026-12-22. .mlhd, .mlbar y .mlstage también los usa Árboles */
 .mlback{display:inline-block;margin-bottom:6px;font:600 14px Outfit,sans-serif;color:var(--gold);text-decoration:none}.mlback:hover{text-decoration:underline}
-/* Barra de temas (2026-12-26): enciclopedia, grupos y temas arriba, siempre a mano; debajo, las fichas sin imagen, como las portadas */
-.ebar{position:sticky;top:0;z-index:4;margin:0 -16px 24px;padding:14px 16px 0;background:#0B121B;border-bottom:1px solid rgba(245,196,81,.3);transition:top .25s}
-.ebfila{display:flex;align-items:center;gap:12px 24px}
-.ebsw{display:grid;grid-template-columns:1fr 1fr;flex:none;padding:4px;border:1px solid rgba(245,196,81,.4);border-radius:12px;background:#0E1726}
-.ebsw a{padding:8px 20px;border-radius:8px;text-align:center;font:600 16px/1.3 Outfit,sans-serif;color:var(--ink);text-decoration:none}.ebsw a:hover{color:var(--gold)}.ebsw a.on{background:#F5C451;color:#0E1726}
-.ebtab{display:flex;flex:1;min-width:0;gap:4px}.ebtab button{padding:11px 13px;border:0;border-bottom:3px solid transparent;background:none;color:var(--ink);font:600 17px/1.25 Outfit,sans-serif;cursor:pointer;transition:color .2s,border-color .2s}
-.ebtab button:hover,.ebtab button[aria-pressed=true]{color:var(--gold)}.ebtab button[aria-pressed=true]{border-color:var(--gold)}
-.ebq{flex:0 1 300px;min-width:0;padding:11px 16px;border:1px solid rgba(255,255,255,.2);border-radius:12px;background:#0E1726;color:var(--ink);font:500 15px Inter,sans-serif}.ebq::placeholder{color:#a9a192}
-.ebpil{display:flex;gap:8px;padding:12px 0 14px;overflow-x:auto;scrollbar-width:none}.ebpil::-webkit-scrollbar{display:none}
-.ebpil a{flex:none;padding:8px 15px;border:1px solid rgba(255,255,255,.22);border-radius:99px;font:600 15px/1.3 Outfit,sans-serif;color:var(--ink);text-decoration:none;transition:background .2s,color .2s,border-color .2s}
-.ebpil.mov a{animation:ebl .32s both;animation-delay:calc(var(--i)*28ms)}.ebpil b{margin-left:7px;font-weight:600;color:var(--gold)}.ebpil a:hover{border-color:var(--gold)}
-.ebpil a.no,.ebpil a.no b{color:#a39b8b}.ebpil a.on,.ebpil a.on b{color:#0E1726}.ebpil a.on{background:#F5C451;border-color:#F5C451}
-.ebar :focus-visible,.efi:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.ebpil a:focus-visible{outline-offset:-3px}
-.ebcab{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 40px;margin-bottom:22px}.ebcab>div:first-child{flex:1 1 420px}
-.ebcab h1{margin:0 0 8px;font-size:clamp(30px,3.3vw,44px);line-height:1.08;text-wrap:balance}.ebcab p{margin:0;max-width:720px;font-size:16.5px;line-height:1.5;color:#cfc6b2}.ebcab .mlbar{margin:0}.ebfil{display:none}
-.efs{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:20px}
-.efi{position:relative;display:block;width:100%;aspect-ratio:3/4;padding:12px;border:0;overflow:hidden;cursor:pointer;color:#fff;text-align:center;font:400 14px/1.45 Inter,sans-serif;background:radial-gradient(circle at 25% 18%,var(--c),transparent 58%),radial-gradient(circle at 85% 85%,color-mix(in srgb,var(--c) 45%,transparent),transparent 52%),#0B121B;scroll-margin:190px 0 40px;transition:box-shadow .25s;animation:efs .42s both cubic-bezier(.2,.8,.3,1);animation-delay:calc(var(--i)*30ms)}
+/* Columnas (2026-12-26): cada una abre la siguiente, enciclopedia > grupo > tema > documentos. Las fichas van sin imagen, como las portadas */
+.ectop{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding:18px 0 16px}.ectop .mlbar{margin:0}
+.ebq{flex:0 1 380px;min-width:0;padding:12px 18px;border:1px solid rgba(255,255,255,.22);border-radius:12px;background:#0E1726;color:var(--ink);font:500 15px Inter,sans-serif}.ebq::placeholder{color:#a9a192}
+.eco{display:grid;grid-template-columns:220px 240px 290px minmax(0,1fr);min-height:calc(100vh - 200px);border:1px solid rgba(245,196,81,.35);border-radius:14px;background:#0E1726}
+.ecc{border-right:1px solid rgba(245,196,81,.25)}.ecc.mov{animation:ebl .35s both}.ecc>div{position:sticky;top:0;padding:16px 10px;transition:top .25s}
+.ecc h2{padding:0 12px 10px;font:600 15px Outfit,sans-serif;color:var(--gold)}
+.eci{display:flex;width:100%;box-sizing:border-box;align-items:center;gap:8px;padding:12px;border:0;border-radius:9px;background:none;color:var(--ink);font:600 16.5px/1.25 Outfit,sans-serif;text-align:left;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.eci span{flex:1}.eci b{font-weight:600;font-size:14px;color:var(--gold)}.eci svg{flex:none;transform:rotate(-90deg)}a.eci:hover,button.eci:hover{background:rgba(255,255,255,.08);color:var(--ink)}
+.eci.no,.eci.no b{color:#a39b8b}.eci.on,.eci.on b,a.eci.on:hover{color:#fff}.eci.on,a.eci.on:hover,button.eci.on:hover{background:color-mix(in srgb,var(--c) 82%,#0B121B)}
+.ecp{padding:18px 12px 0;margin:0;font-size:13.5px;line-height:1.5;color:#a39b8b}.ecp strong{display:block;font:600 14px Outfit,sans-serif;color:#cfc6b2}
+.ecv,.ectodo{display:none}.ecd{padding:24px 28px 34px;min-width:0}.ecd h1{margin:0 0 14px;font-size:clamp(28px,2.7vw,38px);line-height:1.08;text-wrap:balance}.ecd .ds{margin:-6px 0 22px;max-width:680px;font-size:16.5px;line-height:1.5;color:#cfc6b2}
+.eco :focus-visible,.ebq:focus-visible{outline:2px solid var(--gold);outline-offset:2px}.ebfil{display:none}
+.efs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.efi{position:relative;display:block;width:100%;aspect-ratio:3/4;padding:12px;border:0;overflow:hidden;cursor:pointer;color:#fff;text-align:center;font:400 14px/1.45 Inter,sans-serif;background:radial-gradient(circle at 25% 18%,var(--c),transparent 58%),radial-gradient(circle at 85% 85%,color-mix(in srgb,var(--c) 45%,transparent),transparent 52%),#0B121B;transition:box-shadow .25s;animation:efs .42s both cubic-bezier(.2,.8,.3,1);animation-delay:calc(var(--i)*30ms)}
 .efi:hover{box-shadow:0 18px 40px rgba(0,0,0,.55)}.efi.sel{box-shadow:0 0 0 3px var(--gold)}
-.efi>span{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100%;padding:24px 18px 20px;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:-8px}
+.efi>span{display:grid;grid-template-rows:auto minmax(0,1fr) auto;height:100%;padding:24px 15px 20px;border:2px solid var(--gold);outline:1px solid var(--gold);outline-offset:-8px}
 .efi .a{font:600 13px/1.3 Outfit,sans-serif;color:var(--gold)}.efi .z small{display:block;font-size:12.5px;color:#d9d1c0}
 .efi .c{display:grid;align-items:center}.efi .c>*{grid-area:1/1;transition:opacity .25s,transform .3s}
 .efi .t{font:700 22px/1.18 Outfit,sans-serif;text-wrap:balance}.efi .t::after{content:"";display:block;width:54px;height:2px;margin:12px auto 0;background:var(--gold)}
@@ -672,11 +669,14 @@ a.encc:hover,a.encc:focus-visible{transform:translateY(-4px);border-color:var(--
 .sltpl{margin-top:34px;padding-top:20px;border-top:1px solid rgba(245,196,81,.28)}
 .sltpl h2{margin:0 0 4px;font:600 19px Outfit,sans-serif}.sltpl p{margin:0 0 14px;font-size:14px;color:#a9a192}
 .sltpl ol{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0 0 30px;list-style:none}.sltpl li{padding:7px 13px;border:1px solid rgba(255,255,255,.16);border-radius:99px;font-size:14px;color:#e6dfd0}
-.slhub{display:inline-block;margin:34px 0 40px;font:600 15px Outfit,sans-serif;color:var(--gold);text-decoration:none}.slhub:hover{text-decoration:underline}
-@keyframes efs{from{opacity:0;transform:translateY(16px)}}@keyframes ebl{from{opacity:0;transform:translateX(18px)}}
-@media(max-width:1180px){.ebfila{flex-wrap:wrap}.ebq{flex:1 1 200px}.ebtab{order:3;flex:1 1 100%}}
-@media(max-width:600px){.ebfila{gap:10px}.ebsw,.ebq{flex:1 1 100%}.ebtab{gap:0}.ebtab button{flex:1 1 auto;padding:9px 4px;font-size:14.5px}.efs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.efi{padding:8px;aspect-ratio:3/4.6;font-size:12.5px;line-height:1.35}.efi>span{padding:17px 10px 15px}.efi .t{font-size:17.5px}.ebcab{gap:14px}.ebcab>div:first-child{flex:1 1 100%}.ebcab .mlbar{width:100%}.ebfil{display:flex;align-items:center;gap:9px;padding:9px 15px;border:1px solid rgba(245,196,81,.4);border-radius:99px;background:none;color:var(--ink);font:600 15px Outfit,sans-serif;cursor:pointer}.ebfil svg{color:var(--gold);transition:transform .2s}.ebfil[aria-expanded=true] svg{transform:rotate(180deg)}.ebfil[aria-expanded=false]+.mlbar{display:none}}
-@media(prefers-reduced-motion:reduce){.efi,.ebpil.mov a,#mlout .mlvacio{animation:none}.efi .c>*,.ebar{transition:none}}
+.slhub{display:inline-block;margin:20px 0 40px;font:600 15px Outfit,sans-serif;color:var(--gold);text-decoration:none}.slhub:hover{text-decoration:underline}
+@keyframes efs{from{opacity:0;transform:translateY(16px)}}@keyframes ebl{from{opacity:0;transform:translateX(-22px)}}@keyframes ebm{from{opacity:0;transform:translateX(26px)}}
+@media(max-width:1250px){.eco{grid-template-columns:170px 190px 220px minmax(0,1fr)}.eci{font-size:15.5px;padding:11px 9px}.ecc h2{padding:0 9px 10px}.ecp{padding:18px 9px 0}.ecd{padding:22px 20px 30px}}
+@media(max-width:960px){.ectop{padding:14px 0 12px}.ebq{flex:1 1 200px}.eco{display:block;min-height:0}.ecc{border:0}.ecc>div{position:static}.ecc,.ecd{display:none}.eco[data-niv="0"] .n0,.eco[data-niv="1"] .n1,.eco[data-niv="2"] .n2,.eco[data-niv="3"] .ecd{display:block;animation:ebm .3s both}
+.eci{padding:15px 12px;font-size:17px}.ecv{display:inline-flex;align-items:center;gap:7px;margin:0 0 6px;padding:9px 12px 9px 6px;border:0;background:none;color:var(--gold);font:600 15.5px Outfit,sans-serif;cursor:pointer}.ecv svg{transform:rotate(90deg)}.ectodo{display:block;width:calc(100% - 24px);margin:12px 12px 4px;padding:12px;border:1px solid rgba(245,196,81,.5);border-radius:10px;background:none;color:var(--gold);font:600 16px Outfit,sans-serif;cursor:pointer}.ecd{padding:14px 14px 24px}
+.ebfil{display:flex;align-items:center;gap:9px;padding:11px 16px;border:1px solid rgba(245,196,81,.4);border-radius:12px;background:none;color:var(--ink);font:600 15px Outfit,sans-serif;cursor:pointer}.ebfil svg{color:var(--gold);transition:transform .2s}.ebfil[aria-expanded=true] svg{transform:rotate(180deg)}.ebfil[aria-expanded=false]+.mlbar{display:none}.ectop .mlbar{width:100%}}
+@media(max-width:600px){.efs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.efi{padding:7px;aspect-ratio:3/4.9;font-size:12px;line-height:1.35}.efi>span{padding:17px 9px 14px}.efi .t{font-size:16.5px}}
+@media(prefers-reduced-motion:reduce){.efi,.ecc.mov,.eco .ecc,.eco .ecd,#mlout .mlvacio{animation:none!important}.efi .c>*,.ecc>div{transition:none}}
 /* Geopolítica interactiva (#politica/atlas) */
 .geolk{display:flex;align-items:center;gap:16px;margin:0 0 20px;padding:16px 20px;border:1px solid rgba(245,196,81,.5);border-radius:14px;background:linear-gradient(90deg,rgba(245,196,81,.14),rgba(11,18,27,.8));color:var(--ink);text-decoration:none}
 .geolk:hover,.geolk:focus-visible{border-color:var(--gold);color:var(--ink)}.geolk svg{flex:none;color:var(--gold)}.geolk span{flex:1;display:grid;gap:2px}
@@ -1929,6 +1929,8 @@ const I18N_T={
 "Prestigio y ceremonia":["Prestige and ceremony","Prestigi i cerimònia","Prestige et cérémonie"],
 "Propaganda y realidad":["Propaganda and reality","Propaganda i realitat","Propagande et réalité"],
 "Puertos y arsenales":["Ports and arsenals","Ports i arsenals","Ports et arsenaux"],
+"Enciclopedia":["Encyclopedia","Enciclopèdia","Encyclopédie"],"Grupo":["Group","Grup","Groupe"],"Volver":["Back","Torna","Retour"],
+"Ver todos los documentos":["See all documents","Mostra tots els documents","Voir tous les documents"],
 "Quién combatía":["Who fought","Qui combatia","Qui combattait"],
 "Quién era":["Who they were","Qui era","Qui il était"],
 "Quién la llevaba":["Who wore it","Qui la duia","Qui la portait"],
@@ -2886,55 +2888,61 @@ const ENCD={
  politica:{h:"politica",viejas:{},tab:"Política",c:"#3B7BF0",t:"El poder a través de la historia",x:"Doce categorías para estudiar cómo se gobernaba, se pactaba y se disputaba el territorio. La historia general está en Épocas; aquí solo la parte política, con sus fuentes.",
   ph:"Rey, tratado, frontera…",carga:"Cargando Política y Geopolítica…",fallo:"No se pudo cargar Política y Geopolítica.",
   atlas:["geopolitica","fronteras","expansionismo"]}};
+async function encDatos(E){
+  if(E.d)return E.d;const r=await fetch(E.h+".json",{cache:"no-cache"});if(!r.ok)throw 0;const d=await r.json();
+  d.st={g:-1,e:-1,z:"",c:"",q:"",niv:1};
+  d.docs.forEach(x=>{const C=x.civ.map(id=>byId[id]).filter(Boolean);x.zs=x.z||[...new Set(C.map(c=>c.z))];x.cn=C.map(c=>c.t);
+    x.es=D.epochs.map((e,i)=>x.y&&x.y[0]<(e.y1??1e9)&&x.y[1]>=e.y0?i:-1).filter(i=>i>=0)});return E.d=d}
 async function enciclopedia(cual,k){
   const E=ENCD[cual],H="#"+E.h;
   if(E.viejas[k]){location.replace(H+"/"+E.viejas[k]);return}
   let MIL=E.d;
   if(!MIL){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">'+E.carga+'</p>';
-    try{const r=await fetch(E.h+".json",{cache:"no-cache"});if(!r.ok)throw 0;MIL=await r.json()}catch(_){app.innerHTML='<p style="padding:80px 0">'+E.fallo+'</p>';return}
-    MIL.st={g:-1,e:-1,z:"",c:"",q:""};
-    MIL.docs.forEach(x=>{const C=x.civ.map(id=>byId[id]).filter(Boolean);x.zs=x.z||[...new Set(C.map(c=>c.z))];x.cn=C.map(c=>c.t);
-      x.es=D.epochs.map((e,i)=>x.y&&x.y[0]<(e.y1??1e9)&&x.y[1]>=e.y0?i:-1).filter(i=>i>=0)});E.d=MIL}
+    try{MIL=await encDatos(E)}catch(_){app.innerHTML='<p style="padding:80px 0">'+E.fallo+'</p>';return}}
   if(location.hash!==H&&!location.hash.startsWith(H+"/"))return;
   const ido=MIL.docs.find(x=>x.id===k),st=MIL.st;let cat=MIL.cats.find(c=>c.k===(ido?ido.k:k))||null; // #…/<id de documento> abre su tema y lo señala
-  const grupo=c=>MIL.grupos.findIndex(g=>g.k.includes(c.k));if(ido)Object.assign(st,{e:-1,z:"",c:"",q:""});st.g=cat?grupo(cat):-1;
+  const grupo=c=>MIL.grupos.findIndex(g=>g.k.includes(c.k));if(ido)Object.assign(st,{e:-1,z:"",c:"",q:""});const pon=()=>{const h=!cat&&history.state?.eg;[st.g,st.niv]=cat?[grupo(cat),3]:h||[-1,1]};pon(); // el paso abierto va en el historial: «atrás» vuelve una columna
   const civs=[...new Set([...PUB().filter(x=>x.c==="civ").map(x=>x.id),...MIL.docs.flatMap(x=>x.civ)])].filter(id=>byId[id]).sort((a,b)=>(byId[a].y?byId[a].y[0]:0)-(byId[b].y?byId[b].y[0]:0));
   const opt=(v,t)=>`<option value="${v}">${esc(t)}</option>`;
   const atlas=()=>E.atlas&&(!cat||E.atlas.includes(cat.k))?`<a class="geolk" href="#politica/atlas"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span><b>Geopolítica interactiva</b><small>Fronteras, alianzas, rutas y recursos sobre el mapa, etapa por etapa.</small></span><i>Abrir el mapa →</i></a>`:"";
-  app.innerHTML=`<div class="tlstage mlstage"><div class="ebar" id="ebar"><div class="ebfila"><div class="ebsw">${Object.values(ENCD).map(e=>`<a href="#${e.h}"${e===E?' class="on" aria-current="page"':""}>${e.tab}</a>`).join("")}</div>
-  <div class="ebtab" role="group" aria-label="Temas">${[["Todo",-1],...MIL.grupos.map((g,i)=>[g.t,i])].map(([t,i])=>`<button type="button" data-g="${i}">${esc(t)}</button>`).join("")}</div>
-  <input class="ebq" id="mlq" type="search" placeholder="${E.ph}" aria-label="Buscar" autocomplete="off"></div><nav class="ebpil" id="ebpil" aria-label="Categorías"></nav></div>
-  <div class="ebcab"><div id="ebtit"></div><button type="button" class="ebfil" id="ebfil" aria-expanded="${st.e>=0||!!st.z||!!st.c}" aria-controls="ebfs">Filtros${FDDCHEV}</button>
-  <div class="mlbar" id="ebfs"><label class="mgrp"><span class="mlab">Época</span><select id="mle">${opt(-1,"Todas las épocas")}${D.epochs.map((e,i)=>opt(i,e.n)).join("")}</select></label>
+  app.innerHTML=`<div class="tlstage mlstage"><div class="ectop"><input class="ebq" id="mlq" type="search" placeholder="${E.ph}" aria-label="Buscar" autocomplete="off">
+  <button type="button" class="ebfil" id="ebfil" aria-expanded="${st.e>=0||!!st.z||!!st.c}" aria-controls="ebfs">Filtros${FDDCHEV}</button><div class="mlbar" id="ebfs"><label class="mgrp"><span class="mlab">Época</span><select id="mle">${opt(-1,"Todas las épocas")}${D.epochs.map((e,i)=>opt(i,e.n)).join("")}</select></label>
   <label class="mgrp"><span class="mlab">Zona</span><select id="mlz">${opt("","Todas")}${Object.entries(ZONAS).filter(([,Z])=>Z.v).map(([z,Z])=>opt(z,Z.n)).join("")}</select></label>
   <label class="mgrp"><span class="mlab">Civilización</span><select id="mlc">${opt("","Todas")}${civs.map(id=>opt(id,byId[id].t)).join("")}</select></label></div></div>
-  <div id="ebatl"></div><div id="mlout"></div><a class="slhub" href="#enciclopedias">← Todas las enciclopedias</a></div>`;
+  <div class="eco" id="eco"><div class="ecc n0" role="navigation" aria-label="Enciclopedias"><div><h2>Enciclopedia</h2>${Object.values(ENCD).map(e=>`<a class="eci${e===E?" on":""}" href="#${e.h}" data-e="${e.h}" style="--c:${e.c}"${e===E?' aria-current="true"':""}><span>${e.tab}</span><b></b>${FDDCHEV}</a>`).join("")}<div class="ecp"><strong>Próximamente</strong>${ENCP.map(x=>`<span style="display:block">${esc(x.t)}</span>`).join("")}</div></div></div>
+  <div class="ecc n1" id="ecg"></div><div class="ecc n2" id="ect" role="navigation" aria-label="Temas"></div>
+  <section class="ecd" id="ecd"><button type="button" class="ecv" data-v>${FDDCHEV}<span>Volver</span></button><div id="ebtit"></div><div id="ebatl"></div><div id="mlout"></div></section></div><a class="slhub" href="#enciclopedias">← Todas las enciclopedias</a></div>`;
   document.body.classList.add("nofoot");
   const $=id=>document.getElementById(id),se=$("mle"),sz=$("mlz"),sc=$("mlc"),sq=$("mlq");se.value=st.e;sz.value=st.z;sc.value=st.c;sq.value=st.q;
-  const barra=$("ebar"),pil=$("ebpil"),ficha=(x,i)=>`<button type="button" class="efi${x===ido?" sel":""}" aria-expanded="${x===ido}" style="--c:${E.c};--i:${Math.min(i,14)}"><span><span class="a">${esc(MIL.cats.find(c=>c.k===x.k).n)}</span><span class="c"><span class="t">${esc(x.t)}</span><span class="x">${esc(x.x)}</span></span><span class="z">${esc(x.f||"")}<small>En preparación</small></span></span></button>`;
+  /* Las columnas acompañan al bajar, justo bajo el menú de la web mientras este se ve. */
+  const ancho=matchMedia("(max-width:960px)"),pega=()=>{if(!eco.isConnected){removeEventListener("scroll",pega);return}const n=document.querySelector("nav"),t=(n&&!(n.style.opacity!==""&&+n.style.opacity<.5)?n.offsetHeight:0)+"px";eco.querySelectorAll(".ecc>div").forEach(x=>{if(x.style.top!==t)x.style.top=t})};
+  addEventListener("scroll",pega,{passive:true});
+  addEventListener("popstate",function f(){if(!eco.isConnected)return removeEventListener("popstate",f);if(!cat&&location.hash===H){pon();draw()}});
+  Object.values(ENCD).filter(e=>e!==E).forEach(e=>encDatos(e).then(d=>{const b=eco.querySelector(`[data-e="${e.h}"] b`);if(b)b.textContent=d.docs.length}).catch(()=>{}));
+  const ficha=(x,i)=>`<button type="button" class="efi${x===ido?" sel":""}" aria-expanded="${x===ido}" style="--c:${E.c};--i:${Math.min(i,14)}"><span><span class="a">${esc(MIL.cats.find(c=>c.k===x.k).n)}</span><span class="c"><span class="t">${esc(x.t)}</span><span class="x">${esc(x.x)}</span></span><span class="z">${esc(x.f||"")}<small>En preparación</small></span></span></button>`;
   const bf=$("ebfil");bf.onclick=()=>bf.setAttribute("aria-expanded",bf.getAttribute("aria-expanded")!=="true");
-  let antes;
-  const draw=()=>{if(!barra.isConnected)return;st.e=+se.value;st.z=sz.value;st.c=sc.value;st.q=sq.value.trim();const q=norm(st.q),filt=st.e>=0||st.z||st.c||q,G=MIL.grupos[st.g];
+  let antes;const VOL=`<button type="button" class="ecv" data-v>${FDDCHEV}<span>Volver</span></button>`,TODO=`<button type="button" class="ectodo" data-todo>Ver todos los documentos</button>`;
+  const draw=()=>{if(!eco.isConnected)return;st.e=+se.value;st.z=sz.value;st.c=sc.value;st.q=sq.value.trim();const q=norm(st.q),filt=st.e>=0||st.z||st.c||q,G=MIL.grupos[st.g];
     const F=MIL.docs.filter(x=>(st.e<0||x.es.includes(st.e))&&(!st.z||x.zs.includes(st.z))&&(!st.c||x.civ.includes(st.c))&&(!q||norm([x.t,x.x,...x.cn].join(" ")).includes(q))).sort((a,b)=>(a.y?a.y[0]:0)-(b.y?b.y[0]:0));
-    const L=F.filter(x=>cat?x.k===cat.k:!G||G.k.includes(x.k)),ks=G?G.k:MIL.grupos.flatMap(g=>g.k),mov=antes!==st.g,foco=document.activeElement?.dataset?.k,sx=pil.scrollLeft;antes=st.g;
-    barra.querySelectorAll("[data-g]").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.g===st.g));
-    pil.classList.toggle("mov",mov);pil.innerHTML=ks.map((k,i)=>{const c=MIL.cats.find(c=>c.k===k),n=F.filter(x=>x.k===k).length,on=c===cat;return `<a href="${H}/${k}" data-k="${k}" class="${on?"on":n?"":"no"}"${on?' aria-current="page"':""} style="--i:${i}">${esc(c.n)}<b>${n}</b></a>`}).join("");
-    pil.scrollLeft=mov?0:sx;const act=pil.querySelector(".on");if(act){const d=act.offsetLeft-pil.offsetLeft;if(d<pil.scrollLeft||d+act.offsetWidth>pil.scrollLeft+pil.clientWidth)pil.scrollLeft=d-20}
-    if(foco)pil.querySelector(`[data-k="${foco}"]`)?.focus({preventScroll:true});
-    $("ebtit").innerHTML=`<h1>${esc(cat?cat.n:G?G.t:E.t)}</h1>${cat||!G?`<p>${esc(cat?cat.x:E.x)}</p>`:""}`;$("ebatl").innerHTML=atlas();
+    const L=F.filter(x=>cat?x.k===cat.k:!G||G.k.includes(x.k)),cu=ks=>F.filter(x=>ks.includes(x.k)).length,mov=G&&antes!==st.g,ac=document.activeElement,foco=ac&&eco.contains(ac)?ac.dataset.k?`[data-k="${ac.dataset.k}"]`:ac.dataset.g?`[data-g="${ac.dataset.g}"]`:"":"";antes=st.g;
+    eco.dataset.niv=st.niv;eco.querySelector(`[data-e="${E.h}"] b`).textContent=F.length;
+    $("ecg").innerHTML=`<div>${VOL}<h2>Grupo</h2>${MIL.grupos.map((g,i)=>{const n=cu(g.k),on=i===st.g;return `<button type="button" class="eci${on?" on":n?"":" no"}" data-g="${i}" aria-expanded="${on}" style="--c:${E.c}"><span>${esc(g.t)}</span><b>${n}</b>${FDDCHEV}</button>`}).join("")}${TODO}</div>`;
+    $("ect").hidden=!G;$("ect").classList.toggle("mov",!!mov);$("ecd").style.gridColumn=G?"":"span 2";
+    $("ect").innerHTML=G?`<div>${VOL}<h2>Tema</h2>${G.k.map(k=>{const c=MIL.cats.find(c=>c.k===k),n=cu([k]),on=c===cat;return `<a class="eci${on?" on":n?"":" no"}" href="${H}/${k}" data-k="${k}"${on?' aria-current="page"':""} style="--c:${E.c}"><span>${esc(c.n)}</span><b>${n}</b></a>`}).join("")}${TODO}</div>`:"";
+    if(foco)eco.querySelector(foco)?.focus({preventScroll:true});pega();
+    $("ebtit").innerHTML=`<h1>${esc(cat?cat.n:G?G.t:E.t)}</h1>${cat||!G?`<p class="ds">${esc(cat?cat.x:E.x)}</p>`:""}`;$("ebatl").innerHTML=atlas();
     $("mlout").innerHTML=(L.length?`<div class="efs">${L.map(ficha).join("")}</div>`:`<div class="mlvacio">${filt?"Todavía no hay documentos con estos filtros.":"Todavía no hay documentos en esta categoría."}</div>`)
       +(cat?`<section class="sltpl"><h2>Qué contará cada documento</h2><p>Un apartado solo aparece si hay fuentes para escribirlo.</p><ol>${[...MIL.comun.ini,...cat.p,...MIL.comun.fin].map(p=>`<li>${esc(p[0])}</li>`).join("")}</ol></section>`:"")};
-  /* Cambiar de tema no recarga la página: se cambia la dirección y se repintan las fichas. */
-  const ir=(g,c)=>{st.g=g;cat=c;const h=c?H+"/"+c.k:H;if(location.hash!==h)history.pushState(null,"",h);draw();sube()};
-  const sube=()=>{const y=barra.parentElement.getBoundingClientRect().top+scrollY;if(scrollY>y)scrollTo(0,y)};
-  barra.onclick=e=>{const b=e.target.closest("[data-g]"),a=e.target.closest("[data-k]");if(b)ir(+b.dataset.g,null);
-    else if(a&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey){e.preventDefault();const c=MIL.cats.find(c=>c.k===a.dataset.k);ir(st.g,c===cat?null:c)}};
+  /* Elegir en una columna no recarga la página: se cambia la dirección y se repinta lo que sigue. En pantallas estrechas se ve un nivel cada vez (niv). */
+  const ir=(g,c,niv)=>{st.g=g;cat=c;st.niv=niv;history.pushState({eg:[g,niv]},"",c?H+"/"+c.k:H);draw();const y=eco.getBoundingClientRect().top+scrollY-90;if(scrollY>y)scrollTo(0,Math.max(0,y))};
+  eco.addEventListener("click",e=>{const b=e.target.closest("[data-g],[data-k],[data-v],[data-todo],[data-e]");if(!b||e.metaKey||e.ctrlKey||e.shiftKey)return;const d=b.dataset;
+    if(d.g){const i=+d.g;ir(!ancho.matches&&i===st.g&&!cat?-1:i,null,2)}
+    else if(d.k){e.preventDefault();const c=MIL.cats.find(c=>c.k===d.k);ir(st.g,c===cat&&!ancho.matches?null:c,3)}
+    else if(d.e===E.h){e.preventDefault();ir(-1,null,1)}
+    else if(d.todo!==undefined)ir(st.g,null,3)
+    else if(d.v!==undefined){const n=st.niv===3?(st.g<0?1:2):st.niv-1;ir(n<2?-1:st.g,null,n)}});
   $("mlout").onclick=e=>{const f=e.target.closest(".efi");if(!f)return;const v=f.getAttribute("aria-expanded")!=="true";$("mlout").querySelectorAll(".efi").forEach(x=>x.setAttribute("aria-expanded",x===f&&v))};
-  /* La barra se pega bajo el menú de la web mientras este se ve; en pantallas estrechas solo quedan pegados los grupos y los temas. */
-  const pega=()=>{if(!barra.isConnected){removeEventListener("scroll",pega);removeEventListener("resize",pega);return}const n=document.querySelector("nav"),t=barra.querySelector(".ebtab");
-    barra.style.top=(n&&n.style.opacity!==""&&+n.style.opacity<.5?0:n?n.offsetHeight:0)-(innerWidth<=1180?t.offsetTop-6:0)+"px"};
-  addEventListener("scroll",pega,{passive:true});addEventListener("resize",pega);
-  se.onchange=sz.onchange=sc.onchange=draw;let tm;sq.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>{if(barra.isConnected&&sq.value.trim()&&(cat||st.g>=0)){ir(-1,null);sq.focus()}else draw()},160)};draw();pega();
+  se.onchange=sz.onchange=sc.onchange=draw;let tm;sq.oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>{if(!eco.isConnected)return;if(sq.value.trim()&&(cat||st.g>=0||st.niv<3))ir(-1,null,3);else draw()},160)};draw();
   if(ido)setTimeout(()=>{const f=document.querySelector(".efi.sel");if(f)f.scrollIntoView({block:"center"})},0);
 }
 /* Menús de filtros desplegables: convierte cada .mgrp (botones .fb-ps o <select>) en botón + panel, estilo «Explorar». */

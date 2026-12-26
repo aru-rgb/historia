@@ -2,7 +2,7 @@
 
 `#militar` y `#politica` usan la misma página (función `enciclopedia` de index.html). Cada una sale entera de su archivo, `militar.json` (15 categorías) o `politica.json` (12):
 
-- `grupos`: las pestañas de la barra de temas, con sus categorías en orden. Cada categoría va en un solo grupo.
+- `grupos`: la segunda columna del menú (enciclopedia, grupo, tema, documentos), con sus categorías en orden. Cada categoría va en un solo grupo.
 - `cats`: las categorías. `im` es su imagen, que ahora no se muestra. `f` son los datos de la ficha rápida y `p` los apartados propios, cada uno con su guía de redacción.
 - `comun`: los apartados que llevan todos los documentos, al principio y al final.
 - `docs`: la parte pública de cada documento (nombre, portada y descripción).
@@ -34,7 +34,7 @@ Añade a `docs`:
 
 Después, `python3 herramientas/enciclopedias/enciclopedia.py militar comprobar`.
 
-La ficha sale como «En preparación», en «Todo» y en su categoría. `#militar/<id>` abre la categoría con el documento señalado. El enlace al texto se conectará con el sistema de permisos.
+La ficha sale como «En preparación», en su enciclopedia, su grupo y su categoría. `#militar/<id>` abre la categoría con el documento señalado. El enlace al texto se conectará con el sistema de permisos.
 
 Si añades textos nuevos a la interfaz, ponlos también en `I18N_T` (index.html) en inglés, catalán y francés.
 
