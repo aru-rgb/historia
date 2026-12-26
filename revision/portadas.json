@@ -1744,5 +1744,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:52:48Z",
   "kb": 103.4
+ },
+ "cie-energia": {
+  "estado": "pendiente",
+  "titulo": "Energía y máquinas",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/cie-energia.webp",
+  "mini": "img/portadas-enc/cie-energia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "b3b271f67ef09818",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:53:18Z",
+  "kb": 103.0
  }
 }
