@@ -952,5 +952,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:28:09Z",
   "kb": 116.1
+ },
+ "arq-puertos": {
+  "estado": "pendiente",
+  "titulo": "Puertos y faros",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/arq-puertos.webp",
+  "mini": "img/portadas-enc/arq-puertos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "fc72247b97126ba1",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:28:39Z",
+  "kb": 71.1
  }
 }

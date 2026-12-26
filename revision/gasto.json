@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 12.9478,
-   "imagenes": 197
+   "usd": 13.002,
+   "imagenes": 198
   }
  },
  "historial": [
@@ -4178,6 +4178,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2066
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:28:39Z",
+   "perfil": "portadas",
+   "id": "arq-puertos",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 313,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 313
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2069
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
