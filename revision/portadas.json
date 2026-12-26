@@ -1024,5 +1024,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:30:14Z",
   "kb": 60.1
+ },
+ "eco-ganaderia": {
+  "estado": "pendiente",
+  "titulo": "Ganadería y pesca",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/eco-ganaderia.webp",
+  "mini": "img/portadas-enc/eco-ganaderia-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "6f0ee752fc5391a5",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:30:47Z",
+  "kb": 105.2
  }
 }

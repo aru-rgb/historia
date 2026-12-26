@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 13.1646,
-   "imagenes": 201
+   "usd": 13.2188,
+   "imagenes": 202
   }
  },
  "historial": [
@@ -4266,6 +4266,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2063
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:30:47Z",
+   "perfil": "portadas",
+   "id": "eco-ganaderia",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 308,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 308
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2064
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
