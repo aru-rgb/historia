@@ -143,7 +143,7 @@ function activar(app, dos) {
 /* descarga de un PDF reservado: el servidor da un enlace que dura un minuto, solo a usuarios registrados */
 async function pdf(id) {
   await listo; const {data, error} = await sb.from("documentos").select("pdf").eq("id", id).maybeSingle(); if (error || !data || !data.pdf) throw new Error("no-esta");
-  return () => window.Acceso.exigir("pdf", async () => { const r = await sb.storage.from("reservado").createSignedUrl(data.pdf, 60, {download: `HISTORIA - ${id}.pdf`}); if (r.error) { window.Niveles.aviso(0, "No se ha podido descargar. Vuelve a intentarlo.", " "); return; } location.href = r.data.signedUrl; });
+  return () => window.Acceso.exigir("pdf", async () => { const r = await sb.storage.from("reservado").createSignedUrl(data.pdf, 60, {download: `AETERNUM - ${id}.pdf`}); if (r.error) { window.Niveles.aviso(0, "No se ha podido descargar. Vuelve a intentarlo.", " "); return; } location.href = r.data.signedUrl; });
 }
 window.Cuenta = {activa, nota, panel, activar, pdf, sincronizar, alBorrar() { if (yo) { Nube.poner({...Nube.leer(), todo: 1}); sincronizar(); } }, texto: antes => activa && yo ? "Tu historial, tus favoritos, tu nivel y tus colecciones se guardan en tu cuenta. Solo los ves tú." : activa ? nota() : antes};
 if (activa) { const f = () => { listo = iniciar().catch(() => {}); }; if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", f); else f(); }

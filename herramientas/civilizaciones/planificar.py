@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Plan visual de una civilización de HISTORIA (no gasta nada).
+"""Plan visual de una civilización de AETERNUM (no gasta nada).
 
 Lee civilizaciones/<civ>/ficha.json (índice y lo que está documentado) y
 civilizaciones/<civ>/imagenes.json (los recursos visuales) y completa, para cada
