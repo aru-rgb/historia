@@ -52,5 +52,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T02:08:29Z",
   "kb": 96.6
+ },
+ "armamento": {
+  "estado": "pendiente",
+  "titulo": "Armamento",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/armamento.webp",
+  "mini": "img/portadas-enc/armamento-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "711f43f8b890e016",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T02:09:02Z",
+  "kb": 56.5
  }
 }
