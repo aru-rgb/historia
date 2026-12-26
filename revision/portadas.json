@@ -556,5 +556,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T03:02:18Z",
   "kb": 75.7
+ },
+ "gr-quien-manda": {
+  "estado": "pendiente",
+  "titulo": "Quién manda",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-quien-manda.webp",
+  "mini": "img/portadas-enc/gr-quien-manda-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "8d685a68b3a53cf3",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T03:02:51Z",
+  "kb": 56.5
  }
 }
