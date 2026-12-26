@@ -934,5 +934,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:27:41Z",
   "kb": 96.2
+ },
+ "arq-caminos": {
+  "estado": "pendiente",
+  "titulo": "Caminos y puentes",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/arq-caminos.webp",
+  "mini": "img/portadas-enc/arq-caminos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "c323415ddae5fa2e",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:28:09Z",
+  "kb": 116.1
  }
 }
