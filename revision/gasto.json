@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 12.2974,
-   "imagenes": 185
+   "usd": 12.3516,
+   "imagenes": 186
   }
  },
  "historial": [
@@ -3914,6 +3914,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2069
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:22:21Z",
+   "perfil": "portadas",
+   "id": "arq-tecnicas",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 312,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 312
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2068
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",

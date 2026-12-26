@@ -736,5 +736,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:21:52Z",
   "kb": 166.4
+ },
+ "arq-tecnicas": {
+  "estado": "pendiente",
+  "titulo": "Técnicas de construcción",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/arq-tecnicas.webp",
+  "mini": "img/portadas-enc/arq-tecnicas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "9f611ab00a3ee37a",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:22:21Z",
+  "kb": 89.8
  }
 }
