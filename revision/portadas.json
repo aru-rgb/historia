@@ -1762,5 +1762,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:53:18Z",
   "kb": 103.0
+ },
+ "cie-navegacion": {
+  "estado": "pendiente",
+  "titulo": "Navegación e instrumentos",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/cie-navegacion.webp",
+  "mini": "img/portadas-enc/cie-navegacion-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "29b680f15b320d2c",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T03:53:50Z",
+  "kb": 89.6
  }
 }
