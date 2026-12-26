@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 15.6581,
-   "imagenes": 247
+   "usd": 15.7123,
+   "imagenes": 248
   }
  },
  "historial": [
@@ -5278,6 +5278,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2061
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:56:23Z",
+   "perfil": "portadas",
+   "id": "soc-clases",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 309,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 309
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2065
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",

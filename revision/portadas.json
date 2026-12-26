@@ -1852,5 +1852,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:55:50Z",
   "kb": 105.2
+ },
+ "soc-clases": {
+  "estado": "pendiente",
+  "titulo": "Clases sociales y esclavitud",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/soc-clases.webp",
+  "mini": "img/portadas-enc/soc-clases-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "0330266938be2bdc",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:56:23Z",
+  "kb": 88.6
  }
 }
