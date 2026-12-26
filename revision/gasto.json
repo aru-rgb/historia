@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 11.32,
-   "imagenes": 167
+   "usd": 11.3743,
+   "imagenes": 168
   }
  },
  "historial": [
@@ -3518,6 +3518,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2075
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T02:22:22Z",
+   "perfil": "portadas",
+   "id": "tecnologia",
+   "usd": 0.0543,
+   "usage": {
+    "input_tokens": 315,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 315
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2071
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",
