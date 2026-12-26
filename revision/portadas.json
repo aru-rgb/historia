@@ -2032,5 +2032,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T04:00:56Z",
   "kb": 80.5
+ },
+ "soc-educacion": {
+  "estado": "pendiente",
+  "titulo": "Educación",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/soc-educacion.webp",
+  "mini": "img/portadas-enc/soc-educacion-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "f1ae9ab3945eeb7f",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T04:01:30Z",
+  "kb": 134.6
  }
 }
