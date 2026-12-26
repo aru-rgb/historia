@@ -808,5 +808,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:23:58Z",
   "kb": 98.7
+ },
+ "arq-viviendas": {
+  "estado": "pendiente",
+  "titulo": "Casas y palacios",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/arq-viviendas.webp",
+  "mini": "img/portadas-enc/arq-viviendas-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "8e504cdbaec56b55",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:24:30Z",
+  "kb": 146.4
  }
 }
