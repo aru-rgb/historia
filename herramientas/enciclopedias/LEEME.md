@@ -1,9 +1,9 @@
 # Enciclopedias especializadas
 
-`#militar` y `#politica` usan la misma página (función `enciclopedia` de index.html). Cada una sale entera de su archivo, `militar.json` (15 categorías) o `politica.json` (12):
+`#militar` y `#politica` usan la misma página (función `enciclopedia` de index.html). Cada una sale entera de su archivo, `militar.json` (14 categorías) o `politica.json` (12):
 
-- `grupos`: los cuadros de la primera página (enciclopedia, grupo, tema, documento), con sus categorías en orden. La dirección de cada grupo sale de su título (`#militar/quien-combatia`), así que cambiarlo cambia el enlace. Cada categoría va en un solo grupo.
-- `cats`: las categorías. `im` es su imagen, que ahora no se muestra. `f` son los datos de la ficha rápida y `p` los apartados propios, cada uno con su guía de redacción.
+- `grupos`: los cuadros de la primera página (enciclopedia, grupo, tema, documento), con sus categorías en orden. La dirección de cada grupo sale de su título (`#militar/quien-combatia`), así que cambiarlo cambia el enlace. Cada categoría va en un solo grupo. `c` es el color del grupo: lo llevan sus cuadros, sus cabeceras y sus portadas.
+- `cats`: las categorías. `im` es el emblema dorado de sus portadas (img/emblemas/, 440 px, fondo transparente). `f` son los datos de la ficha rápida y `p` los apartados propios, cada uno con su guía de redacción.
 - `comun`: los apartados que llevan todos los documentos, al principio y al final.
 - `docs`: la parte pública de cada documento (nombre, portada y descripción).
 

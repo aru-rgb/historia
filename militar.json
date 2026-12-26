@@ -27,16 +27,16 @@
   ]
  },
  "grupos": [
-  {"t": "Quién combatía", "k": ["ejercitos", "guerreros", "unidades", "generales", "rangos", "reclutamiento"]},
-  {"t": "Con qué luchaba", "k": ["armamento", "armaduras", "caballeria", "navales", "tecnologia"]},
-  {"t": "Cómo se hacía la guerra", "k": ["tacticas", "fortificaciones", "batallas", "logistica"]}
+  {"t": "Quién combatía", "c": "#C81E3A", "k": ["ejercitos", "unidades", "generales", "rangos", "reclutamiento"]},
+  {"t": "Con qué luchaba", "c": "#B9651B", "k": ["armamento", "armaduras", "caballeria", "navales", "tecnologia"]},
+  {"t": "Cómo se hacía la guerra", "c": "#76862B", "k": ["tacticas", "fortificaciones", "batallas", "logistica"]}
  ],
  "cats": [
   {
    "k": "ejercitos",
    "n": "Ejércitos",
    "x": "Las fuerzas armadas de cada estado: de qué se componían, quién las mandaba y cómo cambiaron.",
-   "im": "img/militar/ejercitos.webp",
+   "im": "img/emblemas/ejercitos.webp",
    "f": [
     "Estado",
     "Periodo",
@@ -74,8 +74,8 @@
   {
    "k": "unidades",
    "n": "Unidades y órdenes militares",
-   "x": "Cuerpos, guardias, regimientos y órdenes con identidad propia, desde su formación hasta su final.",
-   "im": "img/militar/unidades.webp",
+   "x": "Los combatientes y los cuerpos en que servían: soldados, guardias, regimientos y órdenes, con su equipo y su vida en campaña.",
+   "im": "img/emblemas/unidades.webp",
    "f": [
     "Nombre original",
     "Estado",
@@ -90,6 +90,10 @@
      "Cuándo, por quién y para qué se formó."
     ],
     [
+     "Quién era",
+     "Origen social, edad, condición libre o dependiente."
+    ],
+    [
      "Estructura interna",
      "Subdivisiones y mandos con su nombre original."
     ],
@@ -102,6 +106,14 @@
      "Armas, vestimenta, estandartes y emblemas documentados."
     ],
     [
+     "Cómo combatía",
+     "Su papel dentro de la formación."
+    ],
+    [
+     "Vida en campaña",
+     "Marcha, comida, paga, botín y heridas."
+    ],
+    [
      "Historial de servicio",
      "Campañas en las que consta su presencia, con enlace a cada una."
     ],
@@ -112,49 +124,10 @@
    ]
   },
   {
-   "k": "guerreros",
-   "n": "Guerreros",
-   "x": "El combatiente visto de cerca: quién era, cómo iba equipado y cómo vivía y luchaba.",
-   "im": "img/militar/guerreros.webp",
-   "f": [
-    "Nombre original",
-    "Cultura",
-    "Periodo",
-    "Tipo de combatiente",
-    "Arma principal"
-   ],
-   "p": [
-    [
-     "Quién era",
-     "Origen social, edad, condición libre o dependiente."
-    ],
-    [
-     "Lámina del equipo",
-     "Imagen con cada pieza numerada y la fuente de cada una."
-    ],
-    [
-     "Cómo combatía",
-     "Su papel dentro de la formación."
-    ],
-    [
-     "Vida en campaña",
-     "Marcha, comida, paga, botín y heridas."
-    ],
-    [
-     "Honor, religión y muerte",
-     "Creencias, ritos y enterramientos con armas."
-    ],
-    [
-     "Imagen y realidad",
-     "Qué muestra el arte oficial y qué confirma la arqueología."
-    ]
-   ]
-  },
-  {
    "k": "armamento",
    "n": "Armamento",
    "x": "Armas de mano, arrojadizas y de fuego: materiales, fabricación, uso y evolución.",
-   "im": "img/militar/armamento.webp",
+   "im": "img/emblemas/armamento.webp",
    "f": [
     "Tipo",
     "Nombre original",
@@ -194,7 +167,7 @@
    "k": "armaduras",
    "n": "Armaduras y equipamiento",
    "x": "Cascos, escudos, corazas y todo lo que el combatiente llevaba encima.",
-   "im": "img/militar/armaduras.webp",
+   "im": "img/emblemas/armaduras.webp",
    "f": [
     "Tipo",
     "Nombre original",
@@ -234,7 +207,7 @@
    "k": "caballeria",
    "n": "Caballería y carros de guerra",
    "x": "Jinetes, carros y animales de guerra: cría, equipo, tripulación y empleo.",
-   "im": "img/militar/caballeria.webp",
+   "im": "img/emblemas/caballeria.webp",
    "f": [
     "Tipo",
     "Animal",
@@ -273,7 +246,7 @@
    "k": "navales",
    "n": "Fuerzas navales",
    "x": "Flotas, barcos de guerra, tripulaciones, puertos y combate en el agua.",
-   "im": "img/militar/navales.webp",
+   "im": "img/emblemas/navales.webp",
    "f": [
     "Estado",
     "Periodo",
@@ -312,7 +285,7 @@
    "k": "tacticas",
    "n": "Tácticas y formaciones",
    "x": "Cómo se colocaban y movían las tropas, y qué sabemos de verdad de cada formación.",
-   "im": "img/militar/tacticas.webp",
+   "im": "img/emblemas/tacticas.webp",
    "f": [
     "Nombre",
     "Estado",
@@ -351,7 +324,7 @@
    "k": "fortificaciones",
    "n": "Fortificaciones y asedios",
    "x": "Murallas, fortalezas y fronteras, y las formas de atacarlas y defenderlas.",
-   "im": "img/militar/fortificaciones.webp",
+   "im": "img/emblemas/fortificaciones.webp",
    "f": [
     "Lugar",
     "Construcción",
@@ -390,7 +363,7 @@
    "k": "batallas",
    "n": "Batallas y guerras",
    "x": "Conflictos explicados de principio a fin: causas, fuerzas, desarrollo y consecuencias.",
-   "im": "img/militar/batallas.webp",
+   "im": "img/emblemas/batallas.webp",
    "f": [
     "Fecha",
     "Lugar",
@@ -435,7 +408,7 @@
    "k": "generales",
    "n": "Generales y estrategas",
    "x": "Quienes dirigieron la guerra, vistos por sus campañas y su forma de mandar.",
-   "im": "img/militar/generales.webp",
+   "im": "img/emblemas/generales.webp",
    "f": [
     "Nombre original",
     "Cargo",
@@ -474,7 +447,7 @@
    "k": "rangos",
    "n": "Rangos y organización militar",
    "x": "Grados, cadena de mando y división de las tropas, con sus nombres originales.",
-   "im": "img/militar/rangos.webp",
+   "im": "img/emblemas/rangos.webp",
    "f": [
     "Estado",
     "Periodo",
@@ -513,7 +486,7 @@
    "k": "reclutamiento",
    "n": "Reclutamiento y entrenamiento",
    "x": "Quién iba a la guerra, por qué, cuánto tiempo y cómo se preparaba.",
-   "im": "img/militar/reclutamiento.webp",
+   "im": "img/emblemas/reclutamiento.webp",
    "f": [
     "Estado",
     "Periodo",
@@ -552,7 +525,7 @@
    "k": "logistica",
    "n": "Logística militar",
    "x": "Víveres, transporte, caminos y almacenes: lo que mantenía en marcha a un ejército.",
-   "im": "img/militar/logistica.webp",
+   "im": "img/emblemas/logistica.webp",
    "f": [
     "Estado",
     "Periodo",
@@ -591,7 +564,7 @@
    "k": "tecnologia",
    "n": "Tecnología e ingeniería militar",
    "x": "Inventos, máquinas, metales y obras que cambiaron la forma de hacer la guerra.",
-   "im": "img/militar/tecnologia.webp",
+   "im": "img/emblemas/tecnologia.webp",
    "f": [
     "Tipo",
     "Primera prueba conocida",
@@ -631,7 +604,7 @@
   {"id": "mil-falange-lagash", "k": "tacticas", "t": "La falange de Lagash", "x": "La formación cerrada de escudos y lanzas de la Estela de los Buitres: qué se ve, qué se deduce y qué no se sabe.", "civ": ["sumer"], "y": [-2475, -2425], "f": "c. 2450 a. C.", "ref": ["eannatum-de-lagash", "guerra-entre-lagash-y-umma"]},
   {"id": "mil-ejercitos-ciudades-sumerias", "k": "ejercitos", "t": "Los ejércitos de las ciudades sumerias", "x": "Cómo reunían tropa las ciudades de Sumer antes de los imperios, y por qué no podemos hablar todavía de un ejército profesional.", "civ": ["sumer"], "y": [-2900, -2334], "f": "c. 2900 – 2334 a. C.", "ref": ["lagash", "umma", "ur"]},
   {"id": "mil-ejercito-ur-iii", "k": "ejercitos", "t": "El ejército de la III dinastía de Ur", "x": "El ejército mejor documentado del III milenio: soldados fijos, trabajadores movilizados, generales y guarniciones, contados en tablillas de cuentas.", "civ": ["sumer"], "y": [-2112, -2004], "f": "2112 – 2004 a. C.", "ref": ["iii-dinastia-de-ur", "shulgi"]},
-  {"id": "mil-lancero-sumerio", "k": "guerreros", "t": "El lancero sumerio", "x": "Quién era el hombre de la lanza, qué llevaba encima y qué parte de su vida se nos escapa.", "civ": ["sumer"], "y": [-2600, -2340], "f": "c. 2600 – 2340 a. C.", "ref": ["cementerio-real-de-ur", "estela-de-los-buitres"]},
+  {"id": "mil-lancero-sumerio", "k": "unidades", "t": "El lancero sumerio", "x": "Quién era el hombre de la lanza, qué llevaba encima y qué parte de su vida se nos escapa.", "civ": ["sumer"], "y": [-2600, -2340], "f": "c. 2600 – 2340 a. C.", "ref": ["cementerio-real-de-ur", "estela-de-los-buitres"]},
   {"id": "mil-armas-sumerias", "k": "armamento", "t": "Las armas de Sumer", "x": "Lanzas, hachas, puñales, mazas, arcos y hondas: de qué estaban hechos, quién los usaba y cuáles eran solo para lucir.", "civ": ["sumer"], "y": [-2900, -2004], "f": "c. 2900 – 2004 a. C.", "ref": ["cementerio-real-de-ur", "ur"]},
   {"id": "mil-cascos-escudos-capas", "k": "armaduras", "t": "Cascos, escudos y capas sumerios", "x": "La protección del soldado sumerio: un casco que conocemos bien, un escudo que solo vemos en piedra y una capa que nadie sabe de qué era.", "civ": ["sumer"], "y": [-2600, -2340], "f": "c. 2600 – 2340 a. C.", "ref": ["cementerio-real-de-ur", "meskalamdug"]},
   {"id": "mil-carro-de-guerra-sumerio", "k": "caballeria", "t": "El carro de guerra sumerio", "x": "Cuatro ruedas macizas, dos hombres y cuatro animales que no eran caballos: el vehículo más famoso de Sumer y una discusión sin cerrar.", "civ": ["sumer"], "y": [-2600, -2340], "f": "c. 2600 – 2340 a. C.", "ref": ["ur", "kish", "umm-el-marra"]},
