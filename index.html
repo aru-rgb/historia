@@ -676,6 +676,13 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 @container (max-height:134px) and (max-width:230px){.uno .mz:not(.a,.g) small{display:none}.uno .mz:not(.a,.g) h2{font-size:14px;margin-block:auto}.uno .mz:not(.a,.g)>img{height:min(52cqh,46px);right:9px}.uno .mz:not(.a,.g)>:not(img){margin-inline:10px 0;max-width:calc(100% - 64px)}}
 @media(max-height:700px) and (max-width:700px){.uno.lista .sltpl p,.uno.lista .mlvacio{display:none}}
 @container (max-width:420px){.uno .mz.g h2,.uno .mz.a h2{font-size:clamp(16.5px,17cqh,21px)}.uno .mz.g p{font-size:14px}.uno .mz.g>img{height:min(66cqh,130px)}}
+/* Página Enciclopedias: siete cuadros iguales. En ordenador, siete columnas; en tableta, cuatro y tres centrados; en móvil, siete filas. */
+.uno.mzhub .mzs{grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}.uno.mzhub .mz.i{--pa:18px;gap:8px}.uno.mzhub .mz.i>:not(img){margin-inline:var(--pa);max-width:none}.uno.mzhub .mz.i h2{font-size:clamp(15.5px,13cqw,29px)}.uno.mzhub .mz.i p{display:block;font-size:14.5px}.uno.mzhub .mz.i small{margin-bottom:var(--pa)}
+.uno.mzhub .mz.i>img{inset:30px 0 auto;top:7cqh;right:0;margin:0 auto;width:min(80cqw,35cqh);height:auto;translate:0}
+@media(min-width:1101px) and (max-height:560px){.uno.mzhub .mz.i p{display:none}}
+@media(min-width:1101px){.uno.mzhub .mz.i{justify-content:flex-start}.uno.mzhub .mz.i h2{margin-top:45cqh}.uno.mzhub .mz.i small{margin-top:auto}}
+@media(min-width:701px) and (max-width:1100px){.uno.mzhub .mzs{grid-template-columns:repeat(8,minmax(0,1fr))}.uno.mzhub .mz.i{grid-column:span 2;justify-content:flex-end}.uno.mzhub .mz.i:nth-child(5){grid-column:2/span 2}.uno.mzhub .mz.i>img{width:min(60cqw,46cqh)}.uno.mzhub .mz.i h2{font-size:clamp(17px,10cqw,24px)}.uno.mzhub .mz.i p{display:none}}
+@media(max-width:700px){.uno.mzhub .mzs{grid-template-columns:minmax(0,1fr);gap:9px}.uno.mzhub .mz.i{gap:2px}.uno.mzhub .mz.i>:not(img){max-width:calc(100% - 118px)}.uno.mzhub .mz.i h2{font-size:clamp(16.5px,24cqh,20px)}.uno.mzhub .mz.i p{display:none}.uno.mzhub .mz.i small{margin-bottom:0}.uno.mzhub .mz.i>img{inset:auto 16px auto auto;top:50%;translate:0 -50%;width:86px;height:80cqh;object-fit:contain}}
 @media(max-width:700px){.uno.lista .efs{grid-template-columns:repeat(2,min(50% - 6px,(100dvh - var(--nav,183px) - 190px)/1.64))}.uno.lista .mzdo{display:block;padding-top:10px}.uno.lista .mzdo .efi{float:left;width:132px;margin:10px 16px 12px 0}.uno.lista .mzdo h1{font-size:27px;padding-top:10px}.uno.lista .mzdo h1+p{font-size:15px;margin-bottom:0}.uno.lista .mzdo .sltpl{clear:both;margin-top:0}}
 @media(prefers-reduced-motion:reduce){.efi,.mz,#mlout .mlvacio{animation:none!important}.efi img,.efi .x,.mz>img,.mz::after{transition:none}}
 /* Geopolítica interactiva (#politica/atlas) */
@@ -3052,9 +3059,9 @@ async function encDatos(E){
   d.st={e:-1,z:"",c:"",q:""};
   d.docs.forEach(x=>{const C=x.civ.map(id=>byId[id]).filter(Boolean);x.zs=x.z||[...new Set(C.map(c=>c.z))];x.cn=C.map(c=>c.t);
     x.es=D.epochs.map((e,i)=>x.y&&x.y[0]<(e.y1??1e9)&&x.y[1]>=e.y0?i:-1).filter(i=>i>=0)});return E.d=d}
-/* Cuadros del mosaico: L = [{t,x,n,h,c,im}]; im es el emblema dorado. El primero va grande y el resto se reparte sin dejar huecos. */
-const MZF={2:"gg",3:"gaa",4:"ga--",5:"g----",6:"ga--aa",7:"gga--aa"};
-const mosaico=L=>`<div class="mzs">${L.map((o,i)=>{const f=(MZF[L.length]||"")[i]||"-";return `<a class="mz ${f}${o.n?"":" no"}" href="${o.h}" style="--c:${o.c};--i:${i};--x:${[18,82,30,70,50,12][i%6]}%;--y:${[10,0,20,8,0,30][i%6]}%"><img src="${o.im}" alt="" width="440" height="440"><h2>${esc(o.t)}</h2>${f==="-"?"":`<p>${o.x}</p>`}<small>${o.n?`<b>${o.n}</b> <span>${pl(o.n,"documento","documentos")}</span>`:"Sin documentos todavía"}</small></a>`}).join("")}</div>`;
+/* Cuadros del mosaico: L = [{t,x,n,h,c,im}]; im es el emblema dorado. El primero va grande y el resto se reparte sin dejar huecos; con «iguales», todos miden lo mismo. */
+const MZF={2:"gg",3:"gaa",4:"ga--",5:"g----",6:"ga--aa"};
+const mosaico=(L,iguales)=>`<div class="mzs">${L.map((o,i)=>{const f=iguales?"i":(MZF[L.length]||"")[i]||"-";return `<a class="mz ${f}${o.n?"":" no"}" href="${o.h}" style="--c:${o.c};--i:${i};--x:${[18,82,30,70,50,12][i%6]}%;--y:${[10,0,20,8,0,30][i%6]}%"><img src="${o.im}" alt="" width="440" height="440"><h2>${esc(o.t)}</h2>${f==="-"?"":`<p>${o.x}</p>`}<small>${o.n?`<b>${o.n}</b> <span>${pl(o.n,"documento","documentos")}</span>`:"Sin documentos todavía"}</small></a>`}).join("")}</div>`;
 /* Alto del menú, para que las páginas de una pantalla (.uno) sepan cuánto les queda. */
 new ResizeObserver(()=>{const n=document.querySelector("nav");document.documentElement.style.setProperty("--nav",n.offsetHeight+"px")}).observe(document.querySelector("nav"));
 const migas=L=>`<div class="mig" role="navigation" aria-label="Dónde estás">${L.map(([t,h])=>`<a href="${h}">${esc(t)}</a>`).join("<i>/</i>")}</div>`;
@@ -3517,7 +3524,7 @@ async function geopolitica(cual,arg){
 /* Página Enciclopedias: un cuadro por cada una de ENCD. */
 async function enciclopedias(){
   const Es=Object.values(ENCD);if(!Es.every(E=>E.d))await Promise.all(Es.map(E=>encDatos(E).catch(()=>{})));if(location.hash!=="#enciclopedias")return;
-  app.innerHTML=`<div class="tlstage mlstage mzhub uno"><header class="mzcab"><h1>Enciclopedias</h1><p>Épocas cuenta cada civilización en conjunto. Aquí cada disciplina se estudia por separado y con mucho más detalle.</p></header>${mosaico(Es.map(E=>({t:E.tab,x:esc(E.r),n:E.d?E.d.docs.length:0,h:"#"+E.h,c:E.c,im:E.im})))}</div>`;
+  app.innerHTML=`<div class="tlstage mlstage mzhub uno"><header class="mzcab"><h1>Enciclopedias</h1><p>Épocas cuenta cada civilización en conjunto. Aquí cada disciplina se estudia por separado y con mucho más detalle.</p></header>${mosaico(Es.map(E=>({t:E.tab,x:esc(E.r),n:E.d?E.d.docs.length:0,h:"#"+E.h,c:E.c,im:E.im})),1)}</div>`;
   document.body.classList.add("nofoot");
 }
 function route(){
