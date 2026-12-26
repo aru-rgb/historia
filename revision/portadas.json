@@ -1348,5 +1348,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:39:46Z",
   "kb": 96.8
+ },
+ "rel-creencias": {
+  "estado": "pendiente",
+  "titulo": "Creencias y doctrinas",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/rel-creencias.webp",
+  "mini": "img/portadas-enc/rel-creencias-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "90cf7a4770379d48",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:40:21Z",
+  "kb": 130.2
  }
 }
