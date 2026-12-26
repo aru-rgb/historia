@@ -538,5 +538,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T03:01:43Z",
   "kb": 102.2
+ },
+ "gr-como-guerra": {
+  "estado": "pendiente",
+  "titulo": "Cómo se hacía la guerra",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-como-guerra.webp",
+  "mini": "img/portadas-enc/gr-como-guerra-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "8bc39b6c14ef9b89",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T03:02:18Z",
+  "kb": 75.7
  }
 }
