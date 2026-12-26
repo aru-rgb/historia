@@ -862,5 +862,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:25:29Z",
   "kb": 89.1
+ },
+ "arq-publicos": {
+  "estado": "pendiente",
+  "titulo": "Edificios públicos",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/arq-publicos.webp",
+  "mini": "img/portadas-enc/arq-publicos-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "2ab9eea50590d235",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:26:01Z",
+  "kb": 135.3
  }
 }
