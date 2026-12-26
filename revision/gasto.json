@@ -1,8 +1,8 @@
 {
  "meses": {
   "2026-12": {
-   "usd": 12.7852,
-   "imagenes": 194
+   "usd": 12.8394,
+   "imagenes": 195
   }
  },
  "historial": [
@@ -4112,6 +4112,28 @@
      "text_tokens": 0
     },
     "total_tokens": 2063
+   },
+   "ciclo": "2026-12-14 → 2027-01-14",
+   "tipo": "prueba",
+   "regeneracion": false
+  },
+  {
+   "fecha": "2026-12-26T03:27:09Z",
+   "perfil": "portadas",
+   "id": "arq-urbanismo",
+   "usd": 0.0542,
+   "usage": {
+    "input_tokens": 314,
+    "input_tokens_details": {
+     "image_tokens": 0,
+     "text_tokens": 314
+    },
+    "output_tokens": 1756,
+    "output_tokens_details": {
+     "image_tokens": 1756,
+     "text_tokens": 0
+    },
+    "total_tokens": 2070
    },
    "ciclo": "2026-12-14 → 2027-01-14",
    "tipo": "prueba",

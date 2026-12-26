@@ -898,5 +898,23 @@
   "coste_usd": 0.0542,
   "fecha": "2026-12-26T03:26:34Z",
   "kb": 98.3
+ },
+ "arq-urbanismo": {
+  "estado": "pendiente",
+  "titulo": "Ciudades y urbanismo",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/arq-urbanismo.webp",
+  "mini": "img/portadas-enc/arq-urbanismo-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "1a7c2b6521d6f699",
+  "coste_usd": 0.0542,
+  "fecha": "2026-12-26T03:27:09Z",
+  "kb": 110.8
  }
 }
