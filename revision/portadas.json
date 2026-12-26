@@ -520,5 +520,23 @@
   "coste_usd": 0.0543,
   "fecha": "2026-12-26T03:01:09Z",
   "kb": 104.7
+ },
+ "gr-con-que-luchaba": {
+  "estado": "pendiente",
+  "titulo": "Con qué luchaba",
+  "categoria": "sujeto",
+  "epoca": null,
+  "archivo": "img/portadas-enc/gr-con-que-luchaba.webp",
+  "mini": "img/portadas-enc/gr-con-que-luchaba-mini.webp",
+  "fondo": null,
+  "modelo": "gpt-image-2.6-sunburst",
+  "calidad": "high",
+  "complejidad": "high",
+  "tamano": "1024x1024",
+  "referencias": [],
+  "prompt_sha": "c6b387b238010fed",
+  "coste_usd": 0.0543,
+  "fecha": "2026-12-26T03:01:43Z",
+  "kb": 102.2
  }
 }
