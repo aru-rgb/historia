@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /* Comprueba niveles y experiencia en un navegador real: reglas, lectura, juego, campaña, ascensos, copia, idiomas y móvil.
-   Uso: node herramientas/niveles/comprobar_niveles.js [carpeta para capturas] [partes: reglas lectura juego ascenso idiomas movil olimpo]. Termina con error si algo falla. */
+   Uso: node herramientas/niveles/comprobar_niveles.js [carpeta para capturas] [partes: reglas lectura juego ascenso idiomas movil olimpo monte]. Termina con error si algo falla. */
 const {chromium, devices} = require("playwright"), http = require("http"), fs = require("fs"), path = require("path");
 const RAIZ = path.resolve(__dirname, "../.."), salida = process.argv[2], mal = [];
 const TIPO = {".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".webp": "image/webp", ".jpg": "image/jpeg", ".png": "image/png", ".svg": "image/svg+xml"};
@@ -13,7 +13,7 @@ const di = (ok, t) => { console.log((ok ? "  bien  " : "  FALLA ") + t); if (!ok
 const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON.stringify(a) === JSON.stringify(b) ? "" : `: ${JSON.stringify(a)}`));
 
 (async () => {
-  await new Promise(r => srv.listen(0, r)); const base = `http://localhost:${srv.address().port}/`, b = await chromium.launch();
+  await new Promise(r => srv.listen(0, r)); const base = `http://localhost:${srv.address().port}/`, b = await chromium.launch({args: ["--enable-unsafe-swiftshader"]});
   const abrir = async (o = {}, reloj) => { const cx = await b.newContext({viewport: {width: 1280, height: 850}, locale: "es-ES", ...o}), p = await cx.newPage(); /* los objetivos semanales también dan experiencia: aquí se apagan (los prueba comprobar_logros.js) */ await p.addInitScript(() => addEventListener("historia:hecho", e => e.stopImmediatePropagation())); if (reloj) await p.clock.install(); p.on("pageerror", e => mal.push("error de la página: " + e.message)); return p; };
   const ir = async (p, h) => { await p.goto(base + h); await p.waitForSelector("#app section,#app .doc"); };
   const foto = (p, n, o) => salida && p.screenshot({path: path.join(salida, n + ".png"), ...o});
@@ -94,7 +94,7 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
       await p.locator(".nv-le").scrollIntoViewIfNeeded(); await foto(p, z + "-lectura"); await poner(p, {xp: 10100, vis: 20}); await p.reload(); await p.waitForSelector(".nv-as[open]"); await p.waitForTimeout(3200); await foto(p, z + "-ascenso"); }
   }
   async function olimpo() {
-    const p = await abrir(); await ir(p, "#lotuyo"); await poner(p, {xp: 16500, vis: 50}); await p.reload(); await p.waitForSelector(".ol");
+    const p = await abrir(); await p.addInitScript(() => { window.OLIMPO_PLANO = 1; }); await ir(p, "#lotuyo"); await poner(p, {xp: 16500, vis: 50}); await p.reload(); await p.waitForSelector(".ol");
     const X = () => p.evaluate(() => document.querySelector(".ol-v").scrollLeft), h = () => tx(p, ".ol-d h3");
     di(await p.locator(".ol-p.luego").count() > 0, "al entrar se empieza al pie del monte"); await p.locator(".ol-c").scrollIntoViewIfNeeded(); await p.waitForFunction(() => !document.querySelector(".luego") && !document.querySelector(".ol.sube"), null, {timeout: 9000});
     igual([await p.locator(".ol-p").count(), await p.locator(".ol-p.si").count(), await tx(p, ".ol-p.ac b"), await h()], [50, 23, "Barón", "Barón"], "50 escalones, 23 subidos, y la subida acaba en el tuyo"); await foto(p, "olimpo");
@@ -104,6 +104,14 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
     const c = await p.locator(".ol-c").boundingBox(), b = await X(); await p.mouse.move(c.x + 300, c.y + 60); await p.mouse.down(); await p.mouse.move(c.x + 700, c.y + 60, {steps: 5}); await p.mouse.up(); di(b - await X() > 300, "se arrastra con el ratón");
     await p.reload(); await p.emulateMedia({reducedMotion: "reduce"}); await p.reload(); await p.waitForSelector(".ol"); await p.waitForTimeout(200); di(await p.locator(".luego").count() === 0 && Math.abs(await X() - a) < 3, "sin animaciones si el dispositivo lo pide");
   }
-  const solo = process.argv.slice(3), T = Object.fromEntries(Object.entries({reglas, lectura, juego, ascenso, idiomas, movil, olimpo}).filter(([n]) => !solo.length || solo.includes(n))); await Promise.all(Object.entries(T).map(([n, f]) => f().catch(e => di(false, `${n}: ${e.message.split("\n").slice(0, 4).join(" ")}`))));
+  // la escena en 3D, dibujada por programa: va despacio, así que se comprueba dónde acaba y no el movimiento
+  async function monte() {
+    const p = await abrir({reducedMotion: "reduce", viewport: {width: 900, height: 640}}); await p.addInitScript(() => { window.OLIMPO_3D = 1; }); await ir(p, "#lotuyo"); await poner(p, {xp: 16500, vis: 50}); await p.reload(); await p.locator(".ol-c").scrollIntoViewIfNeeded(); await p.waitForSelector(".ol.lista", {timeout: 40000});
+    const h = () => tx(p, ".ol-d h3"); igual(await h(), "Barón", "3D: empieza en tu escalón"); await p.waitForSelector(".ol-aqui.ve", {state: "attached", timeout: 20000}); await foto(p, "monte");
+    await p.locator(".ol-f.b").click(); igual(await h(), "Vizconde", "3D: la flecha sube uno"); await p.focus(".ol-3"); await p.keyboard.press("Home"); igual([await h(), await p.getAttribute(".ol-3", "aria-valuetext")], ["Plebeyo", "Plebeyo"], "3D: teclado");
+    await p.click("[data-ver=cima]"); await p.waitForSelector(".ol-yo:not([hidden])", {timeout: 20000}); di(!/Imperator/.test(await tx(p, "#app")), "3D: la cima no anuncia el 51"); await p.click(".ol-yo"); igual(await h(), "Barón", "3D: volver a mi escalón");
+    const c = await p.locator(".ol-3").boundingBox(); await p.mouse.move(c.x + 600, c.y + 120); await p.mouse.down(); await p.mouse.move(c.x + 200, c.y + 120, {steps: 4}); await p.mouse.up(); di(await h() !== "Barón", "3D: se arrastra"); await p.evaluate(() => { location.hash = "#juegos"; }); await p.waitForTimeout(500); di(await p.locator(".ol-3").count() === 0, "3D: al salir se quita");
+  }
+  const solo = process.argv.slice(3), T = Object.fromEntries(Object.entries({reglas, lectura, juego, ascenso, idiomas, movil, olimpo, monte}).filter(([n]) => !solo.length || solo.includes(n))); await Promise.all(Object.entries(T).map(([n, f]) => f().catch(e => di(false, `${n}: ${e.message.split("\n").slice(0, 4).join(" ")}`))));
   await b.close(); srv.close(); console.log(mal.length ? `\n${mal.length} fallos:\n- ${mal.join("\n- ")}` : "\nTodo bien"); process.exit(mal.length ? 1 : 0);
 })();
