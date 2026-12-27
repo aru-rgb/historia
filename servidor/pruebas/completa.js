@@ -106,11 +106,11 @@ let hijo = null, B = null, corte = false;
   const x = await nav(); await x.goto(en); await x.waitForSelector("text=El enlace ya no vale"); await foto(x, "enlace-caducado"); di(true, "un enlace usado se explica");
 
   console.log("--- El fundador");
-  { const f = await nav(); await ir(f, "#militar/mil-falange-lagash"); await sql("insert into public.documentos (id, tipo, texto) values ('mil-falange-lagash', 'militar', 'textos/mil-falange-lagash.html')"); await sql("insert into storage.objects (bucket_id, name) values ('reservado', 'textos/mil-falange-lagash.html'), ('reservado', 'escudos/51.webp'), ('reservado', 'img/uno.webp')");
+  { const f = await nav(); await ir(f, "#militar/mil-falange-lagash"); await sql("insert into public.documentos (id, tipo, texto) values ('mil-falange-lagash', 'militar', 'textos/mil-falange-lagash.html')"); await sql("insert into storage.objects (bucket_id, name) values ('reservado', 'textos/mil-falange-lagash.html'), ('reservado', 'escudos/101.webp'), ('reservado', 'img/uno.webp')");
     const titulo = () => f.locator("#app").innerText(), cambia = c => sql(c + " (select id from auth.users where email = 'dana@ejemplo.es')");
     await entrar(f, "dana@ejemplo.es", "clave-de-dana"); await cerrada(f); await f.waitForTimeout(800); di(!/Prueba reservada/.test(await titulo()) && !await f.evaluate(() => Cuenta.soloYo("mil-falange-lagash")), "otra usuaria no ve lo que no está publicado");
     await cambia("insert into public.fundadores (usuario)"); await f.goto(base + "#militar/mil-falange-lagash"); await f.reload(); await f.waitForSelector("text=Prueba reservada"); di(await f.evaluate(() => /storage\/v1\/object\/sign\/reservado\/img\/uno\.webp/.test(document.querySelector("#body img").src)), "él sí, con sus imágenes");
-    await f.goto(base + "#lotuyo/nivel"); await f.waitForSelector("text=Imperator Supremus"); const t = await titulo(); di(/∞ XP/.test(t) && await f.locator('.nv-t img[src^="blob:"]').count() === 1, "rango 51, puntos infinitos y su escudo"); await foto(f, "fundador");
+    await f.goto(base + "#lotuyo/nivel"); await f.waitForSelector("text=Imperator Supremus"); const t = await titulo(); di(/∞ XP/.test(t) && await f.locator('.nv-t img[src^="blob:"]').count() === 1, "rango 101, puntos infinitos y su escudo"); await foto(f, "fundador");
     await f.evaluate(() => { Acceso.salir(); }); await f.click(".acd form .btn"); await f.waitForFunction(() => !Acceso.usuario()); await f.waitForTimeout(300); di(!/Imperator|∞/.test(await titulo()), "al salir desaparece"); await cambia("delete from public.fundadores where usuario ="); }
 
   console.log("--- Borrar y eliminar");

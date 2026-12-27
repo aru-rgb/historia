@@ -1,6 +1,6 @@
 /* Niveles, rangos y experiencia (puntos 20 a 25 y 29 del plan). Cómo funciona y qué falta: niveles/LEEME.md.
    Sin cuentas todavía: todo está en este navegador, así que es orientativo. Cuando haya servidor, será él quien decida cada
-   movimiento; aquí solo habría que cambiar Datos y aplicar(). El rango 51, Imperator Supremus, lo da el servidor: cuenta/cuenta.js llama a Niveles.fundador(escudo). */
+   movimiento; aquí solo habría que cambiar Datos y aplicar(). El rango 101, Imperator Supremus, lo da el servidor: cuenta/cuenta.js llama a Niveles.fundador(escudo). */
 (function () {
 "use strict";
 const T = s => window.i18nT ? window.i18nT(s) : s;
@@ -11,14 +11,18 @@ const n = v => v.toLocaleString(document.documentElement.lang || "es", {useGroup
 const signo = v => (v > 0 ? "+" : "") + n(v);
 
 /* ---------- Reglas del plan ---------- */
-const CATEG = {bronce: ["Bronce", "#D9935A"], plata: ["Plata", "#C3CCDA"], oro: ["Oro", "#F5C451"], esmeralda: ["Esmeralda", "#3FCB8E"], rubi: ["Rubí", "#F4708C"], diamante: ["Diamante", "#8FD3FF"]};
+const CATEG = {piedra: ["Piedra", "#A9B1BB"], bronce: ["Bronce", "#D9935A"], plata: ["Plata", "#D3DBE6"], oro: ["Oro", "#F5C451"], turquesa: ["Turquesa", "#35CFCB"], zafiro: ["Zafiro", "#6C98FF"], esmeralda: ["Esmeralda", "#3FCB8E"], amatista: ["Amatista", "#B48AFF"], rubi: ["Rubí", "#FF6B80"], diamante: ["Diamante", "#A6DEFF"]};
 const RANGOS = Object.entries({
-  bronce: [["Plebeyo", 0], ["Campesino", 50], ["Aprendiz", 100], ["Ciudadano", 200], ["Artesano", 300], ["Escriba", 450], ["Mercader", 600], ["Navegante", 800], ["Explorador", 1000], ["Patricio", 1250]],
-  plata: [["Escudero", 1500], ["Guerrero", 1800], ["Legionario", 2200], ["Hoplita", 2700], ["Caballero", 3300], ["Centurión", 4000], ["Tribuno", 4800], ["Legado", 5700], ["Estratego", 6700], ["Mariscal", 8000]],
-  oro: [["Hidalgo", 10000], ["Señor feudal", 12500], ["Barón", 15000], ["Vizconde", 18000], ["Conde", 22000], ["Marqués", 26500], ["Duque", 31500], ["Archiduque", 37000], ["Gran Duque", 43000], ["Príncipe", 50000]],
-  esmeralda: [["Magistrado", 58000], ["Arconte", 67000], ["Pretor", 77000], ["Senador", 88000], ["Censor", 100000], ["Cónsul", 115000], ["Procónsul", 132000], ["Sátrapa", 150000], ["Visir", 170000], ["Gran Visir", 192000]],
-  rubi: [["Rajá", 220000], ["Sultán", 250000], ["Kan", 285000], ["Faraón", 325000], ["Monarca", 370000], ["Gran Kan", 420000]],
-  diamante: [["Rey de Reyes", 500000], ["Emperador", 625000], ["César", 800000], ["Augusto", 1000000]]
+  piedra: [["Plebeyo", 0], ["Campesino", 25], ["Peregrino", 50], ["Pescador", 75], ["Colono", 100], ["Leñador", 145], ["Constructor", 195], ["Minero", 245], ["Aprendiz", 295], ["Ciudadano", 370]],
+  bronce: [["Alfarero", 440], ["Tejedor", 520], ["Herrero", 590], ["Artesano", 690], ["Orfebre", 790], ["Escriba", 880], ["Mercader", 980], ["Navegante", 1100], ["Explorador", 1230], ["Patricio", 1350]],
+  plata: [["Recluta", 1470], ["Escudero", 1600], ["Arquero", 1750], ["Lancero", 1950], ["Guerrero", 2150], ["Legionario", 2400], ["Hoplita", 2650], ["Jinete", 2900], ["Caballero", 3200], ["Abanderado", 3550]],
+  oro: [["Centurión", 3900], ["Capitán", 4250], ["Prefecto", 4650], ["Tribuno", 5100], ["Legado", 5550], ["Almirante", 6000], ["General", 6500], ["Estratego", 7100], ["Mariscal", 7750], ["Condestable", 8600]],
+  turquesa: [["Hidalgo", 9600], ["Alcaide", 10700], ["Señor feudal", 12000], ["Barón", 13200], ["Vizconde", 14400], ["Conde", 15800], ["Paladín", 17300], ["Gran Conde", 19100], ["Señor de la Frontera", 21000], ["Marqués", 23100]],
+  zafiro: [["Dux", 25500], ["Duque", 27500], ["Archiduque", 30000], ["Gran Duque", 33000], ["Gran Maestre", 35500], ["Heredero del Trono", 38500], ["Señor de los Mares", 41500], ["Príncipe", 44500], ["Gran Príncipe", 48000], ["Regente", 51500]],
+  esmeralda: [["Magistrado", 55500], ["Tesorero Imperial", 59500], ["Gran Arquitecto", 64000], ["Arconte", 69000], ["Guardián de Esparta", 74000], ["Pretor", 79000], ["Senador", 84500], ["Censor", 90000], ["Cónsul", 96000], ["Procónsul", 102500]],
+  amatista: [["Gobernador", 109500], ["Señor del Nilo", 117000], ["Patriarca", 126000], ["Virrey", 134000], ["Sátrapa", 143000], ["Pachá", 152000], ["Emir", 162000], ["Visir", 172000], ["Gran Visir", 183000], ["Shogun", 195000]],
+  rubi: [["Rajá", 209000], ["Maharajá", 223000], ["Rey de Sumer", 238000], ["León de Judá", 253000], ["Sultán", 270000], ["Kan", 288000], ["Gran Tlatoani", 308000], ["Faraón", 328000], ["Monarca", 350000], ["Gran Kan", 373000]],
+  diamante: [["Hijo del Sol", 397000], ["Rey del Universo", 423000], ["Rey de Reyes", 465000], ["Señor de Bizancio", 505000], ["Zar", 565000], ["Káiser", 630000], ["Hijo del Cielo", 715000], ["Emperador", 800000], ["César", 900000], ["Augusto", 1000000]]
 }).flatMap(([cat, L]) => L.map(([nombre, xp]) => ({nombre, cat, xp}))).map((r, i) => ({nivel: i + 1, ...r}));
 const XP = {general: 25, especializado: 35, civilizacion: 500, perfecta: 25, minPerfecta: 10,
   dif: {1: [2, -1], 2: [5, -3], 3: [10, -5]}, campana: {teniente: [50, 13], capitan: [100, 25], coronel: [200, 50], general: [400, 100]}};
@@ -27,8 +31,8 @@ const PPM = 400, LEIDO = .9;         // palabras por minuto como máximo, y part
 const ABANDONO = 30 * 6e4;           // una partida sin moverse este tiempo se da por dejada
 const nivelDe = xp => { let i = 0; while (i + 1 < RANGOS.length && xp >= RANGOS[i + 1].xp) i++; return RANGOS[i]; };
 
-/* El fundador: puntos infinitos y rango 51. Solo cambia lo que se ve; su experiencia de verdad se sigue guardando igual. El escudo no está en este repositorio */
-const SUP = 51; let FUND = null; const SUPREMO = ["Rango supremo", "#E2B659"];
+/* El fundador: puntos infinitos y rango 101. Solo cambia lo que se ve; su experiencia de verdad se sigue guardando igual. El escudo no está en este repositorio */
+const SUP = 101; let FUND = null; const SUPREMO = ["Rango supremo", "#E2B659"];
 const fundador = escudo => { FUND = escudo === null ? null : {nivel: SUP, nombre: "Imperator Supremus", cat: "supremo", xp: Infinity, escudo}; };
 const puntos = xp => FUND ? "∞" : n(xp);
 
@@ -195,7 +199,7 @@ function lectura(it, body, byId, tipo = "general") {
 }
 
 /* ---------- Piezas ---------- */
-const escudo = (nivel, px, clase = "") => { if (nivel === SUP) return FUND && FUND.escudo ? `<img class="nv-es ${clase}" src="${FUND.escudo}" width="${px}" height="${px}" alt="" decoding="async">` : ""; const t = px > 256 ? 512 : px > 96 ? 256 : 96; return `<img class="nv-es ${clase}" src="niveles/escudos/${t}/${nivel}.webp"${t < 512 ? ` srcset="niveles/escudos/${t}/${nivel}.webp 1x, niveles/escudos/${t === 96 ? 256 : 512}/${nivel}.webp 2x"` : ""} width="${px}" height="${px}" alt="" decoding="async">`; };
+const escudo = (nivel, px, clase = "") => { if (nivel === SUP) return FUND && FUND.escudo ? `<img class="nv-es ${clase}" src="${FUND.escudo}" width="${px}" height="${px}" alt="" decoding="async">` : ""; const t = px > 256 ? 512 : px > 128 ? 256 : 128; return `<img class="nv-es ${clase}" src="niveles/escudos/${t}/${nivel}.webp"${t < 512 ? ` srcset="niveles/escudos/${t}/${nivel}.webp 1x, niveles/escudos/${t * 2}/${nivel}.webp 2x"` : ""} loading="lazy" width="${px}" height="${px}" alt="" decoding="async">`; };
 const deCat = r => r.cat === "supremo" ? SUPREMO : CATEG[r.cat], col = r => deCat(r)[1];
 function avance(xp) {
   if (FUND) return {r: FUND, s: null, barra: '<div class="nv-b" aria-hidden="true"><i style="width:100%"></i></div>', texto: "<span>El rango más alto de AETERNUM. Solo lo tienes tú.</span>"};
@@ -248,8 +252,8 @@ function pagina(byId) {
   const fila = (t, v) => `<tr><th scope="row">${t}</th>${v}</tr>`, uno = v => `<td colspan="2" data-noi18n>${v}</td>`;
   const que = m => m[3] === "doc" || m[3] === "civ" ? byId[m[4]] ? `<a href="#doc-${m[4]}">${esc(byId[m[4]].t)}</a>` : "" : m[3] === "juego" ? "<span>¿Quién es?</span>" : m[3] === "semana" ? `<span>${esc(m[4])}</span>` : `<span data-noi18n>${esc(m[4])}</span>`;
   return `${window.Olimpo.html()}
-  <details class="nv-todos"><summary>Ver todos los rangos en una lista</summary><p class="bsub">Es una clasificación simbólica inspirada en distintas civilizaciones, no una equivalencia real entre cargos. Los escudos son diseños originales de AETERNUM.</p>
-  ${Object.entries(CATEG).map(([k, [nom, c]]) => `<section class="nv-c" style="--k:${c};--n:${{rubi: 6, diamante: 4}[k] || 5}"><h3>${nom}</h3><ul>${RANGOS.filter(x => x.cat === k).map(x => { const si = x.nivel <= r.nivel; return `<li class="${si ? "si" : "no"}${x === r ? " ac" : ""}"${x === r ? ' aria-current="true"' : ""}>${escudo(x.nivel, 112)}<small><span>Nivel</span> <span data-noi18n>${x.nivel}</span></small><b>${x.nombre}</b><span data-noi18n>${n(x.xp)} XP</span><em>${x === r ? "Tu rango" : si ? "Conseguido" : "Pendiente"}</em></li>`; }).join("")}</ul></section>`).join("")}${FUND ? `<section class="nv-c" style="--k:${SUPREMO[1]}"><h3>${SUPREMO[0]}</h3><ul><li class="si ac" aria-current="true">${escudo(SUP, 112)}<small><span>Nivel</span> <span data-noi18n>${SUP}</span></small><b data-noi18n>${FUND.nombre}</b><span data-noi18n>∞ XP</span><em>Tu rango</em></li></ul></section>` : ""}</details>
+  <details class="nv-todos"><summary>Ver todos los rangos en una lista</summary><p class="bsub">Es una clasificación simbólica inspirada en distintas civilizaciones, no una equivalencia real entre cargos. Las insignias son diseños originales de AETERNUM.</p>
+  ${Object.entries(CATEG).map(([k, [nom, c]]) => `<section class="nv-c" style="--k:${c}"><h3>${nom}</h3><ul>${RANGOS.filter(x => x.cat === k).map(x => { const si = x.nivel <= r.nivel; return `<li class="${si ? "si" : "no"}${x === r ? " ac" : ""}"${x === r ? ' aria-current="true"' : ""}>${escudo(x.nivel, 112)}<small><span>Nivel</span> <span data-noi18n>${x.nivel}</span></small><b>${x.nombre}</b><span data-noi18n>${n(x.xp)} XP</span><em>${x === r ? "Tu rango" : si ? "Conseguido" : "Pendiente"}</em></li>`; }).join("")}</ul></section>`).join("")}${FUND ? `<section class="nv-c" style="--k:${SUPREMO[1]}"><h3>${SUPREMO[0]}</h3><ul><li class="si ac" aria-current="true">${escudo(SUP, 112)}<small><span>Nivel</span> <span data-noi18n>${SUP}</span></small><b data-noi18n>${FUND.nombre}</b><span data-noi18n>∞ XP</span><em>Tu rango</em></li></ul></section>` : ""}</details>
   <h2 class="ty-h">Cómo se gana experiencia</h2><div class="nv-g"><table><caption>Lectura</caption><tbody>${fila("Leer un documento entero", uno(`+${XP.general} XP`))}${fila("Leer un documento de una enciclopedia especializada", uno(`+${XP.especializado} XP`))}${fila("Leer todos los documentos de una civilización", uno(`+${XP.civilizacion} XP`))}</tbody></table>
   <table><caption>Preguntas</caption><thead><tr><th scope="col">Dificultad</th><th scope="col">Acierto</th><th scope="col">Error</th></tr></thead><tbody>${[["Fácil", 1], ["Normal", 2], ["Difícil", 3]].map(([t, k]) => fila(t, XP.dif[k].map(v => `<td data-noi18n>${signo(v)} XP</td>`).join(""))).join("")}${fila("Partida perfecta", uno(`+${XP.perfecta} XP`))}</tbody></table>
   <table><caption>Campañas</caption><thead><tr><th scope="col">Categoría</th><th scope="col">Ganarla</th><th scope="col">Sin retiradas</th></tr></thead><tbody>${Object.entries(XP.campana).map(([k, [a, b]]) => fila(window.Campana.CATEGORIAS[k].n, `<td data-noi18n>+${a} XP</td><td data-noi18n>+${a + b} XP</td>`)).join("")}</tbody></table>

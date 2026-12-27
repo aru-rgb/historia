@@ -97,7 +97,7 @@ const servicio = {
 let fundador = null;
 async function verFundador(u) {
   const r = await sb.from("fundadores").select("usuario").maybeSingle(); if (r.error || !r.data) return;
-  const [e, d] = await Promise.all([sb.storage.from("reservado").download("escudos/51.webp"), sb.from("documentos").select("id").eq("publicado", false)]);
+  const [e, d] = await Promise.all([sb.storage.from("reservado").download("escudos/101.webp"), sb.from("documentos").select("id").eq("publicado", false)]);
   if (yo !== u) return; ponerFundador({docs: new Set((d.data || []).map(x => x.id)), escudo: e.error ? "" : URL.createObjectURL(e.data)});
 }
 function ponerFundador(f) {

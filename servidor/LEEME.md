@@ -41,6 +41,6 @@ Proyecto `historia` (`faspdxxjnvfksvxngpqg`), en París, plan gratis. Migración
 1. En Supabase, «Authentication» → «URL Configuration»: `https://aru-rgb.github.io/historia/` como «Site URL» y como única dirección de vuelta.
 2. Google como forma de entrar: cliente de Google Cloud con vuelta a `https://faspdxxjnvfksvxngpqg.supabase.co/auth/v1/callback`. El secreto se escribe solo en Supabase.
 3. Apagar el registro con correo en Supabase. Para abrirlo hacen falta un dominio, un servicio de envío y un captcha: el correo de Supabase solo escribe al equipo del proyecto. Entonces, contraseñas de 10 caracteres.
-4. Migraciones `0002`, `0003` y `0004` (el rango 51 y lo que solo él puede leer): aplicadas el 26-12-2026. La fila de `fundadores` se pone a mano en Supabase.
+4. Migraciones `0002`, `0003` y `0004` (el rango de Imperator Supremus y lo que solo él puede leer): aplicadas el 26-12-2026. La fila de `fundadores` se pone a mano en Supabase.
 5. `cuenta/aviso-legal.html`, `cuenta/terminos.html`, `cuenta/privacidad.html` y `cuenta/cookies.html`, aprobados por Adrià el 26-12-2026. Al cambiarlos hay que subir la versión en `privado.ajustes`, `cuenta.js` y `acceso.js`.
 6. Poner `google: true` en `CONFIG` y probar una entrada real con Google.
