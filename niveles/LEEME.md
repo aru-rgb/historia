@@ -30,9 +30,11 @@ El último rango pide 1.000.000 (Adrià, 26-12-2026); el reparto de los demás n
 
 ## La subida
 
-En el Resumen y, a pantalla completa, en «Nivel y rangos» de «Lo tuyo»: una línea que va escalando, con un escalón por rango. La hacen `olimpo.js` y `olimpo.css`.
+En el Resumen y, a pantalla completa, en «Nivel y rangos» de «Lo tuyo»: el rango de cada cual, en grande sobre una línea que sube. Lo hacen `olimpo.js` y `olimpo.css`.
 
-- Adrià pidió algo minimalista, sin montaña (27-12-2026): el monte en 3D iba lento. Si hiciera falta, está en el historial (PR 98 a 100). No volver a añadir fondos ni efectos.
-- Al moverse solo se desplaza una capa ya dibujada (`.ol-m`), sin filtros en marcha. El brillo de la línea son trazos superpuestos.
-- La línea es fina y gris en lo que falta y del color de cada categoría en lo conseguido; el último tramo llega hasta la experiencia que se tenga.
-- La primera vez de cada visita se sube desde abajo hasta el escalón propio, salvo que el dispositivo pida menos movimiento. Los rangos salen de `RANGOS`. El escalón 101 solo existe para Imperator Supremus.
+- Adrià pidió algo minimalista, sin montaña (27-12-2026): el monte en 3D iba lento (está en los PR 98 a 100). No volver a añadirlo.
+- La línea está quieta y se dibuja una vez por tamaño de pantalla (`mide`); son las insignias las que se deslizan por ella. Al moverse solo cambian posiciones y opacidad de capas ya dibujadas.
+- Está encendida hasta la experiencia que se tenga: la luz acaba entre la insignia propia y la siguiente, con el tanto por ciento. En el rango más alto llega al final.
+- A los lados asoman, en pequeño, el rango anterior y el siguiente. Se pasa de uno a otro con las flechas, el teclado o arrastrando. La rueda baja la página.
+- «Ver todos los rangos» abre una ventana con los 100 por colores; al pulsar uno se ve en grande, y «Volver a mi rango» regresa al propio.
+- La primera vez de cada visita la línea se enciende desde abajo, salvo que el dispositivo pida menos movimiento. Los rangos salen de `RANGOS`. El 101 solo existe para Imperator Supremus.
