@@ -23,7 +23,7 @@ function html() {
     const d = tramo(i, T), y = cy(i, T); if (i >= a) falta.push(d); if (i > a) continue;
     let c = col(i); if (i < a && cat(i) !== cat(i + 1)) { G.push(`<linearGradient id="olc-${i}"><stop offset=".25" stop-color="${c}"/><stop offset=".75" stop-color="${col(i + 1)}"/></linearGradient>`); c = `url(#olc-${i})`; }
     const va = i === a ? ` pathLength="100" stroke-dasharray="${pct(xp, yo, L[i + 1]).toFixed(1)} 200"` : "";
-    hecho.push(`<g data-t="${i}">${`<path class="v"${i === Math.min(a, T - 2) ? ' mask="url(#olk)"' : ""} fill="url(#olv-${cat(i)})" d="${d}V${y + VELO + 60}H${cx(i)}z"/>`}${["h1", "h2", "cu", "br"].map(k => `<path class="${k}"${k === "br" ? ' transform="translate(0 -2)"' : ` stroke="${c}"`} d="${d}"${va}/>`).join("")}</g>`);
+    hecho.push(`<g data-t="${i}">${`<path class="v"${i === Math.min(a, T - 2) ? ' mask="url(#olk)"' : ""} fill="url(#olv-${cat(i)})" d="${d}V${y + VELO + 60}H${cx(i)}z"/>`}${["h1", "h2", "h3", "h4", "h5", "cu", "br"].map(k => `<path class="${k}"${k === "br" ? ' transform="translate(0 -2)"' : ` stroke="${c}"`} d="${d}"${va}/>`).join("")}</g>`);
   }
   // el velo termina fundido donde acaba lo conseguido
   const fin = Math.min(a, T - 2); G.push(`<linearGradient id="olf"><stop stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="olk" maskUnits="userSpaceOnUse" x="${cx(fin)}" y="${cy(fin, T) - DY}" width="${DX}" height="${VELO + 200}"><rect x="${cx(fin)}" y="${cy(fin, T) - DY}" width="${DX}" height="${VELO + 200}" fill="url(#olf)"/></mask>`);
