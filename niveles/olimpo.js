@@ -94,9 +94,9 @@ function activar(app) {
       try {
         const [M] = await Promise.all([import("./olimpo3d.js"), document.fonts.load("700 40px Outfit"), document.fonts.load("600 40px Outfit")]); if (!O.isConnected) return;
         const {xp} = N().Datos.leer(), s = N().RANGOS[yo + 1], c = r => P().deCat(r)[1]; caja.addEventListener("olimpo-roto", aplana);
-        tres = M.crear(caja, {rangos: L.map(r => ({nivel: r.nivel, nombre: r.nombre, cat: r.cat, color: c(r), img: r.escudo || `niveles/escudos/256/${r.nivel}.webp`})), yo, avance: yo + (s ? pct(xp, L[yo], s) / 100 * .99 : 0), quieto, traduce: t => window.i18nT ? window.i18nT(t) : t, alTocar: i => ve(i), alArrastrar: i => { visto = true; if (i !== sel) elige(i); },
+        const m = await M.crear(caja, {rangos: L.map(r => ({nivel: r.nivel, nombre: r.nombre, cat: r.cat, color: c(r), img: r.escudo || `niveles/escudos/256/${r.nivel}.webp`})), yo, avance: yo + (s ? pct(xp, L[yo], s) / 100 * .99 : 0), quieto, traduce: t => window.i18nT ? window.i18nT(t) : t, alTocar: i => ve(i), alArrastrar: i => { visto = true; if (i !== sel) elige(i); },
           alMover: e => { $(".ol-yo").hidden = e.vuelo || Math.abs(e.f - Math.min(yo, T)) < 1.3 && e.lejos < .5; $("[data-ver=monte]").disabled = e.lejos > .7; }});
-        O.classList.add("lista"); if (visto || quieto) tres.ya(sel); else tres.subida(() => { visto = true; });
+        if (!m) return; if (!O.isConnected) return m.fin(); tres = m; O.classList.add("lista"); if (visto || quieto) tres.ya(sel); else tres.subida(() => { visto = true; });
       } catch (e) { console.warn("Olimpo 3D:", e.message); if (O.isConnected) aplana(); }
     }, {rootMargin: "300px"}); cerca.observe($(".ol-c")); return;
   }

@@ -106,7 +106,7 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
   }
   // la escena en 3D, dibujada por programa: va despacio, así que se comprueba dónde acaba y no el movimiento
   async function monte() {
-    const p = await abrir({reducedMotion: "reduce", viewport: {width: 900, height: 640}}); await p.addInitScript(() => { window.OLIMPO_3D = 1; }); await ir(p, "#lotuyo"); await poner(p, {xp: 16500, vis: 50}); await p.reload(); await p.locator(".ol-c").scrollIntoViewIfNeeded(); await p.waitForSelector(".ol.lista", {timeout: 40000});
+    const p = await abrir({reducedMotion: "reduce", viewport: {width: 900, height: 640}}); await p.addInitScript(() => { window.OLIMPO_3D = .12; }); await ir(p, "#lotuyo"); await poner(p, {xp: 16500, vis: 50}); await p.reload(); await p.locator(".ol-c").scrollIntoViewIfNeeded(); await p.waitForSelector(".ol.lista", {timeout: 40000});
     const h = () => tx(p, ".ol-d h3"); igual(await h(), "Barón", "3D: empieza en tu escalón"); await p.waitForSelector(".ol-aqui.ve", {state: "attached", timeout: 20000}); await foto(p, "monte");
     await p.locator(".ol-f.b").click(); igual(await h(), "Vizconde", "3D: la flecha sube uno"); await p.focus(".ol-3"); await p.keyboard.press("Home"); igual([await h(), await p.getAttribute(".ol-3", "aria-valuetext")], ["Plebeyo", "Plebeyo"], "3D: teclado");
     await p.click("[data-ver=cima]"); await p.waitForSelector(".ol-yo:not([hidden])", {timeout: 20000}); di(!/Imperator/.test(await tx(p, "#app")), "3D: la cima no anuncia el 51"); await p.click(".ol-yo"); igual(await h(), "Barón", "3D: volver a mi escalón");
