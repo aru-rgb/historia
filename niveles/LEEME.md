@@ -20,7 +20,7 @@ Los documentos de las enciclopedias dan 35: al abrirlos, llamar a `Niveles.lectu
 
 ## Insignias
 
-Cien rangos en diez colores (Adrià, 27-12-2026). `escudos/{128,256,512}/<nivel>.webp`: siempre el mismo círculo, con un dibujo propio dentro (los 50 de la colección anterior y 50 nuevos) y, fuera, un adorno distinto en cada rango (laurel, rayos, puntas, espadas, segundo aro, murallas, alas, mantos, cristales y coronas). Se dibujan con `circulos.py` y `exportar.py`, en la carpeta del proyecto, `escudos-rango/version-5-circulos/taller/`.
+Cien rangos en diez colores (Adrià, 27-12-2026). `escudos/{128,256,512}/<nivel>.webp`: siempre el mismo círculo, con un dibujo propio dentro (los 50 de la colección anterior y 50 nuevos) y, fuera, un adorno distinto en cada rango (laurel, rayos, puntas, espadas, segundo aro, murallas, alas, cristales y coronas). Se dibujan con `circulos.py` y `exportar.py`, en la carpeta del proyecto, `escudos-rango/version-5-circulos/taller/`.
 El 101 (Imperator Supremus, solo de Adrià) no se sube a este repositorio, que es público: está en el almacén privado (`escudos/101.webp`) y lo pone `cuenta/cuenta.js` con `Niveles.fundador()`. Los puntos infinitos son solo lo que se ve; su experiencia real se guarda igual. En la web se llama siempre Imperator Supremus, no «fundador».
 
 ## Decidido aquí, sin confirmar por Adrià
