@@ -56,7 +56,7 @@ export class Camara {
           if(q>.004){float o=0.;float e=2.2;vec3 l=p;for(int k=0;k<SOLES;k++){l+=cSol*e;o+=dens(l,k==0)*e;e*=2.1;}
             float ext=q*.42;float haz=exp(-o*.30)+.28*exp(-o*.075);float pol=1.-exp(-q*7.);vec3 a=amb*mix(.55,1.25,smoothstep(-26.,6.,p.y));vec3 em=(luz*haz*fase*mix(.55,1.,pol)*2.5+a*.55);
             float ae=aire(ojo,p);em=mix(em,neblina(v),ae);float tr=exp(-ext*paso);S+=T1*em*(1.-tr);dm+=tt*T1*(1.-tr);pm+=T1*(1.-tr);T1*=tr;}}
-        vec4 r=vec4(S,T1);float dd=pm>.01?dm/pm:min(tope,200.);vec4 a=pvAnt*vec4(ojo+v*dd,1.);vec2 u=a.xy/a.w*.5+.5;if(mezcla>0.&&a.w>0.&&all(greaterThan(u,vec2(0.)))&&all(lessThan(u,vec2(1.)))){float m=mezcla*(1.-smoothstep(.004,.05,length(u-vUv))*.45);r=mix(r,texture2D(tAnt,u),m);}
+        vec4 r=vec4(S,T1);float dd=pm>.01?dm/pm:min(tope,200.);vec4 a=pvAnt*vec4(ojo+v*dd,1.);vec2 u=a.xy/a.w*.5+.5;if(mezcla>0.&&a.w>0.&&all(greaterThan(u,vec2(0.)))&&all(lessThan(u,vec2(1.)))){float m=mezcla*(1.-smoothstep(.002,.02,length(u-vUv))*.6);r=mix(r,texture2D(tAnt,u),m);}
         gl_FragColor=r;}`, {PASOS: this.pasos, RAZON: movil ? ".15" : ".086", SOLES: movil ? 2 : 4});
     this.mA = mat({...z, px: {value: new T.Vector2()}, cuadro: this.mN.uniforms.cuadro, f: {value: 1}}, MUNDO + `uniform vec2 px;uniform float cuadro,f;
       void main(){float z0=texture2D(tZ,vUv).r;if(z0>=.99999){gl_FragColor=vec4(1.);return;}vec3 p=mundo(vUv,z0);float D=length(p-ojo);if(D>70.){gl_FragColor=vec4(1.);return;}
