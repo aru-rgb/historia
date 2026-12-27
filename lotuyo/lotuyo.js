@@ -136,7 +136,7 @@ function pagina(h, X) {
       <div class="ty-b"><h2 class="ty-h">Borrar todo</h2><p>Elimina de este navegador el historial, los favoritos, las colecciones, las campañas, los récords de los juegos, el nivel, la experiencia, los logros y los objetivos de la semana. No se puede deshacer.</p><button class="btn ghost ty-r" id="tyborra" data-dos="¿Seguro? Borrar todo">Borrar todo lo mío</button></div><p class="ty-ok" role="status"></p>`;
     },
   };
-  app.innerHTML = `<section class="bsq ty">${cabecera(act)}${V[act]()}</section>`;
+  app.innerHTML = `<section class="bsq ty${act === "nivel" ? " ty-todo" : ""}">${cabecera(act)}${V[act]()}</section>`;
   const otra = () => pagina(h, X), $ = s => app.querySelector(s), aviso = (s, t) => { const p = $(s); if (p) p.textContent = T(t); };
   // lo que no se puede deshacer pide un segundo clic en el mismo botón
   const dos = (b, f) => { if (!b) return; const t = b.textContent; let r = 0; b.onclick = () => { if (b.dataset.va) return f(); b.dataset.va = 1; b.textContent = T(b.dataset.dos); r = setTimeout(() => { delete b.dataset.va; b.textContent = t; }, 5000); }; };

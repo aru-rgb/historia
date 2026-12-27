@@ -41,6 +41,15 @@ const engancha = (m, uni, frag, clave) => {
   m.customProgramCacheKey = () => clave; return m;
 };
 
+/* Versión ligera para la cámara en marcha: el mismo material sin detalle fino, y la luz del cielo resumida en cuatro colores (uAmb) */
+const AMB = `uniform vec3 uAmb[4];vec3 ambiente(vec3 n){return max(uAmb[0]+uAmb[1]*n.x+uAmb[2]*n.y+uAmb[3]*n.z,vec3(0.));}`;
+export const uAmb = {value: [0, 1, 2, 3].map(() => new T.Vector3())};
+const ligero = (uni, frag, clave) => { const m = engancha(new T.MeshLambertMaterial({side: T.DoubleSide}), {...uni, uAmb}, {...frag, dec: frag.dec + AMB}, clave), a = m.onBeforeCompile; m.onBeforeCompile = s => { a(s); s.fragmentShader = s.fragmentShader.replace("#include <lights_fragment_end>", "#include <lights_fragment_end>\nreflectedLight.indirectDiffuse+=ambiente(mN)*diffuseColor.rgb;"); }; return m; };
+export const monteL = tx => ligero({tCo: {value: tx.cocida}, tCoN: {value: tx.cocidaN}, tSom: {value: tx.sombra}}, {vp: "varying vec2 vH;attribute vec2 horno;", vf: "vH=horno;", dec: "varying vec2 vH;uniform sampler2D tCo,tCoN,tSom;", color: `vec3 c=texture2D(tCo,vH).rgb;diffuseColor.rgb=c*c;mN=normalize(texture2D(tCoN,vH).xyz*2.-1.);float so=texture2D(tSom,vH).r;mAO=mix(so,1.,.12);mSol=smoothstep(.02,.42,so+.1);`}, "olimpo-monte-l");
+export const piedraL = (tx, {escala = .34, nieva = 1} = {}) => ligero({tMar: {value: tx.marmol}, uE: {value: escala}, uN: {value: nieva}}, {dec: "uniform sampler2D tMar;uniform float uE,uN;", color: `mN=normalize(vNor)*(gl_FrontFacing?1.:-1.);vec3 a=abs(mN);vec2 u=a.y>a.x&&a.y>a.z?vMun.xz:a.x>a.z?vMun.zy:vMun.xy;vec3 col=texture2D(tMar,u*uE).rgb*1.12;col*=mix(vec3(.34,.36,.40),vec3(1.),clamp((vTin.r-.25)/.7,0.,1.));float mac=mancha(vMun*2.3+11.);
+  col=mix(col,vec3(.80,.835,.88),uN*smoothstep(30.,62.,vMun.y+(mac-.5)*20.)*smoothstep(.55,.9,mN.y)*smoothstep(.42,.64,rz(vMun.xz*1.5)*.55+.1+mac*.55));mAO=mix(.72,1.,smoothstep(-1.,.6,mN.y));diffuseColor.rgb=col;`}, "olimpo-piedra-l");
+export const cantoL = tx => ligero({tRoca: {value: tx.roca}}, {dec: "uniform sampler2D tRoca;" + NIEVE, color: `mN=normalize(vNor);vec3 a=abs(mN);vec2 u=a.y>a.x&&a.y>a.z?vMun.xz:a.x>a.z?vMun.zy:vMun.xy;float mac=mancha(vMun);diffuseColor.rgb=mix(texture2D(tRoca,u*.42).rgb*vTin,vec3(.80,.835,.88),nieve(vMun,mN,.35,mac));mAO=mix(.45,1.,smoothstep(-.6,.7,mN.y));`}, "olimpo-canto-l");
+
 // la nieve se queda en lo alto, en lo llano, en los huecos y a resguardo del viento y del sol
 const NIEVE = `float nieve(vec3 P,vec3 n,float hueco,float mac){float alt=P.y+(mac-.5)*26.;float cob=smoothstep(27.,66.,alt);float um=mix(1.06,.20,pow(cob,.8));
   float q=n.y+(.5-hueco)*.34+dot(normalize(n.xz+1e-4),vec2(-.55,.83))*.09+(mac-.5)*.22;return smoothstep(um-.05,um+.09,q)*smoothstep(0.,.08,cob);}`;
@@ -104,4 +113,12 @@ export function canto(tx) {
     dec: "uniform sampler2D tRoca,tRocaN,tLiq,tNieveN;" + NIEVE,
     color: `vec3 P=vMun,dx=dFdx(P),dy=dFdy(P),nB=normalize(vNor);ivec3 ma,me;vec2 w;ejes(nB,ma,me,w);float mac=mancha(P);const float e=.42;vec3 col=mix(dos(tRoca,P*e,ma,me,w,dx*e,dy*e),dos(tLiq,P*e,ma,me,w,dx*e,dy*e),smoothstep(.4,.65,mac)*smoothstep(55.,20.,P.y)*.7)*vTin;
     mN=normalize(nB+dosN(tRocaN,P*e,ma,me,w,dx*e,dy*e)*.8);float ni=nieve(P,mN,.35,mac);col=mix(col,vec3(.80,.835,.88),ni);mN=normalize(mix(mN,nB,ni*.8));mAO=mix(.45,1.,smoothstep(-.6,.7,nB.y));diffuseColor.rgb=col;`}, "olimpo-canto");
+}
+
+// la malla del monte: p = 1 entera, 2 la mitad de puntos en cada sentido, 4 la cuarta parte
+export function geometria(malla, p) {
+  const d = new DataView(malla), w = d.getUint32(0, true), h = d.getUint32(4, true), f = k => d.getFloat32(8 + k * 4, true), q = new Uint16Array(malla, 32, w * h * 3), A = (w - 1) / p + 1, B = (h - 1) / p + 1, V = new Float32Array(A * B * 3), U = new Float32Array(A * B * 2), X = new Uint32Array((A - 1) * (B - 1) * 6);
+  for (let a = 0, k = 0; a < A; a++) for (let b = 0; b < B; b++, k++) { const s = (a * p * h + b * p) * 3; for (let c = 0; c < 3; c++) V[k * 3 + c] = f(c) + q[s + c] / 65535 * (f(c + 3) - f(c)); U[k * 2] = (a * p / (w - 1) * 4095 + .5) / 4096; U[k * 2 + 1] = (b * p / (h - 1) * 511 + .5) / 512; }
+  for (let a = 0, k = 0; a < A - 1; a++) for (let b = 0; b < B - 1; b++) { const s = a * B + b; X.set([s, s + B, s + 1, s + 1, s + B, s + B + 1], k); k += 6; }
+  const g = new T.BufferGeometry(); g.setAttribute("position", new T.BufferAttribute(V, 3)); g.setAttribute("horno", new T.BufferAttribute(U, 2)); g.setIndex(new T.BufferAttribute(X, 1)); g.computeVertexNormals(); return g;
 }

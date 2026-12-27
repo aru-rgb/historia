@@ -36,3 +36,12 @@
 .tyd-l input{width:20px;height:20px;accent-color:var(--gold);flex:none}.tyd-l span{flex:1;min-width:0;overflow-wrap:anywhere}.tyd-l small{color:var(--mute)}
 .tyd-p{display:flex;justify-content:flex-end}
 @media(max-width:700px){.ty-n{grid-template-columns:repeat(2,minmax(0,1fr))}.ty-q{padding:18px 16px 4px}.ty-p .nv-t img{margin:0}.ty-p .nv-t{grid-template-columns:92px minmax(0,1fr);justify-items:stretch;text-align:left;gap:16px;padding:8px 16px 18px}.ty-p .nv-t img{width:92px;height:92px}.ty-p .nv-t h2{font-size:24px}.ty-t{grid-template-columns:repeat(3,minmax(0,1fr))}.ty-p .nv-t::before{left:-112px;top:-108px}.ty-t a{min-height:104px;padding:13px 4px 10px;font-size:13.5px}.ty-t a:nth-child(3n+1){border-left:0}.ty-t a:nth-child(n+4){border-top:1px solid rgba(255,255,255,.06)}}
+/* la cabecera y el menú van de lado a lado; lo demás, centrado */
+main.wrap:has(>.ty){max-width:none;padding-left:0;padding-right:0}.bsq.ty{max-width:none;margin-top:0}.ty>*{max-width:980px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+.ty>:not(.ty-p,.ol){width:calc(100% - 2*max(4vw,16px))}.ty>.ol{width:calc(100% - 2*max(4vw,16px))}.ty>.ty-p{max-width:none;border-radius:0;border-left:0;border-right:0}
+.ty-p>.ty-q,.ty-p>.nv-t{max-width:1240px;margin-left:auto;margin-right:auto}
+/* «Nivel y rangos»: el menú en una fila baja y la subida ocupando el resto de la pantalla */
+.ty-todo{--menu:78px}.ty-todo .ty-q,.ty-todo .nv-t,.ty-todo .ty-p::before{display:none}.ty-todo .ty-p{margin-bottom:0;height:var(--menu)}.ty-todo .ty-t{height:100%;border-top:0}
+.ty-todo .ty-t a{min-height:0;gap:5px;padding:8px 4px 6px;font-size:13px;justify-content:center}.ty-todo .ty-t svg{width:34px;height:34px;padding:8px;box-shadow:0 0 0 1px rgba(245,196,81,.55)}.ty-todo .ty-t a:hover svg{transform:none}
+.ty-todo>.ol+*{margin-top:36px}
+@media(max-width:1000px){.ty-todo{--menu:74px}.ty-todo .ty-t{display:flex;overflow-x:auto;scrollbar-width:none}.ty-todo .ty-t::-webkit-scrollbar{display:none}.ty-todo .ty-t a{flex:0 0 104px;font-size:12.5px;white-space:nowrap;border-top:0!important}}
