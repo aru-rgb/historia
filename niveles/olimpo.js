@@ -1,29 +1,39 @@
 /* Tu subida: una línea que va escalando, con un escalón por rango (Resumen y «Nivel y rangos» de «Lo tuyo»).
-   Se recorre arrastrando, con el dedo, con la rueda, con las flechas o pulsando un escudo. Al moverse solo se desplaza una capa ya
-   dibujada, sin filtros ni 3D, y si está quieta no se calcula nada: así va fluida en cualquier dispositivo. */
+   Se recorre arrastrando, con el dedo, con la rueda, con las flechas o pulsando una insignia. Al moverse solo se desplaza una capa
+   ya dibujada, sin 3D ni efectos calculados en marcha: así va fluida en cualquier dispositivo. */
 (function () {
 "use strict";
-const DX = 164, DY = 60, LL = 50, PIE = 120, ARRIBA = 260;   // paso y subida de cada escalón, medio rellano y márgenes
+const DX = 190, DY = 66, LL = 56, PIE = 150, ARRIBA = 300;   // paso y subida de cada escalón, medio rellano y márgenes
 const N = () => window.Niveles, P = () => N().piezas;
 let visto = false;   // la subida animada se enseña entera una vez por visita
 const lista = () => { const f = P().fund(); return f ? [...N().RANGOS, f] : N().RANGOS; };
 const cx = i => PIE + i * DX, cy = (i, L) => ARRIBA + (L - 1 - i) * DY;
 const pct = (xp, r, s) => Math.min(100, Math.max(0, (xp - r.xp) / (s.xp - r.xp) * 100));
 // de un rellano al siguiente: medio rellano, la cuesta y el otro medio
-const tramo = (i, L) => { const x = cx(i), y = cy(i, L), a = x + LL, b = x + DX - LL, m = (a + b) / 2; return `M${x} ${y}H${a}C${m} ${y} ${m} ${y - DY} ${b} ${y - DY}H${x + DX}`; };
+const curva = (i, L) => { const x = cx(i), y = cy(i, L), a = x + LL, b = x + DX - LL, m = (a + b) / 2; return `H${a}C${m} ${y} ${m} ${y - DY} ${b} ${y - DY}H${x + DX}`; };
+const tramo = (i, L) => `M${cx(i)} ${cy(i, L)}${curva(i, L)}`;
+const VELO = 230, NL = Math.hypot(DX, DY);   // alto del velo de color bajo la línea; su degradado va perpendicular a la cuesta
 
 function html() {
-  const {deCat, escudo} = P(), {xp} = N().Datos.leer(), L = lista(), T = L.length, yo = P().fund() || N().nivelDe(xp), a = L.indexOf(yo), W = cx(T - 1) + PIE, H = cy(0, T) + 200;
-  const col = i => deCat(L[i])[1], falta = [], hecho = [];
+  const {deCat, escudo} = P(), {xp} = N().Datos.leer(), L = lista(), T = L.length, yo = P().fund() || N().nivelDe(xp), a = L.indexOf(yo), W = cx(T - 1) + PIE, H = cy(0, T) + 340;
+  const col = i => deCat(L[i])[1], cat = i => L[i].cat, falta = [], hecho = [], G = [];
+  // cada color tiene su velo, y entre dos colores la línea pasa de uno a otro
+  [...new Set(L.map(r => r.cat))].forEach(k => { const c = deCat({cat: k})[1], x = cx(0), y = cy(0, T), u = DY / NL, v = DX / NL; G.push(`<linearGradient id="olv-${k}" gradientUnits="userSpaceOnUse" x1="${x}" y1="${y}" x2="${x + u * VELO}" y2="${y + v * VELO}"><stop stop-color="${c}" stop-opacity=".2"/><stop offset=".45" stop-color="${c}" stop-opacity=".06"/><stop offset="1" stop-color="${c}" stop-opacity="0"/></linearGradient>`); });
   for (let i = 0; i < T - 1; i++) {
-    const d = tramo(i, T); if (i >= a) falta.push(`<path d="${d}"/>`);
-    if (i < a) hecho.push(`<path data-t="${i}" d="${d}" stroke="${col(i)}"/>`); else if (i === a) hecho.push(`<path class="ol-va" data-t="${i}" d="${d}" pathLength="100" stroke-dasharray="${pct(xp, yo, L[i + 1]).toFixed(1)} 200" stroke="${col(i)}"/>`);
+    const d = tramo(i, T), y = cy(i, T); if (i >= a) falta.push(d); if (i > a) continue;
+    let c = col(i); if (i < a && cat(i) !== cat(i + 1)) { G.push(`<linearGradient id="olc-${i}"><stop offset=".25" stop-color="${c}"/><stop offset=".75" stop-color="${col(i + 1)}"/></linearGradient>`); c = `url(#olc-${i})`; }
+    const va = i === a ? ` pathLength="100" stroke-dasharray="${pct(xp, yo, L[i + 1]).toFixed(1)} 200"` : "";
+    hecho.push(`<g data-t="${i}">${`<path class="v"${i === Math.min(a, T - 2) ? ' mask="url(#olk)"' : ""} fill="url(#olv-${cat(i)})" d="${d}V${y + VELO + 60}H${cx(i)}z"/>`}${["h1", "h2", "cu", "br"].map(k => `<path class="${k}"${k === "br" ? ' transform="translate(0 -2)"' : ` stroke="${c}"`} d="${d}"${va}/>`).join("")}</g>`);
   }
+  // el velo termina fundido donde acaba lo conseguido
+  const fin = Math.min(a, T - 2); G.push(`<linearGradient id="olf"><stop stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="olk" maskUnits="userSpaceOnUse" x="${cx(fin)}" y="${cy(fin, T) - DY}" width="${DX}" height="${VELO + 200}"><rect x="${cx(fin)}" y="${cy(fin, T) - DY}" width="${DX}" height="${VELO + 200}" fill="url(#olf)"/></mask>`);
+  // el destello que recorre los últimos tramos hasta tu escalón
+  const de = Math.max(0, a - 6), brillo = a ? `<b class="ol-de" style="offset-path:path('M${cx(de)} ${cy(de, T)}${Array.from({length: a - de}, (_, i) => curva(de + i, T)).join("")}');--t:${1.6 + (a - de) * .45}s"></b>` : "";
   const paso = (r, i) => { const si = i <= a, ac = i === a;
-    return `<button type="button" class="ol-p${si ? " si" : ""}${ac ? " ac" : ""}" data-i="${i}" tabindex="-1"${ac ? ' aria-current="step"' : ""} style="--k:${col(i)};left:${cx(i)}px;top:${cy(i, T)}px">${ac ? "<em>Estás aquí</em>" : ""}${escudo(r.nivel, ac ? 92 : 72).replace("<img", '<img draggable="false"')}<i></i><span><small data-noi18n>${r.nivel}</small><b${r.cat === "supremo" ? " data-noi18n" : ""}>${r.nombre}</b></span></button>`; };
+    return `<button type="button" class="ol-p${si ? " si" : ""}${ac ? " ac" : ""}" data-i="${i}" tabindex="-1"${ac ? ' aria-current="step"' : ""} style="--k:${col(i)};left:${cx(i)}px;top:${cy(i, T)}px">${ac ? "<i></i>" : ""}${escudo(r.nivel, ac ? 128 : 104).replace("<img", '<img draggable="false"')}${ac ? "<em>Estás aquí</em>" : ""}<span><small data-noi18n>${r.nivel}</small><b${r.cat === "supremo" ? " data-noi18n" : ""}>${r.nombre}</b></span></button>`; };
   return `<section class="ol" aria-labelledby="olt"><h2 class="ty-h" id="olt">Tu subida al Olimpo</h2>
-  <div class="ol-z">${Object.entries(P().CATEG).map(([k, [nom, c]]) => { const G = L.filter(r => r.cat === k), si = G.filter(r => r.nivel <= yo.nivel).length; return `<button type="button" data-a="${L.indexOf(G[0])}" data-k="${k}" style="--k:${c}"${si ? ' class="si"' : ""}><span>${nom}</span><small data-noi18n>${si} / ${G.length}</small></button>`; }).join("")}</div>
-  <div class="ol-c"><div class="ol-m" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" stroke-linecap="round" aria-hidden="true"><g class="ol-l0">${falta.join("")}</g><g class="ol-l1">${hecho.join("")}</g></svg>${L.map(paso).join("")}</div>
+  <div class="ol-z">${Object.entries(P().CATEG).map(([k, [nom, c]]) => { const G = L.filter(r => r.cat === k), si = G.filter(r => r.nivel <= yo.nivel).length; return `<button type="button" data-a="${L.indexOf(G[0])}" data-k="${k}" style="--k:${c};--v:${si / G.length}"${si ? ' class="si"' : ""}><span>${nom}</span><small data-noi18n>${si} / ${G.length}</small></button>`; }).join("")}</div>
+  <div class="ol-c"><div class="ol-g"></div><div class="ol-g"></div><div class="ol-m" style="width:${W}px;height:${H}px"><svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" fill="none" aria-hidden="true"><defs>${G.join("")}</defs><g class="ol-l0"><path d="${falta.join("")}"/><path d="${falta.join("")}"/></g><g class="ol-l1">${hecho.join("")}</g></svg>${brillo}${L.map(paso).join("")}</div>
   <button type="button" class="ol-f a" data-d="-1" aria-label="Escalón anterior" title="Escalón anterior">‹</button><button type="button" class="ol-f b" data-d="1" aria-label="Escalón siguiente" title="Escalón siguiente">›</button><button type="button" class="ol-yo" hidden>Volver a mi escalón</button></div>
   <div class="ol-d" aria-live="polite"></div></section>`;
 }
@@ -32,20 +42,20 @@ function detalle(r) {
   const {deCat, escudo, avance, n} = P(), {xp} = N().Datos.leer(), F = P().fund(), yo = F || N().nivelDe(xp), [cat, c] = deCat(r);
   const t = r.nivel === yo.nivel ? `<b class="ol-ok">Estás aquí</b> · ${avance(xp).texto}` : r.nivel < yo.nivel ? '<b class="ol-ok">Escalón conseguido</b>'
     : `<span>Te faltan</span> <b data-noi18n>${n(r.xp - xp)} XP</b> <span>para llegar a este escalón</span>`;
-  return `<div style="--k:${c}">${escudo(r.nivel, 96)}<div><p class="nv-k"><span>Nivel</span> <span data-noi18n>${r.nivel}</span> · <span>${cat}</span></p><h3${r === F ? " data-noi18n" : ""}>${r.nombre}</h3><p class="ol-q"><span data-noi18n>${r === F ? "∞" : n(r.xp)} XP</span></p><p class="nv-f">${t}</p></div></div>`;
+  return `<div style="--k:${c}">${escudo(r.nivel, 128)}<div><p class="nv-k"><span>Nivel</span> <span data-noi18n>${r.nivel}</span> · <span>${cat}</span></p><h3${r === F ? " data-noi18n" : ""}>${r.nombre}</h3><p class="ol-q"><span data-noi18n>${r === F ? "∞" : n(r.xp)} XP</span></p><p class="nv-f">${t}</p></div></div>`;
 }
 
 function activar(app) {
   const O = app.querySelector(".ol"); if (!O) return;
   const $ = s => O.querySelector(s), c = $(".ol-c"), m = $(".ol-m"), L = lista(), T = L.length, quieto = P().quieto(), todo = !!O.closest(".ty-todo");
-  const B = [...O.querySelectorAll(".ol-p")], Z = [...O.querySelectorAll(".ol-z button")], tramos = [...O.querySelectorAll("[data-t]")], yo = B.findIndex(b => b.classList.contains("ac"));
+  const B = [...O.querySelectorAll(".ol-p")], Z = [...O.querySelectorAll(".ol-z button")], tramos = [...O.querySelectorAll("[data-t]")], yo = B.findIndex(b => b.classList.contains("ac")), G = [...O.querySelectorAll(".ol-g")]; let luz = 0, cual = "";
   let sel = yo, f = yo, meta = yo, va = 0, antes = 0, viaje = null, w = 0, h = 0;   // f: escalón (con decimales) que está en el centro
   const tope = x => Math.min(T - 1, Math.max(0, x));
   // en los extremos la vista se adelanta un poco para no dejar media pantalla vacía
   const suave = x => { x = Math.min(1, Math.max(0, x)); return x * x * (3 - 2 * x); };
   const pinta = () => {
-    const g = f + Math.max(0, w / 2 - 170) / DX * suave(1 - f / 8) - Math.max(0, w / 2 - 260) / DX * suave((f - T + 9) / 8), y = h * (w < 700 ? .47 : .56) + cy(f, T) - cy(g, T);
-    m.style.transform = `translate3d(${(w / 2 - cx(g)).toFixed(2)}px,${(Math.min(h - 90, Math.max(200, y)) - cy(f, T)).toFixed(2)}px,0)`; $(".ol-yo").hidden = Math.abs(f - yo) * DX < w / 2 - 60;
+    const g = f + Math.max(0, w / 2 - 190) / DX * suave(1 - f / 8) - Math.max(0, w / 2 - 290) / DX * suave((f - T + 9) / 8), y = h * (w < 700 ? .42 : .56) + cy(f, T) - cy(g, T);
+    m.style.transform = `translate3d(${(w / 2 - cx(g)).toFixed(2)}px,${(Math.min(h - 120, Math.max(215, y)) - cy(f, T)).toFixed(2)}px,0)`; $(".ol-yo").hidden = Math.abs(f - yo) * DX < w / 2 - 60;
   };
   const para = () => { if (viaje) { viaje = null; enciende(T); } };
   const enciende = i => { B.forEach((b, j) => b.classList.toggle("luego", j > i && j <= yo)); tramos.forEach((t, j) => t.classList.toggle("luego", j >= i)); };
@@ -56,8 +66,10 @@ function activar(app) {
     pinta(); if (viaje || f !== meta) va = requestAnimationFrame(tic);
   };
   const anda = () => { if (!va) { antes = 0; va = requestAnimationFrame(tic); } };
+  // al cambiar de color se funde la luz del fondo, y en pantallas estrechas su nombre queda a la vista
+  const tinta = r => { if (r.cat === cual) return; cual = r.cat; luz ^= 1; G[luz].style.setProperty("--k", P().deCat(r)[1]); G.forEach((g, i) => g.classList.toggle("ve", i === luz)); let on = null; Z.forEach(b => { if (b.classList.toggle("on", b.dataset.k === cual)) on = b; }); if (on) { const z = on.parentNode; z.scrollTo({left: on.offsetLeft - (z.clientWidth - on.offsetWidth) / 2, behavior: quieto ? "auto" : "smooth"}); } };
   const elige = (i, foco) => {
-    sel = tope(i); B.forEach((b, j) => { b.tabIndex = j === sel ? 0 : -1; b.classList.toggle("sel", j === sel); }); Z.forEach(b => b.classList.toggle("on", b.dataset.k === L[sel].cat));
+    sel = tope(i); B.forEach((b, j) => { b.tabIndex = j === sel ? 0 : -1; b.classList.toggle("sel", j === sel); }); tinta(L[sel]);
     $(".ol-d").innerHTML = detalle(L[sel]); $(".a").disabled = !sel; $(".b").disabled = sel === T - 1; if (foco) B[sel].focus({preventScroll: true});
   };
   const lleva = x => { para(); visto = true; meta = tope(x); if (quieto) { f = meta; pinta(); } else anda(); };

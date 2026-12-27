@@ -22,15 +22,15 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
 
   async function reglas() {
     const p = await abrir(); await ir(p, "#lotuyo");
-    di(await p.evaluate(() => { const R = Niveles.RANGOS; return R.length === 50 && R[0].xp === 0 && R[49].xp === 1000000 && R.every((x, i) => !i || x.xp > R[i - 1].xp); }), "50 rangos, cada uno con más experiencia que el anterior");
-    igual(await p.evaluate(() => [0, 99, 100, 999, 1000, 999999, 1000000, 9e6].map(x => Niveles.nivelDe(x).nivel)), [1, 2, 3, 8, 9, 49, 50, 50], "nivel según la experiencia; el 51 no se alcanza");
-    di([...Array(50)].every((_, i) => [96, 256, 512].every(t => fs.existsSync(path.join(RAIZ, `niveles/escudos/${t}/${i + 1}.webp`)))), "están los 50 escudos"); di(!fs.existsSync(path.join(RAIZ, "niveles/escudos/512/51.webp")), "el escudo de Imperator Supremus no está en la web");
+    di(await p.evaluate(() => { const R = Niveles.RANGOS; return R.length === 100 && R[0].xp === 0 && R[99].xp === 1000000 && R.every((x, i) => !i || x.xp > R[i - 1].xp); }), "100 rangos, cada uno con más experiencia que el anterior");
+    igual(await p.evaluate(() => [0, 24, 25, 99, 100, 999999, 1000000, 9e6].map(x => Niveles.nivelDe(x).nivel)), [1, 1, 2, 4, 5, 99, 100, 100], "nivel según la experiencia; el 101 no se alcanza");
+    di([...Array(100)].every((_, i) => [128, 256, 512].every(t => fs.existsSync(path.join(RAIZ, `niveles/escudos/${t}/${i + 1}.webp`)))), "están las 100 insignias"); di(!fs.existsSync(path.join(RAIZ, "niveles/escudos/512/101.webp")), "la insignia de Imperator Supremus no está en la web");
     const juega = (k, r, fin = true) => p.evaluate(([k, r, fin]) => { const j = Niveles.partida("quienes"); r.forEach(([d, ok], i) => j.responde(k + i, d, ok)); const x = j.fin(fin); return x && [x.dado, x.rep, x.perfecta]; }, [k, r, fin]);
     igual(await juega("a", Array(10).fill([2, 1])), [75, 0, 25], "10 aciertos en Normal: 50 + 25 de partida perfecta");
     igual(await juega("a", Array(10).fill([2, 1])), [0, 10, 0], "repetir los mismos aciertos no suma ni da la perfecta");
     igual(await juega("b", [[1, 1], [3, 1], [3, 0], [1, 0]]), [6, 0, 0], "suma y resta según la dificultad");
     igual(await juega("c", Array(9).fill([3, 1])), [90, 0, 0], "con menos de 10 preguntas no hay perfecta"); igual(await xp(p), 171, "total");
-    igual(await juega("d", Array(20).fill([3, 0])), [-71, 0, 0], "no baja del mínimo de su rango"); igual(await xp(p), 100, "se queda en 100");
+    igual(await juega("d", Array(20).fill([3, 0])), [-26, 0, 0], "no baja del mínimo de su rango"); igual(await xp(p), 145, "se queda en 145");
     igual(await juega("e", Array(10).fill([4, 1])), [125, 0, 25], "Experto cuenta como Difícil");
     igual(await juega("f", Array(10).fill([1, 1]), false), [20, 0, 0], "sin terminar: suma lo respondido, sin perfecta");
     // recargar a media partida no evita las penalizaciones
@@ -41,7 +41,7 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
     igual([await C(false), await C(false), await C(true), await C(true)], [[50, 0], [0, 0], [0, 13], [0, 0]], "campaña: 50 la primera vez y 13 más una sola vez sin retiradas");
     // copias
     igual(await p.evaluate(() => { const N = Niveles, a = {xp: 120, u: {"doc:ur": [25, 1]}}, b = {xp: 90, u: {"doc:ur": [25, 1], "doc:uruk": [25, 2]}}, r = N.unir(a, b); return [r.xp, N.unir(r, b).xp, N.unir(b, a).xp]; }), [145, 145, 145], "unir copias no duplica");
-    igual(await p.evaluate(() => { const r = Niveles.limpiar({xp: "9", vis: 99, u: {"<b>": [1, 1], "doc:a": [9999, 1]}, h: [["doc:a", 5, 1, "<i>"], 3], q: 4, p: {"juego:x": {r: [["a", 9, 1]]}}}); return [r.xp, r.vis, r.u, r.h, r.p["juego:x"].r]; }), [0, 50, {"doc:a": [500, 1]}, [], []], "una copia manipulada no mete datos raros");
+    igual(await p.evaluate(() => { const r = Niveles.limpiar({xp: "9", vis: 999, u: {"<b>": [1, 1], "doc:a": [9999, 1]}, h: [["doc:a", 5, 1, "<i>"], 3], q: 4, p: {"juego:x": {r: [["a", 9, 1]]}}}); return [r.xp, r.vis, r.u, r.h, r.p["juego:x"].r]; }), [0, 100, {"doc:a": [500, 1]}, [], []], "una copia manipulada no mete datos raros");
     // cada documento publicado pertenece a alguna civilización
     const cat = JSON.parse(fs.readFileSync(path.join(RAIZ, "catalog.json"))).items, civ = JSON.parse(fs.readFileSync(path.join(RAIZ, "niveles/civilizaciones.json"))), de = new Set([...Object.keys(civ), ...Object.values(civ).flat()]), hay = new Set(cat.map(x => x.id));
     igual(cat.filter(x => x.s === 2 && !de.has(x.id)).map(x => x.id), [], "documentos publicados sin civilización en niveles/civilizaciones.json"); igual([...de].filter(x => !hay.has(x)), [], "ids que no existen");
@@ -69,18 +69,18 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
   async function juego() {
     const p = await abrir(); await ir(p, "#juegos/quienes"); await p.waitForSelector("#qxp"); di(/Los aciertos dan/.test(await tx(p, "#qxn")), "por defecto, Puntuación"); await foto(p, "juego-config", {fullPage: true});
     const partida = async () => { await p.click("#qplay"); for (let i = 0; i < 10; i++) { await p.waitForSelector(".qe-opt:not([disabled])"); await p.locator(".qe-opt").first().click(); await p.click("#qnx"); } await p.waitForSelector(".qe-end"); };
-    await poner(p, {xp: 45, vis: 50}); await partida(); const v = await tx(p, ".nv-r"), d = await p.evaluate(() => Niveles.Datos.leer()); di(/Experiencia de esta partida/.test(v) && d.h.length === 1 && d.xp >= 0, `resultado con experiencia (${d.h[0][1]})`); await foto(p, "juego-resultado");
+    await poner(p, {xp: 45, vis: 100}); await partida(); const v = await tx(p, ".nv-r"), d = await p.evaluate(() => Niveles.Datos.leer()); di(/Experiencia de esta partida/.test(v) && d.h.length === 1 && d.xp >= 0, `resultado con experiencia (${d.h[0][1]})`); await foto(p, "juego-resultado");
     await ir(p, "?b#juegos/quienes"); await p.click('#qxp [data-x="0"]'); const antes = await xp(p); await partida(); di(await p.locator(".nv-r").count() === 0 && await xp(p) === antes, "Práctica no cambia la experiencia");
     await ir(p, "?c#juegos/quienes"); await p.click('#qxp [data-x="1"]'); await p.click("#qplay"); await p.waitForSelector(".qe-opt:not([disabled])"); await p.click("#qsk"); await p.click("#qback"); igual(await p.evaluate(() => { const h = Niveles.Datos.leer().h; return h.length; }), 2, "dejarla a medias cuenta lo respondido");
   }
   async function ascenso() {
     const p = await abrir(); await ir(p, "#lotuyo");
     const sube = async (xp, vis, n, t) => { await poner(p, {xp, vis}); await p.reload(); await p.waitForSelector(".nv-as[open]"); if (n) for (const [i, ms] of t.entries()) { await p.waitForTimeout(ms); await foto(p, `${n}-${i + 1}`); } };
-    await sube(220, 3, "ascenso", [500, 900, 900]); di(/Has subido de nivel[\s\S]*Ciudadano[\s\S]*4/.test(await tx(p, ".nv-as")), "ascenso: nuevo rango y nivel"); await p.click(".nv-as button"); await p.waitForTimeout(1800); di(await p.locator(".nv-as[open]").count() === 0, "se enseña una vez");
-    await sube(1500, 10, "categoria", [700, 1150, 1200]); di(/Nueva categoría:[\s\S]*Plata[\s\S]*Escudero/i.test(await tx(p, ".nv-as")) && await p.locator(".nv-as.nv-gran").count() === 1, "cambio de categoría especial"); await p.click(".nv-as a"); await p.waitForSelector("#nvan"); di(!await p.locator("dialog.nv-as").isVisible(), "al cerrar no queda nada de la ventana");
-    igual([await p.locator(".nv-c li").count(), await p.locator(".nv-c li.si").count()], [50, 11], "50 rangos, 11 conseguidos"); await p.evaluate(() => { document.querySelector(".nv-todos").open = true; return Promise.all([...document.images].map(i => i.decode().catch(() => 0))); }); await foto(p, "rangos", {fullPage: true});
+    await sube(220, 3, "ascenso", [500, 900, 900]); di(/Has subido de nivel[\s\S]*Cantero[\s\S]*7/.test(await tx(p, ".nv-as")), "ascenso: nuevo rango y nivel"); await p.click(".nv-as button"); await p.waitForTimeout(1800); di(await p.locator(".nv-as[open]").count() === 0, "se enseña una vez");
+    await sube(1500, 10, "categoria", [700, 1150, 1200]); di(/Nueva categoría:[\s\S]*Plata[\s\S]*Recluta/i.test(await tx(p, ".nv-as")) && await p.locator(".nv-as.nv-gran").count() === 1, "cambio de categoría especial"); await p.click(".nv-as a"); await p.waitForSelector("#nvan"); di(!await p.locator("dialog.nv-as").isVisible(), "al cerrar no queda nada de la ventana");
+    igual([await p.locator(".nv-c li").count(), await p.locator(".nv-c li.si").count()], [100, 21], "100 rangos, 21 conseguidos"); await p.evaluate(() => { document.querySelector(".nv-todos").open = true; return Promise.all([...document.images].map(i => { i.loading = "eager"; return i.decode().catch(() => 0); })); }); await foto(p, "rangos", {fullPage: true});
     await p.click("#nvan"); await p.evaluate(() => { const d = Niveles.Datos.leer(); d.xp = 2100; Niveles.Datos.poner(d); }); await p.reload(); await p.waitForSelector(".nv-as.quieto[open]"); di(await p.evaluate(() => document.querySelector(".nv-as").getAnimations({subtree: true}).length === 0), "sin animaciones si se desactivan");
-    await p.click(".nv-as button"); await poner(p, {xp: 1000000, vis: 50}); await p.reload(); await p.waitForSelector(".ol-d h3"); di(/Has alcanzado el rango más alto/.test(await tx(p, ".ol-d")) && !/Imperator/.test(await tx(p, "#app")), "en el 50 no se anuncia el 51");
+    await p.click(".nv-as button"); await poner(p, {xp: 1000000, vis: 100}); await p.reload(); await p.waitForSelector(".ol-d h3"); di(/Has alcanzado el rango más alto/.test(await tx(p, ".ol-d")) && !/Imperator/.test(await tx(p, "#app")), "en el 100 no se anuncia el 101");
   }
   async function idiomas() {
     const p = await abrir(); await ir(p, "#lotuyo/nivel"); const h = [["doc:ur", 25, 1], ["civ:sumer", 500, 1], ["juego:a", -9, 1], ["etapa:a", 5, 1], ["campana:a", 50, 1], ["campana:a:perfecta", 13, 1]].map((m, i) => [m[0], m[1], 1e12, ["doc", "civ", "juego", "etapa", "campana", "perfecta"][i], i < 2 ? m[0].split(":")[1] : "X"]);
@@ -94,15 +94,15 @@ const igual = (a, b, t) => di(JSON.stringify(a) === JSON.stringify(b), t + (JSON
       await p.locator(".nv-le").scrollIntoViewIfNeeded(); await foto(p, z + "-lectura"); await poner(p, {xp: 10100, vis: 20}); await p.reload(); await p.waitForSelector(".nv-as[open]"); await p.waitForTimeout(3200); await foto(p, z + "-ascenso"); }
   }
   async function olimpo() {
-    const p = await abrir(); await ir(p, "#lotuyo/nivel"); await poner(p, {xp: 16500, vis: 50}); await p.reload(); await p.waitForSelector(".ol");
+    const p = await abrir(); await ir(p, "#lotuyo/nivel"); await poner(p, {xp: 16500, vis: 100}); await p.reload(); await p.waitForSelector(".ol");
     const X = () => p.evaluate(() => -new DOMMatrix(document.querySelector(".ol-m").style.transform).e), h = () => tx(p, ".ol-d h3"), pausa = () => p.waitForTimeout(1300);
     di(await p.locator(".ol-p.luego").count() > 0, "al entrar se empieza abajo"); await p.waitForFunction(() => !document.querySelector(".luego"), null, {timeout: 9000});
-    igual([await p.locator(".ol-p").count(), await p.locator(".ol-p.si").count(), await tx(p, ".ol-p.ac b"), await h()], [50, 23, "Barón", "Barón"], "50 escalones, 23 subidos, y la subida acaba en el tuyo"); await foto(p, "olimpo");
-    const a = await X(); await p.click(".ol-f.b"); igual(await h(), "Vizconde", "la flecha enseña el siguiente"); di(/Te faltan 1[.]500 XP/.test(await tx(p, ".ol-d")), "y lo que falta"); await pausa(); di(await X() > a, "y la vista sube");
-    await p.click(".ol-z button >> nth=5"); igual(await h(), "Rey de Reyes", "cada categoría lleva a su primer escalón"); await pausa(); await p.click(".ol-yo"); await pausa(); igual([await h(), Math.abs(await X() - a) < 3], ["Barón", true], "volver a mi escalón");
-    await p.click('.ol-p[data-i="21"] img'); igual(await h(), "Señor feudal", "pulsar un escalón lo enseña"); await p.keyboard.press("End"); igual(await h(), "Augusto", "con el teclado, al último"); await pausa(); di(!/Imperator/.test(await tx(p, "#app")), "no se anuncia el 51");
+    igual([await p.locator(".ol-p").count(), await p.locator(".ol-p.si").count(), await tx(p, ".ol-p.ac b"), await h()], [100, 46, "Conde", "Conde"], "100 escalones, 46 subidos, y la subida acaba en el tuyo"); await foto(p, "olimpo");
+    const a = await X(); await p.click(".ol-f.b"); igual(await h(), "Landgrave", "la flecha enseña el siguiente"); di(/Te faltan 800 XP/.test(await tx(p, ".ol-d")), "y lo que falta"); await pausa(); di(await X() > a, "y la vista sube");
+    await p.click(".ol-z button >> nth=9"); igual(await h(), "Sapa Inca", "cada categoría lleva a su primer escalón"); await pausa(); await p.click(".ol-yo"); await pausa(); igual([await h(), Math.abs(await X() - a) < 3], ["Conde", true], "volver a mi escalón");
+    await p.click('.ol-p[data-i="44"] img'); igual(await h(), "Vizconde", "pulsar un escalón lo enseña"); await p.keyboard.press("End"); igual(await h(), "Augusto", "con el teclado, al último"); await pausa(); di(!/Imperator/.test(await tx(p, "#app")), "no se anuncia el 101");
     const c = await p.locator(".ol-c").boundingBox(), b = await X(); await p.mouse.move(c.x + 300, c.y + 160); await p.mouse.down(); await p.mouse.move(c.x + 700, c.y + 160, {steps: 5}); await p.mouse.up(); await pausa(); di(b - await X() > 300, "se arrastra con el ratón");
-    const r = await X(); await p.mouse.wheel(0, -600); await pausa(); di(r - await X() > 300 && await p.evaluate(() => scrollY) === 0, "la rueda recorre la línea"); await p.keyboard.press("Escape"); await p.click(".ol-z button >> nth=5"); await p.locator(".ol-p.sel").press("End"); await pausa(); await p.mouse.move(c.x + 300, c.y + 160); await p.mouse.wheel(0, 300); await pausa(); di(await p.evaluate(() => scrollY) > 0, "y al final deja bajar la página");
+    const r = await X(); await p.mouse.wheel(0, -600); await pausa(); di(r - await X() > 300 && await p.evaluate(() => scrollY) === 0, "la rueda recorre la línea"); await p.keyboard.press("Escape"); await p.click(".ol-z button >> nth=9"); await p.locator(".ol-p.sel").press("End"); await pausa(); await p.mouse.move(c.x + 300, c.y + 160); await p.mouse.wheel(0, 300); await pausa(); di(await p.evaluate(() => scrollY) > 0, "y al final deja bajar la página");
     await p.emulateMedia({reducedMotion: "reduce"}); await p.reload(); await p.waitForSelector(".ol"); await p.waitForTimeout(200); di(await p.locator(".luego").count() === 0 && Math.abs(await X() - a) < 3, "sin animaciones si el dispositivo lo pide");
   }
   const solo = process.argv.slice(3), T = Object.fromEntries(Object.entries({reglas, lectura, juego, ascenso, idiomas, movil, olimpo}).filter(([n]) => !solo.length || solo.includes(n))); await Promise.all(Object.entries(T).map(([n, f]) => f().catch(e => di(false, `${n}: ${e.message.split("\n").slice(0, 4).join(" ")}`))));
