@@ -27,3 +27,13 @@ El 51 (Imperator Supremus, exclusivo del fundador) no se sube a este repositorio
 
 400 palabras por minuto y 90 %; 7 días entre aciertos repetidos; Experto cuenta como Difícil; dejar una partida cuenta lo respondido; una etapa de campaña sin fallos no es «partida perfecta».
 El rango 50 pide 1.000.000 (Adrià, 26-12-2026); el reparto de los demás no está confirmado.
+
+## La subida al Olimpo
+
+En el Resumen y en «Nivel y rangos» de «Lo tuyo». Un rellano por rango en una escalinata que rodea un monte, con el templo en la cima.
+
+- `olimpo3d.js`: la escena en 3D. Monte, mármol, nubes, fuego y cielo se generan en el propio código; no hay imágenes ajenas. Se descarga solo al acercarse a ella y se para cuando no se ve. Si el dispositivo va lento, baja sola la nitidez y luego quita las sombras.
+- `three/three.js`: las piezas necesarias de three.js r188 (licencia MIT, en la misma carpeta), servidas desde la propia web. Se rehace con esbuild: un archivo que reexporta los nombres `T.*` que usa `olimpo3d.js` más `mergeGeometries`, con `--bundle --minify --format=esm`.
+- `olimpo.js` y `olimpo.css`: botones, ficha, teclado y la escalera plana, que queda para los dispositivos sin 3D o con ahorro de datos.
+- Para pruebas: `OLIMPO_PLANO = 1` obliga a la plana y `OLIMPO_3D = 1` acepta el 3D por programa.
+ La primera vez de cada visita se sube desde abajo hasta el escalón propio; sin animación si el dispositivo o la persona lo piden. Los rangos salen de `RANGOS`: al cambiar uno, la escalera cambia sola. El escalón 51 solo existe para Imperator Supremus; para los demás, la cima es el templo.
