@@ -18,9 +18,9 @@ Puntos 20 a 25 del plan (prioridad 6). `niveles.js` tiene las reglas, el guardad
 Añadir su id a su civilización en `civilizaciones.json`. `node herramientas/niveles/comprobar_niveles.js` avisa si falta alguno.
 Los documentos de las enciclopedias dan 35: al abrirlos, llamar a `Niveles.lectura(it, body, byId, "especializado")`.
 
-## Insignias
+## Monedas
 
-Cien rangos en diez colores (Adrià, 27-12-2026). `escudos/{128,256,512}/<nivel>.webp`: siempre el mismo círculo, con un dibujo propio dentro (los 50 de la colección anterior y 50 nuevos). Regla de Adrià: a medida que se avanza, más detalle y mejor; cada rango lleva todo lo del anterior y algo más, también al cambiar de color (tabla `T` de `circulos.py`; `monotono.py` lo comprueba). Sin capas ni mantos. Se dibujan con `circulos.py` y `exportar.py`, en la carpeta del proyecto, `escudos-rango/version-5-circulos/taller/`.
+Cien rangos en diez metales, como monedas romanas (Adrià, 31-12-2026). `escudos/{128,256,768}/<nivel>.webp`. Cada una lleva el dibujo de su rango, una leyenda en latín y su número. Regla de Adrià: a medida que se avanza, más detalle y mejor; cada moneda lleva todo lo de la anterior y algo más (`BANDAS` de `monedas.py`: gráfila, dientes, laurel, estrellas, greca y rayos). Las hacen `monedas.py` y `exportar_monedas.py`, en la carpeta del proyecto, `escudos-rango/version-6-monedas/taller/`. Las leyendas en latín están sin revisar por un especialista.
 El 101 (Imperator Supremus, solo de Adrià) no se sube a este repositorio, que es público: está en el almacén privado (`escudos/101.webp`) y lo pone `cuenta/cuenta.js` con `Niveles.fundador()`. Los puntos infinitos son solo lo que se ve; su experiencia real se guarda igual. En la web se llama siempre Imperator Supremus, no «fundador».
 
 ## Decidido aquí, sin confirmar por Adrià
@@ -28,13 +28,12 @@ El 101 (Imperator Supremus, solo de Adrià) no se sube a este repositorio, que e
 400 palabras por minuto y 90 %; 7 días entre aciertos repetidos; Experto cuenta como Difícil; dejar una partida cuenta lo respondido; una etapa de campaña sin fallos no es «partida perfecta».
 El último rango pide 1.000.000 (Adrià, 26-12-2026); el reparto de los demás no está confirmado. Al pasar de 50 a 100 rangos, el nivel de nadie baja.
 
-## La subida
+## Tu rango
 
-En el Resumen y, a pantalla completa, en «Nivel y rangos» de «Lo tuyo»: el rango de cada cual, en grande sobre una línea que sube. Lo hacen `olimpo.js` y `olimpo.css`.
+En el Resumen y, a pantalla completa, en «Nivel y rangos» de «Lo tuyo». Lo hacen `olimpo.js` y `olimpo.css`.
 
-- Adrià pidió algo minimalista, sin montaña (27-12-2026): el monte en 3D iba lento (está en los PR 98 a 100). No volver a añadirlo.
-- La línea está quieta y se dibuja una vez por tamaño de pantalla (`mide`); son las insignias las que se deslizan por ella. Al moverse solo cambian posiciones y opacidad de capas ya dibujadas.
-- Está encendida hasta la experiencia que se tenga: la luz acaba entre la insignia propia y la siguiente, con el tanto por ciento. En el rango más alto llega al final.
-- A los lados asoman, en pequeño, el rango anterior y el siguiente. Se pasa de uno a otro con las flechas, el teclado o arrastrando. La rueda baja la página.
-- «Ver todos los rangos» abre una ventana con los 100 por colores; al pulsar uno se ve en grande, y «Volver a mi rango» regresa al propio.
-- La primera vez de cada visita la línea se enciende desde abajo, salvo que el dispositivo pida menos movimiento. Los rangos salen de `RANGOS`. El 101 solo existe para Imperator Supremus.
+- Adrià pidió algo minimalista, sin montaña ni 3D (27-12-2026), y monedas romanas (31-12-2026). No volver a añadir fondos.
+- La moneda propia va en grande, con sus datos y lo que falta para la siguiente. Debajo, una bandeja con las 100, que se desplaza y se abre centrada en la propia.
+- Al pulsar una, con las flechas o con el teclado, se ve en grande; «Volver a mi rango» regresa. Las que faltan salen apagadas.
+- «Ver todos los rangos» abre una ventana con las 100 por metales.
+- El 101 solo existe para Imperator Supremus. Los rangos salen de `RANGOS`.
