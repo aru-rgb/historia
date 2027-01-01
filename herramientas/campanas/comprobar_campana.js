@@ -57,7 +57,7 @@ const CLAVE = "historia-campanas", leer = n => JSON.parse(fs.readFileSync(path.j
   }
 
   console.log("Pantallas");
-  await ir(p, "#juegos", "#jgcp canvas"); await p.waitForSelector("#jgcp b"); di(await p.locator(".jgcard").count() === 2, "dos juegos en la portada"); await foto(p, "portada-juegos", {fullPage: true});
+  await ir(p, "#juegos", "#jgcp canvas"); await p.waitForSelector("#jgcp b"); di(await p.locator(".jgcard").count() === 3, "tres juegos en la portada"); await foto(p, "portada-juegos", {fullPage: true});
   await p.click('a[href="#juegos/campana"]'); await p.waitForSelector(".cp-c"); await foto(p, "elegir", {fullPage: true});
   const L = "lagash-umma"; await p.click(`a[href="#juegos/campana/${L}"]`); await p.waitForSelector("#cpgo"); await foto(p, "inicio-lagash");
   await p.click(".cp-et [data-e='1']"); di(/Ugiga/.test(await p.innerText("#cpp h2")), "se puede consultar una etapa"); await p.click("#cpv");

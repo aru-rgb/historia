@@ -2,7 +2,7 @@
    Todo está en este navegador y pasa por Datos. Con cuenta, cuenta/cuenta.js guarda además Datos.copia() en el servidor. Las campañas las guarda y comprueba campana/campana.js, y el nivel y la experiencia, niveles/niveles.js. Los logros y los objetivos semanales, logros/logros.js. */
 (function () {
 "use strict";
-const CLAVES = {favoritos: "historia-favoritos", colecciones: "historia-colecciones", lecturas: "historia-lectura", historial: "historia-historial", juego: "historia-quienes", campanas: "historia-campanas", xp: "historia-xp", xplectura: "historia-xp-lectura", logros: "historia-logros"};
+const CLAVES = {favoritos: "historia-favoritos", colecciones: "historia-colecciones", lecturas: "historia-lectura", historial: "historia-historial", juego: "historia-quienes", campanas: "historia-campanas", xp: "historia-xp", xplectura: "historia-xp-lectura", logros: "historia-logros", trivial: "historia-trivial"};
 const LIM = {colecciones: 100, docs: 1000, nombre: 60}, ID = /^[a-z0-9][a-z0-9-]{0,119}$/, MB = 2e6;
 const T = s => window.i18nT ? window.i18nT(s) : s;
 const esObj = x => !!x && typeof x === "object" && !Array.isArray(x);
@@ -11,7 +11,7 @@ const num = (x, a, b) => typeof x === "number" && isFinite(x) ? Math.min(b, Math
 const Datos = {
   leer(k) { const vacio = k === "favoritos" || k === "colecciones" ? [] : {}; try { const d = JSON.parse(localStorage.getItem(CLAVES[k])); return Array.isArray(vacio) === Array.isArray(d) && d ? d : vacio; } catch (_) { return vacio; } },
   poner(k, d) { try { localStorage.setItem(CLAVES[k], JSON.stringify(d)); return true; } catch (_) { return false; } },
-  borrar() { Object.values(CLAVES).forEach(k => { try { localStorage.removeItem(k); } catch (_) {} }); },
+  borrar() { Object.values(CLAVES).forEach(k => { try { localStorage.removeItem(k); } catch (_) {} }); window.Trivial.borrar(); },
   copia() { const datos = {}; Object.keys(CLAVES).forEach(k => { datos[k] = this.leer(k); }); return {historia: 1, fecha: new Date().toISOString(), datos}; },
   // suma una copia a lo que ya hay: nunca borra ni rebaja nada
   sumar(c) {
@@ -21,7 +21,7 @@ const Datos = {
     Object.entries(n.historial).forEach(([id, h]) => { H[id] = juntar(H[id], h); });
     Object.entries(n.juego).forEach(([k, v]) => { J[k] = Math.max(J[k] || 0, v); });
     n.colecciones.forEach(x => { const y = C.find(c => c.id === x.id); if (y) y.docs = [...new Set([...y.docs, ...x.docs])].slice(0, LIM.docs); else if (C.length < LIM.colecciones) C.push(x); });
-    return [["favoritos", [...new Set([...this.leer("favoritos"), ...n.favoritos])]], ["lecturas", L], ["historial", H], ["juego", J], ["colecciones", C], ["campanas", window.Campana.unir(this.leer("campanas"), n.campanas)], ["xp", window.Niveles.unir(this.leer("xp"), n.xp)], ["xplectura", window.Niveles.unirLect(this.leer("xplectura"), n.xplectura)], ["logros", window.Logros.unir(this.leer("logros"), n.logros)]].map(([k, v]) => this.poner(k, v)).every(Boolean);
+    return [["favoritos", [...new Set([...this.leer("favoritos"), ...n.favoritos])]], ["lecturas", L], ["historial", H], ["juego", J], ["colecciones", C], ["campanas", window.Campana.unir(this.leer("campanas"), n.campanas)], ["xp", window.Niveles.unir(this.leer("xp"), n.xp)], ["xplectura", window.Niveles.unirLect(this.leer("xplectura"), n.xplectura)], ["logros", window.Logros.unir(this.leer("logros"), n.logros)], ["trivial", window.Trivial.unir(this.leer("trivial"), n.trivial)]].map(([k, v]) => this.poner(k, v)).every(Boolean);
   },
 };
 const juntar = (a, b) => !a ? b : {a: Math.min(a.a, b.a), t: Math.max(a.t, b.t), m: Math.max(a.m, b.m), ...(a.fin || b.fin ? {fin: Math.min(a.fin || Infinity, b.fin || Infinity)} : {})};
@@ -31,7 +31,7 @@ function limpiar(d) {
   const mapa = (o, f) => { const r = {}; if (esObj(o)) Object.entries(o).forEach(([id, v]) => { const x = ID.test(id) && esObj(v) ? f(v) : null; if (x) r[id] = x; }); return r; };
   const juego = {}; if (esObj(d.juego)) Object.entries(d.juego).forEach(([k, v]) => { if (/^(tot|p|b_[a-z]{1,20})$/.test(k) && num(v, 0, 1e9) !== null) juego[k] = num(v, 0, 1e9); });
   return {
-    favoritos: ids(d.favoritos), juego, campanas: window.Campana.limpiar(d.campanas), xp: window.Niveles.limpiar(d.xp), xplectura: window.Niveles.limpiarLect(d.xplectura), logros: window.Logros.limpiar(d.logros),
+    favoritos: ids(d.favoritos), juego, campanas: window.Campana.limpiar(d.campanas), xp: window.Niveles.limpiar(d.xp), xplectura: window.Niveles.limpiarLect(d.xplectura), logros: window.Logros.limpiar(d.logros), trivial: window.Trivial.limpiar(d.trivial),
     lecturas: mapa(d.lecturas, m => { const i = num(m.i, 0, 9999), f = num(m.f, 0, 1), p = num(m.p, 0, 100), t = fecha(m.t); return [i, f, p, t].includes(null) ? null : {i, s: String(m.s || "").slice(0, 60), n: String(m.n || "").slice(0, 200), f, p, t}; }),
     historial: mapa(d.historial, h => { const a = fecha(h.a), t = fecha(h.t), m = num(h.m, 0, 100), fin = fecha(h.fin); return [a, t, m].includes(null) ? null : {a, t, m, ...(fin ? {fin} : {})}; }),
     colecciones: (Array.isArray(d.colecciones) ? d.colecciones : []).filter(c => esObj(c) && ID.test(c.id) && typeof c.n === "string" && c.n.trim()).slice(0, LIM.colecciones).map(c => ({id: c.id, n: c.n.trim().slice(0, LIM.nombre), t: fecha(c.t) || ahora, docs: ids(c.docs).slice(0, LIM.docs)})),

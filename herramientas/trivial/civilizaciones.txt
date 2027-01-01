@@ -1,0 +1,78 @@
+# id | nombre que se ve en el filtro | en | ca | fr
+roma | Roma | Rome | Roma | Rome
+grecia | Grecia | Greece | Grècia | Grèce
+francia | Francia | France | França | France
+inglaterra | Inglaterra y Reino Unido | England and the United Kingdom | Anglaterra i Regne Unit | Angleterre et Royaume-Uni
+egipto | Egipto | Egypt | Egipte | Égypte
+espana | España | Spain | Espanya | Espagne
+estados-unidos | Estados Unidos | United States | Estats Units | États-Unis
+islam | Mundo islámico | Islamic world | Món islàmic | Monde islamique
+alemania | Alemania | Germany | Alemanya | Allemagne
+persia | Persia | Persia | Pèrsia | Perse
+china | China | China | Xina | Chine
+italia | Italia | Italy | Itàlia | Italie
+sumeria | Sumeria | Sumer | Sumèria | Sumer
+bizancio | Bizancio | Byzantium | Bizanci | Byzance
+rusia | Rusia y Unión Soviética | Russia and the Soviet Union | Rússia i Unió Soviètica | Russie et Union soviétique
+india | India | India | Índia | Inde
+babilonia | Babilonia | Babylonia | Babilònia | Babylone
+japon | Japón | Japan | Japó | Japon
+austria | Austria | Austria | Àustria | Autriche
+iberia | Hispania prerromana y romana | Pre-Roman and Roman Hispania | Hispània preromana i romana | Hispanie préromaine et romaine
+otomanos | Imperio otomano | Ottoman Empire | Imperi Otomà | Empire ottoman
+polonia | Polonia | Poland | Polònia | Pologne
+cartago | Cartago | Carthage | Cartago | Carthage
+germanos | Pueblos germánicos | Germanic peoples | Pobles germànics | Peuples germaniques
+al-andalus | Al-Ándalus | Al-Andalus | Al-Àndalus | Al-Andalus
+mongoles | Mongoles | Mongols | Mongols | Mongols
+venecia | Venecia | Venice | Venècia | Venise
+suecia | Suecia | Sweden | Suècia | Suède
+prusia | Prusia | Prussia | Prússia | Prusse
+incas | Incas | Incas | Inques | Incas
+florencia | Florencia | Florence | Florència | Florence
+vikingos | Vikingos | Vikings | Víkings | Vikings
+macedonia | Macedonia | Macedon | Macedònia | Macédoine
+asiria | Asiria | Assyria | Assíria | Assyrie
+cruzados | Cruzados | Crusaders | Croats | Croisés
+normandos | Normandos | Normans | Normands | Normands
+castilla | Castilla | Castile | Castella | Castille
+aztecas | Aztecas | Aztecs | Asteques | Aztèques
+minoicos | Minoicos | Minoans | Minoics | Minoens
+mayas | Mayas | Maya | Maies | Mayas
+andes | Pueblos andinos | Andean peoples | Pobles andins | Peuples andins
+fenicia | Fenicia | Phoenicia | Fenícia | Phénicie
+paises-bajos | Países Bajos | Netherlands | Països Baixos | Pays-Bas
+europa | Europa | Europe | Europa | Europe
+celtas | Celtas | Celts | Celtes | Celtes
+corea | Corea | Korea | Corea | Corée
+etiopia | Etiopía | Ethiopia | Etiòpia | Éthiopie
+hititas | Hititas | Hittites | Hitites | Hittites
+francos | Francos | Franks | Francs | Francs
+visigodos | Visigodos | Visigoths | Visigots | Wisigoths
+bulgaria | Bulgaria | Bulgaria | Bulgària | Bulgarie
+sudafrica | Sudáfrica | South Africa | Sud-àfrica | Afrique du Sud
+checoslovaquia | Checoslovaquia | Czechoslovakia | Txecoslovàquia | Tchécoslovaquie
+haiti | Haití | Haiti | Haití | Haïti
+nabateos | Nabateos | Nabataeans | Nabateus | Nabatéens
+indo | Valle del Indo | Indus Valley | Vall de l’Indus | Vallée de l’Indus
+jemeres | Jemeres | Khmer | Khmers | Khmers
+zimbabue | Gran Zimbabue | Great Zimbabwe | Gran Zimbàbue | Grand Zimbabwe
+brasil | Brasil | Brazil | Brasil | Brésil
+australia | Australia | Australia | Austràlia | Australie
+mesoamerica | Mesoamérica | Mesoamerica | Mesoamèrica | Mésoamérique
+lidia | Lidia | Lydia | Lídia | Lydie
+mesopotamia | Mesopotamia | Mesopotamia | Mesopotàmia | Mésopotamie
+afganistan | Afganistán | Afghanistan | Afganistan | Afghanistan
+hansa | Liga Hanseática | Hanseatic League | Lliga Hanseàtica | Ligue hanséatique
+mali | Imperio de Malí | Mali Empire | Imperi de Mali | Empire du Mali
+africa | África | Africa | Àfrica | Afrique
+filipinas | Filipinas | Philippines | Filipines | Philippines
+mundo-arabe | Mundo árabe | Arab world | Món àrab | Monde arabe
+cananeos | Cananeos | Canaanites | Cananeus | Cananéens
+bohemia | Bohemia | Bohemia | Bohèmia | Bohême
+suiza | Suiza | Switzerland | Suïssa | Suisse
+tibet | Tíbet | Tibet | Tibet | Tibet
+belgica | Bélgica | Belgium | Bèlgica | Belgique
+hungria | Hungría | Hungary | Hongria | Hongrie
+mexico | México | Mexico | Mèxic | Mexique
+nueva-zelanda | Nueva Zelanda | New Zealand | Nova Zelanda | Nouvelle-Zélande

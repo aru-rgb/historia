@@ -1,0 +1,46 @@
+# Trivial histórico
+
+Juego de preguntas sobre un tablero de 64 casillas, de 1 a 6 jugadores en el mismo dispositivo. Página `#juegos/trivial`.
+
+| Archivo | Qué hace |
+|---|---|
+| `trivial/reglas.js` | Tablero, reglas y `CONFIG` (puntos, reparto de dificultades, mínimo de preguntas). Sin pantalla ni red |
+| `trivial/banco.js` | Carga progresiva de preguntas, filtros y elección de la siguiente |
+| `trivial/dibujo.js` | Tablero, fichas, insignias y dado, en SVG |
+| `trivial/trivial.js`, `trivial.css` | Pantallas, guardado, estadísticas y repaso |
+| `trivial/banco/` | Preguntas ya preparadas. **No se edita a mano**: lo genera `construir.py` |
+| `herramientas/trivial/banco/*.txt` | Las preguntas, para editar |
+
+## Añadir o cambiar preguntas
+
+Una por línea, bajo el encabezado de su época (`[edad-media]`), en el archivo de su categoría. La primera respuesta es la correcta: el juego las baraja.
+
+    000051 | media | batallas | roma,cartago | texto | ¿Pregunta? | Correcta | Mala | Mala | Mala = Explicación. | Fuente | clave; otra/variante
+
+- **Número**: el siguiente libre de la categoría. No se reutiliza ni se cambia, porque es el id (`trivial-mil-000051`).
+- **Dificultad**: `facil`, `media`, `dificil` o `experto`.
+- **Civilizaciones**: dadas de alta en `civilizaciones.txt`. Puede ir vacío.
+- **Tipo**: `texto`, `personaje`, `mapa`, `monumento`, `unidad`, `bandera`, `cronologia`, `arte`, `moneda`, `documento` u `objeto`. Detrás puede ir una imagen: `monumento img/fotos/x.jpg` (con su crédito en `imagenes.txt`) o `mapa mapa:bc500/39` (mapa y territorio de `quienes/`).
+- **Fuente**: artículo de Wikipedia en español, `en:Título` en inglés o `doc:<id>` de un documento propio.
+- **Claves**: palabras que la fuente tiene que mencionar; no salen en el juego.
+
+Después:
+
+    python3 herramientas/trivial/construir.py --contrastar   # busca las claves y la respuesta en la fuente
+    python3 herramientas/trivial/construir.py                # comprueba y genera trivial/banco/
+    node herramientas/trivial/comprobar_reglas.js
+    node herramientas/trivial/comprobar_trivial.js [carpeta para capturas]   # SOLO=móvil hace solo las pruebas con esa palabra
+
+`--contrastar` comprueba que la fuente menciona los datos clave, no que la pregunta esté bien planteada. Eso lo decide una persona: las ya leídas se apuntan en `revisadas.json` (`{"militar": ["000001"]}`) y salen con `revisada: true`.
+
+## Idiomas
+
+Los menús están en `I18N_T` (`index.html`) y las civilizaciones en `civilizaciones.txt`. Para traducir las preguntas, `herramientas/trivial/traducciones/<en|ca|fr>.json`: `{"trivial-mil-000001": {"pregunta": "…", "respuestas": ["en el mismo orden", …], "explicacion": "…"}}`. Las que falten salen en español.
+
+## Experiencia
+
+`CONFIG.xpReal` está en `false`: los puntos son de la partida y no cambian el nivel. La web calcula todo en el navegador y ahí cualquiera puede cambiarlo. Para encenderlo hace falta una función en el servidor que conozca las respuestas y reparta las preguntas, y que `Cuenta.premioTrivial({id, hist})` la llame; cada partida lleva un `id` para pagarla una sola vez. El trivial con varios jugadores no da experiencia.
+
+## Guardado
+
+`historia-trivial` (preguntas vistas y guardadas, totales) entra en la copia de «Lo tuyo» y en la cuenta. `historia-trivial-partida` y `historia-trivial-cfg` no, porque llevan los nombres de los jugadores; «Borrar todo» borra las tres.
