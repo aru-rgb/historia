@@ -186,7 +186,7 @@ function jugar(X) {
   let m3 = null, celebrada = "";
   const suelta = () => { m3 = null; if (vive()) { $(".tr").classList.remove("d3"); $(".tr-3b").textContent = T("Ver en 3D"); } };
   /* la cámara: el tablero entero o, con la pregunta, la casilla; siempre centrada en lo que el panel deja libre */
-  const enfoca = ms => { if (!m3) return; const q = P.fase === "pregunta" || P.fase === "respuesta", h = movil() ? {x: 0, y: 0} : {x: $(".tr-la").offsetWidth / $(".tr").offsetWidth, y: 0}; $(".tr").style.setProperty("--h", h.x * 100 + "%"); m3.camara(q ? "casilla" : P.fase === "fin" ? "portada" : "mesa", P.J[P.t].pos, h, ms, P.fase === "fin"); };
+  const enfoca = ms => { if (!m3) return; const q = P.fase === "pregunta" || P.fase === "respuesta", h = movil() || P.fase === "tirar" ? {x: 0, y: 0} : {x: $(".tr-la").offsetWidth / $(".tr").offsetWidth, y: 0}; $(".tr").style.setProperty("--h", h.x * 100 + "%"); m3.camara(q ? "casilla" : P.fase === "fin" ? "portada" : "mesa", P.J[P.t].pos, h, ms, P.fase === "fin"); };
   const brilla = (L, f) => { Db.iluminar(svg, L, f); if (m3) m3.iluminar(L, f); };
   const pon3 = ms => { if (!m3) return; m3.fichas(P); if (P.fase !== "mover") m3.guardaDado(); const j = P.J[P.fase === "fin" ? P.gana : P.t], g = P.fase === "respuesta" && P.q.ok && P.q.tipo === "insignia" ? P.q.cat : ""; m3.insignias(j.ins); if (g && celebrada !== P.q.id) { celebrada = P.q.id; m3.gana(g); } if (P.fase === "fin" && celebrada !== P.id) { celebrada = P.id; m3.fiesta(); } enfoca(ms); };
   function pinta() {

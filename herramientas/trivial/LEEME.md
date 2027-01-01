@@ -51,4 +51,6 @@ Los menús están en `I18N_T` (`index.html`) y las civilizaciones en `civilizaci
 
 ## Tablero 3D y tablero plano
 
+El 3D coloca el tablero en una plaza de mármol con columnas, pebeteros y un astrolabio; todo está hecho por código en `mesa3d.js`, sin modelos descargados. `encuadra()` decide la distancia de la cámara (`lejos`: más alto, más lejos).
+
 Los dos tienen las mismas casillas y el juego habla con ambos a la vez. Se usa el plano si el navegador no puede con el 3D, si se pulsa «Ver en plano» (se recuerda) o si el equipo va justo: `mesa3d.js` mide los fotogramas, baja primero la resolución, luego quita sombras y movimiento de fondo y, si no basta, se retira. Con «reducir movimiento», el 3D no se anima.

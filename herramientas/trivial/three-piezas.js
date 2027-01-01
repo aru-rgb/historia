@@ -1,6 +1,6 @@
 /* Las piezas de three.js que usa trivial/mesa3d.js. Para rehacer trivial/three/three.js:
    npm i three esbuild && npx esbuild three-piezas.js --bundle --minify --format=esm --outfile=trivial/three/three.js */
-export {WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, InstancedMesh, Points, Object3D, Vector3, Vector2, Quaternion, Euler, Color, Raycaster, Plane, Matrix4,
+export {WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, InstancedMesh, Points, Object3D, Vector3, Vector2, Quaternion, Euler, Color, Raycaster, Plane, Matrix4, Fog, DynamicDrawUsage,
   Shape, Path, ExtrudeGeometry, LatheGeometry, TorusGeometry, CylinderGeometry, CircleGeometry, PlaneGeometry, BoxGeometry, SphereGeometry, BufferGeometry, Float32BufferAttribute,
   MeshStandardMaterial, MeshPhysicalMaterial, MeshBasicMaterial, PointsMaterial, DirectionalLight, AmbientLight, SpotLight, PointLight,
   CanvasTexture, TextureLoader, PMREMGenerator, SRGBColorSpace, ACESFilmicToneMapping, PCFShadowMap, PCFSoftShadowMap, CustomBlending, SrcAlphaFactor, OneFactor, ZeroFactor, DoubleSide, BackSide} from "three";
