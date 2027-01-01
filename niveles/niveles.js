@@ -209,7 +209,7 @@ function avance(xp) {
 }
 function tarjeta() {
   const {xp} = Datos.leer(), {r, barra, texto} = avance(xp);
-  return `<div class="nv-t" style="--k:${col(r)}">${escudo(r.nivel, 128)}<div><p class="nv-k"><span>Nivel</span> <span data-noi18n>${r.nivel}</span> · <span>${deCat(r)[0]}</span></p><h2>${r.nombre}</h2><p class="nv-x"><b data-noi18n>${puntos(xp)} XP</b></p>${barra}<p class="nv-f">${texto}</p></div></div>`;
+  return `<div class="nv-t" style="--k:${col(r)}">${escudo(r.nivel, 430).replace(' loading="lazy"', "")}<div><p class="nv-k"><span>Nivel</span> <span data-noi18n>${r.nivel}</span> · <span>${deCat(r)[0]}</span></p><h2>${r.nombre}</h2><p class="nv-x"><b data-noi18n>${puntos(xp)} XP</b></p>${barra}<p class="nv-f">${texto}</p></div></div>`;
 }
 /* resultado de una partida o etapa: lo ganado, por qué, y el escudo actual */
 function resultado(x) {
