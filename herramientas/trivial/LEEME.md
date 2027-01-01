@@ -6,7 +6,11 @@ Juego de preguntas sobre un tablero de 64 casillas, de 1 a 6 jugadores en el mis
 |---|---|
 | `trivial/reglas.js` | Tablero, reglas y `CONFIG` (puntos, reparto de dificultades, mínimo de preguntas). Sin pantalla ni red |
 | `trivial/banco.js` | Carga progresiva de preguntas, filtros y elección de la siguiente |
-| `trivial/dibujo.js` | Tablero, fichas, insignias y dado, en SVG |
+| `trivial/dibujo.js` | Tablero, fichas, insignias y dado, en SVG . Es el tablero plano: el que se ve si no hay 3D |
+| `trivial/mesa3d.js` | El tablero en 3D. Se carga al entrar en el juego; solo dibuja, las reglas no dependen de él |
+| `trivial/three/three.js` | Las piezas de three.js que usa (`three-piezas.js` dice cómo rehacerlo). Licencia MIT, al lado |
+| `trivial/emblemas/`, `siluetas.json` | Emblemas dorados de las enciclopedias a 256 px y su contorno, para darles grosor (`siluetas.py`). El águila y el ancla salen de `relieve.py` |
+| `trivial/portada.webp` | Imagen de la tarjeta de Juegos, hecha con el tablero 3D (`portada.js`). Repetirla si cambia |
 | `trivial/trivial.js`, `trivial.css` | Pantallas, guardado, estadísticas y repaso |
 | `trivial/banco/` | Preguntas ya preparadas. **No se edita a mano**: lo genera `construir.py` |
 | `herramientas/trivial/banco/*.txt` | Las preguntas, para editar |
@@ -44,3 +48,7 @@ Los menús están en `I18N_T` (`index.html`) y las civilizaciones en `civilizaci
 ## Guardado
 
 `historia-trivial` (preguntas vistas y guardadas, totales) entra en la copia de «Lo tuyo» y en la cuenta. `historia-trivial-partida` y `historia-trivial-cfg` no, porque llevan los nombres de los jugadores; «Borrar todo» borra las tres.
+
+## Tablero 3D y tablero plano
+
+Los dos tienen las mismas casillas y el juego habla con ambos a la vez. Se usa el plano si el navegador no puede con el 3D, si se pulsa «Ver en plano» (se recuerda) o si el equipo va justo: `mesa3d.js` mide los fotogramas, baja primero la resolución, luego quita sombras y movimiento de fondo y, si no basta, se retira. Con «reducir movimiento», el 3D no se anima.

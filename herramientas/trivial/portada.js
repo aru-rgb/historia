@@ -1,0 +1,9 @@
+#!/usr/bin/env node
+/* Hace trivial/portada.webp (la tarjeta de Juegos) con el tablero 3D de verdad. Hay que repetirlo si cambia el tablero. Uso: node herramientas/trivial/portada.js (necesita python3 con pillow) */
+const {chromium} = require("playwright"), http = require("http"), fs = require("fs"), path = require("path"), {execFileSync} = require("child_process"), RAIZ = path.resolve(__dirname, "../.."), T = {".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".webp": "image/webp", ".svg": "image/svg+xml"};
+const s = http.createServer((q, r) => fs.readFile(path.join(RAIZ, decodeURIComponent(q.url.split("?")[0]).replace(/\/$/, "/index.html")), (e, d) => { r.writeHead(e ? 404 : 200, {"Content-Type": T[path.extname(q.url.split("?")[0])] || "text/html"}); r.end(d); })).listen(0, async () => {
+  const n = await chromium.launch(), p = await n.newPage({viewport: {width: 1200, height: 800}}); await p.goto(`http://localhost:${s.address().port}/#juegos/trivial`); await p.waitForSelector("#trgo");
+  console.log(await p.evaluate(async () => { document.body.innerHTML = '<div id="z" style="position:fixed;inset:0;background:radial-gradient(circle at 50% 46%,#1d3566,#0a1326 72%)"></div>'; const m = await (await import("/trivial/mesa3d.js")).crear(document.getElementById("z"), {quieto: true});
+    m.fichas({t: 0, J: [{f: "aguila", color: 0, pos: "a7"}, {f: "ancla", color: 1, pos: "p41"}, {f: "caballo", color: 2, pos: "a28"}]}); m.insignias(["militar", "politica", "arquitectura", "economia", "religion", "ciencia", "sociedad"]); await m.camara("portada", null, {x: 0, y: 0}, 0); await new Promise(r => setTimeout(r, 1500)); return m.datos; }));
+  await p.screenshot({path: "/tmp/portada.png"}); await n.close(); s.close(); execFileSync("python3", ["-c", `from PIL import Image; Image.open("/tmp/portada.png").convert("RGB").save(r"${RAIZ}/trivial/portada.webp", quality=84, method=6)`]);
+});

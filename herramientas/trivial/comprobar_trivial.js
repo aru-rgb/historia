@@ -7,13 +7,15 @@ const ok = (v, t) => { if (!v) mal.push(t); console.log((v ? "✓ " : "✗ ") + 
 const TIPOS = {".html": "text/html", ".js": "text/javascript", ".css": "text/css", ".json": "application/json", ".svg": "image/svg+xml", ".webp": "image/webp", ".jpg": "image/jpeg"};
 const servidor = http.createServer((q, r) => fs.readFile(path.join(RAIZ, decodeURIComponent(q.url.split("?")[0]).replace(/\/$/, "/index.html")), (e, d) => { r.writeHead(e ? 404 : 200, {"Content-Type": TIPOS[path.extname(q.url.split("?")[0])] || "text/html"}); r.end(d); }));
 let nav, URL;
-async function abre(op, idioma = "es", mueve = false) {
+async function abre(op, idioma = "es", mueve = false, plano = true) { // plano: con el tablero SVG, que no depende de la tarjeta gráfica
   const c = await nav.newContext({reducedMotion: mueve ? "no-preference" : "reduce", ...op}); await c.route(u => !u.href.startsWith(URL), r => r.abort());
   await c.addInitScript(i => { try { localStorage.setItem("historia-idioma", i); } catch (_) {} }, idioma);
+  if (plano) await c.addInitScript(() => { try { if (!sessionStorage.getItem("plano")) { sessionStorage.setItem("plano", 1); localStorage.setItem("historia-trivial-cfg", '{"plano":true}'); } } catch (_) {} });
   const p = await c.newPage(); p.setDefaultTimeout(15000); p.on("pageerror", e => ok(false, "error en la página: " + e.message)); p.on("response", r => { if (r.status() >= 400) ok(false, "no existe " + r.url()); }); return p;
 }
 const ve = async (p, h) => { await p.goto(URL + h); await p.waitForSelector(".qestage"); };
 const foto = async (p, n, op = {}) => { if (salida) { await p.evaluate(() => document.fonts.ready); await p.waitForTimeout(350); await p.screenshot({path: path.join(salida, n + ".png"), ...op}); } };
+const filtra = async (p, s) => { await p.evaluate(s => document.querySelectorAll(".tr-ds").forEach(d => { d.open = !!d.querySelector(s); }), s); await p.click(s); await p.evaluate(() => document.querySelectorAll(".tr-ds").forEach(d => { d.open = false; })); };
 const partida = p => p.evaluate(() => JSON.parse(localStorage.getItem("historia-trivial-partida")));
 const datos = p => p.evaluate(() => JSON.parse(localStorage.getItem("historia-trivial")));
 const sinDesborde = async (p, t) => ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), t + ": nada se sale por los lados");
@@ -36,22 +38,22 @@ const hasta = async (p, f, n = 600, ac) => { for (let i = 0; i < n; i++) { if (f
 
 const PRUEBAS = {
   async "portada y preparación"() {
-    const p = await abre({viewport: {width: 1440, height: 900}}); await ve(p, "#juegos"); await p.waitForSelector("#jgtr svg");
+    const p = await abre({viewport: {width: 1440, height: 900}}); await ve(p, "#juegos"); await p.waitForSelector("#jgtr img");
     ok(await p.locator(".jgcard").count() === 3 && await p.evaluate(() => [...document.querySelectorAll(".jgcard h2")].map(e => e.textContent).join() === "¿Quién es?,Campaña,Trivial histórico"), "portada: ¿Quién es?, Campaña y Trivial histórico");
     const cajas = await p.evaluate(() => [...document.querySelectorAll(".jgcard")].map(e => Math.round(e.getBoundingClientRect().width))); ok(new Set(cajas).size === 1, "las tres tarjetas miden lo mismo");
     await p.locator("#jgtr").scrollIntoViewIfNeeded(); await foto(p, "1-portada"); await p.click('.jgcard[href="#juegos/trivial"]'); await p.waitForSelector("#trgo");
     ok(await p.locator(".tr-vis .tr-c").count() === 64, "el tablero dibuja 64 casillas");
     ok(await p.locator("#trgo").isEnabled() && await p.locator(".tr-cu b").allTextContents().then(L => L.join() === Array(7).fill("50").join()), "350 preguntas: 50 por categoría");
-    await p.click('[data-civ="lidia"]'); ok(await p.locator("#trgo").isDisabled() && /Faltan preguntas/.test(await p.textContent("#trno")), "filtro sin preguntas bastantes: avisa y no deja empezar");
-    await p.click('[data-civ=""]'); await p.click('[data-ep="edad-media"]'); await p.click('[data-ep="edad-antigua"]'); ok(await p.locator("#trgo").isEnabled() && await p.locator(".tr-cu b").first().textContent() === "27", "se combinan dos épocas");
-    await p.fill(".tr-bu", "bizanc"); ok(await p.locator("[data-civ]:visible").count() === 1, "buscador de civilizaciones"); await p.fill(".tr-bu", "");
+    await filtra(p, '[data-civ="lidia"]'); ok(await p.locator("#trgo").isDisabled() && /Faltan preguntas/.test(await p.textContent("#trno")), "filtro sin preguntas bastantes: avisa y no deja empezar");
+    await filtra(p, '[data-civ=""]'); await filtra(p, '[data-ep="edad-media"]'); await filtra(p, '[data-ep="edad-antigua"]'); ok(await p.locator("#trgo").isEnabled() && await p.locator(".tr-cu b").first().textContent() === "27", "se combinan dos épocas");
+    await p.click("#trdc summary"); await p.fill(".tr-bu", "bizanc"); ok(await p.locator("[data-civ]:visible").count() === 1, "buscador de civilizaciones"); await p.fill(".tr-bu", ""); await p.keyboard.press("Escape"); ok(await p.locator(".tr-ds[open]").count() === 0, "los desplegables se cierran con Escape");
     await p.click('[data-nj="6"]'); ok(await p.locator(".tr-jug .j").count() === 6 && await p.locator("#trpu").isHidden(), "seis jugadores, y sin puntuación");
     await p.click('button[data-f="0"]'); await p.click('[data-de="0"][data-pf="aguila"]'); ok((await p.evaluate(() => JSON.parse(localStorage.getItem("historia-trivial-cfg")).jug.map(j => j.f))).filter((f, i, L) => L.indexOf(f) === i).length === 6, "cada jugador tiene una ficha distinta");
     await p.click('button[data-f="1"]'); await foto(p, "2-preparar", {fullPage: true});
     await sinDesborde(p, "preparación");
   },
   async "partida entera en solitario"() {
-    const p = await abre({viewport: {width: 1440, height: 900}}); await ve(p, "#juegos/trivial"); await p.click('[data-civ="roma"]'); await p.click('[data-pu="1"]'); await p.click("#trgo"); await p.waitForSelector("#trd:enabled");
+    const p = await abre({viewport: {width: 1440, height: 900}}); await ve(p, "#juegos/trivial"); await filtra(p, '[data-civ="roma"]'); await p.click('[data-pu="1"]'); await p.click("#trgo"); await p.waitForSelector("#trd:enabled");
     ok((await partida(p)).fase === "tirar", "un jugador: sin tirada de orden"); ok(await p.evaluate(() => document.activeElement.id === "trd"), "el dado tiene el foco");
     await p.keyboard.press("Enter"); await p.waitForSelector("[data-ir]"); const M = await partida(p);
     ok(await p.evaluate(P => document.querySelectorAll(".tr-luz .l").length === Object.keys(Trivial.Reglas.posibles(P)).length && document.querySelectorAll("[data-ir]").length === document.querySelectorAll(".tr-c.va").length, M), "se iluminan justo los destinos posibles"); await foto(p, "3-destinos");
@@ -105,10 +107,19 @@ const PRUEBAS = {
     await pon("trivial-mil-009999", "militar"); await p.reload(); await p.waitForSelector(".qe-opt"); ok((await partida(p)).q.id !== "trivial-mil-009999", "si una pregunta se retiró del banco, sale otra");
     await p.evaluate(() => localStorage.setItem("historia-trivial-partida", '{"v":1,"J":[]}')); await p.goto(URL + "#juegos/trivial/partida"); await p.reload(); await p.waitForSelector("#trgo"); ok(await p.locator(".tr-sigue").count() === 0, "una partida estropeada se ignora");
   },
+  async "tablero 3D"() {
+    const p = await abre({viewport: {width: 1280, height: 800}}, "es", false, false); await ve(p, "#juegos/trivial"); await p.waitForSelector(".tr-pre.d3 canvas.tr-3d"); ok(true, "la preparación se ve en 3D"); await p.click('[data-nj="2"]'); await p.click("#trgo"); await p.waitForSelector(".jg.d3 canvas.tr-3d");
+    ok(await p.locator("canvas.tr-3d").count() === 1, "una sola mesa en la página"); await hasta(p, P => P.hist.length === 2 && P.fase === "tirar", 30); ok(true, "se tira, se mueve y se responde en 3D"); await paso(p); await p.waitForSelector("[data-ir]"); await p.waitForTimeout(400);
+    const s = (await partida(p)).s; for (const y of [.3, .36, .42, .48, .54, .6, .66, .72, .78]) for (const x of [.1, .16, .22, .28, .34, .4, .46]) if ((await partida(p)).s === s) { await p.mouse.move(1280 * x, 800 * y); if (await p.evaluate(() => document.querySelector(".tr-3d").style.cursor === "pointer")) await p.mouse.click(1280 * x, 800 * y); }
+    await p.waitForSelector(".qe-opt"); ok(true, "se elige la casilla pulsando en el tablero 3D"); await p.click(".tr-3b"); await p.waitForSelector(".jg:not(.d3) .tr-mesa .tr-t"); ok(await p.locator(".tr-3d").count() === 0 && await p.locator(".qe-opt").count() === 4, "«Ver en plano» cambia de tablero sin perder la pregunta"); await p.reload(); await p.waitForSelector(".qe-opt"); ok(await p.locator(".tr-3d").count() === 0, "y se recuerda");
+    await sinDesborde(p, "partida");
+    const m = await abre({viewport: {width: 900, height: 600}}, "es", true, false); await ve(m, "#juegos/trivial"); await m.click("#trgo"); await m.waitForSelector(".jg.d3 canvas.tr-3d"); await m.evaluate(() => { document.querySelector("#trd").click(); setTimeout(() => document.querySelector(".tr-3d").dispatchEvent(new Event("webglcontextlost")), 200); });
+    await m.waitForSelector("[data-ir]"); ok(await m.locator(".tr-3d").count() === 0, "si el 3D se cae con el dado en el aire, la partida sigue en el tablero plano");
+  },
   async "idiomas"() {
     const TX = () => { const r = []; const w = document.createTreeWalker(document.querySelector("#app"), NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT); let n; while (n = w.nextNode()) { const e = n.nodeType === 3 ? n.parentElement : n; if (e.closest("[data-noi18n],script,style")) continue; (n.nodeType === 3 ? [n.nodeValue] : ["placeholder", "title", "aria-label"].map(a => n.getAttribute(a) || "")).forEach(t => { t = t.trim(); if (/[a-záéíóúñ]{2}/i.test(t)) r.push(t); }); } return r; };
-    const recorre = async i => { const p = await abre({viewport: {width: 1300, height: 850}}, i), L = new Set(), mas = async () => (await p.evaluate(TX)).forEach(t => L.add(t)); await ve(p, "#juegos"); await p.waitForSelector("#jgtr svg"); (await p.evaluate(() => [...document.querySelectorAll(".jgcard:last-child *")].flatMap(e => [...e.childNodes].filter(n => n.nodeType === 3 && !e.closest("[data-noi18n]")).map(n => n.nodeValue.trim())).filter(t => /[a-z]{2}/i.test(t)))).forEach(t => L.add(t));
-      await ve(p, "#juegos/trivial"); await p.waitForSelector("#trgo"); await mas(); await p.click('[data-nj="2"]'); await p.click('button[data-f="0"]'); await p.click('[data-civ="lidia"]'); await mas(); await p.click('[data-civ=""]'); await p.click("#trgo"); await p.waitForSelector(".tr-or"); await mas(); await p.click(".tr-ay"); await mas(); await p.keyboard.press("Escape");
+    const recorre = async i => { const p = await abre({viewport: {width: 1300, height: 850}}, i), L = new Set(), mas = async () => (await p.evaluate(TX)).forEach(t => L.add(t)); await ve(p, "#juegos"); await p.waitForSelector("#jgtr img"); (await p.evaluate(() => [...document.querySelectorAll(".jgcard:last-child *")].flatMap(e => [...e.childNodes].filter(n => n.nodeType === 3 && !e.closest("[data-noi18n]")).map(n => n.nodeValue.trim())).filter(t => /[a-z]{2}/i.test(t)))).forEach(t => L.add(t));
+      await ve(p, "#juegos/trivial"); await p.waitForSelector("#trgo"); await mas(); await p.click('[data-nj="2"]'); await p.click('button[data-f="0"]'); await filtra(p, '[data-civ="lidia"]'); await mas(); await filtra(p, '[data-civ=""]'); await p.click("#trgo"); await p.waitForSelector(".tr-or"); await mas(); await p.click("#tray"); await mas(); await p.keyboard.press("Escape");
       let n = 0; await hasta(p, P => P.fase === "fin", 1200, () => n++ % 4 !== 1).catch(e => ok(false, i + ": " + e.message)); await p.waitForSelector(".tr-vic"); await mas(); await p.click('[data-re="ko"]'); await p.waitForSelector(".tr-re"); await mas(); await p.context().close(); return L; };
     const es = await recorre("es"), claves = Object.keys(new Function(fs.readFileSync(path.join(RAIZ, "index.html"), "utf8").match(/const I18N_T=\{[\s\S]*?\n\};/)[0] + "return I18N_T")());
     const js = fs.readFileSync(path.join(RAIZ, "trivial/trivial.js"), "utf8"), sueltas = [...js.matchAll(/"((?:[A-ZÁÉÍÓÚ¿¡][^"<>`${}=]{3,}))"/g)].map(m => m[1]).filter(t => /[a-záéíóú] [a-záéíóú]/.test(t) || /^[A-ZÁ][a-záéíóú]+$/.test(t)), falta = [...new Set([...es, ...sueltas])].filter(t => !claves.includes(t) && !/^(AETERNUM|Enter|Escape|\d)/.test(t));
