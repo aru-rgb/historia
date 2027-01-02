@@ -1,0 +1,51 @@
+# nombre en Cliopatria | nombre de su ficha en paises.json. Los que se llaman igual no hace falta ponerlos; «-» = que no lleve ficha.
+Mauretania|-
+Republic of Armenia|Armenia
+Sumerian City-States|Sumer
+Early Dynastic Period of Egypt|Egipto
+Old Kingdom of Egypt|Egipto
+Middle Kingdom of Egypt|Egipto
+New Kingdom of Egypt|Egipto
+Macedonian Empire@-336|Imperio de Alejandro Magno
+Han Dynasty|Imperio Han
+Salian Franks|Francos
+Ripuarian Franks|Francos
+Merovingian Empire|Reino franco
+Northern Song|Dinastía Song
+Southern Song|Dinastía Song
+Mamluk Dynasty|Sultanato de Delhi
+Khalji Dynasty|Sultanato de Delhi
+Tughlaq Dynasty|Sultanato de Delhi
+Sayyid Dynasty|Sultanato de Delhi
+Lodi Dynasty|Sultanato de Delhi
+Joseon|Corea
+Kingdom of Nepal|Nepal
+Kingdom of Kongo|Congo
+Kingdom of Prussia|Prusia
+Kingdom of Bavaria|Baviera
+Kingdom of Saxony|Sajonia
+Empire of Brazil|Imperio de Brasil
+Federated Republic of Mexico|México
+Centralist Republic of Mexico|México
+Second Federal Republic of Mexico|México
+Qajar Dynasty|Persia
+French Third Republic|Francia
+Russian Republic|Rusia soviética
+Communist Cuba|Cuba
+Republic of the Congo|Congo
+Iraqi Republic|Irak
+Kingdom of Iraq|Irak
+Republic of Estonia|Estonia
+Second Republic of Austria|Austria
+Mongolian People's Republic|Mongolia
+Kingdom of Portugal|Portugal
+Kingdom of Greece|Grecia
+Emirate of Afghanistan|Afganistán
+Kingdom of Afghanistan|Afganistán
+Kingdom of Romania|Rumanía
+Brazilian Republic|Brasil
+Unitary State of Brazil|Brasil
+Federated Republic of Brazil|Brasil
+Second Syrian Republic|Siria
+Republic of Syria|Siria
+Union of Myanmar|Birmania
