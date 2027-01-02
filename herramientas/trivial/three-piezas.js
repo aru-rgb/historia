@@ -1,5 +1,5 @@
-/* Las piezas de three.js que usa trivial/mesa3d.js. Para rehacer trivial/three/three.js:
-   npm i three esbuild && npx esbuild three-piezas.js --bundle --minify --format=esm --outfile=trivial/three/three.js */
+/* Las piezas de three.js que usa herramientas/trivial/mesa3d/mesa3d.js. Para rehacer herramientas/trivial/mesa3d/three/three.js:
+   npm i three esbuild && npx esbuild three-piezas.js --bundle --minify --format=esm --outfile=herramientas/trivial/mesa3d/three/three.js */
 export {WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, InstancedMesh, Points, Object3D, Vector3, Vector2, Quaternion, Euler, Color, Raycaster, Plane, Matrix4, Fog, DynamicDrawUsage,
   Shape, Path, SplineCurve, CatmullRomCurve3, TubeGeometry, ConeGeometry, ExtrudeGeometry, LatheGeometry, TorusGeometry, RingGeometry, CylinderGeometry, CircleGeometry, PlaneGeometry, BoxGeometry, SphereGeometry, BufferGeometry, Float32BufferAttribute,
   MeshStandardMaterial, MeshPhysicalMaterial, MeshBasicMaterial, PointsMaterial, DirectionalLight, AmbientLight, SpotLight, PointLight,
