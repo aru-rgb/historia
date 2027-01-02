@@ -103,8 +103,7 @@ async function verFundador(u) {
 function ponerFundador(f) {
   if (!f && !fundador) return; if (fundador && fundador.escudo) URL.revokeObjectURL(fundador.escudo);
   fundador = f; window.Niveles.fundador(f ? f.escudo : null);
-  document.querySelectorAll(".nsoon[data-h]").forEach(x => { x.hidden = !!f; const a = x.nextElementSibling; if (a && a.matches("[data-f]")) a.remove(); if (f) { const b = document.createElement("a"); b.href = x.dataset.h; b.dataset.f = ""; b.append(...[...x.children].slice(0, 2).map(y => y.cloneNode(true))); x.after(b); } });
-  if (/^#(lotuyo|militar|politica)/.test(location.hash) && !document.querySelector("dialog[open]")) dispatchEvent(new HashChangeEvent("hashchange"));
+  if (/^#(lotuyo|militar|politica|explorar)/.test(location.hash) && !document.querySelector("dialog[open]")) dispatchEvent(new HashChangeEvent("hashchange"));
 }
 /* texto de un documento sin publicar, con enlaces de unas horas para las imágenes que tampoco son públicas */
 async function leer(id) {
@@ -168,6 +167,6 @@ async function pdf(id) {
   await listo; const {data, error} = await sb.from("documentos").select("pdf").eq("id", id).maybeSingle(); if (error || !data || !data.pdf) throw new Error("no-esta");
   return () => window.Acceso.exigir("pdf", async () => { const r = await sb.storage.from("reservado").createSignedUrl(data.pdf, 60, {download: `AETERNUM - ${id}.pdf`}); if (r.error) { window.Niveles.aviso(0, "No se ha podido descargar. Vuelve a intentarlo.", " "); return; } location.href = r.data.signedUrl; });
 }
-window.Cuenta = {soloYo: id => !!fundador && fundador.docs.has(id), leer, activa, nota, panel, activar, pdf, sincronizar, alBorrar() { if (yo) { Nube.poner({...Nube.leer(), todo: 1}); sincronizar(); } }, texto: antes => activa && yo ? "Tu historial, tus favoritos, tu nivel y tus colecciones se guardan en tu cuenta. Solo los ves tú." : activa ? nota() : antes};
+window.Cuenta = {esFundador: () => !!fundador, soloYo: id => !!fundador && fundador.docs.has(id), leer, activa, nota, panel, activar, pdf, sincronizar, alBorrar() { if (yo) { Nube.poner({...Nube.leer(), todo: 1}); sincronizar(); } }, texto: antes => activa && yo ? "Tu historial, tus favoritos, tu nivel y tus colecciones se guardan en tu cuenta. Solo los ves tú." : activa ? nota() : antes};
 if (activa) { const f = () => { listo = iniciar().catch(() => {}); }; if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", f); else f(); }
 })();
