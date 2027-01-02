@@ -40,19 +40,19 @@ const Datos = {
   guardar(id, si) { const D = this.leer(); if (si) D.guard[id] = D.guard[id] || ahora(); else delete D.guard[id]; pon(CLAVE, D); },
 };
 
-/* ---------- Tablero en 3D ---------- */
-/* Una sola mesa para todas las pantallas (mesalite.js). Si sus fotos no llegan, el tablero SVG. Devuelve null si no hay mesa o si la página ya ha cambiado */
-let M3 = null, sinFotos = false;
-const enPlano = () => sinFotos || (lee(CONF) || {}).modo === "plano";
+/* ---------- La mesa con cámara ---------- */
+/* Una sola mesa para todas las pantallas (mesa.js). Si no carga, el tablero SVG visto desde arriba. Devuelve null si no hay mesa o si la página ya ha cambiado */
+let M3 = null, sinMesa = false;
+const enPlano = () => sinMesa || (lee(CONF) || {}).modo === "plano";
 async function mesa3(caja, alPulsar, alCaer) {
   if (enPlano()) return null;
   try {
-    if (!M3 || !M3.vivo) { const m = await import(new URL("trivial/mesalite.js", document.baseURI)); if (!caja.isConnected) return null; M3 = await m.crear(caja, {quieto: matchMedia("(prefers-reduced-motion: reduce)").matches, alPulsar}); if (!caja.isConnected) { M3.fin(); return null; } }
+    if (!M3 || !M3.vivo) { const m = await import(new URL("trivial/mesa.js", document.baseURI)); if (!caja.isConnected) return null; M3 = await m.crear(caja, {quieto: matchMedia("(prefers-reduced-motion: reduce)").matches, alPulsar}); if (!caja.isConnected) { M3.fin(); return null; } }
     else M3.muda(caja, alPulsar);
     M3.cae = alCaer; return M3;
-  } catch (_) { sinFotos = true; return null; }
+  } catch (_) { sinMesa = true; return null; }
 }
-/* mientras se prepara la mesa se ve una imagen suya, no el tablero plano */
+/* mientras se prepara la mesa no se ve el tablero plano */
 const espera3 = (tr, si) => { if (tr) { tr.classList.toggle("esp3", si); if (si) tr.classList.add("d3"); } };
 
 /* El juego ocupa toda la ventana y tapa el menú de la web (body.tr-full), sin pedir la pantalla completa al navegador: por eso lleva sus propios botones de volver */
@@ -153,7 +153,7 @@ function inicio(X) {
   $(".tr-bu").oninput = e => { const q = llano(e.target.value.trim()); app.querySelectorAll("[data-civ]").forEach(b => { b.hidden = !!q && !llano(b.textContent).includes(q); }); };
   jugadores(); pinta();
   if (!enPlano()) espera3($(".tr-pre"), true);
-  mesa3($(".tr-vis"), () => {}, suelta).then(m => { espera3($(".tr-pre"), false); if (!$(".tr-pre")) return; if (!m) return suelta(); $(".tr-pre").classList.add("ligera"); m3 = m; $(".tr-pre").classList.add("d3"); m.iluminar([]); m.insignias(CATEGORIAS); pintaFichas(); m.rueda(); m.camara("portada", null, innerWidth > 980 ? {x: $(".tr-prd").offsetWidth / innerWidth, y: 0} : {x: 0, y: 0}, 0); });
+  mesa3($(".tr-vis"), () => {}, suelta).then(m => { espera3($(".tr-pre"), false); if (!$(".tr-pre")) return; if (!m) return suelta(); m3 = m; $(".tr-pre").classList.add("d3"); m.iluminar([]); m.insignias([]); pintaFichas(); m.camara("portada", null, innerWidth > 980 ? {x: $(".tr-prd").offsetWidth / innerWidth, y: 0} : {x: 0, y: 0}, 0); });
   const empezar = () => { pon(EN_CURSO, Reglas.nueva({jugadores: c.jug.slice(0, c.nj).map((j, i) => ({n: j.n.trim(), f: j.f, color: i})), epocas: c.epocas, civs: c.civs, puntos: c.puntos})); location.hash = RUTA + "/partida"; };
   $("#trgo").onclick = () => {
     if (!viva) return empezar();
@@ -163,7 +163,6 @@ function inicio(X) {
 }
 
 /* ---------- Partida ---------- */
-const DADOS = "trivial/emblemas/soc-juegos.webp";
 function jugar(X) {
   const {app, esc} = X, quieto = matchMedia("(prefers-reduced-motion: reduce)").matches, movil = () => innerWidth <= 980;
   let P = Datos.partida(), ocupado = false, marca = Date.now(), antes = P.t;
@@ -186,20 +185,20 @@ function jugar(X) {
     $(".tr-js").innerHTML = P.J.map((j, i) => `<li class="${i === P.t && P.fase !== "fin" ? "act" : ""}">${solo ? "" : `${Db.ficha(j, 28)}<span class="n">${quien(j)}</span>`}<span class="ins">${CATEGORIAS.map(c => `<span title="${Db.nombre(c)}" data-in="${c}">${Db.insignia(c, j.ins.includes(c), solo ? 46 : 27)}</span>`).join("")}</span><b data-noi18n aria-label="${j.ins.length} / 7">${j.ins.length}/7</b></li>`).join("");
     const r = P.hist.filter(h => h.ok).length; $(".tr-info").innerHTML = `<span><span>Preguntas</span> <b data-noi18n>${P.hist.length}</b></span><span><span>Aciertos</span> <b data-noi18n>${r}</b></span><span><span>Errores</span> <b data-noi18n>${P.hist.length - r}</b></span><span>La partida se guarda sola en este navegador.</span>`;
   };
-  const carta = (html, c = "") => `<div class="tr-carta${c ? " deco" : ""}"${c ? ` style="--c:${Db.color(c)}"` : ""}>${html}</div>`, grande = e => `<img class="em" src="${e}" alt="">`;
+  const carta = (html, c = "") => `<div class="tr-carta${c ? " deco" : ""}"${c ? ` style="--c:${Db.color(c)}"` : ""}>${html}</div>`;
   const aviso = t => { $(".tr-mv").textContent = T(t); };
   let m3 = null, celebrada = "";
   const suelta = () => { m3 = null; if (vive()) { $(".tr").classList.remove("d3", "esp3"); } };
   /* la cámara: el tablero entero o, con la pregunta, la casilla; siempre centrada en lo que el panel deja libre */
-  const enfoca = ms => { if (!m3) return; const q = P.fase === "pregunta" || P.fase === "respuesta", h = movil() || q || P.fase === "tirar" ? {x: 0, y: 0} : {x: $(".tr-la").offsetWidth / $(".tr").offsetWidth, y: 0}; $(".tr").style.setProperty("--h", h.x * 100 + "%"); m3.camara(q ? "pregunta" : P.fase === "fin" ? "portada" : "mesa", null, h, ms); m3.rueda(P.fase === "tirar" || P.fase === "orden" || P.fase === "fin" ? null : P.J[P.t].pos, ms); };
+  const enfoca = ms => { if (!m3) return; const q = P.fase === "pregunta" || P.fase === "respuesta", h = movil() || q ? {x: 0, y: 0} : P.fase === "tirar" ? {x: .3, y: 0} : {x: $(".tr-la").offsetWidth / $(".tr").offsetWidth, y: 0}; $(".tr").style.setProperty("--h", h.x * 100 + "%"); m3.camara(q ? "pregunta" : P.fase === "fin" ? "portada" : "mesa", P.J[P.t].pos, h, ms); };
   const brilla = (L, f) => { Db.iluminar(svg, L, f); if (m3) m3.iluminar(L, f); };
   /* la insignia recién ganada se celebra al volver al tablero, cuando se ve: su medallón se eleva y luego vuela al indicador */
   let porGanar = "";
-  const celebra = async c => { const e = pinza(c); e?.classList.add("vacia"); m3.rueda(P.J[P.t].pos, 700); await espera(quieto ? 0 : 750); if (!vive() || !m3) return pinza(c)?.classList.remove("vacia"); await m3.gana(c); const d = vive() && pinza(c); if (!d) return; if (m3 && !quieto) await vuela(c, m3.punto(c), d); d.classList.remove("vacia"); if (!quieto) d.classList.add("llega"); if (vive()) enfoca(1100); };
+  const celebra = async c => { const e = pinza(c); e?.classList.add("vacia"); await espera(quieto ? 0 : 750); if (!vive() || !m3) return pinza(c)?.classList.remove("vacia"); await m3.gana(c); const d = vive() && pinza(c); if (!d) return; if (m3 && !quieto) await vuela(c, m3.punto(c), d); d.classList.remove("vacia"); if (!quieto) d.classList.add("llega"); if (vive()) enfoca(1100); };
   const pinza = c => $(`.tr-js li${solo ? "" : ".act"} [data-in="${c}"] .tr-in`);
   const vuela = (c, [x, y], d) => { const r = d.getBoundingClientRect(), e = document.createElement("div"), s = 84, z = r.width / s, u = r.left + r.width / 2 - s / 2, v = r.top + r.height / 2 - s / 2; e.className = "tr-vuela"; e.innerHTML = Db.insignia(c, true, s); $(".tr").append(e); x -= s / 2; y -= s / 2;
     return e.animate([{transform: `translate(${x}px,${y}px) scale(.7)`, opacity: 0}, {transform: `translate(${x}px,${y - 46}px) scale(1.12)`, opacity: 1, offset: .25}, {transform: `translate(${(x + u) / 2}px,${Math.min(y, v) - 30}px) scale(.9)`, offset: .62}, {transform: `translate(${u}px,${v}px) scale(${z})`}], {duration: 950, easing: "cubic-bezier(.45,0,.25,1)"}).finished.catch(() => {}).then(() => e.remove()); };
-  const pon3 = ms => { if (!m3) return; m3.fichas(P); if (P.fase !== "mover") m3.guardaDado(); const j = P.J[P.fase === "fin" ? P.gana : P.t], viendo = P.fase === "respuesta"; if (viendo && P.q.ok && P.q.tipo === "insignia" && celebrada !== P.q.id) { celebrada = P.q.id; porGanar = P.q.cat; } m3.insignias(j.ins.filter(c => c !== porGanar)); enfoca(ms); if (porGanar && !viendo) { const c = porGanar; porGanar = ""; celebra(c); } if (P.fase === "fin" && celebrada !== P.id) { celebrada = P.id; m3.fiesta(); } };
+  const pon3 = ms => { if (!m3) return; m3.fichas(P); m3.guardaDado(); const j = P.J[P.fase === "fin" ? P.gana : P.t], viendo = P.fase === "respuesta"; if (viendo && P.q.ok && P.q.tipo === "insignia" && celebrada !== P.q.id) { celebrada = P.q.id; porGanar = P.q.cat; } m3.insignias(j.ins.filter(c => c !== porGanar)); enfoca(ms); if (porGanar && !viendo) { const c = porGanar; porGanar = ""; celebra(c); } if (P.fase === "fin" && celebrada !== P.id) { celebrada = P.id; m3.fiesta(); } };
   function pinta() {
     if (!vive()) return;
     jugadores(); Db.fichas(svg, P); brilla([]); aviso(""); $(".tr").dataset.fase = P.fase;
@@ -208,12 +207,12 @@ function jugar(X) {
     if (tira) foco(D);
   }
   function pOrden() {
-    pan.innerHTML = `${cab()}${carta(`${grande(DADOS)}<h2 class="qe-q">¿Quién empieza?</h2><p class="qe-sub">Empieza quien saque el número más alto. Si hay empate, vuelven a tirar los empatados.</p><ul class="tr-or">${P.J.map((j, i) => `<li class="${i === P.t ? "act" : ""}">${Db.ficha(j, 30)}${quien(j)}<b data-noi18n>${j.orden.join(" · ") || "–"}</b></li>`).join("")}</ul>`)}`;
+    pan.innerHTML = `${cab()}${carta(`<h2 class="qe-q">¿Quién empieza?</h2><p class="qe-sub">Empieza quien saque el número más alto. Si hay empate, vuelven a tirar los empatados.</p><ul class="tr-or">${P.J.map((j, i) => `<li class="${i === P.t ? "act" : ""}">${Db.ficha(j, 30)}${quien(j)}<b data-noi18n>${j.orden.join(" · ") || "–"}</b></li>`).join("")}</ul>`)}`;
     aviso("Pulsa el dado");
   }
   function pTirar() {
     const j = P.J[P.t], todo = Reglas.completo(P);
-    pan.innerHTML = `${cab()}${carta(`${grande(DADOS)}<h2 class="qe-q">Tira el dado</h2><p class="qe-sub">${todo ? j.pos === "c" ? "Tienes las siete insignias. Sal del centro y vuelve a entrar con la tirada exacta." : "Tienes las siete insignias. Llega al centro con la tirada exacta y acierta la pregunta final." : "Las casillas grandes del anillo dan una insignia."}</p>`)}`;
+    pan.innerHTML = `${cab()}${carta(`<h2 class="qe-q">Tira el dado</h2><p class="qe-sub">${todo ? j.pos === "c" ? "Tienes las siete insignias. Sal del centro y vuelve a entrar con la tirada exacta." : "Tienes las siete insignias. Llega al centro con la tirada exacta y acierta la pregunta final." : "Las casillas grandes del anillo dan una insignia."}</p>`)}`;
     aviso("Pulsa el dado");
   }
   D.onclick = async () => {
@@ -236,13 +235,13 @@ function jugar(X) {
     const pide = Reglas.pide(P, a), i = P.t, previa = P; let q;
     try { q = await Banco.elegir({...pide, F: filtros, hist: P.hist, visto: Datos.leer().vis}); } catch (_) { ocupado = false; if (vive()) pan.querySelector(".tr-er").textContent = T("No se ha podido cargar la pregunta. Comprueba la conexión y vuelve a elegir casilla."); return; }
     if (!vive() || !cambia(Q => Reglas.mover(Q, a, {id: q.id, ...pide}))) { ocupado = false; return; }
-    brilla([]); m3?.pulsa(a); aviso(""); m3?.guardaDado(); pan.querySelectorAll("button").forEach(b => { b.disabled = true; });
-    if (!quieto && m3) { $(".tr").classList.add("mueve"); if (movil()) llevaA($(".tr-mesa")); await m3.sigue([previa.J[i].pos, ...camino], 650, 370); if (!vive()) return; }
+    brilla([]); aviso(""); m3?.guardaDado(); pan.querySelectorAll("button").forEach(b => { b.disabled = true; });
+    if (!quieto && m3) { $(".tr").classList.add("mueve"); if (movil()) llevaA($(".tr-mesa")); await m3.sigue(previa, i, 650); if (!vive()) return; }
     if (!quieto) for (const c of camino) { Db.fichas(svg, previa, {[i]: c}); await (m3 ? m3.fichas(previa, {[i]: c}, 360) : espera(210)); if (!vive()) return; }
     if (!quieto && m3) { await espera(450); if (!vive()) return; }
     $(".tr").classList.remove("mueve"); ocupado = false; pinta(); if (movil()) llevaA(pan);
   }
-  const rotulo = (q, b) => `${b.imagen ? "" : `<img class="em" src="${Db.emblema(q.cat)}" alt="">`}<div class="tr-cat">${b.imagen ? Db.medalla(q.cat, 46) : ""}<div><b>${Db.nombre(q.cat)}</b><small><span>${q.tipo === "final" ? "Pregunta final" : q.tipo === "insignia" ? "Por la insignia" : "Pregunta"}</span> · <span>${DIF[b.dificultad]}</span></small></div></div>`;
+  const rotulo = (q, b) => `${b.imagen ? "" : Db.grande(q.cat)}<div class="tr-cat">${b.imagen ? Db.medalla(q.cat, 46) : ""}<div><b>${Db.nombre(q.cat)}</b><small><span>${q.tipo === "final" ? "Pregunta final" : q.tipo === "insignia" ? "Por la insignia" : "Pregunta"}</span> · <span>${DIF[b.dificultad]}</span></small></div></div>`;
   /* la pregunta guardada; si se ha quitado del banco desde entonces, otra del mismo tipo */
   async function conPregunta(f) {
     const s = P.s; let b = null;
@@ -300,7 +299,7 @@ function jugar(X) {
   addEventListener("storage", otra);
   Banco.preparar(filtros); pinta();
   function monta() { if (!enPlano()) espera3($(".tr"), true);
-  mesa3($(".tr-mesa"), () => { if (!D.disabled) D.click(); }, suelta).then(m => { if (!vive()) return; espera3($(".tr"), false); if (!m) return suelta(); $(".tr").classList.add("ligera"); m3 = m; $(".tr").classList.add("d3"); celebrada = P.q ? P.q.id : P.id; pon3(0); if (P.fase === "mover" && !ocupado) m.iluminar(Object.keys(Reglas.posibles(P)), ir); addEventListener("resize", function f() { if (!vive() || m3 !== m) return removeEventListener("resize", f); enfoca(0); }); }); }
+  mesa3($(".tr-mesa"), () => { if (!D.disabled) D.click(); }, suelta).then(m => { if (!vive()) return; espera3($(".tr"), false); if (!m) return suelta(); m3 = m; $(".tr").classList.add("d3"); celebrada = P.q ? P.q.id : P.id; pon3(0); if (P.fase === "mover" && !ocupado) m.iluminar(Object.keys(Reglas.posibles(P)), ir); addEventListener("resize", function f() { if (!vive() || m3 !== m) return removeEventListener("resize", f); enfoca(0); }); }); }
   monta();
   if (movil() && P.q) setTimeout(() => { if (vive()) llevaA(pan); }, 300);
 }
@@ -311,5 +310,5 @@ function portada(X, el) {
   const R = Datos.leer().res, V = Datos.partida();
   el.parentNode.querySelector(".jgc-st").innerHTML = `<span>Partidas <b data-noi18n>${R.n || 0}</b></span><span>Aciertos <b data-noi18n>${R.ok || 0}</b></span>${V && V.fase !== "fin" ? "<span><b>Tienes una partida en curso</b></span>" : ""}`;
 }
-Object.assign(window.Trivial, {pagina, portada, limpiar, unir, borrar() { quita(EN_CURSO); quita(CONF); }});
+Object.assign(window.Trivial, {texto: T, pagina, portada, limpiar, unir, borrar() { quita(EN_CURSO); quita(CONF); }});
 })();

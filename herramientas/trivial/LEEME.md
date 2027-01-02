@@ -6,14 +6,9 @@ Juego de preguntas sobre un tablero de 64 casillas, de 1 a 6 jugadores en el mis
 |---|---|
 | `trivial/reglas.js` | Tablero, reglas y `CONFIG` (puntos, reparto de dificultades, mínimo de preguntas). Sin pantalla ni red |
 | `trivial/banco.js` | Carga progresiva de preguntas, filtros y elección de la siguiente |
-| `trivial/dibujo.js` | Tablero, fichas, insignias y dado, en SVG . Es el tablero de reserva, si no llegan las fotos |
-| `trivial/mesalite.js`, `trivial/fotos/` | La mesa del juego: fotos movidas con CSS. Solo dibuja, las reglas no dependen de ella |
-| `herramientas/trivial/mesa3d/mesa3d.js` | El modelo 3D del que salen las fotos. **La web no lo carga**: es taller |
-| `mesa3d/three/three.js` | Las piezas de three.js que usa (`three-piezas.js` dice cómo rehacerlo). Licencia MIT, al lado |
-| `trivial/emblemas/`, `mesa3d/siluetas.json` | Emblemas dorados de las enciclopedias a 256 px y su contorno, para darles grosor (`siluetas.py`). El águila y el ancla salen de `relieve.py` |
-| `mesa3d/figuras3d.js` | Las siete figuras de las temáticas y las fichas, modeladas por código. Para verlas de cerca, `mesa.taller()` las pone en fila |
-| `mesa3d/texturas/` | Fotografías de los materiales y de la luz (`texturas.py`) |
-| `trivial/portada.webp` | Imagen de la tarjeta de Juegos, hecha con el tablero 3D (`portada.js`). Repetirla si cambia |
+| `trivial/dibujo.js` | Iconos, tablero, fichas, insignias y dado, en SVG plano |
+| `trivial/mesa.js` | La mesa: inclina el tablero SVG con CSS y mueve la cámara. Solo dibuja, las reglas no dependen de ella |
+| `trivial/portada.webp` | Imagen de la tarjeta de Juegos, hecha con el propio tablero (`portada.js`). Repetirla si cambia |
 | `trivial/trivial.js`, `trivial.css` | Pantallas, guardado, estadísticas y repaso |
 | `trivial/banco/` | Preguntas ya preparadas. **No se edita a mano**: lo genera `construir.py` |
 | `herramientas/trivial/banco/*.txt` | Las preguntas, para editar |
@@ -52,20 +47,15 @@ Los menús están en `I18N_T` (`index.html`) y las civilizaciones en `civilizaci
 
 `historia-trivial` (preguntas vistas y guardadas, totales) entra en la copia de «Lo tuyo» y en la cuenta. `historia-trivial-partida` y `historia-trivial-cfg` no, porque llevan los nombres de los jugadores; «Borrar todo» borra las tres.
 
-## Tablero 3D y tablero plano
+## El estilo y la cámara
 
-El suelo de la plaza es la propia rueda del juego: el tablero en el centro y dos coronas grabadas alrededor, que giran a su ritmo. Mientras se espera la tirada, la rueda gira sola; al mover, se para con la casilla del jugador delante (`rueda(id)`). Todo está hecho por código, sin modelos descargados. `encuadra()` decide la cámara: «portada», «mesa» (cerca del tablero) y «pregunta» (se aparta y la pregunta pasa a primer plano).
+Estilo vigente (Adrià, 2-1-2027: «cambiar el estilo por completo, sin tanto detalle, interactivo con la cámara, ni columnas ni fondo»): fondo liso claro, casillas de color plano con un icono blanco, tarjetas blancas y la pregunta del color de su categoría. Sin degradados, texturas, estatuas ni adornos. Los colores son variables al principio del bloque «Estilo limpio» de `trivial.css`.
+
+Sustituye a la mesa realista. Todo aquello (modelo 3D, fotos horneadas, emblemas y sus herramientas) se quitó del repositorio; está en el historial, hasta el commit `4c5c6a9`.
+
+- **Sin WebGL ni imágenes.** `mesa.js` inclina el SVG con `perspective()` y `rotateX/rotateZ`; una copia más oscura, un poco por debajo, hace el grosor. Las fichas y las marcas van de pie, colocadas con la misma cuenta (`ve()`). Solo hay un bucle, y se para cuando nada se mueve.
+- **Encuadres** (`camara()`): «portada», «mesa» (el tablero entero en lo que el panel deja libre) y «pregunta». `sigue()` se acerca a la ficha y va con ella hasta el siguiente encuadre.
+- **Con la mano:** arrastrar gira e inclina; la rueda o dos dedos acercan; dos dedos o Mayúsculas y arrastrar, desplazan; los botones acercan, alejan y centran. En el móvil, arrastrar en vertical sigue bajando la página. Mientras la ficha se mueve manda la cámara del juego.
+- Con «menos movimiento» en el sistema, nada se anima. Si `mesa.js` no carga, se juega en el tablero visto desde arriba; `modo: "plano"` en la configuración lo fuerza, para las pruebas.
 
 El juego ocupa toda la ventana y oculta el menú de la web (`body.tr-full`). No pide la pantalla completa al navegador (Adrià la quitó el 2-1-2027); a cambio lleva siempre a la vista sus botones de volver (`volver()`, `.tr-vo`).
-
-**Luz y materiales.** Hay una sola luz principal, arriba a la izquierda, y todo la respeta: en el 3D (`sol`), en el tablero plano y en los botones (`.tr` en `trivial.css`). Las casillas son piezas sueltas de piedra pulida (`piedra()`, `losa()`); `veta()` hace que cada una salga de un trozo distinto, los medallones tienen bisel de metal y el centro, metal cepillado. La oclusión y las sombras de contacto van pintadas en la mesa y bajo cada ficha, sin dirección, porque la mesa gira; las sombras proyectadas son reales. `PZ[id]` mueve cada casilla por su cuenta: `pon(altura)` y `tono(luz)`.
-
-**Texturas.** Todas son CC0 (dominio público), sin atribución obligatoria: `luz.hdr`, «Large Corridor» de Poly Haven, es lo que reflejan los metales; `cuero*`, «Brown Leather», y `nogal`, «Walnut Veneer», también de Poly Haven; `uso`, el desgaste del metal, parte de «Metal035» de ambientCG con arañazos añadidos; `piedra` está calculada en `texturas.py`. Los huecos de las figuras se oscurecen por vértice (`ocluye()` en `figuras3d.js`). El desenfoque de arriba y abajo y la viñeta son CSS; se quitan (`.ligera`) si el equipo va justo.
-
-**La única mesa de la web es `mesalite.js`** (decisión de Adrià: «esto debe funcionar para todos», «lo haremos sin 3d»). Son fotos de la mesa 3D hechas por piezas con `node herramientas/trivial/hornear.js` y guardadas en `trivial/fotos/`: tres planos, estatuas en plata y en color, las 72 fichas, el dado y el fuego. Se mueven con CSS y no usa WebGL. El tablero SVG va tumbado encima (`matrix3d`), transparente, para iluminar las casillas y recoger los toques. **Si cambia `mesa3d.js`, hay que volver a hornear.** Al mover, `sigue()` acerca la cámara a la ficha y la acompaña casilla a casilla. La saturación y los brillos de todas las fotos se ajustan en un solo sitio, `tono()` de `hornear.py`.
-
-Si no llegan las fotos, se juega en el tablero SVG; `modo: "plano"` en la configuración lo fuerza, para las pruebas. Mientras carga se ve `portada.webp`.
-
-## Los alrededores
-
-En `mesa3d.js`, bloque «el lugar». El cielo y el mar (`cielo.webp`) son un trozo de «The Sky Is On Fire» (Poly Haven, CC0), virado a azul y cobre; la pátina de las columnas (`roca-n.webp`) es «Sandstone Cracks» (Poly Haven, CC0). Las losas se cortan una a una de `piedra.webp`. Las sombras largas de las columnas están pintadas una sola vez al cargar, así que no cuestan nada al jugar. El fuego es un sombreador sobre un punto por pebetero.
