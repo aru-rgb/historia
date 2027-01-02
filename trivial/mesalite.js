@@ -13,7 +13,7 @@ const TUMBADO = (() => { const v = DATOS.vistas.mesa, c = Math.cos(v.g), s = Mat
   return `matrix3d(${[k, 0, 0, 0, v.w / 2 * d, v.h / 2 * d + k * s, 0, d, 0, 0, 1, 0, v.w / 2 * D - 4.96 * v.F, v.h / 2 * D - v.F * (y * c - z * s), 0, D].map(x => (x / D).toFixed(9)).join()})`; })();
 
 export async function crear(caja, {quieto = false, alPulsar = () => {}} = {}) {
-  const raiz = div("tr-li"), ancho = innerWidth * (devicePixelRatio || 1), talla = innerWidth * Math.min(devicePixelRatio || 1, 2) <= 1000 || navigator.connection?.saveData ? "-m" : ancho > 2100 && innerWidth > 980 ? "-g" : "", V = {}, IMG = {}; raiz.setAttribute("aria-hidden", "true");
+  const raiz = div("tr-li"), ancho = innerWidth * (devicePixelRatio || 1), talla = innerWidth * Math.min(devicePixelRatio || 1, 2) <= 1000 || navigator.connection?.saveData ? "-m" : ancho > 1500 && innerWidth > 980 ? "-g" : "", V = {}, IMG = {}; raiz.setAttribute("aria-hidden", "true");
   for (const k in DATOS.vistas) { const v = DATOS.vistas[k], e = V[k] = div("es v-" + k, raiz); e.style.width = v.w + "px"; e.style.height = v.h + "px"; IMG[k] = div("fo", e, "img");
     v.fuegos.forEach(([x, y, s], i) => { const f = div("fg", e), l = s * 1.2; f.style.cssText = `left:${x - l / 2}px;top:${y - l / 2}px;width:${l}px;height:${l}px`; div("", f, "i").style.animationDelay = -(i * 37 % 100) / 100 + "s"; }); }
   const pide = k => IMG[k].src ? IMG[k] : (IMG[k].src = RUTA + k + (k === "pregunta" && talla === "-g" ? "" : talla) + ".webp", IMG[k]), primera = caja.classList.contains("tr-vis") ? "portada" : "mesa";
@@ -46,6 +46,11 @@ export async function crear(caja, {quieto = false, alPulsar = () => {}} = {}) {
     fin() { if (muerto) return; muerto = true; ro.disconnect(); suelta(); raiz.remove(); },
     muda(c, al) { ro.disconnect(); svg && svg.remove(); svg = null; caja = c; alPulsar = al; metas = []; dado.hidden = sombra.hidden = true; acoge(); ro.observe(c); mide(); },
     camara(tipo, _, h, ms) { plano = {tipo}; pide(tipo); if (h) hueco = h; return encuadra(ms); },
+    /* la cámara se acerca a la primera casilla en `entra` ms y recorre las demás, a `paso` ms cada una; se queda en la última hasta el siguiente encuadre */
+    sigue(L, entra, paso) { if (quieto || ultima !== "mesa") return espera(0); const v = DATOS.vistas.mesa, k = Math.max(W / v.w, H / v.h, H / 2 / TAN / (Math.max(5.35 / (TAN * W / H), 4.7 / TAN) * LEJOS.mesa) * v.d / v.F * (W < 700 ? 1.7 : 1.8)), Q = L.map(a => { const l = Db.LUGAR[a]; return P3(l.x / 100, .5, l.y / 100); });
+      const en = i => { const a = Q[Math.max(0, i - 1)], b = Q[i], c = Q[Math.min(Q.length - 1, i + 1)], m = i && i < Q.length - 1 ? j => (a[j] + 2 * b[j] + c[j]) / 4 : j => b[j], f = (o, t, c) => Math.min(0, Math.max(t - o * k, c - m(o === v.w ? 0 : 1) * k)); return `translate(${f(v.w, W, W / 2).toFixed(1)}px,${f(v.h, H, H * .54).toFixed(1)}px) scale(${k.toFixed(4)})`; };
+      const T = entra + paso * (Q.length - 1), fin = en(Q.length - 1), ya = getComputedStyle(M).transform, [a, , , , x, y] = ya === "none" ? [1, 0, 0, 1, 0, 0] : ya.slice(7, -1).split(",").map(Number); M.style.transition = "none"; M.style.transform = fin;
+      M.animate([{transform: `translate(${x}px,${y}px) scale(${a})`, easing: "cubic-bezier(.45,0,.3,1)"}, ...Q.map((_, i) => ({transform: en(i), offset: Math.min(1, (entra + paso * i) / T)}))], T); void M.offsetWidth; M.style.transition = ""; return espera(entra); },
     rueda() {}, mira() {}, pulsa() {}, iluminar(L) { metas = L; },
     fichas(P, D = {}, ms = 0) { const usa = new Set(P.J.map(j => j.f + "-" + j.color)); P.J.forEach(ficha); for (const k in FI) FI[k].hidden = !usa.has(k);
       return Promise.all(P.J.map((j, i) => { const g = ficha(j), b = sitio(P, i, D), a = g.en, t = pose(b); g.en = b; g.style.zIndex = Math.round(b[1] + 2); g.style.transform = t; if (!a || !ms || quieto || Math.hypot(a[0] - b[0], a[1] - b[1]) < 1) return; const m = a.map((v, k) => (v + b[k]) / 2); g.firstChild.animate([{opacity: 1}, {opacity: .45, transform: "translateY(42px) scale(1.2)"}, {opacity: 1}], ms);

@@ -237,8 +237,10 @@ function jugar(X) {
     try { q = await Banco.elegir({...pide, F: filtros, hist: P.hist, visto: Datos.leer().vis}); } catch (_) { ocupado = false; if (vive()) pan.querySelector(".tr-er").textContent = T("No se ha podido cargar la pregunta. Comprueba la conexión y vuelve a elegir casilla."); return; }
     if (!vive() || !cambia(Q => Reglas.mover(Q, a, {id: q.id, ...pide}))) { ocupado = false; return; }
     brilla([]); m3?.pulsa(a); aviso(""); m3?.guardaDado(); pan.querySelectorAll("button").forEach(b => { b.disabled = true; });
-    if (!quieto) for (const c of camino) { Db.fichas(svg, previa, {[i]: c}); await (m3 ? m3.fichas(previa, {[i]: c}, 300) : espera(210)); if (!vive()) return; }
-    ocupado = false; pinta(); if (movil()) llevaA(pan);
+    if (!quieto && m3) { $(".tr").classList.add("mueve"); if (movil()) llevaA($(".tr-mesa")); await m3.sigue([previa.J[i].pos, ...camino], 650, 370); if (!vive()) return; }
+    if (!quieto) for (const c of camino) { Db.fichas(svg, previa, {[i]: c}); await (m3 ? m3.fichas(previa, {[i]: c}, 360) : espera(210)); if (!vive()) return; }
+    if (!quieto && m3) { await espera(450); if (!vive()) return; }
+    $(".tr").classList.remove("mueve"); ocupado = false; pinta(); if (movil()) llevaA(pan);
   }
   const rotulo = (q, b) => `${b.imagen ? "" : `<img class="em" src="${Db.emblema(q.cat)}" alt="">`}<div class="tr-cat">${b.imagen ? Db.medalla(q.cat, 46) : ""}<div><b>${Db.nombre(q.cat)}</b><small><span>${q.tipo === "final" ? "Pregunta final" : q.tipo === "insignia" ? "Por la insignia" : "Pregunta"}</span> · <span>${DIF[b.dificultad]}</span></small></div></div>`;
   /* la pregunta guardada; si se ha quitado del banco desde entonces, otra del mismo tipo */
