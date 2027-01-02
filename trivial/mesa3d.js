@@ -260,7 +260,14 @@ export async function crear(caja, {quieto = false, alPulsar = () => {}, alLento 
     ro.disconnect(); S.traverse(o => { o.geometry?.dispose(); [].concat(o.material || []).forEach(m => { m.map?.dispose(); m.dispose(); }); }); R.dispose(); R.forceContextLoss(); cv.remove(); }
 
   cv.addEventListener("webglcontextlost", e => { e.preventDefault(); if (!muerto) alLento(); });
+  /* el dado en el momento k (0 a 1) de una tirada que acaba en n */
+  const ponDado = (n, k) => { const [x, z] = CARA[n], q1 = new T.Quaternion().setFromEuler(new T.Euler(0, .35, 0)).multiply(new T.Quaternion().setFromEuler(new T.Euler(x, 0, z))), eje = V(-.7, .25, .65).normalize(), a = V(8.6, 0, 2.2), b = V(3.55, 0, 4.75), q = new T.Quaternion(), SU = .1, r = .09, bota = [[0, .4, 0], [.4, .68, 1.05], [.68, .85, .34], [.85, .94, .08], [.94, 1, 0]], [i, f, h] = bota.find(t => k <= t[1]), u = (k - i) / (f - i);
+    dado.position.lerpVectors(a, b, 1 - Math.pow(1 - k, 2.2)); q.setFromAxisAngle(eje, Math.pow(1 - k, 2.6) * 15); dado.quaternion.copy(q).multiply(q1);
+    // el centro queda a la altura del vértice más bajo: rueda sobre sus cantos sin atravesar el suelo
+    const M = new T.Matrix4().makeRotationFromQuaternion(dado.quaternion).elements; dado.position.y = SU + (DL / 2 - r) * (Math.abs(M[1]) + Math.abs(M[5]) + Math.abs(M[9])) + r + (i ? h * 4 * u * (1 - u) : 3.6 * (1 - u * u)); };
   const api = {
+    /* para herramientas/trivial/hornear.js, que fotografía la mesa para la versión ligera */
+    get interior() { return {T, S, R, cam, cielo, lugarS, polvo, rueda, estatuas, viste, ficha, FI, dado, ponDado, FUEGO, HOG, SUELO, ALTO}; },
     /* para revisar las figuras de cerca: todas en fila, con sus materiales */
     taller() { S.children.forEach(o => { if (!o.isLight) o.visible = false; }); S.fog = null; Object.keys(FIG).forEach((k, i) => { const f = FIG[k](); viste(f, i < 7); f.rotation.y = .35; f.position.set((i % 6 - 2.5) * 2.5, 1.5 - 3 * Math.floor(i / 6), 0); S.add(f); }); vista.p.set(0, 3.5, 13.5); vista.m.set(0, .9, 0); vista.dx = vista.dy = 0; sombra(); },
     cv, fin, get datos() { return {dibujos: R.info.render.calls, triangulos: R.info.render.triangles}; }, get vivo() { return !muerto; }, get calidad() { return fija ? "foto" : calidad; }, paso: () => mueve(300, () => {}),
@@ -273,10 +280,7 @@ export async function crear(caja, {quieto = false, alPulsar = () => {}, alLento 
     /* hundirse y volver, al elegirla */
     pulsa(a) { alza(a, -.055, 1, 90).then(() => alza(a, 0, 1, 320)); },
     mira(a) { marca(a); },
-    async dado(n) { const [x, z] = CARA[n], q1 = new T.Quaternion().setFromEuler(new T.Euler(0, .35, 0)).multiply(new T.Quaternion().setFromEuler(new T.Euler(x, 0, z))), eje = V(-.7, .25, .65).normalize(), a = V(8.6, 0, 2.2), b = V(3.55, 0, 4.75), q = new T.Quaternion(), m = new T.Matrix4(), SU = .1, r = .09, bota = [[0, .4, 0], [.4, .68, 1.05], [.68, .85, .34], [.85, .94, .08], [.94, 1, 0]]; dado.visible = true; dado.scale.setScalar(1);
-      await mueve(1450, k => { const [i, f, h] = bota.find(t => k <= t[1]), u = (k - i) / (f - i); dado.position.lerpVectors(a, b, 1 - Math.pow(1 - k, 2.2)); q.setFromAxisAngle(eje, Math.pow(1 - k, 2.6) * 15); dado.quaternion.copy(q).multiply(q1);
-        // el centro queda a la altura del vértice más bajo: rueda sobre sus cantos sin atravesar el suelo
-        const M = m.makeRotationFromQuaternion(dado.quaternion).elements; dado.position.y = SU + (DL / 2 - r) * (Math.abs(M[1]) + Math.abs(M[5]) + Math.abs(M[9])) + r + (i ? h * 4 * u * (1 - u) : 3.6 * (1 - u * u)); }, k => k); },
+    async dado(n) { dado.visible = true; dado.scale.setScalar(1); await mueve(1450, k => ponDado(n, k), k => k); },
     guardaDado() { if (!dado.visible) return; const s = 1; mueve(260, k => { dado.scale.setScalar(s * (1 - k) + .001); if (k === 1) { dado.visible = false; dado.scale.setScalar(s); } }); },
     insignias(L) { CATEGORIAS.forEach(c => viste(estatuas[c], L.includes(c))); sombra(); },
     /* dónde se ve el medallón en la pantalla */
