@@ -3,9 +3,11 @@ import sys, glob, os
 import numpy as np
 from PIL import Image
 def tono(i):
-  """El punto de color de todo el tablero: menos saturación, sobre todo donde más hay, y brillos suaves (Adrià, 2-1-2027: «la luz hace que se vea algo saturado»)"""
-  a = np.asarray(i.convert('RGB'), float) / 255; l = (a @ [.2126, .7152, .0722])[..., None]; a = l + (a - l) * (.78 - .34 * (a.max(2) - a.min(2))[..., None])
-  m = a.max(2, keepdims=True); a = a * np.where(m > .6, (.6 + (m - .6) * .86) / np.maximum(m, .01), 1); r = Image.fromarray((a.clip(0, 1) * 255).round().astype('uint8'))
+  """La claridad de todo el tablero: aclara sombras y medios sin quemar lo que ya es claro y sin tocar la intensidad de los colores (Adrià, 2-1-2027: «la intensidad de colores estaba bien, pero necesito que se vea todo más claro»)"""
+  a = np.asarray(i.convert('RGB'), float) / 255; l = np.maximum((a @ [.2126, .7152, .0722])[..., None], .002); n = .012 + .988 * l ** .66; a = a * (n / l)
+  m = a.max(2, keepdims=True); a = n + (a - n) * np.where(m > 1, (1 - n) / np.maximum(m - n, 1e-4), 1).clip(0, 1) * .88
+  a = a.clip(0, 1); a = np.where(a < .5, .5 * (a / .5) ** 1.75, 1 - .5 * ((1 - a) / .5) ** 1.22)  # contraste («es esta, necesito contraste»)
+  r = Image.fromarray((a.clip(0, 1) * 255).round().astype('uint8'))
   if i.mode == 'RGBA': r.putalpha(i.getchannel('A'))
   return r
 if sys.argv[1] == '--tono':  # para portada.js: --tono <foto> <destino.webp>
