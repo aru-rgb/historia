@@ -50,12 +50,12 @@ La ficha sale como «En preparación», en su enciclopedia, su grupo y su catego
 
 Si añades textos nuevos a la interfaz, ponlos también en `I18N_T` (index.html) en inglés, catalán y francés.
 
-## Geopolítica interactiva
+## Países en el tiempo
 
-`#politica/atlas` sale de `geopolitica.json`. Hay dos vistas:
+`#mapa/paises` (antes `#politica/atlas`, que redirige) sale de `geopolitica.json`. Hay dos vistas:
 
 - **Casos** (`casos`), una civilización por etapas. Sumeria es el primero. `pasos` son las etapas, seguidas y sin huecos, con su encuadre `v` ([oeste, este, norte, sur]). `ciu` son las ciudades localizadas. `el` son los elementos.
-- **Mundo entero**: usa los 50 mapas de `quienes/`. Todas sus fronteras son aproximadas. Los nombres que la fuente pone en fechas que no les tocan se corrigen en `herramientas/quienes/correcciones.json`, con su motivo y su fuente (`null` lo deja sin nombre; un texto pone el de entonces). Después, `python3 herramientas/quienes/corregir_nombres.py` lo pasa al juego y a este mapa. Repítelo si se rehacen esos mapas.
+- **Mundo entero**: usa los 50 mapas de `quienes/`. Todas sus fronteras son aproximadas. Los nombres que la fuente pone en fechas que no les tocan se corrigen en `herramientas/quienes/correcciones.json`, con su motivo y su fuente (`null` lo deja sin nombre; un texto pone el de entonces). Después, `python3 herramientas/quienes/corregir_nombres.py` lo pasa al juego y a este mapa. Repítelo si se rehacen esos mapas. Las fechas y el «quién era» de cada país están en `herramientas/paises/paises.txt`; después de editarlo, `python3 herramientas/paises/construir.py` genera `paises.json`.
 
 Cada elemento lleva `k` (capas en las que sale), `y` (años), `x` (una o dos frases), `fu` (fuente), `r` (fichas del catálogo) y `p`, la precisión del trazado:
 
