@@ -56,4 +56,6 @@ El suelo de la plaza es la propia rueda del juego: el tablero en el centro y dos
 
 El juego oculta el menú de la web (`body.tr-full`) y, al empezar o continuar, pide la pantalla completa al navegador. Si este no la ofrece (iPhone), el juego ocupa igualmente toda la ventana.
 
+**Luz y materiales.** Hay una sola luz principal, arriba a la izquierda, y todo la respeta: en el 3D (`sol`), en el tablero plano y en los botones (`.tr` en `trivial.css`). Las casillas son piezas sueltas de resina satinada (`resina()`, `losa()`), los medallones tienen bisel de metal y el centro, metal cepillado. La oclusión y las sombras de contacto van pintadas en la mesa y bajo cada ficha, sin dirección, porque la mesa gira; las sombras proyectadas son reales. `PZ[id]` mueve cada casilla por su cuenta: `pon(altura)` y `tono(luz)`.
+
 Los dos tienen las mismas casillas y el juego habla con ambos a la vez. Se usa el plano si el navegador no puede con el 3D, si se pulsa «Ver en plano» (se recuerda) o si el equipo va justo: `mesa3d.js` mide los fotogramas, baja primero la resolución, luego quita sombras y movimiento de fondo y, si no basta, se retira. Con «reducir movimiento», el 3D no se anima.

@@ -186,7 +186,7 @@ function jugar(X) {
   const foco = e => { if (e) { if (!e.matches("button")) e.tabIndex = -1; e.focus({preventScroll: true}); } };
   const cab = () => { const j = P.J[P.t]; return `<div class="tr-k${antes !== P.t ? " cambia" : ""}">${Db.ficha(j, 40)}<div>${solo ? quien(j) : `<small>Turno de</small>${quien(j)}`}</div>${P.puntos ? `<b><span data-noi18n>${j.mas - j.menos}</span> <small>puntos</small></b>` : ""}</div>`; };
   const jugadores = () => {
-    $(".tr-js").innerHTML = P.J.map((j, i) => `<li class="${i === P.t && P.fase !== "fin" ? "act" : ""}">${solo ? "" : `${Db.ficha(j, 28)}<span class="n">${quien(j)}</span>`}<span class="ins">${CATEGORIAS.map(c => `<span title="${Db.nombre(c)}">${Db.insignia(c, j.ins.includes(c), solo ? 46 : 27)}</span>`).join("")}</span><b data-noi18n aria-label="${j.ins.length} / 7">${j.ins.length}/7</b></li>`).join("");
+    $(".tr-js").innerHTML = P.J.map((j, i) => `<li class="${i === P.t && P.fase !== "fin" ? "act" : ""}">${solo ? "" : `${Db.ficha(j, 28)}<span class="n">${quien(j)}</span>`}<span class="ins">${CATEGORIAS.map(c => `<span title="${Db.nombre(c)}" data-in="${c}">${Db.insignia(c, j.ins.includes(c), solo ? 46 : 27)}</span>`).join("")}</span><b data-noi18n aria-label="${j.ins.length} / 7">${j.ins.length}/7</b></li>`).join("");
     const r = P.hist.filter(h => h.ok).length; $(".tr-info").innerHTML = `<span><span>Preguntas</span> <b data-noi18n>${P.hist.length}</b></span><span><span>Aciertos</span> <b data-noi18n>${r}</b></span><span><span>Errores</span> <b data-noi18n>${P.hist.length - r}</b></span><span>La partida se guarda sola en este navegador.</span>`;
   };
   const carta = (html, c = "") => `<div class="tr-carta${c ? " deco" : ""}"${c ? ` style="--c:${Db.color(c)}"` : ""}>${html}</div>`, grande = e => `<img class="em" src="${e}" alt="">`;
@@ -196,7 +196,13 @@ function jugar(X) {
   /* la cámara: el tablero entero o, con la pregunta, la casilla; siempre centrada en lo que el panel deja libre */
   const enfoca = ms => { if (!m3) return; const q = P.fase === "pregunta" || P.fase === "respuesta", h = movil() || q || P.fase === "tirar" ? {x: 0, y: 0} : {x: $(".tr-la").offsetWidth / $(".tr").offsetWidth, y: 0}; $(".tr").style.setProperty("--h", h.x * 100 + "%"); m3.camara(q ? "pregunta" : P.fase === "fin" ? "portada" : "mesa", null, h, ms); m3.rueda(P.fase === "tirar" || P.fase === "orden" || P.fase === "fin" ? null : P.J[P.t].pos, ms); };
   const brilla = (L, f) => { Db.iluminar(svg, L, f); if (m3) m3.iluminar(L, f); };
-  const pon3 = ms => { if (!m3) return; m3.fichas(P); if (P.fase !== "mover") m3.guardaDado(); const j = P.J[P.fase === "fin" ? P.gana : P.t], g = P.fase === "respuesta" && P.q.ok && P.q.tipo === "insignia" ? P.q.cat : ""; m3.insignias(j.ins); if (g && celebrada !== P.q.id) { celebrada = P.q.id; m3.gana(g); } if (P.fase === "fin" && celebrada !== P.id) { celebrada = P.id; m3.fiesta(); } enfoca(ms); };
+  /* la insignia recién ganada se celebra al volver al tablero, cuando se ve: su medallón se eleva y luego vuela al indicador */
+  let porGanar = "";
+  const celebra = async c => { const e = pinza(c); e?.classList.add("vacia"); m3.rueda(P.J[P.t].pos, 700); await espera(quieto ? 0 : 750); if (!vive() || !m3) return pinza(c)?.classList.remove("vacia"); await m3.gana(c); const d = vive() && pinza(c); if (!d) return; if (m3 && !quieto) await vuela(c, m3.punto(c), d); d.classList.remove("vacia"); if (!quieto) d.classList.add("llega"); if (vive()) enfoca(1100); };
+  const pinza = c => $(`.tr-js li${solo ? "" : ".act"} [data-in="${c}"] .tr-in`);
+  const vuela = (c, [x, y], d) => { const r = d.getBoundingClientRect(), e = document.createElement("div"), s = 84, z = r.width / s, u = r.left + r.width / 2 - s / 2, v = r.top + r.height / 2 - s / 2; e.className = "tr-vuela"; e.innerHTML = Db.insignia(c, true, s); $(".tr").append(e); x -= s / 2; y -= s / 2;
+    return e.animate([{transform: `translate(${x}px,${y}px) scale(.7)`, opacity: 0}, {transform: `translate(${x}px,${y - 46}px) scale(1.12)`, opacity: 1, offset: .25}, {transform: `translate(${(x + u) / 2}px,${Math.min(y, v) - 30}px) scale(.9)`, offset: .62}, {transform: `translate(${u}px,${v}px) scale(${z})`}], {duration: 950, easing: "cubic-bezier(.45,0,.25,1)"}).finished.catch(() => {}).then(() => e.remove()); };
+  const pon3 = ms => { if (!m3) return; m3.fichas(P); if (P.fase !== "mover") m3.guardaDado(); const j = P.J[P.fase === "fin" ? P.gana : P.t], viendo = P.fase === "respuesta"; if (viendo && P.q.ok && P.q.tipo === "insignia" && celebrada !== P.q.id) { celebrada = P.q.id; porGanar = P.q.cat; } m3.insignias(j.ins.filter(c => c !== porGanar)); enfoca(ms); if (porGanar && !viendo) { const c = porGanar; porGanar = ""; celebra(c); } if (P.fase === "fin" && celebrada !== P.id) { celebrada = P.id; m3.fiesta(); } };
   function pinta() {
     if (!vive()) return;
     jugadores(); Db.fichas(svg, P); brilla([]); aviso(""); $(".tr").dataset.fase = P.fase;
@@ -233,8 +239,8 @@ function jugar(X) {
     const pide = Reglas.pide(P, a), i = P.t, previa = P; let q;
     try { q = await Banco.elegir({...pide, F: filtros, hist: P.hist, visto: Datos.leer().vis}); } catch (_) { ocupado = false; if (vive()) pan.querySelector(".tr-er").textContent = T("No se ha podido cargar la pregunta. Comprueba la conexión y vuelve a elegir casilla."); return; }
     if (!vive() || !cambia(Q => Reglas.mover(Q, a, {id: q.id, ...pide}))) { ocupado = false; return; }
-    brilla([]); aviso(""); m3?.guardaDado(); pan.querySelectorAll("button").forEach(b => { b.disabled = true; });
-    if (!quieto) for (const c of camino) { Db.fichas(svg, previa, {[i]: c}); await (m3 ? m3.fichas(previa, {[i]: c}, 260) : espera(210)); if (!vive()) return; }
+    brilla([]); m3?.pulsa(a); aviso(""); m3?.guardaDado(); pan.querySelectorAll("button").forEach(b => { b.disabled = true; });
+    if (!quieto) for (const c of camino) { Db.fichas(svg, previa, {[i]: c}); await (m3 ? m3.fichas(previa, {[i]: c}, 300) : espera(210)); if (!vive()) return; }
     ocupado = false; pinta(); if (movil()) llevaA(pan);
   }
   const rotulo = (q, b) => `${b.imagen ? "" : `<img class="em" src="${Db.emblema(q.cat)}" alt="">`}<div class="tr-cat">${b.imagen ? Db.medalla(q.cat, 46) : ""}<div><b>${Db.nombre(q.cat)}</b><small><span>${q.tipo === "final" ? "Pregunta final" : q.tipo === "insignia" ? "Por la insignia" : "Pregunta"}</span> · <span>${DIF[b.dificultad]}</span></small></div></div>`;

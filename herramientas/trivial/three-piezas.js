@@ -3,6 +3,6 @@
 export {WebGLRenderer, Scene, PerspectiveCamera, Group, Mesh, InstancedMesh, Points, Object3D, Vector3, Vector2, Quaternion, Euler, Color, Raycaster, Plane, Matrix4, Fog, DynamicDrawUsage,
   Shape, Path, SplineCurve, CatmullRomCurve3, TubeGeometry, ConeGeometry, ExtrudeGeometry, LatheGeometry, TorusGeometry, RingGeometry, CylinderGeometry, CircleGeometry, PlaneGeometry, BoxGeometry, SphereGeometry, BufferGeometry, Float32BufferAttribute,
   MeshStandardMaterial, MeshPhysicalMaterial, MeshBasicMaterial, PointsMaterial, DirectionalLight, AmbientLight, SpotLight, PointLight,
-  CanvasTexture, TextureLoader, PMREMGenerator, SRGBColorSpace, ACESFilmicToneMapping, PCFShadowMap, PCFSoftShadowMap, CustomBlending, SrcAlphaFactor, OneFactor, ZeroFactor, DoubleSide, BackSide} from "three";
+  CanvasTexture, TextureLoader, PMREMGenerator, SRGBColorSpace, RepeatWrapping, ACESFilmicToneMapping, PCFShadowMap, PCFSoftShadowMap, CustomBlending, SrcAlphaFactor, OneFactor, ZeroFactor, DoubleSide, BackSide} from "three";
 export {RoundedBoxGeometry} from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
 export {mergeGeometries} from "three/examples/jsm/utils/BufferGeometryUtils.js";
