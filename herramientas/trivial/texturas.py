@@ -1,8 +1,8 @@
-"""Hace trivial/texturas/. Necesita, ya descargados, los paquetes de npm fitout-assets (Poly Haven) y aframe-enviropacks (ambientCG y Poly Haven); T y A dicen dónde están. Uso, desde la raíz: python3 herramientas/trivial/texturas.py"""
+"""Hace herramientas/trivial/mesa3d/texturas/. Necesita, ya descargados, los paquetes de npm fitout-assets (Poly Haven) y aframe-enviropacks (ambientCG y Poly Haven); T y A dicen dónde están. Uso, desde la raíz: python3 herramientas/trivial/texturas.py"""
 import numpy as np, os
 from PIL import Image, ImageFilter
 from scipy.ndimage import gaussian_filter, map_coordinates
-T='/tmp/as/tx/';A='/tmp/as/x-aframe-enviropacks/package/asset/';O='./trivial/texturas/';os.makedirs(O,exist_ok=True)
+T='/tmp/as/tx/';A='/tmp/as/x-aframe-enviropacks/package/asset/';O='./herramientas/trivial/mesa3d/texturas/';os.makedirs(O,exist_ok=True)
 rng=np.random.default_rng(7)
 def ruido(n,esc):  # ruido suave que casa en los bordes
   f=np.fft.fft2(rng.standard_normal((n,n)));k=np.hypot(np.fft.fftfreq(n)[:,None],np.fft.fftfreq(n)[None])*n

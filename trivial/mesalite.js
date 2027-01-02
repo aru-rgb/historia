@@ -1,5 +1,5 @@
-/* «Trivial histórico»: la mesa ligera, la que ve todo el mundo. El mismo tablero que mesa3d.js, fotografiado por piezas (trivial/fotos/, hecho con
-   herramientas/trivial/hornear.js) y movido con transformaciones de CSS: no usa WebGL ni dibuja nada en reposo. Habla igual que mesa3d.js.
+/* «Trivial histórico»: la mesa del juego. El mismo tablero que herramientas/trivial/mesa3d/mesa3d.js, fotografiado por piezas (trivial/fotos/, hecho con
+   herramientas/trivial/hornear.js) y movido con transformaciones de CSS: no usa WebGL ni dibuja nada en reposo. Habla igual que herramientas/trivial/mesa3d/mesa3d.js.
    Las medidas del mundo son las de la mesa 3D: cien unidades del SVG son una; la x es la misma, y la y del SVG es la z. */
 import DATOS from "./fotos/datos.js";
 const {CATEGORIAS, CASILLAS, Dibujo: Db} = window.Trivial, E = Math.PI * 2, ALTO = .17, TAN = Math.tan(Math.PI / 9), RUTA = "trivial/fotos/", LEJOS = {mesa: 1.07, portada: 1.38, pregunta: 1.5};

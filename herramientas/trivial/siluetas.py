@@ -14,5 +14,5 @@ for f in sorted((R / "trivial/emblemas").glob("*.webp")):
     plano = lambda c: [round(float(v), 3) for p in measure.approximate_polygon(c, .9)[:-1] for v in ((p[1] - 2) / 256 - 1, 1 - (p[0] - 2) / 256)]
     for c in fuera: g.append([plano(c)] + [plano(d) for d in dentro if measure.points_in_poly(d[:1], c)[0]])
     sal[f.stem] = g
-(R / "trivial/siluetas.json").write_text(json.dumps(sal, separators=(",", ":")))
+(R / "herramientas/trivial/mesa3d/siluetas.json").write_text(json.dumps(sal, separators=(",", ":")))
 print({k: sum(len(c) // 2 for g in v for c in g) for k, v in sal.items()})

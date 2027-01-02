@@ -11,8 +11,8 @@ const SUMA = {blending: T.CustomBlending, blendSrc: T.SrcAlphaFactor, blendDst: 
 let SIL;
 
 export async function crear(caja, {quieto = false, alPulsar = () => {}, alLento = () => {}} = {}) {
-  const IM = {}, [hdr] = await Promise.all([new T.HDRLoader().loadAsync("trivial/texturas/luz.hdr"), ...["piedra", "uso", "cuero", "cuero-n", "nogal", "cielo", "roca-n"].map(async n => { IM[n] = await cargaImg(`trivial/texturas/${n}.webp`); })]); hdr.mapping = T.EquirectangularReflectionMapping;
-  SIL = SIL || await fetch("trivial/siluetas.json").then(r => r.json());
+  const IM = {}, [hdr] = await Promise.all([new T.HDRLoader().loadAsync("herramientas/trivial/mesa3d/texturas/luz.hdr"), ...["piedra", "uso", "cuero", "cuero-n", "nogal", "cielo", "roca-n"].map(async n => { IM[n] = await cargaImg(`herramientas/trivial/mesa3d/texturas/${n}.webp`); })]); hdr.mapping = T.EquirectangularReflectionMapping;
+  SIL = SIL || await fetch("herramientas/trivial/mesa3d/siluetas.json").then(r => r.json());
   const R = new T.WebGLRenderer({antialias: true, alpha: true, powerPreference: "high-performance"}), cv = R.domElement; caja.prepend(cv); cv.className = "tr-3d"; cv.setAttribute("aria-hidden", "true");
   R.toneMapping = T.ACESFilmicToneMapping; R.toneMappingExposure = 1; R.shadowMap.enabled = true; R.shadowMap.type = T.PCFShadowMap; R.shadowMap.autoUpdate = false;
   const S = new T.Scene(), cam = new T.PerspectiveCamera(40, 1, .5, 220), loader = new T.TextureLoader();

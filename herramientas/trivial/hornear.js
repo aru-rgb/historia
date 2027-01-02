@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Fotografía la mesa 3D (trivial/mesa3d.js) por piezas y deja en trivial/fotos/ todo lo que usa la versión ligera (trivial/mesalite.js):
+/* Fotografía la mesa 3D (mesa3d/mesa3d.js, al lado) por piezas y deja en trivial/fotos/ todo lo que usa el juego (trivial/mesalite.js):
    los tres planos, las estatuas en plata y en color, las fichas, el dado y el fuego. Hay que repetirlo si cambia la mesa.
    Uso: node herramientas/trivial/hornear.js [planos|figuras|fichas|dado|fuego …] (necesita python3 con pillow y numpy) */
 const {chromium} = require("playwright"), http = require("http"), fs = require("fs"), os = require("os"), path = require("path"), {execFileSync} = require("child_process"), RAIZ = path.resolve(__dirname, "../.."), SAL = path.join(RAIZ, "trivial/fotos"), TMP = fs.mkdtempSync(path.join(os.tmpdir(), "horno-"));
@@ -9,7 +9,7 @@ const s = http.createServer((q, r) => fs.readFile(path.join(RAIZ, decodeURICompo
   await p.exposeFunction("guarda", (f, d) => fs.writeFileSync(path.join(TMP, f), Buffer.from(d.split(",")[1], "base64")));
   await p.goto(`http://localhost:${s.address().port}/#juegos/trivial`); await p.waitForSelector("#trgo"); await p.evaluate(() => { location.hash = "#"; }); await p.waitForTimeout(500);
   const datos = await p.evaluate(async que => {
-    const toca = k => !que.length || que.includes(k); document.body.innerHTML = '<div id="z" style="position:fixed;inset:0"></div>'; const m = await (await import("/trivial/mesa3d.js")).crear(document.getElementById("z"), {quieto: true}); m.insignias([]); await m.paso(); await new Promise(r => setTimeout(r, 1500)); window.requestAnimationFrame = () => 0; // la mesa deja de mover la cámara por su cuenta
+    const toca = k => !que.length || que.includes(k); document.body.innerHTML = '<div id="z" style="position:fixed;inset:0"></div>'; const m = await (await import("/herramientas/trivial/mesa3d/mesa3d.js")).crear(document.getElementById("z"), {quieto: true}); m.insignias([]); await m.paso(); await new Promise(r => setTimeout(r, 1500)); window.requestAnimationFrame = () => 0; // la mesa deja de mover la cámara por su cuenta
     const {T, S, R, cam, cielo, lugarS, polvo, estatuas, viste, ficha, FI, dado, ponDado, FUEGO, HOG, SUELO, ALTO} = m.interior, V = (x, y, z) => new T.Vector3(x, y, z), F = 1511, D = {vistas: {}, figuras: {}};
     const VISTA = {mesa: [[0, .1, .38], .94, 14.5, 3000, 1700], portada: [[0, 1.1, -1], .38, 17.8, 2600, 1500], pregunta: [[0, 1.6, -2], .3, 19.4, 2000, 1150]};
     let v; const mira = k => { const [c, g, d, w, h] = VISTA[k]; v = {w, h}; cam.position.set(c[0], c[1] + d * Math.sin(g), c[2] + d * Math.cos(g)); cam.fov = 2 * Math.atan(h / 2 / F) * 180 / Math.PI; cam.aspect = w / h; cam.lookAt(V(...c)); cam.updateProjectionMatrix(); cam.updateMatrixWorld(); cielo.position.copy(cam.position); D.vistas[k] = D.vistas[k] || {w, h, F, m: c, g, d}; };
