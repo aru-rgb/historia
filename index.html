@@ -681,7 +681,7 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 /* Explorar: los mismos cuadros, pero seis; los que aún no se abren no se pueden pulsar */
 @media(min-width:1101px){.uno.mzhub.seis .mzs{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(min-width:701px) and (max-width:1100px){.uno.mzhub.seis .mzs{grid-template-columns:repeat(3,minmax(0,1fr))}.uno.mzhub.seis .mz.i:nth-child(n){grid-column:auto}}
-.seis .mz.no{--c:#46566B!important;cursor:default}.seis .mz.no>img{opacity:.45;filter:grayscale(.55)}.seis .mz.no h2,.seis .mz.no p{color:#cfd3da}
+.seis .mz.no{--c:#46566B!important;cursor:default}.seis .mz.no>img{opacity:.45;filter:grayscale(.55)}.seis .mz.no>img[src*="exp-"]{opacity:.9;filter:none}.seis .mz.no h2,.seis .mz.no p{color:#cfd3da}
 @media(max-width:700px){.uno.lista .efs{grid-template-columns:repeat(2,min(50% - 6px,(100dvh - var(--nav,183px) - 190px)/1.64))}.uno.lista .mzdo{display:block;padding-top:10px}.uno.lista .mzdo .efi{float:left;width:132px;margin:10px 16px 12px 0}.uno.lista .mzdo h1{font-size:27px;padding-top:10px}.uno.lista .mzdo h1+p{font-size:15px;margin-bottom:0}.uno.lista .mzdo .sltpl{clear:both;margin-top:0}}
 @media(prefers-reduced-motion:reduce){.efi,.mz,#mlout .mlvacio{animation:none!important}.efi img,.efi .x,.mz>img,.mz::after{transition:none}}
 /* Geopolítica interactiva (#politica/atlas) */
@@ -3790,7 +3790,7 @@ const EXPL=[
  {t:"Árboles genealógicos",h:"#arboles",c:"#2C8248",im:"rel-creencias",x:"Familias y dinastías: quién era hijo de quién, con quién se casó y quién gobernó."},
  {t:"Museo virtual",c:"#7A3FA0",im:"soc-arte",x:"Objetos y obras de arte de cada civilización."},
  {t:"Exploraciones y expediciones",c:"#0E7C83",im:"navales",x:"Viajes y rutas que ampliaron el mundo conocido."},
- {t:"Inmersiones",fun:"#viajes",c:"#B0354F",im:"gr-mas-alla-de-la-vida",x:"Recorridos en vídeo por el mundo antiguo."}];
+ {t:"Inmersiones",fun:"#viajes",c:"#B0354F",im:"exp-inmersiones",x:"Recorridos en vídeo por el mundo antiguo."}];
 function explorar(){
   const yo=window.Cuenta&&Cuenta.esFundador&&Cuenta.esFundador();
   app.innerHTML=`<div class="tlstage mlstage mzhub uno seis"><header class="mzcab"><h1>Explorar</h1><p>Otras maneras de recorrer la historia: en el mapa, en el tiempo y por familias.</p></header>${mosaico(EXPL.map(o=>{const h=o.h||(yo?o.fun:"");return {t:o.t,x:esc(o.x),h,n:h?1:0,pie:h?"Abrir":"Próximamente",c:o.c,im:`img/emblemas/${o.im}.webp`}}),1)}</div>`;
