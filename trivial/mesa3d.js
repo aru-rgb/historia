@@ -184,7 +184,7 @@ export async function crear(caja, {quieto = false, alPulsar = () => {}, alLento 
   cv.addEventListener("webglcontextlost", e => { e.preventDefault(); if (!muerto) alLento(); });
   const api = {
     /* para revisar las figuras de cerca: todas en fila, con sus materiales */
-    taller() { S.children.forEach(o => { if (!o.isLight) o.visible = false; }); S.fog = null; Object.keys(FIG).forEach((k, i) => { const f = FIG[k](); viste(f, i < 7); f.rotation.y = .35; f.position.set((i % 6 - 2.5) * 2.5, i < 6 ? 1.5 : -1.5, 0); S.add(f); }); vista.p.set(0, 3.5, 13.5); vista.m.set(0, .9, 0); vista.dx = vista.dy = 0; sombra(); },
+    taller() { S.children.forEach(o => { if (!o.isLight) o.visible = false; }); S.fog = null; Object.keys(FIG).forEach((k, i) => { const f = FIG[k](); viste(f, i < 7); f.rotation.y = .35; f.position.set((i % 6 - 2.5) * 2.5, 1.5 - 3 * Math.floor(i / 6), 0); S.add(f); }); vista.p.set(0, 3.5, 13.5); vista.m.set(0, .9, 0); vista.dx = vista.dy = 0; sombra(); },
     cv, fin, get datos() { return {dibujos: R.info.render.calls, triangulos: R.info.render.triangles}; }, get vivo() { return !muerto; }, get calidad() { return calidad; }, paso: () => mueve(300, () => {}),
     muda(c, al) { clearTimeout(adios); ro.disconnect(); caja = c; c.prepend(cv); ro.observe(c); alPulsar = al; metas = []; ir = null; luces.clear(); dado.visible = false; mide(); },
     camara(tipo, id, h, ms, vuelta) { plano = {tipo, id, gira: vuelta}; giro %= E; if (h) hueco = h; return encuadra(ms); },
