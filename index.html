@@ -930,6 +930,11 @@ footer .frase .fat{font-style:italic;opacity:.85}
 <script src="lotuyo/lotuyo.js"></script>
 <link rel="stylesheet" href="campana/campana.css">
 <script src="campana/campana.js"></script>
+<link rel="stylesheet" href="trivial/trivial.css">
+<script src="trivial/reglas.js"></script>
+<script src="trivial/banco.js"></script>
+<script src="trivial/dibujo.js"></script>
+<script src="trivial/trivial.js"></script>
 <script src="viajes/viajes.js"></script>
 </head>
 <body>
@@ -2326,6 +2331,139 @@ const I18N_T={
 "Irán llegando más juegos.":["More games are on the way.","Aniran arribant més jocs.","D’autres jeux arrivent."],
 "Toda la historia":["All of history","Tota la història","Toute l’histoire"],
 "Cargando el mapa…":["Loading the map…","Carregant el mapa…","Chargement de la carte…"],
+/* Trivial histórico */
+"Pantalla completa":["Full screen","Pantalla completa","Plein écran"],
+"Salir de pantalla completa":["Exit full screen","Surt de pantalla completa","Quitter le plein écran"],
+"Ver en plano":["Flat view","Veure en pla","Vue à plat"],
+"Ver en 3D":["3D view","Veure en 3D","Vue en 3D"],
+"Juego":["Game","Joc","Jeu"],
+"Intermedia":["Intermediate","Intermèdia","Intermédiaire"],
+"Juego de preguntas":["Quiz game","Joc de preguntes","Jeu de questions"],
+"Trivial histórico":["History Trivia","Trivial històric","Trivial historique"],
+"← Trivial histórico":["← History Trivia","← Trivial històric","← Trivial historique"],
+"Tablero de Trivial histórico":["History Trivia board","Tauler del Trivial històric","Plateau du Trivial historique"],
+"Tira el dado, recorre el tablero y responde preguntas de las siete enciclopedias. Gana las siete insignias y acierta la pregunta final en el centro.":["Roll the die, travel the board and answer questions from the seven encyclopedias. Win the seven badges and get the final question right in the centre.","Tira el dau, recorre el tauler i respon preguntes de les set enciclopèdies. Guanya les set insígnies i encerta la pregunta final al centre.","Lancez le dé, parcourez le plateau et répondez à des questions des sept encyclopédies. Gagnez les sept insignes et réussissez la question finale au centre."],
+"En solitario":["Solo","En solitari","En solo"],
+"De 2 a 6 jugadores":["2 to 6 players","De 2 a 6 jugadors","De 2 à 6 joueurs"],
+"Por épocas":["By era","Per èpoques","Par époques"],
+"Por civilizaciones":["By civilisation","Per civilitzacions","Par civilisations"],
+"Tienes una partida en curso":["You have a game in progress","Tens una partida en curs","Vous avez une partie en cours"],
+"preguntas respondidas":["questions answered","preguntes respostes","questions répondues"],
+"Continuar partida →":["Continue game →","Continua la partida →","Continuer la partie →"],
+"Recorre el tablero, responde preguntas de las siete enciclopedias y gana sus insignias. Con las siete, vuelve al centro y acierta la pregunta final.":["Travel the board, answer questions from the seven encyclopedias and win their badges. With all seven, return to the centre and get the final question right.","Recorre el tauler, respon preguntes de les set enciclopèdies i guanya’n les insígnies. Amb totes set, torna al centre i encerta la pregunta final.","Parcourez le plateau, répondez à des questions des sept encyclopédies et gagnez leurs insignes. Avec les sept, revenez au centre et réussissez la question finale."],
+"Partidas acabadas":["Games finished","Partides acabades","Parties terminées"],
+"Errores":["Mistakes","Errors","Erreurs"],
+"Preguntas guardadas":["Saved questions","Preguntes desades","Questions enregistrées"],
+"Ábrelas para repasar la respuesta y la explicación.":["Open them to review the answer and the explanation.","Obre-les per repassar la resposta i l’explicació.","Ouvrez-les pour revoir la réponse et l’explication."],
+"Todavía no has guardado ninguna. Puedes hacerlo después de responder.":["You haven’t saved any yet. You can do so after answering.","Encara no n’has desat cap. Pots fer-ho després de respondre.","Vous n’en avez encore enregistré aucune. Vous pouvez le faire après avoir répondu."],
+"Guardar pregunta":["Save question","Desa la pregunta","Enregistrer la question"],
+"Pregunta guardada":["Question saved","Pregunta desada","Question enregistrée"],
+"Cómo se juega":["How to play","Com s’hi juga","Comment jouer"],
+"Objetivo":["Goal","Objectiu","But"],
+"Gana las siete insignias, una por categoría, vuelve al centro y acierta la pregunta final.":["Win the seven badges, one per category, return to the centre and get the final question right.","Guanya les set insígnies, una per categoria, torna al centre i encerta la pregunta final.","Gagnez les sept insignes, un par catégorie, revenez au centre et réussissez la question finale."],
+"Moverse":["Moving","Moure’s","Se déplacer"],
+"Tira el dado y elige una de las casillas iluminadas. Puedes ir en las dos direcciones y cambiar de camino en los cruces, pero no volver sobre tus pasos en la misma tirada.":["Roll the die and choose one of the lit spaces. You can go in either direction and change path at the junctions, but not retrace your steps within the same roll.","Tira el dau i tria una de les caselles il·luminades. Pots anar en les dues direccions i canviar de camí a les cruïlles, però no tornar enrere en la mateixa tirada.","Lancez le dé et choisissez une des cases éclairées. Vous pouvez aller dans les deux sens et changer de chemin aux croisements, mais pas revenir sur vos pas dans le même lancer."],
+"Turno":["Turn","Torn","Tour"],
+"Cada casilla hace una pregunta de su categoría. Si aciertas, vuelves a tirar. Si fallas, pasa el turno.":["Each space asks a question from its category. Answer right and you roll again. Answer wrong and the turn passes.","Cada casella fa una pregunta de la seva categoria. Si encertes, tornes a tirar. Si falles, passa el torn.","Chaque case pose une question de sa catégorie. Si vous répondez juste, vous relancez. Sinon, le tour passe."],
+"Insignias":["Badges","Insígnies","Insignes"],
+"Las casillas grandes del anillo hacen una pregunta más difícil. Si fallas, tendrás que salir y volver a entrar. Lo ganado no se pierde.":["The large spaces on the ring ask a harder question. If you miss, you must leave and come back. What you win is never lost.","Les caselles grans de l’anell fan una pregunta més difícil. Si falles, hauràs de sortir i tornar a entrar. El que has guanyat no es perd.","Les grandes cases de l’anneau posent une question plus difficile. En cas d’erreur, il faut sortir et revenir. Ce qui est gagné n’est jamais perdu."],
+"Final":["Final","Final","Finale"],
+"Con las siete insignias, llega al centro con la tirada exacta. La pregunta será de una categoría al azar, difícil o experta. Si fallas, conservas las insignias, sales y lo vuelves a intentar.":["With all seven badges, reach the centre by exact roll. The question will be from a random category, hard or expert. If you miss, you keep your badges, leave and try again.","Amb les set insígnies, arriba al centre amb la tirada exacta. La pregunta serà d’una categoria a l’atzar, difícil o experta. Si falles, conserves les insígnies, surts i ho tornes a intentar.","Avec les sept insignes, atteignez le centre par un lancer exact. La question sera d’une catégorie au hasard, difficile ou experte. En cas d’erreur, vous gardez vos insignes, sortez et réessayez."],
+"En AETERNUM":["On AETERNUM","A AETERNUM","Sur AETERNUM"],
+"Fuente":["Source","Font","Source"],
+"Mapa con un territorio resaltado":["Map with a highlighted territory","Mapa amb un territori ressaltat","Carte avec un territoire en surbrillance"],
+"Ampliar la imagen":["Enlarge the image","Amplia la imatge","Agrandir l’image"],
+"Tu respuesta":["Your answer","La teva resposta","Votre réponse"],
+"Respuesta correcta":["Correct answer","Resposta correcta","Bonne réponse"],
+"Correcta":["Correct","Correcta","Bonne réponse"],
+"Cargando las preguntas…":["Loading the questions…","Carregant les preguntes…","Chargement des questions…"],
+"No se pudieron cargar las preguntas del juego.":["The game questions could not be loaded.","No s’han pogut carregar les preguntes del joc.","Impossible de charger les questions du jeu."],
+"Prepara tu partida":["Set up your game","Prepara la teva partida","Préparez votre partie"],
+"Jugadores":["Players","Jugadors","Joueurs"],
+"Jugador":["Player","Jugador","Joueur"],
+"Número de jugadores":["Number of players","Nombre de jugadors","Nombre de joueurs"],
+"Nombre del jugador":["Name of player","Nom del jugador","Nom du joueur"],
+"Cambiar la ficha":["Change token","Canvia la fitxa","Changer de pion"],
+"Por turnos, en este mismo dispositivo. Se tira el dado para ver quién empieza.":["Taking turns, on this same device. A die roll decides who starts.","Per torns, en aquest mateix dispositiu. Es tira el dau per veure qui comença.","À tour de rôle, sur ce même appareil. Un lancer de dé décide qui commence."],
+"Juegas a tu ritmo, sin límite de tiempo.":["You play at your own pace, with no time limit.","Jugues al teu ritme, sense límit de temps.","Vous jouez à votre rythme, sans limite de temps."],
+"puedes elegir varias":["you can choose several","en pots triar diverses","plusieurs choix possibles"],
+"puedes elegir varios":["you can choose several","en pots triar diversos","plusieurs choix possibles"],
+"Historia universal":["World history","Història universal","Histoire universelle"],
+"Civilizaciones, reinos y pueblos":["Civilisations, kingdoms and peoples","Civilitzacions, regnes i pobles","Civilisations, royaumes et peuples"],
+"Buscar una civilización…":["Search for a civilisation…","Cerca una civilització…","Chercher une civilisation…"],
+"Preguntas con estos filtros":["Questions with these filters","Preguntes amb aquests filtres","Questions avec ces filtres"],
+"Hay preguntas de sobra en las siete categorías.":["There are plenty of questions in all seven categories.","Hi ha preguntes de sobres en les set categories.","Il y a assez de questions dans les sept catégories."],
+"Faltan preguntas en alguna categoría: hacen falta al menos 5 en cada una. Añade otra época o civilización, o quita alguna.":["Some category is short of questions: at least 5 are needed in each. Add another era or civilisation, or remove one.","Falten preguntes en alguna categoria: en calen almenys 5 a cada una. Afegeix una altra època o civilització, o treu-ne alguna.","Il manque des questions dans une catégorie : il en faut au moins 5 dans chacune. Ajoutez une époque ou une civilisation, ou retirez-en une."],
+"Con puntos":["With points","Amb punts","Avec des points"],
+"Sin puntos":["Without points","Sense punts","Sans points"],
+"Los aciertos suman puntos y los errores los restan. Son de la partida: de momento no cambian tu nivel.":["Correct answers add points and mistakes take them away. They belong to this game: for now they don’t change your level.","Els encerts sumen punts i els errors en resten. Són de la partida: de moment no canvien el teu nivell.","Les bonnes réponses ajoutent des points et les erreurs en retirent. Ils ne valent que pour la partie : pour l’instant, ils ne changent pas votre niveau."],
+"Empezar partida →":["Start game →","Comença la partida →","Commencer la partie →"],
+"Las preguntas están de momento solo en español.":["For now the questions are only in Spanish.","De moment, les preguntes són només en castellà.","Pour l’instant, les questions sont uniquement en espagnol."],
+"¿Empezar otra partida?":["Start another game?","Vols començar una altra partida?","Commencer une autre partie ?"],
+"Ya tienes una en curso. Si empiezas otra, se perderá.":["You already have one in progress. If you start another, it will be lost.","Ja en tens una en curs. Si en comences una altra, es perdrà.","Vous en avez déjà une en cours. Si vous en commencez une autre, elle sera perdue."],
+"Empezar otra":["Start another","Comença’n una altra","En commencer une autre"],
+"Cancelar":["Cancel","Cancel·la","Annuler"],
+"← Salir":["← Leave","← Surt","← Quitter"],
+"Tirar el dado":["Roll the die","Tira el dau","Lancer le dé"],
+"Tirar":["Roll","Tira","Lancer"],
+"Progreso de los jugadores":["Players’ progress","Progrés dels jugadors","Progression des joueurs"],
+"Turno de":["Turn of","Torn de","Au tour de"],
+"puntos":["points","punts","points"],
+"La partida se guarda sola en este navegador.":["The game saves itself in this browser.","La partida es desa sola en aquest navegador.","La partie s’enregistre toute seule dans ce navigateur."],
+"¿Quién empieza?":["Who starts?","Qui comença?","Qui commence ?"],
+"Empieza quien saque el número más alto. Si hay empate, vuelven a tirar los empatados.":["Whoever rolls highest starts. If there is a tie, those tied roll again.","Comença qui tregui el número més alt. Si hi ha empat, tornen a tirar els empatats.","Le plus grand nombre commence. En cas d’égalité, les joueurs à égalité relancent."],
+"Pulsa el dado":["Press the die","Prem el dau","Appuyez sur le dé"],
+"Tira el dado":["Roll the die","Tira el dau","Lancez le dé"],
+"Tienes las siete insignias. Sal del centro y vuelve a entrar con la tirada exacta.":["You have all seven badges. Leave the centre and come back in by exact roll.","Tens les set insígnies. Surt del centre i torna a entrar amb la tirada exacta.","Vous avez les sept insignes. Sortez du centre et revenez par un lancer exact."],
+"Tienes las siete insignias. Llega al centro con la tirada exacta y acierta la pregunta final.":["You have all seven badges. Reach the centre by exact roll and get the final question right.","Tens les set insígnies. Arriba al centre amb la tirada exacta i encerta la pregunta final.","Vous avez les sept insignes. Atteignez le centre par un lancer exact et réussissez la question finale."],
+"Las casillas grandes del anillo dan una insignia.":["The large spaces on the ring give a badge.","Les caselles grans de l’anell donen una insígnia.","Les grandes cases de l’anneau donnent un insigne."],
+"Has sacado un":["You rolled a","Has tret un","Vous avez fait un"],
+"Elige a dónde ir, en el tablero o en esta lista.":["Choose where to go, on the board or in this list.","Tria on anar, al tauler o en aquesta llista.","Choisissez où aller, sur le plateau ou dans cette liste."],
+"Elige una casilla iluminada":["Choose a lit space","Tria una casella il·luminada","Choisissez une case éclairée"],
+"Centro":["Centre","Centre","Centre"],
+"Insignia":["Badge","Insígnia","Insigne"],
+"Pregunta final":["Final question","Pregunta final","Question finale"],
+"Por la insignia":["For the badge","Per la insígnia","Pour l’insigne"],
+"No se ha podido cargar la pregunta. Comprueba la conexión y vuelve a elegir casilla.":["The question could not be loaded. Check your connection and choose a space again.","No s’ha pogut carregar la pregunta. Comprova la connexió i torna a triar casella.","Impossible de charger la question. Vérifiez la connexion et choisissez de nouveau une case."],
+"No se ha podido cargar la pregunta. Comprueba la conexión.":["The question could not be loaded. Check your connection.","No s’ha pogut carregar la pregunta. Comprova la connexió.","Impossible de charger la question. Vérifiez la connexion."],
+"Reintentar":["Try again","Torna-ho a provar","Réessayer"],
+"Correcto":["Correct","Correcte","Correct"],
+"Incorrecto":["Incorrect","Incorrecte","Incorrect"],
+"¡Insignia ganada!":["Badge won!","Insígnia guanyada!","Insigne gagné !"],
+"Has acertado la pregunta final.":["You got the final question right.","Has encertat la pregunta final.","Vous avez réussi la question finale."],
+"Ya tienes las siete: vuelve al centro con la tirada exacta.":["You now have all seven: return to the centre by exact roll.","Ja tens totes set: torna al centre amb la tirada exacta.","Vous avez les sept : revenez au centre par un lancer exact."],
+"Vuelves a tirar.":["You roll again.","Tornes a tirar.","Vous relancez."],
+"Para volver a intentarlo, sal de la casilla y entra de nuevo.":["To try again, leave the space and come back.","Per tornar-ho a intentar, surt de la casella i torna a entrar-hi.","Pour réessayer, sortez de la case et revenez."],
+"Conservas tus insignias. Sal del centro y vuelve a entrar.":["You keep your badges. Leave the centre and come back in.","Conserves les teves insígnies. Surt del centre i torna a entrar.","Vous gardez vos insignes. Sortez du centre et revenez."],
+"Sigue intentándolo.":["Keep trying.","Continua intentant-ho.","Continuez d’essayer."],
+"Pasa el turno.":["The turn passes.","Passa el torn.","Le tour passe."],
+"Continuar →":["Continue →","Continua →","Continuer →"],
+"¡Has completado el Trivial histórico!":["You have completed History Trivia!","Has completat el Trivial històric!","Vous avez terminé le Trivial historique !"],
+"gana la partida":["wins the game","guanya la partida","gagne la partie"],
+"Tiradas":["Rolls","Tirades","Lancers"],
+"Precisión":["Accuracy","Precisió","Précision"],
+"Mejor racha":["Best streak","Millor ratxa","Meilleure série"],
+"Puntos ganados":["Points won","Punts guanyats","Points gagnés"],
+"Puntos perdidos":["Points lost","Punts perduts","Points perdus"],
+"Total de puntos":["Total points","Total de punts","Total des points"],
+"Aciertos y errores por categoría":["Correct answers and mistakes by category","Encerts i errors per categoria","Bonnes réponses et erreurs par catégorie"],
+"Tiempo de juego":["Time played","Temps de joc","Temps de jeu"],
+"min":["min","min","min"],
+"Los puntos son de esta partida: de momento no cambian tu nivel.":["Points belong to this game: for now they don’t change your level.","Els punts són d’aquesta partida: de moment no canvien el teu nivell.","Les points ne valent que pour cette partie : pour l’instant, ils ne changent pas votre niveau."],
+"Volver a jugar":["Play again","Torna a jugar","Rejouer"],
+"Volver al menú":["Back to the menu","Torna al menú","Retour au menu"],
+"Revisar errores":["Review mistakes","Revisa els errors","Revoir les erreurs"],
+"Consultar explicaciones":["See explanations","Consulta les explicacions","Voir les explications"],
+"Guardar las preguntas falladas":["Save the questions you missed","Desa les preguntes fallades","Enregistrer les questions ratées"],
+"No has fallado ninguna pregunta.":["You didn’t miss any question.","No has fallat cap pregunta.","Vous n’avez raté aucune question."],
+"Escudo romano":["Roman shield","Escut romà","Bouclier romain"],
+"Espadas cruzadas":["Crossed swords","Espases creuades","Épées croisées"],
+"Corona medieval":["Medieval crown","Corona medieval","Couronne médiévale"],
+"Templo griego":["Greek temple","Temple grec","Temple grec"],
+"Águila imperial":["Imperial eagle","Àguila imperial","Aigle impérial"],
+"Ancla naval":["Anchor","Àncora naval","Ancre marine"],
+"Ánfora":["Amphora","Àmfora","Amphore"],
+"Caballo de guerra":["War horse","Cavall de guerra","Cheval de guerre"],
 };
 /* === Motor de idiomas (Adrià 2026-12-14) ===
    La web se escribe en español. Si el idioma elegido es otro, se traduce el texto de la
@@ -3297,6 +3435,11 @@ function jgHome(){
     <div class="jgc-map" id="jgcp"><canvas></canvas><div class="jgc-yr">Cargando el mapa…</div></div>
     <div class="jgc-bd"><div class="jgc-k">Juego de batallas</div><h2>Campaña</h2><p>Elige una campaña militar histórica y recórrela batalla a batalla. En cada una respondes 10 preguntas: si sabes suficiente avanzas y, si no, retrocedes.</p>
       <div class="jgc-modes">${Object.values(Campana.CATEGORIAS).map(c=>`<span title="${c.b}">${c.n}</span>`).join("")}</div>
+      <div class="jgc-st"></div><span class="jgc-go">Entrar en el juego →</span></div></a>
+  <a class="jgcard" href="#juegos/trivial"><span class="jgc-c tl"></span><span class="jgc-c tr"></span><span class="jgc-c bl"></span><span class="jgc-c br"></span>
+    <div class="jgc-map" id="jgtr"></div>
+    <div class="jgc-bd"><div class="jgc-k">Juego de preguntas</div><h2>Trivial histórico</h2><p>Tira el dado, recorre el tablero y responde preguntas de las siete enciclopedias. Gana las siete insignias y acierta la pregunta final en el centro.</p>
+      <div class="jgc-modes">${["En solitario","De 2 a 6 jugadores","Por épocas","Por civilizaciones"].map(t=>`<span>${t}</span>`).join("")}</div>
       <div class="jgc-st"></div><span class="jgc-go">Entrar en el juego →</span></div></a></div>
   <p class="jgh-more">Irán llegando más juegos.</p></div>`;
   const cv=document.getElementById("jgcv"),yrEl=document.getElementById("jgyr"),mapEl=cv.parentNode;let m=null,tm=null;
@@ -3306,10 +3449,11 @@ function jgHome(){
     let snap;try{snap=await qsnap(sn)}catch(_){tm=setTimeout(one,1500);return}if(!live())return;const f=snap.f.find(x=>x.e===e.i);if(!f){tm=setTimeout(one,200);return}
     mapEl.classList.add("fade");await new Promise(r=>setTimeout(r,m?350:0));if(!live())return;if(!m)m=qMap(cv);m.show(snap,f,2.4);
     yrEl.innerHTML=`Mapa del año <b>${esc(qyr(snap.y))}</b>`;mapEl.classList.remove("fade");tm=setTimeout(one,5200)};
-  one();Campana.portada({qMap,esc},document.getElementById("jgcp"))}
+  one();Campana.portada({qMap,esc},document.getElementById("jgcp"));Trivial.portada({ENCD},document.getElementById("jgtr"))}
 async function juegos(sub,arg){
   if(!sub)return jgHome();
   if(sub==="campana")return Campana.pagina({app,esc,qMap},arg);
+  if(sub==="trivial")return Trivial.pagina({app,esc,qMap,qsnap,ENCD,titulo:id=>byId[id]?byId[id].t:id},arg);
   if(!QE){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">Cargando los mapas…</p>';try{await qload()}catch(_){app.innerHTML='<p style="padding:80px 0">No se pudieron cargar los mapas del juego.</p>';return}}
   if(!location.hash.startsWith("#juegos"))return;qconfig()}
 function qconfig(){
@@ -3638,7 +3782,7 @@ async function enciclopedias(){
   document.body.classList.add("nofoot");
 }
 function route(){
-  if(!D)return;const h=location.hash.slice(1);document.body.classList.remove("eshome","epmode","fullpg","nofoot");
+  if(!D)return;const h=location.hash.slice(1);document.body.classList.remove("eshome","epmode","fullpg","nofoot","tr-full");
   app.classList.toggle("wide",h.startsWith("epoca-"));
   if(h.startsWith("epoca-"))epoch(parseInt(h.slice(6),10)-1);
   else if(h.startsWith("doc-"))doc(h.slice(4));
