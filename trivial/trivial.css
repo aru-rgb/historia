@@ -132,3 +132,5 @@ body.tr-full nav{display:none}.tr-ll{display:inline-flex;align-items:center;gap:
 .tr.d3 .tr-mesa::before,.tr-pre.d3 .tr-vis::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 72% 78% at 50% 52%,transparent 52%,rgba(2,4,10,.62));backdrop-filter:blur(2.2px);-webkit-backdrop-filter:blur(2.2px);-webkit-mask:linear-gradient(#000,transparent 24%,transparent 82%,#000);mask:linear-gradient(#000,transparent 24%,transparent 82%,#000)}
 .tr.d3 .tr-vis::after,.tr.jg.d3 .tr-mesa::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 74% 82% at 50% 52%,transparent 46%,rgba(2,4,10,.55)),linear-gradient(rgba(5,10,22,.5),transparent 18%)}
 .tr.ligera .tr-mesa::before,.tr.ligera .tr-vis::before{display:none}
+.tr.d3 .qe-back,.tr-pre.d3 .qe-back{color:#E9DFC9;text-shadow:0 1px 5px rgba(0,0,0,.85)}
+@media(max-width:900px){.tr.d3 .tr-mv:not(:empty){text-shadow:0 1px 3px #000,0 0 9px #000,0 0 9px #000}}

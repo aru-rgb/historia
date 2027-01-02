@@ -37,3 +37,13 @@ import cv2
 for k in ('large_corridor_1k','colorful_studio_1k'):
   h=cv2.imread(A+f'hdris/{k}.hdr',cv2.IMREAD_UNCHANGED);h=cv2.resize(h,(512,256),interpolation=cv2.INTER_AREA);print(k,h.mean(),h.max());cv2.imwrite(f'/tmp/as/{k}.hdr',h)
 os.system(f'cp /tmp/as/large_corridor_1k.hdr {O}luz.hdr; ls -la {O}')
+# relieve de la intemperie, para las columnas
+g2(A+'sandstone_cracks_2k_jpg/sandstone_cracks_nor_2k.jpg','roca-n.webp',512,80)
+# cielo: el trozo de mar y atardecer de «The Sky Is On Fire» (Poly Haven), más oscuro y azul arriba, para que se lean los textos
+k=8192/1400;c=np.asarray(Image.open(A+'backstops/the_sky_is_on_fire.jpg').convert('RGB').crop((int(672*k),int(112*k),int(1158*k),int(386*k))).resize((2048,1152),Image.LANCZOS),float)/255
+h=np.linspace(0,1,1152)[:,None,None];l=c.mean(2,keepdims=True)**1.35*(.3+.7*np.clip((h-.12)/.62,0,1))
+# virado: de azul noche a cobre y oro según la luz, mezclado con el color de la foto
+P=np.array([[10,15,36],[30,40,78],[84,76,112],[176,118,98],[240,176,104],[255,222,160]])/255;X=[0,.18,.36,.52,.7,.95]
+v=np.concatenate([np.interp(l,X,P[:,k]) for k in range(3)],2);c=v*.9+l*c*.1
+fin=np.clip((h-.93)/.07,0,1);c=c*(1-fin)+np.array([18,16,32])/255*fin
+Image.fromarray((np.clip(c,0,1)*255).astype('uint8')).save(O+'cielo.webp',quality=82)

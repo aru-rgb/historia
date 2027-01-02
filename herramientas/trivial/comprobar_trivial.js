@@ -30,7 +30,8 @@ async function paso(p, acierta = () => true) {
     const a = await p.evaluate(P => { const {CASILLAS: C, Reglas: R} = Trivial, j = P.J[P.t], metas = R.completo(P) ? ["c"] : Object.keys(C).filter(a => C[a].tipo === "insignia" && !j.ins.includes(C[a].cat)), D = Object.fromEntries(metas.map(m => [m, 0])), Q = [...metas];
       while (Q.length) { const x = Q.shift(); C[x].v.forEach(y => { if (!(y in D)) { D[y] = D[x] + 1; Q.push(y); } }); } const nota = a => D[a] === 0 ? -9 : Math.abs(D[a] - 4); return Object.keys(R.posibles(P)).sort((a, b) => nota(a) - nota(b))[0]; }, P);
     await p.click(`[data-ir="${a}"]`);
-  } else if (P.fase === "pregunta") { const buena = await p.evaluate(async id => (await Trivial.Banco.buscar(id)).correcta, P.q.id); await p.click(`.qe-opt[data-o="${acierta(P) ? buena : (buena + 1) % 4}"]`); }
+  } else if (P.fase === "pregunta") { const buena = await p.evaluate(async id => (await Trivial.Banco.buscar(id)).correcta, P.q.id); const o = `.qe-opt[data-o="${acierta(P) ? buena : (buena + 1) % 4}"]`;
+    await p.click(o, {timeout: 4000}).catch(() => p.click(o)); } // con varios navegadores a la vez, Playwright a veces no llega a pulsar aunque la página responda (comprobado con un toque real)
   if (P.fase !== "fin") await p.waitForFunction(s => JSON.parse(localStorage.getItem("historia-trivial-partida")).s > s, P.s);
   return P.fase;
 }

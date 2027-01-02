@@ -62,3 +62,7 @@ El juego oculta el menú de la web (`body.tr-full`) y, al empezar o continuar, p
 **Texturas.** Todas son CC0 (dominio público), sin atribución obligatoria: `luz.hdr`, «Large Corridor» de Poly Haven, es lo que reflejan los metales; `cuero*`, «Brown Leather», y `nogal`, «Walnut Veneer», también de Poly Haven; `uso`, el desgaste del metal, parte de «Metal035» de ambientCG con arañazos añadidos; `piedra` está calculada en `texturas.py`. Los huecos de las figuras se oscurecen por vértice (`ocluye()` en `figuras3d.js`). El desenfoque de arriba y abajo y la viñeta son CSS; se quitan (`.ligera`) si el equipo va justo.
 
 Los dos tienen las mismas casillas y el juego habla con ambos a la vez. Se usa el plano si el navegador no puede con el 3D, si se pulsa «Ver en plano» (se recuerda) o si el equipo va justo: `mesa3d.js` mide los fotogramas, baja primero la resolución, luego quita sombras y movimiento de fondo y, si no basta, se retira. Con «reducir movimiento», el 3D no se anima.
+
+## Los alrededores
+
+En `mesa3d.js`, bloque «el lugar». El cielo y el mar (`cielo.webp`) son un trozo de «The Sky Is On Fire» (Poly Haven, CC0), virado a azul y cobre; la pátina de las columnas (`roca-n.webp`) es «Sandstone Cracks» (Poly Haven, CC0). Las losas se cortan una a una de `piedra.webp`. Las sombras largas de las columnas están pintadas una sola vez al cargar, así que no cuestan nada al jugar. El fuego es un sombreador sobre un punto por pebetero.
