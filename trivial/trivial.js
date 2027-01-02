@@ -55,16 +55,12 @@ async function mesa3(caja, alPulsar, alCaer) {
 /* mientras se prepara la mesa se ve una imagen suya, no el tablero plano */
 const espera3 = (tr, si) => { if (tr) { tr.classList.toggle("esp3", si); if (si) tr.classList.add("d3"); } };
 
-/* ---------- Pantalla completa ---------- */
-/* El juego tapa siempre el menú de la web (body.tr-full); además, al empezar se pide al navegador la pantalla completa de verdad */
-const puedeLlena = () => !!document.documentElement.requestFullscreen, llena = si => { try { const r = si ? !document.fullscreenElement && puedeLlena() && document.documentElement.requestFullscreen() : document.fullscreenElement && document.exitFullscreen(); if (r && r.catch) r.catch(() => {}); } catch (_) {} };
-const rotuloLlena = () => document.fullscreenElement ? "Salir de pantalla completa" : "Pantalla completa", botonLlena = () => puedeLlena() ? `<button type="button" class="tr-ay tr-ll" aria-label="${rotuloLlena()}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg><span>${rotuloLlena()}</span></button>` : "";
-document.addEventListener("click", e => { if (e.target.closest && e.target.closest(".tr-ll")) llena(!document.fullscreenElement); });
-document.addEventListener("fullscreenchange", () => document.querySelectorAll(".tr-ll").forEach(b => { b.lastChild.textContent = T(rotuloLlena()); b.setAttribute("aria-label", T(rotuloLlena())); }));
-addEventListener("hashchange", () => { if (!location.hash.startsWith(RUTA)) { document.body.classList.remove("tr-full"); llena(false); } });
+/* El juego ocupa toda la ventana y tapa el menú de la web (body.tr-full), sin pedir la pantalla completa al navegador: por eso lleva sus propios botones de volver */
+addEventListener("hashchange", () => { if (!location.hash.startsWith(RUTA)) document.body.classList.remove("tr-full"); });
 
 /* ---------- Piezas comunes ---------- */
 const cabeza = (volver, texto) => `<a class="qe-back" href="${volver}">${texto}</a>`;
+const volver = (...L) => `<div class="tr-vo">${L.map(([h, t]) => `<a href="${h}">${t}</a>`).join("")}</div>`;
 const enHash = h => location.hash === h;
 const botonGuardar = id => { const si = id in Datos.leer().guard; return `<button type="button" class="tr-gu${si ? " on" : ""}" data-g="${id}" aria-pressed="${si}">${ic(MARCA, 16)}<span>${si ? "Pregunta guardada" : "Guardar pregunta"}</span></button>`; };
 const activaGuardar = el => el.querySelectorAll("[data-g]").forEach(b => { b.onclick = e => { e.preventDefault(); const si = !(b.dataset.g in Datos.leer().guard); Datos.guardar(b.dataset.g, si); b.classList.toggle("on", si); b.setAttribute("aria-pressed", si); b.querySelector("span").textContent = T(si ? "Pregunta guardada" : "Guardar pregunta"); }; });
@@ -115,7 +111,7 @@ const conf = () => { // lo último que se eligió, si tiene sentido
 function inicio(X) {
   const {app, esc} = X, c = conf(), D = Datos.leer(), V = Datos.partida(), viva = V && V.fase !== "fin" ? V : null, ng = Object.keys(D.guard).length;
   const civs = Object.entries(Banco.civs()).sort((a, b) => b[1] - a[1]).map(x => x[0]);
-  app.innerHTML = `<div class="tlstage qestage tr tr-pre"><div class="tr-vis">${Db.tablero()}</div><div class="tr-prd"><section class="qe-hd">${cabeza("#juegos", "← Todos los juegos")}<div class="tr-tit"><h1>Trivial histórico</h1><button type="button" class="tr-ay">Cómo se juega</button></div><p>Recorre el tablero, responde preguntas de las siete enciclopedias y gana sus insignias. Con las siete, vuelve al centro y acierta la pregunta final.</p>${D.res.n || ng ? `<div class="qe-st"><span>Partidas acabadas <b data-noi18n>${D.res.n || 0}</b></span>${ng ? `<a href="${RUTA}/guardadas"><span>Preguntas guardadas</span> <b data-noi18n>${ng}</b></a>` : ""}</div>` : ""}</section>
+  app.innerHTML = `<div class="tlstage qestage tr tr-pre"><div class="tr-vis">${Db.tablero()}</div><div class="tr-prd"><section class="qe-hd">${volver(["#juegos", "← Todos los juegos"], ["#", "Inicio"])}<div class="tr-tit"><h1>Trivial histórico</h1><button type="button" class="tr-ay">Cómo se juega</button></div><p>Recorre el tablero, responde preguntas de las siete enciclopedias y gana sus insignias. Con las siete, vuelve al centro y acierta la pregunta final.</p>${D.res.n || ng ? `<div class="qe-st"><span>Partidas acabadas <b data-noi18n>${D.res.n || 0}</b></span>${ng ? `<a href="${RUTA}/guardadas"><span>Preguntas guardadas</span> <b data-noi18n>${ng}</b></a>` : ""}</div>` : ""}</section>
   ${viva ? `<div class="tr-sigue"><div>${viva.J.map(j => Db.ficha(j, 40)).join("")}</div><p><b>Tienes una partida en curso</b><span><span data-noi18n>${viva.hist.length}</span> <span>preguntas respondidas</span></span></p><a class="qe-btn" href="${RUTA}/partida">Continuar partida →</a></div>` : ""}
   <div class="tr-carta">
   <div class="tr-bl"><div class="tr-ln"><h3>Jugadores</h3><div class="tr-seg" role="group" aria-label="Número de jugadores">${[...Array(CONFIG.maxJugadores)].map((_, i) => `<button type="button" data-nj="${i + 1}" data-noi18n>${i + 1}</button>`).join("")}</div></div><div class="tr-jug"></div><p class="qe-note" id="trnj"></p></div>
@@ -158,7 +154,7 @@ function inicio(X) {
   jugadores(); pinta();
   if (!enPlano()) espera3($(".tr-pre"), true);
   mesa3($(".tr-vis"), () => {}, suelta).then(m => { espera3($(".tr-pre"), false); if (!$(".tr-pre")) return; if (!m) return suelta(); $(".tr-pre").classList.add("ligera"); m3 = m; $(".tr-pre").classList.add("d3"); m.iluminar([]); m.insignias(CATEGORIAS); pintaFichas(); m.rueda(); m.camara("portada", null, innerWidth > 980 ? {x: $(".tr-prd").offsetWidth / innerWidth, y: 0} : {x: 0, y: 0}, 0); });
-  const empezar = () => { pon(EN_CURSO, Reglas.nueva({jugadores: c.jug.slice(0, c.nj).map((j, i) => ({n: j.n.trim(), f: j.f, color: i})), epocas: c.epocas, civs: c.civs, puntos: c.puntos})); location.hash = RUTA + "/partida"; llena(true); };
+  const empezar = () => { pon(EN_CURSO, Reglas.nueva({jugadores: c.jug.slice(0, c.nj).map((j, i) => ({n: j.n.trim(), f: j.f, color: i})), epocas: c.epocas, civs: c.civs, puntos: c.puntos})); location.hash = RUTA + "/partida"; };
   $("#trgo").onclick = () => {
     if (!viva) return empezar();
     const d = ventana(`<h2>¿Empezar otra partida?</h2><p>Ya tienes una en curso. Si empiezas otra, se perderá.</p><div class="qe-row"><button type="button" class="qe-btn" id="trsi">Empezar otra</button><button type="button" class="qe-btn sec" data-cierra>Cancelar</button></div>`);
@@ -171,7 +167,7 @@ const DADOS = "trivial/emblemas/soc-juegos.webp";
 function jugar(X) {
   const {app, esc} = X, quieto = matchMedia("(prefers-reduced-motion: reduce)").matches, movil = () => innerWidth <= 980;
   let P = Datos.partida(), ocupado = false, marca = Date.now(), antes = P.t;
-  app.innerHTML = `<div class="tlstage qestage tr jg"><header class="tr-ca">${cabeza(RUTA, "← Salir")}<h1>Trivial histórico</h1>${botonLlena()}<button type="button" class="tr-ay" id="tray">Cómo se juega</button></header>
+  app.innerHTML = `<div class="tlstage qestage tr jg"><header class="tr-ca">${volver([RUTA, "← Volver"], ["#juegos", "Todos los juegos"])}<h1>Trivial histórico</h1><button type="button" class="tr-ay" id="tray">Cómo se juega</button></header>
   <div class="tr-mesa">${Db.tablero()}<div class="tr-dz"><button type="button" id="trd" aria-label="Tirar el dado">${Db.dado(P.dado || 6)}<span>Tirar</span></button></div><p class="tr-mv" role="status"></p></div>
   <div class="tr-la"><section class="qe-side" id="trp"></section><ul class="tr-js" aria-label="Progreso de los jugadores"></ul><p class="tr-info"></p></div></div>`;
   window.scrollTo(0, 0);

@@ -56,7 +56,7 @@ Los menús están en `I18N_T` (`index.html`) y las civilizaciones en `civilizaci
 
 El suelo de la plaza es la propia rueda del juego: el tablero en el centro y dos coronas grabadas alrededor, que giran a su ritmo. Mientras se espera la tirada, la rueda gira sola; al mover, se para con la casilla del jugador delante (`rueda(id)`). Todo está hecho por código, sin modelos descargados. `encuadra()` decide la cámara: «portada», «mesa» (cerca del tablero) y «pregunta» (se aparta y la pregunta pasa a primer plano).
 
-El juego oculta el menú de la web (`body.tr-full`) y, al empezar o continuar, pide la pantalla completa al navegador. Si este no la ofrece (iPhone), el juego ocupa igualmente toda la ventana.
+El juego ocupa toda la ventana y oculta el menú de la web (`body.tr-full`). No pide la pantalla completa al navegador (Adrià la quitó el 2-1-2027); a cambio lleva siempre a la vista sus botones de volver (`volver()`, `.tr-vo`).
 
 **Luz y materiales.** Hay una sola luz principal, arriba a la izquierda, y todo la respeta: en el 3D (`sol`), en el tablero plano y en los botones (`.tr` en `trivial.css`). Las casillas son piezas sueltas de piedra pulida (`piedra()`, `losa()`); `veta()` hace que cada una salga de un trozo distinto, los medallones tienen bisel de metal y el centro, metal cepillado. La oclusión y las sombras de contacto van pintadas en la mesa y bajo cada ficha, sin dirección, porque la mesa gira; las sombras proyectadas son reales. `PZ[id]` mueve cada casilla por su cuenta: `pon(altura)` y `tono(luz)`.
 
