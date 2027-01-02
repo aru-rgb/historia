@@ -13,10 +13,10 @@ const TUMBADO = (() => { const v = DATOS.vistas.mesa, c = Math.cos(v.g), s = Mat
   return `matrix3d(${[k, 0, 0, 0, v.w / 2 * d, v.h / 2 * d + k * s, 0, d, 0, 0, 1, 0, v.w / 2 * D - 4.96 * v.F, v.h / 2 * D - v.F * (y * c - z * s), 0, D].map(x => (x / D).toFixed(9)).join()})`; })();
 
 export async function crear(caja, {quieto = false, alPulsar = () => {}} = {}) {
-  const raiz = div("tr-li"), chica = innerWidth * Math.min(devicePixelRatio || 1, 2) <= 1000 || navigator.connection?.saveData ? "-m" : "", V = {}, IMG = {}; raiz.setAttribute("aria-hidden", "true");
+  const raiz = div("tr-li"), ancho = innerWidth * (devicePixelRatio || 1), talla = innerWidth * Math.min(devicePixelRatio || 1, 2) <= 1000 || navigator.connection?.saveData ? "-m" : ancho > 2100 && innerWidth > 980 ? "-g" : "", V = {}, IMG = {}; raiz.setAttribute("aria-hidden", "true");
   for (const k in DATOS.vistas) { const v = DATOS.vistas[k], e = V[k] = div("es v-" + k, raiz); e.style.width = v.w + "px"; e.style.height = v.h + "px"; IMG[k] = div("fo", e, "img");
     v.fuegos.forEach(([x, y, s], i) => { const f = div("fg", e), l = s * 1.2; f.style.cssText = `left:${x - l / 2}px;top:${y - l / 2}px;width:${l}px;height:${l}px`; div("", f, "i").style.animationDelay = -(i * 37 % 100) / 100 + "s"; }); }
-  const pide = k => IMG[k].src ? IMG[k] : (IMG[k].src = RUTA + k + chica + ".webp", IMG[k]), primera = caja.classList.contains("tr-vis") ? "portada" : "mesa";
+  const pide = k => IMG[k].src ? IMG[k] : (IMG[k].src = RUTA + k + (k === "pregunta" && talla === "-g" ? "" : talla) + ".webp", IMG[k]), primera = caja.classList.contains("tr-vis") ? "portada" : "mesa";
   await lista(pide(primera));
   const M = V.mesa, EST = {}; CATEGORIAS.forEach(c => { const [x, y, w, h, b] = DATOS.figuras[c], e = EST[c] = div("fi", M); e.style.cssText = `left:${x}px;top:${y}px;width:${w}px;height:${h}px;z-index:${Math.round(b)}`; div("", e, "img").src = `${RUTA}f-${c}.webp`; div("co", e, "img").src = `${RUTA}f-${c}-c.webp`; });
   const dado = div("da", M), sombra = div("ds", M), foto = new Image(); foto.src = RUTA + "dado.webp"; dado.hidden = sombra.hidden = true; const resto = lista(foto).catch(() => {}); ["mesa", "pregunta"].forEach(pide);

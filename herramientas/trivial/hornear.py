@@ -8,7 +8,9 @@ def web(i, n, q, **k): i.save(os.path.join(B, n + '.webp'), quality=q, method=6,
 for f in g('*.png'):
   n = os.path.basename(f)[:-4]; i = Image.open(f)
   if n in ('mesa', 'portada', 'pregunta'):
-    i = i.convert('RGB'); web(i, n, 80); web(i.resize((i.width // 2, i.height // 2), Image.LANCZOS), n + '-m', 78)
+    i = i.convert('RGB'); r = lambda d: i.resize((round(i.width / 1.5 / d), round(i.height / 1.5 / d)), Image.LANCZOS)  # -g: pantallas de mucha resolución; -m: móviles
+    web(r(1), n, 80); web(r(2), n + '-m', 78)
+    if n != 'pregunta': web(i, n + '-g', 76)
   elif n[:2] in ('f-', 't-'): web(i.convert('RGBA'), n, 82, alpha_quality=90)
 D = g('d-*.png')
 if D:
