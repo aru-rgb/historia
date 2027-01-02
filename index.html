@@ -619,9 +619,9 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 /* Todo en una pantalla: la página mide lo que queda bajo el menú (--nav) y los cuadros se reparten el alto. Si la ventana es muy baja, se puede bajar. */
 .mlstage.uno{box-sizing:border-box;display:flex;flex-direction:column;height:calc(100dvh - var(--nav,78px));min-height:430px;padding-bottom:16px}.uno #mlout{flex:1;min-height:0;display:flex;flex-direction:column}
 .uno .mzs,.uno.mzhub .mzs{flex:1;min-height:0;grid-auto-rows:minmax(0,1fr);padding-bottom:0}.uno .mz.mz{container-type:size;padding:0}.uno .mz>:not(img){margin-inline:var(--pa)}.uno .mz{--pa:22px;gap:6px}.uno .mz.g{--pa:30px}.uno .mz.a>:not(img){max-width:calc(100% - clamp(130px,13vw,205px) - var(--pa))}.uno .mz.g>:not(img){max-width:calc(100% - clamp(160px,19vw,300px) - var(--pa))}.uno .mz small{margin-bottom:var(--pa)}
-.uno .mzcab{padding:16px 0 14px}.uno .mzcab h1{font-size:clamp(28px,5.2vh,50px)}.uno .mzcab>p{margin-top:5px;font-size:16px}.uno .ectop{padding-bottom:14px}.uno .geolk{margin:14px 0 0;padding:10px 18px}
+.uno .mzcab{padding:16px 0 14px}.uno .mzcab h1{font-size:clamp(28px,5.2vh,50px)}.uno .mzcab>p{margin-top:5px;font-size:16px}.uno .ectop{padding-bottom:14px}
 .uno.lista{height:auto;min-height:calc(100dvh - var(--nav,78px))}.uno.lista #mlout{flex:none}.uno.lista .mzhe{min-height:0;margin:14px 0 16px;padding:16px 28px 18px}.uno.lista .mzhe .mig{padding-bottom:14px}.uno.lista .mzhe h1{font-size:clamp(28px,5.6vh,50px)}
-.uno.lista .efs{padding:0;grid-template-columns:repeat(auto-fill,minmax(0,min(270px,calc((100dvh - var(--nav,78px) - 270px)/1.4))))}.uno.lista .mlvacio{padding:14px}.uno.lista .geolk{margin:0 0 10px;padding:7px 18px}.uno.lista .sltpl{margin-top:18px;padding-top:14px}.uno.lista .sltpl p{margin-bottom:10px}.uno.lista .sltpl ol{padding:0;gap:7px}.uno.lista .sltpl li{padding:5px 12px}
+.uno.lista .efs{padding:0;grid-template-columns:repeat(auto-fill,minmax(0,min(270px,calc((100dvh - var(--nav,78px) - 270px)/1.4))))}.uno.lista .mlvacio{padding:14px}.uno.lista .sltpl{margin-top:18px;padding-top:14px}.uno.lista .sltpl p{margin-bottom:10px}.uno.lista .sltpl ol{padding:0;gap:7px}.uno.lista .sltpl li{padding:5px 12px}
 .uno.lista .mzdo{padding:18px 0 0;gap:16px 48px;grid-template-columns:minmax(0,min(340px,calc((100dvh - var(--nav,78px) - 100px)/1.4))) minmax(0,1fr)}.uno .mzdo h1{font-size:clamp(30px,6vh,52px);margin-bottom:10px}.uno .mzdo h1+p{margin-bottom:16px;font-size:17px}
 .mzcab{padding:22px 0 20px}.mzcab h1,.mzhe h1{margin:0;font-size:clamp(32px,3.6vw,54px);line-height:1.05;text-wrap:balance}.mzcab>p,.mzhe>p{max-width:1000px;margin:8px 0 0;font-size:17px;line-height:1.5;color:#d9d0bd}
 .mig{display:flex;flex-wrap:wrap;gap:4px 10px;margin-bottom:6px;font:600 15px Outfit,sans-serif}.mig a{color:var(--gold);text-decoration:none}.mig a:hover{text-decoration:underline}.mig a:first-child::before{content:"← "}.mig i{font-style:normal;opacity:.6}
@@ -663,7 +663,7 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 @media(max-width:960px){.uno .mzcab{padding:12px 0 10px}.uno .mzcab>p{display:none}.uno .mzcab h1{font-size:28px}.uno .mz{--pa:14px;gap:3px;justify-content:center}.uno .mz.g{--pa:16px;min-height:0}.uno .mz small{margin-bottom:0;font-size:13.5px}
 .uno .mz>img,.uno .mz.a>img,.uno .mz.g>img{position:absolute;right:12px;top:50%;translate:0 -50%;margin:0;width:auto;height:min(76cqh,150px);max-width:42cqw;object-fit:contain}.uno .mz.a>:not(img),.uno .mz.g>:not(img){max-width:calc(56cqw - var(--pa))}
 .uno .mz:not(.a,.g)>:not(img){margin-inline:12px}.uno .mz:not(.a,.g) h2{font-size:15.5px}
-.uno .geolk{margin-top:10px;padding:8px 14px}.uno .geolk small{display:none}.uno .ectop{padding-bottom:10px;gap:8px}.uno.lista .mzhe{margin:10px 0 12px;padding:14px 16px 16px}.uno.lista .mzhe .mig{padding-bottom:8px}.uno.lista .sltpl{margin-top:12px;padding-top:10px}.uno.lista .sltpl ol{gap:5px}.uno.lista .sltpl li{padding:3px 9px;font-size:12.5px}.uno.lista .sltpl p{font-size:13px}.uno.lista .mzhe h1{font-size:27px}.uno.lista .mzhe>p{font-size:15px;margin-top:4px}.uno.lista .mlvacio{padding:9px}}
+.uno .ectop{padding-bottom:10px;gap:8px}.uno.lista .mzhe{margin:10px 0 12px;padding:14px 16px 16px}.uno.lista .mzhe .mig{padding-bottom:8px}.uno.lista .sltpl{margin-top:12px;padding-top:10px}.uno.lista .sltpl ol{gap:5px}.uno.lista .sltpl li{padding:3px 9px;font-size:12.5px}.uno.lista .sltpl p{font-size:13px}.uno.lista .mzhe h1{font-size:27px}.uno.lista .mzhe>p{font-size:15px;margin-top:4px}.uno.lista .mlvacio{padding:9px}}
 @container (min-height:134.1px) and (max-width:230px){.uno .mz:not(.a,.g)>img{height:min(42cqh,70px);top:9px;right:9px;translate:0;max-width:60cqw}.uno .mz:not(.a,.g)>:not(img){max-width:none}.uno .mz:not(.a,.g) h2{margin-top:auto}.uno .mz:not(.a,.g) small{margin-bottom:10px}}
 @container (max-height:134px) and (max-width:230px){.uno .mz:not(.a,.g) small{display:none}.uno .mz:not(.a,.g) h2{font-size:14px;margin-block:auto}.uno .mz:not(.a,.g)>img{height:min(52cqh,46px);right:9px}.uno .mz:not(.a,.g)>:not(img){margin-inline:10px 0;max-width:calc(100% - 64px)}}
 @media(max-height:700px) and (max-width:700px){.uno.lista .sltpl p,.uno.lista .mlvacio{display:none}}
@@ -682,11 +682,7 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .seis .mz.no{cursor:default;background:linear-gradient(transparent 30%,rgba(11,18,27,.6)),radial-gradient(130% 115% at var(--x) var(--y),color-mix(in srgb,var(--c) 78%,#0B121B),color-mix(in srgb,var(--c) 28%,#0B121B) 58%,color-mix(in srgb,var(--c) 12%,#0B121B))}.seis .mz.no>img{opacity:.8}
 @media(max-width:700px){.uno.lista .efs{grid-template-columns:repeat(2,min(50% - 6px,(100dvh - var(--nav,183px) - 190px)/1.64))}.uno.lista .mzdo{display:block;padding-top:10px}.uno.lista .mzdo .efi{float:left;width:132px;margin:10px 16px 12px 0}.uno.lista .mzdo h1{font-size:27px;padding-top:10px}.uno.lista .mzdo h1+p{font-size:15px;margin-bottom:0}.uno.lista .mzdo .sltpl{clear:both;margin-top:0}}
 @media(prefers-reduced-motion:reduce){.efi img,.efi .x,.mz>img,.mz::after{transition:none}}
-/* Geopolítica interactiva (#politica/atlas) */
-.geolk{display:flex;align-items:center;gap:16px;margin:0 0 20px;padding:16px 20px;border:1px solid rgba(245,196,81,.5);border-radius:14px;background:linear-gradient(90deg,rgba(245,196,81,.14),rgba(11,18,27,.8));color:var(--ink);text-decoration:none}
-.geolk:hover,.geolk:focus-visible{border-color:var(--gold);color:var(--ink)}.geolk svg{flex:none;color:var(--gold)}.geolk span{flex:1;display:grid;gap:2px}
-.geolk b{font:700 19px Outfit,sans-serif}.geolk small{font-size:14px;color:#cfc6b2}.geolk i{flex:none;font:600 14.5px Outfit,sans-serif;color:var(--gold)}
-@media(max-width:600px){.geolk{flex-wrap:wrap;gap:8px 12px}.geolk span{flex:1 1 70%}}
+/* Países en el tiempo (#mapa/paises) */
 .geo{padding:12px 0 16px}.geohd{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;margin-bottom:10px}.geohd h1{flex:1 1 260px;font:700 26px Outfit,sans-serif}.geohd .mlback{flex:1 0 100%;margin:0}
 .geosw{display:flex;gap:4px;padding:4px;border:1px solid rgba(245,196,81,.35);border-radius:999px;background:rgba(10,16,28,.78)}
 .geosw a{padding:8px 18px;border-radius:999px;font:600 14.5px Outfit,sans-serif;color:var(--ink);text-decoration:none}.geosw a.on{background:var(--gold);color:#0B121B}
@@ -704,6 +700,21 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .geoel>button::before{content:"";width:11px;height:11px;margin-top:5px;border-radius:3px;background:var(--c)}.geoel b{font:600 15.5px/1.3 Outfit,sans-serif}.geoel small{grid-column:2;display:flex;flex-wrap:wrap;gap:2px 10px;font-size:12.5px;color:var(--mute)}
 .geoel>button:hover b,.geoel.on b{color:var(--gold)}.geoel .d{display:none;padding:0 0 12px 22px}.geoel.on .d{display:block}.geoel .d a{margin-right:12px;font-size:13.5px}
 .geob{padding:9px 16px;border:1px solid var(--line);border-radius:10px;background:none;color:var(--gold);font:600 14px Outfit,sans-serif;cursor:pointer}.geob:hover{border-color:var(--gold)}
+.geosu{position:static;display:flex;gap:18px;padding:0;border:0;background:none;backdrop-filter:none}.geosu a{padding:6px 0;font:600 15px Outfit,sans-serif;color:var(--soft);text-decoration:none;border-bottom:2px solid transparent}.geosu a:hover{color:var(--ink)}.geosu a.on{color:var(--gold);border-color:var(--gold)}
+.gt .geohd h1{flex:0 1 auto}.gt .geohd .geosw{margin-left:auto}.gt .geog{height:calc(100vh - var(--nav,78px) - 244px);min-height:300px}
+.qe-mapw #gfu{position:absolute;inset:0;height:100%;pointer-events:none;opacity:0;transition:opacity .7s ease-in-out}
+.geot.gtl{display:block;padding:12px 18px 8px}.gtc{display:flex;align-items:center;gap:10px}.geot .pl{width:52px;height:52px;background:var(--gold);color:#0B121B;border-color:var(--gold)}.geot .pl:hover{background:#FFD97A}.geot .pl svg{width:24px;height:24px}
+.geot.gtl b{flex:1;min-width:0;margin-left:6px;font-size:26px;line-height:1.1}.geot.gtl b small{margin-top:3px;font-size:13px}.gtv{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--soft)}.gtv select{padding:8px 10px;border:1px solid var(--line);border-radius:10px;background:#0E1726;color:var(--ink);font:inherit;font-size:14px}
+.gtr{position:relative;height:72px;margin-top:10px}.geot .gte button{display:block;position:absolute;top:0;width:auto;height:24px;padding:0 4px;border:0;border-left:2px solid #0B121B;border-radius:6px;background:rgba(245,196,81,.13);color:#e9dfc8;font:600 12px Outfit,sans-serif;overflow:hidden}.gte button span{white-space:nowrap}.gte button span.no{visibility:hidden}.geot .gte button:hover{background:rgba(245,196,81,.26)}.geot .gte button.on{background:rgba(245,196,81,.9);color:#0B121B}
+.gtm{position:absolute;left:0;right:0;top:40px;height:4px;border-radius:2px;background:rgba(255,255,255,.2)}.gtm i{position:absolute;top:-3px;width:2px;height:10px;margin-left:-1px;background:rgba(255,255,255,.45)}.gtp i{position:absolute;top:38px;height:8px;border-radius:4px;background:#4FD29B}
+.geot.gtl input[type=range]{position:absolute;left:0;top:28px;width:100%;height:28px;appearance:none;-webkit-appearance:none;background:none}.gtl input::-webkit-slider-runnable-track{height:28px;background:none}.gtl input::-moz-range-track{height:28px;background:none}
+.gtl input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--gold);border:5px solid #0B121B;box-shadow:0 0 0 2px var(--gold)}.gtl input::-moz-range-thumb{box-sizing:border-box;width:28px;height:28px;border-radius:50%;background:var(--gold);border:5px solid #0B121B;box-shadow:0 0 0 2px var(--gold)}
+.gtl input:focus-visible{outline:2px solid var(--ink);outline-offset:2px;border-radius:14px}.gta{position:absolute;inset:57px 0 auto;height:15px}.gta span{position:absolute;transform:translateX(-50%);font:500 12px/15px Inter,sans-serif;color:var(--soft);white-space:nowrap}
+.geop input[type=search]{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#0E1726;color:var(--ink);font:inherit;font-size:15px}
+.geop .gfd{margin-bottom:6px;font:600 15.5px Outfit,sans-serif;color:#F3E3B3}.geop .gno{padding:8px 12px;border-radius:10px;background:rgba(240,97,62,.16);color:#FFD2C4}
+.gtb{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.geoq .gtb{margin:0}.gtb button{padding:6px 11px;border:1px solid rgba(255,255,255,.2);border-radius:8px;background:none;color:var(--ink);font:500 13.5px/1.3 Inter,sans-serif;text-align:left;cursor:pointer}.gtb button:hover{border-color:var(--gold)}.gtb button.on{border-color:#4FD29B;background:rgba(79,210,155,.16)}
+@media(max-width:980px){.gt .geog{height:auto}.gt .geohd .geosw{margin-left:0}}
+@media(max-width:600px){.gtl{padding:10px 12px 6px!important}.gtl .gtv span{display:none}.geot.gtl b{font-size:19px;margin-left:2px}.geot.gtl b small{font-size:11px}.gtv select{padding:8px 4px}.gtc{gap:7px}.gte button span{font-size:11px}.geosw a{padding:8px 11px;font-size:13.5px}}
 /* mapa de batallas */
 .mhd.msw{max-width:none;display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px}.mhd.msw h1{margin:0}
 .bat .mbar{margin-bottom:10px}.bat .btx{flex:1 1 200px;display:flex}.bat .btx input{flex:1;min-width:0;width:100%;box-sizing:border-box;border:1px solid rgba(245,196,81,.16);background:rgba(255,255,255,.035);color:var(--ink);padding:10px 16px;border-radius:999px;font:500 14.5px Inter,sans-serif}.bat .btx input:focus{outline:2px solid var(--gold);outline-offset:1px}.bat .mbar .geob{border-radius:999px}
@@ -1313,7 +1324,7 @@ const I18N_T={
 "Explorar":["Explore","Explora","Explorer"],
 "Abrir":["Open","Obre","Ouvrir"],
 "Otras maneras de recorrer la historia: en el mapa, en el tiempo y por familias.":["Other ways to travel through history: on the map, through time and by family.","Altres maneres de recórrer la història: al mapa, en el temps i per famílies.","D’autres façons de parcourir l’histoire : sur la carte, dans le temps et par familles."],
-"Civilizaciones, personajes, batallas y lugares de cada época, en su sitio.":["Civilisations, figures, battles and places of every era, where they belong.","Civilitzacions, personatges, batalles i llocs de cada època, al seu lloc.","Civilisations, personnages, batailles et lieux de chaque époque, à leur place."],
+"Qué pasó y dónde: civilizaciones, batallas, lugares y cómo cambiaron los países.":["What happened and where: civilisations, battles, places and how countries changed.","Què va passar i on: civilitzacions, batalles, llocs i com van canviar els països.","Ce qui s’est passé et où : civilisations, batailles, lieux et évolution des pays."],
 "Qué pasaba a la vez en cada parte del mundo, siglo a siglo.":["What was happening at the same time in each part of the world, century by century.","Què passava alhora a cada part del món, segle a segle.","Ce qui se passait au même moment dans chaque partie du monde, siècle après siècle."],
 "Familias y dinastías: quién era hijo de quién, con quién se casó y quién gobernó.":["Families and dynasties: who was whose child, whom they married and who ruled.","Famílies i dinasties: qui era fill de qui, amb qui es va casar i qui va governar.","Familles et dynasties : qui était l’enfant de qui, qui a épousé qui et qui a gouverné."],
 "Objetos y obras de arte de cada civilización.":["Objects and works of art from each civilisation.","Objectes i obres d’art de cada civilització.","Objets et œuvres d’art de chaque civilisation."],
@@ -1904,10 +1915,24 @@ const I18N_T={
 "Rey, tratado, frontera…":["King, treaty, border…","Rei, tractat, frontera…","Roi, traité, frontière…"],
 "Cargando Política y Geopolítica…":["Loading Politics and Geopolitics…","Carregant Política i Geopolítica…","Chargement de Politique et géopolitique…"],
 "No se pudo cargar Política y Geopolítica.":["Politics and Geopolitics could not be loaded.","No s’ha pogut carregar Política i Geopolítica.","Impossible de charger Politique et géopolitique."],
-"Geopolítica interactiva":["Interactive geopolitics","Geopolítica interactiva","Géopolitique interactive"],
-"Fronteras, alianzas, rutas y recursos sobre el mapa, etapa por etapa.":["Borders, alliances, routes and resources on the map, stage by stage.","Fronteres, aliances, rutes i recursos sobre el mapa, etapa per etapa.","Frontières, alliances, routes et ressources sur la carte, étape par étape."],
-"Abrir el mapa →":["Open the map →","Obre el mapa →","Ouvrir la carte →"],
-"← Política y Geopolítica":["← Politics and Geopolitics","← Política i Geopolítica","← Politique et géopolitique"],
+"Etapas en el mapa":["Stages on the map","Etapes al mapa","Étapes sur la carte"],
+"Países en el tiempo":["Countries through time","Països en el temps","Les pays à travers le temps"],
+"Países":["Countries","Països","Pays"],
+"El mundo":["The world","El món","Le monde"],
+"Qué se ve":["What is shown","Què es veu","Ce qui est affiché"],
+"Velocidad":["Speed","Velocitat","Vitesse"],"Lenta":["Slow","Lenta","Lente"],"Rápida":["Fast","Ràpida","Rapide"],
+"Pulsa un país para saber quién era, cuándo aparece y cuándo desaparece. Con el botón de reproducir ves cambiar el mapa solo.":["Press a country to find out who it was, when it appears and when it disappears. Use the play button to watch the map change by itself.","Prem un país per saber qui era, quan apareix i quan desapareix. Amb el botó de reproduir veus canviar el mapa sol.","Appuyez sur un pays pour savoir qui il était, quand il apparaît et quand il disparaît. Avec le bouton de lecture, la carte change toute seule."],
+"Busca un país o un imperio":["Search for a country or empire","Busca un país o un imperi","Cherchez un pays ou un empire"],
+"Roma, China, España…":["Rome, China, Spain…","Roma, Xina, Espanya…","Rome, Chine, Espagne…"],
+"Ese nombre no sale en los mapas. Elige uno de la lista.":["That name is not on the maps. Choose one from the list.","Aquest nom no surt als mapes. Tria’n un de la llista.","Ce nom ne figure pas sur les cartes. Choisissez-en un dans la liste."],
+"Cuándo sale en los mapas":["When it is on the maps","Quan surt als mapes","Quand il figure sur les cartes"],
+"Hay un mapa cada cierto número de años, así que no marcan el principio ni el final exactos.":["There is one map every so many years, so they do not mark the exact beginning or end.","Hi ha un mapa cada cert nombre d’anys, així que no marquen el principi ni el final exactes.","Il y a une carte toutes les quelques années : elles n’indiquent donc pas le début ni la fin exacts."],
+"Quién estaba antes y quién vino después":["Who was there before and who came after","Qui hi havia abans i qui va venir després","Qui était là avant et qui est venu après"],
+"Antes":["Before","Abans","Avant"],"Después":["After","Després","Après"],
+"Sin nombre en la fuente":["Unnamed in the source","Sense nom a la font","Sans nom dans la source"],
+"En su territorio, según el mapa anterior y el siguiente.":["In its territory, according to the previous and the next map.","Al seu territori, segons el mapa anterior i el següent.","Sur son territoire, d’après la carte précédente et la suivante."],
+"No sale en el mapa de esta fecha.":["It is not on the map for this date.","No surt al mapa d’aquesta data.","Il ne figure pas sur la carte de cette date."],
+"Dejar de seguirlo":["Stop following it","Deixa de seguir-lo","Ne plus le suivre"],
 "Cargando mapa…":["Loading map…","Carregant el mapa…","Chargement de la carte…"],
 "Cargando mapas…":["Loading maps…","Carregant els mapes…","Chargement des cartes…"],
 "No se pudo cargar el mapa.":["The map could not be loaded.","No s’ha pogut carregar el mapa.","Impossible de charger la carte."],
@@ -1923,13 +1948,9 @@ const I18N_T={
 "Activa alguna capa para ver sus elementos.":["Turn on a layer to see its elements.","Activa alguna capa per veure’n els elements.","Activez une couche pour voir ses éléments."],
 "Sin datos documentados en esta etapa:":["No documented data for this stage:","Sense dades documentades en aquesta etapa:","Sans données documentées pour cette étape :"],
 "El mundo en esta fecha":["The world at this date","El món en aquesta data","Le monde à cette date"],
-"Toca un territorio para ver cómo cambió, o cualquier punto para saber quién lo dominó en cada fecha.":["Tap a territory to see how it changed, or any point to find out who held it at each date.","Toca un territori per veure com va canviar, o qualsevol punt per saber qui el va dominar en cada data.","Touchez un territoire pour voir son évolution, ou un point pour savoir qui le dominait à chaque date."],
-"Territorio":["Territory","Territori","Territoire"],
-"Elige un territorio":["Choose a territory","Tria un territori","Choisissez un territoire"],
 "Comparar con":["Compare with","Compara amb","Comparer avec"],
 "Sin comparar":["No comparison","Sense comparar","Sans comparaison"],
 "La diferencia entre dos mapas orienta sobre lo ganado y lo perdido. Parte puede deberse a que la fuente trazó el límite de otra forma.":["The difference between two maps gives an idea of what was gained and lost. Part of it may be because the source drew the border differently.","La diferència entre dos mapes orienta sobre el que es va guanyar i perdre. Una part pot ser perquè la font va traçar el límit d’una altra manera.","La différence entre deux cartes donne une idée des gains et des pertes. Une partie peut venir d’un tracé différent dans la source."],
-"Solo aparece en el mapa de esta fecha.":["It only appears on the map for this date.","Només apareix al mapa d’aquesta data.","Il n’apparaît que sur la carte de cette date."],
 "El punto marcado":["The marked point","El punt marcat","Le point marqué"],
 "Quién lo dominó en cada fecha":["Who held it at each date","Qui el va dominar en cada data","Qui le dominait à chaque date"],
 "Entre un mapa y el siguiente pudo haber cambios que aquí no se ven.":["There may have been changes between one map and the next that are not shown here.","Entre un mapa i el següent hi pot haver hagut canvis que aquí no es veuen.","Entre une carte et la suivante, des changements ont pu avoir lieu sans apparaître ici."],
@@ -1939,7 +1960,6 @@ const I18N_T={
 "Todas las fronteras de este mapa son aproximadas. El nombre indica el territorio, no que fuera un estado independiente.":["All borders on this map are approximate. The name identifies the territory; it does not mean it was an independent state.","Totes les fronteres d’aquest mapa són aproximades. El nom indica el territori, no que fos un estat independent.","Toutes les frontières de cette carte sont approximatives. Le nom désigne le territoire, pas forcément un État indépendant."],
 "territorios sin nombre: la fuente no los identifica con seguridad o su nombre no corresponde a esta fecha.":["unnamed territories: the source does not identify them with certainty, or their name does not fit this date.","territoris sense nom: la font no els identifica amb seguretat o el nom no correspon a aquesta data.","territoires sans nom : la source ne les identifie pas avec certitude ou leur nom ne correspond pas à cette date."],
 "Fronteras: historical-basemaps (A. Ourednik y colaboradores, GPL-3.0), simplificadas para AETERNUM.":["Borders: historical-basemaps (A. Ourednik and contributors, GPL-3.0), simplified for AETERNUM.","Fronteres: historical-basemaps (A. Ourednik i col·laboradors, GPL-3.0), simplificades per a AETERNUM.","Frontières : historical-basemaps (A. Ourednik et contributeurs, GPL-3.0), simplifiées pour AETERNUM."],
-"Mapa aproximado":["Approximate map","Mapa aproximat","Carte approximative"],
 "Frontera aproximada":["Approximate border","Frontera aproximada","Frontière approximative"],
 "El relieve, los ríos, los lagos y las costas del mapa son los actuales.":["The relief, rivers, lakes and coasts on the map are today’s.","El relleu, els rius, els llacs i les costes del mapa són els actuals.","Le relief, les rivières, les lacs et les côtes de la carte sont ceux d’aujourd’hui."],
 "Conservado":["Kept","Conservat","Conservé"],
@@ -2906,7 +2926,7 @@ async function docRel(it,otros){
     T.push(["arb","Árboles genealógicos","#22B37A",ARB.filter(a=>a.civ===civ.id).map(a=>enlace("#arboles/"+a.id,a.n,"#22B37A"))],
       ["bat","Mapa de batallas",R,bat.map(b=>enlace("#mapa/batallas/"+b.id,b.t,R))],
       ["mil","Militar",R,docs(mil,"militar",R)],
-      ["pol","Política y Geopolítica",A,[...(geo?geo.casos:[]).filter(c=>c.civ===civ.id).map(c=>enlace("#politica/atlas/"+c.id,"Geopolítica interactiva",A)),...docs(pol,"politica",A)]],
+      ["pol","Política y Geopolítica",A,[...(geo?geo.casos:[]).filter(c=>c.civ===civ.id).map(c=>enlace("#mapa/paises/"+c.id,"Etapas en el mapa",A)),...docs(pol,"politica",A)]],
       ["cam","Campaña",G,(cam||[]).filter(c=>(c.civ||[]).includes(civ.id)).map(c=>enlace("#juegos/campana/"+c.id,c.titulo,G))]);pinta();
   };
   const o=new IntersectionObserver(E=>{if(E.some(e=>e.isIntersecting)){o.disconnect();extra()}},{rootMargin:"1200px"});o.observe(box);
@@ -3268,8 +3288,7 @@ const ENCD={
   ph:"Falange, casco, muralla…",carga:"Cargando la enciclopedia militar…",fallo:"No se pudo cargar la enciclopedia militar."},
  politica:{h:"politica",viejas:{},tab:"Política",c:"#4B3FD6",im:"img/emblemas/enc-politica.webp",r:"Gobiernos, leyes, diplomacia, tratados, fronteras y luchas por el poder.",
   x:"Doce categorías para estudiar cómo se gobernaba, se pactaba y se disputaba el territorio. La historia general está en Épocas; aquí solo la parte política, con sus fuentes.",
-  ph:"Rey, tratado, frontera…",carga:"Cargando Política y Geopolítica…",fallo:"No se pudo cargar Política y Geopolítica.",
-  atlas:["geopolitica","fronteras","expansionismo"]},
+  ph:"Rey, tratado, frontera…",carga:"Cargando Política y Geopolítica…",fallo:"No se pudo cargar Política y Geopolítica."},
  arquitectura:{h:"arquitectura",viejas:{},tab:"Arquitectura e ingeniería",c:"#A8742A",im:"img/emblemas/enc-arquitectura.webp",r:"Materiales, edificios, ciudades, caminos, puentes y obras de agua.",
   x:"Doce categorías para estudiar cómo se proyectaba, se construía y se usaba cada obra. Las murallas y los asedios están en Militar.",
   ph:"Zigurat, puente, acueducto…",...ENCT},
@@ -3327,12 +3346,11 @@ async function enciclopedia(cual,k){
   const col=k=>MIL.grupos.find(g=>g.k.includes(k)).c;
   const ficha=(x,i,quieta)=>`<${quieta?"div":`a href="${H}/${x.id}"`} class="efi" style="--c:${col(x.k)};--i:${Math.min(i,14)}"><img src="${de(x.k).im}" alt="" width="440" height="440">${quieta?"":`<span class="x">${esc(x.x)}</span>`}<span class="c"><span class="a">${esc(de(x.k).n)}</span><span class="t">${esc(x.t)}</span><span class="z">${esc(x.f||"")}<small>${Cuenta.soloYo(x.id)?"Solo tú lo ves":"En preparación"}</small></span></span></${quieta?"div":"a"}>`;
   const fichas=(L,no)=>L.length?`<div class="efs">${L.map((x,i)=>ficha(x,i)).join("")}</div>`:`<div class="mlvacio">${no}</div>`,plan=t=>`<section class="sltpl"><h2>${t}</h2><p>Un apartado solo aparece si hay fuentes para escribirlo.</p><ol>${[...MIL.comun.ini,...cat.p,...MIL.comun.fin].map(p=>`<li>${esc(p[0])}</li>`).join("")}</ol></section>`;
-  const atlas=E.atlas&&(!G||cat&&E.atlas.includes(cat.k))?`<a class="geolk" href="#politica/atlas"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg><span><b>Geopolítica interactiva</b><small>Fronteras, alianzas, rutas y recursos sobre el mapa, etapa por etapa.</small></span><i>Abrir el mapa →</i></a>`:"";
   document.body.classList.add("nofoot");const orden=L=>L.sort((a,b)=>(a.y?a.y[0]:0)-(b.y?b.y[0]:0));
   if(ido&&Cuenta.soloYo(ido.id)){sinPublicar(ido,{c:col(ido.k),d:E.c,n:cat.n},H+"/"+cat.k);return}
   if(ido){app.innerHTML=`<div class="tlstage mlstage uno lista"><div class="mzdo">${migas(mig)}${ficha(ido,0,1)}<div><h1>${esc(ido.t)}</h1><p>${esc(ido.x)}</p>${plan("Qué contará")}</div></div></div>`;return}
   if(cat){const L=orden(MIL.docs.filter(x=>x.k===cat.k));
-    app.innerHTML=`<div class="tlstage mlstage uno lista"><header class="mzhe" style="--c:${G.c}">${migas(mig)}<h1>${esc(cat.n)}</h1><p>${esc(cat.x)}</p></header>${atlas}<div id="mlout">${fichas(L,"Todavía no hay documentos en esta categoría.")}</div>${L.length?"":plan("Qué contará cada documento")}</div>`;return}
+    app.innerHTML=`<div class="tlstage mlstage uno lista"><header class="mzhe" style="--c:${G.c}">${migas(mig)}<h1>${esc(cat.n)}</h1><p>${esc(cat.x)}</p></header><div id="mlout">${fichas(L,"Todavía no hay documentos en esta categoría.")}</div>${L.length?"":plan("Qué contará cada documento")}</div>`;return}
   const st=MIL.st,civs=[...new Set([...PUB().filter(x=>x.c==="civ").map(x=>x.id),...MIL.docs.flatMap(x=>x.civ)])].filter(id=>byId[id]).sort((a,b)=>(byId[a].y?byId[a].y[0]:0)-(byId[b].y?byId[b].y[0]:0));
   const opt=(v,t)=>`<option value="${v}">${esc(t)}</option>`;
   app.innerHTML=`<div class="tlstage mlstage uno"><header class="mzcab">${migas(mig)}<h1>${esc(G?G.t:E.tab)}</h1>${G?"":`<p>${esc(E.x)}</p>`}</header><div class="ectop"${MIL.docs.length?"":" hidden"}><input class="ebq" id="mlq" type="search" placeholder="${E.ph}" aria-label="Buscar" autocomplete="off">
@@ -3344,7 +3362,7 @@ async function enciclopedia(cual,k){
   /* Con una búsqueda o un filtro puesto, en lugar de los cuadros salen los documentos que encajan. */
   const draw=()=>{if(!out.isConnected)return;st.e=+se.value;st.z=sz.value;st.c=sc.value;st.q=sq.value.trim();const q=norm(st.q),cu=ks=>MIL.docs.filter(x=>ks.includes(x.k)).length,punto=t=>`<span>${esc(t)}</span>`,fil=st.e>=0||st.z||st.c||q;
     out.parentNode.classList.toggle("uno",!fil);out.innerHTML=fil?fichas(orden(MIL.docs.filter(x=>(!G||G.k.includes(x.k))&&(st.e<0||x.es.includes(st.e))&&(!st.z||x.zs.includes(st.z))&&(!st.c||x.civ.includes(st.c))&&(!q||norm([x.t,x.x,...x.cn].join(" ")).includes(q)))),"Todavía no hay documentos con estos filtros.")
-      :mosaico(G?G.k.map(k=>({t:de(k).n,x:esc(de(k).x),n:cu([k]),h:H+"/"+k,c:G.c,im:de(k).im})):MIL.grupos.map(g=>({t:g.t,x:g.k.map(k=>punto(de(k).n)).join(" · "),n:cu(g.k),h:H+"/"+mslug(g.t),c:g.c,im:g.im})))+atlas};
+      :mosaico(G?G.k.map(k=>({t:de(k).n,x:esc(de(k).x),n:cu([k]),h:H+"/"+k,c:G.c,im:de(k).im})):MIL.grupos.map(g=>({t:g.t,x:g.k.map(k=>punto(de(k).n)).join(" · "),n:cu(g.k),h:H+"/"+mslug(g.t),c:g.c,im:g.im})))};
   se.onchange=sz.onchange=sc.onchange=draw;let tm;sq.oninput=()=>{clearTimeout(tm);tm=setTimeout(draw,160)};draw();
 }
 /* Menús de filtros desplegables: convierte cada .mgrp (botones .fb-ps o <select>) en botón + panel, estilo «Explorar». */
@@ -3586,12 +3604,12 @@ const jshQ=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math
 /* documento publicado que corresponde a la entidad (por nombre) */
 function JGdoc(e){const ns=[e.n,...e.a,...(e.en||[])].map(qnorm);const d=PUB().find(x=>(x.c==="civ"||x.c==="ciu")&&ns.includes(qnorm(x.t)));return d?d.id:null}
 /* fin juegos js */
-/* Geopolítica interactiva (#politica/atlas/<caso>/<etapa> y #politica/atlas/mundo/<año>). Datos: geopolitica.json.
+/* Países en el tiempo (#mapa/paises/<año> y #mapa/paises/<caso>/<etapa>). Datos: geopolitica.json y paises.json.
    · Un caso (Sumeria es el primero) tiene etapas y elementos; cada elemento dice en qué capas sale, entre qué años y con qué precisión
      se conoce su trazado (doc, aprox, disc, desc). Lo desconocido no se dibuja: solo aparece en la lista.
    · El mundo reutiliza los mapas de «¿Quién es?» (quienes/). Todas sus fronteras son aproximadas; los nombres que no corresponden a
      la fecha se corrigen en quienes/index.json, igual que en el juego, y «mundo.mas» añade los años en que un territorio sale tan
-     pequeño que el juego no lo usa. Cómo añadir un caso: herramientas/enciclopedias/LEEME.md */
+     pequeño que el juego no lo usa. «Quién era» sale de paises.json (herramientas/paises/). Cómo añadir un caso: herramientas/enciclopedias/LEEME.md */
 /* Mapa de batallas (#mapa/batallas y #mapa/batallas/<id>). Datos: batallas.json, que se descarga solo al
    abrirlo y genera herramientas/batallas/construir.py. Fecha, lugar y época salen del catálogo. */
 let BAT=null;const BATS={f:null};
@@ -3679,21 +3697,24 @@ async function batallas(arg){
 /* id con el que una ficha figura en el mapa de batallas, o null */
 let BATID=null;const esBatalla=id=>(BATID=BATID||fetch("batallas.json",{cache:"no-cache"}).then(r=>r.json()).then(b=>{const m={};Object.entries(b.batallas).forEach(([k,v])=>{m[k]=k;(v.o||[]).forEach(a=>m[a]=k)});return m}).catch(()=>({}))).then(m=>m[id]||null);
 const batK=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
-const mapaSw=b=>`<nav class="geosw" aria-label="Mapa"><a href="#mapa"${b?"":' class="on" aria-current="page"'}>Todo el catálogo</a><a href="#mapa/batallas"${b?' class="on" aria-current="page"':""}>Batallas</a></nav>`;
-let GEO=null;const GEOS={cap:null,play:0};
+const mapaSw=b=>`<nav class="geosw" aria-label="Mapa">${[["#mapa","Todo el catálogo"],["#mapa/batallas","Batallas"],["#mapa/paises","Países"]].map(([h,t],i)=>`<a href="${h}"${i===b?' class="on" aria-current="page"':""}>${t}</a>`).join("")}</nav>`;
+let GEO=null;const GEOS={cap:null,play:0,vel:1};
 async function geopolitica(cual,arg){
   if(!GEO){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">Cargando mapa…</p>';
-    try{const r=await fetch("geopolitica.json",{cache:"no-cache"});if(!r.ok)throw 0;const g=await r.json();await qload();GEO=g}catch(_){app.innerHTML='<p style="padding:80px 0">No se pudo cargar el mapa.</p>';return}
-    if(!location.hash.startsWith("#politica/atlas"))return}
-  clearInterval(GEOS.play);GEOS.play=0;
-  const mundo=cual==="mundo",C=mundo?null:GEO.casos.find(c=>c.id===cual)||GEO.casos[0],CAP=Object.fromEntries(GEO.capas.map(c=>[c.k,c])),PRE=Object.fromEntries(GEO.precision.map(c=>[c.k,c]));
+    try{const r=await fetch("geopolitica.json",{cache:"no-cache"});if(!r.ok)throw 0;const g=await r.json();const[,ps]=await Promise.all([qload(),fetch("paises.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]);g.ps=ps;GEO=g}catch(_){app.innerHTML='<p style="padding:80px 0">No se pudo cargar el mapa.</p>';return}
+    if(!location.hash.startsWith("#mapa/paises"))return}
+  clearTimeout(GEOS.play);GEOS.play=0;
+  const C=GEO.casos.find(c=>c.id===cual),mundo=!C,CAP=Object.fromEntries(GEO.capas.map(c=>[c.k,c])),PRE=Object.fromEntries(GEO.precision.map(c=>[c.k,c]));
   const SN=QE.snaps,N=mundo?SN.length:C.pasos.length;
-  let i=mundo?(arg?SN.findIndex(s=>s[1]===+arg):SN.findIndex(s=>s[1]===100)):(+arg||1)-1;if(!(i>=0&&i<N))i=0;
+  let i=mundo?SN.findIndex(s=>s[1]===(cual?+cual:100)):(+arg||1)-1;if(!(i>=0&&i<N))i=0;
   if(!GEOS.cap)GEOS.cap=new Set(GEO.capas.map(c=>c.k));
   const ic=d=>`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`,PL=ic('<path d="M8 5l11 7-11 7z"/>'),PA=ic('<path d="M9 5v14M15 5v14"/>');
-  app.innerHTML=`<div class="tlstage geo"><header class="geohd"><a class="mlback" href="#politica">← Política y Geopolítica</a><h1>Geopolítica interactiva</h1><nav class="geosw" aria-label="Mapa">${GEO.casos.map(c=>`<a href="#politica/atlas/${c.id}"${c===C?' class="on" aria-current="page"':""}>${esc(c.t)}</a>`).join("")}<a href="#politica/atlas/mundo"${mundo?' class="on" aria-current="page"':""}>Mundo entero</a></nav></header>
-  <div class="geog"><div class="qe-mapw"><canvas id="gcv" role="img" aria-label="Mapa"></canvas><div class="qe-zm"><button type="button" id="gzi" title="Acercar" aria-label="Acercar">+</button><button type="button" id="gzo" title="Alejar" aria-label="Alejar">−</button></div><div class="geoley" id="gley"></div></div><aside class="geop" id="gpan"></aside></div>
-  <div class="geot"><button type="button" id="gant" aria-label="Anterior" title="Anterior">${ic('<path d="M15 5l-7 7 7 7"/>')}</button><button type="button" id="gplay" aria-label="Reproducir" title="Reproducir">${PL}</button><button type="button" id="gsig" aria-label="Siguiente" title="Siguiente">${ic('<path d="M9 5l7 7-7 7"/>')}</button><b id="gfe"></b><div class="r"><input type="range" id="gran" min="0" max="${N-1}" step="1" aria-label="Fecha"></div></div></div>`;
+  /* la línea: un punto por mapa (o etapa), a la misma distancia; arriba, las edades (o las etapas) */
+  const pos=a=>`14px + (100% - 28px)*${(a/(N-1)).toFixed(4)}`.replace(/^(.*)$/,"calc($1)"),ETA=mundo?QAGES.map(g=>{const L=SN.map((s,a)=>a).filter(a=>qage(SN[a][1])===g);return[g[1],L[0],L[L.length-1]]}).filter(g=>g[1]!==undefined):C.pasos.map((p,a)=>[p.t,a,a]);
+  app.innerHTML=`<div class="tlstage geo gt"><header class="geohd"><h1>Países en el tiempo</h1><nav class="geosu" aria-label="Qué se ve"><a href="#mapa/paises"${mundo?' class="on" aria-current="page"':""}>El mundo</a>${GEO.casos.map(c=>`<a href="#mapa/paises/${c.id}"${c===C?' class="on" aria-current="page"':""}>${esc(c.t)}</a>`).join("")}</nav>${mapaSw(2)}</header>
+  <div class="geog"><div class="qe-mapw"><canvas id="gcv" role="img" aria-label="Mapa"></canvas><div class="qe-zm"><button type="button" id="gzi" title="Acercar" aria-label="Acercar">+</button><button type="button" id="gzo" title="Alejar" aria-label="Alejar">−</button></div><canvas id="gfu" aria-hidden="true"></canvas><div class="geoley" id="gley"></div></div><aside class="geop" id="gpan"></aside></div>
+  <div class="geot gtl"><div class="gtc"><button type="button" id="gant" aria-label="Anterior" title="Anterior">${ic('<path d="M15 5l-7 7 7 7"/>')}</button><button type="button" class="pl" id="gplay" aria-label="Reproducir" title="Reproducir">${PL}</button><button type="button" id="gsig" aria-label="Siguiente" title="Siguiente">${ic('<path d="M9 5l7 7-7 7"/>')}</button><b id="gfe"></b><label class="gtv"><span>Velocidad</span><select id="gvel"><option value="0">Lenta</option><option value="1">Normal</option><option value="2">Rápida</option></select></label></div>
+  <div class="gtr" id="gtr"><div class="gte">${ETA.map(([t,a,b],k)=>`<button type="button" data-i="${a}" title="${esc(t)}" style="left:${pos(a-(a?.5:0))};width:calc(${pos(b+(b<N-1?.5:0))} - ${pos(a-(a?.5:0))})"><span>${esc(t)}</span></button>`).join("")}</div><div class="gtm">${Array.from({length:N},(_,a)=>`<i style="left:${pos(a)}"></i>`).join("")}</div><div class="gtp" id="gtp"></div><input type="range" id="gran" min="0" max="${N-1}" step="1" aria-label="Fecha"><div class="gta" id="gta" aria-hidden="true"></div></div></div></div>`;
   document.body.classList.add("nofoot");
   const $=id=>document.getElementById(id),cv=$("gcv"),pan=$("gpan"),viva=()=>cv.isConnected;
   const DASH={doc:[],aprox:[9,6],disc:[2,6]},rgba=(h,a)=>{const n=parseInt(h.slice(1),16);return`rgba(${n>>16},${n>>8&255},${n&255},${a})`};
@@ -3726,12 +3747,24 @@ async function geopolitica(cual,arg){
       pan.querySelectorAll("[data-k]").forEach(b=>b.onclick=()=>{const k=b.dataset.k;GEOS.cap.has(k)?GEOS.cap.delete(k):GEOS.cap.add(k);if(sel&&!on(sel))sel=null;panel();M.draw();pan.querySelector(`[data-k="${k}"]`).focus()});
       pan.querySelectorAll("[data-e]").forEach(b=>b.onclick=()=>{const e=C.el.find(x=>x.id===b.dataset.e);sel=sel===e?null:e;const y=pan.scrollTop;panel();pan.scrollTop=y;pan.querySelector(`[data-e="${e.id}"]`).focus({preventScroll:true});
         if(sel&&e.g){const g=geo(e.g),X=[],Y=[];[g.a||[],...g.L,...g.P].forEach(r=>{for(let a=0;a<r.length;a+=2){X.push(r[a]);Y.push(r[a+1])}});const x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y),s=M.vista();if(x0<s[0]||x1>s[1]||y1>s[2]||y0<s[3]){const v=C.pasos[i].v;M.fit([Math.min(x0-1,v[0]),Math.max(x1+7,v[1]),Math.max(y1+1,v[2]),Math.min(y0-1,v[3])]);return}}M.draw()})};
-    ver=()=>{sel=null;panel();M.fit(C.pasos[i].v);history.replaceState(null,"",`#politica/atlas/${C.id}/${i+1}`)};
+    ver=()=>{sel=null;panel();M.fit(C.pasos[i].v);history.replaceState(null,"",`#mapa/paises/${C.id}/${i+1}`)};
     fecha=()=>`${esc(per(C.pasos[i].y))}<small>${esc(C.pasos[i].t)}</small>`;
     ley=()=>GEO.precision.filter(p=>p.k!=="desc").map(p=>`<span><i class="p-${p.k}"></i>${esc(p.n)}</span>`).join("");
   }else{ /* ---- el mundo, mapa a mapa ---- */
-    let F=null,G=null,sel=null,cmp=-1,pt=null,hist=null,tk=0;const nom=(e,y)=>{const o=qen(e,y);return o?o.n:null},val=(e,a)=>QE.byI[e].sm.includes(SN[a][0])||(GEO.mundo.mas[e]||[]).includes(SN[a][1]);
+    let F=null,G=null,sel=null,seg=null,cmp=-1,pt=null,hist=null,tk=0,nv=null,mal=0;const nom=(e,y)=>{const o=qen(e,y);return o?o.n:null},val=(e,a)=>QE.byI[e].sm.includes(SN[a][0])||(GEO.mundo.mas[e]||[]).includes(SN[a][1]);
     const prep=s=>{if(s.ok)return s;s.f.forEach(f=>{f.n=f.e===undefined?null:nom(f.e,s.y);const R=f.r.map(r=>[area(r),r]).sort((a,b)=>b[0]-a[0])[0];if(R){let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;const r=R[1];for(let a=0;a<r.length;a+=2){x0=Math.min(x0,r[a]);x1=Math.max(x1,r[a]);y0=Math.min(y0,r[a+1]);y1=Math.max(y1,r[a+1])}f.b=[x0,x1,y1,y0];f.m=R[0]}});s.ok=1;return s};
+    /* en qué mapas sale cada nombre, sin descargarlos */
+    const NOM=GEO.nom||(GEO.nom=(()=>{const m={};QE.e.forEach(e=>SN.forEach((s,a)=>{const n=val(e.i,a)&&nom(e.i,s[1]);if(n)(m[n]||(m[n]=new Set)).add(a)}));return m})());
+    const tramos=n=>{const R=[];[...NOM[n]||[]].sort((a,b)=>a-b).forEach(a=>{const u=R[R.length-1];u&&u[1]===a-1?u[1]=a:R.push([a,a])});return R},lapso=([a,b])=>per([SN[a][1],SN[b][1]]);
+    const ficha=(n,y)=>{const L=(GEO.ps[n]||[]).filter(f=>f[0]<=y);return L[L.length-1]};
+    /* quién ocupa el territorio r de un mapa en otro mapa s: se mira una rejilla de puntos y salen los que pasan del 10 % */
+    const quien=(r,b,s)=>{const q={},K=22;let t=0;for(let u=0;u<K;u++)for(let v=0;v<K;v++){const x=b[0]+(b[1]-b[0])*(u+.5)/K,y=b[3]+(b[2]-b[3])*(v+.5)/K;if(!r.reduce((d,g)=>d^(dentro(g,x,y)?1:0),0))continue;const f=en(s,x,y),n=f&&f.n||"";t++;q[n]=(q[n]||0)+1}
+      return Object.entries(q).filter(([,c])=>c>=t*.1).sort((a,b)=>!a[0]-!b[0]||b[1]-a[1]).slice(0,4).map(x=>x[0])};
+    const vecinos=async()=>{nv=null;const f=sel,t=f&&tramos(f.n).find(([a,b])=>a<=i&&i<=b);if(!t)return;const lee=async a=>prep(await qsnap(SN[a][0])),mira=async(borde,otro)=>{if(otro<0||otro>=N)return null;const g=(await lee(borde)).f.find(x=>x.n===f.n);return g&&g.b?{a:otro,L:quien(g.r,g.b,await lee(otro))}:null};
+      try{const[a,d]=await Promise.all([mira(t[0],t[0]-1),mira(t[1],t[1]+1)]);if(viva()&&sel===f){nv=[a,d];panel()}}catch(_){}};
+    /* lo que se sigue se busca primero por el mismo territorio y, si no, por su nombre */
+    const busca=s=>seg&&(s.f.find(f=>f.n&&f.e===seg.e)||s.f.find(f=>f.n===seg.n));
+    const marca=()=>{$("gtp").innerHTML=seg?tramos(sel?sel.n:seg.n).map(([a,b])=>`<i style="left:calc(${pos(a)} - 5px);right:calc(100% - (${pos(b)}) - 5px)"></i>`).join(""):""};
     const col=e=>`hsl(${e*137.5%360} 62% 62%)`,otros=e=>SN.map((s,a)=>a).filter(a=>a!==i&&val(e,a)&&nom(e,SN[a][1]));
     pinta=(ctx,toS,path,{W,H,dpr})=>{if(!F)return;const B=[],ve=f=>{if(!f.b)return 1;const[a,b]=toS(f.b[0],f.b[2]),[c,d]=toS(f.b[1],f.b[3]);return f.r.length>1||a<W&&c>0&&b<H&&d>0};ctx.lineJoin="round";
       F.f.forEach(f=>{if(f===sel||!ve(f))return;path(f.r);if(f.n){ctx.globalAlpha=sel?.13:.32;ctx.fillStyle=col(f.e);ctx.fill();ctx.globalAlpha=1}else{ctx.fillStyle="rgba(255,255,255,.05)";ctx.fill()}ctx.setLineDash([4,3]);ctx.lineWidth=.9;ctx.strokeStyle=f.n?"rgba(255,255,255,.7)":"rgba(255,255,255,.28)";ctx.stroke();ctx.setLineDash([])});
@@ -3741,34 +3774,51 @@ async function geopolitica(cual,arg){
       F.f.filter(f=>f.n&&f.b).sort((a,b)=>(b===sel)-(a===sel)||b.m-a.m).forEach(f=>{const[x0,y0]=toS(f.b[0],f.b[2]),[x1,y1]=toS(f.b[1],f.b[3]),fo=(f===sel?"700 16px":"600 13px")+" Outfit,sans-serif";ctx.font=fo;const w=ctx.measureText(f.n).width;if(f===sel||x1-x0>w*.8)caja(B,(x0+x1-w)/2,(y0+y1)/2+5,f.n,fo,"#fff",ctx)});
       if(pt){const[x,y]=toS(...pt);ctx.beginPath();ctx.arc(x,y,6,0,7);ctx.fillStyle="#fff";ctx.fill();ctx.lineWidth=2.5;ctx.strokeStyle="#0B121B";ctx.stroke()}};
     const en=(s,lon,lat)=>s.f.filter(f=>f.r.reduce((d,r)=>d^(dentro(r,lon,lat)?1:0),0)).sort((a,b)=>!!b.n-!!a.n||a.m-b.m)[0];
-    const elige=async f=>{sel=f&&f.n?f:null;G=null;cmp=-1;if(sel){const a=otros(sel.e).filter(a=>a<i);if(a.length)await compara(a[a.length-1])}};
+    const elige=async f=>{sel=f&&f.n?f:null;if(sel)seg={e:sel.e,n:sel.n};nv=null;marca();G=null;cmp=-1;if(sel){const a=otros(sel.e).filter(a=>a<i);if(a.length)await compara(a[a.length-1])}};
     const compara=async a=>{cmp=a;G=null;if(a>=0){const t=tk,g=prep(await qsnap(SN[a][0]).catch(()=>({f:[]})));if(t===tk&&cmp===a)G=g}};
-    toca=async(lon,lat)=>{if(!F)return;pt=[lon,lat];hist=null;await elige(en(F,lon,lat));if(viva()){panel();M.draw()}};
-    panel=()=>{if(!F){pan.innerHTML='<p>Cargando mapa…</p>';return}const y=SN[i][1],L=F.f.filter(f=>f.n).sort((a,b)=>a.n.localeCompare(b.n,"es")),sin=F.f.length-L.length;
-      const O=sel?otros(sel.e):[],doc=sel&&JGdoc(QE.byI[sel.e]);
-      pan.innerHTML=`<div class="f">${qyr(y)}</div><h2>${sel?esc(sel.n):"El mundo en esta fecha"}</h2>${sel?"":"<p>Toca un territorio para ver cómo cambió, o cualquier punto para saber quién lo dominó en cada fecha.</p>"}
-      <label>Territorio<select id="gter"><option value="">Elige un territorio</option>${L.map(f=>`<option value="${f.e}"${f===sel?" selected":""}>${esc(f.n)}</option>`).join("")}</select></label>
-      ${sel?(O.length?`<label>Comparar con<select id="gcmp"><option value="-1">Sin comparar</option>${O.map(a=>`<option value="${a}"${a===cmp?" selected":""}>${qyr(SN[a][1])}</option>`).join("")}</select></label><p class="n">La diferencia entre dos mapas orienta sobre lo ganado y lo perdido. Parte puede deberse a que la fuente trazó el límite de otra forma.</p>`:'<p class="n">Solo aparece en el mapa de esta fecha.</p>'):""}
-      ${doc?`<p><a href="#doc-${doc}">Leer su documento →</a></p>`:""}
+    toca=async(lon,lat)=>{if(!F)return;pt=[lon,lat];hist=null;mal=0;seg=null;await elige(en(F,lon,lat));if(viva()){panel();M.draw();vecinos()}};
+    panel=()=>{if(!F){pan.innerHTML='<p>Cargando mapa…</p>';return}const y=SN[i][1],sin=F.f.filter(f=>!f.n).length;
+      const O=sel?otros(sel.e):[],doc=sel&&JGdoc(qen(sel.e,y)),n=sel?sel.n:seg?seg.n:"",T=n?tramos(n):[],fi=n&&ficha(n,sel||!T.length?y:SN[T.reduce((m,t)=>t[0]<=i?t:m,T[0])[0]][1]),foco=document.activeElement&&document.activeElement.id,bot=(a,n,t)=>`<button type="button" data-a="${a}" data-n="${esc(n)}">${esc(t)}</button>`;
+      pan.innerHTML=`<label>Busca un país o un imperio<input id="gter" type="search" list="gtl" autocomplete="off" placeholder="Roma, China, España…"><datalist id="gtl">${Object.keys(NOM).sort((a,b)=>a.localeCompare(b,"es")).map(n=>`<option value="${esc(n)}">`).join("")}</datalist></label>${mal?'<p class="n" role="status">Ese nombre no sale en los mapas. Elige uno de la lista.</p>':""}
+      <div class="f">${qyr(y)}</div><h2>${n?esc(n):"El mundo en esta fecha"}</h2>${n?"":"<p>Pulsa un país para saber quién era, cuándo aparece y cuándo desaparece. Con el botón de reproducir ves cambiar el mapa solo.</p>"}
+      ${fi?`<p class="gfd">${esc(fi[1])}</p><p>${esc(fi[2])}</p>`:""}${doc?`<p><a href="#doc-${doc}">Leer su documento →</a></p>`:""}${n&&!sel?'<p class="gno">No sale en el mapa de esta fecha.</p>':""}
+      ${n?`<h3>Cuándo sale en los mapas</h3><div class="gtb">${T.map(t=>bot(i>=t[0]&&i<=t[1]?i:t[0],n,lapso(t)).replace("<button",i>=t[0]&&i<=t[1]?'<button class="on"':"<button")).join("")}</div><p class="n">Hay un mapa cada cierto número de años, así que no marcan el principio ni el final exactos.</p>`:""}
+      ${nv&&nv.some(v=>v&&v.L.length)?`<h3>Quién estaba antes y quién vino después</h3><dl class="geoq">${nv.map((v,k)=>v&&v.L.length?`<dt><span>${k?"Después":"Antes"}</span> · ${qyr(SN[v.a][1])}</dt><dd class="gtb">${v.L.map(x=>x?bot(v.a,x,x):'<span class="n">Sin nombre en la fuente</span>').join("")}</dd>`:"").join("")}</dl><p class="n">En su territorio, según el mapa anterior y el siguiente.</p>`:""}
+      ${n?'<p><button type="button" class="geob" id="gno">Dejar de seguirlo</button></p>':""}
+      ${O.length?`<label>Comparar con<select id="gcmp"><option value="-1">Sin comparar</option>${O.map(a=>`<option value="${a}"${a===cmp?" selected":""}>${qyr(SN[a][1])}</option>`).join("")}</select></label><p class="n">La diferencia entre dos mapas orienta sobre lo ganado y lo perdido. Parte puede deberse a que la fuente trazó el límite de otra forma.</p>`:""}
       ${pt?`<h3>El punto marcado</h3>${hist?`<dl class="geoq">${hist.map(h=>`<dt>${h[1]===h[2]?qyr(h[1]):`${qyr(h[1])} – ${qyr(h[2])}`}</dt><dd>${esc(h[0])}</dd>`).join("")}</dl><p class="n">Entre un mapa y el siguiente pudo haber cambios que aquí no se ven.</p>`:'<button type="button" class="geob" id="ghis">Quién lo dominó en cada fecha</button>'}`:""}
       <h3>Qué precisión tiene</h3><p class="n">Todas las fronteras de este mapa son aproximadas. El nombre indica el territorio, no que fuera un estado independiente.</p>${sin?`<p class="n"><b>${sin}</b> <span>territorios sin nombre: la fuente no los identifica con seguridad o su nombre no corresponde a esta fecha.</span></p>`:""}<p class="n">El relieve, los ríos, los lagos y las costas del mapa son los actuales.</p><p class="n">${esc(QE.fuente)}</p>`;
-      const t=$("gter"),c=$("gcmp"),h=$("ghis");
-      t.onchange=async()=>{const f=F.f.find(f=>f.n&&f.e===+t.value);pt=null;hist=null;await elige(f);if(!viva())return;if(sel)M.fit([sel.b[0]-4,sel.b[1]+4,sel.b[2]+3,sel.b[3]-3]);panel();M.draw();$("gter").focus()};
+      const t=$("gter"),c=$("gcmp"),h=$("ghis"),no=$("gno");
+      /* ir al mapa a con el país n elegido y a la vista */
+      const lleva=async(a,n)=>{para();pt=null;hist=null;mal=0;sel=null;seg={e:-1,n};if(a!==i){i=a;pone();await ver()}else{await elige(busca(F));if(!viva())return;panel();M.draw();vecinos()}if(!viva()||!sel||!sel.b)return;let v=[1e9,-1e9,-1e9,1e9];sel.r.filter(q=>area(q)>=sel.m*.1).forEach(q=>{for(let k=0;k<q.length;k+=2)v=[Math.min(v[0],q[k]),Math.max(v[1],q[k]),Math.max(v[2],q[k+1]),Math.min(v[3],q[k+1])]});const u=Math.max(6,(v[1]-v[0])*.3),w=Math.max(4,(v[2]-v[3])*.25);M.fit([v[0]-u,v[1]+u,v[2]+w,v[3]-w])};
+      t.onchange=()=>{const q=qnorm(t.value);if(!q)return;const L=Object.keys(NOM),n=L.find(n=>n===t.value)||L.find(n=>qnorm(n)===q)||L.find(n=>qnorm(n).includes(q))||(QE.e.find(e=>NOM[e.n]&&e.a.some(a=>qnorm(a)===q))||{}).n;if(!n){mal=1;panel();$("gter").focus();return}lleva(NOM[n].has(i)?i:Math.min(...NOM[n]),n)};
+      pan.querySelectorAll("[data-a]").forEach(b=>b.onclick=()=>lleva(+b.dataset.a,b.dataset.n));
+      if(no)no.onclick=()=>{seg=null;pt=null;hist=null;elige(null);panel();M.draw()};
+      if(foco&&/^g(ter|cmp)$/.test(foco)&&$(foco))$(foco).focus({preventScroll:true});
       if(c)c.onchange=async()=>{await compara(+c.value);if(viva()){leyenda();M.draw()}};
       if(h)h.onclick=async()=>{h.disabled=true;h.textContent="Cargando mapas…";const q=pt;try{const S=await Promise.all(SN.map(s=>qsnap(s[0])));if(!viva()||pt!==q)return;const R=[];S.forEach((s,a)=>{const f=en(prep(s),...q),n=f?f.n||"Sin identificar en la fuente":"Sin datos en la fuente",u=R[R.length-1];u&&u[0]===n?u[2]=SN[a][1]:R.push([n,SN[a][1],SN[a][1]])});hist=R;panel()}catch(_){h.disabled=false;h.textContent="No se pudo cargar. Reintentar"}};
       leyenda()};
-    ver=async pri=>{const t=++tk,e=sel?sel.e:null;F=null;G=null;sel=null;cmp=-1;if(pri){panel();M.fit([-25,80,62,-2])}const s=await qsnap(SN[i][0]).catch(()=>null);if(t!==tk||!viva())return;if(!s){delete QSNAP[SN[i][0]];pan.innerHTML='<p>No se pudo cargar el mapa.</p>';return}F=prep(s);if(e!==null)await elige(F.f.find(f=>f.e===e));if(t!==tk||!viva())return;panel();M.draw();history.replaceState(null,"","#politica/atlas/mundo/"+SN[i][1])};
-    fecha=()=>`${qyr(SN[i][1])}<small>Mapa aproximado</small>`;
+    ver=async pri=>{const t=++tk;if(pri){panel();M.fit([-25,80,62,-2])}const s=await qsnap(SN[i][0]).catch(()=>null);if(t!==tk||!viva())return;if(!s){delete QSNAP[SN[i][0]];F=null;sel=null;pan.innerHTML='<p>No se pudo cargar el mapa.</p>';M.draw();return}prep(s);if(!pri)funde();F=s;await elige(busca(F));if(t!==tk||!viva())return;panel();M.draw();if(!GEOS.play)vecinos();history.replaceState(null,"","#mapa/paises/"+SN[i][1])};
+    fecha=()=>`${qyr(SN[i][1])}<small>${esc(qage(SN[i][1])[1])}</small>`;
     ley=()=>sel&&G?'<span><i class="c" style="background:#F5C451"></i>Conservado</span><span><i class="c" style="background:#4FD29B"></i>Ganado</span><span><i class="c" style="background:#F0613E"></i>Perdido</span>':'<span><i class="p-aprox"></i>Frontera aproximada</span>';
   }
   const leyenda=()=>{$("gley").innerHTML=ley()};
   let TS=null;const M=qMap(cv,{pinta:(c,t,p,d)=>{TS=t;pinta(c,t,p,d)},toca:(a,b,x,y)=>toca(a,b,x,y,TS)});
-  const ran=$("gran"),pone=()=>{ran.value=i;$("gfe").innerHTML=fecha();ran.setAttribute("aria-valuetext",$("gfe").textContent);$("gant").disabled=i===0;$("gsig").disabled=i===N-1;leyenda()};
-  const para=()=>{clearInterval(GEOS.play);GEOS.play=0;$("gplay").innerHTML=PL;$("gplay").title="Reproducir";$("gplay").setAttribute("aria-label","Reproducir")};
-  const ir=a=>{if(a<0||a>=N||a===i)return;i=a;pone();ver()};
+  const ran=$("gran"),pone=()=>{ran.value=i;$("gfe").innerHTML=fecha();ran.setAttribute("aria-valuetext",$("gfe").textContent);$("gtr").querySelectorAll(".gte button").forEach((b,k)=>b.classList.toggle("on",i>=ETA[k][1]&&i<=ETA[k][2]));$("gant").disabled=i===0;$("gsig").disabled=i===N-1;leyenda()};
+  /* el mapa anterior se queda encima y se desvanece: es un efecto, no una frontera intermedia */
+  const fu=$("gfu"),quieto=matchMedia("(prefers-reduced-motion:reduce)"),corta=()=>{fu.style.transition="none";fu.style.opacity=0},funde=()=>{if(quieto.matches||!cv.width)return;fu.width=cv.width;fu.height=cv.height;fu.getContext("2d").drawImage(cv,0,0);fu.style.transition="none";fu.style.opacity=1;fu.getBoundingClientRect();requestAnimationFrame(()=>{fu.style.transition="";fu.style.opacity=0})};
+  ["pointerdown","wheel"].forEach(t=>cv.addEventListener(t,corta,{passive:true}));
+  /* años bajo la línea: los que quepan, primero los de los extremos, el elegido y los más redondos */
+  const rotula=()=>{const g=$("gta"),W=g?g.clientWidth:0;if(!W)return;$("gtr").querySelectorAll(".gte button").forEach(b=>{const t=b.firstChild;t.classList.toggle("no",t.offsetWidth>b.clientWidth-6)});const x=a=>14+(W-28)*a/(N-1),y=a=>mundo?SN[a][1]:C.pasos[a].y[0],P=[0,N-1,...[...Array(N).keys()].sort((a,b)=>(y(b)%500===0)-(y(a)%500===0)||(y(b)%100===0)-(y(a)%100===0)||a-b)],L=[];
+    P.forEach(a=>{const t=qyr(y(a)),w=t.length*6.6+10,c=Math.max(w/2,Math.min(W-w/2,x(a)));if(!L.some(q=>q.a===a||Math.abs(q.c-c)<(q.w+w)/2))L.push({a,t,w,c})});
+    g.innerHTML=L.map(q=>`<span style="left:${q.c}px">${q.t}</span>`).join("")};
+  new ResizeObserver(rotula).observe($("gtr"));
+  const para=()=>{clearTimeout(GEOS.play);GEOS.play=0;$("gplay").innerHTML=PL;$("gplay").title="Reproducir";$("gplay").setAttribute("aria-label","Reproducir")};
+  const ir=a=>{if(a<0||a>=N||a===i)return;i=a;pone();return ver()};
   ran.oninput=()=>{para();ir(+ran.value)};$("gant").onclick=()=>{para();ir(i-1)};$("gsig").onclick=()=>{para();ir(i+1)};
-  $("gplay").onclick=()=>{if(GEOS.play){para();return}if(i===N-1)ir(0);$("gplay").innerHTML=PA;$("gplay").title="Pausa";$("gplay").setAttribute("aria-label","Pausa");GEOS.play=setInterval(()=>{if(!viva()){clearInterval(GEOS.play);return}if(i>=N-1){para();return}ir(i+1)},mundo?1800:4500)};
-  $("gzi").onclick=()=>M.zoomAt(1.6);$("gzo").onclick=()=>M.zoomAt(1/1.6);
+  $("gplay").onclick=async()=>{if(GEOS.play){para();return}if(i===N-1)await ir(0);$("gplay").innerHTML=PA;$("gplay").title="Pausa";$("gplay").setAttribute("aria-label","Pausa");const paso=()=>{const t=GEOS.play=setTimeout(async()=>{if(!viva())return;if(i>=N-1){para();return}await ir(i+1);if(GEOS.play===t&&viva())i>=N-1?para():paso()},(mundo?[3200,1800,900]:[7000,4500,2500])[GEOS.vel]);if(mundo)[1,2,3].forEach(k=>{const s=SN[i+k];if(s)qsnap(s[0]).catch(()=>{delete QSNAP[s[0]]})})};paso()};
+  $("gvel").value=GEOS.vel;$("gvel").onchange=e=>{GEOS.vel=+e.target.value};$("gtr").querySelectorAll("button").forEach(b=>b.onclick=()=>{para();ir(+b.dataset.i)});
+  $("gzi").onclick=()=>{corta();M.zoomAt(1.6)};$("gzo").onclick=()=>{corta();M.zoomAt(1/1.6)};
   pone();ver(1);
 }
 /* Página Enciclopedias: un cuadro por cada una de ENCD. */
@@ -3779,7 +3829,7 @@ async function enciclopedias(){
 }
 /* Página Explorar: un cuadro por servicio. Sin h = «Próximamente». Inmersiones («fun») solo la abre, de momento, el fundador. */
 const EXPL=[
- {t:"Mapa histórico",h:"#mapa",c:"#0B9A9A",im:"cie-geografia",x:"Civilizaciones, personajes, batallas y lugares de cada época, en su sitio."},
+ {t:"Mapa histórico",h:"#mapa",c:"#0B9A9A",im:"cie-geografia",x:"Qué pasó y dónde: civilizaciones, batallas, lugares y cómo cambiaron los países."},
  {t:"Línea del tiempo",h:"#linea",c:"#C4246F",im:"gr-saber-y-medir",x:"Qué pasaba a la vez en cada parte del mundo, siglo a siglo."},
  {t:"Árboles genealógicos",h:"#arboles",c:"#6A35D6",im:"rel-creencias",x:"Familias y dinastías: quién era hijo de quién, con quién se casó y quién gobernó."},
  {t:"Museo virtual",c:"#12905A",im:"soc-arte",x:"Objetos y obras de arte de cada civilización."},
@@ -3795,7 +3845,7 @@ function route(){
   app.classList.toggle("wide",h.startsWith("epoca-"));
   if(h.startsWith("epoca-"))epoch(parseInt(h.slice(6),10)-1);
   else if(h.startsWith("doc-"))doc(h.slice(4));
-  else if(h==="biblioteca"){location.replace("#epocas");return}else if(h.startsWith("buscar"))buscar(decodeURIComponent(h.slice(7)));else if(h==="mapa/batallas"||h.startsWith("mapa/batallas/"))batallas(h.split("/")[2]);else if(h==="mapa"||h.startsWith("mapa/")){const q=h.split("/");mapa(q[1],q[2]!==undefined?parseInt(q[2],10):null)}else if(h==="linea"||h.startsWith("linea/"))linea(h.split("/")[1]);else if(h==="arboles"||h.startsWith("arboles/"))arboles(h.split("/")[1]);else if(h==="enciclopedias")enciclopedias();else if(h==="explorar")explorar();else if(h==="politica/atlas"||h.startsWith("politica/atlas/"))geopolitica(h.split("/")[2],h.split("/")[3]);else if(Object.hasOwn(ENCD,h.split("/")[0]))enciclopedia(h.split("/")[0],h.split("/")[1]);else if(h==="juegos"||h.startsWith("juegos/"))juegos(h.split("/")[1],h.split("/")[2]);
+  else if(h==="biblioteca"){location.replace("#epocas");return}else if(h.startsWith("buscar"))buscar(decodeURIComponent(h.slice(7)));else if(h==="mapa/batallas"||h.startsWith("mapa/batallas/"))batallas(h.split("/")[2]);else if(h==="mapa/paises"||h.startsWith("mapa/paises/"))geopolitica(h.split("/")[2],h.split("/")[3]);else if(h==="mapa"||h.startsWith("mapa/")){const q=h.split("/");mapa(q[1],q[2]!==undefined?parseInt(q[2],10):null)}else if(h==="linea"||h.startsWith("linea/"))linea(h.split("/")[1]);else if(h==="arboles"||h.startsWith("arboles/"))arboles(h.split("/")[1]);else if(h==="enciclopedias")enciclopedias();else if(h==="explorar")explorar();else if(h==="politica/atlas"||h.startsWith("politica/atlas/")){location.replace("#mapa/paises"+h.slice(14).replace("/mundo",""));return}else if(Object.hasOwn(ENCD,h.split("/")[0]))enciclopedia(h.split("/")[0],h.split("/")[1]);else if(h==="juegos"||h.startsWith("juegos/"))juegos(h.split("/")[1],h.split("/")[2]);
   else if(h==="viajes"||h.startsWith("viaje/")){if(window.viajeRoute)viajeRoute(h,{app,esc,D,byId})}
   else if(h==="lotuyo"||h.startsWith("lotuyo/"))LoTuyo.pagina(h,{app,esc,byId,CATS,D});
   else if(h==="favoritos")favoritos();else if(h==="azar"){const P=PUB();location.replace("#doc-"+P[Math.floor(Math.random()*P.length)].id);return}

@@ -1,0 +1,321 @@
+# nombre en el mapa | fechas | quién era. «nombre@año» vale desde ese año: sirve para nombres que se repiten en épocas distintas.
+# Las fechas son las históricas, no las de los mapas. Después de editar: python3 herramientas/paises/construir.py
+Sumer|c. 4000 – 2004 a. C.|Ciudades-estado del sur de Mesopotamia, como Uruk, Ur o Lagash. Allí aparecieron las primeras grandes ciudades y la escritura cuneiforme.
+Civilización del valle del Indo|c. 2600 – 1900 a. C. en su apogeo|Civilización de ciudades planificadas, como Harappa y Mohenjo-Daro, en los actuales Pakistán e India. Su escritura sigue sin descifrar.
+Elam|c. 3200 – 539 a. C.|Gran vecino y rival oriental de Mesopotamia, con capital en Susa y Anshan, en el suroeste del actual Irán.
+Egipto|c. 3100 – 30 a. C.|El Egipto de los faraones, unido en torno al Nilo desde finales del cuarto milenio antes de Cristo.
+Egipto@1700|1805 – hoy|Mehmet Alí gobernó Egipto casi como un estado propio desde 1805, aún bajo soberanía otomana. Lo ocupó el Reino Unido en 1882 y fue reconocido como independiente en 1922.
+Canaán|c. 2000 – 1150 a. C.|Región de ciudades-estado entre el Mediterráneo y el Jordán, disputada por Egipto y los reinos del norte de Siria.
+Imperio hitita|c. 1650 – 1180 a. C.|Potencia de Anatolia con capital en Hattusa. Se enfrentó a Egipto en Qadesh y firmó con él uno de los tratados de paz más antiguos que se conservan.
+Asiria|c. 2000 – 609 a. C.|Reino del norte de Mesopotamia nacido en la ciudad de Assur. En los siglos VIII y VII a. C. fue el mayor imperio de Oriente Próximo.
+Babilonia|c. 1894 – 539 a. C.|Reino del sur de Mesopotamia, famoso por Hammurabi y Nabucodonosor II. Lo conquistó Ciro el Grande.
+Civilización olmeca|c. 1600 – 400 a. C.|Primera gran civilización de Mesoamérica, en la costa del golfo de México. Es conocida por sus cabezas colosales de piedra.
+Reino de Israel|c. 930 – 720 a. C.|Reino hebreo del norte, con capital en Samaria desde el siglo IX a. C. Lo conquistó Asiria. La extensión de una monarquía unida anterior es discutida.
+Dinastía Zhou|c. 1046 – 256 a. C.|Dinastía más larga de la historia china. Su poder real se fue repartiendo entre señores cada vez más independientes.
+Reino de Kush|c. 1070 a. C. – 350|Reino nubio del Nilo Medio, al sur de Egipto. En los siglos VIII y VII a. C. sus reyes gobernaron también Egipto.
+Polis griegas|c. 800 – 338 a. C. en su apogeo|No eran un solo país, sino cientos de ciudades-estado, como Atenas, Esparta o Corinto, con lengua y dioses comunes.
+Imperio aqueménida|c. 550 – 330 a. C.|Primer Imperio persa, fundado por Ciro el Grande. Llegó del Egeo al Indo y lo conquistó Alejandro Magno.
+Cartago|siglo IX a. C. – 146 a. C.|Ciudad de origen fenicio en la actual Túnez. Dominó el comercio del Mediterráneo occidental hasta que Roma la destruyó tras tres guerras.
+República romana|509 – 27 a. C.|Roma gobernada por magistrados elegidos y un Senado. Pasó de ser una ciudad a dominar el Mediterráneo.
+Celtas|c. 800 a. C. – siglo I|Pueblos emparentados por su lengua y su cultura, repartidos por gran parte de Europa. Nunca formaron un solo estado.
+Escitas|c. 800 a. C. – siglo III|Pueblos jinetes de las estepas al norte del mar Negro y de Asia Central, célebres por su caballería y su orfebrería de oro.
+Imperio de Alejandro Magno|336 – 323 a. C.|Conquistas del rey de Macedonia, de Grecia al Indo. A su muerte se lo repartieron sus generales.
+Armenia|331 a. C. – 428|Reino del Cáucaso sur, disputado durante siglos por Roma y los imperios persas. A comienzos del siglo IV adoptó el cristianismo.
+Armenia@600|siglos VII – XI|Tierras armenias bajo dominio bizantino y árabe. De 885 a 1045 hubo de nuevo un reino propio, el de los Bagrátidas.
+Armenia@1900|1918 – hoy|Independiente de 1918 a 1920, república soviética después y de nuevo independiente desde 1991.
+Imperio Maurya|c. 322 – 185 a. C.|Primer imperio que reunió casi toda la India. Su rey Ashoka impulsó el budismo.
+Egipto ptolemaico|305 – 30 a. C.|Reino fundado por Ptolomeo, general de Alejandro, con capital en Alejandría. Terminó con Cleopatra VII.
+Imperio seléucida|312 – 63 a. C.|Reino fundado por Seleuco, general de Alejandro. Llegó a extenderse de Anatolia a Asia Central y se fue reduciendo a Siria.
+Xiongnu|209 a. C. – siglo I|Confederación de pueblos nómadas de la estepa mongola, gran rival de la China de los Han.
+Imperio Han|206 a. C. – 220|Dinastía que consolidó el Imperio chino y abrió las rutas de la seda. Dio nombre a la etnia mayoritaria de China.
+Imperio parto|247 a. C. – 224|Imperio iranio de la dinastía arsácida, rival de Roma en Oriente.
+Imperio romano|27 a. C. – 395 unido|Roma gobernada por emperadores desde Augusto. Rodeó todo el Mediterráneo y quedó dividida en dos mitades en 395.
+Reino de Aksum|c. 100 – 940|Reino comercial del mar Rojo, en las actuales Etiopía y Eritrea. Se hizo cristiano en el siglo IV.
+Imperio Gupta|c. 320 – 550|Imperio del norte de la India, época de gran desarrollo de las matemáticas, la literatura y el arte.
+Imperio de Ghana|c. 300 – 1200|Reino de África occidental enriquecido con el comercio del oro y la sal. Estaba entre las actuales Mauritania y Mali, no en la Ghana de hoy.
+Imperio romano de Occidente|395 – 476|Mitad occidental del Imperio romano. Se deshizo entre crisis internas y reinos germánicos.
+Imperio huno|c. 370 – 469|Confederación de jinetes de las estepas que presionó a los dos imperios romanos. Su rey más conocido fue Atila.
+Francos|siglos III – V|Pueblos germánicos asentados junto al Rin. Clodoveo los unió en un reino hacia el año 500.
+Ostrogodos|493 – 553 en Italia|Pueblo godo que fundó con Teodorico un reino en Italia. Lo conquistó el emperador Justiniano.
+Visigodos|418 – 711|Pueblo godo asentado en el sur de la Galia y luego en Hispania, con capital en Toledo.
+Reino visigodo|418 – 711|Reino germánico de Hispania, con capital en Toledo. Terminó con la conquista musulmana.
+Imperio romano de Oriente|395 – 1453|Mitad oriental del Imperio romano, con capital en Constantinopla. Los historiadores lo llaman también Imperio bizantino.
+Imperio bizantino|395 – 1453|Continuación del Imperio romano en Oriente, con capital en Constantinopla. La tomaron los otomanos en 1453.
+Persia|224 – 651|Imperio persa de la dinastía sasánida, gran rival de Roma y de Bizancio.
+Persia@1700|1501 – hoy|Nombre que se daba en Occidente al actual Irán. En el siglo XIX lo gobernó la dinastía Kayar y desde 1925 la Pahlavi.
+Reino vándalo|439 – 534|Reino germánico en el norte de África, con capital en Cartago. Saqueó Roma en 455 y lo conquistó Bizancio.
+Anglosajones|siglos V – XI|Pueblos germánicos que se asentaron en Gran Bretaña y formaron varios reinos, unidos en Inglaterra en el siglo X.
+Imperio sasánida|224 – 651|Último gran imperio persa antes del islam, rival de Roma y de Bizancio.
+Dinastía Sui|581 – 618|Dinastía breve que volvió a unir China y construyó gran parte del Gran Canal.
+Reino franco|481 – 843|Reino fundado por Clodoveo. Con Carlomagno se convirtió en imperio.
+Califato omeya|661 – 750|Califato con capital en Damasco, uno de los mayores imperios de la historia: llegó de Hispania al Indo.
+Imperio carolingio|800 – 888|Imperio de Carlomagno y sus herederos. Su reparto de 843 está en el origen de Francia y Alemania.
+Califato abasí|750 – 1258|Califato que fundó Bagdad y la hizo un gran centro del saber. Los mongoles tomaron la ciudad en 1258.
+Reino de Asturias|718 – 910|Reino cristiano del norte de la península ibérica. Al trasladar la capital a León pasó a llamarse Reino de León.
+Emirato de Córdoba|756 – 929|Estado andalusí fundado por el omeya Abderramán I, independiente del califa de Bagdad.
+Dinastía Tang|618 – 907|Época de gran esplendor de China, con capital en Chang’an, una de las ciudades más pobladas del mundo.
+Estados Pontificios|756 – 1870|Territorios del centro de Italia gobernados por el papa. Italia los incorporó en 1870.
+Japón|desde los siglos III – VII|El estado japonés se formó en torno a la corte de Yamato y adoptó leyes e instituciones inspiradas en China.
+Japón@1400|1336 – 1868|Japón tenía emperador, pero gobernaban los sogunes, jefes militares. Hubo largas guerras civiles en los siglos XV y XVI.
+Japón@1900|1947 – hoy|Japón desde la Constitución de 1947, una monarquía parlamentaria.
+Francia Oriental|843 – 962|Parte oriental del Imperio carolingio, origen del Sacro Imperio y de Alemania.
+Francia Occidental|843 – 987|Parte occidental del Imperio carolingio, origen del Reino de Francia.
+Reino de Noruega|872 – 1397 como reino propio|Reino nórdico que la tradición atribuye a Harald I. Desde 1397 compartió rey con Dinamarca.
+Imperio tolteca|c. 900 – 1150|Estado del centro de México con capital en Tula. Los aztecas lo consideraban su gran antecesor.
+Rus de Kiev|c. 882 – 1240|Federación de principados eslavos con centro en Kiev. Se hizo cristiana en 988 y la deshizo la invasión mongola.
+Imperio jemer|802 – 1431|Imperio del sudeste asiático con capital en Angkor, famoso por sus templos y sus obras de riego.
+Serbia|siglos VIII – XV|Principado y después reino medieval de los Balcanes. En el siglo XIV fue un imperio con Esteban Dušan.
+Serbia@1800|1878 – hoy|Reconocida como independiente en 1878. Entre 1918 y 2006 formó parte de Yugoslavia y de sus sucesores.
+Califato de Córdoba|929 – 1031|Época de mayor poder de al-Ándalus, desde que Abderramán III se proclamó califa. Se dividió en taifas.
+Califato fatimí|909 – 1171|Califato chií nacido en el norte de África. Fundó El Cairo y lo terminó Saladino.
+Reino de León|910 – 1230|Reino cristiano heredero del de Asturias. Se unió definitivamente a Castilla con Fernando III.
+Reino de Francia|987 – 1792|Reino de la dinastía Capeto y sus ramas, heredero de la parte occidental del Imperio carolingio.
+Dinastía Song|960 – 1279|Época de gran desarrollo económico y técnico de China. Perdió el norte en 1127 y los mongoles conquistaron el resto.
+Reino de Navarra|824 – 1620|Reino pirenaico nacido en Pamplona. Castilla conquistó la mayor parte en 1512 y el resto se unió a Francia en 1620.
+Reino de Escocia|843 – 1707|Reino del norte de Gran Bretaña. Compartió rey con Inglaterra desde 1603 y se unió a ella en 1707.
+Sacro Imperio Romano Germánico|962 – 1806|Conjunto de cientos de principados, ciudades y obispados del centro de Europa bajo un emperador elegido. Lo disolvió Francisco II ante la presión de Napoleón.
+República de Venecia|697 – 1797|República de mercaderes gobernada por un dux, gran potencia naval del Mediterráneo oriental. Las fechas de origen son tradicionales.
+Madagascar|siglos IX – XIX|Isla poblada por gentes llegadas del sudeste asiático y de África. Tuvo varios reinos, unidos en su mayor parte en el siglo XIX.
+Madagascar@1850|1897 – hoy|Colonia francesa desde finales del siglo XIX e independiente desde 1960.
+Tíbet|siglo VII – siglo XVIII|Unido como imperio en el siglo VII. Después se dividió en varios poderes, y desde el siglo XVII gobernaron los dalái lamas.
+Tíbet@1900|1912 – 1951|Se gobernó por su cuenta tras la caída de la dinastía Qing, aunque China no lo reconoció. En 1951 quedó bajo la República Popular China.
+Yemen|siglos IX – XVI|Sur de la península arábiga, gobernado por imanes zaidíes y por varias dinastías, a menudo a la vez.
+Yemen@1700|1635 – hoy|Estado de los imanes zaidíes en el norte, con periodos de dominio otomano. El norte y el sur se unieron en 1990.
+Suecia|siglo XII – 1397|Reino medieval nórdico, formado al unirse suecos y gautas. En 1397 entró en la Unión de Kalmar.
+Suecia@1450|1523 – hoy|Dejó definitivamente la Unión de Kalmar con Gustavo Vasa. En el siglo XVII fue la gran potencia del Báltico.
+Polonia|966 – 1385|Estado de la dinastía Piast, cristiano desde 966. En 1385 pactó su unión con Lituania.
+Polonia@1700|hasta 1795|Parte de la República de las Dos Naciones. Rusia, Prusia y Austria se la repartieron en 1772, 1793 y 1795.
+Polonia@1900|1918 – hoy|Recuperó la independencia en 1918. Alemania y la Unión Soviética la invadieron en 1939, y tras la guerra cambió de fronteras.
+Reino de Inglaterra|927 – 1707|Reino unido por Athelstan en 927 y conquistado por los normandos en 1066. Se unió a Escocia en 1707.
+Corea|918 – 1392|Reino de Goryeo, que unió la península y del que viene el nombre de Corea.
+Corea@1400|1392 – 1910|Reino de Joseon, gobernado por una sola dinastía durante cinco siglos. Japón se lo anexionó en 1910.
+Croacia|925 – 1102|Reino medieval de los Balcanes. Desde 1102 compartió rey con Hungría.
+Croacia@1900|1991 – hoy|Se independizó de Yugoslavia en 1991.
+Imperio almorávide|c. 1050 – 1147|Imperio bereber con capital en Marrakech. Dominó el Magreb occidental y al-Ándalus.
+Imperio selyúcida|1037 – 1194|Imperio de origen turco que dominó Irán, Mesopotamia y gran parte de Anatolia.
+Reino de Aragón|1035 – 1707|Reino pirenaico unido al condado de Barcelona en 1137. Su Corona se extendió por el Mediterráneo.
+Reino de Castilla|1065 – siglo XVIII|Nacido de un condado de León. Su Corona unió ambos reinos en 1230 y conquistó Granada en 1492.
+Dinamarca|siglo X – 1397|Reino nórdico medieval. Desde 1397 encabezó la Unión de Kalmar.
+Dinamarca@1700|siglo X – hoy|Una de las monarquías más antiguas de Europa. Perdió Noruega en 1814 y los ducados de Schleswig y Holstein en 1864.
+Noruega|872 – 1397|Reino nórdico medieval. Desde 1397 compartió rey con Dinamarca.
+Noruega@1900|1905 – hoy|Se separó de Suecia en 1905.
+Hungría|1000 – 1526|Reino cristiano fundado por Esteban I. Los otomanos lo derrotaron en Mohács en 1526.
+Reino de Hungría|1000 – 1526|Reino cristiano fundado por Esteban I. Los otomanos lo derrotaron en Mohács en 1526 y quedó dividido.
+Hungría@1900|1918 – hoy|Estado separado de Austria en 1918. En 1920, el Tratado de Trianón le quitó unos dos tercios de su territorio.
+Califato almohade|1121 – 1269|Imperio bereber que sustituyó a los almorávides. Su derrota en las Navas de Tolosa, en 1212, abrió su declive en la península ibérica.
+Imperio mongol|1206 – 1368|Fundado por Gengis Kan. Fue el mayor imperio de tierras continuas de la historia y acabó dividido en cuatro kanatos.
+Sultanato de Delhi|1206 – 1526|Estado musulmán del norte de la India, gobernado por cinco dinastías. Lo conquistó Babur, fundador del Imperio mogol.
+Portugal|1143 – hoy|Reino reconocido en 1143. Creó uno de los primeros imperios marítimos europeos y es república desde 1910.
+Nepal|siglo XIII – siglo XVIII|Valle de Katmandú bajo la dinastía Malla, dividido después en tres reinos.
+Nepal@1750|1768 – hoy|Unido por el rey Prithvi Narayan Shah en 1768. Es república desde 2008.
+Imperio Yuan|1271 – 1368|Dinastía mongola fundada por Kublai Kan, la primera extranjera que gobernó toda China.
+Iljanato|1256 – 1335|Kanato mongol de Irán y Mesopotamia, fundado por Hulagu, nieto de Gengis Kan.
+Shogunato Kamakura|1185 – 1333|Primer gobierno de los sogunes en Japón. Rechazó dos invasiones mongolas.
+Reino nazarí de Granada|1238 – 1492|Último estado musulmán de la península ibérica. Construyó la Alhambra y cayó ante los Reyes Católicos.
+Kanato de Chagatai|1227 – 1687|Kanato mongol de Asia Central, que tomó el nombre del segundo hijo de Gengis Kan.
+Sultanato mameluco|1250 – 1517|Gobierno de soldados de origen esclavo en Egipto y Siria. Detuvo a los mongoles en Ain Yalut y lo conquistaron los otomanos.
+Orden Teutónica|c. 1230 – 1525 en Prusia|Orden militar nacida en las cruzadas que formó un estado propio a orillas del Báltico.
+Francia|987 – hoy|Reino hasta 1792. Desde la Revolución alternó repúblicas, imperios y monarquías, y es república sin interrupción desde 1944.
+Etiopía|1270 – 1936|Imperio cristiano de la dinastía salomónica. Derrotó a Italia en Adua en 1896.
+Etiopía@1937|1941 – hoy|Recuperó la independencia en 1941, tras la ocupación italiana. El imperio terminó en 1974.
+Mali|c. 1235 – 1670|Imperio de África occidental fundado por Sundiata Keita. Fue célebre por su oro y por la ciudad de Tombuctú.
+Mali@1900|1960 – hoy|Antiguo Sudán Francés, independiente desde 1960. Tomó el nombre del imperio medieval.
+Reino de Sicilia|1130 – 1816|Reino fundado por los normandos. Después fue de los Hohenstaufen, de Aragón y de España.
+Horda de Oro|c. 1242 – 1502|Kanato mongol que dominó las estepas rusas y cobró tributo a los principados de la Rus.
+Lituania|siglo XIII – 1385|Gran ducado del Báltico, el último estado pagano de Europa. En 1385 pactó su unión con Polonia.
+Lituania@1900|1918 – hoy|Independiente en 1918, anexionada por la Unión Soviética en 1940 y de nuevo independiente desde 1990.
+Marruecos|1244 – 1465|Estado de los benimerines, con capital en Fez.
+Marruecos@1600|1666 – hoy|Reino de la dinastía alauí. Estuvo bajo protectorado de Francia y España entre 1912 y 1956.
+Gran Ducado de Moscú|1263 – 1547|Principado que reunió las tierras rusas y dejó de pagar tributo a la Horda de Oro. En 1547 se convirtió en zarato.
+Imperio timúrida|1370 – 1507|Imperio de Tamerlán, con capital en Samarcanda y después en Herat.
+Polonia-Lituania|1385 – 1569|Unión de Polonia y Lituania bajo los mismos reyes, la dinastía Jagellón. En 1569 se convirtió en un solo estado.
+República de las Dos Naciones|1569 – 1795|Estado de Polonia y Lituania con rey elegido por la nobleza. Sus vecinos se lo repartieron por completo en 1795.
+Imperio otomano|c. 1299 – 1922|Nacido en Anatolia, tomó Constantinopla en 1453 y dominó los Balcanes, Oriente Próximo y el norte de África. Desapareció tras la Primera Guerra Mundial.
+Unión de Kalmar|1397 – 1523|Unión de Dinamarca, Noruega y Suecia bajo un mismo rey.
+Imperio azteca|1428 – 1521|Alianza de Tenochtitlan, Texcoco y Tlacopan que dominó el centro de México. La conquistaron Hernán Cortés y sus aliados indígenas.
+Imperio songhai|c. 1464 – 1591|Mayor imperio de África occidental en su época, con capital en Gao. Lo derrotó un ejército marroquí.
+Dinastía Ming|1368 – 1644|Dinastía china que expulsó a los mongoles, hizo de Pekín su capital y levantó gran parte de la Gran Muralla que hoy se ve.
+Lan Xang|1353 – 1707|Reino del Mekong, antecesor del actual Laos. Se dividió en tres.
+Confederación Suiza|1291 – 1798|Alianza de cantones de los Alpes, reconocida como independiente del Sacro Imperio en 1648.
+Congo|c. 1390 – 1914|Reino de África central en la desembocadura del río Congo. Sus reyes se hicieron cristianos en 1491 y quedó sometido a Portugal en el siglo XIX.
+Congo@1930|1960 – hoy|República del Congo, con capital en Brazzaville. Fue colonia francesa hasta 1960.
+Camboya|1431 – 1863|Reino heredero del Imperio jemer, presionado por Siam y Vietnam. En 1863 quedó bajo protectorado francés.
+Camboya@1900|1953 – hoy|Reino independiente de Francia desde 1953. Entre 1975 y 1979 sufrió la dictadura de los jemeres rojos.
+Imperio inca|c. 1438 – 1533|Mayor imperio de la América precolombina, con capital en Cuzco. Lo conquistó Francisco Pizarro.
+Nueva España|1535 – 1821|Virreinato español en América del Norte y Central, con capital en la Ciudad de México.
+Virreinato de Nueva España|1535 – 1821|Virreinato español con capital en la Ciudad de México. Abarcaba gran parte de América del Norte y Central, y de él dependía Filipinas.
+Japón (período Sengoku)|1467 – c. 1600|Más de un siglo de guerras entre señores japoneses. Acabó con la unificación iniciada por Oda Nobunaga.
+Reino de Nápoles|1282 – 1816|Reino del sur de Italia, separado del de Sicilia. Perteneció a España entre 1504 y 1707.
+Imperio mogol|1526 – 1857|Imperio musulmán de la India, fundado por Babur. En tiempos de Shah Jahan se construyó el Taj Mahal.
+Imperio safávida|1501 – 1736|Dinastía persa que hizo del islam chií la religión oficial de Irán. Su capital más famosa fue Isfahán.
+Zarato ruso|1547 – 1721|Rusia desde que Iván IV se coronó zar hasta que Pedro el Grande la convirtió en imperio. En esa época conquistó Siberia.
+Prusia|1525 – 1918|Ducado y, desde 1701, reino. Unificó Alemania en 1871.
+España|1479 – hoy|Unión de las Coronas de Castilla y Aragón. Creó uno de los mayores imperios de la historia, que perdió casi por completo en el siglo XIX.
+Senegal|siglos XIV – XIX|Costa y valle del río Senegal, con varios reinos, como los wólof, y factorías europeas.
+Senegal@1900|1960 – hoy|Colonia francesa hasta 1960, año de su independencia.
+República de las Siete Provincias Unidas|1581 – 1795|República de los Países Bajos, independizada de la monarquía española. En el siglo XVII fue una gran potencia comercial y naval.
+Virreinato del Perú|1542 – 1824|Virreinato español con capital en Lima. Al principio abarcaba casi toda la América del Sur española.
+Brasil portugués|1500 – 1822|Colonia de Portugal en América, enriquecida con el azúcar, el oro y el trabajo de personas esclavizadas.
+Nueva Francia|1534 – 1763|Territorios franceses en América del Norte, de Canadá a Luisiana. Se perdieron tras la guerra de los Siete Años.
+Shogunato Tokugawa|1603 – 1868|Gobierno de los sogunes desde Edo, la actual Tokio. Fue una larga paz con muy poco contacto con el exterior.
+Monarquía de los Habsburgo|1526 – 1804|Territorios de la rama austriaca de los Habsburgo, con centro en Viena: Austria, Bohemia, Hungría y otros.
+Dinastía Qing|1644 – 1912|Última dinastía imperial china, de origen manchú. Llevó a China a su mayor extensión y terminó con la revolución de 1911.
+Filipinas|1565 – 1898|Archipiélago bajo dominio español, gobernado desde Manila.
+Filipinas@1899|1946 – hoy|Dominio de Estados Unidos desde 1898. Independiente desde 1946.
+Indias Orientales Neerlandesas|1800 – 1949|Colonia de los Países Bajos en la actual Indonesia. Hasta 1799 la dirigía la Compañía Neerlandesa de las Indias Orientales.
+Reino de Irlanda|1542 – 1800|Reino con el mismo monarca que Inglaterra. En 1801 se unió a Gran Bretaña.
+Gran Bretaña|1707 – 1800|Reino nacido de la unión de Inglaterra y Escocia. En 1801 se unió a Irlanda.
+Imperio maratha|1674 – 1818|Estado hindú fundado por Shivaji, que llegó a dominar gran parte de la India. Lo derrotaron los británicos.
+Países Bajos|1581 – 1795|República de las Provincias Unidas, independizada de la monarquía española.
+Países Bajos@1800|1815 – hoy|Reino creado en 1815. Bélgica se separó en 1830.
+Virreinato del Río de la Plata|1776 – 1810|Virreinato español con capital en Buenos Aires, separado del de Perú.
+Virreinato de Nueva Granada|1717 – 1819|Virreinato español con capital en Bogotá, con interrupciones. Abarcaba las actuales Colombia, Ecuador, Panamá y Venezuela.
+Baviera|1180 – 1918 con los Wittelsbach|Ducado y, desde 1806, reino del sur de Alemania. Entró en el Imperio alemán en 1871.
+Sajonia|1356 – 1918|Principado elector del este de Alemania y reino desde 1806. Su capital era Dresde.
+Imperio ruso|1721 – 1917|Imperio proclamado por Pedro el Grande. Iba de Polonia al Pacífico y terminó con la Revolución de 1917.
+Reino de Siam|1782 – 1939|Actual Tailandia, gobernada por la dinastía Chakri desde Bangkok. No llegó a ser colonia europea.
+Siam|1782 – 1939|Actual Tailandia, gobernada por la dinastía Chakri desde Bangkok. Cambió de nombre en 1939.
+Afganistán|1747 – hoy|Estado fundado por Ahmad Shah Durrani. En el siglo XIX quedó entre el Imperio ruso y el británico.
+Estados Unidos|1776 – hoy|Nació de trece colonias británicas. En el siglo XIX se extendió hasta el Pacífico y en el XX se convirtió en la primera potencia mundial.
+Birmania|1752 – 1885|Reino de la dinastía Konbaung. El Reino Unido lo conquistó en tres guerras.
+Birmania@1900|1948 – hoy|Independiente del Reino Unido desde 1948. Su nombre oficial es Myanmar desde 1989.
+Laos|1707 – 1893|Reinos nacidos de la división de Lan Xang, sometidos a Siam. Después pasaron a Francia.
+Laos@1900|1953 – hoy|Protectorado francés hasta 1953, cuando logró la independencia plena.
+Imperio austriaco|1804 – 1867|Imperio de los Habsburgo desde que Francisco I tomó el título de emperador de Austria. En 1867 pasó a ser Austria-Hungría.
+Austria-Hungría|1867 – 1918|Dos estados con un mismo emperador de la casa de Habsburgo. Se deshizo al perder la Primera Guerra Mundial.
+Compañía Británica de las Indias Orientales|1600 – 1874|Compañía comercial que llegó a gobernar gran parte de la India con ejército propio. En 1858 la Corona británica tomó el mando.
+Provincias Unidas del Río de la Plata|1810 – 1831|Estado nacido del virreinato español, origen de la actual Argentina. Declaró su independencia en 1816.
+Suecia-Noruega|1814 – 1905|Dos reinos con un mismo monarca, el de Suecia. Noruega se separó en 1905.
+Reino Unido de Gran Bretaña e Irlanda|1801 – 1922|Estado que encabezó el mayor imperio colonial de la época y la Revolución Industrial. La mayor parte de Irlanda se separó en 1922.
+Reino Unido|1801 – hoy|Estado formado por Inglaterra, Escocia, Gales e Irlanda. Desde 1922 solo conserva Irlanda del Norte.
+Suiza|1815 – hoy|País neutral reconocido en el Congreso de Viena. Es un estado federal desde 1848.
+Canadá|1763 – hoy|Colonias británicas que formaron una confederación con gobierno propio en 1867.
+Paraguay|1811 – hoy|Independiente de España desde 1811. Perdió gran parte de su población en la guerra de la Triple Alianza.
+Angola|1575 – 1975|Colonia de Portugal. El dominio del interior no se completó hasta comienzos del siglo XX.
+Angola@1950|1975 – hoy|Colonia portuguesa hasta 1975, año de su independencia. Después sufrió una larga guerra civil.
+Imperio de Brasil|1822 – 1889|Brasil independiente, gobernado por Pedro I y Pedro II. Abolió la esclavitud en 1888 y pasó a ser república en 1889.
+Imperio del Japón|1868 – 1947|Japón desde la Restauración Meiji. Se industrializó y conquistó gran parte de Asia oriental hasta su derrota en 1945.
+Indochina francesa|1887 – 1954|Colonias y protectorados de Francia en los actuales Vietnam, Laos y Camboya.
+Raj británico|1858 – 1947|Dominio directo de la Corona británica sobre la India. En 1947 se dividió en India y Pakistán.
+Argentina|1816 – hoy|Independiente de España desde 1816.
+Bulgaria|1878 – hoy|Principado autónomo desde 1878 y plenamente independiente del Imperio otomano desde 1908.
+Chile|1818 – hoy|Independiente de España desde 1818. Ganó territorios al norte en la guerra del Pacífico.
+Colombia|1810 – hoy|Su independencia de España se aseguró en 1819. Lleva el nombre actual desde 1886.
+Grecia|1830 – hoy|Reconocida como independiente del Imperio otomano en 1830. Fue creciendo hacia el norte y las islas.
+México|1821 – hoy|Independiente de España desde 1821. Perdió cerca de la mitad de su territorio ante Estados Unidos en 1848.
+Perú|1821 – hoy|Proclamó su independencia de España en 1821 y la aseguró en Ayacucho en 1824.
+Rumanía|1859 – hoy|Nació de la unión de Moldavia y Valaquia. Se la reconoció como independiente en 1878.
+Venezuela|1811 – hoy|Declaró su independencia en 1811. Formó parte de la Gran Colombia hasta 1830.
+Bolivia|1825 – hoy|Independiente desde 1825, con un nombre en honor a Simón Bolívar. Perdió su salida al mar en la guerra del Pacífico.
+Ecuador|1830 – hoy|Estado separado de la Gran Colombia en 1830.
+Uruguay|1828 – hoy|Reconocido como independiente en 1828, tras la guerra entre Brasil y las Provincias Unidas.
+Guatemala|1821 – hoy|Independiente de España en 1821. Formó parte de la República Federal de Centroamérica.
+Honduras|1821 – hoy|Independiente de España en 1821 y estado separado desde 1838.
+Nicaragua|1821 – hoy|Independiente de España en 1821 y estado separado desde 1838.
+Costa Rica|1821 – hoy|Independiente de España en 1821. Abolió su ejército en 1948.
+Islandia|1262 – 1918|Isla poblada por nórdicos en el siglo IX. Dependió de Noruega y después de Dinamarca.
+Islandia@1915|1918 – hoy|Reino con el mismo monarca que Dinamarca desde 1918 y república desde 1944.
+Italia|1861 – 1946|Reino nacido de la unificación, encabezada por Piamonte. Roma se incorporó en 1870.
+Reino de Italia|1861 – 1946|Estado nacido de la unificación, encabezada por Piamonte. Desde 1922 lo gobernó el fascismo de Mussolini.
+Italia@1940|1946 – hoy|República desde 1946.
+Alemania|1871 – 1918|Imperio nacido de la unificación dirigida por Prusia y su canciller, Bismarck.
+Imperio alemán|1871 – 1918|Alemania unificada bajo el rey de Prusia. Terminó al perder la Primera Guerra Mundial.
+Alemania@1915|1918 – 1945|República de Weimar desde 1918 y dictadura nazi desde 1933.
+Alemania@1990|1990 – hoy|Alemania reunificada el 3 de octubre de 1990.
+Groenlandia|1721 – hoy|Isla habitada por los inuit y colonizada por Dinamarca. Tiene autonomía desde 1979.
+Mozambique|1505 – 1975|Dominio de Portugal en la costa oriental de África.
+Mozambique@1950|1975 – hoy|Colonia portuguesa hasta 1975, año de su independencia.
+Brasil|1889 – hoy|República desde 1889.
+Túnez|1881 – hoy|Protectorado francés desde 1881 e independiente desde 1956.
+Argelia|1830 – 1962|Territorio conquistado por Francia a partir de 1830.
+Argelia@1940|1962 – hoy|Independiente desde 1962, tras una larga guerra contra Francia.
+República de China|1912 – 1949|República que siguió a la caída del imperio. Tras la guerra civil, su gobierno se retiró a Taiwán.
+Sudán anglo-egipcio|1899 – 1956|Territorio gobernado en teoría por el Reino Unido y Egipto, y en la práctica por los británicos.
+África Occidental Francesa|1895 – 1958|Federación de ocho colonias francesas, con capital en Dakar desde 1902.
+África Ecuatorial Francesa|1910 – 1958|Federación de colonias francesas de África central, con capital en Brazzaville.
+Protectorado español de Marruecos|1912 – 1956|Franja del norte de Marruecos administrada por España, con capital en Tetuán. Incluía el Rif.
+Bechuanalandia|1885 – 1966|Protectorado británico que al independizarse tomó el nombre de Botsuana.
+Guayana Británica|1831 – 1966|Colonia británica de América del Sur, hoy Guyana.
+Sáhara español|1884 – 1976|Territorio español en la costa atlántica del Sáhara, hoy Sáhara Occidental.
+Australia|1901 – hoy|Federación de seis colonias británicas, con gobierno propio desde 1901.
+Nueva Zelanda|1907 – hoy|Colonia británica desde 1840 y dominio con gobierno propio desde 1907.
+Mongolia|1911 – hoy|Se separó de China al caer la dinastía Qing. Fue una república aliada de la Unión Soviética hasta 1990.
+Uganda|1894 – hoy|Protectorado británico desde 1894 e independiente desde 1962.
+Nigeria|1914 – hoy|Colonia británica unificada en 1914 e independiente desde 1960.
+Cuba|1902 – hoy|Dejó de ser española en 1898 y es república desde 1902. La Revolución triunfó en 1959.
+Panamá|1903 – hoy|Se separó de Colombia en 1903, poco antes de empezar Estados Unidos las obras del canal.
+Nyasalandia|1907 – 1964|Protectorado británico, hoy Malaui.
+Congo belga|1908 – 1960|Colonia de Bélgica. Antes, como Estado Libre del Congo, fue propiedad personal del rey Leopoldo II.
+Libia|1911 – hoy|Conquistada por Italia al Imperio otomano e independiente desde 1951.
+Rodesia|1895 – 1980|Territorio británico de África austral. Su parte sur es hoy Zimbabue.
+Sudáfrica|1910 – hoy|Unión de cuatro colonias británicas en 1910 y república desde 1961. El régimen racista del apartheid terminó en 1994.
+Unión Sudafricana|1910 – 1961|Unión de cuatro colonias británicas, con gobierno propio de la minoría blanca. En 1961 se convirtió en república.
+Rusia soviética|1917 – 1922|Estado nacido de la Revolución de Octubre. En 1922 fundó la Unión Soviética con otras repúblicas.
+Unión Soviética|1922 – 1991|Primer estado comunista, formado por varias repúblicas con centro en Moscú. Fue la gran rival de Estados Unidos en la Guerra Fría.
+Malaya británica|1826 – 1957|Conjunto de colonias y protectorados británicos en la península de Malaca.
+Federación Malaya|1948 – 1963|Estado independiente del Reino Unido desde 1957. En 1963 pasó a formar parte de Malasia.
+Checoslovaquia|1918 – 1992|Estado de checos y eslovacos nacido de Austria-Hungría. Se dividió de forma pacífica.
+Yugoslavia|1918 – 1992|Unión de los eslavos del sur. Tras la Segunda Guerra Mundial fue una federación comunista y se deshizo en varias guerras.
+Tanganica|1919 – 1964|Antigua colonia alemana administrada por el Reino Unido. Independiente en 1961, se unió a Zanzíbar y formó Tanzania.
+Finlandia|1917 – hoy|Se independizó de Rusia en 1917.
+Sudán|1899 – 1956|Gobernado en teoría por el Reino Unido y Egipto, y en la práctica por los británicos.
+Sudán@1950|1956 – hoy|Independiente desde 1956. Sudán del Sur se separó en 2011.
+Kenia|1895 – hoy|Dominio británico desde 1895 e independiente desde 1963.
+Estonia|1918 – hoy|Independiente en 1918, anexionada por la Unión Soviética en 1940 y de nuevo independiente desde 1991.
+Letonia|1918 – hoy|Independiente en 1918, anexionada por la Unión Soviética en 1940 y de nuevo independiente desde 1991.
+Austria|1918 – hoy|República nacida al deshacerse Austria-Hungría. Alemania se la anexionó entre 1938 y 1945.
+Rodesia del Norte|1911 – 1964|Territorio británico, hoy Zambia.
+Rodesia del Sur|1923 – 1980|Colonia británica gobernada por la minoría blanca, hoy Zimbabue.
+Azerbaiyán|1918 – 1991|Independiente de 1918 a 1920 y después república soviética.
+Azerbaiyán@1990|1991 – hoy|Independiente de la Unión Soviética desde 1991.
+Ucrania|1917 – 1921|Varios gobiernos ucranianos lucharon por la independencia tras la Revolución rusa. Gran parte del país acabó siendo república soviética.
+Ucrania@1990|1991 – hoy|Independiente de la Unión Soviética desde 1991.
+Turquía|1923 – hoy|República fundada por Mustafa Kemal Atatürk tras el fin del Imperio otomano.
+Irán|1935 – hoy|Nombre oficial de Persia en el extranjero desde 1935. Es república islámica desde 1979.
+Arabia Saudí|1932 – hoy|Reino unificado por Abdulaziz ibn Saúd.
+Irlanda|1922 – hoy|Se separó del Reino Unido como Estado Libre en 1922. Es república desde 1949.
+Irak|1932 – hoy|Reino independiente del Reino Unido desde 1932 y república desde 1958.
+Sudán Francés|1880 – 1960|Colonia francesa de África occidental, hoy Mali.
+Transjordania|1921 – 1949|Emirato bajo tutela británica, independiente desde 1946. Hoy es Jordania.
+Ubangui-Chari|1903 – 1958|Colonia francesa, hoy República Centroafricana.
+África del Sudoeste|1915 – 1990|Antigua colonia alemana administrada por Sudáfrica, hoy Namibia.
+Estados de la Tregua|1820 – 1971|Emiratos del golfo Pérsico bajo protección británica, hoy Emiratos Árabes Unidos.
+China|1949 – hoy|República Popular fundada por Mao Zedong tras la guerra civil. En 1945 aún gobernaba la República de China.
+Indonesia|1945 – hoy|Proclamó su independencia en 1945 y los Países Bajos la reconocieron en 1949.
+Siria|1946 – hoy|Independiente de Francia desde 1946.
+Tailandia|1939 – hoy|Nombre de Siam desde 1939, salvo entre 1945 y 1949.
+Mauritania|1960 – hoy|Colonia francesa hasta 1960, año de su independencia.
+Níger|1960 – hoy|Colonia francesa hasta 1960, año de su independencia.
+Chad|1960 – hoy|Colonia francesa hasta 1960, año de su independencia.
+Camerún|1960 – hoy|Colonia alemana hasta la Primera Guerra Mundial, repartida después entre Francia y el Reino Unido. Independiente desde 1960.
+Alto Volta|1960 – 1984|Antigua colonia francesa independiente desde 1960, hoy Burkina Faso.
+Congo (Leopoldville)|1960 – 1971|Antiguo Congo belga, independiente desde 1960. Hoy es la República Democrática del Congo.
+Zaire|1971 – 1997|Nombre que dio Mobutu Sese Seko a la actual República Democrática del Congo.
+República Democrática del Congo|1960 – hoy|Antiguo Congo belga, independiente desde 1960. Se llamó Zaire entre 1971 y 1997.
+Alemania Oriental|1949 – 1990|República Democrática Alemana, estado comunista nacido de la zona de ocupación soviética.
+Alemania Occidental|1949 – 1990|República Federal de Alemania, nacida de las zonas de ocupación de Estados Unidos, el Reino Unido y Francia.
+India|1947 – hoy|Independiente del Reino Unido desde 1947 y república desde 1950.
+Pakistán|1947 – hoy|Nació de la división de la India británica. Su parte oriental se separó en 1971 como Bangladés.
+Jordania|1946 – hoy|Antigua Transjordania, independiente desde 1946.
+Vietnam|1945 – hoy|Proclamó su independencia de Francia en 1945. Estuvo dividido en dos estados entre 1954 y 1976.
+Corea del Sur|1948 – hoy|Estado del sur de la península de Corea, dividida al terminar la Segunda Guerra Mundial.
+Ghana|1957 – hoy|Antigua Costa de Oro británica, independiente desde 1957.
+Somalia|1960 – hoy|Nació de la unión de la Somalia italiana y la británica.
+Bangladés|1971 – hoy|Se separó de Pakistán en 1971, tras una guerra.
+Sri Lanka|1948 – hoy|Independiente del Reino Unido desde 1948. Se llamó Ceilán hasta 1972.
+Namibia|1990 – hoy|Independiente de Sudáfrica desde 1990.
+Kazajistán|1991 – hoy|Independiente de la Unión Soviética desde 1991.
+Uzbekistán|1991 – hoy|Independiente de la Unión Soviética desde 1991.
+Turkmenistán|1991 – hoy|Independiente de la Unión Soviética desde 1991.
+Rusia|1991 – hoy|Federación Rusa, el mayor de los estados nacidos al disolverse la Unión Soviética.
+Bielorrusia|1991 – hoy|Independiente de la Unión Soviética desde 1991.
+Chequia|1993 – hoy|Nació de la división pacífica de Checoslovaquia.
+Eslovaquia|1993 – hoy|Nació de la división pacífica de Checoslovaquia.
+Bosnia y Herzegovina|1992 – hoy|Se independizó de Yugoslavia en 1992. La guerra que siguió terminó en 1995.
+Sáhara Occidental|desde 1976|Antiguo Sáhara español. Lo disputan Marruecos, que controla la mayor parte, y la República Saharaui.
+Tanzania|1964 – hoy|Nació de la unión de Tanganica y Zanzíbar.
+Zambia|1964 – hoy|Antigua Rodesia del Norte, independiente del Reino Unido desde 1964.
+Zimbabue|1980 – hoy|Antigua Rodesia del Sur, con independencia reconocida desde 1980.
+Papúa Nueva Guinea|1975 – hoy|Independiente de Australia desde 1975.
+Malasia|1963 – hoy|Unión de la Federación Malaya con territorios del norte de Borneo.
+Emiratos Árabes Unidos|1971 – hoy|Federación de siete emiratos del golfo Pérsico, antes bajo protección británica.
