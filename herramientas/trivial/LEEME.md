@@ -10,6 +10,7 @@ Juego de preguntas sobre un tablero de 64 casillas, de 1 a 6 jugadores en el mis
 | `trivial/mesa3d.js` | El tablero en 3D. Se carga al entrar en el juego; solo dibuja, las reglas no dependen de él |
 | `trivial/three/three.js` | Las piezas de three.js que usa (`three-piezas.js` dice cómo rehacerlo). Licencia MIT, al lado |
 | `trivial/emblemas/`, `siluetas.json` | Emblemas dorados de las enciclopedias a 256 px y su contorno, para darles grosor (`siluetas.py`). El águila y el ancla salen de `relieve.py` |
+| `trivial/figuras3d.js` | Las siete figuras de las temáticas y las fichas, modeladas por código. Para verlas de cerca, `mesa.taller()` las pone en fila |
 | `trivial/portada.webp` | Imagen de la tarjeta de Juegos, hecha con el tablero 3D (`portada.js`). Repetirla si cambia |
 | `trivial/trivial.js`, `trivial.css` | Pantallas, guardado, estadísticas y repaso |
 | `trivial/banco/` | Preguntas ya preparadas. **No se edita a mano**: lo genera `construir.py` |
@@ -51,6 +52,8 @@ Los menús están en `I18N_T` (`index.html`) y las civilizaciones en `civilizaci
 
 ## Tablero 3D y tablero plano
 
-El 3D coloca el tablero en una plaza de mármol con columnas, pebeteros y un astrolabio; todo está hecho por código en `mesa3d.js`, sin modelos descargados. `encuadra()` decide la distancia de la cámara (`lejos`: más alto, más lejos).
+El suelo de la plaza es la propia rueda del juego: el tablero en el centro y dos coronas grabadas alrededor, que giran a su ritmo. Mientras se espera la tirada, la rueda gira sola; al mover, se para con la casilla del jugador delante (`rueda(id)`). Todo está hecho por código, sin modelos descargados. `encuadra()` decide la cámara: «portada», «mesa» (cerca del tablero) y «pregunta» (se aparta y la pregunta pasa a primer plano).
+
+El juego oculta el menú de la web (`body.tr-full`) y, al empezar o continuar, pide la pantalla completa al navegador. Si este no la ofrece (iPhone), el juego ocupa igualmente toda la ventana.
 
 Los dos tienen las mismas casillas y el juego habla con ambos a la vez. Se usa el plano si el navegador no puede con el 3D, si se pulsa «Ver en plano» (se recuerda) o si el equipo va justo: `mesa3d.js` mide los fotogramas, baja primero la resolución, luego quita sombras y movimiento de fondo y, si no basta, se retira. Con «reducir movimiento», el 3D no se anima.

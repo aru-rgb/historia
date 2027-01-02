@@ -2332,6 +2332,8 @@ const I18N_T={
 "Toda la historia":["All of history","Tota la història","Toute l’histoire"],
 "Cargando el mapa…":["Loading the map…","Carregant el mapa…","Chargement de la carte…"],
 /* Trivial histórico */
+"Pantalla completa":["Full screen","Pantalla completa","Plein écran"],
+"Salir de pantalla completa":["Exit full screen","Surt de pantalla completa","Quitter le plein écran"],
 "Ver en plano":["Flat view","Veure en pla","Vue à plat"],
 "Ver en 3D":["3D view","Veure en 3D","Vue en 3D"],
 "Juego":["Game","Joc","Jeu"],
@@ -3780,7 +3782,7 @@ async function enciclopedias(){
   document.body.classList.add("nofoot");
 }
 function route(){
-  if(!D)return;const h=location.hash.slice(1);document.body.classList.remove("eshome","epmode","fullpg","nofoot");
+  if(!D)return;const h=location.hash.slice(1);document.body.classList.remove("eshome","epmode","fullpg","nofoot","tr-full");
   app.classList.toggle("wide",h.startsWith("epoca-"));
   if(h.startsWith("epoca-"))epoch(parseInt(h.slice(6),10)-1);
   else if(h.startsWith("doc-"))doc(h.slice(4));
