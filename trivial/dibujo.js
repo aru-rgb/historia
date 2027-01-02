@@ -1,5 +1,5 @@
-/* «Trivial histórico»: todo lo que se dibuja (iconos, tablero, fichas, insignias y dado). SVG hecho aquí, con los emblemas dorados de las enciclopedias (trivial/emblemas/, copias de 256 px; el águila y el ancla salen de herramientas/trivial/relieve.py).
-   Sin filtros SVG a propósito: con ellos, cada movimiento de una ficha obligaba a repintar el tablero entero. */
+/* «Trivial histórico»: todo lo que se dibuja (iconos, tablero, fichas, insignias y dado). SVG plano hecho aquí, sin imágenes ni filtros.
+   Estilo limpio (Adrià, 2-1-2027: «sin tanto detalle, ni columnas ni fondo»): color liso, icono blanco y nada más. */
 (function () {
 "use strict";
 const {CATEGORIAS, CASILLAS} = window.Trivial;
@@ -32,22 +32,13 @@ const COLOR = [["#F4EAD2", "#1A2334"], ["#8FD3FF", "#0D2438"], ["#FFA9CD", "#3A1
 const dibujo = (d, s, fondo) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" aria-hidden="true" style="--h:${fondo}">${d}</svg>`;
 let ENC = {};
 const color = c => ENC[c].c, nombre = c => ENC[c].tab;
-const icono = (c, s = 20) => dibujo(ICONO[c], s, color(c));
-/* emblemas dorados: el de cada categoría, el de cada ficha y los siete que adornan el tablero */
-const EMBLEMA = {militar: "batallas", politica: "sucesion", arquitectura: "enc-arquitectura", economia: "eco-moneda", religion: "rel-dioses", ciencia: "cie-navegacion", sociedad: "logistica"};
-const EMFICHA = {escudo: "ejercitos", espadas: "batallas", corona: "sucesion", templo: "instituciones", aguila: "aguila", ancla: "ancla", anfora: "logistica", caballo: "caballeria"};
-const ADORNO = ["rel-heroes", "gr-en-que-se-creia", "navales", "soc-musica", "rel-creencias", "geopolitica", "gr-que-se-construia"];
-const ruta = e => `trivial/emblemas/${e}.webp`, emblema = c => ruta(EMBLEMA[c]);
-const img = (e, x, y, s, mas = "") => `<image href="${ruta(e)}" x="${(x - s / 2).toFixed(1)}" y="${(y - s / 2).toFixed(1)}" width="${s}" height="${s}"${mas}/>`;
-let nid = 0;
-const grad = id => `<linearGradient id="${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4E2B6"/><stop offset=".35" stop-color="#CDA258"/><stop offset=".7" stop-color="#9A7238"/><stop offset="1" stop-color="#C79C55"/></linearGradient>`;
-const ficha = (j, s = 34) => `<svg class="tr-fi" width="${s}" height="${s}" viewBox="-28 -28 56 56" aria-hidden="true">${disco(j)}</svg>`;
-/* el color del jugador es el aro; dentro, el emblema sobre azul noche, que se distingue con cualquier color */
-const disco = j => { const a = COLOR[j.color][0]; return `<circle r="27" fill="#F0CE7C"/><circle r="25.6" fill="#0A1222"/><circle r="24.4" fill="${a}"/><circle r="18.6" fill="#0E1930"/><path d="M-22.5 -6A23.3 23.3 0 0 1 -6 -22.5" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/><circle r="18.6" fill="none" stroke="#000" stroke-opacity=".35" stroke-width="1.6"/><path d="M20 -11.5A23.3 23.3 0 0 1 -11.5 20" fill="none" stroke="#000" stroke-opacity=".28" stroke-width="5"/>${img(EMFICHA[j.f] || EMFICHA.escudo, 0, 0, 32)}`; };
-/* medallón de una categoría, para listas y rótulos */
-const medalla = (c, s = 30) => `<span class="tr-m" style="--c:${color(c)};--s:${s}px"><img src="${emblema(c)}" alt="" width="${s}" height="${s}"></span>`;
-/* insignia de una categoría: pendiente, atenuada; ganada, a todo color */
-const insignia = (c, ganada, s = 30) => `<span class="tr-in${ganada ? " si" : ""}" style="--c:${color(c)};--s:${s}px"><img src="${emblema(c)}" alt="" width="${s}" height="${s}"></span>`;
+/* medallón de una categoría: círculo liso con su icono. Como insignia, apagado mientras no se ha ganado */
+const redondo = (k, c, s) => `<span class="${k}" style="--c:${color(c)};--s:${s}px">${dibujo(ICONO[c], Math.round(s * .58), color(c))}</span>`;
+const medalla = (c, s = 30) => redondo("tr-m", c, s), insignia = (c, ganada, s = 30) => redondo(ganada ? "tr-in si" : "tr-in", c, s), grande = c => `<span class="em">${dibujo(ICONO[c], 200, color(c))}</span>`;
+/* ficha de un jugador: su color y su figura; «pin», clavada en el tablero */
+const figura = (j, s) => { const [a, b] = COLOR[j.color]; return `<g transform="translate(${-s / 2} ${-s / 2}) scale(${s / 24})" style="--h:${a};color:${b}">${(FICHA[j.f] || FICHA.escudo).d}</g>`; };
+const ficha = (j, s = 34) => `<svg class="tr-fi" width="${s}" height="${s}" viewBox="-28 -28 56 56" aria-hidden="true"><circle r="27" fill="${COLOR[j.color][0]}"/>${figura(j, 32)}</svg>`;
+const pin = j => `<svg viewBox="-32 -84 64 88" aria-hidden="true"><path d="M0 0C-5 -12 -28 -28 -28 -52A28 28 0 0 1 28 -52C28 -28 5 -12 0 0Z" fill="${COLOR[j.color][0]}" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><g transform="translate(0 -52)">${figura(j, 32)}</g></svg>`;
 
 /* ---------- Tablero ---------- */
 const G = 2 * Math.PI / 7, ARCO = 15.5 * Math.PI / 180, MEDIO = 424, polar = (r, a) => [r * Math.sin(a), -r * Math.cos(a)];
@@ -62,24 +53,16 @@ const LUGAR = (() => { // dónde cae cada casilla y con qué ángulo
 })();
 const p = ([x, y]) => x.toFixed(1) + " " + y.toFixed(1);
 const sector = (r0, r1, a, an, m) => { const q = r => an / 2 - m / r; return `M${p(polar(r0, a - q(r0)))}L${p(polar(r1, a - q(r1)))}A${r1} ${r1} 0 0 1 ${p(polar(r1, a + q(r1)))}L${p(polar(r0, a + q(r0)))}A${r0} ${r0} 0 0 0 ${p(polar(r0, a - q(r0)))}Z`; };
+/* la forma de una casilla; el trazo, de su mismo color, le redondea las esquinas */
+const forma = (id, mas) => { const l = LUGAR[id]; return id === "c" ? `<circle r="80" ${mas}/>` : CASILLAS[id].tipo === "insignia" ? `<circle cx="${l.x.toFixed(1)}" cy="${l.y.toFixed(1)}" r="56" ${mas}/>` : id[0] === "a" ? `<path d="${sector(398, 450, l.a, l.an, 9)}" ${mas}/>` : `<rect x="-24" y="-24" width="48" height="48" transform="translate(${p([l.x, l.y])}) rotate(${(l.a * 180 / Math.PI).toFixed(2)})" ${mas}/>`; };
+const TODAS = Object.keys(CASILLAS), tono = id => id === "c" ? "#F2C14E" : color(CASILLAS[id].cat), VISTA = 'viewBox="-496 -496 992 992"';
 function tablero() {
-  const u = "trg" + ++nid, oro = `url(#${u}o)`, brillo = `fill="url(#${u}b)" pointer-events="none"`, canto = `fill="none" stroke="url(#${u}k)" stroke-width="2.4" pointer-events="none"`,
-    /* grosor y sombra de una pieza: la misma forma, desplazada hacia abajo y a la derecha */
-    peso = (f, col, h) => `<g pointer-events="none">${[[h + 7, .1], [h + 4, .16], [h + 1.5, .3]].map(([d, o]) => `<g transform="translate(${(d * .55).toFixed(1)} ${d})">${f(`fill="#02050e" opacity="${o}"`)}</g>`).join("")}<g transform="translate(.8 ${h})">${f(`fill="${col}"`)}${f('fill="#03060f" opacity=".5"')}</g></g>`;
-  const casilla = id => {
-    const c = CASILLAS[id], l = LUGAR[id];
-    if (id === "c") return `<g class="tr-c" data-a="c">${peso(x => `<circle r="84" ${x}/>`, "#8A6428", 8)}<circle r="84" fill="${oro}"/><circle r="84" ${canto}/><circle r="75" fill="#3b2a10"/><circle class="f" r="73" fill="url(#${u}z)"/><circle r="66" fill="none" stroke="#CDA258" stroke-opacity=".7" stroke-width="1.4" pointer-events="none"/><g pointer-events="none" fill="none" stroke-width="10" stroke-linecap="square"><path d="M-25 30L2 -33 29 30M-13 11H17" transform="translate(1 4)" stroke="#02050e" stroke-opacity=".6"/><path d="M-27 28L0 -35 27 28M-15 9H15" transform="translate(.6 1.6)" stroke="#6B4B1E"/><path d="M-27 28L0 -35 27 28M-15 9H15" stroke="${oro}"/></g></g>`;
-    const col = color(c.cat), en = `cx="${l.x.toFixed(1)}" cy="${l.y.toFixed(1)}"`, osc = `color-mix(in srgb,${col} 62%,#05080f)`;
-    if (c.tipo === "insignia") return `<g class="tr-c ins" data-a="${id}">${peso(x => `<circle ${en} r="59" ${x}/>`, "#8A6428", 7)}<circle ${en} r="59" fill="${oro}"/><circle ${en} r="58" ${canto}/><circle ${en} r="50.5" fill="#33240d"/><circle class="f" ${en} r="49" fill="${col}"/><circle ${en} r="49" ${brillo}/><circle ${en} r="44.5" fill="none" stroke="#E0BD7A" stroke-opacity=".75" stroke-width="1.2" pointer-events="none"/>${img(EMBLEMA[c.cat], l.x + 2, l.y + 3.5, 68, ' pointer-events="none" style="filter:brightness(0);opacity:.4"')}${img(EMBLEMA[c.cat], l.x, l.y, 68, ' pointer-events="none"')}</g>`;
-    const e = 1.1, forma = id[0] === "a" ? (x => `<path d="${sector(395, 453, l.a, l.an, 3.5)}" stroke-linejoin="round" ${x}/>`) : (x => `<rect x="-28" y="-29" width="56" height="58" rx="8" transform="translate(${p([l.x, l.y])}) rotate(${(l.a * 180 / Math.PI).toFixed(2)})" ${x}/>`);
-    return `<g class="tr-c" data-a="${id}">${peso(forma, osc, 4)}${forma(`class="f" fill="${col}" stroke="${col}"`)}${forma(brillo)}${forma(canto)}<g class="i" transform="translate(${p([l.x - 12 * e + .9, l.y - 12 * e + 1.6])}) scale(${e})" style="--h:transparent;color:#02050e;opacity:.42">${ICONO[c.cat]}</g><g class="i" transform="translate(${p([l.x - 12 * e, l.y - 12 * e])}) scale(${e})" style="--h:${col}">${ICONO[c.cat]}</g></g>`;
-  };
-  // .tr-luz repite encima la forma de las casillas iluminadas, para que su borde no quede debajo de las vecinas
-  return `<svg class="tr-t" viewBox="-496 -496 992 992" role="img" aria-label="Tablero de Trivial histórico"><defs>${grad(u + "o")}<linearGradient id="${u}k" x1=".1" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".62"/><stop offset=".45" stop-color="#fff" stop-opacity=".05"/><stop offset=".6" stop-color="#000" stop-opacity=".1"/><stop offset="1" stop-color="#000" stop-opacity=".5"/></linearGradient><radialGradient id="${u}z" cx=".36" cy=".28" r=".85"><stop offset="0" stop-color="#2b4880"/><stop offset=".6" stop-color="#14264b"/><stop offset="1" stop-color="#070d1d"/></radialGradient><radialGradient id="${u}b" cx=".3" cy=".2" r="1.05"><stop offset="0" stop-color="#fff" stop-opacity=".26"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".38"/></radialGradient><radialGradient id="${u}s"><stop offset="0" stop-color="#22375C"/><stop offset=".7" stop-color="#101C33"/><stop offset="1" stop-color="#081020"/></radialGradient></defs>
-  <circle r="494" fill="${oro}"/><circle r="485" fill="#0A1222"/><circle r="478" fill="url(#${u}s)"/><circle r="485" fill="none" stroke="#02050e" stroke-opacity=".7" stroke-width="5"/>
-  ${ADORNO.map((e, k) => { const a = (k + .5) * G, [x, y] = polar(262, a); return `<path d="${sector(108, 372, a, G, 38)}" fill="#fff" fill-opacity=".025" stroke="#E2B24C" stroke-opacity=".45" stroke-width="1.5"/>${img(e, x, y, 138)}`; }).join("")}
-  ${Object.keys(CASILLAS).sort((a, b) => (CASILLAS[a].tipo === "insignia") - (CASILLAS[b].tipo === "insignia")).map(casilla).join("")}<g class="tr-luz"></g><g class="tr-fs"></g></svg>`;
+  const casilla = id => { const l = LUGAR[id], c = CASILLAS[id], col = tono(id), e = c.tipo === "insignia" ? 2.5 : 1.45;
+    return `<g class="tr-c${c.tipo === "insignia" ? " ins" : ""}" data-a="${id}">${forma(id, `class="f" style="--k:${col}" fill="${col}" stroke="${col}"`)}${c.tipo === "insignia" ? `<circle class="an" cx="${l.x.toFixed(1)}" cy="${l.y.toFixed(1)}" r="49"/>` : ""}<g transform="translate(${p([l.x, l.y])})"><g class="i" style="--h:${col}">${id === "c" ? '<path d="M-30 31L0 -38 30 31M-17 11H17" fill="none" stroke="#14213D" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>' : `<g transform="scale(${e}) translate(-12 -12)">${ICONO[c.cat]}</g>`}</g></g></g>`; };
+  return `<svg class="tr-t" ${VISTA} role="img" aria-label="Tablero de Trivial histórico">${TODAS.map(casilla).join("")}<g class="tr-luz"></g><g class="tr-fs"></g></svg>`;
 }
+/* el canto de las casillas, para ponerlo debajo del tablero inclinado: las mismas formas, más oscuras */
+const canto = () => `<svg class="tr-canto" ${VISTA} aria-hidden="true">${TODAS.map(id => forma(id, `style="--k:${tono(id)}"`)).join("")}</svg>`;
 /* ilumina las casillas a las que se puede ir; al pulsar una, ir(id) */
 function iluminar(svg, L, ir) {
   svg.querySelectorAll(".tr-c").forEach(g => { const on = L.includes(g.dataset.a); g.classList.toggle("va", on); g.onclick = on ? () => ir(g.dataset.a) : null; });
@@ -94,7 +77,7 @@ function fichas(svg, P, donde = {}) {
   P.J.forEach((j, i) => {
     const a = en(i), L = grupo[a], n = L.length, l = LUGAR[a], ang = L.indexOf(i) * 2 * Math.PI / n + (n === 2 ? Math.PI / 2 : 0), r = n === 1 ? 0 : a === "c" ? 48 : n === 2 ? 20 : 26, [dx, dy] = polar(r, ang), e = n === 1 ? 1.12 : a === "c" ? .92 : n === 2 ? .76 : .62;
     let g = capa.querySelector(`[data-f="${j.color}"]`);
-    if (!g) { capa.insertAdjacentHTML("beforeend", `<g class="tr-f" data-f="${j.color}"><circle r="30" cx="5" cy="9" fill="#02050e" opacity=".22"/><circle r="28" cx="3" cy="6" fill="#02050e" opacity=".4"/><circle r="27" cx=".8" cy="3.4" fill="#6B4B1E"/><circle class="aro" r="31"/>${disco(j)}</g>`); g = capa.lastElementChild; }
+    if (!g) { capa.insertAdjacentHTML("beforeend", `<g class="tr-f" data-f="${j.color}"><circle class="aro" r="33"/><circle r="28" fill="${COLOR[j.color][0]}" stroke="#fff" stroke-width="3"/>${figura(j, 32)}</g>`); g = capa.lastElementChild; }
     g.classList.toggle("act", i === P.t && P.J.length > 1 && P.fase !== "fin");
     g.style.transform = `translate(${(l.x + dx).toFixed(1)}px,${(l.y + dy).toFixed(1)}px) scale(${e})`;
   });
@@ -106,5 +89,5 @@ const GIRO = {1: [0, 0], 2: [0, -90], 3: [-90, 0], 4: [90, 0], 5: [0, 90], 6: [0
 const dado = n => `<span class="tr-d" aria-hidden="true"><span class="tr-cubo" style="transform:rotateX(${GIRO[n][0]}deg) rotateY(${GIRO[n][1]}deg)">${[1, 2, 3, 4, 5, 6].map(k => `<i class="k${k}">${[...Array(9)].map((_, i) => `<u${PUNTOS[k].includes(i) ? ' class="p"' : ""}></u>`).join("")}</i>`).join("")}</span></span>`;
 const rodar = (cubo, n) => { cubo.classList.add("rueda"); cubo.style.transform = `rotateX(${GIRO[n][0] + 720}deg) rotateY(${GIRO[n][1] + 1080}deg)`; };
 
-window.Trivial.Dibujo = {usar: E => { ENC = E; }, color, nombre, icono, emblema, medalla, ficha, insignia, tablero, iluminar, fichas, dado, rodar, FICHA, COLOR, EMBLEMA, EMFICHA, LUGAR};
+window.Trivial.Dibujo = {usar: E => { ENC = E; }, color, nombre, medalla, grande, ficha, pin, insignia, tablero, canto, iluminar, fichas, dado, rodar, FICHA, COLOR, LUGAR};
 })();
