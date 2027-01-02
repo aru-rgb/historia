@@ -61,7 +61,7 @@ El juego oculta el menú de la web (`body.tr-full`) y, al empezar o continuar, p
 
 **Texturas.** Todas son CC0 (dominio público), sin atribución obligatoria: `luz.hdr`, «Large Corridor» de Poly Haven, es lo que reflejan los metales; `cuero*`, «Brown Leather», y `nogal`, «Walnut Veneer», también de Poly Haven; `uso`, el desgaste del metal, parte de «Metal035» de ambientCG con arañazos añadidos; `piedra` está calculada en `texturas.py`. Los huecos de las figuras se oscurecen por vértice (`ocluye()` en `figuras3d.js`). El desenfoque de arriba y abajo y la viñeta son CSS; se quitan (`.ligera`) si el equipo va justo.
 
-Los dos tienen las mismas casillas y el juego habla con ambos a la vez. Se usa el plano si el navegador no puede con el 3D, si se pulsa «Ver en plano» (se recuerda) o si el equipo va justo: `mesa3d.js` mide los fotogramas, baja primero la resolución, luego quita sombras y movimiento de fondo y, si no basta, se retira. Con «reducir movimiento», el 3D no se anima.
+Los dos tienen las mismas casillas y el juego habla con ambos a la vez. Se usa el plano si el navegador no puede con el 3D o si se pulsa «Ver en plano» (se recuerda), **nunca porque el equipo vaya justo**: Adrià quiere que se vea siempre el diseño acordado. `mesa3d.js` mide los fotogramas, baja la resolución y, si no basta (o no hay tarjeta gráfica), pasa a «foto»: el mismo tablero con toda su calidad pero quieto, que se dibuja como boceto mientras algo se mueve. Mientras carga se ve `portada.webp`. `Trivial.conMovimiento = true` evita empezar en «foto» sin tarjeta gráfica (para vídeos y pruebas). Con «reducir movimiento», el 3D no se anima.
 
 ## Los alrededores
 

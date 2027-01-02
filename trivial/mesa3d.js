@@ -1,5 +1,5 @@
 /* «Trivial histórico»: el tablero en 3D. Se carga solo si el equipo puede con él; si no, se juega en el tablero SVG de dibujo.js, que tiene las mismas casillas.
-   Solo dibuja cuando algo se mueve, y baja la calidad por su cuenta si va justo. Cien unidades del SVG son aquí una; la x es la misma, y la y del SVG es la z. */
+   Solo dibuja cuando algo se mueve. Si el equipo va justo, se queda sin movimiento de fondo, pero nunca sin el diseño (ver «foto»). Cien unidades del SVG son aquí una; la x es la misma, y la y del SVG es la z. */
 import * as T from "./three/three.js";
 import {figuras} from "./figuras3d.js";
 const {CATEGORIAS, CASILLAS, Dibujo: Db} = window.Trivial, G = Math.PI * 2 / 7, V = (x, y, z) => new T.Vector3(x, y, z), E = Math.PI * 2;
@@ -205,26 +205,30 @@ export async function crear(caja, {quieto = false, alPulsar = () => {}, alLento 
   const SUBE = .075, VIVA = 1.12, reposo = id => metas.length ? metas.includes(id) ? VIVA : .46 : 1;
 
   /* --- animación: solo se dibuja lo necesario --- */
-  const anim = new Set(); let turno = 0, angulo = 0, libre = false, adios = 0, giro = 0, raf = 0, sucio = 2, t0 = 0, previo = 0, nace = 0, muerto = false, lentos = 0, buenos = 0, calidad = 2, sombrea = true, ambiente = !quieto, ult = 0;
+  const anim = new Set(); let turno = 0, angulo = 0, libre = false, adios = 0, giro = 0, raf = 0, sucio = 2, t0 = 0, previo = 0, nace = 0, muerto = false, lentos = 0, buenos = 0, calidad = 2, sombrea = true, ambiente = !quieto, ult = 0, fija = false, boceto = false, revelado = 0, atascos = 0;
   const sombra = () => { sombrea = true; pide(); }, pide = (n = 2) => { sucio = Math.max(sucio, n); if (!raf && !muerto) raf = requestAnimationFrame(cuadro); };
-  const mueve = (ms, f, c = suave) => quieto || !ms || muerto ? (f(1), sombra(), Promise.resolve()) : new Promise(ok => { const a = {t: 0, ms, f, c, ok}; anim.add(a); pide(); });
+  const mueve = (ms, f, c = suave) => quieto || !ms || muerto || fija && ms < 400 ? (f(1), sombra(), Promise.resolve()) : new Promise(ok => { const a = {t: 0, ms, f, c, ok}; anim.add(a); pide(); });
   const vista = {p: V(0, 12, 12), m: V(0, 0, 0), dx: 0, dy: 0}, raton = {x: 0, y: 0, vx: 0, vy: 0};
   function cuadro(t) {
-    raf = 0; if (muerto) return; if (!cv.isConnected) { clearTimeout(adios); adios = setTimeout(() => { if (!cv.isConnected) fin(); }, 4000); return; } const real = t - previo, dt = Math.min(t - t0 || 16, 60); previo = t; if (!nace) nace = t;
+    raf = 0; if (muerto) return; if (!cv.isConnected) { clearTimeout(adios); adios = setTimeout(() => { if (!cv.isConnected) fin(); }, 4000); return; } const real = t - previo, dt = Math.min(t - t0 || 16, fija ? 400 : 120); previo = t; if (!nace) nace = t;
     if (ambiente && !anim.size && sucio <= 0 && t - ult < 30) { raf = requestAnimationFrame(cuadro); return; }
     t0 = t; // en reposo, a 30 imágenes por segundo
-    for (const a of [...anim]) { a.t += dt; const k = Math.min(1, a.t / a.ms); a.f(a.c(k)); sombrea = true; if (k === 1) { anim.delete(a); a.ok(); } }
+    for (const a of [...anim]) { a.t += dt; const k = Math.min(1, a.t / a.ms); a.f(a.c(k)); sombrea = true; if (k === 1) { anim.delete(a); a.ok(); } } if (fija) revela();
     const s = t / 1000; if (ambiente) { aros.forEach((a, i) => { a.rotation.z = s * (i % 2 ? -.04 : .03) * (1 + i * .3); if (i) a.rotation.y = s * .07 * (i % 2 ? 1 : -1); }); FUEGO.value = s % 1000; polvo.rotation.y = s * .012; raton.vx += (raton.x - raton.vx) * .06; raton.vy += (raton.y - raton.vy) * .06; }
     matLuz.opacity = .72 + .24 * Math.sin(s * 3);
     giro = 0; const g = raton.vx * .16 + giro, c = Math.cos(g), q = Math.sin(g), d = vista.p.clone().sub(vista.m); cam.position.set(vista.m.x + d.x * c + d.z * q, vista.m.y + d.y * (1 + raton.vy * .05), vista.m.z - d.x * q + d.z * c); cam.lookAt(vista.m); cielo.position.copy(cam.position); cam.setViewOffset(W, H, vista.dx * W, vista.dy * H, W, H);
     if (libre && ambiente && calidad > 1) { angulo += dt * .00011; if (++turno % 3 === 0) sombrea = true; } rueda.rotation.y = angulo; coronas[0].rotation.y = -s * .03 + angulo * .4; coronas[1].rotation.y = s * .022;
     for (const k in estatuas) { const e = estatuas[k].userData.gira; if (e && ambiente) { e.rotation.y = s * .5; } } for (const k in FI) if (FI[k].userData.f) FI[k].userData.f.rotation.y = Math.atan2(cam.position.x, cam.position.z) * .6 - angulo;
     if (sombrea) { R.shadowMap.needsUpdate = true; sombrea = false; } R.render(S, cam); ult = t; sucio--;
-    if (real < 3000 && t - nace > 1500 && (anim.size || ambiente) && !document.hidden) { real > 40 ? lentos++ : buenos++; if (lentos + buenos > 40) { if (lentos > 16) baja(); lentos = buenos = 0; } } // los primeros instantes no cuentan: se están preparando las texturas
-    if (anim.size || sucio > 0 || ambiente || luces.children.length && !quieto) raf = requestAnimationFrame(cuadro);
+    if (!fija && !quieto && t - nace > 1200 && (anim.size || ambiente) && !document.hidden) { if (real > 220) { if (++atascos > 2) aFoto(); } else atascos = 0; if (real < 3000) real > 40 ? lentos++ : buenos++; if (lentos + buenos > 40) { if (lentos > 16) baja(); lentos = buenos = 0; } } // los primeros instantes no cuentan: se están preparando las texturas
+    if (anim.size || sucio > 0 || ambiente || luces.children.length && !quieto && !fija) raf = requestAnimationFrame(cuadro);
   }
-  /* si va justo: menos resolución, luego sin sombras ni movimiento de fondo y, si no basta, el tablero plano */
-  function baja() { calidad--; caja.closest(".tr")?.classList.add("ligera"); if (calidad === 1) { R.setPixelRatio(1); mide(); } else if (calidad === 0) { ambiente = false; polvo.visible = false; R.shadowMap.enabled = false; S.traverse(o => { if (o.material) [].concat(o.material).forEach(m => { m.needsUpdate = true; }); }); R.setPixelRatio(.75); mide(); } else if (calidad < 0) { alLento(); } }
+  /* si va justo: menos resolución; luego, sin girar las sombras; y, si no basta, «foto» */
+  function baja() { calidad--; caja.closest(".tr")?.classList.add("ligera"); if (calidad >= 0) { R.setPixelRatio(calidad ? 1 : .8); mide(); } else aFoto(); }
+  /* «foto»: el mismo tablero, quieto. Mientras algo se mueve se dibuja un boceto con menos puntos; al parar, la imagen entera con sus sombras */
+  function aFoto() { if (fija) return; fija = true; ambiente = false; caja.closest(".tr")?.classList.add("ligera"); try { sessionStorage.setItem("historia-trivial-foto", "1"); } catch (_) {} pide(1); }
+  function nitidez(b) { if (boceto === b) return; boceto = b; R.setPixelRatio(b ? .5 : 1); R.setSize(W, H, false); }
+  function revela() { clearTimeout(revelado); if (anim.size) { nitidez(true); sombrea = false; } else if (boceto) { sombrea = false; revelado = setTimeout(() => { if (muerto || anim.size) return; nitidez(false); sombra(); sucio = 1; }, 160); } }
   let W = 1, H = 1; const mide = () => { W = caja.clientWidth || 1; H = caja.clientHeight || 1; R.setSize(W, H, false); cam.aspect = W / H; cam.updateProjectionMatrix(); encuadra(0); pide(); };
   R.setPixelRatio(Math.min(devicePixelRatio, 1.5)); const ro = new ResizeObserver(mide); ro.observe(caja);
 
@@ -245,7 +249,7 @@ export async function crear(caja, {quieto = false, alPulsar = () => {}, alLento 
 
   /* --- ratón --- */
   const plan = new T.Plane(V(0, 1, 0), -ALTO), rayo = new T.Raycaster(), donde = e => { const r = cv.getBoundingClientRect(); rayo.setFromCamera(new T.Vector2((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2), cam); const o = rayo.ray.intersectPlane(plan, V(0, 0, 0)); if (!o) return null; rueda.worldToLocal(o); let m = null, d = .5; metas.forEach(a => { const n = lugar(a).distanceTo(o), x = a === "c" ? .5 : CASILLAS[a].tipo === "insignia" ? .2 : 0; if (n - x < d) { d = n - x; m = a; } }); return m; };
-  const marca = a => { if (mira === a) return; const antes = mira; mira = a; if (antes) alza(antes, 0, reposo(antes)); if (a) alza(a, SUBE, 1.34); cv.style.cursor = a ? "pointer" : ""; pide(); };
+  const marca = a => { if (mira === a) return; const antes = mira; mira = a; cv.style.cursor = a ? "pointer" : ""; if (fija) return; if (antes) alza(antes, 0, reposo(antes)); if (a) alza(a, SUBE, 1.34); cv.style.cursor = a ? "pointer" : ""; pide(); };
   cv.onpointermove = e => { if (e.pointerType === "mouse") { raton.x = e.clientX / innerWidth * 2 - 1; raton.y = e.clientY / innerHeight * 2 - 1; } if (metas.length) marca(donde(e)); };
   cv.onpointerdown = e => { const a = metas.length && donde(e); if (a) alza(a, -.055, 1, 90); }; cv.onpointerleave = cv.onpointercancel = () => marca(null);
   cv.onpointerup = () => { if (mira) alza(mira, SUBE, 1.34, 220); };
@@ -259,7 +263,7 @@ export async function crear(caja, {quieto = false, alPulsar = () => {}, alLento 
   const api = {
     /* para revisar las figuras de cerca: todas en fila, con sus materiales */
     taller() { S.children.forEach(o => { if (!o.isLight) o.visible = false; }); S.fog = null; Object.keys(FIG).forEach((k, i) => { const f = FIG[k](); viste(f, i < 7); f.rotation.y = .35; f.position.set((i % 6 - 2.5) * 2.5, 1.5 - 3 * Math.floor(i / 6), 0); S.add(f); }); vista.p.set(0, 3.5, 13.5); vista.m.set(0, .9, 0); vista.dx = vista.dy = 0; sombra(); },
-    cv, fin, get datos() { return {dibujos: R.info.render.calls, triangulos: R.info.render.triangles}; }, get vivo() { return !muerto; }, get calidad() { return calidad; }, paso: () => mueve(300, () => {}),
+    cv, fin, get datos() { return {dibujos: R.info.render.calls, triangulos: R.info.render.triangles}; }, get vivo() { return !muerto; }, get calidad() { return fija ? "foto" : calidad; }, paso: () => mueve(300, () => {}),
     muda(c, al) { clearTimeout(adios); ro.disconnect(); caja = c; c.prepend(cv); ro.observe(c); alPulsar = al; metas = []; ir = mira = null; luces.clear(); for (const i in PZ) { PZ[i].va = null; PZ[i].pon(0); PZ[i].tono(1); } dado.visible = false; mide(); },
     camara(tipo, id, h, ms, vuelta) { plano = {tipo, id, gira: vuelta}; giro %= E; if (h) hueco = h; return encuadra(ms); },
     /* rueda(id): se para con esa casilla delante; rueda(): gira sola */
@@ -283,5 +287,7 @@ export async function crear(caja, {quieto = false, alPulsar = () => {}, alLento 
       destello.visible = h.visible = false; g.rotation.x = 0; },
     fiesta() { if (quieto) return; const n = 260, P = [], U = []; for (let i = 0; i < n; i++) { const a = Math.random() * E, r = .4 + Math.random() * 3.4; P.push(0, .4, 0); U.push([Math.cos(a) * r, 5 + Math.random() * 5, Math.sin(a) * r]); } const g = new T.BufferGeometry(); g.setAttribute("position", new T.Float32BufferAttribute(P, 3)); const o = new T.Points(g, new T.PointsMaterial({map: halo(), color: "#FFD45E", size: .24, transparent: true, depthWrite: false, ...SUMA})); S.add(o); mueve(3400, k => { const s = k * 3.4, p = g.attributes.position; U.forEach((u, i) => p.setXYZ(i, u[0] * s * .55, .4 + u[1] * s - 3.1 * s * s, u[2] * s * .55)); p.needsUpdate = true; o.material.opacity = 1 - k * k; if (k === 1) { S.remove(o); g.dispose(); } }, k => k); },
   };
+  /* sin tarjeta gráfica, o si en esta visita ya ha ido justo, empieza en «foto» */
+  { const gl = R.getContext(), d = gl.getExtension("WEBGL_debug_renderer_info"), n = d ? gl.getParameter(d.UNMASKED_RENDERER_WEBGL) : ""; let ya = false; try { ya = !!sessionStorage.getItem("historia-trivial-foto"); } catch (_) {} if (!quieto && !window.Trivial.conMovimiento && (ya || /swiftshader|llvmpipe|softpipe|basic render|software/i.test(n))) { fija = true; ambiente = false; R.setPixelRatio(1); } }
   mide(); return api;
 }

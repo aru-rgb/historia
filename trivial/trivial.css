@@ -134,3 +134,5 @@ body.tr-full nav{display:none}.tr-ll{display:inline-flex;align-items:center;gap:
 .tr.ligera .tr-mesa::before,.tr.ligera .tr-vis::before{display:none}
 .tr.d3 .qe-back,.tr-pre.d3 .qe-back{color:#E9DFC9;text-shadow:0 1px 5px rgba(0,0,0,.85)}
 @media(max-width:900px){.tr.d3 .tr-mv:not(:empty){text-shadow:0 1px 3px #000,0 0 9px #000,0 0 9px #000}}
+.tr.esp3 .tr-vis,.tr.esp3 .tr-mesa{background:#0c1224 url(portada.webp) 50% 40%/cover}
+.tr.ligera .tr-carta,.tr.ligera .tr-k{backdrop-filter:none;-webkit-backdrop-filter:none}

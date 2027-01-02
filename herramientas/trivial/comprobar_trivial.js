@@ -31,7 +31,8 @@ async function paso(p, acierta = () => true) {
       while (Q.length) { const x = Q.shift(); C[x].v.forEach(y => { if (!(y in D)) { D[y] = D[x] + 1; Q.push(y); } }); } const nota = a => D[a] === 0 ? -9 : Math.abs(D[a] - 4); return Object.keys(R.posibles(P)).sort((a, b) => nota(a) - nota(b))[0]; }, P);
     await p.click(`[data-ir="${a}"]`);
   } else if (P.fase === "pregunta") { const buena = await p.evaluate(async id => (await Trivial.Banco.buscar(id)).correcta, P.q.id); const o = `.qe-opt[data-o="${acierta(P) ? buena : (buena + 1) % 4}"]`;
-    await p.click(o, {timeout: 4000}).catch(() => p.click(o)); } // con varios navegadores a la vez, Playwright a veces no llega a pulsar aunque la página responda (comprobado con un toque real)
+    await p.click(o, {timeout: 4000}).catch(async () => { // con varios navegadores a la vez, Playwright a veces se queda buscando un botón que está a la vista: se pulsa en su sitio, con el ratón de verdad
+      await p.evaluate(o => document.querySelector(o).scrollIntoView({block: "center", behavior: "instant"}), o); const [x, y] = await p.evaluate(o => { const r = document.querySelector(o).getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; }, o); await p.mouse.click(x, y); }); }
   if (P.fase !== "fin") await p.waitForFunction(s => JSON.parse(localStorage.getItem("historia-trivial-partida")).s > s, P.s);
   return P.fase;
 }
@@ -117,6 +118,10 @@ const PRUEBAS = {
     await sinDesborde(p, "partida");
     const m = await abre({viewport: {width: 900, height: 600}}, "es", true, false); await ve(m, "#juegos/trivial"); await m.click("#trgo"); await m.waitForSelector(".jg.d3 canvas.tr-3d"); await m.evaluate(() => { document.querySelector("#trd").click(); setTimeout(() => document.querySelector(".tr-3d").dispatchEvent(new Event("webglcontextlost")), 200); });
     await m.waitForSelector("[data-ir]"); ok(await m.locator(".tr-3d").count() === 0, "si el 3D se cae con el dado en el aire, la partida sigue en el tablero plano");
+  },
+  async "equipo lento"() {
+    const p = await abre({viewport: {width: 1280, height: 800}}, "es", true, false); await ve(p, "#juegos/trivial"); await p.evaluate(() => { Trivial.conMovimiento = true; }); await p.waitForSelector(".tr-pre.d3 canvas.tr-3d"); await p.click("#trgo"); await p.waitForSelector(".jg.d3 canvas.tr-3d");
+    await p.waitForFunction(() => sessionStorage.getItem("historia-trivial-foto") === "1", null, {timeout: 40000}); ok(true, "sin tarjeta gráfica, el movimiento de fondo se para solo"); await hasta(p, P => P.hist.length === 2 && P.fase === "tirar", 30); ok(await p.locator(".jg.d3 canvas.tr-3d").count() === 1 && await p.locator(".tr-mesa .tr-t").isHidden(), "y se sigue jugando con el tablero acordado, nunca con el plano");
   },
   async "idiomas"() {
     const TX = () => { const r = []; const w = document.createTreeWalker(document.querySelector("#app"), NodeFilter.SHOW_TEXT | NodeFilter.SHOW_ELEMENT); let n; while (n = w.nextNode()) { const e = n.nodeType === 3 ? n.parentElement : n; if (e.closest("[data-noi18n],script,style")) continue; (n.nodeType === 3 ? [n.nodeValue] : ["placeholder", "title", "aria-label"].map(a => n.getAttribute(a) || "")).forEach(t => { t = t.trim(); if (/[a-záéíóúñ]{2}/i.test(t)) r.push(t); }); } return r; };
