@@ -179,3 +179,10 @@ body.tr-full nav{display:none}body.tr-full{overflow-x:hidden}
 @media(max-width:560px){.tr-vo{gap:7px}.tr-vo a{padding:8px 13px;font-size:14px}.tr-ca{gap:7px}}
 @media(max-width:380px){.tr-vo a{padding:8px 10px;font-size:13px}.tr-ca .tr-ay{padding:7px 8px;font-size:12px}}
 @media(max-width:980px) and (orientation:landscape) and (max-height:560px){.tr.jg.d3 .tr-mesa{top:60px;height:calc(100vh - 66px)}}
+/* escena clara: sin viñeta ni velos oscuros sobre el tablero (Adrià, 2-1-2027) */
+.tr.d3 .tr-vis::after{background:none}.tr.d3 .tr-mesa::after,.tr.jg.d3 .tr-mesa::after{background:linear-gradient(rgba(5,10,22,.34),transparent 13%)}
+.tr-li .tr-t.elige .tr-c:not(.va)>.f{fill-opacity:.36}
+@media(min-width:981px){.tr.d3[data-fase=pregunta] .tr-la,.tr.d3[data-fase=respuesta] .tr-la{background:rgba(6,12,28,.3)}.tr.d3 .tr-carta:not(.deco),.tr-pre.d3 .tr-carta{background:linear-gradient(150deg,rgba(40,64,116,.9),rgba(20,34,70,.93))}.tr.d3[data-fase=tirar] .tr-carta{background:none}
+ .tr.d3 .tr-js li{background:rgba(26,43,84,.9)}.tr-pre.d3 .tr-prd{background:linear-gradient(90deg,transparent,rgba(14,26,58,.55) 34px,rgba(14,26,58,.78) 55%)}}
+.tr .tr-carta:not(.deco){background:linear-gradient(150deg,rgba(40,64,116,.95),rgba(20,34,70,.96))}.tr .tr-js li{background:rgba(26,43,84,.9)}.tr{--azul:radial-gradient(1100px 760px at 27% 46%,#2b4b8a,#182b57 55%,#101d3e)}
+@media(min-width:981px){.tr.d3[data-fase=tirar] .tr-carta:not(.deco){background:none}.tr.d3 .tr-la .tr-k{padding:6px 16px 6px 8px;border-radius:99px;background:rgba(10,18,40,.78)}.tr.d3 .tr-la .tr-info:not(:empty){align-self:center;margin-top:10px;padding:6px 16px;border-radius:16px;background:rgba(10,18,40,.72)}}
