@@ -699,8 +699,8 @@ body.nofoot footer{display:none}body.nofoot main.wrap{padding-bottom:0}
 .gtb{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.geoq .gtb{margin:0}.gtb button{padding:6px 11px;border:1px solid rgba(255,255,255,.2);border-radius:8px;background:none;color:var(--ink);font:500 13.5px/1.3 Inter,sans-serif;text-align:left;cursor:pointer}.gtb button:hover{border-color:var(--gold)}.gtb button.on{border-color:#4FD29B;background:rgba(79,210,155,.16)}
 @media(max-width:600px){.gtl{padding:10px 12px 6px!important}.gtl .gtv span{display:none}.geot.gtl b{font-size:19px;margin-left:2px}.geot.gtl b small{font-size:11px}.gtv select{padding:8px 4px}.gtc{gap:7px}.gte button span{font-size:11px}}
 /* Marco de los tres mapas (marcoMapa) */
-body.mp-full>nav,body.mp-full nav.fade{display:none}body.mp-full{overflow:hidden}
-.mpf{position:fixed;inset:0;z-index:30;overflow:hidden;background:#3C6585}.mpm{position:absolute;inset:0;z-index:0}.mpf .qe-mapw{height:100%;border:0;border-radius:0;background:#3C6585}.mpf .qe-mapw canvas{height:100%}
+body.mp-full>nav,body.mp-full nav.fade{display:none}body.mp-full{overflow:hidden}.mpf.espera :is(.mpp,.mpi){display:none}.mpf.espera .mpb{visibility:hidden}.mpf.espera .mpm{display:grid;place-items:center;background:#b7b592;color:#3a2410;font:600 17px Outfit,sans-serif}
+.mpf{position:fixed;inset:0;z-index:30;overflow:hidden;background:#b7b592}.mpm{position:absolute;inset:0;z-index:0}.mpf .qe-mapw{height:100%;border:0;border-radius:0;background:#b7b592}.mpf .qe-mapw canvas{height:100%}
 .mpf .mapw{position:absolute;inset:0;width:100%;height:100%;margin:0;aspect-ratio:auto;border:0;background:#b7b592}.mpf .mapi{width:auto;height:auto}
 .mpcab{position:absolute;left:14px;right:14px;top:14px;display:flex;align-items:center;gap:10px;pointer-events:none}.mpcab>*{pointer-events:auto}
 .mpv{flex:none;display:flex;align-items:center;height:48px;padding:0 24px;border-radius:999px;background:linear-gradient(180deg,#FFDE85,#F5C451 55%,#D9A12E);color:#1C1508;font:700 16.5px Outfit,sans-serif;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.45)}.mpv:hover{color:#1C1508;filter:brightness(1.08)}
@@ -3023,7 +3023,7 @@ function mapa(zz,ze){
   app.innerHTML=marcoMapa(0,{k:"mph",volver:ZE!==null?`#epoca-${ZE+1}`:"",mapa:`<div class="mapw" id="mapw"><div class="mapi" id="mapi"><img class="nb" src="tiles-p/base.jpg" alt="Mapamundi"></div><div class="mtl" id="mtl"></div><div class="mpts" id="mpts"></div><canvas class="mcv" id="mcv"></canvas><div class="mtip" id="mtip"></div></div>`,
    menu:`<h2>Apartados</h2><div class="mpa"><button type="button" data-mall="1" style="--c:#F5C451"><i></i>Todos</button>${["civ","ciu","per","acc","din","rel"].map(c=>`<button type="button" data-mc="${c}" style="--c:${CATS[c].c}"><i></i>${esc(CATS[c].n)}</button>`).join("")}</div><label class="mgrp"><span class="mlab">Zona</span><select id="mzona" aria-label="Zona"><option value="mundo">Mundo entero</option><option value="oriente">Oriente Próximo y Mediterráneo</option>${ZOPT}</select></label><p class="mcount" id="mcount" role="status"></p><div id="mrel"></div><p class="n">Mapa base: Natural Earth (dominio público). Ubicaciones aproximadas del centro de cada civilización.</p>`,
    pie:`<b id="mepn"></b><div class="mpe" id="mep"><button type="button" data-e="-1">Todas las épocas</button>${D.epochs.map((e,i)=>ALL.some(x=>x.e===i)?`<button type="button" data-e="${i}">${esc(e.n)}</button>`:"").join("")}</div>`});
-  const MP=window._mapMP=marcoListo(()=>{if(k0>0)render()});
+  const MP=window._mapMP=marcoListo(()=>{if(k0>0)render()}),VI=MVISTA.toma(MP),MH=VI&&MVISTA.h;if(MH)Object.assign(MF,MH.f);
   {document.getElementById("mzona").onchange=e=>set(e.target.value)}
   const mw=document.getElementById("mapw"),mi=document.getElementById("mapi");let k=1,tx=0,ty=0,drag=null,moved=0;const BW=()=>Math.max(mw.clientWidth,2*mw.clientHeight),BH=()=>BW()/2; // tamaño del mundo sin ampliar: siempre llena la ventana
   mw.insertAdjacentHTML("beforeend",`<div class="mzb"><button data-z="1" aria-label="Acercar">+</button><button data-z="-1" aria-label="Alejar">−</button><button data-z="0" aria-label="Ver todo">⟲</button></div>`);
@@ -3076,7 +3076,7 @@ function mapa(zz,ze){
   const up=e=>{if(!pts.has(e.pointerId))return;pts.delete(e.pointerId);if(pts.size<2)pinch=0;if(!pts.size){if(drag&&moved===1&&lm&&performance.now()-lm.t<70&&Math.hypot(dv.x,dv.y)>.08){vel={x:Math.max(-4,Math.min(4,dv.x)),y:Math.max(-4,Math.min(4,dv.y)),t:performance.now()};run()}drag=null;mw.classList.remove("grab")}};window.addEventListener("pointerup",up);window.addEventListener("pointercancel",up);
   mw.addEventListener("click",e=>{const c=e.target.closest(".mcl");if(c){e.preventDefault();if(moved){moved=0;return}const W=mw.clientWidth,H=mw.clientHeight;zoomAt(2.4,(+c.dataset.u)*BW()*k+tx,(+c.dataset.v)*BH()*k+ty,true);return}if(moved){moved=0;return}const r=mw.getBoundingClientRect(),P=pick(e.clientX-r.left,e.clientY-r.top);if(!P)return;e.preventDefault();mrel(P.id);const g=MP.margen(),W=mw.clientWidth,H=mw.clientHeight,X=P.u*BW()*k+tx,Y=P.v*BH()*k+ty;if(X<g.l||Y<g.t||Y>H-g.b){tx+=g.l+(W-g.l)/2-X;ty+=g.t+(H-g.t-g.b)/2-Y;apply(true)}},true);
   const ep=e=>{MEP=e;document.querySelectorAll("#mep button").forEach(b=>{const on=+b.dataset.e===e;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on);if(on)b.parentNode.scrollLeft=b.offsetLeft-b.parentNode.clientWidth/2+b.offsetWidth/2});document.getElementById("mepn").innerHTML=e<0?"Toda la historia":`${esc(D.epochs[e].n)}<small>${esc(D.epochs[e].d)}</small>`};
-  ep(ZE!==null&&document.querySelector(`#mep [data-e="${ZE}"]`)?ZE:-1);
+  ep(ZE!==null&&document.querySelector(`#mep [data-e="${ZE}"]`)?ZE:MH?MH.e:-1);
   document.querySelectorAll("#mep button").forEach(b=>b.onclick=()=>{ep(+b.dataset.e);draw()});
   const alCambiar=()=>{if(!mw.isConnected){removeEventListener("resize",alCambiar);return}render();draw()};addEventListener("resize",alCambiar);
   const syncF=()=>{document.querySelectorAll("[data-mc]").forEach(b=>{b.classList.toggle("on",!!MF[b.dataset.mc]);b.setAttribute("aria-pressed",!!MF[b.dataset.mc])});document.querySelector("[data-mall]").classList.toggle("on",Object.values(MF).every(Boolean));const on=Object.keys(MF).filter(c=>MF[c]),t=document.getElementById("mddt");if(t)t.textContent=!on.length?"Elige apartados":on.length===Object.keys(MF).length?"Todos los apartados":on.length>2?`${on.length} apartados`:on.map(c=>CATS[c].n).join(" y ")};
@@ -3085,8 +3085,9 @@ function mapa(zz,ze){
   syncF();
   document.querySelectorAll("[data-mp]").forEach(b=>b.onclick=()=>{MPEND=MPEND?0:1;b.classList.toggle("on",!!MPEND);draw()});
   draw();
-  setTimeout(()=>{if(window._tlPre)return;window._tlPre=1;const go=()=>{for(let y=0;y<4;y++)for(let x=0;x<8;x++){const i=new Image();i.decoding="async";i.src=`tiles-p/2/${x}_${y}.webp`}};window.requestIdleCallback?requestIdleCallback(go,{timeout:3000}):setTimeout(go,1500)},1200);
-  if(ZZ){requestAnimationFrame(()=>set("z"+ZZ));if(ZE!==null)zlist(ZZ,ZE)}else set("mundo");
+  setTimeout(()=>{if(window._tlPre)return;window._tlPre=1;const go=()=>{["batallas.json","geopolitica.json","paises.json","quienes/index.json"].forEach(u=>fetch(u).catch(()=>{}));for(let y=0;y<4;y++)for(let x=0;x<8;x++){const i=new Image();i.decoding="async";i.src=`tiles-p/2/${x}_${y}.webp`}};window.requestIdleCallback?requestIdleCallback(go,{timeout:3000}):setTimeout(go,1500)},1200);
+  if(ZZ){requestAnimationFrame(()=>set("z"+ZZ));if(ZE!==null)zlist(ZZ,ZE)}else{if(VI)V.vi=VI;set(VI?"vi":"mundo");if(MH)document.getElementById("mzona").value=MH.z}
+  MP.vista=()=>{const m=MP.margen(),lon=x=>(x-tx)/(BW()*k)*360-180,lat=y=>90-(y-ty)/(BH()*k)*180;return[lon(m.l),lon(mw.clientWidth-m.r),lat(m.t),lat(mw.clientHeight-m.b)]};MP.sale=()=>{MVISTA.h={f:{...MF},e:MEP,z:document.getElementById("mzona").value}};
 }
 function zlist(z,e){
   const box=document.getElementById("mrel");if(!box)return;const L=D.items.filter(x=>x.e===e&&x.z===z);
@@ -3630,12 +3631,12 @@ function JGdoc(e){const ns=[e.n,...e.a,...(e.en||[])].map(qnorm);const d=PUB().f
    abrirlo y genera herramientas/batallas/construir.py. Fecha, lugar y época salen del catálogo. */
 let BAT=null;const BATS={f:null};
 async function batallas(arg){
-  if(!BAT){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">Cargando mapa…</p>';
+  if(!BAT){marcoEspera(1,"Cargando mapa…");
     try{const r=await fetch("batallas.json",{cache:"no-cache"});if(!r.ok)throw 0;const B=await r.json(),R={};
       B.L=Object.entries(B.batallas).filter(([id])=>byId[id]).map(([id,b])=>{const it=byId[id],o={id,it,b,y0:Math.floor(it.y[0]),y1:Math.floor(it.y[1]),p:b.p,g:b.g,w:b.w===undefined?"":B.guerras[b.w],l:(b.b||[]).map(s=>({c:s[0].map(i=>B.civs[i]),m:s[1]}))};
         o.c=o.l.flatMap(s=>s.c);o.k=batK([it.t,it.lu,o.w,...o.c,...o.l.flatMap(s=>s.m)].join(" "));(b.o||[]).forEach(a=>R[a]=id);return o}).sort((a,b)=>a.y0-b.y0||a.it.t.localeCompare(b.it.t,"es"));
       B.rep=R;B.I=Object.fromEntries(B.L.map(o=>[o.id,o]));BAT=B}
-    catch(_){app.innerHTML='<p style="padding:80px 0">No se pudo cargar el mapa.</p>';return}
+    catch(_){if(location.hash.startsWith("#mapa/batallas"))marcoEspera(1,"No se pudo cargar el mapa.");return}
     if(!location.hash.startsWith("#mapa/batallas"))return}
   document.body.classList.add("nofoot");
   const PASO=100,Y0=Math.floor(BAT.L[0].y0/PASO)*PASO,NS=Math.ceil((BAT.L[BAT.L.length-1].y0+1-Y0)/PASO);
@@ -3650,7 +3651,7 @@ async function batallas(arg){
   <details class="mpd"${F.c||F.w?" open":""}><summary>Más filtros</summary><input type="search" id="btc" list="btcl" placeholder="Civilización o bando" aria-label="Civilización o bando">${lista(NC,"btcl")}
   <input type="search" id="btw" list="btwl" placeholder="Guerra o campaña" aria-label="Guerra o campaña">${lista(NW,"btwl")}</details>
   <button type="button" class="geob" id="btx">Quitar filtros</button></div><div class="geop" id="btp" aria-live="polite"></div>`,
-   pie:`<div class="geot btt"><b id="btf"></b><div class="r"><div class="bth" id="bth" aria-hidden="true"></div><input type="range" id="bta" min="0" max="${NS-1}" step="1" aria-label="Desde"><input type="range" id="btb" min="1" max="${NS}" step="1" aria-label="Hasta"></div></div>`});const MP=marcoListo(()=>{if(M){M.clamp();M.draw()}});let M=null;
+   pie:`<div class="geot btt"><b id="btf"></b><div class="r"><div class="bth" id="bth" aria-hidden="true"></div><input type="range" id="bta" min="0" max="${NS-1}" step="1" aria-label="Desde"><input type="range" id="btb" min="1" max="${NS}" step="1" aria-label="Hasta"></div></div>`});const MP=marcoListo(()=>{if(M){M.clamp();M.draw()}});let M=null;const VI=MVISTA.toma(MP);MP.vista=()=>M.vista();
   const $=id=>document.getElementById(id),cv=$("btcv"),pan=$("btp"),PR={e:["Lugar exacto","El lugar está identificado y las fuentes coinciden. No indica los límites del campo de batalla."],a:["Lugar aproximado","Se conoce la zona, pero no el punto exacto o falta una segunda fuente que lo confirme."],d:["Lugar discutido","Los historiadores proponen lugares distintos."],n:["Sin marcador en el mapa","No se conoce el lugar o no se puede señalar en un solo punto."]};
   const lim=()=>[Y0+F.a*PASO,Y0+F.b*PASO],fecha=y=>qyr(y===0?1:y);
   let V=[],G=[],sel=null,grupo=null,n=0,toS=null,obs=null;
@@ -3707,7 +3708,7 @@ async function batallas(arg){
   $("btzi").onclick=()=>M.zoomAt(1.6);$("btzo").onclick=()=>M.zoomAt(1/1.6);$("btzt").onclick=()=>M.fit([-180,180,85,-60]);
   pan.addEventListener("click",e=>{const b=e.target.closest("[data-b]");if(b)elige(BAT.I[b.dataset.b],1)});
   const id=BAT.rep[arg]||arg,ini=BAT.I[id];if(ini&&!pasa(ini))limpia();
-  requestAnimationFrame(()=>{if(!cv.isConnected)return;M.size();pone();filtra();if(ini)elige(ini,1);else encuadra(V)});
+  requestAnimationFrame(()=>{if(!cv.isConnected)return;M.size();pone();filtra();if(ini)elige(ini,1);else if(VI)M.fit(VI);else encuadra(V)});
 }
 /* id con el que una ficha figura en el mapa de batallas, o null */
 let BATID=null;const esBatalla=id=>(BATID=BATID||fetch("batallas.json",{cache:"no-cache"}).then(r=>r.json()).then(b=>{const m={};Object.entries(b.batallas).forEach(([k,v])=>{m[k]=k;(v.o||[]).forEach(a=>m[a]=k)});return m}).catch(()=>({}))).then(m=>m[id]||null);
@@ -3715,8 +3716,14 @@ const batK=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().re
 /* Marco de los tres mapas: ocupan toda la ventana y tapan el menú de la web (body.mp-full), como el Trivial. Arriba, volver y el cambio de mapa;
    a la izquierda, el menú del mapa (en móvil, una hoja que sube desde abajo); abajo, el tiempo. */
 const MAPAS=[["#mapa","Histórico","Mapa histórico","#0B9A9A","cie-geografia"],["#mapa/batallas","Batallas","Mapa de batallas","#C81E3A","batallas"],["#mapa/paises","Países","Países en el tiempo","#4B3FD6","fronteras"]];
+/* Al cambiar de mapa se conserva lo que se estaba mirando. v: centro y grados por píxel; p: dirección de Países; seg: país que se sigue; h: filtros del histórico. */
+const MVISTA={v:null,p:"",seg:null,h:null,
+  guarda(MP){const m=MP.margen(),[a,b,c,d]=MP.vista();this.v={x:(a+b)/2,y:(c+d)/2,d:(b-a)/(innerWidth-m.l-m.r)}},
+  toma(MP){const v=this.v;this.v=null;if(!v)return null;const m=MP.margen(),w=v.d*(innerWidth-m.l-m.r)/2,h=v.d*(innerHeight-m.t-m.b)/2;return[v.x-w,v.x+w,v.y+h,v.y-h]}};
+/* el marco sin mapa: mientras se descargan los datos, o si fallan. Así nunca asoma el menú de la web. */
+const marcoEspera=(b,t)=>{app.innerHTML=marcoMapa(b,{mapa:"",menu:"",pie:""});app.querySelector(".mpf").classList.add("espera");document.getElementById("mpb").textContent=innerWidth<=760?"Menú":"Ocultar menú";app.querySelector(".mpm").innerHTML=`<p role="status">${t}</p>`};
 const marcoMapa=(b,o)=>{const[,,t,c,im]=MAPAS[b];document.body.classList.add("nofoot","mp-full");window.scrollTo(0,0);
-  return `<div class="mpf ${o.k||""}" style="--c:${c}"><div class="mpm">${o.mapa}</div><header class="mpcab"><a class="mpv" href="${o.volver||"#explorar"}">← Volver</a><nav class="mps" aria-label="Mapa">${MAPAS.map(([h,n,,c,im],i)=>`<a href="${h}" style="--c:${c}"${i===b?' class="on" aria-current="page"':""}><img src="img/emblemas/${im}.webp" alt="" width="30" height="30">${n}</a>`).join("")}</nav><button type="button" class="mpb" id="mpb" aria-controls="mpp"></button></header>
+  return `<div class="mpf ${o.k||""}" style="--c:${c}"><div class="mpm">${o.mapa}</div><header class="mpcab"><a class="mpv" href="${o.volver||"#explorar"}">← Volver</a><nav class="mps" aria-label="Mapa">${MAPAS.map(([h,n,,c,im],i)=>`<a href="${i===2&&MVISTA.p||h}" style="--c:${c}"${i===b?' class="on" aria-current="page"':""}><img src="img/emblemas/${im}.webp" alt="" width="30" height="30">${n}</a>`).join("")}</nav><button type="button" class="mpb" id="mpb" aria-controls="mpp"></button></header>
   <aside class="mpp" id="mpp"><header><img src="img/emblemas/${im}.webp" alt="" width="64" height="64"><h1>${t}</h1></header>${o.menu}</aside><div class="mpi" id="mpi">${o.pie}</div></div>`};
 /* abre(si): abre o cierra el menú. margen(): lo que tapan el menú y las barras, para encuadrar en la parte libre. */
 function marcoListo(cambia){
@@ -3725,12 +3732,14 @@ function marcoListo(cambia){
   b.onclick=()=>abre(p.hidden);
   new ResizeObserver(()=>f.style.setProperty("--pie",pie.offsetHeight+"px")).observe(pie);f.style.setProperty("--pie",pie.offsetHeight+"px");
   p.hidden=movil();b.textContent=p.hidden?"Menú":"Ocultar menú";b.setAttribute("aria-expanded",!p.hidden);
-  return{abre:()=>{if(p.hidden)abre(1)},arriba:e=>{p.scrollTop=e?e.offsetTop-12:0},margen(){const m=movil();return{l:!m&&!p.hidden?p.getBoundingClientRect().right+6:0,t:m?104:70,r:0,b:innerHeight-(m&&!p.hidden?p:pie).getBoundingClientRect().top+6}}};
+  const MP={vista:null,sale:null,abre:()=>{if(p.hidden)abre(1)},arriba:e=>{p.scrollTop=e?e.offsetTop-12:0},margen(){const m=movil();return{l:!m&&!p.hidden?p.getBoundingClientRect().right+6:0,t:m?104:70,r:0,b:innerHeight-(m&&!p.hidden?p:pie).getBoundingClientRect().top+6}}};
+  f.querySelectorAll(".mps a").forEach(a=>a.addEventListener("click",e=>{if(a.classList.contains("on")){e.preventDefault();return}if(e.ctrlKey||e.metaKey||e.shiftKey)return;if(MP.vista)MVISTA.guarda(MP);if(MP.sale)MP.sale()}));
+  return MP;
 }
 let GEO=null;const GEOS={cap:null,play:0,vel:1};
 async function geopolitica(cual,arg){
-  if(!GEO){app.innerHTML='<p style="padding:80px 0;color:#cfc6b2">Cargando mapa…</p>';
-    try{const r=await fetch("geopolitica.json",{cache:"no-cache"});if(!r.ok)throw 0;const g=await r.json();const[,ps]=await Promise.all([qload(),fetch("paises.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]);g.ps=ps;GEO=g}catch(_){app.innerHTML='<p style="padding:80px 0">No se pudo cargar el mapa.</p>';return}
+  if(!GEO){marcoEspera(2,"Cargando mapa…");
+    try{const r=await fetch("geopolitica.json",{cache:"no-cache"});if(!r.ok)throw 0;const g=await r.json();const[,ps]=await Promise.all([qload(),fetch("paises.json",{cache:"no-cache"}).then(r=>r.ok?r.json():{}).catch(()=>({}))]);g.ps=ps;GEO=g}catch(_){if(location.hash.startsWith("#mapa/paises"))marcoEspera(2,"No se pudo cargar el mapa.");return}
     if(!location.hash.startsWith("#mapa/paises"))return}
   clearTimeout(GEOS.play);GEOS.play=0;
   const C=GEO.casos.find(c=>c.id===cual),mundo=!C,CAP=Object.fromEntries(GEO.capas.map(c=>[c.k,c])),PRE=Object.fromEntries(GEO.precision.map(c=>[c.k,c]));
@@ -3741,7 +3750,7 @@ async function geopolitica(cual,arg){
   /* la línea: un punto por mapa (o etapa), a la misma distancia; arriba, las edades (o las etapas) */
   const pos=a=>`14px + (100% - 28px)*${(a/(N-1)).toFixed(4)}`.replace(/^(.*)$/,"calc($1)"),ETA=mundo?QAGES.map(g=>{const L=SN.map((s,a)=>a).filter(a=>qage(SN[a][1])===g);return[g[1],L[0],L[L.length-1]]}).filter(g=>g[1]!==undefined):C.pasos.map((p,a)=>[p.t,a,a]);
   app.innerHTML=marcoMapa(2,{k:"gt",mapa:`<div class="qe-mapw"><canvas id="gcv" role="img" aria-label="Mapa"></canvas><div class="qe-zm"><button type="button" id="gzi" title="Acercar" aria-label="Acercar">+</button><button type="button" id="gzo" title="Alejar" aria-label="Alejar">−</button></div><canvas id="gfu" aria-hidden="true"></canvas><div class="geoley" id="gley"></div></div>`,menu:`<nav class="geosu" aria-label="Qué se ve"><a href="#mapa/paises"${mundo?' class="on" aria-current="page"':""}>El mundo</a>${GEO.casos.map(c=>`<a href="#mapa/paises/${c.id}"${c===C?' class="on" aria-current="page"':""}>${esc(c.t)}</a>`).join("")}</nav><div class="geop" id="gpan"></div>`,pie:`<div class="geot gtl"><div class="gtc"><button type="button" id="gant" aria-label="Anterior" title="Anterior">${ic('<path d="M15 5l-7 7 7 7"/>')}</button><button type="button" class="pl" id="gplay" aria-label="Reproducir" title="Reproducir">${PL}</button><button type="button" id="gsig" aria-label="Siguiente" title="Siguiente">${ic('<path d="M9 5l7 7-7 7"/>')}</button><b id="gfe"></b><label class="gtv"><span>Velocidad</span><select id="gvel"><option value="0">Lenta</option><option value="1">Normal</option><option value="2">Rápida</option></select></label></div>
-  <div class="gtr" id="gtr"><div class="gte">${ETA.map(([t,a,b],k)=>`<button type="button" data-i="${a}" title="${esc(t)}" style="left:${pos(a-(a?.5:0))};width:calc(${pos(b+(b<N-1?.5:0))} - ${pos(a-(a?.5:0))})"><span>${esc(t)}</span></button>`).join("")}</div><div class="gtm">${Array.from({length:N},(_,a)=>`<i style="left:${pos(a)}"></i>`).join("")}</div><div class="gtp" id="gtp"></div><input type="range" id="gran" min="0" max="${N-1}" step="1" aria-label="Fecha"><div class="gta" id="gta" aria-hidden="true"></div></div></div>`});const MP=marcoListo(()=>{if(M){M.clamp();M.draw()}});let M=null;
+  <div class="gtr" id="gtr"><div class="gte">${ETA.map(([t,a,b],k)=>`<button type="button" data-i="${a}" title="${esc(t)}" style="left:${pos(a-(a?.5:0))};width:calc(${pos(b+(b<N-1?.5:0))} - ${pos(a-(a?.5:0))})"><span>${esc(t)}</span></button>`).join("")}</div><div class="gtm">${Array.from({length:N},(_,a)=>`<i style="left:${pos(a)}"></i>`).join("")}</div><div class="gtp" id="gtp"></div><input type="range" id="gran" min="0" max="${N-1}" step="1" aria-label="Fecha"><div class="gta" id="gta" aria-hidden="true"></div></div></div>`});const MP=marcoListo(()=>{if(M){M.clamp();M.draw()}});let M=null;const VI=MVISTA.toma(MP);MP.vista=()=>M.vista();MP.sale=()=>{MVISTA.p=location.hash};
   const $=id=>document.getElementById(id),cv=$("gcv"),pan=$("gpan"),viva=()=>cv.isConnected;
   const DASH={doc:[],aprox:[9,6],disc:[2,6]},rgba=(h,a)=>{const n=parseInt(h.slice(1),16);return`rgba(${n>>16},${n>>8&255},${n&255},${a})`};
   const dentro=(r,x,y)=>{let d=0;for(let a=0,b=r.length-2;a<r.length;b=a,a+=2)if(r[a+1]>y!==r[b+1]>y&&x<(r[b]-r[a])*(y-r[a+1])/(r[b+1]-r[a+1])+r[a])d=!d;return d};
@@ -3777,7 +3786,8 @@ async function geopolitica(cual,arg){
     fecha=()=>`${esc(per(C.pasos[i].y))}<small>${esc(C.pasos[i].t)}</small>`;
     ley=()=>GEO.precision.filter(p=>p.k!=="desc").map(p=>`<span><i class="p-${p.k}"></i>${esc(p.n)}</span>`).join("");
   }else{ /* ---- el mundo, mapa a mapa ---- */
-    let F=null,G=null,sel=null,seg=null,cmp=-1,pt=null,hist=null,tk=0,nv=null,mal=0;const nom=(e,y)=>{const o=qen(e,y);return o?o.n:null},val=(e,a)=>QE.byI[e].sm.includes(SN[a][0])||(GEO.mundo.mas[e]||[]).includes(SN[a][1]);
+    let F=null,G=null,sel=null,seg=VI?MVISTA.seg:null,cmp=-1,pt=null,hist=null,tk=0,nv=null,mal=0;const nom=(e,y)=>{const o=qen(e,y);return o?o.n:null},val=(e,a)=>QE.byI[e].sm.includes(SN[a][0])||(GEO.mundo.mas[e]||[]).includes(SN[a][1]);
+    MP.sale=()=>{MVISTA.p=location.hash;MVISTA.seg=seg};
     const prep=s=>{if(s.ok)return s;s.f.forEach(f=>{f.n=f.e===undefined?null:nom(f.e,s.y);const R=f.r.map(r=>[area(r),r]).sort((a,b)=>b[0]-a[0])[0];if(R){let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;const r=R[1];for(let a=0;a<r.length;a+=2){x0=Math.min(x0,r[a]);x1=Math.max(x1,r[a]);y0=Math.min(y0,r[a+1]);y1=Math.max(y1,r[a+1])}f.b=[x0,x1,y1,y0];f.m=R[0]}});s.ok=1;return s};
     /* en qué mapas sale cada nombre, sin descargarlos */
     const NOM=GEO.nom||(GEO.nom=(()=>{const m={};QE.e.forEach(e=>SN.forEach((s,a)=>{const n=val(e.i,a)&&nom(e.i,s[1]);if(n)(m[n]||(m[n]=new Set)).add(a)}));return m})());
@@ -3824,7 +3834,7 @@ async function geopolitica(cual,arg){
       if(c)c.onchange=async()=>{await compara(+c.value);if(viva()){leyenda();M.draw()}};
       if(h)h.onclick=async()=>{h.disabled=true;h.textContent="Cargando mapas…";const q=pt;try{const S=await Promise.all(SN.map(s=>qsnap(s[0])));if(!viva()||pt!==q)return;const R=[];S.forEach((s,a)=>{const f=en(prep(s),...q),n=f?f.n||"Sin identificar en la fuente":"Sin datos en la fuente",u=R[R.length-1];u&&u[0]===n?u[2]=SN[a][1]:R.push([n,SN[a][1],SN[a][1]])});hist=R;panel()}catch(_){h.disabled=false;h.textContent="No se pudo cargar. Reintentar"}};
       leyenda()};
-    ver=async pri=>{const t=++tk;if(pri){panel();M.fit([-25,80,62,-2])}const s=await qsnap(SN[i][0]).catch(()=>null);if(t!==tk||!viva())return;if(!s){delete QSNAP[SN[i][0]];F=null;sel=null;pan.innerHTML='<p>No se pudo cargar el mapa.</p>';M.draw();return}prep(s);if(!pri)funde();F=s;await elige(busca(F));if(t!==tk||!viva())return;panel();M.draw();if(!GEOS.play)vecinos();history.replaceState(null,"","#mapa/paises/"+SN[i][1])};
+    ver=async pri=>{const t=++tk;if(pri){panel();M.fit(VI||[-25,80,62,-2])}const s=await qsnap(SN[i][0]).catch(()=>null);if(t!==tk||!viva())return;if(!s){delete QSNAP[SN[i][0]];F=null;sel=null;pan.innerHTML='<p>No se pudo cargar el mapa.</p>';M.draw();return}prep(s);if(!pri)funde();F=s;await elige(busca(F));if(t!==tk||!viva())return;panel();M.draw();if(!GEOS.play)vecinos();history.replaceState(null,"","#mapa/paises/"+SN[i][1])};
     fecha=()=>`${qyr(SN[i][1])}<small>${esc(qage(SN[i][1])[1])}</small>`;
     ley=()=>sel&&G?'<span><i class="c" style="background:#D9A032"></i>Conservado</span><span><i class="c" style="background:#2F9A66"></i>Ganado</span><span><i class="c" style="background:#C0432B"></i>Perdido</span>':'<span><i class="p-aprox"></i>Frontera aproximada</span>';
   }
